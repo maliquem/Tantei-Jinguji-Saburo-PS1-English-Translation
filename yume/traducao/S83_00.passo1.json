@@ -1,0 +1,132 @@
+{
+ "summary": "Series guide menu: the player picks a game from the first five Jinguji titles and reads its release date and a blurb; the menu ends with a quit prompt.",
+ "tone_profile": "Back-cover blurb voice: short, teasing, present tense, each box one hook; titles in the same wording every time they recur.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "neutral",
+   "pacing_hint": "menu header and first choice"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "054",
+   "mood": "teasing, atmospheric",
+   "pacing_hint": "five blurbs, each with title and date, hook lines, 'series installment N' tag"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "058",
+   "mood": "neutral",
+   "pacing_hint": "quit prompt"
+  }
+ ],
+ "invariants": [
+  "Five games, with dates: 1st: Detective Saburo Jinguji: Shinjuku Central Park Murder Case (April 1987). A popular hostess of Bar East in Kabukicho is found strangled in Shinjuku Central Park; despite rain there were no footprints at the scene; the investigation is thrown by strange eyewitness accounts; suspects emerge and a new disappearance; the trick of disguising the body, and where the real culprit is. | 2nd: Yokohama Harbor Serial Murder Case (February 1988). In Yokohama's foreign air, Eva, the fiancee of a Central America line navigator, goes missing; her acquaintance was found drowned two days earlier; a consul's car was seen at Eva's home; Jinguji is hired to face the wall of diplomatic immunity; the tangled threads loosen and he reaches a final person. | 3rd: A Dangerous Pair (December 1988) (危険な二人). A nightmare foretells a case but the true nightmare hasn't begun; Youko and Jinguji go to Suzuka to see a bike race in which her old friend's husband is racing; he crashes; under the helmet is a stranger who had taken his place; mysteries swirl, her old friend dies; the price of a warped time in which people drive people mad. | 4th: As Time Goes By (September 1990) (時の過ぎゆくままに). In midsummer, a dog in Shinjuku Central Park awakens Jinguji's memory; he recalls a past job, finding a stolen painting in a family where distrust bred more distrust; Youko brings a lost boy with clear, nearly breaking eyes; reunited with his mother the boy's eyes regain strength and all goes back to its place; the boy never becomes just a memory for Jinguji; time passes quietly without stopping. | 5th: The Unfinished Report (November 1996) (glossary). An airmail letter starts it all: the sender is an old friend and Jinguji is entrusted with a mysterious key; through searching for missing persons and marijuana dealers he meets many people and feels warmth and budding friendship; each case leads to the unfinished report; the key leads to his friend's posthumous manuscript, The Unfinished Report, which exposes a huge evil.",
+  "Every blurb starts with title plus month and year in a line like 'Detective Saburo Jinguji / Title / - Month Year -', then 'Synopsis', then hooks, and ends with 'Jinguji series, installment N' plus the title again: the title wording in the heading and at the end must be identical (010, 019, 029, 043, 054).",
+  "The Unfinished Report is the locked rendering of 未完のルポ (051, 052, 053, 054).",
+  "Keep the series numbering: 1st to 5th here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新宿中央公園 = Shinjuku Central Park (first mention in scene); バーイースト = Bar East"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "雨だったにも関わらず足跡なし = no footprints though it rained"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "死体の偽装トリック = a trick that disguised the body; do not say how"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "中米航路航海士 = navigator on a Central America route; エバ is Eva"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "外交特権の壁 = the wall of diplomatic immunity",
+   "subtext": null
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヘルメットの下から現れたのは彼とすり変わっていた見知らぬ男 = under the helmet was a stranger who had replaced him"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "歪んだ時が生んだ代償 = the price created by warped time",
+   "subtext": "a hook line, deliberately abstract"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人工的な音から隔絶された小世界 = a small world cut off from artificial sound",
+   "subtext": "the park"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "小さな少年は思い出にはならない = the little boy never becomes a mere memory"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大麻の売人 = marijuana dealers",
+   "subtext": null
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "the game",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "終了しますか？ = 'Quit?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

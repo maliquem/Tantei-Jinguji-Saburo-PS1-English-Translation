@@ -1,0 +1,102 @@
+{
+ "summary": "Jinguji searches Yuka's ransacked room. The intruder searched in a hurry; the police left it as it was. He tries to reason out who the culprit is, then searches again. He concludes the intruder was after the MO disk he holds and decides to take his results to the agency to show Youko.",
+ "tone_profile": "Jinguji's dry, methodical narration; short sentences; smoker's jokes about ash at a crime scene.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "075",
+   "mood": "focused, methodical",
+   "pacing_hint": "short observations, choices, a few self-aware remarks"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "132",
+   "mood": "brooding",
+   "pacing_hint": "item recaps and menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense, dry. 洋子君 = Youko.",
+  "The intruder is a man in narration here (男, 犯人), consistent with Miki's account in S24_01. Keep 'the culprit' as a person who ransacked the room in haste.",
+  "The police left the scene undisturbed after their examination, which helps him.",
+  "MO disk is already in his hands: he says the intruder was after it (042). In 055 he says the MO 'must still be in this room': the original contradicts itself; translate each as written, do not reconcile.",
+  "The PCD scrap was found in this room (103); it is a page torn from a notebook; Yuka must have learned what PCD meant but not from whom (not explained).",
+  "The first cigarette box is empty in some branches; he uses a portable ashtray so he does not drop ash at the crime scene.",
+  "手帳 = notebook. 'Not Now' / 'Deduce' and 'Don't Search' / 'Search' are the menu options; keep them consistent."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "a man (the intruder)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "男 = the man who ransacked the desk"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "the culprit (the intruder)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reasoning: the mess means he was in a hurry"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "犯人像 = a profile of the culprit",
+   "subtext": null
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "the culprit (the intruder)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Conclusion: the disk is what he wanted"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original is inconsistent: he already has an MO disk; keep literal"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "携帯灰皿 = portable ashtray",
+   "subtext": "Self-mocking: not dropping ash at a crime scene"
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wrote PCD in the note after learning its meaning somewhere"
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "はばかられる = it would be improper",
+   "subtext": "He will not enter Miki's room without her permission (cf. S24_01 gag)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

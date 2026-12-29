@@ -1,0 +1,49 @@
+{
+ "summary": "Night version of the ticket-gate scene (SC05_65): Jinguji at the underground ticket gate, smoking asides, notebook, key chain, move on or stay, the station worker, and the restroom. The worker recalls the 1 May commotion.",
+ "tone_profile": "Dry, mildly comic; the worker is earnest and polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "idle, wry",
+   "pacing_hint": "short asides"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0067",
+   "mood": "idle",
+   "pacing_hint": "menu looks"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0091",
+   "mood": "cooperative",
+   "pacing_hint": "short talk with the worker"
+  }
+ ],
+ "invariants": [
+  "Same facts as SC05_65: commotion on 1 May in the restroom, two young men ran out, the worker remembers it as suspicious.",
+  "In the evening, commuters go home; Jinguji is the only one not boarding a train."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "station worker",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ふっ = a small amused breath."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: perhaps only he lingers in a station without catching a train."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

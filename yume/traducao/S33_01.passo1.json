@@ -1,0 +1,119 @@
+{
+ "summary": "Miki narrates. Youko has not come back since last night, so Miki is alone at the agency and has to guide Superintendent Ishizuka to Yumenoshima Marina (to find Oomori's cruiser). Out of spite she keeps detouring (back to the office, toward the station, Alta, Kabukicho) and he snaps at her. The scene is a hub of look/talk/think/move boxes outside the office; wording depends on whether Ishizuka is with her.",
+ "tone_profile": "Miki: quick, funny, sulky, anxious under the jokes. Ishizuka: short, rude, contemptuous (kisama, omae). Casual contractions.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "restless, spiteful",
+   "pacing_hint": "short entrance lines; which one shows depends on how often she has come back"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "057",
+   "mood": "wary, sulky",
+   "pacing_hint": "look boxes: observations with small jokes and worry about Youko"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "073",
+   "mood": "bickering",
+   "pacing_hint": "Ishizuka barks, Miki answers back or backs down"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "122",
+   "mood": "anxious, dithering",
+   "pacing_hint": "thought boxes after touching her ear; each one a self-talk beat"
+  },
+  {
+   "start_line_id": "123",
+   "end_line_id": "174",
+   "mood": "neutral menu",
+   "pacing_hint": "notebook and destination menu; I vs we depends on who is with her"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki (watashi). In the 私は variants she is alone; in the 私達 variants Ishizuka is with her. Keep I vs we exactly as the original.",
+  "Miki's home (hers and her sister's) was burgled yesterday. Miki half suspects Ishizuka but does not know; do not confirm or drop the suspicion.",
+  "Youko has been gone since last night (ゆうべから今まで); Miki fears something happened to her. Miki wants to see Kumano (or Noda) at Yodobashi Police Station and learn whether Oomori has been arrested.",
+  "Ishizuka told her to go to the marina; she goes to the office or elsewhere first out of spite (004). He is impatient, not a villain.",
+  "Miki to Ishizuka: casual, no honorific. Ishizuka to Miki: kisama / omae. Katakana イシヅカ in narration is the same man.",
+  "Miki calls her sister お姉ちゃん / Yuka and Youko 洋子さん (Youko). Targets and choices keep the fixed English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual self-talk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She brought Ishizuka to the office because obediently heading to the marina as he ordered galled her; the detour is spite, not confusion."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うち = her and her sister's home, burgled even though it was locked up."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "え？じゃねえ！",
+   "subtext": "'Don't say \"what?\"!' Then he repeats the question: is this the way to the marina."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Miki",
+   "addressee": "Ishizuka",
+   "register_level": "defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I only stopped by for a moment' (at the office); weak excuse for the detour."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一雨ごとに春が来る (spring comes a little more with every rain)",
+   "subtext": "It rained a lot until recently; now it has been sunny for days."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "鬼の首をとったよう (as if he'd taken an ogre's head)",
+   "subtext": "He would gloat triumphantly if she took a wrong turn."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "joke",
+   "register_shift": null,
+   "idiom_or_pun": "嫌味殺される = killed by sarcasm (coined phrase)",
+   "subtext": "Hyperbolic joke: 'a new way to be murdered'."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "舌を噛んで死ぬ",
+   "subtext": "Exaggeration: she would die of shame/despair if she lost the notebook."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,86 @@
+{
+ "summary": "The Fisheries Research Station's reply says nothing in the samples proves illegal industrial dumping; no villager accepts it. Yono, in the chief's living room, recalls that people in Japan suffer the same illness. The chief, who lost his brother to Japanese soldiers in the war, asks if it can be cured; Yono cannot answer. He resolves to find the truth even if he must beat up the station's staff and heads for Ikegami's hotel in Daban.",
+ "tone_profile": "yono: cold anger and guilt; chief: wounded, bitter, frightened.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "blow of the result",
+   "pacing_hint": "heavy"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "018",
+   "mood": "resolve",
+   "pacing_hint": "tight"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "031",
+   "mood": "hotel map, chief's reaction",
+   "pacing_hint": "tense"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "048",
+   "mood": "bitter history, the question of a cure",
+   "pacing_hint": "slow, heavy pauses"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The station's reply: no facts proving the factory's illegal dumping; villagers did not accept it.",
+  "The chief's brother was killed by Japanese in the war (his limbs taken); the chief sees Japan taking everything.",
+  "Yono recalls the same disease exists among people in Japan; he did not remember at first.",
+  "Chief asks if the disease can be cured; Yono cannot answer, for it might end the villagers' hopes.",
+  "Ikegami is staying at a hotel; Yono has a map; he can still catch the last bus."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "028",
+   "resolved_subject": "Yono (inner)",
+   "addressee": "(note)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "池上さん: Yono refers to Ikegami with -san in narration; render as Mr. Ikegami in line with the address table."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手足を奪われ、死んだ",
+   "subtext": "His brother had arms and legs taken and died; keep the violence as in the original, no embellishment."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "魔物 = demon",
+   "subtext": "The demon was the factory itself."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Yono",
+   "addressee": "the chief",
+   "register_level": "polite, steady",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono does not name the Japanese disease; keep it unnamed."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": "trembling, like a frightened child",
+   "register_shift": null,
+   "idiom_or_pun": "直る = be cured",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

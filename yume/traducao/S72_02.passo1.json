@@ -1,0 +1,126 @@
+{
+ "summary": "Jinguji tells the player to use the maid's testimony and to examine the victim's room. The player asks the maid about the window, alarm clock, desk, thermometer, whiskey; the maid's remarks make clear the writer almost never left his seat or opened the window. Then a map of workroom and lodge.",
+ "tone_profile": "Host, plain; the maid is polite, a bit nervous, fond of her employer (gender unstated).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "host",
+   "pacing_hint": "set-up"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "038",
+   "mood": "plain, evidence",
+   "pacing_hint": "objects and the maid's comments"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "044",
+   "mood": "relaxed host",
+   "pacing_hint": "done asking, map, move on"
+  }
+ ],
+ "invariants": [
+  "Facts: bay window; between the inner and the outer window stand an alarm clock and a thermometer (004). Nashimoto was shot through this window from the lodge's second-floor window opposite; the glass is broken by the bullet (005-007).",
+  "Maid: he always works with the window shut (009), would never open it himself unless there was a fire (010-011), and hardly ever gets up from his desk while working (012); everyone including the magazine people knows it (013-014).",
+  "Maid came at about 6 in the morning, wiped the sill dry, and the alarm clock was not there (018-020). The clock's alarm is ON and set for 'eight' (021-022); the dial has no am/pm, so never write 'a.m.' or 'p.m.' in 022.",
+  "Desk: an unfinished manuscript of about 30 sheets (024). Thermometer: he liked it at about 20 degrees (030), it reads 15 now because the heating has been off (031). Whiskey: bottle half full, ice mostly melted, glass within reach (033-036); he was lazy and kept everything close (037-038).",
+  "026: 先生 is the maid's name for the writer, not 'Boss'. Maid says 'Mr. Nashimoto' (さん).",
+  "Unquoted boxes (000-007, 021-022, 024-025, 031, 033-036, 040-044) are host narration; 040-044 are spoken to the player in the original without marks: quote them as speech.",
+  "Degrees: Celsius, written 'degrees' (no degree sign available)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出窓 = bay window; 内窓と外窓 = inner and outer window",
+   "subtext": null
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "the maid",
+   "addressee": "Jinguji and the player",
+   "register_level": "polite employee",
+   "register_shift": null,
+   "idiom_or_pun": "妙ですね = 'that's odd'",
+   "subtext": null
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自ら進んで = of his own accord; 皆無 = never",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事態 = typo for 自体: his getting up at all",
+   "subtext": null
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "乾拭き = wiped with a dry cloth",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "８時 = eight o'clock, no am/pm",
+   "subtext": "analog clock without a day/night indicator is the key later"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Nashimoto",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = the writer, 'Mr. Nashimoto'",
+   "subtext": null
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Nashimoto",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "past tense: he is dead",
+   "idiom_or_pun": "神経質 = fussy about temperature",
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Nashimoto",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "面倒くさがり = lazy about moving",
+   "subtext": null
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": "casual host",
+   "register_shift": null,
+   "idiom_or_pun": "もういいのかい = 'finished already?'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

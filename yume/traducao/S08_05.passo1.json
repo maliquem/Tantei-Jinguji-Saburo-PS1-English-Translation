@@ -1,0 +1,140 @@
+{
+ "summary": "Kumano narrates, night in Izumicho on the way to the Nagata home. Kumano brags about Youko to Noda, who asks how Kumano knows the private detective Jinguji. Look boxes: Noda, Nagata residence, night sky, neighborhood, mustache, notebook, photo. Kumano worries that Yuka does not fit the pattern of earlier victims. They plan to find Izumicho 2-20, which Jinguji named.",
+ "tone_profile": "Kumano fatherly and chuckling when boasting, grim when he thinks about the victims; Noda stiff and embarrassed.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "grim, frustrated",
+   "pacing_hint": "short broken thoughts"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "020",
+   "mood": "gently comic",
+   "pacing_hint": "Kumano chuckles at 019-020"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "049",
+   "mood": "worried, observant",
+   "pacing_hint": "single-thought boxes"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "077",
+   "mood": "uneasy",
+   "pacing_hint": "single-thought boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Time: night, spring (cool). Place: Izumicho, Shinjuku.",
+  "Kumano says Jinguji is his friend and Youko Misono is Jinguji's assistant; both were present earlier with Kumano and Noda.",
+  "Jinguji told them Izumicho 2-20; Kumano and Noda assume it is 'beyond the residential area' (047).",
+  "Yuka's disappearance was reported today; she would be the fourth missing person. Yuka is older than the earlier three (third victim is 20).",
+  "Nobody has yet said how Yuka disappeared; Kumano only guesses an abduction on her way to or from work (031), and this is his speculation.",
+  "Yuka's home looks nicer than a young researcher would afford (027-029): an observation only; do not imply a cause."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この時期 = 'at a time like this' (during the serial case), not 'this time of year'",
+   "subtext": null
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda met Jinguji earlier and distrusts a private eye mixed up with police business"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "fatherly, musing",
+   "register_shift": null,
+   "idiom_or_pun": "数奇な巡り合わせ = a strange twist of fate",
+   "subtext": "Kumano suspects Jinguji sticks his nose in on purpose (自発的に)"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": "Noda",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano boasts as if she were his niece; Noda's 'Well, yes...' is embarrassed"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フッフッフ = Kumano's chuckle",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda hides strain; Kumano admires grit"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Money musing is an observation, not an accusation; do not add suspicion"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speculation; the residence is seen from outside as far as the text goes"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "肌寒い (chilly) vs 熱い (hot): Noda's drive is hot against the cold night",
+   "subtext": "Light joke; 'young people should have this much drive'"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Address Izumicho 2-20 (spoken 'Izumicho two-twenty')"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "少し歳がいっとる = a bit older",
+   "subtext": "Only relative to the earlier three; she is 24"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

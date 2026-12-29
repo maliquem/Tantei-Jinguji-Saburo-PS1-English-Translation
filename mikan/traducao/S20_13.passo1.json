@@ -1,0 +1,95 @@
+{
+ "summary": "Jinguji returns from Toua pleased with his haul, but reaches the office and notices a bullet-cracked window. He fears for Youko, hesitates, then sees figures of men (not Youko or Yono) inside the office. Unease, no cigarette. Branches show him noticing the crack in different orders.",
+ "tone_profile": "Narrator is Jinguji (ore): starts satisfied and dry, then alarmed; short broken exclamations when Youko is in danger.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "satisfaction, thinking of Gami and Imakura",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "023",
+   "mood": "alarm: bullet crack in the window",
+   "pacing_hint": "short, urgent"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "036",
+   "mood": "anxious, indecision",
+   "pacing_hint": "fragmentary"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "048",
+   "mood": "men in the office, bad feeling",
+   "pacing_hint": "tense, short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Youko is alone in the office (Yono went his own way).",
+  "The cracks in the office window are from a pistol bullet (small hole, spiderweb cracks), not a thrown stone.",
+  "The window is the one behind the office sofa; the bullet passed through the glass.",
+  "Branch order is not chronological: in one path he discovers the crack and the men, in another he already knows.",
+  "The figures seen inside are men, not Youko or Yono.",
+  "The equation he hopes to prove: Okayasu-gumi - Toua, illegal entry - illegal organ transplants."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The two quoted formulas are written with a dash between concepts; render as 'Okayasu-gumi and Toua' / 'illegal entry and illegal transplants' links."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Certain it is a bullet."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko (thought)",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls her name in his head; ellipsis shows dread."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "the bullet",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off before saying someone inside may have been hit; 020 'Could it be...'"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Back in front of my office again' is a looking action in the other branch, not a return trip."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He needs time to think through the Toua intelligence."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

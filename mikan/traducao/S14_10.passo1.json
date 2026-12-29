@@ -1,0 +1,110 @@
+{
+ "summary": "At the office Jinguji, troubled, lays out his doubt to Youko and Yono: Ikegami wrote two unrelated reports in such a short time, seemed to hide the trail, and entrusted the key to an outsider. He proposes investigating the illegal-transplant report. Kumano phones, demands in on it by calling in the favor Jinguji owes him, and gets the Tsukasa University Hospital while Yono takes Toua and Jinguji the Institute.",
+ "tone_profile": "Jinguji first person: dry, thoughtful; light comedy with Kumano the sulking old cop; Youko gentle, worried.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "serious, doubtful",
+   "pacing_hint": "Jinguji reasons in steps; Youko and Yono short"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "046",
+   "mood": "comic phone banter",
+   "pacing_hint": "Kumano blustery, Jinguji deadpan, trailing silences"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Yono and Youko are in the office; Kumano is on the phone.",
+  "Ikegami wrote two reports (smuggling and illegal transplant) on unrelated topics, in a tight situation, and seemed to hide the traces.",
+  "Ikegami left the hiding-place key with Jinguji, who is outside Ikegami's world.",
+  "The three hospitals/facilities come from Ikegami's report. Assignment: Yono = Toua General Hospital; Kumano = Tsukasa University Hospital; Jinguji = National Organ Transplant Institute.",
+  "Kumano says he will not let Jinguji owe him and run; Jinguji finally says he will call in the favor (貸しを返してもらう: Kumano repays).",
+  "Jinguji calls Kumano 'Kuma'; Kumano calls him 'Jinguji' (君)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Ikegami (implied, さん omitted as Jinguji says ガミさん later)",
+   "addressee": "Yono",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two reports with no relation, written in such circumstances, is what troubles him."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Ikegami",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why entrust the key to someone with no tie to Ikegami's world?"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji and Yono",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks both not to overdo it."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Phone call; ワシだよ = 'It's me, Kumano.'"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "bluster",
+   "register_shift": null,
+   "idiom_or_pun": "貸しだけ作って逃げる = leave him owed a favor and slip away",
+   "subtext": "Kumano owes pride: Jinguji did him a favor; he refuses to stay in debt."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "bluster",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "てもらうう is a typo for てもらう."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Like a sulking child."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "suspicious, half joking",
+   "register_shift": null,
+   "idiom_or_pun": "おいしい所を持っていく = take the best part for yourself",
+   "subtext": "Jokes that Jinguji gave himself the juicy assignment."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "sheepish",
+   "register_shift": "bluster to retreat",
+   "idiom_or_pun": null,
+   "subtext": "Backpedals: just a joke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

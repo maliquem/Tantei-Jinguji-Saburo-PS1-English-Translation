@@ -1,0 +1,57 @@
+{
+ "summary": "Hospital lobby: Kumano looks for Yuka Nagata's room. A young nurse tells him (the nurse's room-number line 045 is cut off in the original). He thanks her; he notes the empty, quiet lobby and heads for the ward.",
+ "tone_profile": "Kumano narrating: courteous with the nurse, a little paternal; gruff aside about 'girls like this are rare these days'.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "polite",
+   "pacing_hint": "short exchange with nurse"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "040",
+   "mood": "uneasy, wry",
+   "pacing_hint": "look boxes; empty lobby"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "063",
+   "mood": "courteous, brisk",
+   "pacing_hint": "nurse dialogue, then resolve"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "099",
+   "mood": "heavy",
+   "pacing_hint": "097-099 dread of seeing Yuka"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The nurse (看護婦, female, about early twenties) is polite and helpful; Kumano speaks politely, slightly old-fashioned.",
+  "Yuka was admitted urgently today (042); the nurse tells him the room.",
+  "Line 045 is cut off in the original (永田…); complete it to 'the nurse told me Yuka Nagata's room' without inventing a number.",
+  "Lobby is oddly empty of staff: a motif tied to the hospital silence in S18_06/S18_07."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "045",
+   "resolved_subject": "the nurse",
+   "addressee": "Kumano",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "truncated line",
+   "subtext": "'I learned from the nurse where Yuka Nagata's room was.' Original is cut after 永田."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": "nurse",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Thank you very much': in Kumano's voice it may be a touch fuller; the ready line is an echo from another speaker."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

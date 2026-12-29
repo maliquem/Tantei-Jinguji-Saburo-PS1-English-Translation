@@ -1,0 +1,95 @@
+{
+ "summary": "In front of Yodobashi Police Station, where Inspector Kumano works. Jinguji smokes under the eyes of cops, recalls being arrested here once, then may go in.",
+ "tone_profile": "Dry, affectionate about Kumano, self-mocking about his record.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "wry",
+   "pacing_hint": "smoking lines with a police-station joke"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0103",
+   "mood": "admiring, ironic",
+   "pacing_hint": "description of the station and crest"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0109",
+   "mood": "calm",
+   "pacing_hint": "menu lines"
+  }
+ ],
+ "invariants": [
+  "Inspector Sanzou Kumano is Jinguji's close friend and works at Yodobashi.",
+  "Jinguji was once arrested and questioned here and was innocent.",
+  "'The Cherry Blossom Crest' is the police badge; he says some people shiver at the sight of it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警部 = Inspector",
+   "subtext": "Kumano is called his dear friend."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A man like him smoking leisurely outside a station looks suspicious."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was once arrested and questioned here."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": "self-mocking",
+   "idiom_or_pun": null,
+   "subtext": "'Of course I was innocent.'"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "桜の代紋 = the police cherry-blossom emblem",
+   "subtext": null
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "腐るほど = by the dozen",
+   "subtext": "Plenty of people dread the sight."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The station isn't going to run away."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,342 @@
+{
+ "summary": "The notebook's character file: one card per person, in stages that fill in as the player learns more. Each card has a name line with age, an affiliation or job line, up to a few clipped bullet notes, and relation links to other people, each with two small labels. Many boxes are blank on purpose (empty slots) and many are '=' copies of earlier labels. Menu lines at the start ask about marks and sort order.",
+ "tone_profile": "Dossier shorthand: noun phrases and fragments, no narrator subject, no jokes. Notes are what Jinguji knew at that stage, so a question mark means he is still unsure; keep it.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0079",
+   "mood": "functional, then clipped",
+   "pacing_hint": "menu prompts, then allies (Youko, Kumano) and Masataka, Shouka, Iwatani"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0159",
+   "mood": "cumulative, tightening",
+   "pacing_hint": "Iwatani, Mutsumi, Nirasaki and the Meiji-gumi ranks"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0240",
+   "mood": "neutral, factual",
+   "pacing_hint": "Chinatsu, Imaizumi, Gouzou, Suda"
+  },
+  {
+   "start_line_id": "0241",
+   "end_line_id": "0322",
+   "mood": "neutral, factual",
+   "pacing_hint": "Sachiko, Bauers, Kasumi and Manami"
+  },
+  {
+   "start_line_id": "0323",
+   "end_line_id": "0400",
+   "mood": "neutral, factual",
+   "pacing_hint": "Miyoshi, Kobayashi, Mizuno, Washizawa, Soejima"
+  },
+  {
+   "start_line_id": "0406",
+   "end_line_id": "0484",
+   "mood": "neutral, minor",
+   "pacing_hint": "Hatayama, Isozaki, Shima, Fujino, Kusama"
+  },
+  {
+   "start_line_id": "0485",
+   "end_line_id": "0564",
+   "mood": "neutral, minor",
+   "pacing_hint": "Kirishima, Miyuki, Matsuoka, Ikeda, Serizawa, Kamiishi"
+  },
+  {
+   "start_line_id": "0571",
+   "end_line_id": "0644",
+   "mood": "neutral, minor",
+   "pacing_hint": "Makioka, landlords, barker, Yurina, Maeda, Chou"
+  },
+  {
+   "start_line_id": "0647",
+   "end_line_id": "0724",
+   "mood": "neutral, minor",
+   "pacing_hint": "Station worker, Karasuhama, Kushiharu, Ichinose, Fumimatsu, Kisae"
+  },
+  {
+   "start_line_id": "0725",
+   "end_line_id": "0805",
+   "mood": "neutral, minor",
+   "pacing_hint": "Waiter, Shirahato, Kimura, Akitsuki, Alfred, hotel clerk"
+  },
+  {
+   "start_line_id": "0806",
+   "end_line_id": "0854",
+   "mood": "neutral, minor",
+   "pacing_hint": "Bar master, Oliver, Andrea, wagon keeper"
+  }
+ ],
+ "invariants": [
+  "Cards unlock in stages: an early card (little known, age as a decade like 'early 20s') is replaced by a later one with the exact age; keep the early wording vague and the later one exact. Age labels such as ２０代前半 = early twenties, ３０代後半 = late thirties, １０代後半 = late teens.",
+  "Relation links: the box right after a name is the named person's role toward the card owner; the second box is the card owner's role toward the named person (e.g. on Masataka's card Iwatani is senior (先輩), Masataka is junior (後輩)). '=' boxes reuse an earlier label; keep identical English for identical Japanese.",
+  "掌握 / 服従 (0189, 0190): control / submission between Nirasaki and Isozaki. The original order on the two cards looks inverted; use direction-neutral nouns so both cards read true.",
+  "Blank boxes (0010-0014, 0019-0024, etc.) are empty slots: leave them empty.",
+  "Katakana ニラサキ (0106) is the name used at the hotel lounge; kanji 韮崎 (0107, 0116 ff.) is the yakuza. Keep both 'Nirasaki' with no hint they are one man or two. The labels ？ / 共犯？ / 共犯 on Iwatani's card (0117, 0119, 0121) are three stages of the same link: unknown, suspected accomplice, accomplice. Keep the progression.",
+  "Kirishima (桐島) and the shop clerk (店員, 0497-0506) have no stated gender: stay neutral. Miyuki (ミユキ) is the madam of Bar Cecilia (female). 上石 and 文松 are 'hidden characters' (隠れキャラ, 0564, 0712): secret extras.",
+  "Kaoru Yoshioka (0132-0139): Iwatani's late girlfriend; 4 to 5 years ago a climbing companion fell, Kaoru went to call for help and died in a fall. The friend with her is 'Mucchan' (the nickname only; Mutsumi is named elsewhere).",
+  "Iwatani's card: 睦美 label 殺意 (0127) = Iwatani intends to kill Mutsumi; 親友の恋人 (0128) = Iwatani was the boyfriend of Mutsumi's best friend.",
+  "Sachiko (0267-0275): the card after her death: found murdered at Asami Wharf, estimated death about a year ago; she came to Tokyo six years ago, little better than running away; no news for a year and a half (the client's figure). Keep the numbers exactly as written.",
+  "Gouzou (0241-0246): old-school yakuza who prizes duty and humanity; promises help on the gun case; Nirasaki is disowned (絶縁) and what to do with him is left entirely (一任) to someone the note does not name.",
+  "Nirasaki's ranks: one of the Three of the Meiji-gumi, but later 'plots to destroy the Meiji-gumi'; Hatayama and Shima follow him (0428, 0453); Shima is Mizuno's junior who switched sides (寝返り).",
+  "Chinatsu (0204-0212): Nirasaki's late girlfriend and childhood friend; died three years ago in a Meiji-gumi conflict; worked at Nikoniko Bento in Okubo; grave in Onomichi.",
+  "Menu title 0004: the sort options are already fixed by the ⇒ lines."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0058",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "挫折 = a setback that ended his flute career, not a temporary break",
+   "subtext": "Only mention the flute failing, not why."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Went to Shouka, hurt abroad; 単身 = alone."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The woman Masataka brought', before her name is learned; she is Shouka."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "On leave during Shouka's trip; do not say what he did."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "殺意 = murderous intent aimed at Mutsumi. Late unlock."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Mutsumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "親友 here is Kaoru: Mutsumi's best friend's boyfriend is Iwatani."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "裏切り = betrayal of the Meiji-gumi / Imaizumi."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Shima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "入れ知恵 = ideas put into someone's head, prompting",
+   "subtext": "Shima got his plan from Nirasaki."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Shima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "追従 = follows, fawning compliance",
+   "subtext": "Nirasaki's follower."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "若衆頭 = head of the young men (underboss, 若頭, on 0221)",
+   "subtext": null
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一任 = leaves it entirely to",
+   "subtext": "Not stated to whom; keep as open as the original."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Sachiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deceased: the subject of the recent investigation."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "？ = still unsure she vanished from Shinjuku a year ago."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Fritz",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ギムナジウム = Austrian Gymnasium (secondary school)",
+   "subtext": null
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Fritz",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大の仲良し = the best of friends",
+   "subtext": null
+  },
+  {
+   "line_id": "0380",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人情派 = warm-hearted, humane type",
+   "subtext": "組の思想 = the organization's code of honor (giri and ninjou)."
+  },
+  {
+   "line_id": "0400",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "重鎮 = senior heavyweight",
+   "subtext": null
+  },
+  {
+   "line_id": "0427",
+   "resolved_subject": "Hatayama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looks more like a kid than a thug."
+  },
+  {
+   "line_id": "0453",
+   "resolved_subject": "Shima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寝返り = turned coat, changed sides",
+   "subtext": "Betrayed the Meiji-gumi for Nirasaki."
+  },
+  {
+   "line_id": "0476",
+   "resolved_subject": "Miki Fujino",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Went on leave and has not been seen since; the note says half a year, keep the figure."
+  },
+  {
+   "line_id": "0564",
+   "resolved_subject": "the card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "隠れキャラ = secret / hidden extra character",
+   "subtext": "Easter-egg card."
+  },
+  {
+   "line_id": "0604",
+   "resolved_subject": "Barker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He seems to hate anyone touching his hat; 'seems' is the original's hedge."
+  },
+  {
+   "line_id": "0614",
+   "resolved_subject": "Honami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "塩昆布 = salted kelp (shio konbu) snack",
+   "subtext": "目がない = cannot resist."
+  },
+  {
+   "line_id": "0653",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヒゲ = mustache (session decision)."
+  },
+  {
+   "line_id": "0666",
+   "resolved_subject": "Station Worker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boasts about his young new wife."
+  },
+  {
+   "line_id": "0750",
+   "resolved_subject": "Shirahato",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "天敵 = natural enemy, nemesis",
+   "subtext": "Kobayashi bullies her and she always wins; keep the question mark."
+  },
+  {
+   "line_id": "0819",
+   "resolved_subject": "Bar master",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タレコミ = a tip-off",
+   "subtext": "The bar where a gun deal was said to have happened."
+  },
+  {
+   "line_id": "0853",
+   "resolved_subject": "Wagon stall keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Man with a market stall in Innsbruck, villager of Beirtas."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

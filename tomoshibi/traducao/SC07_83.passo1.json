@@ -1,0 +1,123 @@
+{
+ "summary": "Night variant of SC07_78: the same briefing of Kuma (or Miyoshi) in the reception room, with a few lines changed because the strike on the hideout is for tomorrow. Kuma says he cannot move until tomorrow, so Jinguji will go into the hideout just before police arrive; Kuma will call the office when the arrangements are done. Same poster gag, same autopsy talk.",
+ "tone_profile": "As SC07_78: dry narration, Kuma gruff-warm, Miyoshi bright and odd.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0062",
+   "mood": "expectant, guilty",
+   "pacing_hint": "Kuma or Miyoshi opens; smoking musings; the plan is to wait for Kuma's call tomorrow"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0133",
+   "mood": "calm, wry",
+   "pacing_hint": "menu items and the poster gag"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0262",
+   "mood": "serious, tense",
+   "pacing_hint": "the gun route, then Iwatani"
+  },
+  {
+   "start_line_id": "0263",
+   "end_line_id": "0343",
+   "mood": "grave, trusting",
+   "pacing_hint": "the confession, the Meiji-gumi deal, the hideout for tomorrow"
+  },
+  {
+   "start_line_id": "0344",
+   "end_line_id": "0372",
+   "mood": "heavy, warm",
+   "pacing_hint": "the house-search request"
+  },
+  {
+   "start_line_id": "0373",
+   "end_line_id": "0417",
+   "mood": "clinical, then grim",
+   "pacing_hint": "Miyoshi on the body"
+  }
+ ],
+ "invariants": [
+  "Almost every box repeats SC07_78 (marked =); keep the translation identical. Facts as in SC07_78: Gouzou's permission, the Meiji-gumi deal, Iwatani, the autopsy.",
+  "Differences: 0053 'briefly summarize the story so far'; 0060-0062: tomorrow he waits for Kuma's call and then storms the hideout, so today he returns to the office.",
+  "0331-0343: Kuma repeats the address back, 'East Exit, Sachisou' (東口の幸荘), says nothing can be done before tomorrow; Jinguji will go in just before the police, Kuma will phone the office when ready. Kuma ends 'See you tomorrow' and leaves.",
+  "0402: Miyoshi's line about not being able to eat tonight's dinner is in the colloquial 食べれなくなっちゃいます (ら抜き)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手短に = briefly",
+   "subtext": null
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "突入 = storming in",
+   "subtext": "he waits for Kuma's call tomorrow, then raids the hideout"
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "東口の幸荘 = Sachisou at the East Exit",
+   "subtext": "he repeats the address back to confirm; 手配 = arrangements"
+  },
+  {
+   "line_id": "0336",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "動けん = 'can't move'",
+   "subtext": "paperwork and manpower keep him until tomorrow"
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "直前に乗り込む = go in right before them",
+   "subtext": "he keeps his word to the Meiji-gumi by getting there first"
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he will phone the office"
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he returns to the office for the night"
+  },
+  {
+   "line_id": "0402",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, light",
+   "register_shift": null,
+   "idiom_or_pun": "食べれなくなっちゃう = ら抜き, colloquial",
+   "subtext": "grim joke: you'd lose your appetite"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

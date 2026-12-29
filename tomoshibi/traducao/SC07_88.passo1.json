@@ -1,0 +1,257 @@
+{
+ "summary": "Inside the Ogino Inn, Jinguji talks to the innkeeper (the woman at the desk) and, if he asks, Mrs. Suda comes down. Mrs. Suda is in tears: her daughter Sachiko was killed and nobody in Shinjuku noticed for a year. She will go home to Akita tomorrow. Jinguji can only promise to uncover the truth and leaves with a bitter heart. If Suda has already left, he only learns he is too late.",
+ "tone_profile": "Subdued, grief-heavy, polite. The innkeeper is crisp and courteous; Mrs. Suda broken, dignified, trailing off; Jinguji formal with Suda, brusque with the innkeeper; narration bitter and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "quiet, tense",
+   "pacing_hint": "entry and smoking asides, separate branches"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0073",
+   "mood": "neutral, then somber",
+   "pacing_hint": "menu then Jinguji's exit and his promise to Suda"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0118",
+   "mood": "polite, expectant",
+   "pacing_hint": "innkeeper exchange; phone call; short pauses"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0142",
+   "mood": "grief, restrained",
+   "pacing_hint": "Mrs. Suda's lines in short bursts with silences; narration answers in few words"
+  }
+ ],
+ "invariants": [
+  "Smoking lines vary by how many cigarettes remain and by visit count; the whole inn is no smoking (0011, 0019).",
+  "Mrs. Suda is Taeko Suda, 52, from Akita; the dead girl is her daughter Sachiko, killed and nobody noticed for a full year (0133). The innkeeper knows Mrs. Suda from an earlier stay and says she looks very different now (0113).",
+  "Branches: Suda still staying (innkeeper: 'is staying', in her room) versus already checked out ('had stayed but already left'); do not mix tenses across branches.",
+  "Mrs. Suda says she will return to Akita tomorrow (0138); she wished only for her daughter to be alive and well (0124).",
+  "0066-0069: Jinguji's promise: he thinks Sachiko's case is more than a simple murder and will make the truth known; do not reveal anything beyond that.",
+  "Unnamed 'woman' (女性) in 0001-0003 is the innkeeper; 0004 confirms. Choose 'Innkeeper' for her in later boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji (arriving customer)",
+   "register_level": "polite hospitality",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plaquinha 女性 because Jinguji does not yet know who she is"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Innkeeper",
+   "register_level": "casual-polite (俺)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is not a guest; he wants to ask something"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あら, a mild surprise: she recognizes him from a previous visit; he is again a visitor, not a stranger"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Innkeeper",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leaving, no scene with Suda"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "どうも = 'Thank you' / 'Good night' (a polite send-off)",
+   "subtext": null
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "humble polite (私)",
+   "register_shift": null,
+   "idiom_or_pun": "戯れ言 = idle talk, 'the ramblings of a mere detective'",
+   "subtext": "Self-effacing: he cannot promise anything, he only gives his own conviction"
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "単なる殺人事件ではない = the case is bigger than a simple murder; keep vague (the gun smuggling and Iwatani are not named)"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He apologizes that this is all he is able to say"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "Innkeeper",
+   "register_level": "plain, brusque",
+   "register_shift": "はずなんだが = 'I believe there should be a...'",
+   "idiom_or_pun": null,
+   "subtext": "He gives the full name Taeko Suda: he already knows her"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Present tense: Suda is in her room; offer to call her down"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Footsteps 'that seemed to be Mrs. Suda's'; 内線 = in-house phone"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "失礼させていただきます = I'll leave you",
+   "subtext": "She withdraws so they can talk privately"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "ご足労 = thanks for troubling to come",
+   "subtext": null
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Past tense: Suda has already left; 様 = formal Mrs. Suda"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "またお泊り = she is staying again, as on a previous trip",
+   "subtext": null
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mrs. Suda looked very different from the other day; the innkeeper is fishing for what happened"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "formal condolence",
+   "register_shift": null,
+   "idiom_or_pun": "この度は…… = standard opening of condolences, left unfinished",
+   "subtext": "He cannot finish the sentence"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "元気でいてくれれば = if only she were alive and well; the daughter is the 'she'"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence after Jinguji's name; both are silent"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "詮ない = futile",
+   "subtext": "She knows blaming the city is pointless"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "殺されても = even though she was killed (passive)",
+   "subtext": "Nobody noticed for a whole year; she accuses the city, not him"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "打撃を与えた = it struck him hard",
+   "subtext": "Teeth trembling, clenched; he is moved"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot deny her accusation; he knows it from experience"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No words can console her now"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

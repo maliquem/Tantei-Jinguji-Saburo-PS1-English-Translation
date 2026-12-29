@@ -1,0 +1,313 @@
+{
+ "summary": "Inside Bar Kasumi. Kasumi and Manami welcome Jinguji to his usual seat. Smoking lines vary. Talk with Kasumi: asked about his health, his answer (usual, top form, about to collapse) leads to a running gag where she takes the joke literally and sends him home. Looking at and talking with Manami: her worry that he comes out of obligation, a gamer-maker customer who coughed blood. Exit menu.",
+ "tone_profile": "Warm, easy bar scene; Kasumi gentle and a little unworldly, Manami bright and teasing; Jinguji dry and affectionate.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "warm, easy",
+   "pacing_hint": "arrival, seat, small talk, the bottle"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0061",
+   "mood": "wry, quiet",
+   "pacing_hint": "smoking lines, notebook, save menu, room and Kasumi descriptions"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0128",
+   "mood": "comic, gentle",
+   "pacing_hint": "Kasumi talk: health question and the escalating misunderstanding"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0167",
+   "mood": "bright, affectionate",
+   "pacing_hint": "Manami: description, her worry, the game-maker customer"
+  },
+  {
+   "start_line_id": "0168",
+   "end_line_id": "0644",
+   "mood": "relaxed",
+   "pacing_hint": "cards and other menu items (already translated)"
+  },
+  {
+   "start_line_id": "0645",
+   "end_line_id": "0656",
+   "mood": "warm, closing",
+   "pacing_hint": "exit menu"
+  }
+ ],
+ "invariants": [
+  "Manami is Kasumi's younger sister (Manami Amanuma), Kasumi is the owner; Manami calls her 'Sis'; Kasumi says 'Mr. Jinguji', Manami says 'Jinguji'.",
+  "The 'about to collapse' branch: Jinguji says it as a joke (何てな), Kasumi takes it as real and then as a kind lie; he tries three times to say he is fine and is pushed out the door. He never gets to prove he is well.",
+  "0089-0096: 'top form' is said straight; Kasumi laughs it off as a joke; he really meant it.",
+  "Manami's game-maker customer (0160-0164): a man who makes some game, had not slept for two days and had just coughed up blood; Manami could not tell if he was joking.",
+  "Jinguji drinks Camus (0066)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": "お待ちしておりました = we've been expecting you (stock hostess greeting)",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, bouncy",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの席 = your usual seat",
+   "subtext": null
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She hands him a pack from the bar; he had run out (0024)."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "ただもう少し…頂けると嬉しいですわ = gentle scolding wrapped in a request",
+   "subtext": null
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "痛いところをつかれた = you hit a sore spot",
+   "subtext": "Light concession; 0029 is a vague promise, not a vow."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels a little guilty toward the sisters: his mind is too full of the case to relax here, so he could come after it is solved."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "緊張の糸が張り詰めている = the thread of tension is drawn tight",
+   "subtext": "While chasing a case he holds up; once it ends he lets go and the strain hits at once (0078)."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She starts to say she will look forward to him resting here, then catches herself in 0083: looking forward to him being worn out is 不謹慎 (tactless)."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He laughed at her slip; she noticed. 0086: he denies it, 'must be my imagination', 気のせい."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "変わった事を言う = says odd, off-beat things with a straight face",
+   "subtext": "Kasumi's unintended humor differs from Manami's."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "２０代前半 = early twenties",
+   "subtext": null
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何てな = just kidding",
+   "subtext": "Said after 'to be honest I'm about to collapse': it is a joke, but she hears the first half only."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "この店は逃げていきませんもの = the bar isn't going anywhere (come back when you're well)",
+   "subtext": null
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She reads his 'it was a joke' as a lie told out of kindness so she won't worry."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今にも気絶しそう = about to faint any minute",
+   "subtext": "Kasumi exaggerates sincerely, not on purpose."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "押し出されるように = as if shoved out",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "心ここにあらず = mind is somewhere else",
+   "subtext": null
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Manami goes quiet here (a rare serious beat) before asking the question in 0147."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "来い来いって = 'come, come' (nagging invitation)",
+   "subtext": "She fears he comes only out of consideration, not because he wants to."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says that during a crowded case the bar is where he empties his head and calms down: the real reason he comes."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "心配して損しちゃった = I worried for nothing",
+   "subtext": "Relief, teasing."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なっちまったか = has it come to this?",
+   "subtext": "Wry: not only Kasumi but Manami worries about him now."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Of all her customers, only he is a detective."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "商売上がったり = business ruined",
+   "subtext": "Joke at his own expense: too many detectives would sink his trade."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "何かゲーム作ってる人 = someone who makes some kind of game (vague)",
+   "subtext": null
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "血を吐いてきた = had coughed up blood, just before coming",
+   "subtext": null
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遠慮したい = I'd rather pass (dry)",
+   "subtext": "Do not make it flat 'no'."
+  },
+  {
+   "line_id": "0648",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi, Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お暇する = take my leave",
+   "subtext": "He always ends up staying too long here."
+  },
+  {
+   "line_id": "0656",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "二人 = Kasumi and Manami."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,81 @@
+{
+ "summary": "Miki at home at night, alone, unable to study, worrying that her sister may have been kidnapped by Kawashima, hoping she is just hiding somewhere, resolving to welcome her back kindly.",
+ "tone_profile": "Miki's inner voice, quiet and shaky; humor about her messy room, then loneliness and fear. Short boxes, trailing sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "lonely, restless",
+   "pacing_hint": "short observations"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "051",
+   "mood": "fear, then resolve",
+   "pacing_hint": "thoughts after the ear touch; the last boxes trail off"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; she is alone at home in the room she shares the household with her missing sister Yuka. Her thoughts call Yuka 'sis' (お姉ちゃん).",
+  "'Kawashima' is only a suspect in Miki's fear; she knows only what Masuda and Jinguji said (pestered Yuka, on drugs).",
+  "Season is early spring; nights are still cold.",
+  "046 'So…' is left unfinished on purpose."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her sister would be nagging her about neatness."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: if she fails the exam again, it will be her sister's fault."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'At least keeps out of the wind and rain': she hopes her sister has shelter."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言い寄ってたっていう = 'who supposedly pestered her sister'",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reversal: she has always been the one her sister worried about."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "By feeling what it is like to worry, she hopes to be a better younger sister."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

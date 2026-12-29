@@ -1,0 +1,35 @@
+{
+ "summary": "Window, heater and the front door: soon evening; a small heater; he refuses to leave before he is satisfied; choice to keep searching or stop.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "somber, dim light",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "015",
+   "mood": "resolute; has a hunch",
+   "pacing_hint": "short; prompt at 011"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "It will soon be evening; the window is shady and gets darker. A small heater in a corner; this poorly lit room still needs it.",
+  "Front door (玄関): he will not leave until satisfied; cases 0-1 are the 'not yet'; case 1 'I have a rough idea what happened here' with prompt What now?: 捜索を続ける Keep Searching / 捜索を終える Stop Searching."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大体読めてきた: I've got a rough picture",
+   "subtext": "He suspects the trick but states nothing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

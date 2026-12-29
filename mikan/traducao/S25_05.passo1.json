@@ -1,0 +1,35 @@
+{
+ "summary": "System prompts: save-progress question and 'choose a player' menus listing which playable characters are available at each case.",
+ "tone_profile": "Neutral system text; no narrator.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "neutral",
+   "pacing_hint": "1 line"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "037",
+   "mood": "neutral",
+   "pacing_hint": "1 line each"
+  }
+ ],
+ "invariants": [
+  "No narrator: pure UI text, 1 line per box.",
+  "Each [caso n/29] branch offers a different set of playable characters (Jinguji, Youko, Yono, Kumano); character names are the same as in the glossary.",
+  "Box 038 is only the filler digits 01234: ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": "neutral",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ここまでの記録' = progress up to this point"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,38 @@
+{
+ "summary": "Youko, as quiz host, lets a wrong answer slide once and warns the player that the next one earns the Rocket Punch.",
+ "tone_profile": "Mock-stern, playful: a polite assistant playing schoolmistress, with a cartoon threat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "mock-stern, comic",
+   "pacing_hint": "short warning, then one crisp order"
+  }
+ ],
+ "invariants": [
+  "Youko speaks to the player (you), not to a story character.",
+  "This is only the warning. The Rocket Punch (ロケットパンチ, the flying fist of old robot cartoons) is threatened here and carried out in SC19_10. Keep the name 'Rocket Punch'.",
+  "Tone: sweet polite grammar around a silly threat; do not make her angry or cruel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ロケットパンチ = Rocket Punch (robot-anime fist launch)",
+   "subtext": "Courteous ending ですからね makes the threat sound sweet, not menacing."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite but firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teacherly order: remember this."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

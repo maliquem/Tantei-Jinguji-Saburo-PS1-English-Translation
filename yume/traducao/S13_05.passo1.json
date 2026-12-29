@@ -1,0 +1,251 @@
+{
+ "summary": "Outside Yuka's lab, Jinguji talks with Associate Professor Oomori, who remembers him from before. After she presses him ('is that all you are to Nagata?'), he admits he is a detective in return for her help. She says she last saw Yuka three days ago and has never heard of PCD, and calls it unlikely to be a chemical. He leaves with doubts and plans to show the scrap to Miyoshi.",
+ "tone_profile": "Jinguji: polite with strangers, dry in narration. Oomori: cool, polite, even sentences, feminine endings; sounds worried and helpful, with a mildly teasing edge. Do not tilt her either way: her answers must be plausible now and checkable later.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "055",
+   "mood": "doubt creeping in; looking things over",
+   "pacing_hint": "short descriptive boxes"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "146",
+   "mood": "courteous probing both ways; tension at 077-090; polite wrap-up",
+   "pacing_hint": "dialogue, even and unhurried"
+  },
+  {
+   "start_line_id": "147",
+   "end_line_id": "210",
+   "mood": "wry no-smoking business; decision to come clean",
+   "pacing_hint": "short, comic then thoughtful"
+  },
+  {
+   "start_line_id": "211",
+   "end_line_id": "285",
+   "mood": "inventory text, plan: Miyoshi",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Oomori is an associate professor in Yuka's lab (Qualitative Chemistry Lab); she warned him earlier that smoking is banned here.",
+  "Earlier (yesterday) he introduced himself as an acquaintance of Yuka Nagata; Oomori questions him on that (078-079) and only then does he reveal he is a detective (興信所 = detective agency in Shinjuku).",
+  "Oomori states: last saw Yuka three days ago in the lab; around eight (report finished, goodbyes); around nine Oomori locked the lab and left; Yuka was not seen from the next day. Jinguji: so Yuka is traced to at least 8 on the 16th.",
+  "Oomori says PCD is unknown to her and, as far as she knows, not the name of a chemical. Keep 'as far as I know' wording where the original has it.",
+  "Jinguji says Yuka's sister (Miki) told him Yuka stared at the PCD memo the day before she vanished with a terrible look on her face (use the decision list wording).",
+  "Oomori does not recognize the bottle (256-257: she hesitates, then says she wouldn't know).",
+  "Jinguji refuses to say if he works alone or who the client is (confidentiality).",
+  "His fleeting thought that Oomori might be lying (027) is only a passing question; no accusation, no hint she is guilty.",
+  "Plan at the end: show the scrap to Shiho Miyoshi (Yodobashi Forensics) and drop the chemical-name idea only if she also does not know it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A momentary doubt posed as a question and then dropped (028-029 she looks worried). Keep it a faint question; do not underline it."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reply to her no-smoking warning (161/164). In 057-058 he did not know the rule; in 061 (second warning) he simply forgot. The two branches differ; do not harmonize."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite, gently teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She uses his name; his 060 is pleased surprise that she remembered it, said lightly. 064 teases that he is the one who forgot no-smoking."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今日はまた = what brings you back today."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": "from small talk to pointed question",
+   "idiom_or_pun": null,
+   "subtext": "She picks up that he is more than a mere acquaintance (知り合い) and presses; 081 says she worries about her student (教え子) too."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": "formal, careful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Normally he would keep this to himself; her account is very valuable now, so in exchange for revealing who he is he asks for her help."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "興信所 = a small private investigation agency; 平たく言えば = put plainly, a detective.",
+   "subtext": null
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探偵……さん: -san on the job title, not a name. In English just 'A detective…'; same for her later 探偵さん (125, 134, 139).",
+   "subtext": "A beat of surprise at 091-093."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The subject of 声をかけて別れました is left unsaid; do not specify who left whom. Times are around eight and around nine, no a.m./p.m. in the text (evening is implied)."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: after that she did not see Yuka (from the next day on). Keep it unfinished."
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "消息が掴めた = her whereabouts are accounted for until eight on the 16th."
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite, exact",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If PCD were chemistry she would have heard of it at least a little. 108 keeps the qualifier: as far as she knows."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "妹さん = Miki. 思いつめた顔 = a deeply troubled look; Oomori echoes it as a question (114). 怖い顔 in 115 quotes Miki: use 'terrible look on her face' per the decision list; do not choose between fear and anger."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Jinguji (予測をつけ調査をしていた)",
+   "addressee": "Oomori",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Given Yuka's line of work, he reasoned PCD was a chemical and investigated on that basis. The subject is he, not Yuka."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "125: she says she wants to hear about his work too; keep it friendly and plausible."
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks if it is a kidnapping or an abduction (誘拐や拉致), then (131) whether he works alone and (135) who the client is. Keep it sounding like ordinary concern. Do not add suspicion."
+  },
+  {
+   "line_id": "161",
+   "resolved_subject": "a woman, later shown to be Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker plate is 女性 (Woman): he knows the voice but not yet who; 162 names her. Plate 'Woman'."
+  },
+  {
+   "line_id": "184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lacks the nerve to light up in front of the very person who warned him."
+  },
+  {
+   "line_id": "185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would have liked a cigarette to think the decision through; he decides to come clean because she is starting to be wary of him (186)."
+  },
+  {
+   "line_id": "206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "勝手ながら = unfairly, selfishly: he wishes Oomori had known PCD."
+  },
+  {
+   "line_id": "245",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration; 女史 is a slightly wry honorific",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Condition: if Miyoshi also does not know PCD, he gives up the chemical-name idea."
+  },
+  {
+   "line_id": "257",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two ellipsis boxes before the answer: a short silence, then a flat 'I wouldn't know'. Keep the pause; do not explain it."
+  },
+  {
+   "line_id": "285",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "人間 = Oomori, who is standing right there; no need to rush off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

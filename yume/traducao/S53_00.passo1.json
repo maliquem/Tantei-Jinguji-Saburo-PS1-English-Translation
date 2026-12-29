@@ -1,0 +1,243 @@
+{
+ "summary": "Jinguji's notebook (手帳 = notebook): terse dated entries from April 13 to April 23, from the Saitou stalker to the Oomori arrest and Miki's abduction, with a 'return to the investigation?' prompt. The last four entries have no hour.",
+ "tone_profile": "Telegraphic notes in Jinguji's hand: fragments, no subjects, no full sentences; '?' marks guesses; '・' bullets; '……' = unwritten thought. Dry and terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "menu",
+   "pacing_hint": "prompt"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "017",
+   "mood": "routine, light",
+   "pacing_hint": "Apr 13-14: the request and the Saitou stalker"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "031",
+   "mood": "worry",
+   "pacing_hint": "Apr 17: Yuka missing, the PCD memo"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "058",
+   "mood": "building suspicion",
+   "pacing_hint": "Apr 18-19: university, Oomori, Miyoshi, the news"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "082",
+   "mood": "tension to relief",
+   "pacing_hint": "Apr 20: Yuka found, the staged murder-suicide, Murooka caught"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "101",
+   "mood": "suspicion on Oomori",
+   "pacing_hint": "Apr 21: reports, alibis, the MO"
+  },
+  {
+   "start_line_id": "102",
+   "end_line_id": "131",
+   "mood": "crisis",
+   "pacing_hint": "Apr 22-23: stakeout, Kumano attacked, Youko abducted, the sketch"
+  },
+  {
+   "start_line_id": "132",
+   "end_line_id": "143",
+   "mood": "climax",
+   "pacing_hint": "Apr 23: rescue, Noda, Miki taken; blank hours"
+  }
+ ],
+ "invariants": [
+  "Format of the headers: ４月１４日　１０：００ = date and time; some have only the date. The last four (140-143) have the date with no hour (':00' only): keep the hour blank as in the original.",
+  "Names: 洋子 Youko, 美貴 Miki, 熊さん Kuma, 野田 Noda, 大森 Oomori (助教授 = associate professor), 益田 Masuda, 三好 Miyoshi, 藤沢 Fujisawa (教授 = professor).",
+  "028: 怖い表情 = 'a terrible look' (decision S55); it is Yuka staring at the pink memo.",
+  "008/013: the stalker (Saitou) does not appear on Mondays and Thursdays: he works those days. Keep the days.",
+  "068-069: the middle-aged man with a mole under his nose stays anonymous (no name, no relationship) until 105, where the notebook calls him Oomori's father.",
+  "072: 石塚刑事 = 'Detective Ishizuka' as the notebook has it (the text elsewhere says Superintendent).",
+  "071, 072: the police theory is a murder-suicide with Kawashima; 082 冤罪 = Yuka cleared of blame (false accusation), not a 'wrongful conviction'.",
+  "097, 100, 109: the notebook says 男 (a man) for the intruder. Keep 'man' here: the original says it.",
+  "098: Jinguji saw Ishizuka leaving the scene; 111: Ishizuka had been chasing the intruder and Miki saw only his back.",
+  "101: two separate bullets: Noda goes to arrest Oomori; Jinguji goes to Oomori's apartment with Kuma. Do not harmonize with S52_00/027.",
+  "115-117: 留守番テープ = answering machine tape; 127: ４ＷＤ = 4WD.",
+  "124: the message is English in the original: 'SEE YOU NEXT TIME'.",
+  "131-132: Kumano reports a body with Youko's pass case: it was the third missing person, not Youko; 103-104 of S53_01 confirm the first and second were found alive."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Yuka, not yet named in the entry",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子友人 = a friend of Youko"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "学友 = school friend",
+   "subtext": null
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she stared at the pink memo with a terrible look"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "心神喪失 = out of his mind, cannot hold a conversation"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a suspicious man near the university: the man seen later at the gate; no name"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Oomori, or Jinguji's note",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'isn't it a word with nothing to do with chemistry?'"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he gives his identity to get her cooperation"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "製造は今のところ不可能 = nobody can make PCD yet"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "police theory: she took responsibility for making PCD and died with Kawashima"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "the real culprit, ungendered",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "真犯人は女？ = a guess",
+   "subtext": null
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he saw Ishizuka leaving the scene"
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "first suspicion"
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "傷を追わせ = typo for 負わせ",
+   "subtext": "the attacker also wounded Ishizuka"
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki saw his back while he chased the intruder"
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "河川敷き = 河川敷 (riverbank)",
+   "subtext": null
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she sent the conversation to the answering machine without Oomori noticing"
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "Oomori's 4WD",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'heading for that area'"
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "hour missing in the original",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "Narrator Yono. At dawn at the bus stop, the chief and Somchai see him off. Warm farewells; Yono feels he belongs and vows to return. Hugs, bus departure, the factory chimney across the bay will not smoke for now. He values the villagers' returning smiles, a first ray of hope.",
+ "tone_profile": "Yono: moved, sentimental, restrained. Chief: grave, dignified, few words. Somchai: blunt, warm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "misty, tender",
+   "pacing_hint": "quiet setup"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "016",
+   "mood": "warm, spare",
+   "pacing_hint": "short farewell lines"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "026",
+   "mood": "wistful vow",
+   "pacing_hint": "reflective narration, holding back tears"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "041",
+   "mood": "bittersweet",
+   "pacing_hint": "bus leaves; last boxes modest hope"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Chief and Somchai gather at the bus stop to see him off.",
+  "Yono feels the village is like a hometown and promises himself to return.",
+  "Yono asks Somchai to thank his brother Narawat; without his help it would not have worked.",
+  "The factory will not smoke for a while; Yono is content with the villagers' smiles, only a ray of hope."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "chief",
+   "addressee": "Yono",
+   "register_level": "grave, dignified",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chief uses the surname, a warm acknowledgment of debt."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono",
+   "register_level": "blunt, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Invitation to visit; sincere."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'For now' contented with a small ray of light; damage remains."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

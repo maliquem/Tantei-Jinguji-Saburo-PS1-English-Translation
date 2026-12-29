@@ -1,0 +1,90 @@
+{
+ "summary": "Miki arrives at the agency; Jinguji is out questioning at the university; Youko has nothing to do and invites Miki to go out. Look texts on Youko, desk, bookshelf; dialogue with Youko; ear-touch thoughts; menu Go Outside.",
+ "tone_profile": "Miki: lonely, eager to help, grateful. Youko: gentle and wry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "friendly, tentative",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "033",
+   "mood": "wry, admiring",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "062",
+   "mood": "tender, apologetic",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "102",
+   "mood": "restless, hopeful",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "103",
+   "end_line_id": "124",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Jinguji (先生) is at the university asking questions; Youko is minding the office (037-038).",
+  "Yuka's disappearance is day 4 (see 088 'ここ何日か'); Miki fears the man Kawashima may have kidnapped Yuka (095); he is only named as a man called Kawashima.",
+  "Both Youko and Miki say 'when I'm alone I think of stupid things' (013, 052): same words.",
+  "The look texts on desk and bookshelf repeat in S15_13/S15_14: same words."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only silence; the ≈ Noda marker means nothing."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki guesses it is Youko, not Jinguji, who tidies."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = Jinguji (Youko says 'the boss' to Miki, not 'Boss' as address)."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "川島とかいう男 = some man called Kawashima; Miki hardly knows him. Do not add details."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She came back to the office on her own; 勝手に行動 = acting on her own."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

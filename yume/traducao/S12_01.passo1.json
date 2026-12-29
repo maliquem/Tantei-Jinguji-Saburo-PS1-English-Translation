@@ -1,0 +1,65 @@
+{
+ "summary": "Kumano and Noda cross the reception hall of Yodobashi Police Station on their way out to Shibuya, refusing every detour. Kumano muses on the tall man who was with a missing woman.",
+ "tone_profile": "Kumano's brisk, self-urging bluster; short boxes; some warmth for Noda.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "063",
+   "mood": "urgent, impatient",
+   "pacing_hint": "very short, repetitive refusals of detours"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. They are heading to Shibuya because of the informant's tip; the tall man was in contact with a missing woman just before her disappearance (062).",
+  "Move menu: Stay Here, Criminal Investigations, Interrogation Room, Forensics, Go Outside; they refuse all but 'Go Outside'.",
+  "Meeting room: where the station holds briefings; Noda and Kumano are not in it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤマ = a case (police slang)",
+   "subtext": "He says this case is too much for one man."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事情通 = well-informed insiders",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": "bluster",
+   "register_shift": null,
+   "idiom_or_pun": "油を売る = to waste time chatting",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タレコミ = a tip-off from an informant",
+   "subtext": "The tip from the young man on the phone."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'incident' = the woman's disappearance; the tall man was seen with her right before it. Keep the tall man a quoted term."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

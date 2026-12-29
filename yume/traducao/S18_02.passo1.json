@@ -1,0 +1,91 @@
+{
+ "summary": "Miki stuck at home waiting. In one order the phone rings and Kumano from Yodobashi Police tells her Yuka has been found, in hospital (Nishiyama General, Shibuya); Miki calls Youko, who says she will go too. Other branches are mood boxes before or after the call. Ends with Miki rushing for the hospital, sensing something wrong.",
+ "tone_profile": "Miki narrating: first desperate and distracted, then joyful for one moment, then shocked. Quick, jumpy, exclamation marks real. Phone dialogue is spoken and breathless; Kumano speaks plain and careful, Youko calm and steadying.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "lonely, drained",
+   "pacing_hint": "slow, before the call"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "043",
+   "mood": "flustered, urgent",
+   "pacing_hint": "the phone is ringing; she does not answer at once; 019-034 is the call to Youko: fast, interrupting"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "073",
+   "mood": "wistful, then urgent",
+   "pacing_hint": "mood boxes; 059-063 urgent"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "097",
+   "mood": "relief, then a drop",
+   "pacing_hint": "082-085 joy bursts, 088 flat from Kumano, 095-097 fear"
+  },
+  {
+   "start_line_id": "098",
+   "end_line_id": "121",
+   "mood": "rushed, afraid",
+   "pacing_hint": "menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Kumano calls as Inspector Kumano of Yodobashi Police Station; he calls her Miki (美貴さん) and says 'your sister' (お姉さん).",
+  "At the moment of the call Miki knows only that Yuka was found and that she is in hospital: 'Nishiyama General Hospital in Shibuya, near her university'. She does not yet know she is drugged, or about the murder-suicide.",
+  "Order in the original: the phone call from Kumano (074-094) comes first; Miki then phones Youko (016-034 repeats the news: 'the police called, they found Sis'). Youko answers 'Jinguji Detective Agency' and says she will head to the hospital.",
+  "Youko calls Miki 'Miki'; Miki calls her Youko (洋子さん).",
+  "Kumano is a real policeman here; the 'I'm about to see the Inspector' mood belongs to later scenes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Miki, waiting on the line",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ringing and waiting for someone to pick up; the matching ready line from the office is a silence."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, breathless",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three separate boxes (020-022): 'Youko!?', 'It's me!', 'It's Miki!'. Youko hears her name only at 022."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "warm, calming",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Number 029 'Calm down, Miki.' sets the tone: Youko steadies her; she does not scold."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Yuka",
+   "addressee": "Miki",
+   "register_level": "careful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano says 'at the hospital now…' and does not elaborate; he is holding back bad news. Miki's 'hospital…?!' in 089-092 is shock."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What!? Why!?' is panic; keep short."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

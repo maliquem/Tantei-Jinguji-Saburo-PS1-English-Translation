@@ -1,0 +1,73 @@
+{
+ "summary": "Jinguji stands at Masataka's door to search for a photo of Iwatani. He gets the key from the washing machine, goes in and later leaves. The washing machine is either full of wrinkled laundry or already emptied, with the key on top or alone.",
+ "tone_profile": "Dry, comic about Masataka's untidiness; empty building, faint unease.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "wry, practical",
+   "pacing_hint": "short narration; smoke lines"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0075",
+   "mood": "amused, then businesslike",
+   "pacing_hint": "short; running jokes about laundry and the key"
+  }
+ ],
+ "invariants": [
+  "Masataka told Jinguji he left the key in the washing machine (0011, 0051).",
+  "Jinguji has Masataka's permission to look for Iwatani's photo; the photo is what he came for (0009, 0071, 0056).",
+  "Washing machine branches: either laundry left unwashed and wrinkled with the key on top (0060-0063), or laundry was taken in and the key sits alone (0065-0066). They are alternatives; do not link them.",
+  "Masataka has gone 'over there' (向こう) (0046, 0065); the text does not say where in this block. Keep 'over there'.",
+  "Out of cigarettes in 'se' branches: he runs to the vending machine in front (0003)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あいつ = Masataka, said fondly."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji; あいつ = Masataka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "向こうに行った = went over there",
+   "subtext": "He assumes the room is left exactly as it was."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "変な趣味 = strange hobby",
+   "subtext": "A joke: he does not want to look like a man who rummages through other people's laundry."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji; あいつ = Masataka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "洗濯しっぱなし = washed it and left it sitting",
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一応 = 'at least' / 'at any rate'",
+   "subtext": "A pleasant surprise: Masataka was not as messy as feared."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

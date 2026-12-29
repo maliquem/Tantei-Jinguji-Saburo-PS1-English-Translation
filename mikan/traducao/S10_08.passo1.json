@@ -1,0 +1,60 @@
+{
+ "summary": "Narrator: Yono. In Gotou's office he introduces himself to a male secretary as a Soubunsha journalist wanting an interview, a pure bluff (he knew nothing of Gotou before). He waits to be shown in. Menu/inventory boxes are fixed.",
+ "tone_profile": "Yono: earnest, internal nerves, slightly self-deprecating about the lie.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "brash pretext",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "015",
+   "mood": "waiting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "031",
+   "mood": "observant, dislikes the secretary",
+   "pacing_hint": "clipped"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Yono invents a reason (admiring Gotou's recent achievements) to get an interview; he admits it was all made up.",
+  "The secretary is male (その男) and goes to the back to relay the request.",
+  "Yono is using his real name and employer, Soubunsha."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Yono",
+   "addressee": "the secretary",
+   "register_level": "very polite, business",
+   "register_shift": null,
+   "idiom_or_pun": "五島先生: 先生 as the honorific for a politician",
+   "subtext": "Flattery as a pretext."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the secretary",
+   "addressee": "Yono",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "それは、それは… = 'Well, well' (noncommittal courtesy)",
+   "subtext": "Empty politeness."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "the secretary",
+   "addressee": "Yono",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "なめまわすように = looking him up and down",
+   "subtext": "Rude, assessing stare."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

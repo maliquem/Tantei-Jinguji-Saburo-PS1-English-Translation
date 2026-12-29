@@ -1,0 +1,148 @@
+{
+ "summary": "Jinguji and Yono stand outside Toua General Hospital. They plan: Jinguji will meet director Itagaki (who promised cooperation) and ask for the last months' charts, looking for illegal-entry donors or recipients tied to the Okayasu-gumi. He warns Yono about danger to his family; Yono agrees to hide them and asks leave to look into Shouichirou Gotou (Ikegami's floppy listed R: Gotou). In one branch Jinguji tries to send Yono away for his own safety. The branches are alternatives, not a sequence.",
+ "tone_profile": "Narrator is Jinguji (ore): dry, protective, tired; Yono earnest and eager.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "arrival, resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "019",
+   "mood": "smoking and item flavor text",
+   "pacing_hint": "brief"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "037",
+   "mood": "plan, wry about rich hospitals",
+   "pacing_hint": "dialogue, medium"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "055",
+   "mood": "warning, protective, Yono resigned and determined",
+   "pacing_hint": "slow, serious"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "078",
+   "mood": "worry, branch variants of doubt and sending Yono away",
+   "pacing_hint": "medium"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Yono is with him at the hospital entrance.",
+  "Jinguji has met director Itagaki once and got a promise to cooperate in the investigation; Yono has visited the hospital before and learned that Gami had been there.",
+  "Goal: check charts of recent months for donors with names of smuggled people and recipients linked to the Okayasu-gumi.",
+  "Ikegami's floppy had 'R: Shouichirou Gotou' (recipient) and Yono wants to investigate Gotou.",
+  "Yono has a family (wife and child) that Jinguji has never met; Jinguji persuades him to hide them somewhere.",
+  "Yono leaves; Jinguji enters the hospital alone (in the family branch).",
+  "Gouzou's warning (Okayasu-gumi targets us) drives Jinguji's fears; Imakura's death is on his mind.",
+  "The 'send Yono away' branch and the 'let's go together' branch are alternatives."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual-courteous, uses 与野さん",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Address table says bare 'Yono'; the original says 与野さん. Flag for pass 2: keep 'Yono' per table, or soften."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry thought: doctors must make a lot of money; the building cost a fortune."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "quoted promise",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Itagaki promised to cooperate; Yono finds him surprisingly friendly (030)."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "正攻法 = frontal approach",
+   "subtext": "Direct approach works better on men of rank."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": "Yono",
+   "register_level": "casual, grave",
+   "register_shift": "starts with a pause and drops to bluntness",
+   "idiom_or_pun": "仇討ち = avenge a death",
+   "subtext": "They (Jinguji and Yono) chose this fight; the family didn't."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the Okayasu-gumi",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As long as we suffer' = they would hurt the family just to hurt us."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ikegami's floppy: 'R:' + Gotou. Keep the bare letter, mention it as written there."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Only we should be in danger'; he does not want another man hurt as Imakura was."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono had learned, on his own earlier visit, that Gami had come here."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual-apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch: tells Yono to go home and let him go alone. Yono protests (069)."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Gouzou is right, Imakura was only the beginning; next target is Jinguji or Yono."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "At Bar Kasumi Kasumi has kept him company for a couple of drinks; he is nearly too comfortable, then gets up and leaves with a thanks for the respite. Most of the block is already translated.",
+ "tone_profile": "Jinguji narrating: warm, dry; Kasumi: polite, gentle.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "calm, a breath of relief",
+   "pacing_hint": "slow bar talk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Kasumi claims to drink little but is not tipsy at all."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "言うほど酒が弱いわけでもなく = not as weak as she claims."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

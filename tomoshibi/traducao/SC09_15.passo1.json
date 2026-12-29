@@ -1,0 +1,119 @@
+{
+ "summary": "Michaelerplatz, the group's base in central Vienna. Everyone sets out to investigate. Youko stays behind, uneasy about a bad atmosphere since morning, and Masataka stays behind to thank Jinguji. Charlotte reminds him to meet there at night and to visit the hospital. Smoking asides track the order of investigation (hospital, Hotel Astoria, restaurant, station, rental office, Innsbruck).",
+ "tone_profile": "Dry, warm toward his team; quiet unease from Youko; Masataka earnest and clumsy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "brisk",
+   "pacing_hint": "arrival by Charlotte's car; the team spreads out"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0055",
+   "mood": "wry, planning",
+   "pacing_hint": "smoking asides map the next move"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0091",
+   "mood": "observational",
+   "pacing_hint": "plaza description, sky"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0114",
+   "mood": "uneasy",
+   "pacing_hint": "Charlotte's reminders, Youko's foreboding"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0134",
+   "mood": "touching, lightly comic",
+   "pacing_hint": "Masataka's thanks, the sky"
+  }
+ ],
+ "invariants": [
+  "Place: Michaelerplatz, the group's meeting point in the middle of Vienna; they will meet here again at night; Fred (Charlotte's father) will try to be back then.",
+  "Charlotte told him to visit the hospital; she gave directions to a hospital on the edge of Vienna (where Shouka was).",
+  "Youko feels something bad in the air since this morning; Jinguji feels nothing, but knows her uncanny intuition and concludes Iwatani may be moving, so he should hurry.",
+  "Masataka thanks Jinguji, struggles to say how much; the day Jinguji and company came (to Austria) he was half drunk with happiness.",
+  "Investigation order implied by the smoking lines: hospital, Hotel Astoria, the restaurant Iwatani's party reserved, then the station, then the rental office, then Innsbruck. Iwatani's lead 'ticket' means a plane or train: airport or station. Iwatani used a rental car and went to Innsbruck; they must report to Fred at night.",
+  "Charlotte's car is how the team moves around."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "柄にもなく = uncharacteristically.",
+   "subtext": "Masataka is never usually this serious."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry wish: that people's hearts could blend into the world as easily as smoke."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 is 'Boss'; her speech trails off."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I may be imagining things' then asks if he too feels a bad atmosphere since morning."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She decides she was being fainthearted; self-conscious apology."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Youko senses trouble, Iwatani's side may be moving: so hurry."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, rambling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The day they arrived in Austria he was too happy and half drunk and acted oddly."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warm, amused sigh at Masataka; fixed ⇒ 'Heh. That kid…'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "Kumano narrates, Forensics at Yodobashi Police Station. Only Miyoshi is visible, busy. Idle look boxes and menus; Miyoshi brushes Kumano off. No plot beyond atmosphere and Kumano's urgency before another victim appears.",
+ "tone_profile": "Kumano idle and wry (accidentally broke lab things once); Miyoshi brisk, cheerful, polite but dismissive.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "uneasy, wry",
+   "pacing_hint": "short observations"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "029",
+   "mood": "brisk brush-off, then resolve",
+   "pacing_hint": "Miyoshi quick and bright"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "055",
+   "mood": "idle",
+   "pacing_hint": "menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miyoshi is the only forensics officer visible; others are presumably working quietly out of sight.",
+  "Forensics has become suddenly busy recently (019).",
+  "Kumano does not understand chemical analysis and leaves it to experts (008).",
+  "Miyoshi calls Kumano 'Inspector Kumano' (熊野さん in her speech is formal, polite)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He once nearly broke something on that shelf"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": "油売ってていいんですか = 'shouldn't you be working instead of loafing?'",
+   "subtext": "Friendly tease, then she leaves"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mealtime is not break time: he feels guilty about eating"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Forensics",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "~ようだの = old-man sentence ending",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

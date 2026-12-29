@@ -1,0 +1,29 @@
+{
+ "summary": "Miki finds Yuka's room ransacked and glimpses someone; the intruder escapes by the balcony. She chases outside, not even checking her own room.",
+ "tone_profile": "Miki, adrenaline, short exclamations.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "alarm",
+   "pacing_hint": "very short, breathless"
+  }
+ ],
+ "invariants": [
+  "Narrator Miki.",
+  "Yuka's room was ransacked; the thief fled over the balcony (029).",
+  "Miki saw only that someone was there (006); no identity, no gender yet. Her own room may also be ransacked, unchecked."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "今逃げたヤツ = the intruder",
+   "addressee": null,
+   "register_level": "thought, rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヤツ is neutral; do not say he/she."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

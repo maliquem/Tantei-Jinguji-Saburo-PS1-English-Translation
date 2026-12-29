@@ -1,0 +1,179 @@
+{
+ "summary": "Youko narrates optional phone calls after Jinguji has reached the burgled Nagata house. Branches: office, Jinguji at Miki's house (he tells her to ask Kumano to come to the office; nothing stolen, broken window, messy room; he will bring Miki along), Yodobashi Police Station, Miki on the phone while she packs to stay over, then idle dials of stored numbers.",
+ "tone_profile": "Youko, warm and anxious, calming Miki and the Boss; the stored-number gags are lighter.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "wry, hesitant",
+   "pacing_hint": "short self-question, same office gag as S54_18"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "099",
+   "mood": "anxious, caring",
+   "pacing_hint": "calls with Jinguji at Miki's house; each branch one short call"
+  },
+  {
+   "start_line_id": "100",
+   "end_line_id": "131",
+   "mood": "polite, procedural",
+   "pacing_hint": "Yodobashi: Kumano is away; Youko leaves a message to come to the office"
+  },
+  {
+   "start_line_id": "132",
+   "end_line_id": "340",
+   "mood": "tender, reassuring",
+   "pacing_hint": "Miki on the phone, then Jinguji, passing the phone back and forth"
+  },
+  {
+   "start_line_id": "341",
+   "end_line_id": "399",
+   "mood": "comic, drifting",
+   "pacing_hint": "stored-number gags"
+  },
+  {
+   "start_line_id": "400",
+   "end_line_id": "410",
+   "mood": "functional",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Jinguji is at the Nagata house (Yuka and Miki's home) with Miki; Yuka is in hospital.",
+  "Burglary result: nothing seems stolen, Miki is unhurt; the damage is a broken window pane and a messy room (032-033). Whoever broke in stays unnamed and without he/she.",
+  "Jinguji asks Youko to phone Kumano and have him come to the office (020); he found something that might be a lead (068). Youko leaves a message at the station (054, 117-118).",
+  "Miki is shaken but better with Jinguji there (143); she is packing to stay overnight (201) and will come to the office with him (019).",
+  "Youko calls Miki 'Miki'; Miki says 'Youko' and 'Mr. Jinguji'; Jinguji says 'Miki'. Youko to Jinguji: 'Boss'.",
+  "Repeated lines (=) identical in English; the stored-number gags that repeat S54_18 are identical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "美貴の家 = Miki's home (the Nagata house; 191 calls it 由香の家, the same place)."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "不幸中の幸い = 'small mercy'",
+   "subtext": "Nothing stolen; the damage was a broken window and a messed-up room."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, serious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He found something that may be a clue but keeps the details for later."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kumano is already here' (もう熊野さんも見えてますので) means Kumano has reached the office; she urges him to hurry."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Yodobashi desk officer",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "席を外している = away from his desk; polite refusal."
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guess that Kumano has also heard about the burglary and is busy."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "緊張した = 'that was nerve-racking'",
+   "subtext": "She answered tense, fearing it might be someone else."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji (calling out)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "じんぐうじさーん = calling 'Mr. Jinguji!' across the house."
+  },
+  {
+   "line_id": "181",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "情緒不安定 = emotionally unsettled",
+   "subtext": "Not insulting; he is worried about Miki."
+  },
+  {
+   "line_id": "201",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "泊まる準備 = packing to stay overnight",
+   "subtext": "Away from home for the night (with the Boss and Youko at the office)."
+  },
+  {
+   "line_id": "346",
+   "resolved_subject": "Angry man (wrong number)",
+   "addressee": "Youko",
+   "register_level": "rude, shouting",
+   "register_shift": null,
+   "idiom_or_pun": "まだなんか話があんのか = 'What more do you want?!'",
+   "subtext": "Mid-quarrel; 350 Youko is shaken, 351 guesses he was fighting."
+  },
+  {
+   "line_id": "363",
+   "resolved_subject": "Woman (answering machine)",
+   "addressee": "callers",
+   "register_level": "polite, cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wedding ended without a hitch; they are on their honeymoon."
+  },
+  {
+   "line_id": "379",
+   "resolved_subject": "Older man (おじさん)",
+   "addressee": "Youko, whom he takes for Kumi",
+   "register_level": "indulgent, creepy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hints at paid dating ('pocket money', 'buy you another bag'); keep it implied, not crude; he realizes in 381 and hangs up."
+  },
+  {
+   "line_id": "390",
+   "resolved_subject": "Miyashita",
+   "addressee": "Youko",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong number."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

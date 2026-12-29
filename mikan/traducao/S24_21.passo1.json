@@ -1,0 +1,60 @@
+{
+ "summary": "Narrator: Jinguji (ore). At Yodobashi Police Station, where Yono is in the holding cells. Menu hub and look/smoke/inventory texts: it is no-smoking, the reception cop is an acquaintance who does not know Yono's case, policewomen further back.",
+ "tone_profile": "Dry, light; small observational lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "000",
+   "mood": "quiet",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "010",
+   "mood": "dry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "022",
+   "mood": "observational",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; Yono is in the holding cells at Yodobashi.",
+  "Cigarette pack is empty and smoking is not allowed anyway.",
+  "The reception cop is an acquaintance and does not know Yono's case.",
+  "Pull tab line: he would be treated as a weirdo if people knew he treasured them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勘弁したい = would rather avoid",
+   "subtext": "Dry: doesn't want a telling-off from a cop."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "変人扱い = treated as a weirdo",
+   "subtext": "Self-mocking."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "the receptionist cop",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not know about Yono (the case); sends a cheerful smile."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

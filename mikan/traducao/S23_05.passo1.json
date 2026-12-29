@@ -1,0 +1,78 @@
+{
+ "summary": "Narrator Yono. Third night after the confrontation, still no word from Gotou; Yono waits tensely at Soubunsha by Ikegami's desk and the phone. A call comes: 'Come to the office.' He is certain it is Gotou.",
+ "tone_profile": "Taut, anxious, quiet; short broken lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "waiting, anxious",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "012",
+   "mood": "sudden, electric",
+   "pacing_hint": "very short beats"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "043",
+   "mood": "inner reflection, menu and printout text",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono, at Soubunsha (his publisher); it is the evening/night of day 3, matching his 3-day deadline.",
+  "The phone message is exactly 'Come to the office' (事務所に来い); the caller is unnamed in the text; Yono assumes Gotou.",
+  "Yono acknowledges that what he did was not right but some evil cannot be judged by correctness alone.",
+  "Boxes 038-043 are the same printout as in S23_02; D:/R: stay bare."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "the caller (unnamed)",
+   "addressee": "Yono",
+   "register_level": "curt order",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Box has no speaker label but it is a spoken line; terse and peremptory."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "仇を討つ",
+   "subtext": "Avenging Ikegami."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What I did' = the blackmailing bluff and the lie; he knows it was wrong."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "裁けない悪",
+   "subtext": "There are evils that can't be judged by right behaviour alone."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Certain the caller is Gotou."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

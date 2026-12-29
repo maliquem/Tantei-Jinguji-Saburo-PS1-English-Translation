@@ -1,0 +1,82 @@
+{
+ "S14_09/028": {
+  "antes": "“…Sis.”",
+  "fix": "“…Yuka.”",
+  "motivo": "Youko asks who cooks, Yuka or Miki; Miki answers by naming her sister (JP お姉ちゃん, not a call). Approved rule: Yuka or my sister when talking about her, Sis only when calling her. S14_09/024 already says Yuka for the same word.",
+  "certeza": "alta"
+ },
+ "S14_08/062": {
+  "antes": "“You sound just like my big sister, Youko.”",
+  "fix": "“Youko, you sound just like my sister.”",
+  "motivo": "JP 「洋子さん、なんか お姉ちゃんみたい」: she compares Youko to Yuka. 'my big sister, Youko' reads as if Youko were the big sister (appositive). Also keeps rule: my sister for Yuka.",
+  "certeza": "alta"
+ },
+ "S26_06/316": {
+  "antes": "“Professor Oomori… I can't believe it…”",
+  "fix": "“Associate Professor Oomori… I can't believe it…”",
+  "motivo": "JP 大森助教授; glossary 助教授 = associate professor. Same speaker says 'Associate Professor Oomori' in S30_00/063, S30_00/076, S30_08/040 and narration S26_06/024.",
+  "certeza": "alta"
+ },
+ "S26_06/320": {
+  "antes": "“Professor Oomori's a suspect… But that's…”",
+  "fix": "“Associate Professor Oomori's a suspect… But that's…”",
+  "motivo": "JP 大森助教授 (same as S26_06/316); glossary says associate professor.",
+  "certeza": "alta"
+ },
+ "S26_06/373": {
+  "antes": "So why would this Professor Oomori do a thing like that to my sister? What for?",
+  "fix": "So why would this Associate Professor Oomori do a thing like that to my sister? What for?",
+  "motivo": "JP 大森助教授; narration elsewhere (S26_06/024, S30_00/006) says associate professor.",
+  "certeza": "alta"
+ },
+ "S11_20/258": {
+  "antes": "Mr. Jinguji had gone to track down Kawashima, the man a person named Masuda had mentioned at the library.",
+  "fix": "Mr. Jinguji had gone to track down Kawashima, the man Ms. Masuda had mentioned at the library.",
+  "motivo": "Same narrator calls her 'Ms. Masuda' in S11_15/008 and S11_15/061; 'a person named Masuda' is translationese for 益田さんという人 and hides what Miki saw (a woman).",
+  "certeza": "media"
+ },
+ "S15_03/049": {
+  "antes": "Every time I came home I rang it anyway, and my sister would snap at me, “Stop it, it's so loud!”",
+  "fix": "Every time I came home I rang it anyway, and my sister would snap at me, “Quit that racket!”",
+  "motivo": "Same remembered line (JP 「うるさい」) is “Quit that racket!” in S11_08/016; the echo must read the same.",
+  "certeza": "alta"
+ },
+ "S11_07/023": {
+  "antes": "“Actually, ever since I tumbled in here, I haven't really been looking…",
+  "fix": "“Actually, ever since I crashed here, I haven't really looked in earnest…",
+  "motivo": "Same speech in S10_07/023 (same JP 転がり込んで…本腰入れて探してなかったの) reads 'crashed here… looked in earnest'; the scene is told by both Youko and Miki, so the line must read the same.",
+  "certeza": "alta"
+ },
+ "S11_20/205": {
+  "antes": "“No, not at all. I've still got plenty of energy.”",
+  "fix": "“No, not at all. I'm still full of energy.”",
+  "motivo": "Same JP as S09_14/132 (ううん、そんな事ありません。まだ私、元気です), which reads 'I'm still full of energy'; the same evening is told by Jinguji and by Miki.",
+  "certeza": "media"
+ },
+ "S26_03/091": {
+  "antes": "“Um, I'm not saying Detective Ishizuka is the burglar or anything, okay?”",
+  "fix": "“Um, I'm not saying Mr. Ishizuka is the burglar or anything, okay?”",
+  "motivo": "JP is just イシヅカさん (no 刑事); the same speaker says 'Mr. Ishizuka' for イシヅカさん minutes later in S26_06/254 and S26_06/263.",
+  "certeza": "media"
+ },
+ "S33_03/050": {
+  "antes": "The windows of the buildings, like the hulls of battle mechs, are dazzling again today.",
+  "fix": "The windows of the buildings, like the hulls of battle robots, are dazzling again today.",
+  "motivo": "Motif of Shinjuku skyscrapers as combat robots: S11_02/018 JP 戦闘メカ is 'battle robots' and S33_03/054 says 'battle robots'; only this line says 'mechs'.",
+  "certeza": "media"
+ },
+ "S34_10/091": {
+  "antes": "“Noda and that Oomori woman…",
+  "fix": "“Noda and that Oomori woman…”",
+  "motivo": "Last box of Miki's speech, interrupted by Noda (next box is narration); opening quote is never closed. Rule: close the quote in the last box. JP also lacks the closing mark, so media.",
+  "certeza": "media"
+ },
+ "_duvidas": [
+  "Noda is called 'Detective Noda' for 野田さん through S34_00 (and S33_10, S53_03), then bare 'Noda' from S34_01 to S34_11 (about 50 lines, JP 野田さん throughout). May be read as Miki dropping respect once she suspects him; decide whether to keep or unify.",
+  "S15_07/117, S15_07/121 (and /118): Miki says 'the boss' for 先生; everywhere else she says 'Mr. Jinguji'. JP really is 先生 (probably echoing Youko, bible gives 'Boss' to Youko), so left as is; her call.",
+  "S22_07/029 says the burglar fled through the balcony (ベランダ); Miki tells Jinguji he got away through the window (S24_01/098, S24_01/154, 窓). Contradiction already in the JP; kept.",
+  "S53_03/036 and /039 (Miki's diary) say 'broker' (JP ブローカー) while her narration says 'dealer' (売人) for the same man (S22_00, S21_10/033). Other narrators use 'broker'. Both are in the JP; kept.",
+  "S24_03/097 ('I left Miki's room and headed for Yuka's ransacked one') is Jinguji's narration (俺) but is tagged 美貴 and sits in Miki_美貴_1.txt; text is fine, only the speaker tag is off.",
+  "Many lines in these files are missing because the same text is a duplicate of another box; some quote-closing checks (e.g. S11_00/129 -> S11_00/130) depend on the omitted duplicate and were verified in the JP."
+ ]
+}

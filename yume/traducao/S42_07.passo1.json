@@ -1,0 +1,50 @@
+{
+ "summary": "Jinguji at the park entrance: asks a passer-by whether he saw a suited man with a girl; the man says they went into the park a moment ago. Search/item/cigarette cases and the choice of where to go next.",
+ "tone_profile": "Jinguji: polite with the stranger (casual with himself), short and urgent in narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "searching",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "041",
+   "mood": "hopeful, urgent",
+   "pacing_hint": "brisk dialogue"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "076",
+   "mood": "menu text",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; the passer-by is an anonymous man. He saw a suited man with a girl 'just now' and thinks they went into the park.",
+  "After the answer Jinguji thanks him; the man is puzzled by the sudden thanks (034).",
+  "'Park, North Side' is a destination; earlier text reads 'Inside the Park' after the clue is found."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "polite (stranger)",
+   "register_shift": "formal 'excuse me' register",
+   "idiom_or_pun": null,
+   "subtext": "Asks about a man in a suit with a girl; no names."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual, puzzled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'?' only: surprised at being thanked and left."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "Criminal Investigations room. Jinguji describes Kobayashi (Kumano's fellow veteran, rank assistant inspector, brawny, rough but kind), looks at Kumano's desk and the room, talks briefly with Kobayashi, who is loud and joking, and decides to move on; Kobayashi tries to hold him back.",
+ "tone_profile": "Dry narration; Kobayashi loud, vulgar, friendly, comic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "observing the office, no Kumano",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "052",
+   "mood": "comic bluster with Kobayashi",
+   "pacing_hint": "quick, barking"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "114",
+   "mood": "no smoking manners, items, choices; Kobayashi won't let him go",
+   "pacing_hint": "normal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Kumano is not back; his desk is here; the desk usually holds gift cigarettes but Jinguji will not open it.",
+  "Ranks: Kumano is an inspector, Kobayashi an assistant inspector; both veterans.",
+  "Kobayashi is loud, vulgar, friendly; calls Jinguji by name with 貴様 as a rude friendly 'you'; he asks for a treat (おごれ) as a running joke.",
+  "109-112: the unnamed '刑事' who stops Jinguji from leaving is Kobayashi (the original marks it with ≈ #Kobayashi)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "038",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano is not in; Jinguji agrees dryly (039) and gets barked at for it (040-041)."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Bad! Buy me something': a pure non sequitur, so Jinguji's thought in 046 lands."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "the detective in front of him (Kobayashi)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls this man hates cigarette smoke and would nag."
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It's rude to walk off while someone is talking."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

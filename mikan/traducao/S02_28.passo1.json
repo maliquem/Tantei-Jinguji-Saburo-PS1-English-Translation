@@ -1,0 +1,44 @@
+{
+ "summary": "Narrator Yono, on Kaosun Road at dusk. The tourist street is chaotic and neon-lit; he is hungry and looks for a decent, not-too-spicy restaurant in a place where tourists get fleeced.",
+ "tone_profile": "Yono: observant, slightly wary, practical, mild humor about spicy food.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "bustling, chaotic",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "027",
+   "mood": "wary, hungry",
+   "pacing_hint": "single-line looks"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Kaosun Road is a melting pot of tourists; fleecing of tourists is common, so choose a restaurant carefully.",
+  "Evening: neon starting, peak business ahead."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "024",
+   "resolved_subject": "local shopkeepers",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "金ヅル = cash cow, a source of money",
+   "subtext": "Yono admits it is a harsh way to say it."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "tourists",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ボラれた = got ripped off",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

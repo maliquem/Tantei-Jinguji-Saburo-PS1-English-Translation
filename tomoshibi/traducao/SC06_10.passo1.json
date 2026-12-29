@@ -1,0 +1,203 @@
+{
+ "summary": "Jinguji returns to the office; Masataka phones from Austria on his cell phone: Shouka has woken up and says a man who went with her pushed her off the mountain, named Nirasaki Yuuichi. Jinguji is stunned and goes looking for Nirasaki, finding him at Hanazono Shrine at dusk. Other branches: leaving the office or Bar Kasumi in spring sunlight, smoking lines, notebook items (photos), a move menu (Shinjuku or Asami Wharf), look menus for surroundings, bar, coffee shop.",
+ "tone_profile": "Tense and stunned during the call, then dry and focused; light spring-day narration in the other branches; small wry notes about the failing coffee shop.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense, shocked",
+   "pacing_hint": "phone call, the name lands, he goes hunting for Nirasaki"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0049",
+   "mood": "light, wry",
+   "pacing_hint": "other branches: leaving the office, spring sun, smoking lines"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0086",
+   "mood": "neutral",
+   "pacing_hint": "notebook items, move menu, save menu"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0111",
+   "mood": "calm, wry",
+   "pacing_hint": "surroundings, Bar Kasumi, office, coffee shop"
+  }
+ ],
+ "invariants": [
+  "Shouka has regained consciousness and is recovering; Masataka spoke with her for a few minutes (0006, 0012-0013).",
+  "Shouka says a man who went with her pushed her down; she gave his name as ニラサキユウイチ (katakana, 'the name she heard'). The rule: write Yuuichi Nirasaki in English for both; do not say or hint whether he is the same man as the yakuza.",
+  "Jinguji's thought 0027 shows the kanji 韮崎祐一 and 0031 asks whether it is 'that Nirasaki'; 0032 he reasons that Nirasaki should have been in Japan when Shouka fell: this doubt must survive in English.",
+  "Masataka also phoned the office first and wanted to tell him right away (0005); before this he had said Shouka's fall might not be an accident (0018-0019: the first person to find her thought it odd for a plain accident).",
+  "0036: at dusk Jinguji finds Nirasaki at Hanazono Shrine.",
+  "0109-0111: no shop in that building has lasted two years; Youko wants a cake shop next."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Masataka (voice on the phone)",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "聞こえます？ = can you hear me? (cell phone, bad line)",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "気が付いた = she came to (regained consciousness)",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knew she could not simply fail to wake, but could not feel relief until he heard it."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事故じゃないって話 = talk that it was not an accident",
+   "subtext": "Refers to an earlier phone call; the first finder said it looked odd for a fall."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "突き落とされた = was pushed off/down",
+   "subtext": "Passive: someone pushed her."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "同行していた男 = a man who was traveling with her",
+   "subtext": "Same man as the client she went with; no more detail."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うわ言 = delirious mumbling",
+   "subtext": "He insists she was lucid."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ニラサキユウイチ in katakana = the name as Shouka heard it",
+   "subtext": "Write 'Yuuichi Nirasaki'; no hint of whether he is the yakuza."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "韮崎祐一 in kanji = the yakuza's full name, reached by hearing",
+   "subtext": "His mind jumps to the man he knows."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この前オレを襲った奴 = the guy who attacked me earlier",
+   "subtext": "Masataka only knows the name sound."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まさかあの韮崎か = surely not that Nirasaki?",
+   "subtext": "Keep the doubt open."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "馬鹿な = absurd",
+   "subtext": "When Shouka fell, Nirasaki should have been in Japan."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本人 = the man himself",
+   "subtext": "Nirasaki the yakuza; ask him face to face."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何とはなしに = for no particular reason",
+   "subtext": "He drifted back to the office without meaning to."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "馬鹿らしい = pointless",
+   "subtext": "Going back just for cigarettes is silly; he can buy them where he is going."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いとおしい = dear, endearing",
+   "subtext": "A familiar sight that sometimes feels precious, unexplained."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "客がつき始める = customers finally starting to come",
+   "subtext": "The coffee shop; 0108: he's in no position to worry about others' business (his agency is also tight)."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Youko (reported)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "次はケーキ屋さんがいい = next one should be a cake shop",
+   "subtext": "Youko's wish, said earlier."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

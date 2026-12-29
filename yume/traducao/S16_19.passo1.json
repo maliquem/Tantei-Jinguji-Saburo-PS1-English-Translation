@@ -1,0 +1,59 @@
+{
+ "summary": "Jinguji arrives at the hospital where Yuka was rushed after Youko called to say Yuka was found. He stands outside with a bad feeling, checks items, buys cigarettes if he has none, and finally goes in.",
+ "tone_profile": "Jinguji narrating: short, dry, dread under restraint; no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "tense",
+   "pacing_hint": "slow, building"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "032",
+   "mood": "uneasy, waiting",
+   "pacing_hint": "small looks"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "057",
+   "mood": "dread, resolve",
+   "pacing_hint": "short, ends going in"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Youko phoned that 'Yuka has been found'; her voice shook so much he could barely get the hospital address. He knows no details.",
+  "Yuka was admitted in an emergency. Everyone should be inside the hospital.",
+  "Item names: 手帳 = Notebook, 手帳の切れ端 = Notebook Scrap."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yuka has been found': reported speech of Youko's words inside narration; the shaking voice told him it was not good news."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Could it be just a thorough examination?': a hopeful guess that he does not believe."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From the way Youko spoke it was surely not good news."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

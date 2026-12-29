@@ -1,0 +1,35 @@
+{
+ "summary": "Yuka's room: the door to the living room and the light switch; nothing special.",
+ "tone_profile": "Dry noir narration, short sentences; Jinguji's plain observation of objects, mild self-mockery. Each search ends on a fixed beat of three ellipses ('…', '……', '………') used as the search animation, then the result. Cases (caso n/m) are variants shown on repeat visits; later cases grow impatient or terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "neutral, patient",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "010",
+   "mood": "mild self-reproach",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Jinguji is in Yuka's room (first visit) looking for the pink scrap of paper Miki mentioned (ピンク色の紙切れ, the one with PCD on it). Do not name PCD or its content in these boxes.",
+  "The door leads to the living room; if the slip is not in this room he will search the living room too, but this room comes first (cases 1-2).",
+  "The light switch is ordinary; case 1 has him wondering why he cares (rhetorical)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "self-mocking",
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical question: why is he so fixated on a switch?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

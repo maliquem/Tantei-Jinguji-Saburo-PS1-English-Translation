@@ -1,0 +1,101 @@
+{
+ "summary": "In front of the Koma Theater at night. Youko watches Miki, the theater, sky, and a film sign; Miki jokes that Youko walked past all the barkers; self-reproach about wandering; travel prompt.",
+ "tone_profile": "Youko narrating: fond, observant, mildly wry; Miki cheerful and a little teasing.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "quiet, observant",
+   "pacing_hint": "looking around the square"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "038",
+   "mood": "light, comic",
+   "pacing_hint": "barkers and being teased"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "056",
+   "mood": "urgent",
+   "pacing_hint": "thoughts: photo, marina, Oomori"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "084",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. It is night, theaters are letting out (009); people nearby are tipsy.",
+  "Youko wants to confirm whether Oomori owns the cruiser (044) before relaxing; going to Miki's home for the photo comes first.",
+  "客引き (Miki) and 呼び込み (Youko) = barkers touting for bars and clubs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry admiration: finding everything interesting is a talent."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A recently deceased film actor, unnamed; the sign shows his breakout film. Do not name anyone."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事実が映画よりもずっと奇妙",
+   "subtext": "Truth stranger than fiction: the last few days of the case."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子さんさすが = 'Youko, you're amazing'; she avoided every barker; Miki, by contrast, gets teased because she looks around (030)."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kind teasing: they take you for a cute girl."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She means to be heading to Miki's home (041) or office (050); she has wandered here by mistake. Not scared, flustered."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "！！ Excited certainty (hypothesis): the cruiser is at the marina in the photo."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

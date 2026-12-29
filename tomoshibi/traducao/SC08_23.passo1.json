@@ -1,0 +1,36 @@
+{
+ "summary": "Daytime in the entertainment district, stripped of its neon. Jinguji smokes, muses that a dream's end might look like this, and on a whim tosses an empty can in a trash bin.",
+ "tone_profile": "Dry, faintly melancholy; the can gag is deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0053",
+   "mood": "flat, wry",
+   "pacing_hint": "short; the can episode is a small joke"
+  }
+ ],
+ "invariants": [
+  "He picks up the can because he felt like it, not as a habit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夢の終わり = the end of a dream",
+   "subtext": "A place like this by day is what a dream's end might look like."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Defensive: he does not do this every time he comes here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

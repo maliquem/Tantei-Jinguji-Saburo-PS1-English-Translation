@@ -1,0 +1,307 @@
+{
+ "summary": "Jinguji questions Chou, the old homeless man by the station underpass, about the chase he saw (Masataka running from a rough young man). Chou's memory and willingness depend on his mood: low mood gives 'I forgot', good mood gives details. Free-order menu: observe, ask (underpass, Masataka, the chaser, the scene, the chaser's looks, Maeda, Chou himself), show (key chain), chat, smoke, offer a smoke, end questioning.",
+ "tone_profile": "Dry, humane Jinguji, polite to Chou; Chou is slow, kind, wistful, drawn-out endings, calls Jinguji 'kid'. Quiet street melancholy, a little humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "patient, wry",
+   "pacing_hint": "narration reading Chou's mood; short"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0113",
+   "mood": "slow, wistful",
+   "pacing_hint": "Chou's recollections; he drifts and forgets; long monologues in good mood"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0132",
+   "mood": "neutral",
+   "pacing_hint": "show menu; 17 boxes already done elsewhere"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0188",
+   "mood": "melancholy, then gently hopeful",
+   "pacing_hint": "chat; Chou's sadness about Shinjuku and about 'young people' giving up"
+  },
+  {
+   "start_line_id": "0189",
+   "end_line_id": "0230",
+   "mood": "wry, warm",
+   "pacing_hint": "smoke lines; short"
+  },
+  {
+   "start_line_id": "0231",
+   "end_line_id": "0242",
+   "mood": "closing",
+   "pacing_hint": "stock end-of-questioning lines"
+  }
+ ],
+ "invariants": [
+  "Chou saw, 'the other day' in the underpass, Masataka (Jinguji's acquaintance, not named in Chou's lines) running for his life, white-faced, wide-eyed, nearly bumping into Chou, chased by a young man.",
+  "The chaser: young, barely in his twenties, long-ish hair, looked like the TV singer Hikaru Koshikawa (canned-drink ad, kissed by a girl) but with dull, clouded eyes. Chou saw his face because he ran straight at him; Chou is proud of his eyesight. This is the clue that leads to Isozaki.",
+  "Chou does NOT always remember: in the low-mood branches he says he forgot. Do not leak details into those branches.",
+  "Some young guys were around and saw the chase but acted as if nothing happened; Chou cannot tell young people apart ('they all look the same').",
+  "Maeda ('Mae') is Chou's friend: a former university teacher, the 'star' of the homeless; once stormed alone into a police station when they were about to be thrown out of their huts; everyone loves him; he talks over their heads but cares.",
+  "Chou's past: worked normally, company went under, drank, wife left with the kids, no new job. Not told to many people in years.",
+  "Chou calls Jinguji 'kid' (兄ちゃん); Jinguji is polite with him and calls him Chou.",
+  "Key Chain items and Smoke lines: Jinguji buys Marlboro from a vending machine when empty; Chou refuses a cigarette in one branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo for 必要があるな: 'we need to turn Chou's attention to us'."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Chou is the one who saw it; 知人 = Masataka (not named)",
+   "addressee": "Chou",
+   "register_level": "polite (desu/masu)",
+   "register_shift": null,
+   "idiom_or_pun": "ガラの悪い男 = a rough-looking, thuggish man",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slow, drawn-out",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Both had scary faces' = chased and chaser."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vague on purpose: 'might have been a few young guys'; he does not say they helped."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最近の子達は人の事には興味ねえのよ",
+   "subtext": "Chou's complaint about indifferent modern youth; same theme as later 'young and already...' lines."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot recall the singer's name; Jinguji supplies it at 0071."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "缶ジュースの宣伝で女の子にチューされてる奴",
+   "subtext": "Describes a TV commercial: a girl kisses him; Chou says 'Hikaru' at 0073 as the given name."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どろんとした目 = dull, clouded, lifeless eyes",
+   "subtext": "Contrast with the wholesome singer. Washizawa later says the same (目がにごっている)."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Chou, laughing at his own joke",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出世頭 = the one who has gone furthest",
+   "subtext": "Irony: 'the star of the homeless'."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Maeda stormed the police; 'we' = Chou's group",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ハウス = the huts/shacks they live in; 怒鳴り込む = barge in shouting",
+   "subtext": "They were about to be evicted; Maeda risked arrest for them."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "the wife (and children) gave up on Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No wonder she walked out'; self-blame, no self-pity."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He opens up because Jinguji is easy to talk to."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou asks about Jinguji's business ('how are you doing?')."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ボチボチ = so-so; このご時勢 = in times like these",
+   "subtext": "Resigned, joking-glum answer; Chou takes it as giving up."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou's reproach: thinking like that makes good things turn bad."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "若えのに…… = 'and you so young'",
+   "subtext": "Sadness at a young man who sounds defeated. Chou then walks away (0163)."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker tag says Chou but it is narration: translate as narration, no quotes."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バッチリ = 'great, just great'",
+   "subtext": "Chou is cheerful in this branch; his mood changed."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same: tag-less narration."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "polite, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tongue-in-cheek: poison coursing through the body is what 'feeling alive' is."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逆によくなるかもしれねえ = it might even turn good for you",
+   "subtext": "Chou's folk logic: positive attitude cancels the harm."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "相棒 = partner, buddy",
+   "subtext": null
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Honest answer: it's awful and bad for you, a bad habit."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou's logic: smoking while believing it's bad makes you really sick, 'so young too' (0209)."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "people on the street",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Passersby ignore the homeless; Jinguji reflects Chou's kind may see the city best."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Feeling alive' echoes Jinguji's line 0197 as written; keep the echo."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refuses politely: Jinguji should smoke his own cigarettes."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stock line, already fixed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

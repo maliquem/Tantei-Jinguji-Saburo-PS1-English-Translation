@@ -1,0 +1,98 @@
+{
+ "summary": "The deduction. The player names the weapon and the second item. Wrong guesses are rebutted using earlier clues (ashtray, mandarin orange, pot, teapot, jewels). The correct answers are the marbles and the handkerchief; a wrong second pick (table, ice, picture frame, eggs, drawer) draws a short reply.",
+ "tone_profile": "Youko as radio host: bright, polite desu/masu, playful corner-host patter, a little mock-formal; warm teasing when the player errs. Rebuttals are polite and a little gently mocking.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "bright",
+   "pacing_hint": "start the deduction"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "029",
+   "mood": "patient, rebutting",
+   "pacing_hint": "weapon choice, each wrong pick explained"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "043",
+   "mood": "teasing",
+   "pacing_hint": "second item; wrong picks get a short reaction"
+  }
+ ],
+ "invariants": [
+  "Ashtray: heaped with butts and ash; could not be swung without spilling and could not be refilled after.",
+  "Mandarin orange: oranges exist in summer nowadays, so not strange; soft, but frozen it might kill; the freezer had no room and he brought nothing in.",
+  "Pot: curry flat, no splashes; not moved for hours.",
+  "Teapot: tea leaves still in place; the tea is on a high shelf he cannot reach, so he could not re-brew.",
+  "Marbles (the correct weapon) and handkerchief (the correct second item, wrapped around the marbles) continue to S74_04.",
+  "Jewels: Youko is incredulous (there were no jewels in the room); table: she is shocked."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the player",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "よく見れば = 'if you had looked closely', mild reproach"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "最近では夏にもみかんが存在する = in recent years mandarins are on sale in summer too"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "凍らせていれば = if frozen",
+   "subtext": "hint that the freezer matters"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どこにあったんですか そんなもの = 'where was *that*?', incredulous"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ええ？テーブル？！ = disbelief; the table is too heavy"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ですが…… = trails off, 'but…'"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "が…… = praise, then 'but…'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

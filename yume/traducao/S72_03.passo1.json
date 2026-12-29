@@ -1,0 +1,238 @@
+{
+ "summary": "Solving. Jinguji asks who the culprit is and walks the player through it: why did a man who never leaves his desk get up, and how did the culprit predict the five-minute window? The alarm clock. It was set for 8 pm; only Ichinomiya and Mishima lack an alibi at 8. The clock is analog with no day/night indicator, so it rings twice a day; it was still armed when the body was found, so it did not ring at 8 am, so it was set after 8 am; Mishima came after 8 am. Wrong picks get short rebuttals.",
+ "tone_profile": "Host: patient, a little pleased with himself; reasoning in plain steps; wrong picks answered with polite puzzlement.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "host",
+   "pacing_hint": "offers to repeat the case"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "067",
+   "mood": "patient",
+   "pacing_hint": "the starting questions; clue picks for Ichinomiya and Nitani"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "132",
+   "mood": "patient",
+   "pacing_hint": "Nitani and Mishima clue picks; the alarm idea explained"
+  },
+  {
+   "start_line_id": "133",
+   "end_line_id": "189",
+   "mood": "exact",
+   "pacing_hint": "the alarm timer, who has no 8 pm alibi, clock type, why it rings twice"
+  },
+  {
+   "start_line_id": "190",
+   "end_line_id": "196",
+   "mood": "closing, satisfied",
+   "pacing_hint": "the culprit, the morning, the ambush"
+  }
+ ],
+ "invariants": [
+  "Same speaker as S72_00 (Jinguji, to the player). The ⇒ labels are fixed; replies must fit them.",
+  "Key reasoning, exact: Nashimoto never leaves his desk unless someone comes (014); the culprit could not have guessed he would get up and open the window in a short window of about five minutes (015); so something was rigged in the room (017-018): an alarm clock set beforehand and placed in the bay window (124-128): it rings, the writer looks for the source and opens the inner window; 5 minutes is enough.",
+  "Alarm set for 8 (134-140). The culprit must be among those with no alibi at 8 pm: Ichinomiya and Mishima only (147).",
+  "The fatal mistake is the type of clock (164): an analog clock, which cannot tell day from night (172). 168 must lead naturally into the two ready choices 'It Does' / 'It Doesn't' (the answer is 'It Doesn't'). Armed all day it rings twice a day (180).",
+  "182-185: when the body was found the alarm was still on, because the writer was shot before he could switch it off; so the clock did not ring at 8 am; so it was set after 8 am (194-195). Mishima visited after 8 am; set then, it stays silent until 8 pm and the writer does not notice (195); the culprit lay in wait on the lodge's second floor at 8 pm (196).",
+  "063 and 112 omit 'and opened the window' that 015 has; keep as written. 190: 'as you said' must work whichever suspect the player picked.",
+  "The suspects get no he/she. Maid's gender unstated.",
+  "Quotes: many boxes lack the closing mark in the original; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends. 035, 044-045, 047-052 etc. have no opening mark in the original but are Jinguji's spoken reactions; quote them. 012 ≈ Jinguji's 'I see…' with an opening mark; 010 and 013-019 are one run."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう一度説明を聞きたいか = 'want it explained again?'",
+   "subtext": null
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "you can't solve it without the material"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Nashimoto",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人が来ないかぎり = unless someone comes (a visitor)",
+   "subtext": null
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "わずか５分程度 = just about five minutes",
+   "subtext": "culprit neutral"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出来すぎている = too good to be chance",
+   "subtext": null
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "細工を施す = to rig / tamper",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "doubtful",
+   "idiom_or_pun": null,
+   "subtext": "that's your clue?"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "no 「 in the original",
+   "idiom_or_pun": null,
+   "subtext": "same doubtful '…?'"
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目覚しの機能 = the alarm function, i.e. the alarm timer; タイマー = the alarm setting, not a separate timer",
+   "subtext": null
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "発信源 = where the sound came from; 内窓を開ける = opens the inner window",
+   "subtext": null
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タイマーがセットされていた時間 = the time the alarm was set for",
+   "subtext": null
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夜の８時 = 8 pm",
+   "subtext": "culprit neutral"
+  },
+  {
+   "line_id": "149",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "わかったも同然 = as good as solved",
+   "subtext": null
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "致命的なミス = fatal mistake",
+   "subtext": null
+  },
+  {
+   "line_id": "168",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "unfinished sentence",
+   "idiom_or_pun": "昼と夜の区別が…… = 'and whether it tells day from night…', trailing into the choices It Does / It Doesn't",
+   "subtext": null
+  },
+  {
+   "line_id": "172",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昼と夜の区別のない = with no day/night indicator",
+   "subtext": null
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一日じゅう解除しない = left on all day without switching it off",
+   "subtext": null
+  },
+  {
+   "line_id": "182",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "切られていなかった = was still switched on",
+   "subtext": null
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": "Nashimoto",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "止める前に殺された = he was killed before he could turn it off",
+   "subtext": null
+  },
+  {
+   "line_id": "190",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "君の言うように = as you said; the culprit follows the player's pick",
+   "subtext": "works for either choice"
+  },
+  {
+   "line_id": "196",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "待ち伏せた = lay in wait",
+   "subtext": "culprit neutral until the end"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

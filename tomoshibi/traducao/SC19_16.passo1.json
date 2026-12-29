@@ -1,0 +1,56 @@
+{
+ "summary": "The player solved Kumano's case: he praises them, gives the letter I as a present, and leaves with a laugh.",
+ "tone_profile": "Delighted, fatherly, vain; ho-ho-ho laughter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "delighted, warm",
+   "pacing_hint": "praise, gift, exit"
+  }
+ ],
+ "invariants": [
+  "Reward: the alphabet letter {c2}I{c0}, 'sure to be useful someday'. Keep ASCII I inside {c2}…{c0}. (Like Youko's Y it is a password hint; the text does not say so.)",
+  "He wishes Yodobashi Station had more fine detectives like the player.",
+  "'Pretty Kuma' (プリチー熊さん) pairs with 'Lovely Kuma' in SC19_12."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'しかし……むほっ' = a throat-clear before praise, not a contrast."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'我が淀橋署' = our own Yodobashi Station."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふぉっふぉっふぉっふぉっ",
+   "subtext": "Old man's jolly laugh, e.g. 'Ho ho ho ho'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "プリチー熊さん = Pretty Kuma",
+   "subtext": "Self-styled cute nickname."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

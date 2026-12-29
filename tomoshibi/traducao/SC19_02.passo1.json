@@ -1,0 +1,38 @@
+{
+ "summary": "Host rewards the winning player with two letters, K and U, plus a hint.",
+ "tone_profile": "Teasing, warm.",
+ "beats": [
+  {
+   "start_line_id": "SC19_02_0000",
+   "end_line_id": "SC19_02_0008",
+   "mood": "reward and farewell",
+   "pacing_hint": "light"
+  }
+ ],
+ "invariants": [
+  "The two letters K and U are marked in color; keep both marks.",
+  "Hint: the vowels are the second and fourth letters.",
+  "Do not explain the puzzle."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC19_02_0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vowels in the 2nd and 4th place of the word the player must assemble; keep exactly that and no more."
+  },
+  {
+   "line_id": "SC19_02_0002",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Presents the letters as a gift"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

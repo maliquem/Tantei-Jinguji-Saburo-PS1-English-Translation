@@ -1,0 +1,59 @@
+{
+ "summary": "Character file of Masaki Isozaki, a jobless punk who bluffs.",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "neutral, informative",
+   "pacing_hint": "one person: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0012",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Masaki Isozaki: 21, Dec 9, type B, unemployed.",
+  "From Tochigi; quit high school and came to Tokyo alone; odd jobs; hot-headed and rumored to be dangerous, but it is all bluff and he is weak in a fight; drops anyone who learns this and bluffs elsewhere; drifted through Roppongi, Shibuya, Ikebukuro, Ebisu to Shinjuku; lies and bluffs; fawns on people he respects."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見境なくキレる: snaps at anyone, without discrimination"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "虚勢: all bluff; ケンカはからっきし弱い = hopeless at fighting"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "虎の衣を借りて生きている: idiom of the fox borrowing the tiger's might, i.e. leaning on powerful people",
+   "subtext": "He rides on those he looks up to"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

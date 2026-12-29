@@ -1,0 +1,50 @@
+{
+ "summary": "Jinguji steps into his private room at the back of the office: a quiet space for smoking, the notebook, saving the game and opening the window. Visible lines are short smoking and room notes; the middle boxes (the notebook and the other standard menu boxes) are already translated. It ends with the window being opened, or being already open, onto the smell of Shinjuku.",
+ "tone_profile": "Dry first-person Jinguji, calm, solitary, a little poetic about smoke and city air. Short sentences, no dialogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "calm, wry",
+   "pacing_hint": "enters the room; two smoking boxes that note how relaxing the room is and the smoke-stained walls"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0048",
+   "mood": "neutral",
+   "pacing_hint": "standard item, save and room boxes plus the window description (already done)"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0051",
+   "mood": "wry, settled",
+   "pacing_hint": "smell of the street, then the window already open and he leaves it open"
+  }
+ ],
+ "invariants": [
+  "This is Jinguji's own private room in the office.",
+  "The room's walls have been discolored by hundreds of cigarettes smoked there.",
+  "Only boxes 0000 to 0005 and 0049 to 0051 are unresolved in this sheet; the 40 boxes between are already translated and must stay consistent with them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It was out' means he has none left in the pocket; he takes a spare pack from his desk. Keep it as a two-line action."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "味わう = savor",
+   "subtext": "A cigarette in his own room is the one he enjoys most calmly; present-tense truth, past narration around it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

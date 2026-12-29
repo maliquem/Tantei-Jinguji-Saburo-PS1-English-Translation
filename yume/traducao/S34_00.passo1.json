@@ -1,0 +1,101 @@
+{
+ "summary": "Miki is back at the agency (next morning), alone: Jinguji and Youko are both still missing. An optional recap box tells the story so far. She looks at the desk and bookshelf, thinks over the suit and tie on Oomori's cruiser, and decides to look into Noda's address in Yoyogi; Noda's business card (kept in her notebook) has his home address. She also has a promise to Youko to stay at the office and no way to reach anyone, so she hesitates.",
+ "tone_profile": "Miki: tired, restless, honest self-doubt, small humour, loyal to Noda: she wants to clear him of suspicion.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "weary, recapping",
+   "pacing_hint": "recap on request; plain summary"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "025",
+   "mood": "idle, mildly admiring",
+   "pacing_hint": "look boxes"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "052",
+   "mood": "anxious, reasoning",
+   "pacing_hint": "thought boxes: the suit, Noda, doubts"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "079",
+   "mood": "restless",
+   "pacing_hint": "she thinks about leaving; Yoyogi is one station away"
+  },
+  {
+   "start_line_id": "080",
+   "end_line_id": "115",
+   "mood": "decisive, wry",
+   "pacing_hint": "business card; go-out menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. By now she knows from the MO disk in her sister's room that Associate Professor Oomori is the real culprit; Kumano and Jinguji went to arrest her but no word of an arrest came (002-003).",
+  "Youko went to the marina to stake out Oomori's cruiser and did not return by morning. Miki went with Ishizuka and saw Noda's suit and tie in the cruiser (004-006).",
+  "Miki stayed at the agency overnight waiting for Jinguji and Youko; neither has returned (010, 012-013).",
+  "Miki wants to clear Noda of the suspicion that has arisen (044); she does not conclude he is guilty. The original lets her doubt his role (038): keep it a worry.",
+  "Noda gave her a business card with his home address 'just in case' (098); his apartment seems to be toward Yoyogi (101, 105). Yoyogi is one station from Shinjuku, ten minutes by train (072-073); her cram school is in Yoyogi (076).",
+  "Miki promised Youko to stay at the office (063)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The recap says she stayed at the agency that night; 012 'again last night' (昨夜も) suggests the same habit; keep wording as the original."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even though he's a man': she expected a man to be messy; humor is gentle."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "腕っぷしを誇る",
+   "subtext": "Noda prides himself on physical strength; a lone woman (Oomori) abducting him seems unlikely. 拉致 = abduction."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My own forced theory'; she knows it is a stretch (苦しい予想)."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "何かの時",
+   "subtext": "'In case of something' turned out to be this; ironic."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "野田刑事 = Detective Noda; 刑事 is the job word, not rank."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

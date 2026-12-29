@@ -1,0 +1,110 @@
+{
+ "summary": "Jinguji narrates. The dead girl is a stranger with Youko's pass holder. Kumano recalls she may be one of the girls from the serial disappearances; he phones in the identification. Inside the pass holder Jinguji finds a scrap with a drawing and, on the back, Youko's message: she is held by Oomori Kyouko, a suspect in the PCD case, with three other women already weakened. The drawing shows a landscape with a chimney; Jinguji knows the Lake Kawanaka area and says the drawing has one chimney where the real one should show two. He will search with Kumano alone.",
+ "tone_profile": "Jinguji: cold, sharp deduction, adrenaline under grief; short statements. Kumano: bluster back in his voice but sheepish about his earlier lapse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "baffled, watchful",
+   "pacing_hint": "look at Kumano and the scene; short lines"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "059",
+   "mood": "urgent, hopeful",
+   "pacing_hint": "dialogue: the girl, the drawing, the single chimney; quick turns"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "086",
+   "mood": "thoughtful",
+   "pacing_hint": "cigarette branches; he reasons the girl met Youko"
+  },
+  {
+   "start_line_id": "087",
+   "end_line_id": "113",
+   "mood": "reflective",
+   "pacing_hint": "item menus; the scrap tells a story of Yuka"
+  },
+  {
+   "start_line_id": "114",
+   "end_line_id": "149",
+   "mood": "charged",
+   "pacing_hint": "the note; Youko's message in full; then a call to act"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. He and Kumano are alone with the police at the lake; Kumano remembers this girl was one he was looking for in the serial disappearances.",
+  "The drawing shows a chimney and smoke (one chimney only); the real place has two. The place where the two chimneys line up as one is the vantage point to look for. Never blur one versus two.",
+  "Youko's message, written on the back, is read in quotation marks across several boxes: 'I am Youko Misono, assistant at the Jinguji Detective Agency in Shinjuku. I am now being held by Kyouko Oomori, the suspect in the PCD case. Three other women were already being held. They are growing weak. Please contact the police at once.'",
+  "He and Kumano search by themselves: 'only you and I'; the girl's note leads to Youko and Miki and possibly the other missing girls.",
+  "The scrap with 'PCD' was found at Yuka's place; Jinguji imagines (not knows) that Yuka learned of her teacher Oomori's crime, scribbled the note, and hid the MO disk hoping to change Oomori's mind.",
+  "Oomori is Yuka's teacher (恩師). Kumano and Jinguji now call her 'Oomori' without denying guilt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "the dead girl",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This is Jinguji's guess that she belongs among the girls missing in the serial disappearances."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "sheepish",
+   "register_shift": null,
+   "idiom_or_pun": "ワシとした事が = 'and me, of all people'",
+   "subtext": "He is embarrassed at overlooking the face: wry self-reproach."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "the chimney in the drawing",
+   "addressee": "Kumano",
+   "register_level": "precise",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "本来２本あるはず = there should be two at the real site; the drawing has one."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恩師 = her former teacher, Oomori",
+   "subtext": "Jinguji's mental picture, not fact; keep the imagined feel."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "思い直させよう = to make Oomori reconsider; the 'her' must read as Oomori, not Yuka."
+  },
+  {
+   "line_id": "123",
+   "resolved_subject": "drawing",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original says the chimney is on the LEFT here and on the RIGHT at 145: the two lines contradict; keep each as written."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Youko",
+   "addressee": "whoever finds the note",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The message is in her formal written style; the quote marks open in each box and close only in 133."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

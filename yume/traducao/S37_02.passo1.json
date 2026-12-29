@@ -1,0 +1,69 @@
+{
+ "summary": "Jinguji narrates. At the lodge area he finds the view matches Youko's sketch exactly. Two lodges; only the right-hand one has an unshuttered front door and signs of use. He and Kumano agree to approach it. Cigarettes, map menu, move-on choice 'Front of Building'.",
+ "tone_profile": "Jinguji narrating: tightening tension, quiet, the stillness is ominous. Short sentences, pauses.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "tense calm",
+   "pacing_hint": "look-around; finding the used building"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "038",
+   "mood": "decisive",
+   "pacing_hint": "Kumano and Jinguji agree to go closer"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "089",
+   "mood": "focused",
+   "pacing_hint": "cigarette, inventory, map, move-on"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The sketch was drawn from exactly this place: the lake in front, a chimney on the far shore.",
+  "Two lodges; only the one on the right has signs of people coming and going (shutters closed on both, but its entrance shutter is up).",
+  "Jinguji does not yet know who is inside; he fears alerting Oomori (083)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker label says Jinguji but the Kumano-style ワシ and the reply 037 show it is Kumano: 'I was wondering about it too'. 036 is also Kumano; 037 Jinguji answers 'Let's do that'"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shall we go have a look up close?'"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "険しい表情 = Kumano's hard look; Jinguji reads it as sharing his conviction"
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If Oomori notices, it'll be trouble' = watch from a distance first"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

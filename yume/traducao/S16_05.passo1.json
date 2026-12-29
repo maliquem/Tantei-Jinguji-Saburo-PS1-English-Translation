@@ -1,0 +1,76 @@
+{
+ "summary": "Jinguji at the Shinjuku Station west exit, looking at the bus loop, the buildings and the hazy sky. First visit: before the station. Later: after hearing Miyoshi, he realizes the man who links drugs and Yuka is Kawashima and decides to go to Bun'ei University.",
+ "tone_profile": "Jinguji, dry, a little lost; city description tinged with the feeling of being trapped, a memory of New York.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "stalled, thinking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "027",
+   "mood": "contemplative",
+   "pacing_hint": "descriptive, medium"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "057",
+   "mood": "restless, cigarette beats",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "118",
+   "mood": "resolving",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Miyoshi is at Yodobashi Police Station, a short walk from here.",
+  "004-006 (after Miyoshi): 'a man' links drugs and Yuka; he is not named until 103 (Kawashima, who was fond of Yuka at Bun'ei University). 104: he is the only person who fits both drugs and Yuka.",
+  "025: the hazy sky of Shinjuku resembles the New York of those days (Jinguji lived in New York).",
+  "026-027: looking up at the sky when thinking alone is a habit (present tense ok).",
+  "Bus loop: ロータリー = 'loop' in prose, target 'Bus Loop'; never 'rotary'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the man' is Kawashima but left nameless here, as in the original"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "cars circling the loop = himself going around in circles",
+   "subtext": "ready box fits; keep the image"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "buildings that seem to shut people in; keep the claustrophobic tone, not a plain description"
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "好意を寄せていた = had a fondness/crush on",
+   "subtext": "Kawashima had feelings for Yuka; not 'dating'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,96 @@
+{
+ "summary": "Outside a karaoke box Jinguji confronts Isozaki. In one variant Isozaki walks behind Masataka and Jinguji stops him; in the other he only confirms his name. Isozaki says little, Jinguji lets him go, then stands there. Smoking lines show he now believes Isozaki is the attacker and Nirasaki the real source; next he will see Nirasaki at the shrine.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Isozaki: rude, scared, mumbling; Jinguji clipped and cold.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0063",
+   "mood": "dry, watchful",
+   "pacing_hint": "short narration"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0071",
+   "mood": "plain",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0111",
+   "mood": "tense, clipped",
+   "pacing_hint": "Isozaki's silences; Jinguji clips his lines"
+  }
+ ],
+ "invariants": [
+  "The man is Isozaki; he answers 'そ、そうだ' to his name or stays silent.",
+  "In the second variant Jinguji says the man was following the one walking ahead (Masataka, 'my companion') and accuses him of trying to kill him on May 1; the man reacts with alarm.",
+  "行けよ is a dismissal: Isozaki leaves like a man fleeing; Jinguji lets him go and stays put.",
+  "Nirasaki is later named as the one behind it; 'he's only a pawn' is the narrator's inference."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the man is Isozaki; 'at last' stopped him"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手ごま (手駒) = pawn",
+   "subtext": "Isozaki was only Nirasaki's tool"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "連れ = companion; the man walking ahead is Masataka",
+   "subtext": null
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "前を歩いていたあの男 = Masataka, who walked ahead"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "インネンつける = pick a fight, hassle",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あいつ = Masataka"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "行けよ = go on, get out; a dismissal, not an invitation"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

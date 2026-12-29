@@ -1,0 +1,34 @@
+{
+ "summary": "A busy daytime street in Shinjuku: salarymen in suits, probably salesmen. Jinguji buys Marlboros at a convenience store or smokes and muses (cold wind sharpens the mind; smoke sometimes brings sudden ideas; today his instincts are dull). Menu: Surroundings (buildings, cars, endless crowds, a den of modern problems), Sea of People (ebbing and flowing like waves), Shop (mostly eateries and coffee shops; near the office, he uses them often, always crowded).",
+ "tone_profile": "Dry noir city observation, small ironies.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "brisk, observant",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0052",
+   "mood": "wry",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "It is daytime (lunch hour); salarymen are the commonest sight.",
+  "0051: these shops are close to the Jinguji office and he is a regular customer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, dry",
+   "register_shift": null,
+   "idiom_or_pun": "巣窟 = den, hotbed",
+   "subtext": "A mildly sour comment on modern city life."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

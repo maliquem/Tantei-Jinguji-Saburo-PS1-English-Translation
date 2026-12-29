@@ -1,0 +1,103 @@
+{
+ "summary": "Jinguji, narrating, walks to Oomori's apartment building, Royal Hills, and stands outside. He can look at the building and surroundings, buy and smoke a pack of Marlboros from a vending machine, check items, then choose to go to the entrance or back to the university gate. He half-wonders if he is stalling.",
+ "tone_profile": "Dry, observant, wry about money; a touch of nerves about entering a woman's private space; self-reproach at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "arrival, or hesitation on return",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "016",
+   "mood": "observant, a little intimidated",
+   "pacing_hint": "descriptive"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "027",
+   "mood": "wry; vending-machine cigarettes; suspicion about her income",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "075",
+   "mood": "inventory remarks, then self-reproach at turning back",
+   "pacing_hint": "brief"
+  }
+ ],
+ "invariants": [
+  "Jinguji narrates, past tense. Building: Royal Hills, Shibuya Ward, found by the address on the memo and a utility-pole sign (045).",
+  "Walk from the university: 'two or three dozen minutes', that is 20-30 minutes (001). Not '2 or 30'.",
+  "He finds a vending machine and buys a pack of his usual Marlboros (019).",
+  "Wondering how an associate professor at a private rich university can live here must stay an idle thought; it must not hint at guilt (021-023).",
+  "If he chooses the University Gate, he berates himself for stalling (074-075)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "２、３０分 = 20 to 30 minutes",
+   "subtext": null
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has gone to the building's front and come back here again; 004 is self-reproach."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心なしか = a little, without quite admitting it",
+   "subtext": "Nervous about intruding on a woman's private life."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Tokyo residents in general",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ステータス = prestige",
+   "subtext": "What Tokyo people most crave is the prestige of convenience."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'不釣り合い' = out of proportion for a teacher's pay; answered by 022-023 (rich private university, money works in ways we can't imagine)."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Quite a difference from my office': a dry joke about his own agency."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do I really not want to push the investigation forward?': he accuses himself of stalling."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

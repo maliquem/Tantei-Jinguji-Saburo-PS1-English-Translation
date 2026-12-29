@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji meets Imaizumi, who introduces three young members in order from his side: Mizuno, Washizawa, Nirasaki, the Three of the Meiji-gumi. They give their full names and Imaizumi dismisses them.",
+ "tone_profile": "Short formal introduction; Imaizumi courteous; narration dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "courteous",
+   "pacing_hint": "greeting and Imaizumi's profile"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "formal",
+   "pacing_hint": "introductions"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0014",
+   "mood": "observational",
+   "pacing_hint": "impression and dismissal"
+  }
+ ],
+ "invariants": [
+  "Order from Imaizumi's side: Mizuno, Washizawa, Nirasaki (0004).",
+  "Full names: Shunsaku Mizuno, Jun Washizawa, Yuuichi Nirasaki (0009-0011).",
+  "Imaizumi has entrusted this area's turf to the Three lately (0006).",
+  "Imaizumi is described as Gouzou Fuurin's right-hand man (懐刀) (0002).",
+  "Nirasaki gets only a plain introduction; no extra hint."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "懐刀 = trusted right-hand man",
+   "subtext": "Naohisa Imaizumi, underboss, supports the Meiji-gumi as Boss Gouzou Fuurin's right hand."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the Three of the Meiji-gumi (first appearance here)",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "知ってか知らずか = whether or not they knew who I was",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "terse, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Had heard Jinguji's name before."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "顎をしゃくる = to jerk the chin as a silent order",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

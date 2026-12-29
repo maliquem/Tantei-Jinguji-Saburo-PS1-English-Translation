@@ -1,0 +1,89 @@
+{
+ "summary": "At the campus fountain, still hunting for Kawashima. Jinguji looks around, buys Marlboros from a vending machine, smokes and thinks: if Kawashima does not show, the PCD lead goes to Miyoshi of Forensics.",
+ "tone_profile": "Jinguji, dry and a little melancholy; quiet campus scenery, short boxes, mild impatience.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "calm, faintly sad scenery; impatience under it",
+   "pacing_hint": "short descriptive boxes"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "052",
+   "mood": "smoking break, resolve forming",
+   "pacing_hint": "short, thoughtful"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "114",
+   "mood": "inventory text and travel choices",
+   "pacing_hint": "short, mostly repeated"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kawashima has not been found; he is expected at the bike lot (Masuda told him he is there almost every day).",
+  "Kawashima was in an unstable state yesterday; Jinguji would press him for answers, by force if needed, only if he is calm enough to talk.",
+  "Youko and Yuka had arranged to meet at this spot (the benches by the fountain), before the disappearance.",
+  "Oomori (associate professor) said she knows nothing about PCD; Jinguji is not convinced and wants a second expert opinion: Shiho Miyoshi, Forensics, Yodobashi Police Station.",
+  "The cigarette brand is Marlboro (named only in 034); 029 says 'his usual'.",
+  "Menu names: 駐輪場 = Bike Parking, 掲示板前 = Bulletin Board."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "誰 = anyone, at that time",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hindsight irony: nobody could have imagined Yuka would be caught up in a disappearance. Do not turn it into a statement that she was kidnapped."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only a vague feeling he saw the sleeping student yesterday; no plot weight. Keep it that vague."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつものやつ = his usual brand, left unnamed here; 034 names it Marlboro.",
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji; 精神状態が不安定 = Kawashima's state yesterday",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "多少力ずくでも = he would lean on Kawashima a bit if he had to, and only if Kawashima was not as out of it as yesterday."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もう一人のエキスパート = Miyoshi, the other chemistry expert (Oomori being the first)."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why he expects Kawashima at the bike lot: Masuda's tip."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

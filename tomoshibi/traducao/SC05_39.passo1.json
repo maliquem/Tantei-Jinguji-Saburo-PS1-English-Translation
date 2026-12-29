@@ -1,0 +1,67 @@
+{
+ "summary": "Alta screen at night. Jinguji sees only silhouettes of the crowd and judges again that witnesses are unlikely; his hunch was wrong. He muses about youth and age, notes foreign street vendors, and leaves.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Weary, observational, a little poetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "dry, resigned",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0036",
+   "mood": "plain",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0044",
+   "mood": "atmospheric",
+   "pacing_hint": "two plain observations"
+  }
+ ],
+ "invariants": [
+  "No witness or clue here; Masataka said he passed through this spot.",
+  "Foreign vendors sell accessories after dark."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勘 = hunch",
+   "subtext": "his guess about this place failed"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the city silently shows that people are only people"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "teasing Kuma about his age may soon stop being possible; 熊さん = Kuma"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "露天商 = street vendors",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

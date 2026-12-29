@@ -1,0 +1,28 @@
+{
+ "summary": "Title card: with the mystery of the key cleared up, the narrator arrives at Narita Airport. Narrator not named; context (S12_02, S12_03) makes it Yono.",
+ "tone_profile": "Yono first person (boku) inferred; neutral, concise.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "000",
+   "mood": "purposeful",
+   "pacing_hint": "single line"
+  }
+ ],
+ "invariants": [
+  "Narrator likely Yono (no pronoun in the box; confirmed by S12_02 using 僕).",
+  "Box 001 (０１２３４) is filler; ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yono (inferred)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The key's mystery is cleared' = Forensics identified it as a Narita locker key."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

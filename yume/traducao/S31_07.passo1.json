@@ -1,0 +1,138 @@
+{
+ "summary": "Outside the apartment building where Miki and Yuka live. Youko notes Miki's tension, the building, and the break-in; a few lines on going up for the cruise photo or leaving once she has it; travel prompt.",
+ "tone_profile": "Youko narrating: gentle concern for Miki, quiet fear of the break-in, restless urgency about the marina.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "uneasy",
+   "pacing_hint": "approach and description of the building"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "052",
+   "mood": "supportive",
+   "pacing_hint": "Miki and Youko talk; case branches by whether the photo is found"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "071",
+   "mood": "urgent",
+   "pacing_hint": "thoughts on the cruiser and marina"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "095",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Miki and Yuka live here; Youko has visited several times (017). Only Yuka's room was ransacked (020).",
+  "The burglary happened earlier today (004); the burglar is 何者か here: keep it neutral in narration.",
+  "Branches: before finding the photo, Miki is tense and Youko wants to go in; after finding it (caso 1/2), both want to return to the office; Youko will help tidy Yuka's room (044-048), and Yuka is expected back soon (047).",
+  "Youko remembers having seen a photo or magazine gravure of the marina at the office (065, 070)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何者か",
+   "subtext": "Someone broke in earlier today; neutral, no gender."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The building looked solid and built for women: a joke on the earlier sense of safety."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only one room was ransacked, so this was no ordinary burglar: first hint of motive."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そんなわけには…… = 'I can't let you'; Miki refuses Youko's offer to go alone and comes along."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki asks Youko not to leave her side."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki surprised that Youko came to the building when she said she was in a rush to go back to the office; Youko caught out (030)."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そう。 = short acknowledgment ('I see'/'right'); then agrees to go."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko: 'don't give up too easily, I guess'; the photo was found in the wreck of the room."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もうすぐ由香が戻ってくる = Yuka will come back soon (from the hospital). Hope, not a fact."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The photo matters this much, so Miki's pain is worth it."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生や熊野さん = the boss and Kumano."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,73 @@
+{
+ "summary": "Jinguji (narrator) stands at the Shinjuku bus loop on the morning of April 21 asking who knew about Yuka and Kawashima and where to find them. The player can look around, buy cigarettes, and pick a destination; the real one is Bun'ei University. Other choices (Alta, Koma Theater, office) only end in doubt.",
+ "tone_profile": "Jinguji dry and self-doubting; city description with a tired poetry; urgency about Yuka's clock in the repeated cigarette lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "restless, observant",
+   "pacing_hint": "short city looks, not hurried"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "093",
+   "mood": "urgent, self-critical",
+   "pacing_hint": "cigarette beats, then destination choices"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense; general truths about Shinjuku (haze, blue sky a few times a year) may be present tense.",
+  "ロータリー = Bus Loop (decision list); menu names keep the same English in every scene.",
+  "Yuka's life is being 'whittled away' by the minute; wasted investigation could cost her life (命取り).",
+  "032 only after he has visited Bar Kasumi; 034 refers to the reasoning done at the office after Kumano's report.",
+  "The goal: people who knew about Yuka and Kawashima; the woman behind PCD is not named."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'誰と誰がいる' = which people could have known about Yuka and Kawashima; no gender implied"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he feels tossed around by circumstances, like the cars looping"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Yuka's life",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "刻一刻と削られている = being whittled away moment by moment; 命取り = fatal (also pun on 命)",
+   "subtext": "repeated verbatim in S20_04 to S20_13; same English each time"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the time lost at the bar earlier; only shown if he went there"
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一抹の不安 = a faint unease",
+   "subtext": "he walks to a pointless destination; the 'doubt it will lead anywhere' tone repeats for every wrong choice"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

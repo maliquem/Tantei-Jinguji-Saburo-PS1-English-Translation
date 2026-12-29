@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji (narrator) stops on the street in front of the office building. With no PCD to cure Yuka, catching the real culprit is the last way to save her. He can look at the office window and shops, buy or fetch cigarettes, and choose a destination: back inside, Shinjuku West Exit, In Front of Alta, or Bar Kasumi (a detour he half knows is out of line).",
+ "tone_profile": "Jinguji dry, urgent, self-doubting; the bar temptation has a rueful edge.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "urgent, self-critical",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "066",
+   "mood": "restless, wry",
+   "pacing_hint": "look screens calm, cigarette beats routine"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "094",
+   "mood": "decisive, with a pang of guilt",
+   "pacing_hint": "choices; the bar branch lingers"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense.",
+  "No PCD can be recovered; the only way left to save Yuka is to catch the real culprit (001): keep 'real culprit' gender-neutral.",
+  "003 is only shown after he has already visited Bar Kasumi (he wonders why he went).",
+  "093-094 only after a first visit to the bar earlier in the day.",
+  "009 the silhouette of a woman in the office window is Youko (not the mystery woman)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he stops in front of the building on the street, not inside"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko (silhouette)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "女性 here is only Youko; no connection to the woman behind PCD"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he considers going back up to fetch spare cigarettes from the office"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "目的の場所 = Bun'ei University; the route via the West Exit stays vague"
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'time spent there sometimes sharpens my mind': his excuse for the bar; 092 覚悟を決め = he steels himself"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

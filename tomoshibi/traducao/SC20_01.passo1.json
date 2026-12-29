@@ -1,0 +1,50 @@
+{
+ "summary": "Character files for Youko Misono and Sanzou Kumano.",
+ "tone_profile": "Neutral, compact profile-card prose.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "informational",
+   "pacing_hint": "Youko card"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0017",
+   "mood": "informational",
+   "pacing_hint": "Kumano card"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0019",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "'Character File' header lines are pre-filled (Character File). Labels (Name/Occupation/Age/Birthday/Blood Type) sit in {c2}…{c0}. The kana reading line under each name has no Japanese-script equivalent: drop it. '/' in the source marks a line break inside one box.",
+  "Youko Misono, assistant at the Jinguji Detective Agency; 25; birthday 8/1; blood type A. Graduated from a Yokohama high school, entered an American university (foreign languages). Fluent in English, French, German, Chinese and more. Met Jinguji through an incident while in the US; reunited with him in Shinjuku after returning; became his assistant. Beyond languages, she has excellent sense and insight and often helps him.",
+  "Sanzou Kumano, Inspector, Yodobashi Police Station, Shinjuku, Metropolitan Police Department; 55; birthday 11/25; blood type O. Thirty years at Yodobashi; stubborn, responsible, craftsman-minded, humane; usually cheerful and always joking. Met Jinguji through a case four years ago; liked his character and keeps dropping by his office. Life goal: end crime in Shinjuku. Serious about work: never drinks within his jurisdiction (his motto)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kumano card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'職人気質の人情家' = a stubborn craftsman type with a warm heart."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Kumano card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'管轄では決して酒を飲まない' = never drinks in his own precinct (motto)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,74 @@
+{
+ "summary": "Koma Theater plaza. Look texts on Youko (strength behind a slender look), sky, theater, billboard; the usual small talk with Youko; ear-touch thoughts; menu to West Exit, Alta, Kabukicho, Yasukuni Street.",
+ "tone_profile": "Miki: grateful, wistful, quick; comic touches; casual with Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "wistful, observational",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "068",
+   "mood": "friendly, light",
+   "pacing_hint": "quick dialogue"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "096",
+   "mood": "anxious, hopeful",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "125",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. It is day 4 since Yuka vanished (088).",
+  "Miki and Youko have grown close; Miki wants the three of them together once Yuka is back (006-007).",
+  "Miki stopped here only in case Yuka happened to pass (070-071)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two kinds of kindness: Youko's unconditional kindness, and Yuka's kindness hidden behind strictness and teasing (厳しさと意地悪の裏). Miki likes both."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿コマ = the real Koma Theater; famous for enka-star plays (decision: Koma Theater).",
+   "subtext": null
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Youko (speaker tag says 美貴)",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "SPEAKER ERROR in the original: 063-065 and 068 are tagged 美貴 but are Youko's lines (same as S15_03/088-093). 066-067 are Miki's reply. Translate as Youko, 先生 = Boss."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "似てない = she and Yuka are not alike (in character, so they think differently)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

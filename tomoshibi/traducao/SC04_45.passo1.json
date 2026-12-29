@@ -1,0 +1,69 @@
+{
+ "summary": "Night version of the Hanazono Shrine scene with Nirasaki. Same conversation as SC04_41 (the Meiji-gumi, Imaizumi, gun smuggling, Hatayama, recent events), with lanterns and night shrine atmosphere.",
+ "tone_profile": "Dry noir; solemn night shrine; Nirasaki calm, exact.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "quiet",
+   "pacing_hint": "night shrine"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0022",
+   "mood": "wary",
+   "pacing_hint": "smoking beats; reading Nirasaki"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0042",
+   "mood": "atmospheric",
+   "pacing_hint": "lanterns, vermilion shrine, silence"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0095",
+   "mood": "controlled",
+   "pacing_hint": "same conversation as SC04_41"
+  }
+ ],
+ "invariants": [
+  "Nirasaki says he has been with the Meiji-gumi since high school and it is like a real family (0060).",
+  "About Imaizumi: the old man's right arm, indispensable, looks after people (0065-0066).",
+  "Nirasaki has not heard of gun dealing in Shinjuku; a new route has not been brought in for years (0074-0076).",
+  "He keeps a kid named Hatayama, a former teamer, usually around the downtown Kabukicho (0080-0087).",
+  "If there were gun dealing on their turf, trouble would be certain; Jinguji thinks he glimpsed something like a smile (0092-0094).",
+  "Jinguji judges that Nirasaki says the right thing and shows little feeling (0061-0062, 0067-0068). Play him straight: no hint that he knows more.",
+  "Nirasaki remembers Jinguji from the Meiji-gumi office (0049-0050)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "灯篭 = stone lantern",
+   "subtext": null
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": "courteous, flat",
+   "register_shift": null,
+   "idiom_or_pun": "穏やかじゃありません",
+   "subtext": null
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only Jinguji's impression: something like a smile; do not state it as fact."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

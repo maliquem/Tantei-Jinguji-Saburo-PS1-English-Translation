@@ -1,0 +1,49 @@
+{
+ "summary": "Youko, narrating, in front of the Jinguji Detective Agency. Hub with destinations and Look boxes about the shabby old building and her second-floor office; she still feels she must find Kouichi Sakai quickly.",
+ "tone_profile": "Youko: gentle, wry self-doubt about the building; trailing off.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "restless",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "016",
+   "mood": "determined",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "022",
+   "mood": "fond, rueful",
+   "pacing_hint": "Look boxes stand alone"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; the office is on the second floor of an old building.",
+  "She wants to move to a newer place but is fond of this one; keep the wavering."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "020",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": "from doubt to acceptance",
+   "idiom_or_pun": null,
+   "subtext": "Looking again she wavers, then decides 'no, this place suits us' (いえ……これがいいんだわ)."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A new office in Shinjuku would cost a fair amount; trails off on the money worry."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

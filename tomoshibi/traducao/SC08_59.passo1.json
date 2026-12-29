@@ -1,0 +1,54 @@
+{
+ "summary": "Outside Times Square, the shop: shoppers on the terrace; he thinks he sees Iwatani in the entrance, then realises it is a mistake; a sign photo of a man makes him look for resemblances.",
+ "tone_profile": "Dry, wary, a little frayed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0039",
+   "mood": "idle",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0060",
+   "mood": "uneasy",
+   "pacing_hint": "surroundings, entrance mistaken sighting, sign"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0006: customers leave smiling, satisfied (the Japanese has a typo, 満俗 for 満足).",
+  "0046-0052: he thinks he sees Iwatani, then sees it is a stranger; the text is about his nerves.",
+  "0059-0060: even a men's clothing sign photo makes him search for Iwatani's likeness; it is just a signboard."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "満俗 (typo for 満足) = satisfied",
+   "subtext": null
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he realises his mistake; keep the beat short"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he admits he may be impatient"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

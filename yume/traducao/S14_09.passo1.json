@@ -1,0 +1,140 @@
+{
+ "summary": "Youko goes into the Yuka and Miki apartment living room with Miki. Look boxes on Miki, the table, a scrap of paper that turns out to be Miki's note to Yuka. Small talk: who cooks (Yuka), Yuka's sweets, Miki's meals, a sunny room. Youko's thoughts: the apartment is too big for Miki alone, Yuka did not run away.",
+ "tone_profile": "Youko: gentle, protective, a little humor (beakers and petri dishes). Miki: tired, then a sleepy smile. Note: cheeky, childish, signed by Miki.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "quiet, tender; small discovery of the note",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "047",
+   "mood": "warm domestic chat, light humor",
+   "pacing_hint": "relaxed dialogue"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "062",
+   "mood": "worried, resolved thoughts",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "095",
+   "mood": "Miki's note (comic and poignant), menus",
+   "pacing_hint": "the note in four short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Yuka is missing; Youko is sure it is not a runaway: something beyond Yuka's control keeps her away (059). Keep that as vague as the original.",
+  "Yuka cooks; Miki is no cook and eats store-bought food alone (025-036). Yuka made sweets since high school.",
+  "The note on the table is Miki's message to Yuka, left in case she returns: 'To Sis: Where have you been all this time! I've been so worried! When you get back, don't go anywhere, call Jinguji's office! And treat me to sushi!! Miki'. It appears word for word again in S15_00/036-039 (Miki's POV). Keep both identical. Spoken-quote rule: open quote in each box, close in the last.",
+  "Sushi stays sushi.",
+  "Yuka once grumbled that Miki leaves her things strewn about (052); the flat is now unusually tidy, perhaps cleaned after Yuka vanished (053).",
+  "Target names fixed (Table, Scrap of Paper, Note, Miki; menu: Yuka's Room, Miki's Room, Go Outside, Stay Here)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She keeps scanning for signs Yuka came back."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even at home she cannot relax, because it is Yuka's home too."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She finds a scrap of paper on the table; the next boxes show it is Miki's note."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She read it without asking; guilty, so she decides to pretend she did not notice (020)."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん = Yuka",
+   "subtext": "She keeps it tidy so Yuka will not scold her again."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle, joking",
+   "register_shift": null,
+   "idiom_or_pun": "ビーカーとかシャーレで作っていそう = as if she'd cook in beakers and petri dishes",
+   "subtext": "Yuka's chemistry side. It is a joke, keep it funny."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eating alone, she does not care what she eats."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "散らかしっぱなしでしょうがない = (Yuka said) she can't help leaving things lying around",
+   "subtext": "Youko wonders if Miki tidied up after Yuka vanished."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "察するに余りある = more than I can fully imagine",
+   "subtext": null
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "家出 = running away from home; 不可抗力 = circumstances beyond her control",
+   "subtext": "Youko rejects the runaway idea. Do not say what the force is."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Miki (writer of the note)",
+   "addressee": "Yuka",
+   "register_level": "casual, sisterly, cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "おねえちゃん written in hiragana; ミキ and スシ in katakana",
+   "subtext": "A child-like, scolding, loving note. The sushi demand is the joke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

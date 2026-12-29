@@ -1,0 +1,90 @@
+{
+ "summary": "Imaizumi's room: in some branches he found the Fulkian broker in his schedule; in others Jinguji reports that Isozaki, a punk, attacked Masataka with a knife on Nirasaki's orders and that Nirasaki says Masataka made a pass at his woman. Imaizumi is ashamed and promises to scold him. Q&A on Nirasaki, the code, and the case.",
+ "tone_profile": "Courteous, steady; Imaizumi proud when he has found something and mortified when told about Nirasaki.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0084",
+   "mood": "businesslike",
+   "pacing_hint": "quiet beats with smoking and items"
+  },
+  {
+   "start_line_id": "0085",
+   "end_line_id": "0136",
+   "mood": "cooperative",
+   "pacing_hint": "Imaizumi answers carefully"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0247",
+   "mood": "grave then dry",
+   "pacing_hint": "report on the attack, then questions"
+  }
+ ],
+ "invariants": [
+  "Masataka was attacked by a man with a blade and nearly killed; the attacker, Isozaki, said he was told to; the one who gave the order is Nirasaki.",
+  "Nirasaki's stated reason: Masataka touched his woman, so he scared him. Jinguji doubts it is the real motive; he only wants Masataka safe and asks Imaizumi to watch Nirasaki.",
+  "Imaizumi will confirm with Nirasaki and scold him; his own oversight was lax; the loss of face is his; he will greet Masataka.",
+  "Jinguji asks that nothing rough be done.",
+  "Nirasaki rarely mixes with others and is often alone at shrines.",
+  "The Meiji-gumi's unwritten code: loyalty to the old man, jingi toward others, giri and ninjo toward the world; guns are forbidden and civilians left alone.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0125",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": "drops to アタシ",
+   "idiom_or_pun": null,
+   "subtext": "Sheepish: he should have remembered more"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "plain, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "知り合い = Masataka"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "plain, firm",
+   "register_shift": null,
+   "idiom_or_pun": "手を出した = made a move on, in a loose sense",
+   "subtext": "Nirasaki's 'woman' is his girlfriend; her identity is left open"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "悪戯にしちゃ度が過ぎる = a prank gone too far",
+   "subtext": "He is downplaying it to himself"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "堅気さん = civilians",
+   "subtext": null
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "仁義 / 義理 / 人情 = the old yakuza code",
+   "subtext": "Use plain English: loyalty, honor, obligation, human feeling"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

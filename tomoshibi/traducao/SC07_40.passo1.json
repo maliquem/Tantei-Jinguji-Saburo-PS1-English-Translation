@@ -1,0 +1,125 @@
+{
+ "summary": "Inside the Kanto Meiji-gumi office. Mizuno (or Washizawa, if Mizuno is absent) is there. Mizuno apologizes for the trouble, shoulders responsibility as one of the Three, and says he'd like to storm in himself but will leave it to Jinguji and the cops. Asked about the hideout: it is the East Exit Sachisou, a shabby apartment slated for demolition, right under their noses; Soejima is watching it and will withdraw when Jinguji comes. Jinguji decides to tell Kuma first. Mizuno also tells how Youko came by, and Washizawa gives his promises. Imaizumi is in the back room.",
+ "tone_profile": "Mizuno: warm, blunt, rolling, western-Japan (Okayama) dialect, now humbled; Washizawa: terse, polite, low; Jinguji: dry, concise.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "tense, businesslike",
+   "pacing_hint": "entrance lines and smoke musings"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0098",
+   "mood": "grim, candid",
+   "pacing_hint": "Mizuno's answers in short rolling lines"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0126",
+   "mood": "formal",
+   "pacing_hint": "exit and Washizawa's brief resolutions"
+  }
+ ],
+ "invariants": [
+  "0075: the hideout is the {c1}East Exit Sachisou{c0} (幸荘), an apartment to be demolished; Nirasaki's lot are lying low there. Soejima is posted as a lookout.",
+  "0081: Hatayama and Shima (Mizuno's own man, lost through Mizuno's poor discipline) sided with Nirasaki.",
+  "0067-0069: Mizuno blames himself; being called one of the Three had gone to his head.",
+  "0084: Imaizumi leads; Mizuno and Washizawa are ready to give their lives to rebuild the gang.",
+  "0088-0093: Youko has called on Mizuno several times and impressed him; she'd have found the hideout herself, but he stopped her.",
+  "0098: Jinguji must talk to Kuma before going in."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "polite, dialect",
+   "register_shift": null,
+   "idiom_or_pun": "お世話かけやす = sorry for putting you to trouble",
+   "subtext": "A humbled yakuza thank-and-apology."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "warm, western dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have all of them figured out; ask me anything.' No phonetic dialect in English."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "blunt, hearty",
+   "register_shift": null,
+   "idiom_or_pun": "灯台下暗し = it is darkest under the lighthouse (right under our noses)",
+   "subtext": "He is chagrined it took so long."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Soejima",
+   "addressee": null,
+   "register_level": "yakuza jargon",
+   "register_shift": null,
+   "idiom_or_pun": "ハケる = slip away / clear out",
+   "subtext": "Soejima will withdraw when Jinguji arrives, so the police can move in."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "polite, dialect",
+   "register_shift": "uses 俺 once",
+   "idiom_or_pun": null,
+   "subtext": "Shima is Mizuno's own man, not Nirasaki's."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "bluff",
+   "register_shift": null,
+   "idiom_or_pun": "ライオンがネズミに噛みつかれた = a lion bitten by a mouse",
+   "subtext": "Brave front over real worry."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "polite, dialect",
+   "register_shift": null,
+   "idiom_or_pun": "女だてらに = for a woman (1990s attitude)",
+   "subtext": "He apologizes for the phrase as he says it; keep the attitude, not a modern fix."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "embarrassed",
+   "register_shift": "cuts himself off",
+   "idiom_or_pun": null,
+   "subtext": "He envies Jinguji having such a pretty assistant, then catches himself."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "stock yakuza courtesy",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れさんです = thanks for your trouble (a stock farewell)",
+   "subtext": null
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": "terse",
+   "register_shift": null,
+   "idiom_or_pun": "俺の目が黒いうちは = as long as I'm alive and watching",
+   "subtext": "A vow."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

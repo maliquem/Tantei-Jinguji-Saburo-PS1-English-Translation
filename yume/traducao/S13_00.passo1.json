@@ -1,0 +1,128 @@
+{
+ "summary": "19 April, 10:30 a.m., second day of the investigation. Jinguji returns to Bun'ei University to find Kawashima, the man who had trouble with Yuka and is lost in drugs. After finding nothing he decides PCD must be investigated elsewhere and leaves; recap offered up front.",
+ "tone_profile": "Tired, dry, stalled; frustrated by lack of leads; cigarette gags.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "terse",
+   "pacing_hint": "recap of day one, short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "019",
+   "mood": "determined",
+   "pacing_hint": "title card and plan"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "045",
+   "mood": "flat",
+   "pacing_hint": "looks at gate, buildings, students"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "084",
+   "mood": "dry",
+   "pacing_hint": "cigarette variants, thinking aloud"
+  },
+  {
+   "start_line_id": "085",
+   "end_line_id": "138",
+   "mood": "restless",
+   "pacing_hint": "items and moves; decision to leave"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (first person, 俺), past tense; terse, dry; polite 'I' with strangers.",
+  "Day two of the investigation; yesterday gave only Kawashima (who had feelings for Yuka and, earlier, trouble with her) and the idea that PCD may be a chemical (can be wrong).",
+  "Kawashima was on campus lost in drugs and could not talk yesterday; Jinguji wants him today.",
+  "Associate Professor Oomori said she had never heard of PCD (056); keep it plain, no suspicion.",
+  "Only one more place might answer what PCD is if it is chemical (Forensics); do not name it.",
+  "The PCD scrap came from Yuka's place; quote it as “PCD”."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "由香に好意を持っていた = Kawashima had a crush on Yuka / liked her."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Title card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Date and time stamp: April 19, 10:30 a.m.; set as a caption."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "過去に由香とトラブっていた = once had trouble with Yuka; heard about Kawashima, not from him."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "薬にふけり = lost in drugs",
+   "subtext": "Unable to talk."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only information from the university: Associate Professor Oomori's talk."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "聞き覚えはない = says it does not ring a bell."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One more place can answer if PCD is chemistry (forensics lab); stay vague."
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Oomori's account made PCD more puzzling, nothing more."
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もう一人の化学のエキスパート = another chemistry expert (outside the university)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

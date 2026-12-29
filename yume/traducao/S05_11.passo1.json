@@ -1,0 +1,46 @@
+{
+ "summary": "Night, the housing-estate area. Jinguji finds the dark road empty and uncanny, hopes the case will not turn nasty, and chooses where to go next.",
+ "tone_profile": "Jinguji: low, alert, dry, a little uneasy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "050",
+   "mood": "uneasy, quiet",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "064",
+   "mood": "neutral menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. Night, residential area of housing blocks (団地), deserted, many dark corners.",
+  "Case 1: he has already checked this area earlier.",
+  "No cigarettes / he lights one: both cases exist. Phone is off during the job.",
+  "044: he does not think the culprit is that careful.",
+  "Destinations: the crossing near the client's home, the client's neighbourhood, a children's park ahead, or stay."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "野放し = left loose",
+   "subtext": "Dark and empty: perfect for perverts to roam free."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nobody is hiding; but he doubts the culprit would be that cautious."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

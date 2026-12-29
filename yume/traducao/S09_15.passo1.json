@@ -1,0 +1,95 @@
+{
+ "summary": "Jinguji's private room behind the office, at night. He looks over the room, window and desk, takes a new pack of Marlboro, smokes and waits for Youko and Miki. Notebook-scrap menu; choices to stay or return to the office.",
+ "tone_profile": "Relaxed, dry, private; fond of his own mess; self-mocking about smoking and the impulse buy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "relief",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "020",
+   "mood": "cozy, a little untidy",
+   "pacing_hint": "short narration boxes"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "041",
+   "mood": "waiting, smoky, mild guilt",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "069",
+   "mood": "menu texts, restless",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; Youko rarely enters this room (a rule): it is shabbier than the office.",
+  "The window shows neon; it is evening/night in Shinjuku.",
+  "The ebony desk was an impulse buy after a fee was paid; Youko scolded him.",
+  "New Marlboro is taken from the drawer; later lines say he has smoked too much and has a sore throat.",
+  "手帳の切れ端 = scrap torn from a notebook page, found at Yuka's home (062); only PCD written on it. Keep colour out.",
+  "Lines marked = or ⇒ come from S09_14; 'Office' and 'Private room' choice texts use the same names everywhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is a rule that Youko doesn't come in; the room is untidy for it."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どやされた = got a loud scolding",
+   "subtext": "He bought the desk on impulse the day the investigation fee reached the bank."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Murmur of pleasure when smoking, then 032 corrects himself."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decides not to smoke any more."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "PCD with trailing ………: he stares at the scrap."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Scrap was found at Yuka's home; presumably torn from a notebook page; 'presumably' is his guess."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

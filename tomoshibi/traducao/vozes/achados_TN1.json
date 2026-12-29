@@ -1,0 +1,62 @@
+{
+ "SC05_05/0028": {
+  "antes": "The lab results would be in by tomorrow.",
+  "fix": "The forensics results would be in by tomorrow.",
+  "motivo": "鑑識の結果 (forensics); as outras 9 caixas dizem \"forensics results\", estas diziam \"lab\"",
+  "certeza": "alta"
+ },
+ "SC05_05/0047": {
+  "antes": "The lab results ought to be in by now.",
+  "fix": "The forensics results ought to be in by now.",
+  "motivo": "鑑識の結果: mesma coisa (forensics results) em SC05_20/0032, SC05_37/0022, SC05_52/0015",
+  "certeza": "alta"
+ },
+ "SC05_10/0106": {
+  "antes": "Until the lab results came back, I'd canvass the Meiji-gumi men again.",
+  "fix": "Until the forensics results came back, I'd canvass the Meiji-gumi men again.",
+  "motivo": "鑑識の結果: \"lab\" aqui, \"forensics\" em SC05_20/0032 e SC05_53/0005",
+  "certeza": "alta"
+ },
+ "SC05_13/0023": {
+  "antes": "The lab should have its results by now.",
+  "fix": "Forensics should have its results by now.",
+  "motivo": "鑑識も結果が出てる頃: 鑑識 = Forensics (departamento), como na carta de Kuma SC05_53/0084",
+  "certeza": "alta"
+ },
+ "SC05_13/0026": {
+  "antes": "Until the lab results came in, I'd go question the Meiji-gumi men again.",
+  "fix": "Until the forensics results came in, I'd go question the Meiji-gumi men again.",
+  "motivo": "鑑識の結果: mesma frase de SC05_10/0106 com outra palavra",
+  "certeza": "alta"
+ },
+ "SC05_23/0037": {
+  "antes": "The lab results should be in by now.",
+  "fix": "The forensics results should be in by now.",
+  "motivo": "鑑識の結果: \"lab\" aqui, \"forensics\" em SC05_20/0032",
+  "certeza": "alta"
+ },
+ "SC06_03/0069": {
+  "antes": "Come to think of it, I hadn't heard the forensic results on the new-model handgun yet…",
+  "fix": "Come to think of it, I hadn't heard the forensics results on the new-model handgun yet…",
+  "motivo": "鑑識の結果: \"forensic results\" aqui, \"forensics results\" nas outras 9 caixas",
+  "certeza": "media"
+ },
+ "SC04_00/0067": {
+  "antes": "Peering into the back, I could see the tin holding the yakitori sauce the place guarded like a family treasure.",
+  "fix": "Peering into the back, I could see the can holding the yakitori sauce the place guarded like a family treasure.",
+  "motivo": "JP identico a SC03_52/0034 (缶 = can); aqui dizia \"tin\"",
+  "certeza": "alta"
+ },
+ "SC03_52/0011": {
+  "antes": "Fill your belly with good food, then sharpen your head with a good smoke. For me, that was the height of luxury.",
+  "fix": "After a good meal fills the belly, a good cigarette sharpens the head. It was the greatest luxury I knew.",
+  "motivo": "JP identico a SC04_00/0011 (só ぜいたく/贅沢 muda); as duas cenas no mesmo izakaya diziam a frase de dois jeitos. Usa a forma mais curta (SC04_00 passaria de 110 letras se fosse o contrario)",
+  "certeza": "media"
+ },
+ "_duvidas": [
+  "Preço do cigarro: '¥280' em SC03_27/0004 e SC03_31/0002; '280 yen' em SC03_59/0003, SC04_26/0011, SC04_55/0002, SC05_25/0008 (JP sempre ２８０円). Escolher uma forma e uniformizar (decisão dela).",
+  "Marlboro: 'pack of Marlboros' 24x e 'pack of Marlboro' 34x nos 6 arquivos. Ambos corretos em inglês; só uniformizar se ela quiser.",
+  "Original incoerente (manter): SC05_10/0351 'East Exit ticket gate' (東口改札) x SC05_10/0423 e SC05_65/0000 'underground ticket gate' (地下改札) para o mesmo banheiro onde Masataka foi atacado.",
+  "SC04_33/0015 'two or three years older than me' x SC04_33/0043 'about my age': já está assim no japonês (二つか三つ上 / そう変わらない), manter."
+ ]
+}

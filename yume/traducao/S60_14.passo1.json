@@ -1,0 +1,28 @@
+{
+ "summary": "A drawer of notebooks and memo pads: no pink slip.",
+ "tone_profile": "Dry noir narration, short sentences; Jinguji's plain observation of objects, mild self-mockery. Each search ends on a fixed beat of three ellipses ('…', '……', '………') used as the search animation, then the result. Cases (caso n/m) are variants shown on repeat visits; later cases grow impatient or terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "patient",
+   "pacing_hint": "search beats"
+  }
+ ],
+ "invariants": [
+  "Jinguji is in Yuka's room (first visit) looking for the pink scrap of paper Miki mentioned (ピンク色の紙切れ, the one with PCD on it). Do not name PCD or its content in these boxes.",
+  "005: 'the pink scrap Miki mentioned' (美貴の言う): Miki told him about it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Miki (said it)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The slip is known from Miki's account."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

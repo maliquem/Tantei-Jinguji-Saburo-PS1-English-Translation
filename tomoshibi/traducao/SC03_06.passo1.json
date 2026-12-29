@@ -1,0 +1,53 @@
+{
+ "summary": "Bar Kasumi, a quiet moment. Kasumi sits on a stool beside Jinguji and recalls the day he first came to the bar; he remembers it too and notes it has been six years.",
+ "tone_profile": "Soft, nostalgic, restrained; Kasumi gentle and wistful, Jinguji self-mocking about sentiment.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "wistful, tender",
+   "pacing_hint": "slow; Kasumi's trailing sentences"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0007",
+   "mood": "reflective, wry",
+   "pacing_hint": "short narration, a small self-deprecating turn"
+  }
+ ],
+ "invariants": [
+  "Kasumi is the speaker at 0001-0004; the day she means is the day Jinguji first came to the bar and they drank together.",
+  "Six years have passed since then (0006).",
+  "No romance is declared; the feeling is understated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "身を乗り出す = leaning out over the counter",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji (musing aloud)",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "いつまで、こうしていられる = 'how long can this go on' ",
+   "subtext": "Wistful worry that these quiet evenings may not last."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "柄にもなく = out of character; 感慨にふける = indulge in sentiment",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

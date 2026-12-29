@@ -1,0 +1,130 @@
+{
+ "summary": "Inside Times Square's travel goods section Jinguji finds Masataka and Shouka shopping; Shouka is leaving Japan tomorrow and has not packed, and Masataka tags along, restless and sulky. If they are not there, a clerk greets him and the section is just described. Smoking boxes, notebook, targets (Interior, Merchandise, Exit, Masataka, Shouka, Shelf, Clerk) and exits.",
+ "tone_profile": "Light and comic. Masataka: sulky-eager puppy; Shouka: gentle, unhurried, a little amused. Jinguji: indulgent and dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "light",
+   "pacing_hint": "finding the pair or the empty shop; smoking"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0054",
+   "mood": "neutral",
+   "pacing_hint": "notebook, interior, exit choices"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0074",
+   "mood": "comic",
+   "pacing_hint": "Masataka and Shouka; the trip"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0089",
+   "mood": "neutral",
+   "pacing_hint": "shelf and clerk"
+  }
+ ],
+ "invariants": [
+  "Shouka leaves Japan tomorrow (明日日本を発つ) and has not packed yet. The destination is not named here: keep it unnamed.",
+  "She decided on the trip before she met Masataka (0073); Masataka wants her to skip it and play with him, half-joking.",
+  "Shouka says she will bring Jinguji's group souvenirs.",
+  "Masataka calls her Shouka and says Mr. Jinguji; she calls him Masataka and Mr. Jinguji.",
+  "Jinguji will not smoke in the store; he waits until he is outside."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Masataka and Shouka together",
+   "addressee": "Jinguji",
+   "register_level": "casual, cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both say it at once: a duet, not one speaker."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "売れない探偵 = a detective who doesn't sell, i.e. broke",
+   "subtext": "Wry self-mockery: the only one prowling the shelves with a sour face is some struggling detective."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji (muttered)",
+   "register_level": "casual, whining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He means Jinguji is the only one who shares his feelings (both bored by shopping) and he will be left alone; Shouka does not hear it."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She half-heard something and asks 'what?'"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いいコンビ = good partners, a good pair",
+   "subtext": "They have become a comfortable pair."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji (muttering)",
+   "register_level": "casual, whining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Complaint about women's shopping taking forever, said under his breath; Shouka overhears, he covers at 0062."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Overly sweet cover-up; Jinguji is amused."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual, whining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "だから = 'so in that case': he asks her to skip the trip and play with him."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks if Masataka is against her trip."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The trip was decided before she knew Masataka: gently says it is not about him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

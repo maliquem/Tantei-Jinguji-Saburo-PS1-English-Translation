@@ -1,0 +1,114 @@
+{
+ "summary": "Jinguji looks over Kawashima's kitchen before the crime-scene check is finished: fridge, microwave, sink, kettle, spice rack. Nothing odd; it shows how little the man cooked or ate at home.",
+ "tone_profile": "Dry, tired, observational; short sentences; small bachelor-life jokes; one flash of Jinguji's own past in New York. Narration only.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "dry, idle",
+   "pacing_hint": "fridge: stays closed, PCD guess lands last"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "014",
+   "mood": "wry",
+   "pacing_hint": "microwave and sink: two or three short lines each"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "021",
+   "mood": "wry, then a quiet beat",
+   "pacing_hint": "kettle; 021 is a silence"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "026",
+   "mood": "flat",
+   "pacing_hint": "spice rack: dust, nothing odd"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, in Kawashima's apartment (a man who lived alone). The crime-scene check is not done yet, so he does not open the fridge (003-004).",
+  "005: the PCD was probably also kept in this fridge. Guess, not fact; PCD stays three bare letters.",
+  "007 and 018 are the same remark about a microwave and a kettle (018 adds 'a man living alone'); keep the echo.",
+  "008: the microwave in Jinguji's office has many functions; this one only heats.",
+  "019: Jinguji himself once lived on coffee alone for days in New York.",
+  "020 wonders about Kawashima's diet in the past tense; do not say he is dead or alive.",
+  "Past tense for what he does and sees; present only for general truths (017, 025)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji guessing",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "PCDも = the PCD too, besides ordinary food; だろう = probably",
+   "subtext": "the fridge may have held the drug"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "not so much clean as showing no sign of use",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kawashima / bachelors in general",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "男の一人暮らし = a man living alone",
+   "subtext": "shrug: what do you expect"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "general truth, present",
+   "register_shift": null,
+   "idiom_or_pun": "お湯と電子レンジ = hot water and a microwave: instant and ready-made food",
+   "subtext": null
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "echo of 007; 男の added",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his own past; hints at a lonely stretch"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "past-tense wondering, no verdict on his fate",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "香辛料 = spices; the only one a man living alone uses is pepper",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

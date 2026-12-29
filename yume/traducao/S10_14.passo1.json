@@ -1,0 +1,97 @@
+{
+ "summary": "Youko narrates. Inside the campus near the bulletin board. Youko and Miki plan where to look for chemistry information, with Miki worried about the Boss's reaction and about Yuka. Late variants show them tired at dusk.",
+ "tone_profile": "Warm and encouraging; Youko tries to look steady for Miki's sake. Small wistful details.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "045",
+   "mood": "observant, wistful",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "074",
+   "mood": "reassuring, tender",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "075",
+   "end_line_id": "134",
+   "mood": "reflective, then menu text",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Youko narrates. She has an alma mater (020, an old university) and knows American university bulletin boards (035); add no details about where or when.",
+  "Miki has not met Jinguji and fears he will be angry that she wants to help; Youko says he would at most warn her about danger and is not that scary a person (047-051).",
+  "Youko hopes Jinguji will allow Miki to help (009-010).",
+  "Youko has not met Kawashima and knows only the name through the boss (094): 'a person called Kawashima'.",
+  "Bulletin board is 掲示板 = bulletin board."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "020",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "母校 = alma mater",
+   "subtext": "This building reminds her of her own old university."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compares Japanese notice boards (administrative) with US universities, where students can use boards themselves; she knows US campuses from experience; do not add detail."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Afraid of being scolded; she trusts Youko with it."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "reassuring",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We're professionals, after all': a mild boast to calm her."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "teasing, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki has just come off studying for entrance exams, so she hasn't used her body; playful, not unkind."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From tomorrow on she will need to work harder; a hint that Miki is now part of the team."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Youko about Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = the boss; she wonders if he managed to meet Kawashima. Youko does not know who Kawashima is beyond the name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

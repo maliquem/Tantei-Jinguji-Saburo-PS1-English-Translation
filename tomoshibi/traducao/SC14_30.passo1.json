@@ -1,0 +1,99 @@
+{
+ "summary": "Jinguji deduces from the empty converter and plug packs in Shouka's room that she bought them new for an overseas trip, and narrows her destination using the voltage and plug labels to Europe or the Middle East; he cannot choose between them.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0017",
+   "mood": "probing",
+   "pacing_hint": "what the empty packs mean, a few foolish slips"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0027",
+   "mood": "deducing",
+   "pacing_hint": "bought new, overseas use"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0032",
+   "mood": "deducing",
+   "pacing_hint": "reading the labels"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0056",
+   "mood": "testing his memory",
+   "pacing_hint": "destination options, why he cannot pick one"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0080",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Shouka's room was searched while she is away on the trip (0004). Empty packs of a voltage converter and a plug adapter were in the room (0004); so the items themselves: taken on the trip (right; wrong: thrown away, lent to someone, used in her room).",
+  "The goods were bought new for this trip (right; wrong: owned for a long time, 0013-0014): you don't throw the packs out now if you had them for ages (0025). They are overseas-travel goods (right; wrong: domestic use, since no voltage conversion is needed in Japan, 0021).",
+  "Shouka had not been told her destination, so only the converter and plug types were specified; on a trip of about a week you can manage without them, so she would not bring them unless she knew they would work there (0027).",
+  "Converter pack: for 220-240V areas, used mainly in Africa, Europe and the Middle East (0029). Plug: 'SE type', for Europe, the Middle East, Asia and Latin America (0030). The overlap narrows the destination to two places (0031).",
+  "Answer: Europe and the Middle East (first answer and the second; the other options are Africa, America, Asia, nothing more). He cannot narrow further without more information (0045, 0055-0056). Wrong picks end with a joking gut-feeling line: 'Africa / America / Asia, my gut says so' (0049-0054), which is not a deduction.",
+  "Keep voltage and plug labels exact: 220~240V, SE type.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Shouka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouka is away on the trip; her destination is the puzzle. Do not name any country."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ",
+   "subtext": "Series stock phrase (Good grief)."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Shouka (not told where)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was probably given only the converter and plug types."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＳＥタイプ = 'SE type' plug (keep the letters)",
+   "subtext": null
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺の勘がそう言っている = my gut says so",
+   "subtext": "Self-mocking: a gut feeling is not what the accumulated clues say."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,68 @@
+{
+ "summary": "Kumano narrates. In front of Yodobashi Police Station after his reports. Depending on the branch Superintendent Ishizuka scolds him for riding every emotional high and low over one suspect. Flavor text for station and sky; menus to go inside, to In Front of Alta, or to Shinjuku Station West Exit.",
+ "tone_profile": "Kumano's tired resolve; Ishizuka is curt, cold, contemptuous.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "heavy, stung",
+   "pacing_hint": "Ishizuka's three lines are blunt; Kumano has no answer"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "041",
+   "mood": "reflective",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "106",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano.",
+  "Ishizuka (Superintendent) speaks only in 004, 006, 007; he addresses Kumano without honorific, gruff.",
+  "Kumano says nothing back because he thinks of the pained faces of those he reported to."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "rude, commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Is the investigation going well?; sarcasm possible given his tone."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "一喜一憂 = swinging between joy and worry",
+   "subtext": "One suspect should not swing you up and down; 'get a grip' in 007."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "皆の辛そうな表情 = the faces of the people he reported to (Miki, Jinguji, Youko)."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He stops in his tracks (the stay option); not a mood line."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

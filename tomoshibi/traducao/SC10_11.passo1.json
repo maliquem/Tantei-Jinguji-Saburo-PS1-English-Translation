@@ -1,0 +1,111 @@
+{
+ "summary": "Morning in the shared room at the Hotel Maximilian. Masataka wakes Jinguji (or has been up already), then goes ahead to the lobby. Hub scene: smoke lines, inventory, Look at the room, Talk with Masataka (who says he has sorted himself out and will search hard today). Short and non-linear.",
+ "tone_profile": "Dry, sleepy Jinguji; light comic push-and-pull with a fresh, eager Masataka; warmth under the urgency. Smoke lines are quiet and small.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "groggy, amused",
+   "pacing_hint": "waking up, first words with Masataka"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0036",
+   "mood": "wry, small",
+   "pacing_hint": "smoke lines, each different"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0062",
+   "mood": "neutral",
+   "pacing_hint": "inventory, save, room, exit"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0078",
+   "mood": "warm, light",
+   "pacing_hint": "Masataka's pep talk and exit; he runs off to the lobby"
+  }
+ ],
+ "invariants": [
+  "Jinguji and Masataka share one room (small for two) at the hotel; Jinguji will be out most of the day.",
+  "Masataka's talk: arriving in Innsbruck stirred him up; nothing starts and nothing ends until he meets Iwatani; what he said yesterday is true; he does not want to regret anything again.",
+  "In the other Masataka talk he goes ahead to the lobby and says the others are waiting; Jinguji follows.",
+  "Jinguji gets a pack of Marlboro from his luggage (stash) when out; in other lines he is alone and smokes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "低血圧 = low blood pressure, said of a groggy morning person",
+   "subtext": "'やっぱ' = he knew already from the office days"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "よけいなお世話だ = mind your own business, said grumpily not angrily",
+   "subtext": null
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気が置けない = at ease with someone, no need to guard oneself (positive)",
+   "subtext": "Do NOT read as 'uneasy': he realizes he relaxes around Masataka"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "earnest, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What I said yesterday' refers to an earlier scene; keep it vague, do not add what he said"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "boyish, slangy (すっきりしちった)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is embarrassed and relieved after saying it all at once"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = Good grief (series phrase)",
+   "subtext": null
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "teasing, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jab at Jinguji's morning grogginess: actually get up"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "つむじ風 = whirlwind",
+   "subtext": "Plate error: the box is labeled Masataka but is narration (no 「」); translate as narration without quotes"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

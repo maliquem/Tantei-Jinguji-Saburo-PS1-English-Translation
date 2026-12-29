@@ -1,0 +1,93 @@
+{
+ "summary": "Character profile cards 01/12: Jinguji, Youko, Kumano, Miki. Each has name, age and job, then background lines.",
+ "tone_profile": "Menu/profile text: short, plain, friendly, neutral.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "neutral",
+   "pacing_hint": "Jinguji card"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "010",
+   "mood": "neutral",
+   "pacing_hint": "Youko card"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "016",
+   "mood": "neutral",
+   "pacing_hint": "Kumano card"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "025",
+   "mood": "neutral",
+   "pacing_hint": "Miki card, then finish/back options"
+  }
+ ],
+ "invariants": [
+  "Jinguji: 30, head of Jinguji Detective Agency; third son of Haruhiko Jinguji, head of the Jinguji conglomerate; dislikes taking over from his father; went alone to the U.S. after college; worked as a detective's assistant in New York; opened the agency in Kabukicho, Shinjuku.",
+  "Youko: 25, assistant; Yokohama high school; U.S. university, foreign languages; English, French, German, Chinese and more; met Jinguji over a case while in the U.S.; met again in Shinjuku after returning.",
+  "Kumano: 55, Inspector, Yodobashi Police Station, Shinjuku, Metropolitan Police Department; 30 years at Yodobashi; stubborn, responsible, craftsman type; cheerful and joking; met Jinguji because of a case four years ago; drops by the agency often.",
+  "Miki: 19, ronin, cram school student; second daughter of Mitsuo and Yoshiko Nagata, younger sister of Yuka Nagata; went 0 wins, 4 losses in this year's university entrance exams, so one year as a ronin; track in high school; her feelings show on her face; sharp-tongued to Yuka but respects and admires her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "所長 = head/director of the agency"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "貯える = to build up know-how"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "才女 = a gifted woman",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "職人気質の人情家 = craftsman at heart, warm to people",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "０勝４敗 = a win-loss record for exams; four attempts, none passed",
+   "subtext": "humorous sports metaphor"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "憎まれ口をたたく = says hateful things to her sister",
+   "subtext": "disrespect in words, admiration in her heart"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

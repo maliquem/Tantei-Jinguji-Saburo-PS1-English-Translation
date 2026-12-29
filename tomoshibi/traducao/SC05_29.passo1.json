@@ -1,0 +1,133 @@
+{
+ "summary": "Night in Kabukicho. Jinguji spots Hatayama, one of the men who chased Masataka, and questions him: first about the May 1 attack, then about Isozaki, whom Hatayama only half knows as a drifter who hangs near the office. Tip: Isozaki turns up in bar districts near the South Exit.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Hatayama: young, sullen, defensive, 'su' speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "neon-lit, wry",
+   "pacing_hint": "short narration lines"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0045",
+   "mood": "plain menu text",
+   "pacing_hint": "minimal"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0075",
+   "mood": "tense, sullen",
+   "pacing_hint": "Hatayama's short defensive lines; Jinguji calm"
+  }
+ ],
+ "invariants": [
+  "Hatayama is Nirasaki's junior (舎弟); he was one of Masataka's pursuers. He says Nirasaki has told him about Jinguji.",
+  "Isozaki is not one of the Meiji-gumi's men: he only loiters around their office. Hatayama avoids him because he looks dangerous.",
+  "Tip (colored keyword 飲み屋街 = bar district): Isozaki is often in the shady bar districts near the South Exit.",
+  "Hatayama saw nothing on May 1 (he was hanging around this area).",
+  "Hatayama assumes the question is about guns; Jinguji says it is something else today."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the day Masataka first came to the office' = the night of May 1; Hatayama was among those chasing him"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "舎弟 = junior brother, i.e. Nirasaki's junior man",
+   "subtext": "this guy = Hatayama"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "sullen, wary-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この前はどうも is awkward 'about the other time'; he is not truly thanking him"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he insists he knows nothing before being asked anything"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his excuse-making sounds childish"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he assumes this is the gun matter again"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出没 = haunts, turns up",
+   "subtext": null
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he barely knows Isozaki's name; the 'だっけ' is a real hesitation"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ウチの組の奴じゃない = not one of our outfit"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤバそう = looks sketchy or dangerous",
+   "subtext": null
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "keep {c1}...{c0} around 'bar districts'; 南口 = South Exit"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

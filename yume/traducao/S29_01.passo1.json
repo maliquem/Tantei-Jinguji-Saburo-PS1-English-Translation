@@ -1,0 +1,58 @@
+{
+ "summary": "Kumano, narrating, goes to the building's front door while he waits. The lobby has an auto-lock, the entrance light is feeble and the dark makes him feel watched. He rings Oomori's bell, with no answer, and handles his notebook, photos and MO. Then he decides whether to wait or move.",
+ "tone_profile": "Kumano narrating: grumbling about modern security, growing tension, tic of fiddling with his mustache.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "watchful, grumbling",
+   "pacing_hint": "the entrance, the light, the dark"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "067",
+   "mood": "idle, waiting",
+   "pacing_hint": "mustache and item text"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "105",
+   "mood": "patient, then resigned",
+   "pacing_hint": "ringing the bell"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi). Oomori is out; the bell goes unanswered.",
+  "The auto-lock entrance needs a room number to call a resident."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Feeling of being watched; he dismisses it ('surely not')."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Could Oomori be watching from somewhere? He admits there is no basis (020)."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His hands go cold from tension."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

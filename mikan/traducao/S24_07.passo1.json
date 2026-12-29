@@ -1,0 +1,336 @@
+{
+ "summary": "Jinguji drops by the agency at midday. Imaizumi, shot in the shoulder yesterday, is back as bodyguard and Youko is scolding him to go to hospital. Jinguji sides with Imaizumi, reassures Youko about Yono, and tells both what he learned (Maehara of Okayasu-gumi killed Ikegami and the donors; illegal transplants via Toua; sweep expected November 18). Youko scolds Jinguji for breaking his promise by sneaking into the gang. He decides to check Gotou's office at once.",
+ "tone_profile": "Warm, light comic domestic interplay (Youko's scolding, Imaizumi cornered) over a serious recap; dry narration with affection.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "surprise, admiration, gratitude",
+   "pacing_hint": "short bursts of dialogue, then a reflective close"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "049",
+   "mood": "calm, wry; menu flavor",
+   "pacing_hint": "short observation boxes"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "080",
+   "mood": "comic friction then concern",
+   "pacing_hint": "quick back-and-forth; Youko sulks"
+  },
+  {
+   "start_line_id": "081",
+   "end_line_id": "113",
+   "mood": "light, friendly, then conspiratorial",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "114",
+   "end_line_id": "152",
+   "mood": "sulk, then serious recap, then resolve",
+   "pacing_hint": "comic start; recap in plain summary; firm ending"
+  },
+  {
+   "start_line_id": "153",
+   "end_line_id": "168",
+   "mood": "affectionate",
+   "pacing_hint": "short asides"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), past tense. Dialogue lines 'Jinguji:' are him speaking; narration boxes use no quotes.",
+  "Jinguji calls Youko 洋子君 (Youko) and Imaizumi 今泉 (bare name). Youko calls him 先生 (Boss), Imaizumi calls her 洋子さん (Miss Youko) and him 神宮寺さん (Mr. Jinguji). Imaizumi says アタシ and ends lines with ネ/ョ.",
+  "Imaizumi was shot yesterday; bullet went clean through (told as shoulder in 004-006; narration elsewhere says arm: keep as written, never reconcile).",
+  "Youko is NOT asking for a bodyguard to leave out of dislike: she wants Imaizumi to go to hospital and rest; her scolding is concern.",
+  "'ウチのオヤジ' = Imaizumi's own boss in Meiji-gumi; Okayasu-gumi news is kept from everyone else.",
+  "Jinguji's recap: Imakura died in a traffic accident, Yono's house was set on fire, Imaizumi was hit; at Toua he found the Tanigawa-Gotou-Okayasu link; inside Okayasu-gumi he found the key information.",
+  "Maehara of Okayasu-gumi killed Ikegami (Gami) and the foreign donors; the gang smuggled Mursonese in and illegally transplanted their organs via Toua.",
+  "Sweep expected November 18 at Harumi, Okayasu-gumi's office and Toua General Hospital.",
+  "Yono is arrested as a suspect for Gotou's murder. It is noon; Jinguji has not slept since yesterday and decides to go to Gotou's office now.",
+  "Branch boxes are not read in sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ご心配おかけしました = sorry to have worried you."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous, loose",
+   "register_shift": null,
+   "idiom_or_pun": "運がいい = lucky",
+   "subtext": "Playing down the wound."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "外からは怪我してるように見えない…よけい好都合 = doesn't look injured from outside, which is all the better",
+   "subtext": "Enemies won't see he is hurt, so he is a better deterrent."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "yakuza",
+   "register_shift": "ヤロウ = rough word for the Okayasu men",
+   "idiom_or_pun": null,
+   "subtext": "Cannot rest while Okayasu-gumi may strike again."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "心配症 = worrywart",
+   "subtext": "Surprised Youko is fretting this much; guilt over the strain the case put on her."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "漢（おとこ）= a real man (written with the 漢 character)",
+   "subtext": "Admiration for Imaizumi's presence."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First-look branch: Jinguji does not yet know why she is angry."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, exasperated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is telling Imaizumi to go to hospital; wants the Boss to back her up."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ボディーガードを断っている = she is refusing the bodyguard (out of concern for him)",
+   "subtext": "Same box as 089."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "男の俺としては = speaking as a man",
+   "subtext": "He picks protection over Imaizumi's rest."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "我が意を得たりとばかり = as if hearing his own thought said aloud / feeling vindicated",
+   "subtext": null
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, sulky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're taking Imaizumi's side!'"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji and Imaizumi",
+   "register_level": "polite, sulky",
+   "register_shift": null,
+   "idiom_or_pun": "知りませんからね = I won't answer for it / don't come to me if...",
+   "subtext": "'Don't blame me if he gets shot again.'"
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Youko's concern",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ほこさき（矛先）が向く = her attention turned toward",
+   "subtext": "Jinguji is relieved she moved on from the bodyguard argument."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, reassuring",
+   "register_shift": null,
+   "idiom_or_pun": "手も届かない = out of reach",
+   "subtext": "Police custody is safer for Yono: the gang cannot reach him."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If he was set up, finding the trap is step one."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko says she does not need a bodyguard and tells him to go home."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "たいしたモン = quite something",
+   "subtext": "Admires him for breaking into a yakuza office alone."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "カタギにしとくのがもったいない = a waste to leave you as a civilian",
+   "subtext": "Flattery; implies he'd make a good yakuza."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Youko",
+   "addressee": "Imaizumi",
+   "register_level": "polite, sharp",
+   "register_shift": null,
+   "idiom_or_pun": "明治組に誘ってる = recruiting him into Meiji-gumi",
+   "subtext": "Jokingly alarmed; Imaizumi backs down."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "ウチのオヤジ = my own boss (Meiji-gumi oyabun)",
+   "subtext": "Keeps the Okayasu matter secret to prevent leaks."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, sulky",
+   "register_shift": null,
+   "idiom_or_pun": "知りません！ = I'm not listening / not speaking to you",
+   "subtext": "プイと = turning her face away."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, accusing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He promised her not to do anything dangerous, then broke into Okayasu-gumi."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Jinguji and Imaizumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "目と目で見えない握手 = a silent handshake with the eyes",
+   "subtext": "Two men united against Youko's scolding."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gami = Ikegami; first time the narration says Maehara killed him."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "密入国 = illegal entry (people smuggling)",
+   "subtext": "Smuggled Mursonese; illegal transplants via Toua."
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Though one complication has come up.'"
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "時間が立つ (original typo for 経つ)",
+   "subtext": "The scene may change as time passes."
+  },
+  {
+   "line_id": "161",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "カタなしだ = is no match for / is cut down to size",
+   "subtext": "Even a tough man is helpless against Youko's scolding."
+  },
+  {
+   "line_id": "162",
+   "resolved_subject": "Imaizumi / Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: you can't tell which of them is the bodyguard."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

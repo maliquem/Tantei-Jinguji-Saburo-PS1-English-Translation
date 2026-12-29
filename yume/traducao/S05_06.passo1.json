@@ -1,0 +1,55 @@
+{
+ "summary": "Daytime at the university bike park. Jinguji, a suited stranger, is noticed by students; he looks at motorbikes, recalls his youth and licence, wants a cigarette, and picks the next destination.",
+ "tone_profile": "Jinguji: relaxed, dry, a little nostalgic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "idle, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "065",
+   "mood": "neutral menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. Bright sunny day.",
+  "Students notice him because he is a man in a suit on campus; staff could be a problem.",
+  "He took a motorbike licence in his high school years; nowadays drives only a car.",
+  "No cigarettes / he lights one: both cases exist. The lab is in the classroom building.",
+  "Destinations: fountain, notice board, stay."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "students passing",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sees them in the window reflection as they pass, glancing at him."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "口寂しさをごまかす = pursing lips to cheat a craving",
+   "subtext": "No vending machine nearby; he fakes a smoke by pursing his lips."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His hand had started toward his pocket for cigarettes and has nowhere to go."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

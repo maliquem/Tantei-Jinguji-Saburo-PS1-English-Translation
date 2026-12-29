@@ -1,0 +1,475 @@
+{
+ "summary": "Case 1 opens on a quiet evening at the agency. Jinguji comes back from the private room after paperwork; Youko is in the back. Shouting and footsteps approach: two thugs (Hatayama on the left, Soejima on the right) chase a battered young man into the office and demand him. Jinguji, who half-knows Soejima from Imaizumi's place, talks them out; Soejima backs off with a warning. Youko tends the young man, who gives his name: Masataka Yagi. Smoking lines vary by the number of cigarettes.",
+ "tone_profile": "Dry first-person narration, wry and fond (Youko), tense but restrained when the thugs arrive; thug speech rough, Soejima curt but respectful to Jinguji, Youko warm and polite to Jinguji, gentle and plain to the wounded stranger.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "quiet, tired, wry",
+   "pacing_hint": "title card, cigarette musings, a vague unease about noise"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0063",
+   "mood": "calm, fond, rising unease",
+   "pacing_hint": "menu items, then Youko and the room; sound grows closer"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0087",
+   "mood": "tense",
+   "pacing_hint": "noise outside, confrontation, Jinguji recognizes Soejima"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0123",
+   "mood": "tense, dry",
+   "pacing_hint": "talk with Hatayama and Soejima; the thugs leave with a warning"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0140",
+   "mood": "relief, gentle",
+   "pacing_hint": "Youko tends the young man; he gives his name"
+  }
+ ],
+ "invariants": [
+  "Time/place: evening of the first day (the date uses {v}/{v}); the agency's main office in Kabukicho.",
+  "Beginning line is a title card: 'Beginning of Case' in full-width Latin plus the title 『静かなる夕べ』 (A quiet evening). Titles use “ ” in English, ASCII letters, no number on this card.",
+  "Jinguji first learns Hatayama's name when Soejima addresses him (0084) and recognizes Soejima by sight (0085-0087): before that they are only 'left thug' / 'right thug'.",
+  "Soejima belongs to the Kanto Meiji-gumi (underboss Imaizumi); Jinguji met him 'at Imaizumi's place' and says so with 確か = if I remember right.",
+  "Hatayama is hot-headed and would use the knife; Soejima restrains him. Both leave without the young man.",
+  "Jinguji keeps the young man 'on a whim', with a flicker of pity for someone beaten and exhausted: 0128-0130 hedge with 'maybe'.",
+  "What the young man did to provoke them is not stated. Jinguji's guess at 0133 (he picked a fight while drunk and got more than he bargained for) is only a guess, ending in といったところだろう.",
+  "The young man gives his name only now: Masataka Yagi. Jinguji does not yet know him.",
+  "Youko says nothing of what happened outside; she is more worried about the wounded man than scared. She calls Jinguji 'Boss'.",
+  "0072-0073: the coffee Youko offers is a hot drink: 'drank too much' is about coffee (and smoke), not alcohol.",
+  "Soejima's request at 0117-0118: tell the young man never to make trouble on their turf again, or they will need an apology to settle it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『静かなる夕べ』 = a quiet evening (literary たる form)",
+   "subtext": "Title card, no case number. Full-width Latin letters become ASCII."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一仕事を終え = finished a stint of work",
+   "subtext": "Paperwork day: see 0057."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ごっそり = a good lot of them",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has run out; this branch hears noise from outside."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この物音 = this noise (outside)",
+   "subtext": "Noise hints at trouble before the thugs arrive."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "妙な事になりそうだ = 'this is going to turn into something odd'",
+   "subtext": "Foreboding, not alarm."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こいつら = these guys",
+   "subtext": "In this branch the thugs are already in the room."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いざこざ = scuffles, trouble",
+   "subtext": "Resigned wryness about his neighborhood."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": "Hatayama",
+   "register_level": "calm, casual",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'for now, let's...'",
+   "subtext": "Trying to calm him down."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "rude, shouting",
+   "register_shift": null,
+   "idiom_or_pun": "っるせぇ = shut up (slurred)",
+   "subtext": null
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "聞く耳持たず = deaf to anyone",
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hears people and footsteps; drunks wander into this quiet corner now and then."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "挨拶もなしに帰宅するはずが…… (cut off)",
+   "subtext": "The sentence is interrupted by Youko appearing in 0051."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "奥にいたのか = 'you were in the back'",
+   "subtext": null
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "書類仕事 = paperwork",
+   "subtext": "He worked in his private room all day (0058)."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "こもりきり = shut in all day",
+   "subtext": null
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "飲み過ぎた = 'had too much'",
+   "subtext": "He means coffee today (not liquor)."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "吸われた = honorific passive of 吸う; 止めておいた方がいい = better to hold off",
+   "subtext": "Gentle reproach: he surely smoked a lot too. Subject of 'smoked' = Jinguji."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "また = 'again' (drunks cause trouble now and then)",
+   "subtext": null
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Hatayama (left thug)",
+   "addressee": "Jinguji",
+   "register_level": "rude yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "兄ちゃん = 'mister' / 'buddy' (rough); ガキ = 'brat' (the wounded young man)",
+   "subtext": "He demands the young man be handed over."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "話なんて関係ねぇ = 'we're not here to talk'",
+   "subtext": null
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Soejima (right thug)",
+   "addressee": "Hatayama",
+   "register_level": "curt, senior to Hatayama",
+   "register_shift": null,
+   "idiom_or_pun": "この人は…… (cut off)",
+   "subtext": "He recognizes Jinguji and stops Hatayama."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大見得を切った = made a bold show, struck a pose",
+   "subtext": "Refers to the two thugs' posturing."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕切っている = runs (this turf); 確か……はずだ = 'if I'm not mistaken'",
+   "subtext": "Imaizumi is underboss of the Kanto Meiji-gumi; 若頭 = underboss."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガンを飛ばす = glare someone down (slang)",
+   "subtext": null
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一度抜いたナイフは鞘へ戻せない = a drawn knife won't go back in its sheath",
+   "subtext": "Idiom for a man who can't back down without losing face."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "てめえ = you (insulting)",
+   "subtext": null
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama and Soejima",
+   "register_level": "mild, wry",
+   "register_shift": null,
+   "idiom_or_pun": "腕が立つ = a skilled fighter; 縁 = fate, a chance bond",
+   "subtext": "Modest: 'I don't know about being good with my fists, but we've met, so...'. 0111 is identical."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama and Soejima",
+   "register_level": "polite but pointed",
+   "register_shift": null,
+   "idiom_or_pun": "置いていってもらえると助かる = 'it would help if you left him here'",
+   "subtext": "A request that is not really a request."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Soejima",
+   "addressee": "Hatayama",
+   "register_level": "firm, senior",
+   "register_shift": null,
+   "idiom_or_pun": "この人のところでは = 'at this person's place'",
+   "subtext": "Don't cause trouble here: he knows Jinguji is connected to Imaizumi."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Hatayama",
+   "addressee": "himself / muttering",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "都合の悪い場所 = a place that's inconvenient for us",
+   "subtext": "He hates that the young man ran to a place they can't touch."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "多少落ち着いている = somewhat calmer than Hatayama",
+   "subtext": null
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": "Soejima",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "確か = 'if I remember right'",
+   "subtext": "Not certain they met."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful",
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり……でしたか = 'so it was you after all'",
+   "subtext": "He half-expected it."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Soejima",
+   "addressee": "Hatayama",
+   "register_level": "senior to junior",
+   "register_shift": null,
+   "idiom_or_pun": "お知り合い = acquaintance of Imaizumi; 腕が立つって噂 = rumored to be a strong fighter",
+   "subtext": "Warning Hatayama off."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful, firm",
+   "register_shift": null,
+   "idiom_or_pun": "顔を立てる = to save someone's face, to show respect",
+   "subtext": "He backs off out of regard for Jinguji."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful, menacing",
+   "register_shift": null,
+   "idiom_or_pun": "そいつ = the young man; シマ = turf; 叱り入れる = to give a talking-to",
+   "subtext": "Wants Jinguji to tell the kid not to cause trouble on their turf again."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful, menacing",
+   "register_shift": null,
+   "idiom_or_pun": "詫びを入れる = to make formal amends; 収まりつかねえ = 'it won't settle otherwise'",
+   "subtext": "A polite threat, not an apology."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful leave-taking",
+   "register_shift": null,
+   "idiom_or_pun": "失礼します = 'excuse me / I'll be going'",
+   "subtext": "Formal yakuza leave-taking."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Hatayama",
+   "addressee": "probably Masataka (possibly Jinguji)",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "てめぇ = you (insulting); ただじゃおかねえ = I won't let it go",
+   "subtext": "Ambiguous addressee: likely the kid, as a parting threat. Keep 'you' neutral."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "The young man",
+   "addressee": null,
+   "register_level": "weak, gasping",
+   "register_shift": null,
+   "idiom_or_pun": "助かった = 'I'm saved'",
+   "subtext": "Relief; a sigh, not an exclamation."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Youko",
+   "addressee": "the young man",
+   "register_level": "kind, plain (not desu/masu)",
+   "register_shift": "drops her usual formality for a calm, nursing tone",
+   "idiom_or_pun": "かしら = 'I wonder', softener",
+   "subtext": "Big-sisterly, practical."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "置いていかせた = made them leave him behind; 気まぐれ = a whim",
+   "subtext": "Keep the modest, self-deprecating tone."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "意味なく = for no reason",
+   "subtext": "Pity for someone beaten and spent; hedged by 'maybe' in 0130."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "絡む = to pick a fight; といったところだろう = 'that's probably about it'",
+   "subtext": "Guess only."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "the young man",
+   "register_level": "terse",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'for now, at least'",
+   "subtext": null
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "The young man",
+   "addressee": "Jinguji",
+   "register_level": "weak, stammering",
+   "register_shift": null,
+   "idiom_or_pun": "八木……八木、正隆 = repeats the surname before adding the full name",
+   "subtext": "Hesitant start; give the full name as Masataka Yagi."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

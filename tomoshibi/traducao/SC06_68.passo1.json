@@ -1,0 +1,149 @@
+{
+ "summary": "Jinguji enters Yodobashi Police Station. If Kumano is around he meets him with news that he has traced the taxi. Otherwise smoking monologues tied to progress, then the reception desk: he can have Kumano, Kobayashi, Miyoshi or Shirahato paged, or none. Each outcome sends him to a reception room (Kumano or Miyoshi) or tells him they are out.",
+ "tone_profile": "Dry, brisk, friendly with colleagues. The receptionist is weary and chatty; Kumano is warm and in a hurry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "eager",
+   "pacing_hint": "Kumano spots him and leads him off; 0000 trails off"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0042",
+   "mood": "wry",
+   "pacing_hint": "branched smoking and no-smoking monologues about what to do next"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0069",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save menus"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0074",
+   "mood": "calm",
+   "pacing_hint": "looking at the station inside and at the reception clerk"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0083",
+   "mood": "tired camaraderie",
+   "pacing_hint": "chat with the receptionist; Jinguji decides to ask for someone"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0131",
+   "mood": "businesslike",
+   "pacing_hint": "paging menu: Kumano, Kobayashi, Miyoshi, Shirahato, no one; each ends differently"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0142",
+   "mood": "idle",
+   "pacing_hint": "exit and posters, mostly pre-translated"
+  }
+ ],
+ "invariants": [
+  "The reception desk man is middle-aged and has chatted with Jinguji before (0074-0081); he calls him 'Mr. Jinguji' (神宮寺さん) and speaks casually.",
+  "Kumano is 'Kuma' to Jinguji; he speaks old-fashioned cop talk. 0003: he has found out 'that matter' (the taxi trace) and wants to talk somewhere private.",
+  "0009-0010 and 0027-0028: Jinguji needs someone to trace the taxi whose number he noted down; Kuma or Kobayashi would do.",
+  "The pending threads: taxi trace (Kumano), Miyoshi's forensics on the gun, the Fulkian investigation (0021, 0038), Shouka (0012).",
+  "Paging outcomes: Kumano may come (to the reception room) or be out; Kobayashi is out and won't be back soon; Miyoshi may be out on a crime scene or come; Shirahato just left on patrol.",
+  "Jinguji asks Kumano, Kobayashi and Miyoshi by name; Miyoshi is called 'Miyoshi in Forensics' (鑑識課); Kumano and Miyoshi take him to the reception room next."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trailing off is deliberate: the scene is cut to the next line when Kumano interrupts"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "warm, informal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is bursting with news; 'ちょうどいい所へ' = you're just the man I wanted"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず向こうへ行こう: 'let's go over there' (no 'for now')",
+   "subtext": "lowers voice: the matter is not for the lobby (see 0004)"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "控えておいた: the taxi's number he had jotted down earlier",
+   "subtext": "he needs police clout to trace it"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "三好 here is the Forensics officer; he has a lead to pick up from her"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "receptionist",
+   "addressee": "Jinguji",
+   "register_level": "familiar, weary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "they know each other from earlier visits"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "receptionist",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "因果な商売: a trade with a curse on it / a thankless line of work, said with fellow-feeling",
+   "subtext": "both of them have jobs that never let them rest"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "warm bluster",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the quote carries on in 0095; the trailing dots mean he reads Jinguji's tone and senses it is serious"
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ここ……ではまずそうだな' = it wouldn't be good to talk here: he decides to take him to a private room"
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "out on the rounds and will not be back soon"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

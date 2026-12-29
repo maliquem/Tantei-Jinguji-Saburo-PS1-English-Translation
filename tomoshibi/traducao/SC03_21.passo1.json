@@ -1,0 +1,302 @@
+{
+ "summary": "At landlady Yuzawa's house. Jinguji rings the bell, asks about Sachiko's room, offers to look at it, or on a return visit receives a paper bag with letters Sachiko wrote to her mother. Yuzawa's mood changes with whether he annoyed her earlier.",
+ "tone_profile": "Plain suburban quiet; Yuzawa chatty, fussy, quick to cool; Jinguji courteous, a little wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0057",
+   "mood": "calm",
+   "pacing_hint": "short wry asides"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0082",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0123",
+   "mood": "tentative",
+   "pacing_hint": "doorstep exchange"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0220",
+   "mood": "fussy, shifting",
+   "pacing_hint": "Yuzawa's mood is the driver; narrator reads it"
+  }
+ ],
+ "invariants": [
+  "The house is Yuzawa's, landlady of Sachiko's apartment (Corpo Midori, room 105).",
+  "First visit: he introduces himself via intercom as asking about 105 Suda; Yuzawa suspects he might be a Suda representative or the police (0131, 0135); he says Mrs. Suda asked him to check on her daughter.",
+  "Yuzawa offers to unlock the room herself (0144). He may accept or decline politely.",
+  "Return visit: she gives him a paper bag with several envelopes, letters Sachiko addressed to her mother; she kept them because she is a mother and could not throw them out (0193-0199).",
+  "She then tells him to have Mrs. Suda come soon to clear out the room (0200).",
+  "Yuzawa's mood: friendly if he did well, cold ('suit yourself', 'what now?') if the earlier questioning annoyed her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Yuzawa (acts)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is outside gardening."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'彼女' is Yuzawa: he cannot leave her to buy cigarettes."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Yuzawa (past remark)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She told him not to smoke; he remembers (0056)."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "warm, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wishes Mrs. Suda to be found; genuine."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "どうぞ、ご勝手に = suit yourself.",
+   "subtext": "She is annoyed; curt and sarcastic."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pleasant surprise: 'forgot something?'"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Impatient: 'What do you want now?'"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Yuzawa (voice only)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unknown woman at this point: label 'Woman's Voice'; 0107 she is 'Yuzawa's Voice'."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuzawa (intercom)",
+   "register_level": "polite, 私-register",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Uses 家主 (landlord/householder) here, not 大家; formal with a stranger."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "warm to cold",
+   "idiom_or_pun": null,
+   "subtext": "Recognises him; the intercom clicks off and she appears unfriendly."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She expected him to come back; friendly."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Middle-aged woman (Yuzawa)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First meeting: she introduces herself as the landlady; label stays 'Middle-Aged Woman' until he knows the name."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His earlier questioning annoyed her (same-day)."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, suspicious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks he represents Sachiko; asks what Sachiko has been doing."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worried he is police: she dislikes the idea of any trouble."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Relieved: no crime or odd business."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hesitation about showing a woman's room, then she offers to go with him."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Yuzawa (voice from indoors)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cheerful; she waves off his concern about gardening."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuzawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologises for a forward request about a woman's room."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ごめん下さい said when leaving: 'good day / I'll be going'.",
+   "subtext": "Not a greeting at the door here."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Return visit: she recalls him from yesterday (昨日の); keep as 'yesterday' as written in this branch."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They parted on poor terms yesterday, but she seems in a better mood today."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuzawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sees the envelopes: letters Sachiko wrote to her mother (never sent)."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm a mother too': the reason she could not discard them."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She put the bag in his hand without waiting for an answer."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Yuzawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Sarcastic echo of 'I'm a mother too'.",
+   "subtext": "Right after the sentiment she is the landlady again, asking for the room to be cleared."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not visit the apartment often, so she knows little."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Resents being questioned just because she is the landlady; yields grudgingly (0216)."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Narrator (label 神宮寺, no quotes)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration after she leaves, not speech."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

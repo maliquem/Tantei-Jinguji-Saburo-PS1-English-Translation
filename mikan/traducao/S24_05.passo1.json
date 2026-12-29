@@ -1,0 +1,85 @@
+{
+ "summary": "Jinguji (first person, ore) walks through Kabukicho by day, thinking how to clear Yono. Menu scene: pick a destination (police station, his agency, outside Gotou's office), plus look/smoke/inventory flavor. He reasons that Gotou's death benefits Okayasu-gumi and Dr. Tanigawa most, and that the first step is to find out how Yono was framed.",
+ "tone_profile": "Dry, tired noir; short reflective sentences; self-mocking about cigarettes and the useless pull tab.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "preoccupied, restless",
+   "pacing_hint": "slow walk, then a quick menu"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "016",
+   "mood": "wry, flat",
+   "pacing_hint": "short asides (cigarettes, notebook, pull tab)"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "022",
+   "mood": "idle observation, little interest",
+   "pacing_hint": "short, quiet"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "029",
+   "mood": "analytical, determined",
+   "pacing_hint": "measured deduction, ends on resolve"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), first person, past-tense narration; thoughts carry no quotes.",
+  "Yono is in custody as a suspect for Gotou's murder; Jinguji is working to prove he is innocent.",
+  "Those who gain most from Gotou's death: Okayasu-gumi people and Dr. Tanigawa of Toua General Hospital (Gotou could expose Tanigawa's illegal transplants).",
+  "Boxes under different branches (menu looks, cigarette variants) are not read in sequence.",
+  "Pull tab: the item is called プルリング; the original has the typo ブルリング in the item list."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "無実を晴らす = to clear someone's name",
+   "subtext": "Opening of the day; Yono is the worry on his mind."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "the pull tab / Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "役立たずのまま終ってしまう = it will end up having been good for nothing unless used somewhere",
+   "subtext": "Self-mocking: he keeps the junk hoping it will come in handy."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "風俗関係の店 = sex-trade businesses (hostess/adult shops)",
+   "subtext": "Flat disinterest; his mind is on Yono."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "一番助かる = who is most relieved / benefits most (not 'helped')",
+   "subtext": "Motive reasoning: Okayasu-gumi and Tanigawa."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Gotou (if he talked)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "窮地にさらされる = both would be exposed to a tight spot",
+   "subtext": "Gotou had a liver transplant; if he spilled Tanigawa's illegal transplants, both Tanigawa and the gang would be in trouble."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

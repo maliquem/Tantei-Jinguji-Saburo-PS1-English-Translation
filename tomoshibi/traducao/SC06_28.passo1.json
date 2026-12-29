@@ -1,0 +1,36 @@
+{
+ "summary": "Outside the Meiji-gumi office, then in the checks around it. Jinguji weighs asking Imaizumi about the gun/Eastern European parts, or about Isozaki (the man who attacked Masataka, as a hostess described). Smoking asides vary by day.",
+ "tone_profile": "Dry noir, planning.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0070",
+   "mood": "calculating",
+   "pacing_hint": "short asides on who to ask first"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0135",
+   "mood": "idle",
+   "pacing_hint": "menu boxes and empty street"
+  }
+ ],
+ "invariants": [
+  "Imaizumi is out until night in some branches; Mizuno is the next person to ask about the Fulkian broker.",
+  "A Kabukicho hostess's testimony says the attacker of Masataka frequented the Meiji-gumi; he turns out to be Isozaki, whose link to Nirasaki Jinguji wants to check.",
+  "The new-model handgun has Eastern European parts.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why the Meiji-gumi would target Masataka is unknown to him; he saves the questions for later"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

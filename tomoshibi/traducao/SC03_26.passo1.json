@@ -1,0 +1,245 @@
+{
+ "summary": "Inside Heaven's Door. The tout first suspects Jinguji of being a debt collector; Jinguji explains he is looking for Sachiko for her mother. The tout confirms she worked there but quit long ago, then turns smooth and tries to sell him a girl. Items, menu lines, smoking asides.",
+ "tone_profile": "Comic: the oily tout and the wry, impatient narrator; one brief moment of suspicion, then relief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "guarded",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0046",
+   "mood": "wry, impatient",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0070",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0123",
+   "mood": "comic, sly",
+   "pacing_hint": "the tout's patter, one tense turn at 0100-0112"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0135",
+   "mood": "wrapping up",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The tout (Heaven's Door) confirms Sachiko Suda worked there and quit a long time ago (0101-0102).",
+  "He feared Jinguji was a debt collector wanting the shop to cover her debts; Jinguji clears this up: her mother asked him to find her (0105-0109).",
+  "Jinguji first apologises for the previous incident (0008, 0013).",
+  "He gets a pack of cigarettes tossed to him (0028): not his usual brand.",
+  "Letter from Sachiko (to her mother) is held for the client; the photo of Sachiko is the client's daughter, missing.",
+  "The tout always switches back to selling girls; Jinguji declines, 'not that kind of visit'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slogan: Kabukicho's top quality of girls."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "oily to startled",
+   "idiom_or_pun": null,
+   "subtext": "Same shock as 0158 of SC03_25."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "ごゆっくり = 'enjoy yourself', here cold.",
+   "subtext": "Sarcastic cold civility."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wary: 'no repeat of last time'."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "渋い = suave, rugged.",
+   "subtext": "Flattery."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Tout",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is a flatterer who cannot stop."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "相棒 = partner (his usual brand).",
+   "subtext": "Wry: the tossed pack is not his regular brand."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Better to ask about Sachiko directly."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The tout is still sulking, so he decides to press harder."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Narrator",
+   "addressee": "Tout",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "怪しい従業員 = a staff member he finds suspicious."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "oily-polite to rude",
+   "idiom_or_pun": null,
+   "subtext": "He drops お兄さん and says あんた: wary."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tout",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手際 = skill, practiced handling.",
+   "subtext": "He praises the tout's practiced patter, to loosen him up."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": "渋い = suave.",
+   "subtext": "Flattery as sales."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo お見たて for お見立て = select (a girl) for you."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tout",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He states her name and asks if he knows her."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks Jinguji wants the shop to answer for her debts."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "取りたて屋 = debt collector, who would pass her debt onto the shop."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tout",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おふくろさん = her mother.",
+   "subtext": "Casual, friendly."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Relief turned into joking reproach: 'you should have said so'."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "様子がいい = good-looking.",
+   "subtext": "Flattery."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tout",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Evasive: he flees the tout's pitch."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "追撃 = the tout's pursuit like a military pursuit; comic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,82 @@
+{
+ "summary": "Kumano searches the western side of Center Gai for the two men who ran, scanning crowds, alleys and shadows with growing frustration; he picks whether to stay or move east or downtown.",
+ "tone_profile": "Frantic, curt exclamations, a comic crescendo; swearing is mild.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "anxious",
+   "pacing_hint": "short; crescendo 005-008"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "027",
+   "mood": "tense",
+   "pacing_hint": "alley and shadow checks, one sign"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "035",
+   "mood": "angry",
+   "pacing_hint": "mustache and exclamations"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "060",
+   "mood": "dry",
+   "pacing_hint": "notebook and Polaroid items"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "067",
+   "mood": "frustrated",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "The two men fled after noticing Kumano (S12_15); no one is found here.",
+  "KNCH on the sign is meaningless; copy as is (ＫＮＣＨ → KNCH).",
+  "The dealer is unnamed in this scene; no caught man yet.",
+  "Choices: Center Gai, East and Downtown (ready); Stay Here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こう人が多くては捜しづらく = too crowded to search."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "old-man speech",
+   "register_shift": null,
+   "idiom_or_pun": "見えるのう / 読めるな / 関係なさそうだの: Kumano's old-fashioned endings",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逃げた連中 = the two who ran",
+   "subtext": "Based on what he saw, they were fairly young."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hypothesis: they simply ran away from here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

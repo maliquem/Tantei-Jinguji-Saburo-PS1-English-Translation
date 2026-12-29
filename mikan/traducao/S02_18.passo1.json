@@ -1,0 +1,91 @@
+{
+ "summary": "Back at the chief's house, Yono tells the chief the sampling went well but results are unknown. The chief apologizes for yesterday's treatment; Yono waves it off, taking the blame himself. The chief says the nearest Fisheries Research Station is in Daban and suggests a villager give him a ride or the long-distance bus. Shown the sample, the chief says it may be the demon's true form.",
+ "tone_profile": "yono: warm, reassuring; chief: remorseful, grateful, then grim.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "setting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "029",
+   "mood": "hopeful faces",
+   "pacing_hint": "gentle"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "037",
+   "mood": "reconciliation",
+   "pacing_hint": "tender"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "047",
+   "mood": "practical directions",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "051",
+   "mood": "the sample",
+   "pacing_hint": "grim"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The chief apologizes for 'yesterday' (the cell), Yono says he was in the wrong for entering a forbidden place.",
+  "The Fisheries Research Station is in Daban; reachable by a villager's ride or the long-distance bus from the village entrance.",
+  "The chief now has hope in his eyes; Yono resolves not to let more villagers suffer.",
+  "Chief on the sample: this may be the demon's true identity."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question box with choices 'I Forgot / I Remember'."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He apologizes for locking Yono up."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Yono",
+   "addressee": "the chief",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono takes the blame for entering a forbidden place."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original has no punctuation after 'ありがとう。与野' ; treat as 'Thank you, Yono… thank you'."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "魔物 = demon",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

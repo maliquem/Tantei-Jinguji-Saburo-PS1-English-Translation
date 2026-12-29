@@ -1,0 +1,69 @@
+{
+ "summary": "Back at Criminal Investigations, Kumano sits at his desk and plans where to search; thinks Jinguji can handle the drug investigation.",
+ "tone_profile": "Kumano voice, dry, a little vain about his reputation.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "routine",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "012",
+   "mood": "reflective, a touch of pride",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "033",
+   "mood": "determined",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Colleague calls him 熊野さん.",
+  "Kumano has taken on the case and it is a matter of his pride (メンツ).",
+  "The drug investigation has been left to Jinguji; Kumano thinks highly of him.",
+  "Only leads left: the park and Cabaret K (the case wasn't at K)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reveals that Jinguji is working the drug case for the police."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "メンツ = face, reputation",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Nakai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Blames Nakai's carelessness for his trouble."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The report he just finished is on the desk."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,314 @@
+{
+ "summary": "Yono's notebook: reporting in Murson (ODA coverage), the factory poisoning the village, the sick hidden in the temple, water tests and a faked result, the settlement, meeting Ikegami in Daban, Ikegami's death with the words Okayasu-gumi, back in Japan investigating with Jinguji, Gotou, the airport locker, the family fire, Youko's attack, a vow of revenge, and an ominous last entry.",
+ "tone_profile": "Earnest reporter's voice, longer reflective sentences, moral terms, quiet awe and gratitude in Murson, controlled grief and anger from entry 043 on. Keep the dark ellipses; the last three entries are cold and a little frightening.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "warm, curious, then troubled",
+   "pacing_hint": "slow, reflective"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "019",
+   "mood": "hopeful, steady",
+   "pacing_hint": "travel and tests; the Ikegami reunion"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "024",
+   "mood": "shock, then relief",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "028",
+   "mood": "dread, then grief",
+   "pacing_hint": "slow, heavy"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "042",
+   "mood": "focused, investigating",
+   "pacing_hint": "steady, details and open questions"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "048",
+   "mood": "guilt, rage, cold resolve",
+   "pacing_hint": "slow, clipped, ominous"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), polite earnest reporter. He calls Ikegami 池上さん, Jinguji 神宮寺さん (Mr. Jinguji), Youko 洋子さん (Youko, bare name per the address table), his wife Yukie and son Mamoru by bare name.",
+  "The Murson scenes use the REPUBLIC of Murson (fictional, not Thailand); the capital is Daban; the village chief; Somchai pilots the boat.",
+  "Ikegami's last words in 027 are 『丘安組』; he dies in Yono's presence. 028 means Yono returns to Japan with Ikegami (his body).",
+  "The key is the mysterious key Ikegami mailed to Jinguji; it is later confirmed as a coin locker at Narita Airport (039).",
+  "The 臨海 in 001 refers to an industrial park in Murson, not the Tokyo Waterfront Development Area.",
+  "The memos 043-044 give Yono's view of the events Jinguji records in Z_JINGMEMO/077."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "I; the villagers",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "ＯＤＡ = ODA (Official Development Assistance), Japan's foreign aid; 片が付く = wrap up",
+   "subtext": "he is a guest who has been taken in as a comrade; deep gratitude"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Japanese companies",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "工業団地 = industrial park",
+   "subtext": "shame at being Japanese; the park destroyed much of Murson's nature"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "I asked Somchai about his son; his face changed",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "顔つきが変わった = his expression changed",
+   "subtext": "the son is sick or dead; not stated, so do not say which"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "the village chief said it is the work of a demon",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "魔物の仕業 = the work of a demon/monster",
+   "subtext": "demon = 魔物; the chief's own words, in quotes; the factory (008)"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "I; Somchai and the chief",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "神殿 = temple/shrine",
+   "subtext": "he follows them at night and finds the sick lying there"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "I was told the whole truth; the demon is the factory itself",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "resolute",
+   "idiom_or_pun": "奇病 = a mysterious illness; 僕には村を助ける義務がある = I have a duty to help the village",
+   "subtext": "the moral turning point: he commits to the village"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Somchai; the village",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "期待と不安の入り交じった表情 = a face mixing hope and anxiety",
+   "subtext": "Somchai pilots the boat, looking at me repeatedly"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "I; the capital Daban",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "水産試験場 = fisheries research station; のんびりもしていられない = I can't take it easy",
+   "subtext": "the villagers are counting on him"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "I; my former boss Ikegami",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "warm",
+   "idiom_or_pun": "飲食店 = a restaurant",
+   "subtext": "chance meeting; Ikegami in Daban is what leads to the later promise (019)"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "I promise Ikegami",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "密入国 = illegal entry (smuggling)",
+   "subtext": "the promise to help with Ikegami's reporting on smuggling once the village matter is done"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "the researcher who handled it before told me the first result was a fake",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "anger",
+   "idiom_or_pun": "息がかかっていた = under the factory's influence",
+   "subtext": "the station was already in the factory's pocket"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "I; Somchai's younger brother",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "relief",
+   "idiom_or_pun": null,
+   "subtext": "the real results arrive; 弟 is Somchai's younger brother. The text does not say how he helped; do not invent"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "the factory side offered the settlement",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "黙認 = tacit acceptance (the village does not contest the results)",
+   "subtext": "the village side keeps quiet about the test results; in return the factory stops operating until a purification device is installed, and pays large compensation"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Ikegami, near death; I",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "grief",
+   "idiom_or_pun": "瀕死 = at death's door; 息を引き取った = breathed his last; なぜ……… = Why...",
+   "subtext": "『丘安組』 are his last words; the memo states them plainly because Yono knows them by now"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "I; Ikegami",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "予想外の形で池上さんと帰国する = I return to Japan with Ikegami in an unexpected way",
+   "subtext": "euphemism: Ikegami returns as a body"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "探し当てた = tracked down",
+   "subtext": "Jinguji's side: Z_JINGMEMO/029"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "I met Jinguji, a private detective, who was investigating near the Okayasu-gumi like me",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "first meeting; Jinguji's side: Z_JINGMEMO/028-029"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji, an acquaintance of Ikegami",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "池上さんの無念をはらす = avenge Ikegami's regret",
+   "subtext": "the key mailed to Jinguji is on Yono's mind"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "名を連ねている = whose name appears on it",
+   "subtext": "Gotou's name is on the floppy"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "I (and Jinguji)",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "産廃施設 = waste facility; 立証 = prove",
+   "subtext": "the soil sample Jinguji took will show why the workers must be foreigners; the reason is left open (a question)"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Ikegami left an unfinished report",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "臓器売買 = organ trafficking; 未完のルポ = an unfinished report",
+   "subtext": "plain phrase; the book's title only appears in the closing part of the game"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "かまかけ = a bluff to draw out information; 引っかかる = something nags at me",
+   "subtext": "Gotou's earlier talk of a liver transplant is the snag"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Gotou was rattled by my bluff",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "まんまと = completely, neatly",
+   "subtext": "he plans to dig slowly"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "I; Yukie and Mamoru",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "guilt",
+   "idiom_or_pun": "神宮寺さんの言いつけをすぐに実行しなかった = I didn't act at once on Jinguji's instructions (to move the family)",
+   "subtext": "self-blame; Jinguji's side: Z_JINGMEMO/073, 077"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Youko, attacked with a pistol, seems unharmed",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": null,
+   "idiom_or_pun": "甘んじていた = was complacent / settled for",
+   "subtext": "Jinguji's side: Z_JINGMEMO/077, where Imaizumi is hurt"
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "grief",
+   "idiom_or_pun": "わびる言葉もない = no words to apologize",
+   "subtext": null
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "cold, controlled rage",
+   "idiom_or_pun": "報復を誓う = swear revenge",
+   "subtext": "絶対に許しはしない = I will never forgive"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "I; Gotou",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "ominous",
+   "idiom_or_pun": "歪んだやり方 = a twisted method",
+   "subtext": "he means to extract everything from Gotou by any means, even a twisted one. Do not soften, do not specify the method. Gotou is killed later and Yono is a suspect (Z_JINGMEMO/082), but the memo does not say more"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "polite reflective",
+   "register_shift": "ominous",
+   "idiom_or_pun": "終止符がうたれる = the period is put; it ends",
+   "subtext": "deliberately vague: the end of the whole business, not stated how. Keep it ambiguous"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

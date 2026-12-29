@@ -1,0 +1,143 @@
+{
+ "summary": "Narrator: Kumano. At the Criminal Investigations office of the Yodobashi Police Station, he hands Jinguji the case file. Jinguji recognizes the latest victim as the Southeast Asian he saw beaten by political-group men outside the Kima Theater. Kumano leaves for the investigation meeting.",
+ "tone_profile": "Kumano (washi) narrates in first person; self-dramatizing, dry, jovial, pompous with sheepish drops.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "expectant, waiting",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "025",
+   "mood": "wry musings (desk, Jinguji)",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "031",
+   "mood": "businesslike",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "041",
+   "mood": "alert, lead found",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "046",
+   "mood": "recap of file",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ). The decision to use a private detective again was already made; he is waiting for Jinguji's answer.",
+  "Three victims: two Southeast Asian, one white (by the photos). The latest victim is the unidentified Southeast Asian Jinguji saw beaten by political-group men at the Kima Theater.",
+  "The political group is not yet named in this scene."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "異例 = unusual: the police using a private detective a second time."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Knock at the door: Jinguji arriving."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recalls the tip; shown only after Jinguji has told him."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke at his own cluttered desk."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guilt: Jinguji almost never turns him down."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "妥協 = compromise",
+   "subtext": "Jinguji's stubborn streak sometimes makes Kumano give way."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looking at a victim's photo."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一番最近 = the latest victim."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ちょっと見かけた = just happened to see him."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thinks of street-propaganda political groups."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Heads to the investigation meeting."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

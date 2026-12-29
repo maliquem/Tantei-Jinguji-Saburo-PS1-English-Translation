@@ -1,0 +1,85 @@
+{
+ "summary": "Narrated by Jinguji. At Yodobashi Police Station reception he reports to Kuma, who listens with a rare serious expression. Kuma says the group is South American; arrest is easy but the question is what they will confess. Jinguji wishes he had found the supplier. Kuma says the rest is police work and Jinguji did well.",
+ "tone_profile": "Dry narration; Kuma serious, experienced, brief; no jokes. Jinguji respectful.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "routine, tense",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "022",
+   "mood": "respectful observation",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "026",
+   "mood": "serious, professional",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "030",
+   "mood": "quiet",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Jinguji reports to Kumano at Yodobashi Police Station; no smoking there (006-007).",
+  "Kuma is unusually serious, a real veteran detective (022).",
+  "The dealers belong to a South American group (023).",
+  "Kuma says from here it is the police's work; they will send officers and act once corroborated (025-026)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "眉間に縦ジワ = vertical wrinkles between the brows",
+   "subtext": "he plays with his mustache while listening"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, serious",
+   "register_shift": null,
+   "idiom_or_pun": "吐く = spill/confess",
+   "subtext": "the arrest is easy; what they will say is the real problem"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "supplier = the source who supplies grass to the sellers; he regrets not finding the source"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "ウラが取れる = get corroboration",
+   "subtext": "they move after verifying the report"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "fiddling with the pull tab would be rude toward the serious Kuma"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

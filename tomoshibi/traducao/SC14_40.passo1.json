@@ -1,0 +1,66 @@
+{
+ "summary": "Longer recap deduction after Miyake's testimony. Same chain as SC14_39, then a new question: since Nirasaki was seen at Asami Wharf several times, is he investigating the smuggling, only bought a gun once, or involved in it? Jinguji concludes he is involved: a Meiji-gumi Three member going against the gumi's ideals. Before telling Kuma, he must report to Imaizumi.",
+ "tone_profile": "Methodical turning troubled: he hopes Nirasaki is investigating, but the facts say otherwise.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "methodical",
+   "pacing_hint": "recap, mostly shared lines"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0049",
+   "mood": "troubled",
+   "pacing_hint": "the three options and why two fail"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0052",
+   "mood": "grim, resolute",
+   "pacing_hint": "conclusion and next step"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0069",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Acquired on His Own; Kabukicho Club; Smuggling; Involved in Smuggling.",
+  "Jinguji hopes Nirasaki is investigating but notes that would not explain keeping the gun secret from the gumi.",
+  "Order of reporting: Imaizumi first, then Kuma.",
+  "三人衆 here = the Three of the Meiji-gumi (first use in the scene)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0044",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "敵の懐へ自ら飛び込んで",
+   "subtext": "Hope: that he walked into the enemy's lair himself (to investigate). Jinguji does not believe it."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "組の思想 = the gumi's creed (no guns, no drugs)."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今泉 first,熊さん second: he owes Imaizumi the news before the police get it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

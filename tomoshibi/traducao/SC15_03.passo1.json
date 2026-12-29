@@ -1,0 +1,59 @@
+{
+ "summary": "Same interview with Officer Karasuhama as SC15_02, reached by another route: only the cigarette purchase lines differ. Karasuhama, the pompous Alta police box cop, can be asked about Sachiko Suda, shown her photo and praised; he recalls a feisty hostess who looked like her.",
+ "tone_profile": "Light comedy. Jinguji casual and a bit sly; Karasuhama booming, pompous, earnest; both as in SC15_02.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wry",
+   "pacing_hint": "Short observation lines about his smile."
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0052",
+   "mood": "probing, comic",
+   "pacing_hint": "Karasuhama's fussy hedging, then a memory that builds step by step."
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0066",
+   "mood": "expectant",
+   "pacing_hint": "Photo shown; three outcomes."
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0130",
+   "mood": "comic",
+   "pacing_hint": "Flattery options and their pompous replies."
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0156",
+   "mood": "deadpan",
+   "pacing_hint": "Smoking under Karasuhama's eye."
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0168",
+   "mood": "decisive",
+   "pacing_hint": "Prompts to end the questioning or not."
+  }
+ ],
+ "invariants": [
+  "Facts as in SC15_02: Karasuhama has no memory of the name; the photo makes him recall a feisty hostess who looked like her, early spring last year, around Kabukicho Ichibangai; no stage name, no club name.",
+  "Only difference in this block: when out of cigarettes, Jinguji buys a pack of Marlboro from a nearby vending machine.",
+  "Keep every repeated box identical in meaning to its SC15_02 counterpart."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quick purchase; no commentary."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

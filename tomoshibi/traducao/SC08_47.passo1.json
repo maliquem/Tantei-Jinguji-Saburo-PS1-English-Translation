@@ -1,0 +1,61 @@
+{
+ "summary": "Yuuwa Trading's reception. He asks for Serizawa, a section chief of International Planning; told to wait in the 23rd-floor reception room 1. The 'INFORMATION' plate hides a four-letter code on its back.",
+ "tone_profile": "Dry, observational about corporate life; polite exchange with the receptionist.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "formal",
+   "pacing_hint": "opening and smoking lines (no smoking here)"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0041",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0079",
+   "mood": "observational, wry",
+   "pacing_hint": "company interior, flowers, exit, reception, plate"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "No smoking at reception; he does without.",
+  "Jinguji asks for Serizawa by name and title: section chief of International Planning (国際企画部).",
+  "The receptionist says Serizawa awaits in the first reception room, 23rd floor, on the right.",
+  "0072-0079: the plate says INFORMATION; on its back is an embossed four-letter code. Four-letter code in {c2}…{c0} is a bonus-menu password: copy letter by letter in ASCII capitals, never explain or translate it. He guesses it is the maker's name; the receptionist asks if something is wrong and he puts the plate back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "formal, 私",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wry pride in knowledge gained as a detective"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不信がられる (typo for 不審) = be looked at suspiciously",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

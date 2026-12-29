@@ -1,0 +1,44 @@
+{
+ "summary": "Night in a Vienna park: smoking, descriptions of the dark, the Johann Strauss statue and the flower bed.",
+ "tone_profile": "Quiet, reflective night narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "quiet",
+   "pacing_hint": "smoking asides; time to move on"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0041",
+   "mood": "reflective",
+   "pacing_hint": "statue and flowers at night"
+  }
+ ],
+ "invariants": [
+  "A statue of Johann Strauss lit by lights; Jinguji knows the name from a CD.",
+  "The park reminds him of Shinjuku Central Park at night.",
+  "The park's name in the original is the Vienna park; do not call it Central Park."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ウイーン公園: a park in Vienna.",
+   "subtext": "Do not render as Shinjuku Central Park."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿中央公園 = Shinjuku Central Park.",
+   "subtext": "First mention in this scene: full name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

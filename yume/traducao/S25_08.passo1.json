@@ -1,0 +1,742 @@
+{
+ "summary": "Kumano and Noda arrive at Jinguji's office; Youko lets them in. Jinguji is out at the Nagata home (Yuka's room was ransacked that day; Miki chased the intruder). Youko explains the break-in and why Associate Professor Kyouko Oomori is suspect (she denied knowing Kawashima, yet Youko has a photo of them at a pub). Jinguji and Miki return with an MO disk found hidden behind a lampshade in Yuka's room: it holds PCD formula data signed by Oomori, password-locked. Master goes to Kumano, backup to Jinguji. Miki saw someone who looked like Ishizuka running from the scene; Kumano and Noda are shaken. Plan: Noda stakes out the university, Kumano goes to Oomori's home, Jinguji joins, Youko stays with Miki.",
+ "tone_profile": "Kumano: brisk, wry, fatherly, alarmed by Ishizuka; Jinguji dry and exact; Youko polite, calm; Noda clipped and unsettled.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "037",
+   "mood": "tense, expectant",
+   "pacing_hint": "short boxes of Kumano's observations while waiting"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "087",
+   "mood": "discovery",
+   "pacing_hint": "MO opening, Kumano's astonishment (075-081)"
+  },
+  {
+   "start_line_id": "088",
+   "end_line_id": "156",
+   "mood": "investigative",
+   "pacing_hint": "Youko briefs Kumano; dialogue with Noda"
+  },
+  {
+   "start_line_id": "157",
+   "end_line_id": "226",
+   "mood": "urgent, then alarmed",
+   "pacing_hint": "Jinguji's report; Ishizuka shock; orders and exit"
+  },
+  {
+   "start_line_id": "227",
+   "end_line_id": "368",
+   "mood": "musing",
+   "pacing_hint": "mustache thoughts, branch by branch; Jinguji and Miki arrive at 289"
+  },
+  {
+   "start_line_id": "369",
+   "end_line_id": "397",
+   "mood": "grave",
+   "pacing_hint": "menu items about the case"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano, past tense, ワシ voice.",
+  "The Nagata home is the same place as Miki's: 由香の家/部屋 and 美貴ちゃんの家 are one flat; only Yuka's room was torn up and no valuables taken (167).",
+  "Miki phoned Youko about 9:30 (already having called the police); Youko phoned Kumano about an hour later. Jinguji went to Miki's, then called Youko to say he was coming back and wanted Kumano there.",
+  "The MO disk was hidden behind the lampshade of the desk lamp in Yuka's room and was NOT taken by the intruder. It holds PCD formula data ('PCD Refining Procedure') signed Kyouko Oomori; contents are locked by a password. The title and signature are visible.",
+  "Master MO goes to Kumano (inner pocket), Youko's backup goes to Jinguji.",
+  "Oomori told Jinguji she did not know Kawashima; a lab colleague says she must; Youko has a photo of Kawashima with a woman at a pub, and that woman is Oomori. The police also heard Oomori deny it. Whether she forgot or lied is left open; she is now the key person of interest.",
+  "Known conditions of the real culprit: chemistry knowledge and a woman (284-285). Murooka says he followed a woman's orders (387).",
+  "Intruder: no sex stated, no pronoun (犯人 / 泥棒 / 曲者 / 何者か). Miki saw someone who may have been Ishizuka running away in the dark; this person is not stated to be the intruder. Jinguji: 'can't say yet'.",
+  "Noda: play straight; he voices doubt about Ishizuka but nothing beyond the original. Kumano refuses to believe it.",
+  "Plan: Noda to the university stakeout, Kumano to Oomori's home, Jinguji comes too, Youko stays with Miki. Yuka was nearly killed 'only yesterday' (262).",
+  "Vocabulary: 偽装心中 = fake murder-suicide; 重要参考人 = person of interest."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her face is tense"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calm outside, churning inside"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, careful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Something bothered her in today's investigation"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大森真犯人説 = the theory that Oomori is the real culprit",
+   "subtext": "Youko is uneasy about it"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マスターディスク = master disk; she finished the backup first"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今までマークしていなかった = Oomori had not been a suspect",
+   "subtext": "Not a contradiction with 128: the police only questioned her"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ムコ = son-in-law",
+   "subtext": "Kumano has a daughter; comic aside, drops it"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, shaken",
+   "register_shift": "stammer",
+   "idiom_or_pun": null,
+   "subtext": "Shock at the contents"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ひょうひょう = nonchalant; 抜け目がない = shrewd",
+   "subtext": null
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遠い目 = a distant, unreadable gaze",
+   "subtext": "Kumano guesses Jinguji may suspect Ishizuka; leave it a guess"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "冷静な仮面の下にあつい情熱 = hot passion under a calm mask",
+   "subtext": null
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano fears Noda suspects Ishizuka"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-correction: he nearly started doubting too"
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano worries what Noda would do if Ishizuka were the culprit; play straight"
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「ＰＣＤ精製手順」 = the file title, in quotes: 'PCD Refining Procedure'",
+   "subtext": "精製 = refining; 製法 = formula/method"
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shocker is Oomori's signature"
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "fatherly, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I was out when you called'"
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "何者か = 'someone' (no sex)",
+   "subtext": "由香の家 = the Nagata home"
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "美貴ちゃん = Miki (no -chan)",
+   "subtext": "Time: Miki called about an hour before Youko called Kumano, around 9:30; Miki said she had just phoned the police"
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "偽装心中の被害者 = victim of the fake murder-suicide",
+   "subtext": "よりによってこんな時に = 'of all times, now'"
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Jinguji (帰る)",
+   "addressee": "Kumano via Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji phoned: he is heading back and wants Kumano to come. Youko's 先生 = 'Boss'"
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "物色 = rummaging, ransacking",
+   "subtext": "Intruder: 'someone', no sex, no pronoun; Miki came home from Yuka's side (hospital)"
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "the intruder",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鉢合わせ = bumped into each other",
+   "subtext": null
+  },
+  {
+   "line_id": "117",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "助教授 = associate professor",
+   "subtext": null
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko supplies Oomori's full name and 'a woman'"
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Oomori denied knowing Kawashima to Jinguji today"
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko had never met Oomori, so she did not recognise her in the photo; she found out it was Oomori after"
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "Oomori",
+   "addressee": "Kumano's team",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "研究室の助教授 = the lab's associate professor",
+   "subtext": "Kumano says the police also heard her deny it"
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "師 = teacher/mentor",
+   "subtext": "Trailing: hints she could be the one; leave open"
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if she merely forgot, she may still know something"
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, cautious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Jumping to that conclusion, is it wise?'"
+  },
+  {
+   "line_id": "144",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遅かった/早かった = 'I thought we were late, but we are early (for Jinguji)'",
+   "subtext": null
+  },
+  {
+   "line_id": "146",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda guesses the scene examination is still going"
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "重要な参考人 = a key person of interest/to question",
+   "subtext": "奴 = Oomori; conditions of the real culprit all fit her"
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "動機 = motive to kill Kawashima",
+   "subtext": "Hypothetical"
+  },
+  {
+   "line_id": "156",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そうそうに = promptly; 裏をとる = corroborate",
+   "subtext": null
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "犯人 = the intruder; no pronoun",
+   "subtext": null
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "formal ('Mr. Jinguji')",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hasn't it already been carried off?'"
+  },
+  {
+   "line_id": "167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "犯人 = whoever broke in; no pronoun",
+   "subtext": "The ready ⇒ 168 says 'he': that violates the no-sex rule; use 'they' or avoid the pronoun"
+  },
+  {
+   "line_id": "170",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hidden behind the desk lamp's shade"
+  },
+  {
+   "line_id": "189",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "マスター = master/original; 熊さん = Kuma",
+   "subtext": "Ready ⇒ uses 'original': use the same word wherever 'master' appears (016, 192)"
+  },
+  {
+   "line_id": "198",
+   "resolved_subject": "Miki (the subject is 美貴)",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "らしい = she says",
+   "subtext": "Seen in the dark, after chasing the escaped intruder; the person running is not stated to be the intruder"
+  },
+  {
+   "line_id": "200",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "のようだった = it looked like; 石塚 bare",
+   "subtext": "Ishizuka not certain"
+  },
+  {
+   "line_id": "203",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "indignant",
+   "register_shift": null,
+   "idiom_or_pun": "共犯者 = Oomori's accomplice",
+   "subtext": null
+  },
+  {
+   "line_id": "204",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": "shocked",
+   "idiom_or_pun": "まさか、そんな = 'It can't be!'",
+   "subtext": "Ready ⇒ adds 'sir', not in the original; keep or drop consistently"
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "あの人 = Ishizuka; 言動 = words and actions",
+   "subtext": "Noda too sees oddities; no more than the original says"
+  },
+  {
+   "line_id": "207",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano and Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cautious: only seen in the dark"
+  },
+  {
+   "line_id": "211",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事情聴取と称して = on the pretext/in the name of questioning",
+   "subtext": null
+  },
+  {
+   "line_id": "214",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "orders",
+   "register_shift": null,
+   "idiom_or_pun": "張れ = stake out",
+   "subtext": "Noda to the university; Kumano to her home (215)"
+  },
+  {
+   "line_id": "225",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He leaves running while Jinguji and Youko talk"
+  },
+  {
+   "line_id": "226",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大詰め = the climax/final stretch",
+   "subtext": null
+  },
+  {
+   "line_id": "232",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The culprit knew the contents and where the MO was"
+  },
+  {
+   "line_id": "233",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "物盗り = ordinary thief",
+   "subtext": null
+  },
+  {
+   "line_id": "242",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシゃパソコン…イマイチ = 'I never got the hang of computers'",
+   "subtext": null
+  },
+  {
+   "line_id": "250",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano pushes back on suspicion of Ishizuka"
+  },
+  {
+   "line_id": "254",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants to ask Youko why she called him"
+  },
+  {
+   "line_id": "260",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＰＣＤ漬け = steeped/pumped full of PCD",
+   "subtext": "Fake murder-suicide victim"
+  },
+  {
+   "line_id": "262",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka nearly killed only yesterday"
+  },
+  {
+   "line_id": "275",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Argues she may have forgotten (pub, drinking)"
+  },
+  {
+   "line_id": "280",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さすが = Youko and Jinguji did it again",
+   "subtext": "裏を取る = corroborate"
+  },
+  {
+   "line_id": "289",
+   "resolved_subject": "Jinguji",
+   "addressee": "room",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Arrives with Miki"
+  },
+  {
+   "line_id": "291",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "早かった = 'you got here fast' (Kumano's arrival)",
+   "subtext": "Not about Jinguji's own return"
+  },
+  {
+   "line_id": "294",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brought Miki 'just in case'"
+  },
+  {
+   "line_id": "309",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "負けが込む = losing streak (gambling idiom)",
+   "subtext": null
+  },
+  {
+   "line_id": "323",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yanks his mustache to check it is not a dream; comic"
+  },
+  {
+   "line_id": "327",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "精製 = refining",
+   "subtext": null
+  },
+  {
+   "line_id": "331",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His guess: Yuka was dragged into Oomori's crime"
+  },
+  {
+   "line_id": "345",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The master MO is in his inner pocket"
+  },
+  {
+   "line_id": "350",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "せいては事をし損じる = proverb, 'haste makes waste'",
+   "subtext": "Not the same as 急がば回れ ('More haste, less speed')"
+  },
+  {
+   "line_id": "356",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "共犯者 = Oomori's accomplice",
+   "subtext": null
+  },
+  {
+   "line_id": "364",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda has gone; Oomori is probably at home at this hour"
+  },
+  {
+   "line_id": "381",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彼女達 = the missing young women",
+   "subtext": "Kumano's judgmental aside"
+  },
+  {
+   "line_id": "385",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The photo shows Murooka"
+  },
+  {
+   "line_id": "387",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "女の指示 = a woman's orders",
+   "subtext": null
+  },
+  {
+   "line_id": "391",
+   "resolved_subject": "description",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Data on how to make PCD"
+  },
+  {
+   "line_id": "394",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「ＰＣＤ」 = the name in quotes, emphasis",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

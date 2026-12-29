@@ -1,0 +1,110 @@
+{
+ "summary": "Office after the search of Iwatani's room. Youko brings coffee. Jinguji reports that a new-type handgun was found, that Iwatani is almost surely Shouka's attacker, and that Masataka must be told. A phone call from Imaizumi: Boss Gouzou wants to see Jinguji about Nirasaki, at the headquarters.",
+ "tone_profile": "Quiet, serious office talk; Youko warm, supportive; Imaizumi's phone voice courteous and rough-yakuza.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "calm",
+   "pacing_hint": "coffee, smoking and phone ring branches"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0053",
+   "mood": "pensive",
+   "pacing_hint": "menus, then thoughts of Masataka's pain"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0080",
+   "mood": "serious, then alert",
+   "pacing_hint": "report to Youko; phone interrupts; case nearing climax"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0092",
+   "mood": "courteous",
+   "pacing_hint": "phone call with Imaizumi"
+  }
+ ],
+ "invariants": [
+  "A new-type handgun was found in Iwatani's room (decisive for the smuggling), and material evidence tied to Shouka's case, but nothing conclusive.",
+  "Imaizumi has Boss Gouzou ask for a meeting about Nirasaki, at the Meiji-gumi headquarters; Jinguji also has questions for him.",
+  "Masataka's girlfriend Shouka was the one hurt; the culprit would be a senior he admires. Jinguji must tell him, he decides."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she gives him an environment to think in"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the hateful culprit who badly hurt Masataka's girlfriend is Masataka's admired senior"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新型 = the new type of small pistol circulating in Kabukicho"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no decisive proof, but physical evidence that leads to it"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a hard role to play for him: telling Masataka"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Imaizumi, by phone",
+   "addressee": null,
+   "register_level": "rough-polite yakuza (すいやせん)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = the old man (Boss Gouzou)",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "yakuza deference",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asking him to come in person"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

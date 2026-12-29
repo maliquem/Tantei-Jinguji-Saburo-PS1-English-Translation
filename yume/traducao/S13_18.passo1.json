@@ -1,0 +1,85 @@
+{
+ "summary": "Back outside the office that night. Jinguji sees the lights on (Youko is back), is eager to tell her what Kuma told him, and reflects that the name PCD from the police announcement is the same as on Yuka's note. He chooses between going inside or elsewhere.",
+ "tone_profile": "Jinguji narration: brisk, focused, brief; renewed purpose; dry observation of the street.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "eager",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "024",
+   "mood": "impatient, brief",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "054",
+   "mood": "convinced, puzzled about Yuka",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "067",
+   "mood": "decisive",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. He has just left Bar Kasumi (067) after hearing the news and talking with Kuma (021); that talk is not shown.",
+  "Youko is in the office: lit window, a figure passing (004, 007).",
+  "042-044: the police announcement names a new drug 'PCD', the same as the note. Both Miyoshi and 'Associate Professor Oomori' said they had never heard of PCD (043). 044: when two things that do not exist coincide, it is not chance but necessity.",
+  "047: the name was found today; Jinguji wonders how Yuka could have known it, and how it ties to her disappearance. Nothing more is concluded.",
+  "The choices: stay, go in, Shinjuku West Exit, In Front of Alta, Bar Kasumi. 'Go Inside' has him climbing the narrow stairs (060). Bar Kasumi is refused since he just left."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A habit: he can usually tell who is in the office before entering."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Miyoshi and Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "セリフ = their line, 'I've never heard of PCD'. 大森助教授 = Associate Professor Oomori.",
+   "subtext": "Their denials were honest at the time because the drug had not been announced. Do not suggest anything else."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "偶然 vs 必然 = coincidence vs inevitability.",
+   "subtext": "He reasons that the note and the drug are the same thing."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Open question, not an accusation."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His feet started to move, and some impulse stops them; no reason given."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

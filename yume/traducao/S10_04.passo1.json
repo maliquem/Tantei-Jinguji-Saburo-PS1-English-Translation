@@ -1,0 +1,112 @@
+{
+ "summary": "Youko and Miki walk through Kabukicho in daylight. Miki is half-interested in the place; Youko questions strangers, including one gruff man with a folk etymology of 'Kabukicho'.",
+ "tone_profile": "Youko: soft, observant; comedy from the street answers; Miki tentative.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "wary calm",
+   "pacing_hint": "short descriptions"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "033",
+   "mood": "gentle",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "116",
+   "mood": "comic",
+   "pacing_hint": "stranger replies"
+  },
+  {
+   "start_line_id": "117",
+   "end_line_id": "128",
+   "mood": "tired",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "129",
+   "end_line_id": "151",
+   "mood": "neutral menu",
+   "pacing_hint": "one line each"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; daytime Kabukicho feels quiet but waiting (000).",
+  "Night shops line the streets here (021); Miki says the area scares her but interests her (026).",
+  "Kabukicho has no known tie to Yuka; Youko concludes questioning here is useless (118-119).",
+  "The etymology speech (104-108) is the stranger's own theory ('I've always thought so'): not a fact.",
+  "Passers-by (辺りの人) are anonymous strangers; each answer is a separate case, never a sequence. They never know Yuka or PCD.",
+  "Youko tells strangers Yuka is 25 (original says 25 here; elsewhere 24). Keep 25 as written.",
+  "PCD stays three bare letters; nobody in these scenes knows what it means; Youko does not know either.",
+  "Menu/target/choice names must match the same English in every scene (Miki, Shops, Notebook item, Cell Phone, Stay Here, Go Out)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昼の歌舞伎町 seems to be waiting for an opening: quiet like something watching for a gap.",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki says her sister probably wouldn't like such places."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inserts from S10_03 reused; 'Mizuno Sachiko' style jokes recur in 055-058 and must match S10_03."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": null,
+   "addressee": "Youko",
+   "register_level": "gruff Edo-style male speech (くぐって行ってみねえな)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pointing to the arch (the Kabukicho gate); keep rough, plain, no US dialect."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かぶく (to behave flamboyantly/dazzle people): 'kabuki' as the noun form of the verb kabuku; he claims the town is named for that.",
+   "subtext": "108: 'at least, that's what I've always figured'. Humor: he states it as fact then retreats. Youko's 107 is a polite surprised agreement."
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So THIS is Kabukicho' = a visitor impressed, comic."
+  },
+  {
+   "line_id": "147",
+   "resolved_subject": "Youko and Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice name In Front of Alta = 'Alta前' target; same English as the S10_03 menu."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

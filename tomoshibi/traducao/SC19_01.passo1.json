@@ -1,0 +1,132 @@
+{
+ "summary": "Deduction quiz: culprit pick, then the impossible object at the scene, the TD letters, who is cleared, why Shinji could not have done it, and wrong-culprit follow-ups.",
+ "tone_profile": "Host voice: fair, a little teasing; scolds wrong answers lightly.",
+ "beats": [
+  {
+   "start_line_id": "SC19_01_0000",
+   "end_line_id": "SC19_01_0013",
+   "mood": "first pick and the object that does not belong",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "SC19_01_0014",
+   "end_line_id": "SC19_01_0065",
+   "mood": "explaining wrong options",
+   "pacing_hint": "clear and patient"
+  },
+  {
+   "start_line_id": "SC19_01_0066",
+   "end_line_id": "SC19_01_0113",
+   "mood": "clearing suspects",
+   "pacing_hint": "step by step"
+  },
+  {
+   "start_line_id": "SC19_01_0114",
+   "end_line_id": "SC19_01_0145",
+   "mood": "solution, Yukie",
+   "pacing_hint": "firm"
+  },
+  {
+   "start_line_id": "SC19_01_0146",
+   "end_line_id": "SC19_01_0216",
+   "mood": "wrong-culprit loop",
+   "pacing_hint": "repeated, short"
+  }
+ ],
+ "invariants": [
+  "Culprit: Yukie Inoue (the player is asked to pick first and later reminded of that pick).",
+  "The thing that cannot be at the scene: the letters TD (dying message), because Inoue was asleep from the sleeping pills when killed.",
+  "Syringe, ink and coffee are normal to be there; the coffee was brought by Tomoko.",
+  "TD = Tomoko Daiba's initials; she is cleared because a culprit would not leave her own initials.",
+  "Ikuo met Tomoko for the first time that day and did not know her name, so he could not have written TD; both Ikuo and Tomoko are cleared by the TD letters.",
+  "Shinji stayed in the living room, so he could not put pills in the coffee in the kitchen.",
+  "Crime happened after 3 pm; of Yukie and Shinji, Yukie entered the study first.",
+  "Yukie killed the sleeping Inoue by syringe, wrote TD with his hand in ink to frame Tomoko, then screamed.",
+  "Yukie knew Inoue and Tomoko were lovers.",
+  "In wrong-culprit loops, ask the reason; the sleeping pill was working at the time of death; and say the named person is not the culprit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC19_01_0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks for the player's first guess."
+  },
+  {
+   "line_id": "SC19_01_0011",
+   "resolved_subject": "Jinguji, narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Host speaking to the player on a no-name plate, no quote marks in the original."
+  },
+  {
+   "line_id": "SC19_01_0056",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": "insulting exasperation",
+   "register_shift": null,
+   "idiom_or_pun": "精神分裂症",
+   "subtext": "Dated slur for a muddled mind; render as 'Have you lost your mind?' style, not a clinical term."
+  },
+  {
+   "line_id": "SC19_01_0057",
+   "resolved_subject": "the player",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "You said it was Yukie yourself at the start."
+  },
+  {
+   "line_id": "SC19_01_0076",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo: だったとしら = だったとしたら."
+  },
+  {
+   "line_id": "SC19_01_0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shocked that the player contradicts their own earlier answer."
+  },
+  {
+   "line_id": "SC19_01_0143",
+   "resolved_subject": "Yukie",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She had noticed the affair between Inoue and Tomoko."
+  },
+  {
+   "line_id": "SC19_01_0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spoken question (quotes in the original) on a no-name plate; the speaker is Jinguji."
+  },
+  {
+   "line_id": "SC19_01_0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "confirming",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

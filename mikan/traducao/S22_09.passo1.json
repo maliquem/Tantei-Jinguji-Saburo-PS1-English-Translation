@@ -1,0 +1,67 @@
+{
+ "summary": "In the dim kitchenette Jinguji sums up what he learned (Maehara killed Ikegami and is the serial killer; a ledger in a hidden safe here) and examines the sink, floor and cupboard; the cupboard moves when pulled, and scrape marks lead from beneath it.",
+ "tone_profile": "Reflective, grim; vengeful anger and fear of Maehara, then dry search.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "000",
+   "mood": "neutral",
+   "pacing_hint": "one line"
+  },
+  {
+   "start_line_id": "001",
+   "end_line_id": "015",
+   "mood": "grim, resolved",
+   "pacing_hint": "reflective, a little formal"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "033",
+   "mood": "procedural",
+   "pacing_hint": "short variants"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "050",
+   "mood": "dry, then alert",
+   "pacing_hint": "examine variants ending with the drag marks"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), alone.",
+  "Facts he states: Maehara killed Ikegami; Maehara is also the serial murderer; the information is not good enough as evidence for the police; it lets him act with confidence against Okayasu-gumi.",
+  "The ledger is believed to be in a safe hidden somewhere in this kitchenette (from the thugs' talk).",
+  "He has never seen Maehara; his cold killings inspire fear beyond anger.",
+  "Cupboard: in the variant where he has heard the talk, it moves slightly; he pulls it harder (045-046); floor shows a drag mark from beneath the cupboard (050)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "復讐心 = desire for revenge",
+   "subtext": "Ikegami's death is personal; vengeance is explicit"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Maehara",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怒りを通り越し = beyond anger",
+   "subtext": "fear overtakes rage"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he smiles wryly imagining yakuza making tea (sets up the tea clue)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

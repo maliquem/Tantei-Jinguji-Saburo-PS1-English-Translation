@@ -1,0 +1,82 @@
+{
+ "summary": "After Masataka's account, Jinguji deduces the attacker was an amateur: the attack happened in the Shinjuku Station restroom near the East Exit gate, in a crowded place where a pro would have waited. So the culprit is probably a young punk the Meiji-gumi may know.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "reflective",
+   "pacing_hint": "where Masataka was attacked"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0021",
+   "mood": "deducing",
+   "pacing_hint": "pro or amateur"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0025",
+   "mood": "planning",
+   "pacing_hint": "who to ask, what to narrow first"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0032",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Place of the attack: the restroom of Shinjuku Station, near the East Exit ticket gate (right: 新宿駅トイレ, 0010). Wrong: Shinjuku Station West Exit; Kabukicho Ichibangai.",
+  "Reasoning: a crowded place and striking when Masataka was alone were not necessary; waiting would have offered safer chances (0014). So the attacker was inexperienced, not a pro hitman, but an amateur (0018): probably someone with a grudge against Masataka or someone hired. Wrong: experienced (a pro would not fail and chase him through the streets, 0019).",
+  "Masataka said he had no idea why he was attacked (0020). The attacker was a rough-looking young man (0021): probably a young punk.",
+  "The Kanto Meiji-gumi, with all of Shinjuku as its turf, likely knows the punks; but with only 'young man' to go on even they can't identify him, so he will narrow the description first (0023-0025).",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is muddling the place of the attack."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "プロの殺し屋 / ヒットマン = professional killer / hitman",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガラの悪い = rough-looking, of a rough sort; チンピラ = small-time punk",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "餅は餅屋 = leave it to the specialist (proverb)",
+   "subtext": "The Meiji-gumi, who run the area, are the experts on its punks; シマ = turf."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

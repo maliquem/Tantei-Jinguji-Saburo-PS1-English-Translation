@@ -1,0 +1,227 @@
+{
+ "summary": "At a market in Innsbruck, Jinguji questions a rustic stall keeper from the village of Beirtas. The man saw a Japanese man (with glasses) and woman this morning in his village's square; he is a poor describer and a happy rambler. Jinguji can praise the wares for goodwill.",
+ "tone_profile": "Rustic, hearty, salesman-like; comic vagueness (0012-0013); Jinguji patient and wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wry, wary",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0046",
+   "mood": "comic vagueness, then a real lead",
+   "pacing_hint": "medium; 0074-0081 is the clue"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0066",
+   "mood": "praise: the seller keeps pitching",
+   "pacing_hint": "light"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0114",
+   "mood": "village talk, rambling",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0126",
+   "mood": "closing; 'one step from Iwatani'",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "The stall keeper is from Beirtas, a village at the foot of a mountain south of Innsbruck.",
+  "He saw the Japanese couple this morning: a car stopped in the square at the center of his village and the couple got out.",
+  "The man wore glasses; the keeper saw them only from a distance but is sure enough.",
+  "He does not recognize David.",
+  "The market is held roughly every month or two; it is a longstanding event.",
+  "Talk of the village (baker Peter's wedding, young people brewing, the barber's boy letting the cow loose) is color only."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "市 = open-air market/fair",
+   "subtext": "Keeper takes him for a market customer."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": "rustic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vaguely: 'a pair who looked Japanese somewhere'."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comically useless description ('face, arms and legs'); keep it funny and deadpan."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The woman has black hair, and is a woman'; same gag."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Too busy preparing the market to remember."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Keeper",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is restating: the sighting was inside the keeper's village."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一月か二月に一回",
+   "subtext": "'Once every month or two' (not 'January or February')."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Innsbruck's people also look forward to it: the market is in Innsbruck."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mentions the man wore glasses."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits he only saw them from afar, then concludes it must be right."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Keeper",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Praise of plain packaging, 'taste is the selling point'."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Won't accept praise; wants him to taste and buy."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Keeper",
+   "addressee": "Jinguji",
+   "register_level": "rustic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gently scolds him: variety isn't the point, each item must taste good."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He remembers that he saw the couple in his own village."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Passed them as he left home this morning for the market square."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guesses they went hiking, since the village has only mountains."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Young people have left for the cities; few remain."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Baker's wife is a wheat farmer's daughter: wife grows wheat, husband bakes bread."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Keeper",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボウズ = lad, boy",
+   "subtext": "The barber's son, drunk, let the cows loose."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Close to finding Iwatani."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

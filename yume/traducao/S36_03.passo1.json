@@ -1,0 +1,35 @@
+{
+ "summary": "Kumano narrates at Reception and the hallway of Yodobashi Police Station: reception staff are busy, the hallway sees drunks and rowdy kids at night, the meeting-room door is about to see a meeting. He walks around the station when stuck.",
+ "tone_profile": "Kumano: worn-down; short descriptive lines with a little humour about drinking buddies; sombre undertone.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "weary, wry",
+   "pacing_hint": "menu looks, short lines"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "066",
+   "mood": "restless",
+   "pacing_hint": "items and destination menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The man at the front desk is his old drinking friend.",
+  "A meeting is about to start in the meeting room (ミーティングルーム).",
+  "He walks the station when he is stuck: ideas and information come that way."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "suspects hauled to the Interrogation Room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しょっ引かれる = dragged in",
+   "subtext": "A police-slang verb; casual, not sensational."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

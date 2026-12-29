@@ -1,0 +1,132 @@
+{
+ "summary": "On the night of the November 18 raid, Jinguji and Kumano watch from the harbor as smuggled Murson workers are handed over from OWI's limousines. Kumano gives the order, officers surround the Okayasu-gumi men, who surrender without a fight, until a gunshot rings out and a Benz speeds away with patrol cars chasing.",
+ "tone_profile": "Tense, procedural, cinematic; Jinguji's narration is clipped and visual. Kumano shifts to formal police language over the loudspeaker. Short bursts, then a held breath, then violent interruption.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "tense, watchful",
+   "pacing_hint": "slow, setting up the harbor and the handover"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "012",
+   "mood": "charged, procedural",
+   "pacing_hint": "quick, order and cordon, then a held breath (010-011)"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "017",
+   "mood": "relief, almost deflated",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "021",
+   "mood": "sudden violence",
+   "pacing_hint": "fast; gunshot then chase"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺 in 006); Kumano is 'Kuma' in narration.",
+  "Setting: a harbor warehouse at night, the November 18 raid on Okayasu-gumi and the OWI handover; OWI legally handles goods stored in the warehouse while the illegal dealing (smuggled workers) happens one on one.",
+  "The workers were smuggled in from Murson by Okayasu and his men.",
+  "About twenty figures; they melt into the dark leaving three in the center.",
+  "Kumano speaks the formal police warning through a loudspeaker; there is no resistance until the gunshot.",
+  "The source of the shot is not specified: do not say who was shot or who shot. A Benz speeds off and patrol cars chase it.",
+  "Kumano calls Jinguji by name with 君; box 022 is the filler '01234': ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "several people",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ベンツのリムジン = Mercedes limousine",
+   "subtext": null
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "合法的に扱っている商品 = goods handled legally",
+   "subtext": "Contrast between legal goods stored in the warehouse and the illegal dealing to come."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Okayasu and his men",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "密入国 = illegal entry",
+   "subtext": "'Smuggled workers': people smuggling, the gang's crime."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, urgent",
+   "register_shift": null,
+   "idiom_or_pun": "荷の受け渡し = handing over the cargo",
+   "subtext": "The 'cargo' is human beings; keep the cold euphemism."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano",
+   "addressee": "(Jinguji follows)",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano runs surprisingly nimbly toward the ship; Jinguji follows."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano",
+   "addressee": "Okayasu-gumi",
+   "register_level": "formal police announcement",
+   "register_shift": "Official register, not his usual voice",
+   "idiom_or_pun": "動くな、警察だ = Freeze, police",
+   "subtext": "Formal and bureaucratic, over the loudspeaker (009)."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "潮の干満に呼応する = in step with the ebb and flow of the tide",
+   "subtext": "Image: both groups breathing in the same slow rhythm. Keep it as an image."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says only 'Kuma...' with relief and disbelief that it is ending."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had not thought the end of Okayasu-gumi would come so easily."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "urgent, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We're going after them too!'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

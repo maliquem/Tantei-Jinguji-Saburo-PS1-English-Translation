@@ -1,0 +1,44 @@
+{
+ "summary": "Jinguji stands in front of the Great Guard in Shinjuku. Masataka's call from Austria can come in (already translated). Afterward the street: a crowd of all sorts, constant noise, a cigarette sign that makes him want to smoke like Pavlov's dog.",
+ "tone_profile": "Busy, crowded, dry; wry humor about himself.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "phone call from Austria",
+   "pacing_hint": "already translated"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0089",
+   "mood": "noise and crowd, light smoking murmurs and menus",
+   "pacing_hint": "short, rhythmic"
+  }
+ ],
+ "invariants": [
+  "The place is the area under the Great Guard (the railway underpass) in Shinjuku.",
+  "A cigarette vending machine stands under a familiar sign.",
+  "Jinguji says the sign makes him want a cigarette, like Pavlov's dog."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0084",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ストライプの絨毯 = the striped carpet: the crosswalk stripes laid on the concrete",
+   "subtext": null
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General truth in present tense: a person's gait says something about character."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

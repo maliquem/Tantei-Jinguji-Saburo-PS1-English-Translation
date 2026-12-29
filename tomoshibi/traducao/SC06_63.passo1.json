@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji is at Yodobashi Police Station when Masataka's call comes in (already translated), then in front of the station. He can ask Kuma about the taxi, see Miyoshi who left an answering-machine message, or go in. He touches the riot shields at the door.",
+ "tone_profile": "Dry, wry; the police station with small details; mixed with weight from the call.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0037",
+   "mood": "phone call from Austria",
+   "pacing_hint": "already translated"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0111",
+   "mood": "reflections on what to do next; neutral menus",
+   "pacing_hint": "short; variants stand alone"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0121",
+   "mood": "light observation of riot shields; deciding whether to go in",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Jinguji owes Kuma a lot; an outsider like him can come and go at the station largely because of Kuma.",
+  "He wants Kuma to trace the taxi Nirasaki took; Kuma needs time.",
+  "Miyoshi left an answering-machine message; he guesses she found something about the handguns.",
+  "Smoking in front of a police station is awkward.",
+  "Duralumin riot shields stand at the entrance."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "留守電 = answering machine message",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "割出し = tracing / identifying",
+   "subtext": "Asking Kuma to identify where the taxi went."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ジェラルミン = duralumin (the source spelling is a common variant)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

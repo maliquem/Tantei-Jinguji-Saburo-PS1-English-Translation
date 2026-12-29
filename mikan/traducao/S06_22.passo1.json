@@ -1,0 +1,424 @@
+{
+ "summary": "Narrator: Jinguji (ore). In his office he learns from Yono that Ikegami (Gami) was officially stabbed by a robber in Murson; Yono does not believe it and the two pledge to cooperate. Yono finds a floppy taped in Ikegami's desk (memo on the Okayasu-gumi's profit, with D / R: Gotou); Jinguji and Yono split the leads (Jinguji: Maehara and Asahi Industries; Yono: Gotou). Much of the scene is look/talk/item/smoke menu branches.",
+ "tone_profile": "Jinguji's dry first-person noir, grieving and restrained; Yono earnest and controlled; Youko soft and worried. Dead Gami is mourned, never melodramatic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "grief, then anticipation as Yono arrives",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "021",
+   "mood": "flat, procedural (floppy memo)",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "037",
+   "mood": "wistful, dry (smoke, items)",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "048",
+   "mood": "somber (Youko)",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "075",
+   "mood": "respectful observation (Yono, door, notebook, airmail)",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "098",
+   "mood": "earnest, resolute (Ikegami's report, pledge, handshake)",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "099",
+   "end_line_id": "113",
+   "mood": "energized, practical (floppy found, leads split)",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "114",
+   "end_line_id": "137",
+   "mood": "pensive, puzzled (airmail, locker key)",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "138",
+   "end_line_id": "144",
+   "mood": "grief hardening into resolve",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore) in every unlabeled box; Youko is in the next room preparing tea and coffee, and the door in the office leads to a small kitchen by the stairs.",
+  "Ikegami is dead: the official account (via Yono) is a robber stabbed him in Murson. Yono does not believe it was robbery; he reached Ikegami just after the stabbing and heard the last words 'Okayasu-gumi', which he only later learned is a yakuza gang.",
+  "Yono was a freelancer who joined Soubunsha to finish Ikegami's report on illegal entry from Murson; Ikegami was his former boss.",
+  "D and R stay bare letters (Ｄ： / Ｒ：). Only Gotou is written next to R; nobody explains the letters yet.",
+  "Memo parts: 014 title; 015 point one (profit = payment collected from foreigners smuggled in); 016 ends sentence 'all that is known about the profit is the one point above'; 017 'However, considering the cost and danger of smuggling foreigners into Japan,' continues straight into 018 'the Okayasu-gumi's risk is far too great. Other angles need investigating.' Elsewhere (S10_03) the same text is cut differently, so 017+018 must read as one sentence and 016 must not carry the 'however'.",
+  "Jinguji will go back to the Okayasu-gumi via the broker Takashi Maehara and Asahi Industries; Yono investigates Shouichirou Gotou; afterwards they approach Maehara together. Jinguji privately thinks of asking Yan (a Mursonese who had contact with Maehara).",
+  "The airmail from Ikegami holds a coin-locker key and a note 'Hold this for me for a while. - Ikegami'; Jinguji does not know which locker.",
+  "Youko is presumed to have gone to see Naoya Tsuzaki, who found the body (not yet reported back)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "plain",
+   "register_shift": "Jinguji's questions are implied; only the answer is given",
+   "idiom_or_pun": null,
+   "subtext": "While Youko makes tea he asks Yono how Ikegami died."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Yono (the answer)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Murder in the field: assignment in Murson, stabbed by a robber. This is the official story Yono repeats."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カタがつく = be settled; 一応 = for the time being, more or less",
+   "subtext": "The serial-murder case is wrapped up for now, so the next job is Gami's death."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うわさをすれば影がさす = speak of the devil",
+   "subtext": "Mild wry beat before Yono bursts in excited."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "the memo (Ikegami's notes)",
+   "addressee": null,
+   "register_level": "clipped note style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Full-width indented lines are the same sentence broken by the box; see invariants for how 016/017/018 fit together."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "the memo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts with しかしながら (however); the clause 'considering cost and danger' has no main verb until 018."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "the memo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Main clause of 017: risk to Okayasu-gumi is far too great, so smuggling fees can't be the whole story."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "the memo",
+   "addressee": "Ikegami's own follow-up list",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "備考 = Notes. D: has no value yet; R: Shouichirou Gotou. 'Look into this person as well' is a to-do for himself."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Out of cigarettes (leitmotif); he takes a pack from his stash (買い置き)."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maehara was the clue that led to the Okayasu-gumi, where he met Yono."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "めぐりあわせ = twist of fate",
+   "subtext": "Quiet gratitude to Gami for bringing them together."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji (item note)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Airmail sent by Gami; contained a locker key."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "はずだ: Youko presumably went to Tsuzaki; he is guessing, she has not reported yet."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko has been caught up in deaths one after another (this and the previous cases); he worries about her sensitivity."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji (Yono nearby)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sincere sympathy for Ikegami, whom she met a few times."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": "Yono and Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kind warning: 与野さん = Mr. Yono, 先生 = Boss."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirms the handwriting is Ikegami's."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Ikegami (the note)",
+   "addressee": "Jinguji (recipient of the airmail)",
+   "register_level": "casual imperative of a senior friend",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "預かってくれ = keep this for me. No reason given."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono is introduced as Gami's junior and a freelance journalist (before he joined Soubunsha, see 084)."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continues the box before it: he doesn't believe a robber killed Ikegami for money."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ikegami had been writing for months a report on illegal entry from Murson."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had planned to cover it in Murson with Ikegami; 081 says he happened to be in Murson then, working on his own story."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "元上司 = former boss; 'I was originally a freelancer, but' runs straight into 083 with no gap."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He arrived just after the stabbing; he did not see the attacker (誰か = someone)."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『丘安組』 = last words; Yono only afterwards realised it was a yakuza gang's name."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "polite, still formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "張っていた = staked out the Okayasu-gumi's office."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "封書 = the airmail from Ikegami; she suggests showing it to Yono."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "polite",
+   "register_shift": "polite here, easier later (104, 110)",
+   "idiom_or_pun": null,
+   "subtext": "Offers help once his current case is done."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Handshake conveys firm resolve."
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Floppy was taped inside a desk drawer, i.e. hidden."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Praise: でかした = well done."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "D and R: leave as bare letters."
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "再び = he has already been to the Okayasu-gumi via Maehara before."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A nagging detail he doesn't name; don't invent one."
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After each finishes his own task they will approach broker Maehara together."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yan, a Mursonese, had contact with Maehara; going straight at the yakuza is too dangerous."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "narration (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "メール here = the airmail; nothing but the note was in it."
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gami's last words were 'Okayasu-gumi'."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Jinguji (to dead Gami)",
+   "addressee": null,
+   "register_level": "rough, resolved",
+   "register_shift": null,
+   "idiom_or_pun": "カタキを取る = avenge",
+   "subtext": "He vows revenge, at any cost, if the Okayasu-gumi did it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

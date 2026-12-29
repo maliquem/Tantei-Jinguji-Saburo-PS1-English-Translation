@@ -1,0 +1,105 @@
+{
+ "summary": "Jinguji searches Yuka's room for the pink scrap. They find it: it reads PCD. Miki, Youko and Jinguji guess it might be a chemical formula or name, since Yuka works in a chemistry lab. Jinguji decides to visit the university tomorrow and ends with a short reflection on the stalker and PCD.",
+ "tone_profile": "Quiet, wary, hopeful. Short dry lines; Miki anxious; Youko thoughtful.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "careful, searching",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "039",
+   "mood": "neutral menu / waiting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "054",
+   "mood": "excited, puzzled",
+   "pacing_hint": "quick exchange"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "065",
+   "mood": "resolve",
+   "pacing_hint": "reflective narration"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The scrap reads PCD, three bare letters (keep them bare; no one knows what it means yet).",
+  "Miki confirms it is the paper Yuka was looking at.",
+  "They only suspect it is a chemical name/formula; nothing more.",
+  "Yuka knew she was followed and sensed danger; whether the follower and PCD connect is open.",
+  "Jinguji will go to the university tomorrow.",
+  "Do not reveal what PCD is, who is behind it, or any connection to a woman or policeman."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "stuffed toy",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "帰らぬ主人 = the owner who will not come back (right now); keep it poignant, not a statement of death",
+   "subtext": "loneliness without confirming her fate"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "first search comes up empty, he takes a breather"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "doesn't understand the letters"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かしら = soft, feminine wondering",
+   "subtext": "暗号 = cipher/code"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thinking aloud; chemical name is only a guess"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "つけ回される覚え = Yuka knew she was being followed"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she sensed danger before disappearing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

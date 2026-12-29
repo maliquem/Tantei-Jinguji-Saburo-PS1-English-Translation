@@ -1,0 +1,94 @@
+{
+ "summary": "Jinguji, narrating, in the courtyard between buildings: a small old fountain, benches, grass. Look-at boxes about the fountain and benches, the nearby vending machine where he can buy cigarettes, the inventory, a save prompt, and the where-to-go menu including the bicycle parking area where Masuda said Kawashima is often seen.",
+ "tone_profile": "Jinguji, quiet and calm; a hint of melancholy in the old fountain; dry on cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "peaceful, slightly melancholy",
+   "pacing_hint": "courtyard details"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "042",
+   "mood": "dry, restless",
+   "pacing_hint": "cigarettes and reminders"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "066",
+   "mood": "routine",
+   "pacing_hint": "inventory and save prompt"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "077",
+   "mood": "routine",
+   "pacing_hint": "menu of destinations"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Spring sunlight, a warm day, few students.",
+  "Youko once arranged to meet Yuka at this fountain, per Jinguji's memory.",
+  "Kawashima often shows up at the bicycle parking area (Masuda's tip in the library).",
+  "A vending machine nearby sells cigarettes; he buys a pack here when his is empty.",
+  "Cigarette boxes are mood only; the line 'I lit a cigarette' is done."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko and Yuka met at this fountain at some earlier time; keep as a vague memory with a tentative 'wasn't it'."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The place makes him forget he is in Tokyo; it feels like countryside."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "掴めるは思えない",
+   "subtext": "Typo for 掴めるとは思えない: 'I don't think I'll learn anything here'."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "時間を空ける",
+   "subtext": "Ambiguous: 'to get Kawashima to talk I'll need to let some time pass / come back later', not 'free up time'. Keep it loose enough to allow either."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masuda told him in the library that Kawashima often turns up at the bicycle parking area."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Return trip: wonders whether Kawashima is still there."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,132 @@
+{
+ "summary": "In the back room Imaizumi, formal and cooperative, tells Jinguji about Nirasaki's past. Nirasaki began under Yabe, who brought him into the gang; Yabe died of a stab wound in a lovers' quarrel with someone from another gang; Nirasaki then joined Imaizumi's team, cold but attached. He was livelier then, and had brought his girlfriend Chinatsu Negishi from his hometown; they were happy. Three years ago, in a gang war, she died; Nirasaki lost his head, vowed revenge, and withdrew into himself after. Her funeral was paid for by the bento shop she worked at, Nikoniko Bento in the Okubo shopping street, run by Ichinose; the gang sent only condolence money. The feud ended right after her death and raids have been rare since. Menu: ashtray (crystal, offered), door.",
+ "tone_profile": "Imaizumi: courteous, loose, reminiscing, with grief and guilt under control. Jinguji: dry, probing. Smoke lines: reflective.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "formal, thoughtful",
+   "pacing_hint": "entry and smoke musings that lead to the bento shop"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0082",
+   "mood": "light, courteous",
+   "pacing_hint": "ashtray exchange and leave-taking"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0131",
+   "mood": "sober, reminiscing",
+   "pacing_hint": "long talk, short boxes, room for pauses"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0164",
+   "mood": "factual",
+   "pacing_hint": "Q&A on Nirasaki's behavior, the funeral, the shop, the feud"
+  }
+ ],
+ "invariants": [
+  "Yabe, Nirasaki's earlier protector, is dead (stabbed in the belly in a lovers' quarrel with someone from another gang); Nirasaki came under Imaizumi after.",
+  "Chinatsu Negishi: Nirasaki's girlfriend, brought from his hometown; died three years ago in the gang war (SC07_34).",
+  "Nirasaki grew solitary and cold after her death; he vowed revenge and Imaizumi and the old man talked him down.",
+  "0144-0148: she had no family; the bento shop she worked at paid for her funeral and was like a parent to her; the gang gave only condolence money and stayed away, since yakuza shouldn't attend a civilian's funeral.",
+  "0153: Nikoniko Bento, Okubo shopping street, run by Ichinose; the gang lost touch afterwards.",
+  "0159-0160: the feud ended soon after Chinatsu's death, both sides backing off; that was the last raid, more or less.",
+  "0070: Imaizumi offers the crystal ashtray; Jinguji politely declines."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "仕方なかった (never 'it can't be helped')",
+   "subtext": "About Chinatsu's death, said with an effort at acceptance; also tinged with guilt."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His own office would feel just as stiff without Youko's warmth."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders if he looked like he wanted the ashtray."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "若頭筆頭 = senior underboss",
+   "subtext": null
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Yabe and the other party",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "痴話ゲンカ = a lovers' quarrel",
+   "subtext": "The other party's gender is not stated; stay neutral."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "In this branch Jinguji already heard of Yabe elsewhere; 'I heard that too'."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sheet's 'similar line by Miyoshi' is a false match; this is Imaizumi's plain confirmation."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": "colloquial yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "頭に血が上る = blood went to his head, lost his temper",
+   "subtext": "He wanted to take revenge for Chinatsu; Imaizumi and Gouzou (おやっさん) stopped him."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = the old man (Gouzou)",
+   "subtext": null
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "apologetic jargon",
+   "register_shift": null,
+   "idiom_or_pun": "弁当屋 = the bento shop (her workplace)",
+   "subtext": "Imaizumi realizes Jinguji doesn't know the shorthand."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

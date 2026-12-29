@@ -1,0 +1,74 @@
+{
+ "summary": "Kumano finds the photos and briefs Jinguji: Ueyama's (rainbow at Kiyosato Station, taken by a passer-by) and Shimoyama's (Cactus Park in Izu, her reflection in the greenhouse glass at the right edge).",
+ "tone_profile": "Kumano the senior cop, chatty, 'ワシ', fond of the cactus park; plain reporting.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "chatty",
+   "pacing_hint": "first photo, the rainbow checks out"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "013",
+   "mood": "chatty, a little proud",
+   "pacing_hint": "second photo and the park"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano, talking to Jinguji (name: 'Jinguji').",
+  "Plays between S71_00/034 (Kumano hunting for the photos) and S71_01/000. Same clues as S71_02/S71_03; do not reveal anything.",
+  "Ueyama says he went touring and reached Kiyosato Station at 2 pm, the time of the crime, after a rain that had stopped; he took the photo because of the rainbow; a passer-by took it (003-004). The rainbow really appeared then (005).",
+  "Shimoyama's spot: Cactus Park in Izu, cacti outdoors and in greenhouses; the photo was taken near a greenhouse; her figure is reflected in the glass of the greenhouse at the right corner of the photo (008-013).",
+  "Kumano calls them 'he' (Ueyama) and 'she' (Shimoyama) by plain name; the culprit remains one of them.",
+  "Quotes: many boxes lack the closing mark in the original; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "relieved after searching (S71_00/034)",
+   "idiom_or_pun": "おお、あったあった = 'ah, here they are'",
+   "subtext": null
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Ueyama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゆうておる = he says (言うておる); reported speech",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "問い合わせたところ = on inquiry; らしい = reportedly",
+   "subtext": null
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "写真の場所は特定できとらんが = the exact spot isn't pinned down, but only Cactus Park has this many cacti",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ほら = look; おろう = old-fashioned 'you can see', draws attention to the reflection",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

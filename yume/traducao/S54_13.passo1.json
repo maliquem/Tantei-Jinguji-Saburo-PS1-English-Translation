@@ -1,0 +1,314 @@
+{
+ "summary": "Youko, in the office, keeps wanting to phone someone and feeling silly about it. She nearly calls the Boss, who is resting in his private room (she hears his phone ring through the wall), phones Inspector Kumano just to hear that he is well, rings Yuka's home and gets a girl who is her younger sister, then dials random address-book numbers (a swim club, a very grand lady, a child, a cafe).",
+ "tone_profile": "Youko, warm and a little self-teasing, hesitant, very polite on the phone. Kumano is bluff and cheerful. The stranger calls are light comedy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "embarrassed, tempted",
+   "pacing_hint": "short; thoughts interrupting themselves"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "030",
+   "mood": "fond, amused",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "062",
+   "mood": "warm",
+   "pacing_hint": "Kumano's call medium; his goodbye brisk"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "070",
+   "mood": "curious",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "339",
+   "mood": "playful",
+   "pacing_hint": "quick wrong-number scenes, each ending on a small joke"
+  },
+  {
+   "start_line_id": "340",
+   "end_line_id": "351",
+   "mood": "flat",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). 先生 in her narration and speech = Jinguji: 'the Boss' in narration, 'Boss' addressing him.",
+  "Setting: the day Yuka first asked for help. Youko has NOT met Miki yet: the girl who answers at Yuka's home (066) is 'Yuka's younger sister' to her (070); do not give the name in Youko's thoughts.",
+  "At 066-070 the girl says Yuka has gone 'to school'; she means the university, and Youko realizes Yuka is at work.",
+  "Kumano knows Youko's voice; Youko calls him 'Inspector Kumano' in speech, Kumano calls her Youko (洋子君).",
+  "Address-book strangers are irrelevant to the case.",
+  "The 'numbers' this Youko speaks of are in her phone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "子供じみた = childish",
+   "subtext": "She is embarrassed at the urge to phone someone for no reason."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Checking my phone' is a pretext: she really wants to call."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She fears the Boss heard something (the ring or a sound through the wall); keep it vague."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "私室 = his private room (next to the office)",
+   "subtext": "先生 = the Boss; he is resting there."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "コール音 = ring tone heard through the wall",
+   "subtext": null
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "バイブ音 = faint vibration buzz",
+   "subtext": null
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks of him as 熊野さん ('Inspector Kumano'/'Kumano'); wonders if he's too busy."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": "the caller",
+   "register_level": "gruff, official",
+   "register_shift": null,
+   "idiom_or_pun": "淀橋署刑事課だ = bare station greeting",
+   "subtext": null
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "bluff, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "熊野はワシだが = 'I'm Kumano, that's me'",
+   "subtext": "Pause at 044, then he recognizes her at 045."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "jovial, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "寄ろう寄ろうと思っとる = 'I keep meaning to drop by'",
+   "subtext": null
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, bashful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has no real reason: she only wanted to know he is well."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "hurried, kind",
+   "register_shift": null,
+   "idiom_or_pun": "お、もうこんな時間か = 'Is that the time already!'",
+   "subtext": null
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "a girl (Yuka's younger sister, Miki)",
+   "addressee": "Youko",
+   "register_level": "polite, young",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko only guesses the relation in 070."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "the girl",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "学校 = the university where Yuka works",
+   "subtext": null
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time she hears the sister's voice."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "a recorded man (Hashimoto)",
+   "addressee": "caller",
+   "register_level": "cheery recording",
+   "register_shift": null,
+   "idiom_or_pun": "水泳部 = swimming club; 新入生歓迎会 = welcome party for new students",
+   "subtext": null
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "伝言板 = message board",
+   "subtext": "He uses his home answering machine as a bulletin board for the club."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A dead number: the line changed or moved."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Ayanokouji (a woman)",
+   "addressee": "Youko",
+   "register_level": "affected, grand",
+   "register_shift": null,
+   "idiom_or_pun": "ざます = comic 'lady of the manor' ending",
+   "subtext": "Pompous high-society tone; keep her sounding over-polished."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "子機 = cordless handset",
+   "subtext": "Joke: a big house could just fit a cordless phone."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "むちゃな番号 = ridiculous number (looks random)",
+   "subtext": null
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "a small child",
+   "addressee": "Youko",
+   "register_level": "baby talk",
+   "register_shift": null,
+   "idiom_or_pun": "ままー？ = 'Mama?'",
+   "subtext": "Child's sex is not given; no pronoun."
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "Youko",
+   "addressee": "the child",
+   "register_level": "flustered, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She first asks for the mother, then is called 'mama'."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "the child (ゆうちゃん)",
+   "addressee": "Youko",
+   "register_level": "baby talk",
+   "register_shift": null,
+   "idiom_or_pun": "ゆうちゃん = the child's name for itself, third person",
+   "subtext": null
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Youko",
+   "addressee": "the child",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん = 'big sister' (Youko about herself)",
+   "subtext": "Not 'mommy'."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "the child",
+   "addressee": "Youko",
+   "register_level": "shy",
+   "register_shift": null,
+   "idiom_or_pun": "キャッ = a shy squeal",
+   "subtext": null
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Amused and a little wistful at being mistaken for a mother."
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "a man (cafe Utrillo)",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "喫茶室ユトリロ = 'Cafe Utrillo'",
+   "subtext": null
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "話し中 = busy signal",
+   "subtext": "No ring-out: the line was engaged."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

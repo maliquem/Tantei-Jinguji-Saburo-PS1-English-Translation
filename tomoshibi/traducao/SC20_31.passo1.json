@@ -1,0 +1,93 @@
+{
+ "summary": "Character files of Charlotte Bauer (rescue-dog trainer) and her brother Fritz Bauer (schoolboy).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0026",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Charlotte Bauer: 26, Jul 29, type O, rescue-dog trainer. Fritz Bauer: 13, Jan 31, type A, second-year gymnasium student.",
+  "Charlotte: loves animals and riding; strong sense of justice like her father and once wanted to be a police officer; at gymnasium saw rescue dogs at work after a foreign earthquake and chose dog training; cared for her sick mother while studying; her mother died during university and she took over the household; nearly gave up training but found a private rescue-dog center hiring on contract; met the newborn Tess there and they grew into a team; three years on, both are fully qualified and deploy in disasters; still keeps training Tess at home.",
+  "Fritz: the Bauer family's eldest son, curious and sociable; very much a mama's boy as a child; his mother died when he was seven while he was at school; he cried for three days and nights after his sister told him; nearly refused to go to school, then Tess came and he gradually brightened; now best friends with Tess; wants to be a rescue-dog trainer like his sister, but since meeting Jinguji he thinks being a detective is also nice; treasures Tess's old collar and a dog whistle from his sister; secretly keeps his mother's brooch, which his sister and father do not know."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Charlotte",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ギムナジウム = gymnasium (Austrian secondary school)"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Charlotte and Tess",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一人と一匹: one woman and one dog; the pair grows into a team"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Charlotte and Tess",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そして三年: three years on"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Fritz",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大の母さんっ子: very much a mama's boy"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Fritz",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "神宮寺に会ってから: since meeting Jinguji; a nod to the plot, keep"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Fritz",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こっそり母のブローチ: the brooch is his secret, kept from his sister and father"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

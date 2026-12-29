@@ -1,0 +1,43 @@
+{
+ "summary": "Jinguji is in the travel-goods section of a department store, where nothing helps the case. Smoking asides (no smoking, no cigarettes on sale here), looking at shelves and merchandise, talking to a clerk, and leaving.",
+ "tone_profile": "Dry and wry, low stakes; self-mocking about the sour-faced detective among travelers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "idle, wry",
+   "pacing_hint": "short observations, smoking asides"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0059",
+   "mood": "low-key, polite",
+   "pacing_hint": "clerk's courteous shop talk"
+  }
+ ],
+ "invariants": [
+  "The setting is the travel-goods floor of a department store; the store is almost entirely non-smoking outside designated smoking areas.",
+  "Jinguji has no reason to buy anything here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "売れない探偵 = a detective who doesn't make a living",
+   "subtext": "Self-mocking: nobody else browses shelves with a scowl."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Declining to leave yet; maybe something will be useful someday."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

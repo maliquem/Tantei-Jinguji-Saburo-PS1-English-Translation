@@ -1,0 +1,159 @@
+{
+ "summary": "Narrator Jinguji (ore). At the office after his vacation: radio news, paperwork, Youko still low after her sad search, the Metropolitan Police asking unofficially for help. Kumano visits at night and asks him to join the Foreign Worker Serial Murders case; Jinguji agrees after talking to Youko. Many optional looks, smokes and radio branches.",
+ "tone_profile": "Jinguji voice: dry noir, short sentences, self-mocking about smoking and paperwork, quietly sad about Youko and the foreign robber.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "calm, matter-of-fact",
+   "pacing_hint": "summary of time passed, then a quick turn to the next step"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "054",
+   "mood": "idle office routine, light melancholy",
+   "pacing_hint": "short observational looks; keep dry humor about paperwork and the ashtray"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "085",
+   "mood": "briefing, serious then warm",
+   "pacing_hint": "Kumano talks in blocks over 2-3 boxes; Youko's entrance lightens it"
+  },
+  {
+   "start_line_id": "086",
+   "end_line_id": "114",
+   "mood": "gloomy, smoke-lit reflection",
+   "pacing_hint": "short boxes; low mood lifted only by the prospect of work"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; Kumano is 'Kuma' (熊さん) in narration, 'Kumano' in the name field.",
+  "Kumano asks Jinguji to help with the Foreign Worker Serial Murders (3 victims, all foreigners, all had organs gouged out; the worst had the eyes taken too); this detail is not yet public.",
+  "The request is unofficial, from the Metropolitan Police Department; Jinguji says he needs to consult Youko; Youko agrees with a smile.",
+  "The radio news is about four convenience-store robberies in Tokyo with a Southeast Asian suspect; the foreigner who had been a dealer was arrested as a robber (Jinguji's grass investigation).",
+  "Youko is down because her missing-person search (Mrs. Sakai's husband) ended with finding him dead.",
+  "The pull tab: Jinguji picks up an old-style pull tab from the office ashtray and carries it; Youko notices and asks about it.",
+  "Youko calls Jinguji sensei (Boss); Jinguji calls her Youko-kun (Youko)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the Metropolitan Police Department",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "正式に、とは言っても非公式に",
+   "subtext": "Formal in form, yet unofficial: a wry aside."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From tomorrow until a lead on the case turns up, his client is the Metropolitan Police Department."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "radio announcer",
+   "addressee": null,
+   "register_level": "formal broadcast",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "News of convenience-store robberies; the box runs on into 019-020."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He saw a figure at the window and guessed Jinguji was in."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Foreign worker murders' is his shorthand for the case."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "白羽の矢が立つ = to be singled out for the job",
+   "subtext": "They picked him because Shinjuku has many illegal foreign workers."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He glances up at Jinguji from below; about to ask a favor."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite deflection",
+   "register_shift": null,
+   "idiom_or_pun": "一存で = on my own say",
+   "subtext": "He is not refusing; he needs Youko's agreement."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She agrees without argument; no persuasion needed."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "グラス = grass (marijuana)",
+   "subtext": "The marijuana investigation Kuma gave him."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "the foreign dealer",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A foreigner who had been a dealer was arrested as a robber; links to the radio news."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ブルー = blue (low mood)",
+   "subtext": "Contrasts Jinguji's blue mood with Kuma's bright face."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "When Kuma says 'I have something to talk about', it is always about work."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

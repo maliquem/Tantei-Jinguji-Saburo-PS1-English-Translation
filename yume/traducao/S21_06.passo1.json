@@ -1,0 +1,69 @@
+{
+ "summary": "Kumano narrates. Shinjuku Station, West Exit: skyscraper district, quieter than the east side. Flavor text on buildings, station, sky; Kumano thinks about the woman Murooka mentioned and how hard she is to find on such vague information. Menus include Nishiyama General Hospital (Miki is there) and Jinguji's Office.",
+ "tone_profile": "Dry, brooding Kumano.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "weary",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "028",
+   "mood": "searching",
+   "pacing_hint": "short ruminations"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "101",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano.",
+  "Miki is at Nishiyama General Hospital (Yuka's hospital).",
+  "Many PCD users are still out there under the Tokyo sky.",
+  "The woman Murooka described holds the key to the case; no more is known."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "東口 = east exit side, the busy side, contrast."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "晴れ(weather) / 晴れ(case)",
+   "subtext": "Sky is clear but the case is not; keep the pun on clearing."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ＰＣＤ常用者 = habitual PCD users."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The quoted 女 is Murooka's word for the maker; 奴 here carries no gender."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

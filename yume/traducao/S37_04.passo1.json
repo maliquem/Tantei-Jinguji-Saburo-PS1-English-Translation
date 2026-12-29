@@ -1,0 +1,78 @@
+{
+ "summary": "Jinguji narrates. Behind the lodge: a garage with a motorcycle and the four-wheel-drive car that took Youko. Oomori is at the wheel; Jinguji shouts her name, Kumano calls to stop her. She rams his car and drives away. His tire is in a ditch, so he decides to chase on the motorcycle and tells Kumano to check inside the building.",
+ "tone_profile": "Jinguji narrating: explosive, short bursts, shouting.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "shock",
+   "pacing_hint": "discovery of garage, car and driver"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "038",
+   "mood": "frantic",
+   "pacing_hint": "the car lunges and flees, chase impossible"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "047",
+   "mood": "decisive",
+   "pacing_hint": "go for the motorcycle, leave the lodge to Kumano"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The driver is Kyouko Oomori, confirmed by sight (019); the car is the 4WD he has been looking for.",
+  "Oomori's car rammed Jinguji's parked car; his tire is in a roadside ditch, so his own car cannot chase (036).",
+  "Kumano stays to check the lodge for Youko and the others; the motorcycle is the only way left to chase.",
+  "オオモリ in 016 is katakana: he is stunned; the surname alone, said under his breath."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "katakana オオモリ = a stunned whisper of her name",
+   "subtext": null
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't let her get away!'"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Oomori's car shoots forward at him (急発進してきた) as he runs at it"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ぶつけられた = Jinguji's car was hit by Oomori's; the tire dropped into a roadside ditch"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Someone may be inside the building' = Youko and the others; he hands that to Kumano"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

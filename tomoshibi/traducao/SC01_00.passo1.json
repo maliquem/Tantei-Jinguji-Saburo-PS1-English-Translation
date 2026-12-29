@@ -1,0 +1,595 @@
+{
+ "summary": "Frame scene: the case is over and Jinguji is back in his private room at the agency for the first time in days. He lingers over the room, the desk, the shelf and the open window (Shinjuku air, summer coming), then the memory of the just-finished case starts to open. A scrap of paper with a handwritten password (SRDS) turns up and he can't recall writing it. The rest is the player's hub menu: lids ('ふた') on shortcuts, interview/search/movie/sound checks, Bar Kasumi and a second shortcut list, voiced as short playful prompts. Non-linear: targets and verbs chosen by the player.",
+ "tone_profile": "Quiet, nostalgic, dry first-person Jinguji narration, fond of his messy room and the city; the menu prompts are short, casual and a little cheeky (cutesy endings, mock-childish whines), never solemn.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "tired relief, nostalgic",
+   "pacing_hint": "slow exhale, then the memory door creaks open"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0052",
+   "mood": "calm, observational, wry",
+   "pacing_hint": "short descriptive boxes per target; unhurried"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0076",
+   "mood": "playful, curt",
+   "pacing_hint": "lid prompts and quick answers; jokey one-liners"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0267",
+   "mood": "brisk, game-menu",
+   "pacing_hint": "very short questions and acknowledgements"
+  },
+  {
+   "start_line_id": "0268",
+   "end_line_id": "0322",
+   "mood": "brisk, playful",
+   "pacing_hint": "Bar Kasumi lid and sound-track list"
+  },
+  {
+   "start_line_id": "0323",
+   "end_line_id": "0385",
+   "mood": "cheeky, impatient",
+   "pacing_hint": "second shortcut list; jokes about plot stages, spoiler-light"
+  }
+ ],
+ "invariants": [
+  "Time: the case is already finished; Jinguji has just come home to his private room (私室) in the Jinguji Detective Agency after days away. Summer is near.",
+  "The memories that follow are of the case he has just finished; 'まだ終えて間もない' = only recently over.",
+  "The window looks over Shinjuku; the wind carries exhaust and asphalt: 'the smell of Shinjuku'. The room is cluttered on purpose and he likes it.",
+  "Box 0041: the scrap reads ＳＲＤＳ in his own scribble, a bonus-menu password. Write it as ASCII SRDS inside {c2}…{c0}, copied letter by letter, never explained. Jinguji cannot remember writing it.",
+  "Menu names are already fixed by the ⇒ lines (Case 2, Never Mind, Don't Open, etc.): the replies must fit them. Case numbers: 2 = Sachiko search, 7 = ends in Japan and leads to Austria, 8 and 9 = Austria, F = final stretch.",
+  "'という……' in the lid boxes is hearsay: 'they say / supposedly' that opening the lid lets you go somewhere. Keep it as a wry aside, not a fact.",
+  "Answers after Never Mind (そうですか / はい / 了解 / わかりました / さようなら / またね / バイバイ) differ on purpose: vary the English farewells, keep each short and casual.",
+  "Nirasaki in 0067 and 0357 is the yakuza (kanji); no hint about the katakana name."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何日ぶり = how many days since the last time",
+   "subtext": "A long case just ended; this is the first quiet moment in his own room."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "愛しく思えた = felt dear, felt fond of",
+   "subtext": "Not romantic: quiet affection after a long absence."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "買い置き = stock he bought ahead and stashed",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何物にも代え難い = nothing can replace it / priceless",
+   "subtext": "Contentment, not a boast."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿の匂い",
+   "subtext": "Good to be back; the air is bad but he is nostalgic for it (0011)."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "記憶の扉が少しずつ開き始めた = the door of memory began to open",
+   "subtext": "Frames everything that follows as recollection of the finished case."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夏の色 = the colour of summer",
+   "subtext": "Season is turning toward summer."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "黒壇 is a typo for 黒檀 = ebony",
+   "subtext": "The desk is grander than the room deserves."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飛んでいくでもなし = it isn't as if they'll fly off",
+   "subtext": "Lazy shrug."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "たまには…… = 'once in a while'",
+   "subtext": "Self-mockery: he won't really clean."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Password scrap: see invariants. Must not be translated or explained."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "久方ぶりに、故郷へ帰ってきた = like coming home to one's hometown after ages",
+   "subtext": "Shinjuku is his real home."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "The narrator, aside",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "このふた = this lid (the cover of a shortcut menu); という = supposedly",
+   "subtext": "Whimsical in-world way of presenting a shortcut menu."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どこがいい？ = 'where do you want to go?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "さあ…だ！ = 'All right, ...!'",
+   "subtext": "Cheerful announcement of the chosen stage."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "２ｎｄ　Ｃａｓｅ３日目 = Case 2, Day 3",
+   "subtext": null
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "韮崎確保した？ = 'Have you nabbed Nirasaki yet?'",
+   "subtext": "Asks whether the player has already caught him (the capture scene later in the game)."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "～ダス = silly cartoon-style ending; 日本もこれで最後 = this is the last of Japan",
+   "subtext": "Stage 7 is the last stage in Japan before Austria. Make it jokey, not literal-heavy."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "childish whine",
+   "register_shift": null,
+   "idiom_or_pun": "いきた〜い！！ = 'I wanna go~!!'",
+   "subtext": "Mock-childish: the narrator whines about going to Austria."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もちりん = もちろん with a cutesy ending",
+   "subtext": "Already fixed by ⇒ as Sure Thing!; the follow-up 0071 is the whine."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "そうですか = 'I see / oh, okay'",
+   "subtext": "Acknowledges that the player backed out."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ｓｙｓ = abbreviation of 'system' (聞き込みシステム)",
+   "subtext": "Use a natural wording: the interview check."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どのシーンだ？ = 'which scene?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "誰？ = 'who?'",
+   "subtext": "Asks which interviewee."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ＧＯ！ = GO!",
+   "subtext": "Keep it as a short shout."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "はい。= 'okay'",
+   "subtext": "Acknowledges Never Mind."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "了解。= 'got it'",
+   "subtext": null
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "わかりました = 'understood'",
+   "subtext": null
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "さようなら = 'goodbye'",
+   "subtext": "Farewell after Never Mind."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "またね = 'see you'",
+   "subtext": null
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捜索ｓｙｓ = the search system",
+   "subtext": "Natural wording: the search check."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どのシーン？",
+   "subtext": null
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "バイバイ = 'bye-bye'",
+   "subtext": null
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ムービー = the cutscenes (movies)",
+   "subtext": null
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "じゃあ、どこ？ = 'then where?' (0065 style)",
+   "subtext": null
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "わかりました = 'understood'",
+   "subtext": null
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飛ぶ = 'jump/fly over to'; ミニゲーム = minigames",
+   "subtext": "Bar Kasumi is where the minigames are."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "夜のバーかすみへＧＯ！ = 'off to Bar Kasumi at night!'",
+   "subtext": null
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どの曲だ？ = 'which track?'",
+   "subtext": "Sound test: music tracks."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "組員と話した事にする？ = 'shall we count it as having talked to the Meiji-gumi man?'",
+   "subtext": "Sets a story flag in Case 4; 組員 = Meiji-gumi Man (fixed)."
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "さあ、４ｔｈ　Ｃａｓｅだ！",
+   "subtext": null
+  },
+  {
+   "line_id": "0335",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "調査順調？ = 'is the investigation going well?'",
+   "subtext": "Case 5: choice On Track! / Not at All."
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "正隆行った？ = 'has Masataka gone yet?'",
+   "subtext": "Masataka's trip is a plot beat in Case 5 (not detailed here); choices Not Yet! / He Went!."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "さあ、５ｔｈ　Ｃａｓｅだ！",
+   "subtext": null
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "拳銃調査 = the handgun investigation",
+   "subtext": "Stage name: the gun lead."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "正隆行っちゃった？ = 'has Masataka gone off already?' (-ちゃった, regretful)",
+   "subtext": null
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "駄目拳銃調査 = the gun investigation that went badly",
+   "subtext": "Same stage as 0341 but reached on the failing route."
+  },
+  {
+   "line_id": "0351",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "岩谷マンション = Iwatani's apartment (condo)",
+   "subtext": "マンション: follow the rule: Apartment Building unless the scene contrasts it with アパート. Question: before or after searching it? (前/後 = Before/After)"
+  },
+  {
+   "line_id": "0355",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "impatient",
+   "register_shift": null,
+   "idiom_or_pun": "大詰めだっつーのっ！ = 'it's the home stretch, I'm telling you!'",
+   "subtext": "Rough, emphatic: the story is near its climax."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "韮崎と対決したい？ = 'want to face Nirasaki?'",
+   "subtext": "Choice: I'll Take Him Down! or Not Now."
+  },
+  {
+   "line_id": "0361",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": "最初のクライマックス = the first climax",
+   "subtext": null
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "広島旅行へゴー！！ = 'off on the Hiroshima trip!'",
+   "subtext": "Hiroshima: Nirasaki's hometown (Onomichi)."
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "海外旅行へゴー！！ = 'off on the trip abroad!'",
+   "subtext": "Case 8 = Austria."
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "インス = short for Innsbruck (インスブルック); ～んす = playful ending",
+   "subtext": "Case 9 goes to Innsbruck. Keep it light."
+  },
+  {
+   "line_id": "0373",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "……のどこから？ = '...from where?'",
+   "subtext": "Case F: from the start or from the big moment."
+  },
+  {
+   "line_id": "0375",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": "岩谷まで後もうちょい！！ = 'just a little more until Iwatani!'",
+   "subtext": "Plot beat, not a spoiler beyond the original."
+  },
+  {
+   "line_id": "0377",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "山場……かけてる訳ですよ = 'the climax... that's what I'm staking it on'",
+   "subtext": "Possibly a wink at the mountain (山) setting of the climax; not certain. Keep it plain: 'banking on the climax'."
+  },
+  {
+   "line_id": "0379",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "やっぱ見とくでしょう！ = 'you've gotta watch it, right?'",
+   "subtext": "Good Ending."
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "そうですか = 'I see'",
+   "subtext": "Same as 0074."
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Narrator",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "さあ、正隆の顔を見よう！ = 'now, let's have a look at Masataka's face!'",
+   "subtext": "Special Debug: a joke entry."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

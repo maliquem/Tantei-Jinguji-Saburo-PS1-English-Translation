@@ -1,0 +1,62 @@
+{
+ "summary": "Reception area of the Yodobashi Police Station. Smoking is forbidden, and Jinguji studies the crowd: a bruised salaryman, an old woman shouting about a parked car, a schoolgirl caught shoplifting, people filing reports.",
+ "tone_profile": "Wry, amused people-watching; dry humor with mild sympathy; no malice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "busy, neutral",
+   "pacing_hint": "short menu and inventory"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "036",
+   "mood": "amused observation",
+   "pacing_hint": "short vignettes, one per look-branch"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person.",
+  "Smoking is not allowed at reception; he is out of cigarettes anyway and will buy a pack outside.",
+  "The people in the crowd: a salaryman with a head injury held by an officer; an old woman complaining to a policewoman about an illegally parked car; a schoolgirl suspected of shoplifting who chews gum unrepentant; various people with lost-property reports, license renewals, traffic accident inquiries."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヒンシュクもの = sure to draw frowns",
+   "subtext": "Smoking among so many people would earn glares."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji guesses; the policewoman holds a CD",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His guess of shoplifting is inferred from the CD in the officer's hand."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "わからんものだ = you can never tell",
+   "subtext": "Looks innocent, yet she is calm about being caught."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "people at the counter",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "取り調ベ = typo for 取り調べ",
+   "subtext": "Traffic accident inquiries."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

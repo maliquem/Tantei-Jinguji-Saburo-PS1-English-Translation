@@ -1,0 +1,121 @@
+{
+ "summary": "Yono runs to the hospital, passes Jinguji's office, sees police there and goes in. Jinguji tells him the Okayasu-gumi probably shot up the office and Youko is unhurt. Yono tells him his house burned; Jinguji sends him to the hospital; Yono vows not to give up. Look-at texts: forensics, window, Jinguji.",
+ "tone_profile": "First person, Yono: frantic and shattered; Jinguji outwardly steady but worried.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "frantic",
+   "pacing_hint": "run-on, short bursts"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "016",
+   "mood": "shocked",
+   "pacing_hint": "quick exchange"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "029",
+   "mood": "anguished",
+   "pacing_hint": "dialogue with narrator asides"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "038",
+   "mood": "bleak",
+   "pacing_hint": "short looks"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku).",
+  "Youko is unhurt (I'm told).",
+  "The Okayasu-gumi is suspected, not proven.",
+  "Yono says he will not give up (Jinguji's office is where he reports first).",
+  "Same encounter as S20_14, narrated by Jinguji, with Kumano present there."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "僕 (Yono)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "措置 = the measures (hiding his family)",
+   "subtext": "Regret: had he acted sooner, this would not have happened."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fear that Jinguji's people were also harmed."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "神宮寺",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls Yono 与野さん in speech = Yono."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "神宮寺",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そうだ = hearsay (I'm told)",
+   "subtext": "He knows only what Kumano told him."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "神宮寺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His smile hides his anxiety (as seen by Yono)."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "与野",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Came first to report, then meant to go to the hospital."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "与野",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Resolve: he refuses to give up on his family and on the case."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの弾 = that bullet",
+   "subtext": "He half-thinks the shot and his fire are the same hand (ambiguous, left open)."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji looks haunted, unlike his usual self."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "Jinguji enters the lobby of Hotel Astoria. The front desk man welcomes him; Jinguji buys Marlboro or declines to smoke, then asks questions (the interview itself is a later scene). Menu: surroundings, chandelier, exit, front desk.",
+ "tone_profile": "Quiet, observant, polite exchange with a perfectly correct hotel clerk; Jinguji uses polite speech with a stranger.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "courteous, brisk",
+   "pacing_hint": "short opening, smoking lines are small asides"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0036",
+   "mood": "observational",
+   "pacing_hint": "calm descriptions of the lobby and the chandelier"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0050",
+   "mood": "polite",
+   "pacing_hint": "exit and front desk menu lines"
+  }
+ ],
+ "invariants": [
+  "The front desk clerk is a man, perfectly turned out, the model of a hotelier.",
+  "The hotel uses antique furnishings bought from historic buildings in the city; the chandelier once hung in a palace.",
+  "Jinguji's goal here: confirm whether Iwatani is staying at the hotel.",
+  "A smoking area is visible at the back but Jinguji does not want to waste time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Typo for 割きたくない: he wants to avoid wasting time.",
+   "subtext": "Read as 'I'd rather not spare the time'."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Him' is the front desk man; nothing more to ask, so no reason to lounge in the smoking area."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ready English says 'her'; the front desk clerk is a man: change to 'him' in this block."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "front desk clerk",
+   "register_level": "polite (Jinguji is casual here, not formal)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks to talk privately: 'There's something I'd like to ask you.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

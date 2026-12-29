@@ -1,0 +1,106 @@
+{
+ "summary": "Narrator Yono. The office door opens easily. Something lunges at him, he shouts 'Gotou!', and everything goes black; he fears Gotou will kill him. Then he is groping in the dark, calling Gotou's name, with no answer; he cannot find the light switch and heads for the half-open door of Gotou's private room, worried that Gotou may have called Okayasu to have him killed like Ikegami.",
+ "tone_profile": "Tense, disoriented; short fearful beats.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "sudden violence, panic",
+   "pacing_hint": "abrupt, fragmentary"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "015",
+   "mood": "groping in dark, unease",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "027",
+   "mood": "growing suspicion",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono. He cannot see who or what attacked him: do not clarify the attacker or object ('something', 'it').",
+  "Boxes 003-007 are an unexplained blackout in the source (sequence ends with 'will Gotou kill me?'; then 009 resumes calmly in the dark room): do not add a transition or say he fainted.",
+  "Yono suspects Gotou may have contacted Okayasu to have him killed like Ikegami (017); this is his fear, not fact.",
+  "No light switch found; he heads for the private room's door that stands partly open.",
+  "In 027 he had assumed the call came from here (the office)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "unknown (something)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'何か' = something; do not specify."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "見逃さなかった",
+   "subtext": "Flinched slightly but did not miss it; the object of 'it' is left unstated (original is cut off). Keep it equally unstated; ambiguous in the source."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "shout",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He shouts Gotou's name as a bare, furious shout (ぁ elongation)."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is Gotou going to kill me...?': trailing, dazed."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "polite, calling out",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Mr. Gotou' called into the dark."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'可能性は除外できない' = he cannot rule out that Gotou called the gang to kill him as they killed Ikegami."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "the situation",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不用心を通り越して",
+   "subtext": "Beyond mere carelessness (an unlocked door, a dark office): it feels like a trap."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "てっきり",
+   "subtext": "He had been sure the call was made from this room; now no one is here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

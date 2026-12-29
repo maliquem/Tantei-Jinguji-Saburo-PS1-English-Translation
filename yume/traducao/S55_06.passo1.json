@@ -1,0 +1,182 @@
+{
+ "summary": "Deduction on the university visit: Jinguji went to meet Kawashima (who loved Yuka) but never found him; Masuda later gave a picture of him (a dropout who chased Yuka, drifted into drugs) and did not know where he was. Then PCD: Jinguji had assumed a chemical name; the library and Associate Professor Oomori's not knowing it shake that; Yuka's terrible look at the memo (Miki's testimony) and her disappearance the next day tie PCD to the case, so he decides to ask Shiho Miyoshi of Forensics.",
+ "tone_profile": "Jinguji alone, reasoning aloud: dry, short sentences. Wrong-answer boxes are self-mocking one-liners ('Something's off', 'I'm losing it'); correct-answer boxes are the real argument, plain and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "recapping",
+   "pacing_hint": "why he came to the university, Kawashima not found, Masuda"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "034",
+   "mood": "analytical",
+   "pacing_hint": "Kawashima's whereabouts and feelings toward Yuka; wrong answers are self-mocking"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "051",
+   "mood": "reflective",
+   "pacing_hint": "what Masuda said about Kawashima, then what PCD is"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "081",
+   "mood": "analytical",
+   "pacing_hint": "why PCD is not necessarily a chemical, Yuka's terrible look"
+  },
+  {
+   "start_line_id": "082",
+   "end_line_id": "104",
+   "mood": "resolved",
+   "pacing_hint": "who to ask next: Miyoshi of Forensics"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Kawashima was not found anywhere at the university (010). He saw Kawashima using drugs yesterday (038), and Masuda had seen it too: 'That was yesterday' (009) refers to the drug option.",
+  "Kawashima: classmate of Yuka's year, dropped out (中退 = 'dropped out', not expelled) while she stayed in the lab; the 'strange life' of following her; his loafer streak led him to drugs; kind to Yuka (affection, not fear or hatred). Masuda does not know where he is (025).",
+  "PCD: Jinguji judged it was a chemical name because Yuka is a Chemistry Lab researcher (054); library books had nothing (056); Associate Professor Oomori said she had not heard of it (057-058); she is a chemist, so it unsettles him. He cannot drop PCD: Yuka's expression when she looked at the memo (Miki's testimony): 'a terrible look' (fixed term), and she vanished the next day (077).",
+  "Miyoshi is Ms. Shiho Miyoshi (三好志保女史, Yodobashi Police Station Forensics): a forensics officer expert in forensic medicine, pharmacology and chemistry; a field researcher unlike Oomori (101-102). Youko is already researching PCD (090); Kumano has not seen the memo (092); Masuda had seen it and did not know (099).",
+  "The idiom ヤキが回った (032, 095) = 'I'm losing my touch': same English both times.",
+  "Question stems that end in '……' lead straight into the option text shown below them; the English stem must read naturally with every option."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "好意 = affection/fondness",
+   "subtext": "Kawashima's feelings for Yuka; keep a word that echoes the option 'Affection for Yuka'."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寝ぼけている = half asleep, muddled",
+   "subtext": "Self-mocking: 'Am I the one who is half asleep?'"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That was yesterday.' The drug sighting was yesterday, not today's visit; ボケ = going senile, a joke."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人間像 = a portrait of the man's character",
+   "subtext": "Masuda gave the picture of Kawashima; she is a woman."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm the one living in Shinjuku' is sarcasm at his own wishful answer."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "斎藤 = Saitou, the schoolboy who tailed Yuka (earlier case); the idea of an address 'near Yuka's home' makes him think of him."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤキが回った = to be losing one's edge",
+   "subtext": "Same wording at 095."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kindness that comes from hatred' is an impossibility he scoffs at."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "中退 = dropped out; 追いかける = chase after",
+   "subtext": "'Strange life' of trailing Yuka, who remained in the lab."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遊び人 = playboy/loafer",
+   "subtext": "His 'nature as a wastrel' brought on the drugs."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大森助教授の説明 = her explanation that she had never heard of PCD; 058 'someone of her caliber not knowing' shakes his judgment."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Two reasons'; the first is Miki's account. Only the first is spelled out in this block."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "怖い顔 = 'a terrible look' (fixed term); 険しい = stern/hard, 困惑 = bewildered."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤキが回った",
+   "subtext": "Same idiom as 032."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "女史 = formal 'Ms.' for an accomplished woman",
+   "subtext": "He calls her 'Ms. Shiho Miyoshi'; 実戦派 = hands-on, field-tested."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

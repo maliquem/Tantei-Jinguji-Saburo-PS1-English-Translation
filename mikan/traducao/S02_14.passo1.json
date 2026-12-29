@@ -1,0 +1,60 @@
+{
+ "summary": "Chaiwat's shop, a combined general store and eatery. Yono takes sample bottles, rope and a bucket; Chaiwat, who treats him like any villager, lets him take what he needs.",
+ "tone_profile": "yono: practical; Chaiwat: cheerful, supportive.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "cozy setting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "025",
+   "mood": "practical gathering",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "040",
+   "mood": "friendly support",
+   "pacing_hint": "light"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Chaiwat is the shopkeeper; the chief told him about Yono's plan; he says take whatever is useful.",
+  "Yono takes 2-3 glass bottles (nampla bottles), one coil of rope, a bucket.",
+  "Chaiwat treats Yono as one of the villagers."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He takes two or three bottles, as if with Chaiwat's permission."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Chaiwat",
+   "addressee": "Yono",
+   "register_level": "friendly casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'村長から話は聞いた' = the chief already told him."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Chaiwat",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Simple encouragement."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

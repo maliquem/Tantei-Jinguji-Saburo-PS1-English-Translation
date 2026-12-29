@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji in the little fountain plaza of the campus, looking over the place, buying cigarettes from the vending machine (a slip reading NDWQ comes out with them), brooding that he cannot find Kawashima, and choosing where to search next.",
+ "tone_profile": "Jinguji, dry, calm, a little sad; the plaza is peaceful in a way that makes the case feel unreal.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "quiet description, faint sadness",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "059",
+   "mood": "mild puzzlement then resignation",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "125",
+   "mood": "stubborn",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. 011: this is where Youko arranged to meet Yuka.",
+  "The slip from the cigarette machine reads 'NDWQ': copy the four letters as they are; it is not a compound name and has nothing to do with the case (029-033, 037-039, 046-050, 057-059).",
+  "018: the only use of this place for him is the cigarette machine.",
+  "Marlboro from the vending machine.",
+  "090-094, 095-098 ready: how did Yuka know the name before the police announcement?"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'NDWQ' in full-width letters: keep exactly N D W Q, no expansion"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'a word that will be used somewhere else': a hint to the player; do not explain"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ready: the peace of the place makes the disappearance feel unreal"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

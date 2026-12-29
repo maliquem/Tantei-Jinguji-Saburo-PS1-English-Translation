@@ -1,0 +1,71 @@
+{
+ "summary": "Narrated by Jinguji (ore). Jinguji and Yono drive through the forest to the industrial waste plant (the day after Mrs. Sakai's story; the bus is suspected to have come here). The foul metallic smell, the isolated site (forest on one side, cliff and sea on the other) and the new facility strike them.",
+ "tone_profile": "Dry, suspicious, uneasy; short observational sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "arrival, incongruous",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "015",
+   "mood": "disgust and wary resolve",
+   "pacing_hint": "quick exchanges with Yono"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "042",
+   "mood": "inspection and suspicion",
+   "pacing_hint": "short independent boxes by branch"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; Yono is with him.",
+  "The facility is the industrial waste plant, new, fenced, with large warehouses; the smell is abnormal and metallic.",
+  "The road was built only for this plant; the site is isolated (forest on one side, sea cliff on the other).",
+  "Mrs. Sakai spoke yesterday; it is highly likely the bus came here.",
+  "They intend to get information from the people here without revealing their purpose.",
+  "Jinguji is out of cigarettes in some branches; smoking branch is separate."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "the smell / the plant",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "環境破壊もいいとこだ = it's environmental destruction if ever there was",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "the facility",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "秘密基地 = secret base",
+   "subtext": "Yono's impression"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono knows they have to press on"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the bus is the one from Mrs. Sakai's story (he must confirm where it went)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

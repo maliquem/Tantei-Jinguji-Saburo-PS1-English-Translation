@@ -1,0 +1,72 @@
+{
+ "summary": "Yodobashi station reception. Jinguji (narrator) notes the bustle, the watchful receptionist, and that smoking is forbidden; with the pull tab in hand he remembers Miyoshi in forensics.",
+ "tone_profile": "Dry observational narration; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "hectic, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "007",
+   "mood": "flat, menu",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "017",
+   "mood": "flat, item text",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "025",
+   "mood": "observational",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "029",
+   "mood": "mild, rule-abiding",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are separate.",
+  "Smoking is not allowed at reception; he has no cigarettes and there is no vending machine inside.",
+  "The receptionist glances at him as a suspicious figure; reception runs 24 hours in shifts.",
+  "Miyoshi is the forensics officer who 'analyzes anything'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls Miyoshi (女史, respectful term) and thinks of showing her the pull tab; setting up the Miyoshi pull-tab gag."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "the receptionist",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'さっきから' = since he came in; he thinks they may see him as suspicious."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "the reception officer",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "顔とも言える = 'the face of the station'",
+   "subtext": "022:婦人警官 = policewomen in the back."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

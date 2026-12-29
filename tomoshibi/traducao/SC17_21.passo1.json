@@ -1,0 +1,29 @@
+{
+ "summary": "Jinguji looks at the painting on the wall by Iwatani's bed.",
+ "tone_profile": "Quiet, slightly eerie.",
+ "beats": [
+  {
+   "start_line_id": "SC17_21_0000",
+   "end_line_id": "SC17_21_0016",
+   "mood": "the painting and frame",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The picture looks like a fairy-tale illustration with a dark shadow in it.",
+  "The frame is plain and tasteful; the glass is spotless."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_21_0002",
+   "resolved_subject": "the picture",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Fairy-tale illustration' style with a hidden dark side."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

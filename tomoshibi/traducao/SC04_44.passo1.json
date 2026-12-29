@@ -1,0 +1,44 @@
+{
+ "summary": "Night, near the Alta screen. Jinguji smokes in the crowd with nothing to gain; looking at the screen, it flashes TSHS (a bonus password) for a moment and no one notices.",
+ "tone_profile": "Dry noir; detached night observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "idle, wry",
+   "pacing_hint": "night crowd; smoking beats"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0032",
+   "mood": "detached",
+   "pacing_hint": "surroundings; the screen shows TSHS"
+  }
+ ],
+ "invariants": [
+  "TSHS is a four-letter bonus-menu password: copy letter by letter, never explain (0031). It appears in {c2}.",
+  "Jinguji thinks it may be an ad (何かの広告だろうか) and the passersby don't notice (0031-0032).",
+  "Young people waiting for friends all look alike to him (0027)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The images high above, and below them a mass of black (the crowd)."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even the images seem listless, as if they knew nobody was watching."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

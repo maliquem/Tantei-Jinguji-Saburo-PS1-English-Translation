@@ -1,0 +1,109 @@
+{
+ "summary": "Jinguji recalls Miyoshi's forensics on the seized gun (accurate, parts from Eastern Europe) and reasons toward a smuggling route from Eastern Europe, a likely European broker, and who in the Meiji-gumi would know of broker offers: Imaizumi.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "reflective",
+   "pacing_hint": "forensics on the new gun"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0026",
+   "mood": "probing",
+   "pacing_hint": "where the parts come from, tangled reasoning"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0039",
+   "mood": "deducing",
+   "pacing_hint": "route, European broker"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0055",
+   "mood": "probing",
+   "pacing_hint": "who would a broker approach; who in the gang knows"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0086",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "A new-model handgun was seized in Ikebukuro and examined; Jinguji heard some results from Ms. Miyoshi of Yodobashi Police Station's forensics (0003).",
+  "Main feature: accurate (right: not very powerful but much more precise, so close-range shots succeed far more often, 0009). Wrong: small, powerful, solid gold (0011 'what a flashy feature').",
+  "Some parts are from one region: Eastern Europe (東欧系: say 'from Eastern Europe'). Wrong: Asia, South America, Russia. So the gun is likely made in Eastern Europe (0023, hedged); wrong: made in Asia, South America, Russia.",
+  "Route: from Eastern Europe (0031). A broker able to take guns out of an Eastern European country and send them to Japan is probably European (0032); he will check for European brokers around Shinjuku, where the guns circulate (0033).",
+  "Whom a broker approaches: yakuza (right; wrong: the rich, young people, women's groups, scientists). The yakuza he knows best are the Kanto Meiji-gumi, which does not deal in guns, but a broker who doesn't know that might still approach (0042).",
+  "Who in the gang knows broker offers best: Imaizumi (right; wrong: Fuurin the boss, Mizuno, Ikeda). The matter is neither small enough for the low ranks nor serious enough to go up to the boss; the executive Imaizumi would know best (0050). The boss would receive an important deal himself, but given Gouzou's stance on guns it is doubtful (0052). A low-ranking contact (Mizuno or Ikeda) seems a lightweight choice for broker pitches, he muses, but wonders about the Meiji-gumi (0054; hedged).",
+  "Keep the Eastern Europe wording consistent: never 'Eastern European'.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三好女史 = Ms. Miyoshi (女史 is a respectful title for a capable woman)",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "景気のいい = flashy, lavish",
+   "subtext": "Mock reaction to 'solid gold' as a feature."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hedges: 'I can't be sure, but likely made in Eastern Europe'."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Meiji-gumi does not handle guns, but outsiders may not know it."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "豪造の拳銃に対するスタンス = Gouzou's stance on guns (he forbids them)",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "the lower-ranking man (Mizuno or Ikeda) as the contact point",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "役不足 = too light a role (not worth the role)",
+   "subtext": "Likely: a junior man is too minor to take a broker's pitch. Ambiguous; do not read it as 'overqualified'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

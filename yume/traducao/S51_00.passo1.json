@@ -1,0 +1,19 @@
+{
+ "summary": "Options menu texts: text speed preview, defaults, window color, stereo/mono, and a confirmation to exit.",
+ "tone_profile": "Plain UI text, polite, short.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "neutral system",
+   "pacing_hint": "one message per box"
+  }
+ ],
+ "invariants": [
+  "System messages, no speaker.",
+  "000-001: shown while a sample text runs at the chosen speed: 'at about this speed'.",
+  "002: back to the settings the game had when it started (defaults)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

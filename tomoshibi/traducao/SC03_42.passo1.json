@@ -1,0 +1,151 @@
+{
+ "summary": "Park entrance. Masataka and Shouka are searching for an old lady's lost wallet. Jinguji, while in the park, searches too (pigeons, bushes, benches) and may find the coin purse under a bench.",
+ "tone_profile": "Light, rambling, humorous: Jinguji doing a small kindness with wry commentary.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "calm",
+   "pacing_hint": "setup of the park"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0031",
+   "mood": "dry",
+   "pacing_hint": "smoking and park etiquette jokes"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0116",
+   "mood": "brisk",
+   "pacing_hint": "items and menu lines"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0142",
+   "mood": "wry",
+   "pacing_hint": "pigeons"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0167",
+   "mood": "patient, comic",
+   "pacing_hint": "searching, false alarms; the find"
+  },
+  {
+   "start_line_id": "0168",
+   "end_line_id": "0181",
+   "mood": "light",
+   "pacing_hint": "menu choices"
+  }
+ ],
+ "invariants": [
+  "The old lady fed pigeons at the park entrance, then sat on a bench in the sun; the wallet is a small coin purse.",
+  "Jinguji finds it under a bench (when he does) and holds it for Masataka; the item description is 'the wallet the old lady lost'.",
+  "Signs show the Rest Plaza on the right and the Promenade on the left.",
+  "No cigarettes are sold in the park; smoking draws cold looks.",
+  "Jinguji does not pass the wallet on until he meets Masataka and Shouka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ばあさんとやら = the old lady in question",
+   "subtext": "His blunt term for her; keep slightly gruff."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He returns to the entrance holding the wallet."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cigarettes, so no reason to stay."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold stares from people nearby."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "知り合った = got acquainted",
+   "subtext": "Masataka befriended her, so he searches."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "憩いの広場 / 遊歩道 on signs",
+   "subtext": "Match Plaza and Promenade; the sign says Rest Plaza."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Idle thought about pigeons bobbing heads; 0126 dismisses it."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If the wallet were there, he wouldn't need to chase pigeons."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Child (voice)",
+   "addressee": "Other kids / no one",
+   "register_level": "child's voice",
+   "register_shift": "giggling",
+   "idiom_or_pun": "おじちゃん = mister, uncle",
+   "subtext": "A child laughs at the man shooing pigeons; keep gender neutral."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Person on the right",
+   "addressee": "Pigeons / themselves",
+   "register_level": "kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gender not stated; the bag was only pigeon feed."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "がま口 = coin purse",
+   "subtext": "Item is the old lady's 'wallet'; the object is a clasp coin purse."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

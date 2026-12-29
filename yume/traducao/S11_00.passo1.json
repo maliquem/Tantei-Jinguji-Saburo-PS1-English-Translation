@@ -1,0 +1,173 @@
+{
+ "summary": "Miki takes over as narrator, outside the Jinguji Detective Agency. She recaps: her sister Yuka asked Jinguji to check a suspicious person and then went missing two days later; Miki called the police and the agency last night and came here early this morning. She admires Youko's calm, is nervous about asking to join the search, and ends up heading out with Youko to look into PCD.",
+ "tone_profile": "Miki narrating (watashi, casual): quick, young, blunt, funny; feelings spill out, then embarrassment; brave on the surface, scared underneath. Youko: warm and composed.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "anxious, resolute",
+   "pacing_hint": "recap, then standing outside the office"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "089",
+   "mood": "fond, nervous",
+   "pacing_hint": "Miki's thoughts on Youko, the office window and the neighbourhood"
+  },
+  {
+   "start_line_id": "090",
+   "end_line_id": "141",
+   "mood": "warm, practical",
+   "pacing_hint": "Youko and Miki talk; PCD plan"
+  },
+  {
+   "start_line_id": "142",
+   "end_line_id": "225",
+   "mood": "eager, fidgety",
+   "pacing_hint": "Miki's thoughts; items; choices"
+  },
+  {
+   "start_line_id": "226",
+   "end_line_id": "234",
+   "mood": "neutral",
+   "pacing_hint": "where-to-go choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki (watashi, casual). She calls her sister お姉ちゃん ('my sister' in narration, 'Sis' when she calls to her), Youko 洋子さん ('Youko'), Jinguji 神宮寺さん ('Mr. Jinguji').",
+  "Miki's telling seems to start earlier in the same day as Youko's S10: here she is not yet allowed on the case (175-176); do not carry S10's decisions into this block.",
+  "Miki hardly knew Youko before yesterday and knows only that she is her sister's friend (010, 026).",
+  "Yuka's PCD memo was found in her room, tucked in a chemistry book; Youko reasons PCD may be chemistry (118-121). PCD stays bare letters here too.",
+  "Today is the third day since Yuka left (143); day counts vary: keep as written.",
+  "Item 手帳 = Notebook (Miki's own). Youko's システム手帳 is the Organizer: the ready ⇒ description at 210 says organizer and must read 'The notebook I always carry with me.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "慌てもの = someone who flaps and hurries",
+   "subtext": "Miki's view of her sister; do not turn it into 'careless'."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "へろへろ = limp, wobbly; 毅然 = firm, composed",
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悪いようにはならない = it won't turn out badly",
+   "subtext": null
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ひょろっと背の高いお兄さん = a lanky, tall young man",
+   "subtext": "Ordinary shop hand for now; keep 'tall' and add nothing (the tall man is a lead later)."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「夜の店」 = nightlife shops (bars and clubs)",
+   "subtext": "Said with curiosity and a little unease; keep it light."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Scared again?': teasing, not mocking."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko has agreed to let Miki help; only Jinguji's permission is missing."
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comfort: Yuka may come back on her own, 'we may not even be needed'."
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 = the person who took her; no gender, no certainty."
+  },
+  {
+   "line_id": "192",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka, in her head",
+   "register_level": "childish",
+   "register_shift": "uses her own name 'Miki' to her sister",
+   "idiom_or_pun": null,
+   "subtext": "Say it as a child would to a sister; 'Sis' for the sister."
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rueful about how hard detective work is."
+  },
+  {
+   "line_id": "220",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心の準備 = mental preparation",
+   "subtext": "She is chickening out of going in; comic."
+  },
+  {
+   "line_id": "225",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "右も左もわからない = doesn't know left from right",
+   "subtext": null
+  },
+  {
+   "line_id": "233",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The choice label 中に入る is the same as at 222: keep the same English (Go Inside)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

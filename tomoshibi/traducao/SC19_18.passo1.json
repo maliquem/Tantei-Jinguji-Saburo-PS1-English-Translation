@@ -1,0 +1,63 @@
+{
+ "summary": "Kumano wraps up the photo review, restates the puzzle (Sawada knew he was watched; how did he make contact?), and asks whether the player is ready to answer or wants to see a photo again.",
+ "tone_profile": "Vain host, proud and teasing; then brisk host procedure.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "proud, teasing",
+   "pacing_hint": "recap and puzzle statement"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0021",
+   "mood": "brisk",
+   "pacing_hint": "ready / replay photo menu"
+  }
+ ],
+ "invariants": [
+  "Four photos in total. After the juice Sawada never left his room, so contact happened somewhere between the four photos.",
+  "The police found the method and, as planned, wiped out the ring.",
+  "KEY point: Sawada knew about the stakeout, so how did he try to contact the ring under police watch?",
+  "Menu: I'm Ready. / Show Me the Photos Again!, then the four photos: Trash Disposal, Pizza Shop, Mail, Juice (the fourth photo is called Juice here, Vending Machine in SC19_14)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ますますワシに惚れてしまっただろう？",
+   "subtext": "Vain joke: you've fallen for me even harder now, haven't you."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First visit: impressed the player got it from one look."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeat visit: impressed by the confidence."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pre-filled 'All right, fine.' came from Jinguji's voice; Kumano's voice may differ."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

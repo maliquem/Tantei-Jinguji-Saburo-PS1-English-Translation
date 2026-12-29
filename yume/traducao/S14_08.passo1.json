@@ -1,0 +1,124 @@
+{
+ "summary": "Youko and Miki at the door of the Yuka and Miki apartment. Look boxes on Miki, the door, the doorbell, the surroundings; going in or out of the apartment with their little host-and-guest exchange. Youko's thoughts on how tense Miki is at home and on cheering her up.",
+ "tone_profile": "Youko: gentle, aching. Miki: hesitant at the door, then playing the host. Some comic relief, kept small.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "049",
+   "mood": "tense, aching observation",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "078",
+   "mood": "hesitant, then lightly comic host-and-guest",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "079",
+   "end_line_id": "139",
+   "mood": "private thoughts, menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. The door is Yuka and Miki's apartment; the nameplate says only Nagata (035).",
+  "Miki's tension grows near home: hope that Yuka is back, fear she is not (004).",
+  "Do not reveal how Yuka disappeared: 034 is only about a sturdy door that stops intruders.",
+  "Box 044, 046, 048 are ready translations of Jinguji's narration of the same place; keep the Youko voice and the wording the same.",
+  "Menu names fixed (Door, Doorbell, Surroundings, Go Inside, Go Out, Stay Here)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "034",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A strong door only keeps intruders out; it did not help here. Keep it open about what happened to Yuka."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A city of crowds that still feels lonely."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite-casual",
+   "register_shift": "casual ううん then polite 入りましょう",
+   "idiom_or_pun": null,
+   "subtext": "Pulls herself together and invites Youko in."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃんみたい = like a big sister (Yuka-like, mothering)",
+   "subtext": "Youko is checking locks and belongings the way a sister would."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite formula",
+   "register_shift": null,
+   "idiom_or_pun": "お邪魔します = I'm intruding / excuse me for coming in",
+   "subtext": "Said with a smile as a ritual."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "host formula",
+   "register_shift": null,
+   "idiom_or_pun": "なんのお構いもできませんが = I can't offer you much, but (stock host line)",
+   "subtext": "Miki proudly plays the grown-up host (067: she can say lines like that too). Youko answers with the stock reply お構いなく = please don't trouble yourself."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = Jinguji",
+   "subtext": "Same lines as S14_02/178-182, merged into fewer boxes: keep the same English."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ハシが転んでもおかしい年頃 = at the age when even a chopstick rolling over is funny (laughs at anything)",
+   "subtext": "Should not be literal."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka (in her thoughts)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She talks to the absent Yuka as a close friend would."
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki's feet stop at the door out of fear; Youko notes it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

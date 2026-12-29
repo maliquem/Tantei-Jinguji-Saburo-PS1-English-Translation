@@ -1,0 +1,29 @@
+{
+ "summary": "TV stand: adapter plug pack (empty), cactus pots, VCRs, stuffed animal, TV.",
+ "tone_profile": "Jinguji's search narration: dry, short, observant, alone in the room.",
+ "beats": [
+  {
+   "start_line_id": "SC17_02/0000",
+   "end_line_id": "SC17_02/0040",
+   "mood": "quiet, curious",
+   "pacing_hint": "short caption boxes; each target examined separately"
+  }
+ ],
+ "invariants": [
+  "The empty plug pack is SE type, for Europe, Middle East, Asia, Latin America: she probably took the plugs on the trip.",
+  "Foreign outlets differ; works together with the voltage converter (found later in the trash).",
+  "Pack looks brand new."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_02/0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts a realization: 'This was...'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,255 @@
+{
+ "summary": "Morning at the office (late-game, after Masataka has left, or the earlier version with Youko). The smoke lines give the day's plan (summons from Gouzou, lab results, Imaizumi, the broker and Mizuno); orders to Youko on what to investigate; Youko and Jinguji talk about the quiet; Masataka's cheerful call saying he is off to pick up Shouka; leaving for the investigation.",
+ "tone_profile": "Dry, homey, wry. Warm banter between Jinguji and Youko; brisk professional instructions; Masataka's call is loud and breezy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "routine morning, quiet warmth",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0044",
+   "mood": "plan of the day through smoking lines",
+   "pacing_hint": "short, procedural"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0112",
+   "mood": "giving Youko her task",
+   "pacing_hint": "clear, instructional"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0151",
+   "mood": "missing Masataka; his breezy call",
+   "pacing_hint": "gentle, then comic"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0165",
+   "mood": "deciding to head out",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense. Masataka has not been in their lives for even two weeks (0118) and has left the office.",
+  "Masataka phones to say he is going to pick up Shouka (she is coming back) and thanks the agency for letting him go without worry (0146-0147); he will visit again soon.",
+  "Youko's task has six variants: free choice; ask around Shinjuku about the new-model handgun; ask the Meiji-gumi about the new-model handgun; ask around Shinjuku about gun dealers; ask the Meiji-gumi about gun dealers; ask whether any dealer who brings deals to Imaizumi handles the new model.",
+  "Safety rule: if someone looks dangerous, don't approach even if they seem to know something; her safe return matters more than results (0060-0061, 0067-0069). The Meiji-gumi forbids guns, so she may find nothing and that is fine (0074-0075).",
+  "Gouzou has summoned Jinguji; he goes to the Meiji-gumi main residence (0020, 0161-0162).",
+  "Forensics results should be in: check Yodobashi Police Station (0023-0024). Miyoshi said the gun was probably made near Eastern Europe (0028). A broker approached the Meiji-gumi (0033). Imaizumi's report is pending (0037, 0040). Fulkian broker: ask Mizuno (0043).",
+  "Fixed: Private Room, Office, Front Door, Phone, Key Chain (picked up in Shinjuku Central Park)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "Boss (先生)",
+   "idiom_or_pun": null,
+   "subtext": "She apologizes for waking him; Masataka wants to speak to him."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "tired, easy",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = Good grief (fixed)",
+   "subtext": "He mutters, then asks what it is about."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "誰も入ない is a typo for 誰もいない",
+   "subtext": "Empty office; Youko is not there."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka's case needed a quick resolution, so there was no time to relax; implies it is wrapped up."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gouzou (豪造) summoned him today; he is wary of keeping him waiting."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "ブローカー = broker",
+   "subtext": "The broker who approached the Meiji-gumi."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "kind, trusting",
+   "register_shift": "calls her 洋子君",
+   "idiom_or_pun": null,
+   "subtext": "Gives her a free hand."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "Boss",
+   "idiom_or_pun": null,
+   "subtext": "拳銃の目撃情報 = reports of gun sightings."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "caring",
+   "register_shift": null,
+   "idiom_or_pun": "ヤバそうな奴 = a dodgy-looking type (colloquial)",
+   "subtext": null
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her safe return matters more than results."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "practical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Say she is from this office; going through Imaizumi is surer."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "ネタがネタだけに = 'given what this is about'",
+   "subtext": null
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "practical",
+   "register_shift": null,
+   "idiom_or_pun": "御法度 = strictly forbidden",
+   "subtext": "The Meiji-gumi bans guns; she may come back with nothing."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "フットワークが軽い = quick on her feet",
+   "subtext": null
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": "lyrical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her brisk exit feels like a spring breeze; a small image, not a statement."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It has been less than two weeks since Masataka appeared; his few days felt full."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "wistful",
+   "register_shift": "Boss",
+   "idiom_or_pun": null,
+   "subtext": "'Lonelier than the first parting': the first time he left; keep it vague."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry, comforting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He expects Masataka to turn up again soon."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka is cheerful because Shouka is coming back."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mockery: Youko leads, he follows."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "grumpy",
+   "register_shift": null,
+   "idiom_or_pun": "朝っぱらから = at this hour of the morning",
+   "subtext": null
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Masataka (phone)",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "Breezy; hangs up abruptly; 0151 Jinguji grumbles that he says only what he wants."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "親分 = boss; さすがの俺も = 'even I'",
+   "subtext": "Even he can't ignore a summons from a yakuza boss."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

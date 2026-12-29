@@ -1,0 +1,82 @@
+{
+ "summary": "Jinguji's private room (living area behind the office on the 2nd floor). Jinguji (narrator) describes his ebony desk, window, darts, pull tabs, and the smoke stains Youko would scold him about.",
+ "tone_profile": "Dry, quietly self-mocking, relaxed.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "neutral, menu",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "021",
+   "mood": "flat, item text",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "028",
+   "mood": "self-indulgent, wry",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "036",
+   "mood": "idle, people-watching",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "044",
+   "mood": "relaxed",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "The 2nd floor is both office and home; Youko never enters his room, so it's messy.",
+  "The ebony desk was an expensive impulse buy; the office is old, so it's out of place.",
+  "The window glass is probably stained with tobacco tar; Youko would be furious.",
+  "Old-style pull tabs are no longer seen; the style changed to reduce litter."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He bought the desk on impulse despite the price."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ヒューマンウォッチング = people-watching (loanword)",
+   "subtext": "He downplays it: nothing as lofty, only imagining their lives."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ものすごく怒る' = she'd be furious; self-mocking about his smoking (leitmotif)."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Darts declined because he is on a case; 'next time'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

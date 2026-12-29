@@ -1,0 +1,122 @@
+{
+ "summary": "Narrated by Jinguji. He sets Kuma's worry aside and goes back to the plaza outside Kima Theater to trail the grass dealer. He bought a pack from a vending machine; observes the crowd and a catch-sales man who recognizes him and leaves; watches the dealer (black jacket, magenta shirt, earrings, gold chain) sell to a young man, explains how dealers carry small stocks, and decides to tail him.",
+ "tone_profile": "Dry procedural noir; observant, clipped; explanatory asides on how dealing works; light self-mockery (pull tab).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "focused, routine",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "032",
+   "mood": "observational, wry",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "047",
+   "mood": "tense, analytical",
+   "pacing_hint": "steady, explanatory"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "063",
+   "mood": "patient, tense",
+   "pacing_hint": "quick, short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Jinguji is on the grass case; Kuma (熊さん) is worrying him but he puts the grass first (000).",
+  "Dealer description: black jacket, magenta shirt, large earrings, thick gold chain.",
+  "A dealer never carries a lot of grass; small amounts so no physical evidence if caught; he must restock after each sale; sells 5-6 a day (041-046).",
+  "The catch-sales man was there 'yesterday' (029); kept as written.",
+  "It is early evening (宵の口)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma' = 熊さん; his worry about Kuma goes back to the previous scene"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a man who looks like a grass customer; chance not to be missed"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "catch-sales man",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "street pitch"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "catch-sales man",
+   "addressee": "Jinguji",
+   "register_level": "polite, abashed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he recognizes Jinguji from yesterday and apologizes and leaves"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ガラの悪さの見本 = a textbook example of coarse looks",
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "the dealer",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dealer drags a young man behind the theater and slips a plastic bag into his breast pocket"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "dealer (generic)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the explanation continues across 041-045 as one reasoning"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "a young man in his early 20s",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he looks like a customer: seeking someone, wary of surroundings"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "the dealer",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the man appeared just as Jinguji was about to light"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

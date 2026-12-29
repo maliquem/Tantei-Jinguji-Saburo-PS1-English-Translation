@@ -1,0 +1,79 @@
+{
+ "summary": "Narrator Kumano. In the underpass, piles of belongings of evicted residents. Maeda points out where the attache case should be and says the owner gave permission. Kumano sifts through bags and boxes for a long time, back and shoulders aching, and finally finds the black case and cries out in triumph. Optional looks at the pile, Maeda and the cleanliness of the underpass.",
+ "tone_profile": "Kumano voice: tired, comic desperation turning to joy. Short physical narration, a touch of social awareness about the evicted residents.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "sober, quietly sad",
+   "pacing_hint": "slow description of the belongings"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "036",
+   "mood": "grim determination, comic grumbling",
+   "pacing_hint": "short looks, brief exchanges with Maeda"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "054",
+   "mood": "labor, then relief and triumph",
+   "pacing_hint": "build slowly; the shout of success and the glowing case are the payoff"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi), past tense; Maeda calls him Kumano-san, Kumano calls him by his surname.",
+  "The residents' belongings were left behind when the residents were driven out of the underpass; the pile counts hundreds of residents' worth (over 100 bags).",
+  "Maeda got permission from the owner of the belongings; he does not help search; Kumano refuses help himself.",
+  "Kumano removes his jacket, rolls up his sleeves and searches; finds a black attache case after clearing over half the pile.",
+  "The case sits among the belongings as a poor man's property does; it is not treated as junk by Kumano."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda had been talking with his companions about the search and came back."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "grumble then correction",
+   "idiom_or_pun": null,
+   "subtext": "Mild disappointment that Maeda will not help, then he corrects himself and is grateful for the lead."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "Maeda",
+   "register_level": "gruff, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pride: it is his job; accepts the kindness without the help."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says he is fine but groans inwardly; comic contrast."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "the black attache case",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It looks to him like a child's treasure: pure joy, a mild comic exaggeration."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

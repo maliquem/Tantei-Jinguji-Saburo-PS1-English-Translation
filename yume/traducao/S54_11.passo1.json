@@ -1,0 +1,86 @@
+{
+ "summary": "Another run of the same phone-round with Kumano beside Jinguji. Extra scene: he calls Yodobashi station and asks for Assistant Inspector Kobayashi, who is out. Then the same address-book strangers as in S54_10.",
+ "tone_profile": "Jinguji, dry first person, weary and self-aware; light touches in the wrong-number calls.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "resigned",
+   "pacing_hint": "short, repetitive"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "034",
+   "mood": "anxious",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "049",
+   "mood": "hesitant",
+   "pacing_hint": "short; the call to the station is brief and flat"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "068",
+   "mood": "tired",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "134",
+   "mood": "wry",
+   "pacing_hint": "quick wrong-number scenes"
+  },
+  {
+   "start_line_id": "135",
+   "end_line_id": "145",
+   "mood": "flat",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kumano is with him (035, 049), so calling the station for Kuma is pointless; he calls for Kobayashi.",
+  "Recorded voices and strangers are the same as in S54_10 with the same English.",
+  "Kobayashi is Assistant Inspector Kobayashi; the officer who answers does not say where he is."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma is here with him."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": "an officer at the station",
+   "register_level": "polite, curt",
+   "register_shift": null,
+   "idiom_or_pun": "警部補 = Assistant Inspector",
+   "subtext": "He asks for Kobayashi, not Kumano."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "the officer",
+   "addressee": "Jinguji",
+   "register_level": "brisk",
+   "register_shift": null,
+   "idiom_or_pun": "取り込み中 = busy / tied up",
+   "subtext": null
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kobayashi is out too, so nothing new can be learned. Kobayashi is 'Inspector Kobayashi' only in direct address."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

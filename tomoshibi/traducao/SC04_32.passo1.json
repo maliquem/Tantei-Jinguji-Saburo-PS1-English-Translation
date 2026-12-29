@@ -1,0 +1,125 @@
+{
+ "summary": "Outside the Kanto Meiji-gumi office. Jinguji, with a smoke, thinks about the Meiji-gumi: old-style yakuza who stay out of the gun trade but know things only that world knows. Looking at surroundings and the entrance; he can go in. Optional lines about the office and the Meiji-gumi headquarters.",
+ "tone_profile": "Dry noir, cautious; mild dread about entering a yakuza office.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "calm, wary",
+   "pacing_hint": "arriving"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0032",
+   "mood": "thoughtful",
+   "pacing_hint": "smoking beats, one per branch"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0065",
+   "mood": "guarded",
+   "pacing_hint": "looking at surroundings and the office; reminders that yakuza are still yakuza"
+  }
+ ],
+ "invariants": [
+  "Imaizumi is the underling (underboss) who runs the office; the Meiji-gumi men use it as a hangout (0001).",
+  "Jinguji wants to ask Imaizumi where the Three are (0009-0010, 0029-0030).",
+  "The Meiji-gumi is old-fashioned yakuza (昔気質), unlikely to be involved in gun smuggling (0016).",
+  "The Meiji-gumi does not hurt civilians (堅気), though the Masataka case shows exceptions (0023-0024).",
+  "Gouzou is at the Meiji-gumi headquarters, a Japanese-style mansion away from here (0064-0065).",
+  "Gouzou calls the Meiji-gumi a humane chivalrous organization; the public doesn't accept it (0048)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He stopped in front of the office."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cigarette machine nearby, so he will just go in; no pun."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It has been a while since his last visit; he rarely comes unless he has business."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "良いも悪いもない = no good or bad yakuza",
+   "subtext": "The Meiji-gumi is the lesser evil because it leaves civilians alone."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Masataka incident: Meiji-gumi men chased him; i.e. exceptions exist. Don't name more than that."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "若い衆 = young members",
+   "subtext": null
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "人情に厚い任侠組織 = a chivalrous, humane yakuza group; 豪造の弁 = Gouzou's own words",
+   "subtext": "Gouzou says it; the world does not accept it."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "組組事務所 is a doubled-character typo for 組事務所",
+   "subtext": null
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "詰め所 = guardroom, station",
+   "subtext": "Consulting here about turf disputes carries risk."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The headquarters, with Gouzou, is a Japanese-style mansion: respect and nerves when entering."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

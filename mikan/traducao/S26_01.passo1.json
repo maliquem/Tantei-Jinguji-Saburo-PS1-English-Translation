@@ -1,0 +1,45 @@
+{
+ "summary": "Youko opens the 'Mystery Casebook' bonus quiz: tells the player to relax, explains the format and sets the scene (a locked-room case in a mountain lodge with three single rooms).",
+ "tone_profile": "Warm, polite host voice; clear and friendly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "cheerful, welcoming",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "007",
+   "mood": "setting the scene",
+   "pacing_hint": "calm, measured"
+  }
+ ],
+ "invariants": [
+  "Narrator/host is Youko (watashi, desu/masu), talking to the player ('you').",
+  "Title card: 'Mystery Casebook ~Youko Misono Edition~' (御苑洋子).",
+  "The lodge has three private rooms; one guest per room that night; the crime was discovered the next day.",
+  "Box 008 is filler digits: ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "『未完のルポ』 = the game's title, The Unfinished Report",
+   "subtext": "'Have you finished the main game?'"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "original typo ずっ = ずつ (one each)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

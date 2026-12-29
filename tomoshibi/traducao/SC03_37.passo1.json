@@ -1,0 +1,69 @@
+{
+ "summary": "Night at the shrine. Quiet, lantern-lit; the priest is outside. Jinguji smokes or reflects, can talk to the priest and move on.",
+ "tone_profile": "Hushed, dignified, with small dry asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "hushed",
+   "pacing_hint": "atmospheric"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0096",
+   "mood": "brisk",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0114",
+   "mood": "serene",
+   "pacing_hint": "short descriptions and priest's polite speech"
+  }
+ ],
+ "invariants": [
+  "At night the lantern light paints the shrine vermilion.",
+  "The priest is the same man as in the daytime; he 'has been here about ten years'.",
+  "No cigarette machines at a shrine; the Zippo's click echoes in the quiet.",
+  "Jinguji says he likes both Kabukicho's neon and this shrine's Japanese beauty."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cigarettes sold at a shrine: a joke."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A hard metal click (Zippo) and the little sound of the tip burning; keep sound details."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Japanese beauty that neon cannot show; he likes both."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Priest",
+   "addressee": "Jinguji",
+   "register_level": "formal-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The nighttime version of the daytime line: night's hush and the wind's whisper."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

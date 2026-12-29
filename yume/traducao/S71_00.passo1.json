@@ -1,0 +1,142 @@
+{
+ "summary": "Saburo Jinguji Special Edition: Jinguji tells the player about a case from last month. Kumano comes to the office: an ad agency president was stabbed in his office and 20 million yen taken from the safe. Two employees are suspects, each with a photo taken at 2 pm.",
+ "tone_profile": "Casebook host, relaxed and friendly, clue-fair; Jinguji dry with Kuma; Kumano flustered, 'ワシ'. Narration is Jinguji retelling.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "relaxed intro",
+   "pacing_hint": "title, Jinguji talks to the player, Kumano enters"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "015",
+   "mood": "matter of fact",
+   "pacing_hint": "case summary: a few short captions and sentences"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "027",
+   "mood": "plain, two voices",
+   "pacing_hint": "two suspects' captions and alibis"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "034",
+   "mood": "fumbling Kumano",
+   "pacing_hint": "the photos; Kumano hunts for them"
+  }
+ ],
+ "invariants": [
+  "Title: Mystery Casebook, Saburo Jinguji Special Edition. Narrator Jinguji; 008-017 and 022-023 are his retelling, no quotes.",
+  "001-003: Jinguji speaks to the player; the case happened 'just last month' (the original puts it on Sunday, June 14, 2 pm; do not reconcile it with the April setting).",
+  "Victim: the president of an ad agency, stabbed in the back with a knife in the president's office; ¥20 million in cash gone from the safe; no witnesses and no clues. The killer knew where the safe key was, so the task force concluded an insider.",
+  "Suspects: Kenji Ueyama (graphic designer, touring by motorcycle, at Kiyosato Station at 2 pm, rainbow) and Mikako Shimoyama (staff photographer, Cactus Park in Izu, alone). Neither has a witness; each has a photo taken at 2 pm.",
+  "Kumano 028-030: both have something like an alibi; no one can vouch for them but each has evidence.",
+  "Jinguji calls Kumano 'Kuma'; Kumano calls him 'Jinguji'.",
+  "The culprit is one of the two: no he/she for 犯人 anywhere in this group before Jinguji names Shimoyama in S71_04/242.",
+  "Quotes: in this casebook many boxes lack the closing mark; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺のおしゃべりに付き合ってもらう = 'humor my chatter for a while'",
+   "subtext": null
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": "this retelling is about Kuma's case"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "narration inside quotes: past tense ('I was reading the paper'); closes here",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おるかね = 'you in?'",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "内部事情に詳しいもの = someone with inside knowledge; 断定 = concluded",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "死亡推定時刻 = estimated time of death",
+   "subtext": null
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Ueyama",
+   "addressee": null,
+   "register_level": "young man, casual",
+   "register_shift": null,
+   "idiom_or_pun": "はず = 'I'd have been at Kiyosato Station around then', not fully sure",
+   "subtext": "his time sense is loose"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Shimoyama",
+   "addressee": null,
+   "register_level": "polite, young woman",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アリバイらしき物 = something like an alibi",
+   "subtext": null
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "both suspects",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "偶然にも = by chance",
+   "subtext": "Kumano finds the coincidence suspicious"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシもその写真を持っておる = I have those photos too (copies)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

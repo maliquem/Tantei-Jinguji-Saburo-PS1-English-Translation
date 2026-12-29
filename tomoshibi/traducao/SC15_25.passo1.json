@@ -1,0 +1,168 @@
+{
+ "summary": "Variant of the Isozaki interrogation in which Jinguji may not yet know the man's name: in the first branch he is only 'the man', silent; the bluff option gets him to give his name, Isozaki. The rest is the same confession: attack on Masataka, kill order, Nirasaki, idolizing Nirasaki, fear of the gumi. New here: Isozaki says the gumi would never deal with a punk like him; only Nirasaki does; and Jinguji says he saw him watching Masataka at the Shinjuku Station ticket gate.",
+ "tone_profile": "Jinguji hard and clipped; Isozaki sullen and bluffing, then whining.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "tense",
+   "pacing_hint": "observation"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0018",
+   "mood": "tense, stonewalled",
+   "pacing_hint": "first branch: the man is silent and unnamed"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0098",
+   "mood": "hard, probing",
+   "pacing_hint": "confession in steps; Nirasaki's name; the gumi"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0137",
+   "mood": "pressure",
+   "pacing_hint": "threaten, provoke, bluff for a name"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0179",
+   "mood": "grim, internal",
+   "pacing_hint": "smoke lines"
+  },
+  {
+   "start_line_id": "0180",
+   "end_line_id": "0191",
+   "mood": "closing",
+   "pacing_hint": "release or not"
+  }
+ ],
+ "invariants": [
+  "Same facts as SC15_19: knife attack in the Shinjuku Station restroom, tailed from Shibuya, kill order from a Meiji-gumi man acting alone: Nirasaki (kanji), Isozaki given a photo, Isozaki idolizes him.",
+  "In the first branch (0013-0018) the man is unnamed and says nothing; he gives his name only at 0137 ('I-Isozaki').",
+  "Isozaki says the gumi would never bother with a small-time punk like him; the only one who does is Nirasaki.",
+  "Jinguji claims to have watched Isozaki observing Masataka at the Shinjuku Station ticket gate earlier."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "the unnamed man",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why are you after him?' = Masataka (not named)."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "the man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent; speaker tag is 'Man'."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not know the man's name yet."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "相手にしてくれねえ = won't give me the time of day",
+   "subtext": "Only Nirasaki does."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You only have a personal tie to Nirasaki, not to the gumi.'"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bluff: he says he saw him watching Masataka at the ticket gate."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "天下の = the mighty, the famous",
+   "subtext": "Bluff about acquaintances at the gumi."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The keyword is Meiji-gumi."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手荒な方 = the rougher way",
+   "subtext": null
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bluff: 'If you've got nothing to hide, give your name.'"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stutters his own name; bravado slipping."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cigarettes, but not the moment to dwell."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is certain this is the attacker."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

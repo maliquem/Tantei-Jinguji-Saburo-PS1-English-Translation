@@ -1,0 +1,102 @@
+{
+ "summary": "Jinguji in his private room: waking or wandering in, Youko's voice or Masataka's phone call pulling him to the office in some branches, a cigarette ritual, the notebook and item menu, and look boxes on room, desk, bookshelf and window. The remaining boxes are mostly set pieces already translated. Non-linear branches; some say the phone is ringing and he should go out.",
+ "tone_profile": "Quiet, domestic, dry first-person Jinguji; fond of his messy room, mildly self-mocking about cigarettes and drink.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "drowsy, unhurried",
+   "pacing_hint": "wake-up variants, one or two lines each"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0046",
+   "mood": "wry",
+   "pacing_hint": "cigarette ritual and a nudge to go out"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0081",
+   "mood": "routine menu",
+   "pacing_hint": "items and look boxes"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0115",
+   "mood": "reflective",
+   "pacing_hint": "short descriptions per object; phone nag in the alternate branch"
+  }
+ ],
+ "invariants": [
+  "This is Jinguji's private room (私室) behind the office; Youko may already be in the office.",
+  "Branch with a phone call: Masataka is calling and Jinguji should go to the office to take it; Youko answers and calls him 'Boss'.",
+  "Item boxes: the David photo description says a Fulkian who comes to Function; the broker line says he is only 'believed' to be a gun broker from Eastern Europe.",
+  "Keep wording of ready (⇒) lines as is."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "half-awake groan; he is drifting in a doze when the phone rings"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko (voice off)",
+   "addressee": "phone caller",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺探偵事務所でございます = standard polite phone greeting",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Youko (voice off)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "先生 = Boss",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Youko (voice off)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka is on the phone"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コーヒーの誘惑 = the pull of the coffee smell; source not stated, do not name who made it",
+   "subtext": null
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he runs out of cigarettes; 'そのまま一旦事務所に出よう' = he'll go out to the office as he is"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the notebook can wait until after the call"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

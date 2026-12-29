@@ -1,0 +1,677 @@
+{
+ "summary": "Jinguji, narrating, searches the Bun'ei University library for any lead on PCD while Youko and Miki research it. He talks to the librarian (who mistakes him for a reagent supplier), meets Masuda, Yuka's labmate, who tells him about Kawashima, a dropout rumored to be on drugs who has been pestering Yuka. He lets Miki join the investigation on condition she stays with Youko, and splits the work: he looks for Kawashima, the women look into PCD. Searching the chemistry shelves for PCD finds nothing. Many look-at, smoking and move-to boxes depend on what the player has already done.",
+ "tone_profile": "Jinguji: dry, observant, self-mocking about cigarettes; quiet library, small jokes at his own expense; warm toward Youko and Miki without saying so. Spoken lines: polite to strangers, plain with Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "focused, setting up",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "037",
+   "mood": "watchful, sympathetic",
+   "pacing_hint": "look-at boxes; Youko calm, Miki visibly worried"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "061",
+   "mood": "wry, wary",
+   "pacing_hint": "librarian sizes him up; a small lie that happens by itself"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "114",
+   "mood": "idle, observant",
+   "pacing_hint": "atmosphere and bookshelf details; no plot"
+  },
+  {
+   "start_line_id": "115",
+   "end_line_id": "140",
+   "mood": "polite, careful",
+   "pacing_hint": "talk with the librarian; he gets permission to stay"
+  },
+  {
+   "start_line_id": "141",
+   "end_line_id": "173",
+   "mood": "protective, businesslike",
+   "pacing_hint": "Youko asks to bring Miki in; he agrees on a condition"
+  },
+  {
+   "start_line_id": "174",
+   "end_line_id": "224",
+   "mood": "tense, then a lead",
+   "pacing_hint": "Masuda introduces herself and gives the Kawashima lead"
+  },
+  {
+   "start_line_id": "225",
+   "end_line_id": "245",
+   "mood": "trusting, brief",
+   "pacing_hint": "splitting the work; his concern for Miki"
+  },
+  {
+   "start_line_id": "246",
+   "end_line_id": "270",
+   "mood": "fruitless, dry",
+   "pacing_hint": "searching the shelves for PCD"
+  },
+  {
+   "start_line_id": "271",
+   "end_line_id": "299",
+   "mood": "restless",
+   "pacing_hint": "cigarette boxes; Youko arrives"
+  },
+  {
+   "start_line_id": "300",
+   "end_line_id": "332",
+   "mood": "routine, small beats",
+   "pacing_hint": "inventory items; PCD scrap shown to Masuda or librarian"
+  },
+  {
+   "start_line_id": "333",
+   "end_line_id": "357",
+   "mood": "routine",
+   "pacing_hint": "menu: where to go next"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Yuka has been missing for 'three days' in his own words to Masuda (the original's day counts vary; keep as written).",
+  "Youko and Miki are in the library researching PCD; Jinguji does not do the PCD search with them. He looks for Kawashima.",
+  "Miki is Yuka's younger sister, 19; Youko is Yuka's friend since high school; Youko calls Yuka's sister Miki (no honorific), Jinguji calls her Miki.",
+  "Jinguji lets Miki join on one condition: always with Youko. He also names the risk that whoever is behind the disappearance could come after them.",
+  "Masuda works in Yuka's lab and has not seen Yuka for several days without notice. She says Kawashima, a former (dropped out) student, has liked Yuka for a long time and troubled her, and that rumor says he is on drugs. She believes he is not in a state to follow Yuka around. He is often at the bicycle parking area.",
+  "The librarian thinks he is a delivery person for reagents; in the truth branch he did not claim that, she simply assumed and he left it.",
+  "PCD: nobody has found it in the books; stays three bare letters. The scrap of notebook paper was found in Yuka's home, with only PCD on it. Masuda and the librarian do not recognise it.",
+  "The library is no-smoking; his pack is empty or he refrains. Cigarette boxes are mood only.",
+  "Book titles in the shelf boxes are fictional textbook titles shown in Japanese brackets: translate as titles, same title wherever repeated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「ＰＣＤ」 in quotes is a word he is quoting, not a name he understands",
+   "subtext": "Keep PCD bare, no explanation."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He raises a hand silently; they notice and come over. Does not speak."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks Youko may prefer having someone to talk to, which is why she is here; not about Youko being unable to cope."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "Mild",
+   "idiom_or_pun": "よけいなお世話",
+   "subtext": "Passes comment on her clothes then calls it none of his business: gentle self-reproach, not criticism."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fears she would be annoyed at the remark about her looking like a college student; she is 25."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko / the case",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤマ = case (cop slang)",
+   "subtext": "'The case must be one she has to solve': it is personal for her because Yuka is her best friend."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her age 19 matches the students around her, which makes her gloom stand out."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "relatives in general",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Waiting for news is hard for family; he says he understands wanting to help, which is why Miki is allowed in later."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本来の仕事",
+   "subtext": "Dry joke: her 'real job' as he puts it is watching the students, not helping them. Keep deadpan."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Librarian",
+   "addressee": "Jinguji (stranger)",
+   "register_level": "Polite, low voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asking 'Are you a student?' is a challenge, not small talk."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Librarian",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has taken him for a supplier (仕入れ業者); he lets her. Neutral wording: it is her assumption."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Truth branch: he said nothing false, but her misunderstanding made it a lie by omission. 'The truth sounds like a lie in this line of work' is the joke."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lie branch: he is willing to lie if it helps the investigation."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Masuda (unnamed female student)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Girl who will turn out to be Masuda; named only later (176). Do not name her before then."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dilemma: whether to tell Masuda Yuka is missing. He does tell her later (189)."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不謹慎",
+   "subtext": "He feels it is improper to find the girls charming while they are doing him a favor; light self-reproach."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その手の専門書",
+   "subtext": "'That kind' = specialist academic books of the sort a university library holds; not 'chemistry' specifically."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Librarian",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has the librarian's permission to read in the stacks; he can look openly."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "〜らしき",
+   "subtext": "Youko and Miki 'seem to be' among the students; he spots them at a distance."
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Jinguji",
+   "addressee": "the librarian",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject omitted: he wishes the librarian would ignore him and go back to work, not the student."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Librarian",
+   "addressee": "Jinguji",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if he is connected to the school."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Jinguji",
+   "addressee": "Librarian",
+   "register_level": "Polite (私)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His wording is deliberately vague ('something connected to the school'); she fills in the rest herself, so keep it vague."
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Librarian",
+   "addressee": "Jinguji",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She jumps to 'you're from a supplier'. Her lines 122 and 123 form one quote."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Librarian",
+   "register_level": "Polite (私)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He claims to be delivering reagents to the lab and to have spare time."
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "Librarian",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She lets him stay on condition of silence."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Librarian",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "Shift to guarded on 'Why do you ask?'",
+   "idiom_or_pun": null,
+   "subtext": "Her pause and 'Why are you asking?' mean the question has made her suspicious or uneasy."
+  },
+  {
+   "line_id": "137",
+   "resolved_subject": "Jinguji",
+   "addressee": "Librarian",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm an outsider' means he knows borrowing is not allowed."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Miki' with no honorific (美貴ちゃん is affectionate): she asks to bring her into the investigation."
+  },
+  {
+   "line_id": "147",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ほら",
+   "subtext": "Gentle prompt to a shy Miki: 'Go on, Miki. Tell the Boss.' Big-sisterly."
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悪意が君達に向かわんとも限らない",
+   "subtext": "'君達' is both of them. He warns that whoever caused the disappearance might also turn on them. Do not name or hint who."
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Condition: Miki must always be with Youko."
+  },
+  {
+   "line_id": "154",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "Polite to adult",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki calls him 'Mr. Jinguji'."
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": "Masuda (labelled 女子学生)",
+   "addressee": "Jinguji's group",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The unnamed girl from earlier interrupts; she overheard them and will introduce herself in 176."
+  },
+  {
+   "line_id": "158",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answers 'Yes…' to 'What's wrong?': Miki is overwhelmed, speech cut off. Youko steps in at 159."
+  },
+  {
+   "line_id": "163",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She begs to be included."
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "Breaks into childlike 'big sister'",
+   "idiom_or_pun": "お姉ちゃん",
+   "subtext": "Calls Yuka 'my sister' (お姉ちゃん) to him; trails off twice. Tone: emotion overwhelms her."
+  },
+  {
+   "line_id": "175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'And you are?' to the unnamed girl."
+  },
+  {
+   "line_id": "177",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji's group",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She heard them talking and asks if they are speaking about Yuka. She says 由香 (no honorific): close friend/colleague."
+  },
+  {
+   "line_id": "182",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Several days' absent without notice; compare 189 and the original's day-count varies. Keep as written."
+  },
+  {
+   "line_id": "189",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Missing since three days ago'. He tells her directly."
+  },
+  {
+   "line_id": "192",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hesitant 'I… don't know anything' reads as holding back; she goes on to give the Kawashima lead at 200-203. Keep the stumble."
+  },
+  {
+   "line_id": "203",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "好意 = romantic interest in Yuka. Kawashima has liked her 'for a long time'; Yuka found it very troubling."
+  },
+  {
+   "line_id": "206",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He is a bit strange' leads into the drug rumor; it is rumor (ウワサ), not fact."
+  },
+  {
+   "line_id": "210",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does nothing to her, but Yuka was still troubled by it."
+  },
+  {
+   "line_id": "214",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hear he dropped out.'"
+  },
+  {
+   "line_id": "219",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks as 'just for reference' whether Kawashima could be the one following Yuka. Keep the tentative 'just asking'."
+  },
+  {
+   "line_id": "221",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Judges Kawashima mentally unfit to stalk anyone. Plausible first-read statement: keep neutral."
+  },
+  {
+   "line_id": "230",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The memo' = the PCD scrap of paper found at Yuka's. He will look for Kawashima rather than work on the PCD memo."
+  },
+  {
+   "line_id": "231",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "PCD stays three bare letters."
+  },
+  {
+   "line_id": "233",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already checked a little and found nothing."
+  },
+  {
+   "line_id": "236",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'And Miki too': asks Youko to look after Miki."
+  },
+  {
+   "line_id": "240",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing reassurance that she has been in this line of work long enough."
+  },
+  {
+   "line_id": "243",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks about Miki's state, a worry he doesn't spell out."
+  },
+  {
+   "line_id": "245",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'More solid than she looks.'"
+  },
+  {
+   "line_id": "250",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fictional textbook titles in 「」: set as plain titles with the same wording each time they repeat."
+  },
+  {
+   "line_id": "261",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "クラール理論",
+   "subtext": "Probably a person's name (Krahl or Kral theory); the original is an invented title, keep it as a plain transliteration."
+  },
+  {
+   "line_id": "274",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Familiar face = Youko (with Miki) arriving, not a new character. Do not give a name before 299."
+  },
+  {
+   "line_id": "275",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No sense in rushing and missing the important talk': he postpones the cigarette."
+  },
+  {
+   "line_id": "280",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人としてのモラル",
+   "subtext": "'Questioning my morals as a person' is a light joke."
+  },
+  {
+   "line_id": "293",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Familiar face = Youko again."
+  },
+  {
+   "line_id": "309",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cell phone: he won't make it ring in a library."
+  },
+  {
+   "line_id": "312",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Item: a scrap of notebook page with only PCD written. Item name and description ride on the earlier item 手帳; keep 'scrap' distinct from 'notebook'."
+  },
+  {
+   "line_id": "321",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "分子",
+   "subtext": "'I wonder if there's such a molecule' she is a chemist guessing it is a molecule; she has no idea."
+  },
+  {
+   "line_id": "331",
+   "resolved_subject": "Librarian",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cheerful nudge to use the library's books; Jinguji's joke in 332 is deadpan: it would be nice if it were that easy."
+  },
+  {
+   "line_id": "344",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leaving abruptly mid-conversation with the librarian would look suspicious."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

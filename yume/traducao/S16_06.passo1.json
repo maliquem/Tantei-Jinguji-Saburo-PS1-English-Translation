@@ -1,0 +1,77 @@
+{
+ "summary": "Jinguji stands before Yodobashi Police Station. First visit: he expects the truth about PCD inside. Later: he has already heard Miyoshi, or he has dithered and walked away once. He puzzles over how Yuka knew the name PCD before it was public, smokes, and finally chooses whether to go in.",
+ "tone_profile": "Jinguji, dry, self-aware about his own hesitation; the police station described with affection for Kuma and Miyoshi.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "expectant, apprehensive",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "023",
+   "mood": "contemplative",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "057",
+   "mood": "stalling, puzzled",
+   "pacing_hint": "short; cigarettes"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "119",
+   "mood": "resolving",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. 001-004: Yuka's note says 'PCD' and the police gave a new drug the same name; the match is the lead.",
+  "008-010 (after Miyoshi): PCD is a drug; that ties Yuka's disappearance to drugs somehow.",
+  "029: key puzzle: how could Yuka know the name PCD before it was made public? (the news of PCD was reported last night; see S16_07 072-073).",
+  "036-037: he asks himself whether he fears hearing the truth.",
+  "016-017: using public offices privately is awkward, but he sometimes helps the police: give and take.",
+  "Kuma and Miyoshi work at the station; the Criminal Investigations room overlooks Kabukicho/Shinjuku."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "借りができた = I owe Kuma another favor",
+   "subtext": "kind, wry gratitude"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'knowing Kuma' he may well be sentimental at that window; guess, not a fact (でもあるのだろう)"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "世に出るより前 = before it became public; the crux of the clue"
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "グズる = to dawdle",
+   "subtext": "'Was I always this much of a dawdler?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

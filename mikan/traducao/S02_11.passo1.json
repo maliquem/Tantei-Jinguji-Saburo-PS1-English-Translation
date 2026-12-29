@@ -1,0 +1,60 @@
+{
+ "summary": "After a sleepless night in the chief's house, Yono looks at the ceiling, photos and pillar and reflects on the village's secret and on his duty to save it before going home to a cramped apartment.",
+ "tone_profile": "yono: quiet, reflective, sorrowful, determined.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "sleepless, resolved",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "018",
+   "mood": "inventory descriptions",
+   "pacing_hint": "short, functional"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "033",
+   "mood": "brooding observations",
+   "pacing_hint": "slow, trailing"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono, inner monologue only.",
+  "Yono has been staying in the village almost two weeks (021) and the villagers treated him well.",
+  "He must stop further harm to the village; he will help however he can.",
+  "Back in Japan he lives in a small cramped apartment."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'２週間近く' = nearly two weeks of staying here."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The house layout is so like rural Japan it feels like an illusion."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'duty' is to expose or solve the pollution, not a vague obligation."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

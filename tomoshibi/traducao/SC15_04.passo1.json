@@ -1,0 +1,207 @@
+{
+ "summary": "Jinguji questions the oily-polite barker at Heaven's Door (Kabukicho, Ichibangai) about Sachiko Suda. Learns: she worked there about a year and a half, used a work name like Ryouko or Kyouko, quit about a year ago by simply not showing up, and her old address was Room 105 of Corpo Midori in Okubo. Options: ask, show photo, get tough, stare, take (photo, the barker's hat), smoke, end questioning.",
+ "tone_profile": "Casual hardboiled exchange. The barker is smooth, sarcastic and a little menacing under the courtesy; Jinguji is blunt with him. Dry narration, with comic reversals when tough talk works instead of failing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "guarded",
+   "pacing_hint": "Short observation lines on whether the barker likes him."
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0071",
+   "mood": "evasive",
+   "pacing_hint": "Brisk Q and A; the barker's patter drips sarcasm, then relents."
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0118",
+   "mood": "transactional",
+   "pacing_hint": "The address handover is ceremonial; if asked again or too early, he stonewalls."
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0152",
+   "mood": "tense, then comic",
+   "pacing_hint": "Photo and tough-talk reactions; the barker enjoys being pushed."
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0180",
+   "mood": "tense",
+   "pacing_hint": "Stare variants, then the photo and hat taboos."
+  },
+  {
+   "start_line_id": "0181",
+   "end_line_id": "0202",
+   "mood": "wry",
+   "pacing_hint": "Smoking and exit prompts."
+  }
+ ],
+ "invariants": [
+  "Sachiko worked at Heaven's Door (on Ichibangai, Kabukicho) for about a year and a half, and quit about a year ago by not showing up one day; the barker calls this 'fading out'.",
+  "The shop has been open about six years. Sachiko had worked in the trade before coming here.",
+  "The barker only half remembers her work name: Ryouko or Kyouko.",
+  "He gives her old address at Jinguji's request: Room 105 of Corpo Midori in Okubo (the name is marked in color; keep the marks). He thinks she no longer lives there because her phone went dead after she quit.",
+  "Nobody around her seemed to think she was unhappy at the shop.",
+  "If Jinguji pushes with tough talk, the barker is unmoved or amused; sincerity or pity makes him say he will answer anything he can.",
+  "Touching the barker's hat triggers a violent threat: he will make sure Jinguji never walks Kabukicho again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "polite but curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Just a girl who worked at my place for a bit': he is playing it down."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": "早とちり = jumping to conclusions",
+   "subtext": "A sneer: he thought Jinguji was sharp and now doubts it for asking such a petty question."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "barker",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sentence trails: it is closer to 'quit' than simply vanished."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": "フェイドアウト = fade out, stop showing up with no word",
+   "subtext": "He moans about young people who quit at the first inconvenience."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": "人生は一度きり = 'you only live once'",
+   "subtext": "Scornful of whoever feeds young people such lines."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "barker",
+   "addressee": "someone in the back",
+   "register_level": "casual shout",
+   "register_shift": "He drops the polished tone with his staff.",
+   "idiom_or_pun": "帳面 = ledger",
+   "subtext": "Offstage voice (Rie)."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hands over the address as a favor and wants it remembered."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "exasperated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeat question: he just gave him this."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A polite no: he is not going to look for it."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "にべもない = curt refusal",
+   "subtext": null
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The box carries a Jinguji speaker tag but is narration."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "barker",
+   "register_level": "rough",
+   "register_shift": "Drops all politeness for the act.",
+   "idiom_or_pun": "ヘラヘラ = smirking, grinning vaguely",
+   "subtext": "Pretend toughness; the barker likes it."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": "卵のカラぁケツにくっつけて = still wearing the eggshell on your backside: wet behind the ears",
+   "subtext": "Contemptuous: you are a kid trying to act tough."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wistful and mocking: 'ah, to be young'."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "cool",
+   "register_shift": "Courtesy turns into a challenge.",
+   "idiom_or_pun": null,
+   "subtext": "If you are serious, so am I: a veiled threat."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "barker",
+   "addressee": "Jinguji",
+   "register_level": "roaring",
+   "register_shift": "Mask gone: yakuza-style threat.",
+   "idiom_or_pun": null,
+   "subtext": "The hat is clearly sacred; no reason is given in this scene, so do not explain it."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一癖二癖 = a quirk or two",
+   "subtext": "The sentence trails off with 'but…'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

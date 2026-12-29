@@ -1,0 +1,53 @@
+{
+ "summary": "Kabukicho back alley by day. Few people, shady shops. Jinguji studies the signs and finds graffiti: first 'M..A', then 'I..S', which read together as MAIS. Smoke lines say there is no one around to question.",
+ "tone_profile": "Dry, muted; the sleazy quarter without its neon. A small puzzle beat at the graffiti.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "empty, seedy daytime street",
+   "pacing_hint": "slow, short"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0052",
+   "mood": "puzzle clue on the signs",
+   "pacing_hint": "curious, quick"
+  }
+ ],
+ "invariants": [
+  "Masataka said he passed through here just before reaching the office (0001).",
+  "Graffiti: 'M ... A ...' (0048), then 'I ... S ...' (0050); together {c2}MAIS{c0} (0051). A bonus-menu password: copy letter by letter in Latin capitals, with its color marks, once.",
+  "No one is around to question (0040-0041)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0043",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "包み隠さず = 'without hiding anything'",
+   "subtext": "The back alley shows its true face by day."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "Ｍ and Ａ are full-width letters; write ordinary capitals",
+   "subtext": null
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず覚えておく: avoid 'for now'",
+   "subtext": "He commits MAIS to memory; do not explain it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

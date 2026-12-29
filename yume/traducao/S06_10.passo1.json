@@ -1,0 +1,73 @@
+{
+ "summary": "Youko ends up in front of Alta (Shinjuku, east exit) before or after going to Yuka's university. Look boxes (plaza, screen, crowd), thoughts on hair-touching, shared item boxes (organizer, cell phone, gift) and a move menu.",
+ "tone_profile": "Youko narration: light, observant, mildly self-reproachful about the detour; faint melancholy at the giant screen and crowd.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "mild, self-reproach",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "028",
+   "mood": "observant, a little lonely",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "039",
+   "mood": "urging herself on",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "065",
+   "mood": "neutral",
+   "pacing_hint": "short; repeats S06_09"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "078",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Setting: in front of Alta (the Alta building and its giant video screen), Shinjuku. Alta is a real landmark; keep 'Alta'.",
+  "Variants: when she has not yet reached the university she meant to go to Yuka's university but ended up here; when she has already been to Bun'ei University she did not need to come back. In every branch of this block she has NOT yet met Yuka (she can't leave once the meeting is on).",
+  "Yuka's university is in Shibuya and is reached from Shinjuku station.",
+  "Gift boxes (cookies, kintsuba, cherries) and item names repeat S06_09; keep identical wording.",
+  "Move choices: Stay Here, Shinjuku West Exit (leads to the station), Office, Kabukicho, Yasukuni Street, In Front of Koma Theater."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the 'pigeon' pleasure is genuine and light."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the louder the screen's cheer, the greater her emptiness."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Youko (choice)",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "新宿西口 = Shinjuku West Exit; she goes to the station",
+   "subtext": "choice label limit is about 18 characters."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

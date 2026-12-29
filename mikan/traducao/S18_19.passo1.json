@@ -1,0 +1,192 @@
+{
+ "summary": "Narrator: Jinguji. He is shown to Tanigawa's office with only a bluff to work with. Posing as Sasaki of Soubunsha, a magazine reporter, he leads Tanigawa with questions about doctors and yakuza; Tanigawa pales and lets slip he has taken research funding loans. Director Itagaki enters, silences them, learns Jinguji is a detective, and calmly rejects any link to Ikegami's visit while offering to cooperate with any investigation. Jinguji leaves, noting what he got: the loan slip and Itagaki's promise. Branches cover smoking, looks at Tanigawa and Itagaki.",
+ "tone_profile": "Tense verbal duel; Jinguji confident then unsettled; Tanigawa brittle then smug; Itagaki calm and final",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "focused, tense",
+   "pacing_hint": "going in, entering and menu"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "032",
+   "mood": "wary",
+   "pacing_hint": "exits and looks at Itagaki, long thinking boxes"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "054",
+   "mood": "pressing",
+   "pacing_hint": "bluff interview, Tanigawa cracks"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "096",
+   "mood": "cold, controlled",
+   "pacing_hint": "Itagaki enters, reveals detective status, rebuffs"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "122",
+   "mood": "reflective, rueful",
+   "pacing_hint": "smoking branch and tallying the gains"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "He first lies to Tanigawa: Sasaki of Soubunsha, a magazine reporter; later tells Itagaki he is a detective. Tanigawa objects that he said he was a reporter.",
+  "Tanigawa admits to taking loans for research funds due to lack of funds, and says nothing else concerns him; Jinguji later calls it a loan from yakuza.",
+  "Tanigawa admits a journalist named Ikegami came to interview, nothing more.",
+  "Itagaki says he will cooperate with any investigation; Jinguji treats it as a promise to use as leverage.",
+  "A person heard from Tanigawa that Ikegami visited (this is Yono, via S17_04).",
+  "Itagaki is the director (院長), Tanigawa the deputy director."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "033",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Jinguji",
+   "register_level": "brusque",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "assumes Jinguji is press; 取材かね"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite fake-reporter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks Tanigawa's view on future reliability of medicine; framing to disarm"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sentence runs 041-043: he claims information that doctor-yakuza collusion is an issue at a big hospital"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he stops pretending to be a reporter at the question level but still uses 私"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "殺された記者 = the murdered reporter Ikegami; the memo has Toua's name"
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Jinguji",
+   "register_level": "defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "admits loans 'from lack of research funds' and says everything else is unrelated; the lender is understood as yakuza"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それ以外 = what else besides the loans?"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Itagaki",
+   "addressee": "Tanigawa",
+   "register_level": "commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "scolds like a teacher"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Itagaki",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "院長 = Director"
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Jinguji",
+   "addressee": "Itagaki",
+   "register_level": "calm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he answers that he is a detective, eyes not turning away"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Jinguji",
+   "addressee": "Itagaki and Tanigawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "人間 = a person (Yono) who heard from Tanigawa that Ikegami came"
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "dismissive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "実に下らない = utterly trivial"
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "dignified",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offers cooperation; Jinguji takes it as a commitment"
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "虎の威を借る狐 = fox borrowing the tiger's might",
+   "subtext": "Tanigawa leaning on Itagaki"
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『』 quotes Tanigawa's slip about yakuza research funding"
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "マッドサイエンティスト = mad scientist",
+   "subtext": "describes Tanigawa's messy white hair; a description, not a nickname"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,70 @@
+{
+ "summary": "Shinjuku Station, West Exit at night. Miki admires Youko lit by city light, looks at the sky, the buildings and the crowd, and talks with Youko about being scared of dark streets since the stalker incident. They hope Jinguji's group has called or that PCD has been seized.",
+ "tone_profile": "Miki's chatty observation; poetic touches; small jokes; Youko calm and warm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "026",
+   "mood": "wonder at the night city",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "059",
+   "mood": "easy talk, a little worry",
+   "pacing_hint": "easy"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "088",
+   "mood": "plain, choices",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. They have not heard yet from Jinguji's group; PCD has not been confirmed seized.",
+  "030-031: the 'weirdo who tailed my sister' is the earlier stalker case (Youko: 'Yes, the other day'); do not add details.",
+  "Youko doesn't like Shinjuku (005), yet 'Shinjuku welcomes her'.",
+  "018: the bus rotary at the station = 'bus loop' (house term).",
+  "They will go to Miki's home or back to the office; the choice screen names Shinjuku West Exit, the office, Alta, Koma Theater, My Home."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject shifts: Youko does not seem to like Shinjuku, but Shinjuku seems to welcome Youko."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "気が利いて見える",
+   "subtext": "By night the lit windows make the daytime concrete boxes look a bit stylish."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Buildings lighting windows to spell characters as ads; she wants to do that with a whole tower."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "お互い様よ = same here / likewise",
+   "subtext": "Miki said she feels safer with Youko; Youko says it goes both ways."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

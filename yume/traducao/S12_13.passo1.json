@@ -1,0 +1,136 @@
+{
+ "summary": "On the eastern side Kumano spots the man who was with the dealer, grabs him with the help of a uniformed officer, and has him taken away; he then keeps looking for the dealer and Noda.",
+ "tone_profile": "Alternates chase panting and gloating; comic breathlessness; ends puzzled.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "tense",
+   "pacing_hint": "search, spotting"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "034",
+   "mood": "probing",
+   "pacing_hint": "many short look-around lines"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "053",
+   "mood": "triumphant",
+   "pacing_hint": "relief, notebook"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "098",
+   "mood": "action, comic",
+   "pacing_hint": "capture, panting, officer, then odd detail"
+  },
+  {
+   "start_line_id": "099",
+   "end_line_id": "130",
+   "mood": "dry",
+   "pacing_hint": "variant of capture; searching again"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "The caught man is the customer (later named Miura). Do not name him here.",
+  "The dealer ('the other man') escaped and is unnamed here.",
+  "Kumano catches him without showing the badge first (079), shows it only in caso 054-056.",
+  "Miura is surprisingly weak when subdued (097-098); do not explain why."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "例の男と一緒にいた奴 = the one who was with that man (the dealer)."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man does not clearly remember Kumano's face."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No commotion = he didn't force through the crowd."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "片割れ = other half of the pair (the dealer)",
+   "subtext": "'The other man of the pair we caught.'"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴は油断しておる = he is off guard; not time to show the badge."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Man",
+   "addressee": "Kumano",
+   "register_level": "rough, startled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "てめえさっきの = 'you're the one from before'."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Kumano",
+   "addressee": "uniformed officer",
+   "register_level": "breathless then formal",
+   "register_shift": "Panting gaps in 087-089",
+   "idiom_or_pun": null,
+   "subtext": "こいつは丁度良い = 'Just in time'; the officer apologizes at 090 for not recognizing him as a detective."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-congratulation after the run."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Kumano",
+   "addressee": "man",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ああ、見させてもらった = 'Yes, I got a good look' (answers 'you're the one from before')."
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "被害者が接触していた方の男 = the dealer (the one the victim dealt with)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

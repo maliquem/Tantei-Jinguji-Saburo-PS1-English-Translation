@@ -1,0 +1,81 @@
+{
+ "summary": "Recorded statements of Keiko Shibata (the victim's mother) and Uchiko Yukimura (Yuuki's friend).",
+ "tone_profile": "Keiko: grieving, polite, trailing off. Uchiko: casual, chatty, slangy, unaware of what she is revealing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "grief, politeness",
+   "pacing_hint": "Keiko's statement"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0027",
+   "mood": "casual, chatty",
+   "pacing_hint": "Uchiko's statement"
+  }
+ ],
+ "invariants": [
+  "Keiko: the voice on the machine was definitely her son's, but something is off: she was at the tennis club from 2 to 4:30 and her son knew it, so he should have known nobody was home. She had no idea Yuuki existed; he never brought her home. 'Nothing matters now; he is not coming back.'",
+  "Uchiko: she was with Izumi (Yuuki) from 3 to 6: karaoke 3 to 5, bowling 5 to 6. RIGHT after they met at karaoke at 3, Izumi went to the toilet (Uchiko jokes she was holding it in). Shibata was a pest: he phoned Izumi's cell almost daily, even while they were together. The bowling alley had no cell signal, which annoyed her.",
+  "Keep the timeline numbers, 'right after (すぐに)', 'her cell phone' and the no-signal remark: they are clues for the deduction.",
+  "Uchiko calls Yuuki 'Izumi'; Yuuki calls Uchiko 'Uchiko'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Keiko",
+   "addressee": "the police",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She notes he knew the house would be empty at that hour."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Keiko",
+   "addressee": "the police",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She had never heard of Yuuki and he never brought her home."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Uchiko",
+   "addressee": "the police",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Uses 泉 (Izumi) for her friend."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Uchiko",
+   "addressee": "the police",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'すぐに' = immediately; do not soften."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Uchiko",
+   "addressee": "the police",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'我慢してたんじゃない？' = guess she'd been holding it in, an innocent joke that is actually a clue."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Uchiko",
+   "addressee": "the police",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'超むかついた' = super annoyed; no signal at the bowling alley."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

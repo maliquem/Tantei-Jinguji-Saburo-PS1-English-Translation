@@ -1,0 +1,504 @@
+{
+ "summary": "Morning after Masataka, a drunk, beaten-up stranger, was taken in and slept in Jinguji's room (Jinguji slept on the office sofa). Masataka is up early, cheerfully cleaning the desk, and presses to be allowed to live at the office, insisting he was serious and not drunk, promising to explain someday. Youko argues gently in his favor. Jinguji gives in: three days, counting today. A middle-aged woman arrives (a client) and is led to the sofa. Non-linear: player picks targets and verbs; smoking lines vary by how many times he has smoked.",
+ "tone_profile": "Dry first-person Jinguji narration, wry and tired but fond; Masataka fast, sloppy-polite, comic then briefly earnest; Youko warm and gently teasing. Light comedy, no heavy drama; the client's entrance shifts to professional seriousness.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "groggy, light",
+   "pacing_hint": "slow wake-up, then a quick comic image of Masataka wiping the desk"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0023",
+   "mood": "wry, musing",
+   "pacing_hint": "short smoking monologues, each a separate branch; trail off"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0047",
+   "mood": "neutral, observational",
+   "pacing_hint": "menu items, then short descriptive boxes"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0085",
+   "mood": "comic, warm",
+   "pacing_hint": "quick back-and-forth; Masataka tumbles over his words, Jinguji deadpan; 'Ow' gags"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0119",
+   "mood": "gently teasing, softening",
+   "pacing_hint": "Youko's calm persuasion; Jinguji yields"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0125",
+   "mood": "alert, transition",
+   "pacing_hint": "doorbell-type interruption; client appears"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0151",
+   "mood": "earnest then relieved comedy",
+   "pacing_hint": "Masataka's plea, Jinguji's three-day limit, Masataka's instant cheer"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0159",
+   "mood": "professional, quiet",
+   "pacing_hint": "short, hand-off to the client interview"
+  }
+ ],
+ "invariants": [
+  "Time: morning after the night Masataka was rescued; 'yesterday' (昨日/昨夜) means that night, a few hours before. Past nine o'clock.",
+  "Jinguji slept on the sofa; Masataka was put in Jinguji's private room. Youko treated the wounds (Jinguji says 'my assistant did').",
+  "Masataka wakes first and is cleaning the desk on his own initiative; nobody asked him to.",
+  "Masataka asks to be allowed to stay (居候 = live there as a dependent guest, no rent); says it was not drunk talk. He promises to explain his reasons someday and will not say them now. Jinguji does not press ('I won't ask').",
+  "Masataka forgot (or claims to have forgotten) Jinguji's and Youko's names, and gives his own again; Jinguji notes he already told him last night.",
+  "Jinguji: helping him last night is a separate matter from letting him stay (それとこれとは別の問題); Youko finishes that sentence for him.",
+  "Final terms: Masataka may stay for three days only, counting today. Youko calls it 'a fun three days'; Jinguji foresees a hard three days. Keep 'three days' wherever written, though one Youko line (0118) comes before the limit is formally set at 0144.",
+  "Youko calls Jinguji 'Boss' (先生); Jinguji calls her Youko (洋子君); Masataka says 'Mr. Jinguji' and 'Youko'; Jinguji and Youko call him Masataka.",
+  "Masataka winces ('Ow') twice when he tries to show he is fine; keep that gag in both places (0057, 0084) and let 0085 say it is the same thing as before.",
+  "The woman is middle-aged (40s to 50s by guess), baby-faced, anxious; Jinguji judges she is a client and invites her to the sofa. Her name is not yet known.",
+  "Smoking: 0007, 0010, 0015, 0018, 0021 are the same sentence ('I lit a cigarette.'), must be identical. 0004: no cigarettes left; he takes a pack of Marlboro from the shelf.",
+  "Notebook (手帳) is a black leather notebook; the prompt asks whether to look at it. Use the same English for menu items (notebook, Look/Don't look, Yes/No) as elsewhere in the game.",
+  "Masataka's attitude at 0148: Jinguji teases that his manner changed as soon as the matter was settled; 0149 he goes back to cleaning."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Narrator (Jinguji) about Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "転がり込む: tumbled in uninvited, barged in; 嬉々として = gleefully",
+   "subtext": "'Yesterday' is last night, not the previous day."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence breaks off on 'but...': the clearing of his head leads to what follows in the next smoking branch; keep the trailing note."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Masataka said it (subject of 言っていた)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "居候 = freeloading houseguest; させてくれとか = something like 'let me stay or whatever'",
+   "subtext": "Jinguji is hazy about it; 確か = 'if I remember right'."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "The words (出てきた言葉) as Masataka's drunken talk",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "酔いに任せて = in a drunken whim",
+   "subtext": "Leaves open that it might have been real (cf. 0014 'or...')."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Youko (who spoke up for Masataka last night); Jinguji thinking",
+   "addressee": "himself",
+   "register_level": "plain internal",
+   "register_shift": null,
+   "idiom_or_pun": "断る訳にはいかん = can't very well refuse",
+   "subtext": "洋子君: Jinguji's familiar address, no honorific needed in English."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji about Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "運がいいんだか悪いんだか = 'lucky or unlucky, who can tell'",
+   "subtext": "Lucky to be taken in, unlucky to land here; wry, not hostile."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "The new arrival, most likely the woman client (not Masataka)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Contrast with last night's odd visitor (Masataka): her manner is clearly different (tense, serious). 0023: so no time to fuss over Masataka now."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Narrator; 'one of them' = Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "招かれざる客 = uninvited guest",
+   "subtext": "Dry joke at Masataka's expense; the other people are Jinguji, Youko (and the client if present)."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Narrator about Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "良く言えば…悪く言えば = 'charitably put... put less kindly'",
+   "subtext": "Keep the two-sided structure: carefree vs. has learned nothing."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Narrator about Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現場 = workplace / site of the work (here a detective office in operation), not a crime scene",
+   "subtext": "Masataka is curious about how a detective office really looks."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, bragging",
+   "register_shift": "bravado (0049) then sheepish admission (0050)",
+   "idiom_or_pun": null,
+   "subtext": "Quote opens in 0049 and continues in 0050 (no closing mark in 0049). 0049 answers 'you're up early'; 0050 admits the real reason."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji; 'our assistant' = Youko (unnamed)",
+   "addressee": "Masataka",
+   "register_level": "plain, slightly curt",
+   "register_shift": null,
+   "idiom_or_pun": "うちの助手 = my assistant",
+   "subtext": "He declines credit for the bandaging. Masataka does not yet know her name."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ほらっ = 'look!' (a demonstration)",
+   "subtext": "He moves his arm/body to show he is fine, then 0057 'Ow': the action is not written, only implied by the sound. 0058 admits it still hurts."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Narrator about Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人懐こい = puppy-friendly, easily warm to people",
+   "subtext": null
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今更なんですけど = 'it's a bit late to ask, but...'",
+   "subtext": "He is asking Jinguji's name; Jinguji answers 'Jinguji' plainly, not with full name."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild reproach: he already gave his name last night."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ここに置いてもらう件 = the matter of being kept here",
+   "subtext": "Reopening the lodging request."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "名前やなんかは = names and such",
+   "subtext": "Jinguji doubts the memory claim because Masataka just forgot even names."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "他の事 = everything except the request to stay",
+   "subtext": "He remembers asking to stay but little else; 'I must have been pretty drunk.'"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それとこれとは別の問題 = 'that is one thing, this is another'",
+   "subtext": "Having helped him last night does not mean he will take him in. Echoed at 0078 and 0106."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Youko",
+   "addressee": "Masataka",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls him by given name, friendly; first meeting after his collapse."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Masataka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence cut off by the wince in 0084: he starts 'I'm completely fine...'"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The same thing as before' refers to the Ow gag at 0057."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji and Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やっぱ = 'as I thought, after all'",
+   "subtext": "Flattery; Jinguji's 0087 calls it buttering up (おべっか)."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "許してあげた = 'let him have his way / gave permission'",
+   "subtext": "She reads the cleaning as a sign he was allowed to stay; 0090 denies it. Same line recurs at 0100."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "首突っ込む = stick one's nose into",
+   "subtext": "Said after a client has appeared; 0096 says his curiosity shows anyway."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = 'Boss' (project rule)",
+   "subtext": null
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それとこれとは問題が別 = 'that's separate'",
+   "subtext": "She completes the sentence Jinguji started at 0105; she knows his phrase."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Youko about Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悪い子 = 'a bad kid'",
+   "subtext": "Treats him as a younger kid even though he is 23 and she is 25; keep 'kid'."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Narrator about Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "危なっかしい = precarious, worrying",
+   "subtext": "Two guesses: she likes him, or she is drawn to how reckless he is."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, deferential",
+   "register_shift": null,
+   "idiom_or_pun": "お任せします = 'it's your call'",
+   "subtext": "Her opinion offered gently; 0114 ends with a polite request for his agreement (そうお思いになりませんか)."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "数日間くらい = 'a few days or so'",
+   "subtext": "Decision made in his head, before the formal 'three days' (0144)."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Masataka (most likely) is the one 'really happy'",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko comments on Masataka's glee after the decision; the subject is omitted."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三日間 = three days",
+   "subtext": "She already says 'three days' although 0144 sets it later; keep as written (see invariants)."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Youko, from the door (offstage voice)",
+   "addressee": "the visitor",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Please come in' to the person at the door."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Narrator (Jinguji, to himself)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wondering whether Masataka truly did not want to go home; 0127 'I won't ask on purpose'."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Narrator about Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "真剣さにかけてだけは = 'at least when it comes to sincerity'",
+   "subtext": "Implies his sincerity is the only thing he is sure of."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "居候なんて気になった = 'what made you take it into your head to mooch'",
+   "subtext": null
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言えない訳じゃ、ない = 'it's not that I can't say'",
+   "subtext": "He hedges: can't put it into words yet."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フラフラ = wandering aimlessly",
+   "subtext": "Probes whether wandering Kabukicho last night is connected."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "話を継ぐ暇もない = 'I can't even get a word in'",
+   "subtext": "Jinguji is steamrolled; resigned humor."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "plain, firm",
+   "register_shift": null,
+   "idiom_or_pun": "今日を入れて三日間 = 'three days, counting today'",
+   "subtext": "Echo phrase."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Masataka (to himself)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言ってみるもんだ = 'it pays to ask'",
+   "subtext": null
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teases the instant change in his manner once he got what he wanted."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko (or himself)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "変なのを拾っちまった = 'picked up another odd one (like a stray)'",
+   "subtext": "'Another' implies he has a habit of taking in strays."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Narrator about the woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "童顔 = baby-faced; 幸せそうな表情の似合う = a face that suits a happy look",
+   "subtext": "Her usual look is cheerful; now she is worried."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": "the woman",
+   "register_level": "formal, polite (client voice)",
+   "register_shift": "casual narration to polite",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Narrator (Jinguji)",
+   "addressee": "the woman",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "促した = gently urged / ushered",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,35 @@
+{
+ "summary": "Narrator: Jinguji. In front of his own agency building, he is out of cigarettes but has a stash at the office, and decides to think things over inside. Look-around texts about the old building, the sofa window and the sunny south-east corner.",
+ "tone_profile": "Dry, fond, self-mocking",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "plain",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "032",
+   "mood": "fond, wry",
+   "pacing_hint": "look-around, a few descriptive lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; the office is on the second floor, south-east corner room.",
+  "His private room has a separate window on the other side of the building.",
+  "He keeps spare cigarettes at the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is a night person, so the sunny corner is wasted on him"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

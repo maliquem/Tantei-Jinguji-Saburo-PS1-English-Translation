@@ -1,0 +1,332 @@
+{
+ "summary": "Youko and Miki together; Yuka is still missing and Miki is low. Youko phones the office on the sly, then keeps calling Jinguji to say she's taking Miki out for a walk, to ask about the search, and, late, to say they are back. After that Kumano's station is in uproar: the announcement about PCD has been made, and Kumano is as baffled as Youko. Address-book numbers follow (a magician's voicemail, a runaway, a scatterbrained woman).",
+ "tone_profile": "Youko, thoughtful and gentle, protective of Miki; Jinguji dry and caring; Kumano distracted. Wrong numbers are light.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "060",
+   "mood": "self-conscious",
+   "pacing_hint": "short; one comic beat at 057"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "352",
+   "mood": "gentle, anxious",
+   "pacing_hint": "short phone turns; the 'give me time' beat is slower"
+  },
+  {
+   "start_line_id": "353",
+   "end_line_id": "403",
+   "mood": "tense",
+   "pacing_hint": "the station's hurried talk; Kumano measured"
+  },
+  {
+   "start_line_id": "404",
+   "end_line_id": "493",
+   "mood": "hopeful then flat",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "494",
+   "end_line_id": "738",
+   "mood": "wry",
+   "pacing_hint": "quick wrong-number scenes"
+  },
+  {
+   "start_line_id": "739",
+   "end_line_id": "749",
+   "mood": "flat",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). 先生 in her narration and speech = Jinguji: 'the boss' in narration, 'Boss' addressing him.",
+  "Address-book strangers and recordings are irrelevant to the case; carrier announcements and the recorded office greeting keep the same words everywhere.",
+  "Miki is with Youko in the office; Yuka has been missing for days. Youko is taking Miki out to cheer her up (112, 130).",
+  "Jinguji says he has nothing concrete (132) and tells them to rest; later he asks Youko for time (283) and does not say why.",
+  "Kumano's 例の発表 (392) is the announcement about 'PCD'; PCD stays three bare letters, in quote marks in the dialogue; nobody explains it. Kumano admits he knows little (397-398), having explained what he knew to Jinguji.",
+  "Youko still does not tell Kumano that Miki is helping."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has just left the office, so it is empty."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: it would be awkward if someone did answer."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She doesn't want Miki to think her childish for phoning the office."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She dials secretly because she is embarrassed."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, helpful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki doesn't know Youko is the caller; she offers to answer the phone."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "quick",
+   "register_shift": null,
+   "idiom_or_pun": "切れちゃいました = 'it stopped ringing'",
+   "subtext": null
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "表を歩く = walk outside",
+   "subtext": "She is giving a reason to leave the office."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "caring",
+   "register_shift": null,
+   "idiom_or_pun": "相当元気ない = 'really down'",
+   "subtext": "He means Miki."
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "事後承諾 = approval after the fact",
+   "subtext": "She tells him after already leaving."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "kind, dry",
+   "register_shift": null,
+   "idiom_or_pun": "電話番 = phone duty",
+   "subtext": "Let the machine take calls."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "気が紛れる = take one's mind off things",
+   "subtext": null
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "kind, evasive",
+   "register_shift": null,
+   "idiom_or_pun": "応援を頼むほど具体的な情報はない = 'nothing concrete enough to call for help'",
+   "subtext": null
+  },
+  {
+   "line_id": "283",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "low, thoughtful",
+   "register_shift": null,
+   "idiom_or_pun": "時間をくれないか = 'give me some time'",
+   "subtext": "Subtext: he is thinking something over; do not say what."
+  },
+  {
+   "line_id": "284",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "silent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silent beat before she agrees."
+  },
+  {
+   "line_id": "286",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She senses he is deep in thought."
+  },
+  {
+   "line_id": "352",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Boss is in the next room (here), so phoning him is silly."
+  },
+  {
+   "line_id": "359",
+   "resolved_subject": "an officer",
+   "addressee": "Youko",
+   "register_level": "loud, busy",
+   "register_shift": null,
+   "idiom_or_pun": "刑事課！ = bare greeting",
+   "subtext": null
+  },
+  {
+   "line_id": "363",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The station sounded frantic."
+  },
+  {
+   "line_id": "392",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "grave, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "例の発表 = 'that announcement'",
+   "subtext": "He assumes she is calling about the PCD announcement."
+  },
+  {
+   "line_id": "393",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "worried",
+   "register_shift": null,
+   "idiom_or_pun": "「ＰＣＤ」 = quoted letters",
+   "subtext": "Keep PCD three bare letters; use nested single quotes."
+  },
+  {
+   "line_id": "394",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "measured",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already explained what he knows to Jinguji."
+  },
+  {
+   "line_id": "397",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "honest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whatever Jinguji knows is all he knows."
+  },
+  {
+   "line_id": "402",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お願いします = 'please do'",
+   "subtext": "She asks him to keep her posted."
+  },
+  {
+   "line_id": "404",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki is supposed to come to the office today; maybe she's already left."
+  },
+  {
+   "line_id": "500",
+   "resolved_subject": "a man (Okamoto, recording)",
+   "addressee": "caller",
+   "register_level": "casual recording",
+   "register_shift": null,
+   "idiom_or_pun": "手品の練習中 = practising magic tricks",
+   "subtext": null
+  },
+  {
+   "line_id": "503",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why did she ever save this number?"
+  },
+  {
+   "line_id": "512",
+   "resolved_subject": "a recorded voice",
+   "addressee": "Youko",
+   "register_level": "carrier recording",
+   "register_shift": null,
+   "idiom_or_pun": "お客様の都合により通話できなくなっています = service suspended",
+   "subtext": null
+  },
+  {
+   "line_id": "527",
+   "resolved_subject": "a man",
+   "addressee": "Youko",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": "マサコ = Masako; どうしてここがわかったんだ = 'how did you find me?'",
+   "subtext": "He thinks she is Masako and says he won't go home."
+  },
+  {
+   "line_id": "529",
+   "resolved_subject": "the man",
+   "addressee": "Youko",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": "おやじ = my old man",
+   "subtext": null
+  },
+  {
+   "line_id": "539",
+   "resolved_subject": "a woman (Hoshino)",
+   "addressee": "Youko",
+   "register_level": "polite, scatterbrained",
+   "register_shift": null,
+   "idiom_or_pun": "ホシノ = Hoshino; サカモト = the person she takes Youko for; ハルカ = her daughter, probably",
+   "subtext": "She mistakes Youko for a regular caller."
+  },
+  {
+   "line_id": "543",
+   "resolved_subject": "Hoshino",
+   "addressee": "Youko",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "またやってしまった = 'I've done it again'; そそっかしい = scatterbrained",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji is on the university grounds near a campus map and notice board. He admires the sky, trees and brick buildings, gets scolded by a university employee about smoking, and chooses where to go; he does not yet know where the lab is.",
+ "tone_profile": "Jinguji: dry, relaxed, mildly comic; the employee is a rude, nagging local voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "042",
+   "mood": "relaxed",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "069",
+   "mood": "comic scolding",
+   "pacing_hint": "fast shouted lines"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "110",
+   "mood": "mundane",
+   "pacing_hint": "menu, repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji.",
+  "The campus employee scolds him for lighting a cigarette where there is no ashtray; the scolding grows more exasperated across the three cases.",
+  "Destinations: Library, In Front of the Fountain, Bicycle Lot, In Front of the Classrooms, University Main Gate.",
+  "The university is said to be nearly 100 years old; brick buildings.",
+  "In cmd5 case 0/2 he cannot move since he does not know where the client's lab is."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "049",
+   "resolved_subject": "male voice",
+   "addressee": "Jinguji",
+   "register_level": "rude, scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unseen man shouting; later identified as a university employee"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "university employee",
+   "addressee": "Jinguji",
+   "register_level": "scolding colloquial",
+   "register_shift": null,
+   "idiom_or_pun": "やーめれ / すんの = sloppy spoken forms",
+   "subtext": "He is accusing him of lighting up where there is no ashtray, then asks if he means to throw the butt away"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "university employee",
+   "addressee": "Jinguji",
+   "register_level": "scolding",
+   "register_shift": "angrier",
+   "idiom_or_pun": null,
+   "subtext": "Caught him lighting up even though Jinguji did it sneakily"
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "university employee",
+   "addressee": "Jinguji",
+   "register_level": "scolding",
+   "register_shift": "out of breath",
+   "idiom_or_pun": null,
+   "subtext": "He ran over; panting while scolding, comedic"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "新宿は乾いた街 = Shinjuku is a dry (barren) town",
+   "subtext": "No trees near the office; 'dry' means lacking greenery and warmth"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

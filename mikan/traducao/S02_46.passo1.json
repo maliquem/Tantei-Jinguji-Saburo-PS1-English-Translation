@@ -1,0 +1,150 @@
+{
+ "summary": "At Jinguji's agency Yono tells Jinguji how Ikegami died and why he doubts the robbery story. He explains Ikegami's Murson smuggling report, his own plan to finish it, and that Ikegami's last words pointed to Okayasu-gumi. Youko serves coffee and hands Jinguji an envelope from Ikegami containing a note and a key. Jinguji offers help, they shake hands and swap contacts.",
+ "tone_profile": "Earnest, grieving, trust building; Yono's longer reflective lines, Jinguji polite and dry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "sober, appreciative",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "023",
+   "mood": "observant, quiet",
+   "pacing_hint": "slow; menu boxes"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "036",
+   "mood": "earnest, cold resolve",
+   "pacing_hint": "medium; quotes run across boxes"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "048",
+   "mood": "warm trust",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "052",
+   "mood": "gentle concern",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku).",
+  "Yono told Jinguji the 'killed by a robber while reporting' version (000-001), but personally does not believe it was robbery (024).",
+  "Ikegami was writing a report on smuggling from Murson into Japan; Yono was in Murson at the same time covering it.",
+  "Ikegami was Yono's former boss; Yono was originally freelance.",
+  "Yono joined Soubunsha to finish Ikegami's report.",
+  "Ikegami's last words are understood to point to Okayasu-gumi (034); the stakeout of its office is why Yono was there (035).",
+  "Youko is Jinguji's secretary; she calls him Boss in speech and Yono 'Mr. Yono'.",
+  "The envelope contains a note in Ikegami's handwriting and a key.",
+  "Jinguji's case in progress may take time (043).",
+  "In narration the investigation target is the person Takashi Maehara (010)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Yono (telling the story)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This is the official/robbery account Yono gave; not his own belief."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Yono",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hopes Jinguji's help will speed up the Maehara investigation."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Yono's narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Said to be his secretary' is what Yono was told."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quote continues across 024-026 (open quotes in each box)."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Supposed to cover Murson together' vs 029 'was there at the same time': separate points."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "trails off at ga",
+   "idiom_or_pun": null,
+   "subtext": "The 'but' leaves the contrast unstated; do not add what it contrasts with."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "polite, dry",
+   "register_shift": null,
+   "idiom_or_pun": "'Staking out' the office.",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She suggests showing Yono the envelope; calls Jinguji 'sensei' (Boss)."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Yono",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recognises Ikegami's handwriting."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "polite and sincere (desu/masu)",
+   "register_shift": "switches from rough speech at S02_45 to courteous speech here",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Youko",
+   "addressee": "Yono and Jinguji (both)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She warns both to avoid danger."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

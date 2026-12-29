@@ -1,0 +1,29 @@
+{
+ "summary": "At Bar Kasumi, Manami has drunk a whole bottle alone, tipsily praising the bar's liquor; Jinguji jokes it was his bottle, then stands up, thanks them for the respite and leaves. Mostly already translated.",
+ "tone_profile": "Jinguji narrating: relaxed, dry; Manami: tipsy, teasing, sing-song.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "relaxed, warm",
+   "pacing_hint": "bar banter"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Manami has finished the bottle that was Jinguji's (002).",
+  "019-021 repeat S32_27/019-021 word for word."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bottle was meant for him; mock complaint."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

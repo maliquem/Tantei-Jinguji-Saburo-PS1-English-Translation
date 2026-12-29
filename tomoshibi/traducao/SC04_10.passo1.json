@@ -1,0 +1,64 @@
+{
+ "summary": "Inside the station again, Shirahato at reception, a different receptionist at the desk. Smoking branches, notebook and save, targets Inside the Station, Reception, Shirahato, Exit and Poster. Repeats most Shirahato talk from SC04_04 without the Kobayashi thread.",
+ "tone_profile": "Same as SC04_04: light, humane, with Shirahato cheerful and briefly shadowed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wry",
+   "pacing_hint": "arrival and smoking"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0033",
+   "mood": "neutral, tired",
+   "pacing_hint": "station and reception"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0067",
+   "mood": "gentle",
+   "pacing_hint": "Shirahato repeats"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0083",
+   "mood": "neutral",
+   "pacing_hint": "exit and poster"
+  }
+ ],
+ "invariants": [
+  "He has no report for Kumano yet; he goes outside to buy cigarettes and continue the case.",
+  "The receptionist is a man he has spoken to before, with a bad back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The guy at the desk today is someone he knows; 奴 here is casual, male."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives his name-less brand of complaint: 'Never mind how I am, my back hurts.'"
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ありがとさん = casual thanks.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

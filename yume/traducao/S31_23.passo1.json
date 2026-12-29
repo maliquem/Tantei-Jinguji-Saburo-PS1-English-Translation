@@ -1,0 +1,28 @@
+{
+ "summary": "In the bathroom of the lodge, Youko checks for a hiding place (the bathtub is hopeless), hears Oomori's steps approaching, and moves on, back to the kitchen.",
+ "tone_profile": "Frantic, a little wry; short thought lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "032",
+   "mood": "panicked, wry",
+   "pacing_hint": "quick, short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, in the bathroom of the lodge, hiding from Oomori; the bathtub is not a real option (004, 007).",
+  "Choices: Stay Here, Kitchen; footsteps get closer (024-027)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "苦しすぎる = too strained/unbelievable (not 'too painful')",
+   "subtext": "'Hiding in the bathtub? That's a stretch, even for me.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

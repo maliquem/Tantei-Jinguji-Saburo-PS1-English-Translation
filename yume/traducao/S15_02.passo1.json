@@ -1,0 +1,98 @@
+{
+ "summary": "Miki in her own room with Youko, from Miki's side (same visit as S14_11). Look boxes on Youko, the vanity, the room. Chat: functional taste, Yuka's old room. Miki's thoughts: restless, sleepless, wanting to help find Yuka, feeling safe with Youko.",
+ "tone_profile": "Miki: casual, self-teasing, anxious, determined. Small domestic comedy (pajamas on the bed).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "private, wry, uneasy",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "043",
+   "mood": "chat (same as S14_11)",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "090",
+   "mood": "restless thoughts, resolve; menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Shared lines with S14_11 stay identical.",
+  "Yuka gave Miki a bottle of nail polish remover (014); Miki worries it might become a keepsake (015).",
+  "She does not wear makeup (011).",
+  "She wants to go to the office and join the investigation (024, 056).",
+  "Item 手帳 = Notebook (ready description 071 wrongly says organizer).",
+  "Menu names fixed (Youko, Vanity, Inside the Room, My Sister's Room, Living Room)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ミニマム = minimal",
+   "subtext": "Youko is above such small things."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "the room",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "花が咲いたよう = as if flowers had bloomed; 引き締まって = looks sharper, pulled together",
+   "subtext": null
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "形見 = keepsake of the dead",
+   "subtext": "A dark joke she dreads."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "辛気臭い = gloomy",
+   "subtext": "She wishes summer would come."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shorter than S14_11/029-030 but means the same."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "くすぶる = smolder, sit around and stew",
+   "subtext": null
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "捕まえる = catch hold of her",
+   "subtext": "She fears Yuka will vanish again if not caught the moment she returns."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

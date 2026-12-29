@@ -1,0 +1,79 @@
+{
+ "summary": "In the dim hospital room Yuka lies wasted in bed, Miki sobs beside her and Youko stands shattered but dry-eyed. Jinguji can say nothing to them beyond telling Youko to stay with Miki while he gets the details from Kumano. He checks his items (the PCD scrap, the empty medicine bottle from the bike lot) and decides to leave and act.",
+ "tone_profile": "Jinguji narrating: spare, restrained, helpless and angry at himself; short lines and silences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "038",
+   "mood": "grief, helplessness",
+   "pacing_hint": "very slow, long silences"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "078",
+   "mood": "reflective, grim",
+   "pacing_hint": "short, item reflections"
+  },
+  {
+   "start_line_id": "079",
+   "end_line_id": "083",
+   "mood": "resolve against evasion",
+   "pacing_hint": "short, self-correcting"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Present: Yuka in bed (very weak, unrecognizable), Miki crying at her side, Youko close by, dejected, not crying.",
+  "Jinguji tells Youko (027-031): he will get the details from Kuma; she should stay with Miki. Youko calls him 'Boss' (先生).",
+  "Item 薬ビン (Medicine Bottle): an empty, unlabeled medicine bottle picked up in the university bike lot where Kawashima had been sitting. He wonders whether it held the PCD from the news and whether he should have given it to Miyoshi.",
+  "He must keep his head and keep investigating (040-041); he cannot let it all sink in now.",
+  "Phones are banned in the hospital."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not cry, but not because she is strong; Jinguji knows this."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "While watching Miki, his own guilt: 'Could it really not have been prevented?'"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He only now noticed Youko was in the room (order of looks is free; narration drops 君: 洋子)."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I cannot afford to take it in, deep down, right now': suppressing grief to work."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "self-correction",
+   "idiom_or_pun": "いや……",
+   "subtext": "'Or rather…', correcting his excuse ('no point staying') to the truth: he wanted to look away. The ready 'No…' reads as a plain denial."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

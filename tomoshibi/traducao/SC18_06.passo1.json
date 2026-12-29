@@ -1,0 +1,59 @@
+{
+ "summary": "Kasumi explains and runs five-card draw poker; reacts to each hand and to the win or loss.",
+ "tone_profile": "Polite, warm hostess; each reaction praises his skill.",
+ "beats": [
+  {
+   "start_line_id": "SC18_06_0000",
+   "end_line_id": "SC18_06_0004",
+   "mood": "welcome",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "SC18_06_0005",
+   "end_line_id": "SC18_06_0014",
+   "mood": "rules",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "SC18_06_0015",
+   "end_line_id": "SC18_06_0030",
+   "mood": "hand rankings",
+   "pacing_hint": "one hand per box, light climb to the royal"
+  },
+  {
+   "start_line_id": "SC18_06_0033",
+   "end_line_id": "SC18_06_0049",
+   "mood": "hand reactions",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Poker rules: five cards, first card face up; look at it and decide to play or fold; the bet is set at that point.",
+  "After that all cards turn face up and the player may hold the cards to keep; the rest are redrawn once.",
+  "Hand ranking, low to high: no pair, one pair, two pair, three of a kind, straight, flush, full house, four of a kind, straight flush, royal straight flush (A-K-Q-J-10 of one suit).",
+  "2-A-K does not count as a straight (no wrap-around).",
+  "Same hand: the higher cards win.",
+  "Player starts with 10 coins; 1000 coins earns a free bottle."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC18_06_0014",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers to explain hand rankings."
+  },
+  {
+   "line_id": "SC18_06_0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "２－Ａ－Ｋは続きません",
+   "subtext": "2-A-K is not a straight: no wrap-around."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

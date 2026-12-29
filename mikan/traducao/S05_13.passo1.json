@@ -1,0 +1,76 @@
+{
+ "summary": "Kumano searches another park area; muses that Central Park looks small among skyscrapers but is vast to a searcher; calls his style Jinguji-like; finds a dirty magazine and nothing else.",
+ "tone_profile": "Kumano voice, wry, self-aware ('keza').",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "wry, self-mocking",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "028",
+   "mood": "resolved",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "057",
+   "mood": "comic frustration, scandalized at a lewd magazine",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Nothing found in this area.",
+  "Kumano jokes that his fancy phrasing comes from Jinguji's influence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "猫の額 = a cat's forehead, i.e. tiny",
+   "subtext": null
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His comparison (small park) was a naive assumption corrected by the search."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キザ = affectedly stylish",
+   "subtext": null
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ハレンチ = indecent",
+   "subtext": "Scandalized by a muddy lewd magazine."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ネコババ = pocket something found",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

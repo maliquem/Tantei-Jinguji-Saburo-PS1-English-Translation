@@ -1,0 +1,43 @@
+{
+ "summary": "The square before the Alta screen. Even the giant screen and the glowing neon melt into the scenery here. Smoke lines: the flood of noise and light won't let the place sleep; he counts the artificial stars of the city against an invisible starry sky; he must stop lingering. Menu: Surroundings (the Alta screen again as a symbol of Shinjuku; in such crowds everyone's individuality is stripped and reality fades), the Alta Screen (a light show with the neon, but the audience hardly cares).",
+ "tone_profile": "Dry noir, reflective, mildly poetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "detached, glittering",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0042",
+   "mood": "wry, lonely",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "0006: the starry sky cannot actually be seen; he counts the city's artificial stars instead.",
+  "0039: in a crowd this size you lose sight of others as individuals."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People other than himself turn into scenery; reality thins out."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, dry",
+   "register_shift": null,
+   "idiom_or_pun": "観客 = audience",
+   "subtext": "The 'audience' is the passing crowd, indifferent."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

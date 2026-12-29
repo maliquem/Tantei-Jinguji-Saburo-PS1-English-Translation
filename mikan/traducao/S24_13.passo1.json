@@ -1,0 +1,39 @@
+{
+ "summary": "Narrator: not shown ('I' never appears); continuity from S24_12 suggests Jinguji or a neutral narrator. The search of Toua General Hospital takes a full day. Itagaki is expressionless; Tanigawa is pale and bites his nails, then is taken away voluntarily.",
+ "tone_profile": "Neutral, dry report-like narration with a pitying close.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "cold, procedural, pitying",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Search lasted one full day; Itagaki (director) and Tanigawa (deputy) were present.",
+  "Itagaki is expressionless; Tanigawa pale, biting nails.",
+  "After the search Tanigawa was taken 'voluntarily' (任意同行); staff watched; pitiful sight.",
+  "Box 005 contains only 0 1 2 3 4 filler (ignore)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "investigators took Tanigawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "任意同行 = voluntary accompaniment, not a formal arrest",
+   "subtext": "Formal arrest comes later (S24_14 says already arrested)."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji/narrator, watching",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何ともいえず哀れ",
+   "subtext": "Pitiable beyond words, not gloating."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

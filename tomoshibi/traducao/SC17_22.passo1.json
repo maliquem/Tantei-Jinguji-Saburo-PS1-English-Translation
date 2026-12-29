@@ -1,0 +1,95 @@
+{
+ "summary": "Jinguji checks Iwatani's side table: a gold clock and lamp, a photo of HOTEL ASTORIA, and an album full of a short-haired woman with one photo slashed over another woman's face.",
+ "tone_profile": "Rising unease, restrained.",
+ "beats": [
+  {
+   "start_line_id": "SC17_22_0000",
+   "end_line_id": "SC17_22_0040",
+   "mood": "clock, lamp, hotel photo",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "SC17_22_0041",
+   "end_line_id": "SC17_22_0098",
+   "mood": "the album, first look",
+   "pacing_hint": "slowly darkening"
+  },
+  {
+   "start_line_id": "SC17_22_0099",
+   "end_line_id": "SC17_22_0330",
+   "mood": "album repeat looks",
+   "pacing_hint": "same beats"
+  },
+  {
+   "start_line_id": "SC17_22_0331",
+   "end_line_id": "SC17_22_0350",
+   "mood": "closing the drawer",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Gold-framed clock and lamp glow in the room; the side table drawer holds only a heavy album.",
+  "Photo frame: a large old foreign building with HOTEL ASTORIA on its front; Jinguji wonders if it holds memories since it stands by the bed.",
+  "Album: filled with a smiling short-haired woman (same as the desk photo), in mountains and green meadows. One photo shows her beside another woman whose face is slashed with a cutter and scribbled over with marker; the right half of the photo is crumpled and nearly torn.",
+  "Jinguji sees Iwatani's hatred; he feels the slashed woman's bright air reminds him of someone he knows, but cannot say who. Do not name or identify her.",
+  "He guesses the short-haired woman may be Iwatani's lover; the slashed woman looks like her friend."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_22_0018",
+   "resolved_subject": "the building in the photo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Foreign-looking building, old and large."
+  },
+  {
+   "line_id": "SC17_22_0023",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＨＯＴＥＬ　ＡＳＴＯＲＩＡ",
+   "subtext": "Keep the sign text as 'HOTEL ASTORIA' in capitals."
+  },
+  {
+   "line_id": "SC17_22_0069",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only an inference that the woman is Iwatani's lover."
+  },
+  {
+   "line_id": "SC17_22_0085",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels he has met someone with the same bright air; keep vague, no name."
+  },
+  {
+   "line_id": "SC17_22_0093",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If the left woman is Iwatani's lover, why hate her friend?"
+  },
+  {
+   "line_id": "SC17_22_0095",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Feels he knows the slashed woman though her face is unreadable."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

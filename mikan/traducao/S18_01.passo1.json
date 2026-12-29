@@ -1,0 +1,105 @@
+{
+ "summary": "Narrator: Jinguji (ore). At the Meiji-gumi house he waits for Gouzou Fuurin, who asked to see him. Gouzou says an Okayasu-gumi punk was dealing drugs on his turf, which the Meiji-gumi forbids; he sees it as a challenge and, though he normally would not help a civilian, will give Jinguji bodyguards because Okayasu may already have noticed his snooping. While waiting, Imaizumi tells him another illegal foreign worker was killed: Chana, a Mursonese cabaret worker he knew, with no debts and a good name, approached days earlier by a thug with a money-making offer. Jinguji concludes Ueda alone did not commit all the murders. Many repeated item and look boxes.",
+ "tone_profile": "Dry noir; yakuza gravity from Gouzou, loose friendliness from Imaizumi; Jinguji uneasy",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "tense waiting",
+   "pacing_hint": "short setup"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "020",
+   "mood": "grim, angry, formal",
+   "pacing_hint": "Gouzou's slow speech in separate boxes; Jinguji answers briefly"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "061",
+   "mood": "chatty then troubled",
+   "pacing_hint": "Imaizumi's musical patter; builds to the odd details of Chana's death"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "084",
+   "mood": "brooding",
+   "pacing_hint": "waiting branches: cigarettes, Gouzou's arrival, Imaizumi leaves"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person; Gouzou asked to see him via a message to the office.",
+  "The Meiji-gumi forbids drugs; the dealer is tied to Okayasu-gumi.",
+  "Gouzou normally would not cooperate even with Jinguji (civilian vs yakuza); he makes an exception because Okayasu is involved and will give bodyguards.",
+  "Imaizumi knew the newly killed foreign worker: Chana, Mursonese, worked at cabaret K in Kabukicho, sent money to his mother each month, no debts, well liked.",
+  "A thuggish man had pressed Chana to take a money-making offer 2-3 days before he died.",
+  "Jinguji believed the serial case was settled with Ueda's arrest; he now thinks Ueda did not do all the killings.",
+  "Imaizumi is Naohisa Imaizumi of the Kanto Meiji-gumi; Gouzou Fuurin is its boss."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Gouzou (yakuza)",
+   "addressee": "Jinguji",
+   "register_level": "rough, proverbial",
+   "register_shift": null,
+   "idiom_or_pun": "往く道引いてたら極道は張れねェ = if we back down on the path we walk we cannot stand as yakuza",
+   "subtext": "pride and a code of honor: he cannot ignore the insult"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "even for you, normally no help; the exception follows in 016"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ボディーガード for Jinguji's side (his office), not just for him; no name given in the box"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "また1人 = one more victim; Jinguji is startled because he thought the case was closed (042)"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": "street talk",
+   "register_shift": null,
+   "idiom_or_pun": "サツの旦那方 = the cops, sarcastic",
+   "subtext": "Imaizumi doubts the police claim that this killing is unconnected to the earlier ones"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "a thug-looking man",
+   "addressee": "Chana",
+   "register_level": "reported speech",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "persistent money-making offer, hint of a recruiter; unexplained here"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'except Tom' separates the victims: the other three (Sorada, Chana, an unnamed man) were Mursonese; Chana is listed here with the earlier victims although Imaizumi calls him the new one"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

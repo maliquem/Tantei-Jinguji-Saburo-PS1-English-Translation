@@ -1,0 +1,37 @@
+{
+ "summary": "Masataka's frightened account of being chased with a knife after a stranger attacked in the Shinjuku Station restroom; he ran across Shinjuku and thought only of Jinguji, and begs for help.",
+ "tone_profile": "Panicked, breathless, apologetic; short tumbling sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "terror then plea",
+   "pacing_hint": "run-on speech, a pause before the shout"
+  }
+ ],
+ "invariants": [
+  "A man with a knife attacked him; he ran all over Shinjuku; he did not notice anything beforehand ('someone came, I thought').",
+  "The attacker is not named; keep him 'a man'. Who shouted (0001) is left unspecified; do not decide whether it was the attacker or a bystander."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "unspecified person who shouted",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'叫び声がして' has no subject: someone cried out, then he turned and saw a man with a knife coming at him."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From partway through the chase, Jinguji was the only person he could think of."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

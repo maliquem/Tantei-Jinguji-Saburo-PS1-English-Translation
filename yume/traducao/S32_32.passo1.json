@@ -1,0 +1,60 @@
+{
+ "summary": "At the Point D villa area, off-season: closed shutters, silence, no signs of life, no 4WD. He doubts whether the tape words (the lake, almost there) are literal, and the day is about to end.",
+ "tone_profile": "Jinguji narrating: eerie quiet, doubt, wistful.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "eerie, lonely",
+   "pacing_hint": "very quiet; shutters closed"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "027",
+   "mood": "doubtful",
+   "pacing_hint": "cigarette musings about Oomori's purpose and the tape"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "093",
+   "mood": "methodical",
+   "pacing_hint": "map menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Lodges (山荘) are closed up for the off-season; nobody around.",
+  "Map menu boxes (Point A campground, B high ground with lake view and a factory, C houses, D vacation villas) repeat in every block with the same words; keep the English identical to the ready boxes.",
+  "Tape words quoted in 027: 『川中湖』『もう少し』. The tape line is 'We'll be there soon' (S32_18/114); keep 'soon' in the English of 'もう少し' so the quote matches the tape."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thought this was the most suspicious spot."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "地上と空の調和 = a calm harmony of ground and sky."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt: maybe the two phrases on the tape are a decoy (惑わされてはいけない = must not be misled)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

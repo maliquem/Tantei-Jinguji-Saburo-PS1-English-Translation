@@ -1,0 +1,167 @@
+{
+ "summary": "Narrator Jinguji (ore). In the holding cells, Yono apologizes for the trouble and tells how, at Gotou's Diet office, he walked into the private room, found Gotou right in front of him, turned away in shock, and remembers nothing after that; he fears he may have killed him himself. He has a small burn mark on his temple that he cannot explain. Jinguji swears to prove his innocence; Kuma promises police guards for Yono's family in hospital. Jinguji leaves resolved to finish the work for Gami, Imakura, and Yono's family.",
+ "tone_profile": "Jinguji: subdued, determined; Yono: apologetic, shaken, hesitant; Kuma: avuncular, firm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "bleak, heavy",
+   "pacing_hint": "slow, sensory"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "054",
+   "mood": "halting confession, uncertainty",
+   "pacing_hint": "short broken statements with pauses"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "062",
+   "mood": "resolute, comforting",
+   "pacing_hint": "slower"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "070",
+   "mood": "quiet reflection (look/menu text)",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He calls Yono 'Yono' in narration and speaks to him politely as 与野さん; Yono calls him Mr. Jinguji; Kuma calls Yono '与野君' and Jinguji '神宮寺君'.",
+  "Yono recalls Gotou 'right in front of him' at the private-room door, turned away, then memory stops; the source here has Yono fairly sure it was Gotou himself ('間違いありません').",
+  "Yono is unsure whether Gotou was already dead or whether he killed him; he has a slight burn mark at the temple (singular here), which he cannot explain; no sign of being hit.",
+  "This is Yono's telling of the events dramatized in S23_07-10 from Yono's view; details diverge (door/room, how Gotou was seen) and are kept as written. Don't harmonize.",
+  "Kuma: guards will be posted at the hospital; Yono's wife and son are hurt.",
+  "Yono says 'Gotou' without honorific in this telling."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "024",
+   "resolved_subject": "Yono",
+   "addressee": "Yono",
+   "register_level": "gentle, probing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That much is certain...?' = picking up Yono's phrase 'その事は確かです'; Jinguji notices the hedge."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "hesitant, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Honestly, whether Gotou was already killed or I killed him...' trailing, unsure."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "断片的",
+   "subtext": "Only fragments of memory remain."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite, shaken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opened the private-room door and Gotou was right in front of him: the account does not say how."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Turned my face away in surprise'; then memory ends."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "gentle, direct",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Are you certain it was Gotou?' (the person, alive?). Yono: 'yes, that much is certain'."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite, afraid",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe I really did kill him...' trailing."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "心当たり",
+   "subtext": "'Any idea what caused the memory loss?'"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "火傷の跡",
+   "subtext": "'I was told (そうです, hearsay) there was a slight burn mark on my temple'; he learned it from others, not from memory."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "firm, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll prove your innocence without fail.'"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Kumano",
+   "addressee": "Yono",
+   "register_level": "fatherly, hearty",
+   "register_shift": null,
+   "idiom_or_pun": "骨休め",
+   "subtext": "'It's a dreary place, but leave the case to us and rest your bones.'"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kumano",
+   "addressee": "Yono",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Police guards will be stationed at the hospital where Yukie and Mamoru are."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "片付けなければならない仕事",
+   "subtext": "Unfinished business for Gami, Imakura (dead) and the Yonos."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "装っていた落ち着きはポーズ",
+   "subtext": "His calm is an act: Jinguji senses Yono's frustration at being unable to avenge his family himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,96 @@
+{
+ "summary": "Decoy operation inside JR Shinjuku Station: Jinguji sends Masataka into the crowd as bait, near the ticket gates and the restroom where Masataka was attacked. A man starts circling Masataka; Jinguji studies his clothes and face (camouflage jacket, army pants with a chain, a look of the singer Hikaru Koshikawa) and becomes convinced he is the attacker. Smoking asides, phone call to call off the operation, and a choice to chase him toward the Great Guard.",
+ "tone_profile": "Tense stakeout, short observational sentences, grim humor at Masataka's stiffness and Jinguji's guilt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "tense, watchful",
+   "pacing_hint": "setup, short lines"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0060",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking asides, menus, phone call"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0120",
+   "mood": "alert, conviction building",
+   "pacing_hint": "sequential looks, each slightly more certain"
+  }
+ ],
+ "invariants": [
+  "Masataka is the bait and does not know whether the attacker is nearby; he pretends to wait for someone near the ticket gate.",
+  "The suspected attacker: camouflage jacket, army pants with a chain at the waist, a tired look, resembling the singer Hikaru Koshikawa. He circles Masataka and watches him; he has no companion.",
+  "Jinguji's certainty is by behaviour and appearance, not by a name; this block calls him only 'the man' or 'the attacker'.",
+  "If the man follows Masataka toward the Great Guard, Jinguji can chase."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, order",
+   "register_shift": null,
+   "idiom_or_pun": "流す = wander around casually to lure someone",
+   "subtext": "Masataka is being used as bait."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かなめ = linchpin, hub",
+   "subtext": null
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka is stiff; would he really pass as someone waiting for a date?"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guilt: his responsibility for scaring Masataka is heavy."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目配せ = a glance as a signal",
+   "subtext": "The signal means start moving about."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "越川光 = a (fictional) singer",
+   "subtext": "Only a resemblance; do not make him famous in the text."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "the man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He moved: he is following Masataka."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

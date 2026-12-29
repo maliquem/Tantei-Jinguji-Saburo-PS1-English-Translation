@@ -1,0 +1,69 @@
+{
+ "summary": "Inside the rental office Jinguji questions Andrea, the receptionist: at first she refuses non-customers, then helps and learns of the smuggling plot. Iwatani rented a car yesterday and went toward Innsbruck. Menu includes deduction summary and exit.",
+ "tone_profile": "Formal and courteous; Jinguji speaks with a polite 'I' to a reserved, intelligent woman.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "polite, probing",
+   "pacing_hint": "smoking refusals, trust building"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0058",
+   "mood": "stiff then cooperative",
+   "pacing_hint": "reception talk"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0069",
+   "mood": "courteous",
+   "pacing_hint": "exit"
+  }
+ ],
+ "invariants": [
+  "The receptionist is Andrea, the one the station worker mentioned: intelligent, blue eyes, quiet and careful.",
+  "She says she owes nothing to a non-customer; later she cooperates and promises to keep quiet.",
+  "By car, Vienna to Innsbruck is about seven to eight hours (as in the original).",
+  "'The man of yesterday' (Iwatani) rented a car; she cannot believe he is dangerous."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "receptionist",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Andrea",
+   "addressee": "Jinguji",
+   "register_level": "formal, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has no duty to answer a non-customer."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Andrea",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She finds gun smuggling and murder hard to believe, but his face convinces her."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Andrea",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The man yesterday' = Iwatani."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

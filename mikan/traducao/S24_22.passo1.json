@@ -1,0 +1,140 @@
+{
+ "summary": "Narrator Jinguji goes to Criminal Investigations to see Kuma (Kumano). Looking around, he reflects on Kuma's help and the coming Nov 18 raid on Okayasu-gumi; Kumano tells him about the guards on Yono's family and warns him not to take risks.",
+ "tone_profile": "Jinguji's dry first-person narration, tired and grateful; Kumano warm, fatherly, a little teasing. Short sentences in narration; Kumano speaks in full sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "tense, worn out, restless",
+   "pacing_hint": "slow, idle observation"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "030",
+   "mood": "grateful, worried for Kuma and Yono",
+   "pacing_hint": "slow, reflective"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "050",
+   "mood": "warm, grave, then a joke at the end",
+   "pacing_hint": "dialogue with a gentle smile at 049-050"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "055",
+   "mood": "pensive",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺); he calls Kumano 'Kuma' in narration and speech; Kumano calls him Jinguji and Yono 'Yono'.",
+  "Jinguji is out of cigarettes in 009; the notebook and pull tab are inventory items with fixed lines.",
+  "Yono is held on suspicion of Gotou's murder; Jinguji and Kumano both believe he is innocent.",
+  "The raid on Okayasu-gumi is set for November 18 and has not happened yet; Jinguji wants Yono cleared before it.",
+  "Kumano has put two officers at the hospital where Yono's family is admitted, in case yakuza go after them.",
+  "Jinguji is also targeted by Okayasu-gumi and promises to keep quiet until the raid."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = nickname 'Kuma'",
+   "subtext": null
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いじっていた = fidgeting with it absent-mindedly",
+   "subtext": "He is thinking of Yono and fiddling with the pull tab; then pulls his hand out of the pocket, embarrassed (017)."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "the detectives",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'my friend' = Yono: they know about the case and look at Jinguji with sympathy."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "文句無くこなしてくれる = does what I ask without a word of complaint",
+   "subtext": null
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "骨を折る = to go to great trouble",
+   "subtext": "Jinguji will be asking even more of Kuma at the raid, so he wants Yono freed before then."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly cop; 君 for Jinguji and Yono",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if he came to see Yono; he has already cleared visits with the staff."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, personal",
+   "register_shift": "Slips from official tone to 'personally I don't think so'",
+   "idiom_or_pun": "個人的には = off the record, between us",
+   "subtext": "He cannot say it officially; the situation looks bad for Yono and he knows it."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Protecting ordinary citizens is the police's job: a gentle way of saying he does it for Yono's family without making it a favor."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly warning",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is also a target of Okayasu-gumi; do not do anything rash."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "『おとなしくする』 = the very phrase 'lie low' coming from Jinguji's mouth",
+   "subtext": "Joke: Jinguji is known for recklessness, so Kumano never expected to hear him say 'keep quiet'. He smiles (050)."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono said he lost his memory; Jinguji doubts memory goes that easily: seed of the electric-shock theory."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

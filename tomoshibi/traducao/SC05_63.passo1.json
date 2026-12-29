@@ -1,0 +1,103 @@
+{
+ "summary": "Daytime, Jinguji runs the decoy operation (Masataka as bait) and has lost sight of the man he took for Isozaki. Behind the station in Yakitori Alley he nearly collides with a man he suspects is Isozaki, who bolts toward the Great Guard. Branches: phone Masataka to call it off and go back to the office, smoke lines, look around, go to the underpass, chase or not.",
+ "tone_profile": "Dry first-person noir, short sentences; self-mocking about smoking and about losing the target. Tense at the sighting, deflated when he loses him.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "alert, then deflated",
+   "pacing_hint": "short sighting, then a sinking line"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0021",
+   "mood": "brisk, practical",
+   "pacing_hint": "phone call: clipped orders, relieved ending"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0055",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking asides, one-liners"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0107",
+   "mood": "tense, then self-reproach",
+   "pacing_hint": "look, recognition, flight, a bitter last line"
+  }
+ ],
+ "invariants": [
+  "Jinguji is running a decoy operation: Masataka is the bait, Jinguji follows. He has lost both Masataka and the attacker; Masataka is in front of Alta and is told to go straight back to the office through busy Kabukicho streets.",
+  "The man seen in Yakitori Alley is only a suspect: the narrator guesses Isozaki from the witness description (clothes, face) and from his gut. Keep it a guess (0047 is a question), never a confirmed fact in the narration before 0100.",
+  "Isozaki fled toward the Great Guard; Jinguji may chase or not. The last two lines (0106-0107) are Jinguji calling himself a fool for not chasing.",
+  "Maeda is a homeless acquaintance who lives around the West Exit; the underpass is where Masataka reportedly bumped into a homeless man.",
+  "The {c1}...{c0} mark in this group sits on the West Exit area (see SC05_64 0058); marks are kept in the translation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji and an unnamed man coming from deeper in the alley",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ぶつかりかけた = almost bumped, no contact",
+   "subtext": null
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "the unknown man",
+   "addressee": "Jinguji",
+   "register_level": "rude street talk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reader should not yet learn who he is; 0003-0004 only hint at recognition."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, boss to junior",
+   "register_shift": null,
+   "idiom_or_pun": "お前ら = Masataka and the man chasing him",
+   "subtext": "'I lost you two' means both Masataka and the pursuer."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "懐かしい = a small old tobacconist he remembers fondly, not a nostalgic mood about the past in general."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "油を売る = to loaf around, waste time",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'huge mistake' is vague (probably losing the man or having exposed himself); keep it vague."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical self-insult: he is a fool for just standing there."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

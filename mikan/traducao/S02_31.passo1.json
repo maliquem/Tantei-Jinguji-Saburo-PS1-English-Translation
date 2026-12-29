@@ -1,0 +1,30 @@
+{
+ "summary": "Narrator Yono. Bridge scene: he leaves the grieving chief, takes the last bus to Daban and goes to the Research Station alone, convinced the test result is suspicious. Last box is a placeholder.",
+ "tone_profile": "Yono: sober, determined, grim.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "grim resolve",
+   "pacing_hint": "two sentences, brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Box 002 is a placeholder (digits 01234): not translated into prose; keep it as is.",
+  "The chief is left grieving; the last bus; Yono goes alone to the Fisheries Research Station.",
+  "Even an amateur can see the result is dubious."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Village chief mourns something (a death among the sick), implied before this scene."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

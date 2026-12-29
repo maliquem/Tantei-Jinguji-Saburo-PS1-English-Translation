@@ -1,0 +1,73 @@
+{
+ "summary": "Night. Jinguji tails Yuka from the university toward the residential area, keeping his distance, scanning for the stalker. Smoking (or lack of it), the phone switched off, the hedge and the dark empty road fill the look/menu boxes.",
+ "tone_profile": "Jinguji past tense: tense, alert, procedural, with small dry self-corrections about his own tailing.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "focused, quiet",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "038",
+   "mood": "watchful, uneasy",
+   "pacing_hint": "short idle thoughts"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "097",
+   "mood": "tense procedure, mild self-mockery",
+   "pacing_hint": "one thought per box"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. Time: just after 8 p.m., as agreed at noon; Yuka left the university on time.",
+  "He is trailing her at a distance; do not make him close in. A box says he must not get too close or the culprit will be wary.",
+  "The hedge surrounds the university; the university front gate is to the right at the break in the hedge.",
+  "Yuka said she is not followed near the university; he stays on guard anyway.",
+  "No cigarettes in some cases; in others he lights one (= S05_03/107). Both exist.",
+  "061: his phone is off. He turned it off earlier because he calls too much while working.",
+  "Inventory boxes repeat S05_03 and the memo wording stays identical.",
+  "073: he met the client at the lab earlier that day."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the surroundings",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "夜のとばりがおりる = the curtain of night falls",
+   "subtext": "Contrast: the noisy day versus the dark night."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He phones too much even while working, so he switched the phone off a while ago. Subject is I."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even an innocent bystander would find him suspicious if he kept looking back."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot keep the right distance today; the box before says he should not close in."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

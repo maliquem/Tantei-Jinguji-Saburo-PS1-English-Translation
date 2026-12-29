@@ -1,0 +1,53 @@
+{
+ "summary": "Evening in front of the crosswalk at the Great Guard. Jinguji tries to buy cigarettes but has no small change and the machine refuses a 10,000-yen note; he remembers a 500-yen coin he found in Kabukicho in the daytime and uses it. People's faces pass by.",
+ "tone_profile": "Dry, mildly comic about the vending machine; then quiet people-watching.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0030",
+   "mood": "comic frustration with the vending machine; face-watching",
+   "pacing_hint": "short, with beats of comedy"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0065",
+   "mood": "neutral menus, trash can description",
+   "pacing_hint": "terse"
+  }
+ ],
+ "invariants": [
+  "He has no coins; the vending machine rejects a 10,000-yen note.",
+  "He earlier found a 500-yen coin in Kabukicho during the day and uses it for a pack of Marlboros.",
+  "The sun is gone; artificial lights fill the street."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls the coin he picked up; keep the amount (500 yen)."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "振り替える = typo for 振り返る (to look back on the day)",
+   "subtext": null
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寡黙な表情が雄弁に物語る = silent faces that speak eloquently",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

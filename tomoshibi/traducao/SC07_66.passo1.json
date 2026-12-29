@@ -1,0 +1,109 @@
+{
+ "summary": "Jinguji searches Masataka's messy room for a photo of Iwatani. He pokes through the futon, bookshelf, pillow, desk, TV and VCR with dry jokes about the mess, and finds a paper bag wedged between books holding the photo. He decides to borrow it.",
+ "tone_profile": "Dry, wry, a little fond; the humor comes from the filth and Masataka's habits. Short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0042",
+   "mood": "wry, patient",
+   "pacing_hint": "short; the room's state comments and smoke asides"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0125",
+   "mood": "amused search, then relief",
+   "pacing_hint": "each search spot is a tiny gag; 0077-0089 is the payoff, with a pause box at 0078"
+  }
+ ],
+ "invariants": [
+  "Jinguji is searching Masataka's room, with Masataka's permission, for a photo of Iwatani.",
+  "The photo is in a paper bag wedged between books on the bookshelf (0080-0088). He decides to borrow it (0089), the reason later called 'taken from Masataka's room'.",
+  "The futon has been left laid out since the last visit; Jinguji gives Masataka the benefit of the doubt: he must have left in a real hurry (0044-0047).",
+  "The bookshelf mixes business books with sheet music for flute (0068); Masataka is a former flutist.",
+  "He has searched in earlier visits; 0034 and 0041 compare with the last time. 'Go Out' fails while the photo is not found (0059-0060, 0063-0064)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一人者 = a man who lives alone",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "疑心暗鬼 = suspicion that sees monsters in the dark",
+   "subtext": "He catches himself doubting the whole search."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji; he = Masataka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ということにしといてやる = 'I'll let him off by calling it a rush'",
+   "subtext": "Gentle teasing."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "片づけといてやる = 'I'll tidy up a bit for him'",
+   "subtext": "A kindness for Masataka after the photo is found."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "閉口する = to be stuck for words in dismay",
+   "subtext": null
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "A superstition: a photo of a loved one under the pillow brings dreams of them",
+   "subtext": "0092-0093 joke: Masataka would hardly keep Iwatani's photo there, yet he hesitates."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "こたつ used as a desk; 一石二鳥 = two birds with one stone",
+   "subtext": null
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji; あいつ = Masataka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一大決心 = a big, bold decision",
+   "subtext": "He pictures Masataka agonizing over buying it."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "取り越し苦労 = needless worry",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

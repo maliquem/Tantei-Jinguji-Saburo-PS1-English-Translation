@@ -1,0 +1,67 @@
+{
+ "summary": "Jinguji finally catches Nirasaki at Chinatsu's grave, as expected. Nirasaki, resigned, sometimes raging, poured out his grief for Chinatsu and anger at an unfair fate; since anger can't stay aimed at something abstract like fate, he swapped the target for something concrete: the Kanto Meiji-gumi. That swapped revenge kept him alive. Jinguji pities him but cannot sympathize: if the gumi killed Chinatsu, so did Nirasaki by being a yakuza; he never quit. His 'game' was stopped. Nirasaki says he set another game going: Iwatani, the remaining mystery. Per Nirasaki, Iwatani helped with the gun smuggling. What did he do? Correct: Courier (not Making Handguns). The third choice and several lines are blank.",
+ "tone_profile": "Elegiac, hard-edged. Quiet, no flourish. Short dry sentences with pity held back.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "relieved, grave",
+   "pacing_hint": "the capture at the grave"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0011",
+   "mood": "elegiac, stern",
+   "pacing_hint": "grief turned into revenge; no sympathy; the game ends"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0020",
+   "mood": "tense",
+   "pacing_hint": "Iwatani's role, a menu with blank entries"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0023",
+   "mood": "neutral",
+   "pacing_hint": "blank notebook labels"
+  }
+ ],
+ "invariants": [
+  "Nirasaki is caught at Chinatsu's grave; Chinatsu died in a gang war (caught in the crossfire), three years ago.",
+  "Jinguji's judgment: Nirasaki could as well have blamed himself for staying a yakuza.",
+  "'Game' (ゲーム): keep one word, the same everywhere for Nirasaki's scheme (the glossary says 'game').",
+  "Iwatani helped with gun smuggling as a courier (運び屋), not as a gun maker (拳銃を製造). The third choice and blank lines are empty in the original (full-width space): keep blank.",
+  "0012: it is Nirasaki who says (per his story) another game is under way; the 'remaining mystery' is Iwatani. Do not add detail about the game."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He foresaw that Jinguji would come and resigned himself; he sometimes flared up as he spoke."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すり替え",
+   "subtext": "Anger can't stay aimed at abstract fate, so it was transferred (swapped) to a concrete target, the gumi."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ambiguity: 'another game' that Nirasaki has set (仕かけている); the sentence ends with a trailing blank. Keep it as vague as the original."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

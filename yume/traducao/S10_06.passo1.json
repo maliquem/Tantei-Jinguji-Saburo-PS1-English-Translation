@@ -1,0 +1,103 @@
+{
+ "summary": "At Koma Theater, Youko worries about Miki, who smiles but looks lonely. Questioning strangers about Yuka, PCD and the theater turns up nothing, and Youko decides there is nothing to gain by staying.",
+ "tone_profile": "Youko: tender, worried, brisk resolve; comic street answers.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "tender",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "025",
+   "mood": "light",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "101",
+   "mood": "comic",
+   "pacing_hint": "stranger replies"
+  },
+  {
+   "start_line_id": "102",
+   "end_line_id": "115",
+   "mood": "resolved",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "116",
+   "end_line_id": "140",
+   "mood": "neutral menu",
+   "pacing_hint": "one line each"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; Koma Theater has a small theater underground; the cinema here advertises a film on a sign (010-015).",
+  "Miki hurt by Yuka's absence over several days (002).",
+  "Youko vows to help Yuka and so Miki (003).",
+  "Yuka seldom came to Shinjuku, so asking here is pointless (103).",
+  "Passers-by (辺りの人) are anonymous strangers; each answer is a separate case, never a sequence. They never know Yuka or PCD.",
+  "Youko tells strangers Yuka is 25 (original says 25 here; elsewhere 24). Keep 25 as written.",
+  "PCD stays three bare letters; nobody in these scenes knows what it means; Youko does not know either.",
+  "Menu/target/choice names must match the same English in every scene (Miki, Shops, Notebook item, Cell Phone, Stay Here, Go Out)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Several days' disappearance; count not fixed (varies across scenes)."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko hopes her company distracts Miki a little."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko had planned to see a film when she had free time; the case overtook it."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "Variant of S10_03/082: 'No, not her…' then thanks; both stay polite.",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three short stranger lines merged in one box (061 'Who? / Oh, a friend of yours?')."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "stranger polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes for not knowing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

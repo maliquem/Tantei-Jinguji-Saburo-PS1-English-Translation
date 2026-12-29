@@ -1,0 +1,69 @@
+{
+ "summary": "On Yasukuni Street, Jinguji watches traffic and shops, thinks of Yuka, and wonders why he is dawdling instead of rushing to Miyoshi about PCD. He denies any hesitation, smokes, and finally heads on.",
+ "tone_profile": "Jinguji, dry, self-questioning; a little restless; the cigarette as a crutch.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "watchful, helpless, hungry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "059",
+   "mood": "smoking and self-doubt: why am I stalling?",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "082",
+   "mood": "resolve",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Youko has a favorite shop (a sweets shop) near here (014).",
+  "He is anxious to learn what PCD is, yet lingers; he explicitly denies feeling reluctant (029): keep both the question and the denial.",
+  "He thinks Miyoshi, who lives for forensic work, would jump at the bottle and he may leave it with her when he can (064-065).",
+  "Menu names: 車道 = Roadway, 店 = Shops, 人ごみ = Crowd, アルタ前 = In Front of Alta, 新宿西口 = Shinjuku West Exit, 歌舞伎町 = Kabukicho, コマ劇場前 = Koma Theater."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-questioning: is something making him stall his steps toward the police station? 029 denies it as a passing whim (気の迷い). Do not resolve it."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アイテム = 'item', a game-flavored word for something indispensable.",
+   "subtext": "Dry self-mockery about being unable to do without cigarettes."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry nudge to himself: if it bothers me so much, I should get to the station."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "三好",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鑑識に生きがいを感じる = finds her purpose in forensic work.",
+   "subtext": "Light teasing of Miyoshi's enthusiasm."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

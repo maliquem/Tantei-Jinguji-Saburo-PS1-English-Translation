@@ -1,0 +1,128 @@
+{
+ "summary": "Beirtas, early morning, at the bakery. A young married woman tidies in front of the shop. Jinguji asks about Japanese travelers: she has not seen them but suggests Sebastian, a farmer at the edge of the village who rises early and lives near several trailheads. Local color: the bakery is about 200 years old; her husband's grandfather started the bakery about 100 years ago; all bread is hand-made with natural yeast. Non-linear.",
+ "tone_profile": "Quiet, clear morning; Jinguji dry and focused; the woman friendly, homely, a little proud; no menace.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "quiet",
+   "pacing_hint": "arriving at the bakery"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0018",
+   "mood": "wry, focused",
+   "pacing_hint": "smoke lines; Sebastian becomes the target"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0039",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0065",
+   "mood": "warm, chatty",
+   "pacing_hint": "looks; bakery talk"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0087",
+   "mood": "focused",
+   "pacing_hint": "ask about the Japanese travelers and Sebastian; the door"
+  }
+ ],
+ "invariants": [
+  "The woman has seen no Japanese travelers and heard nothing. She says Sebastian, a farmer at the edge of the village, may have: south slope, large farm with a cowshed, near several trailheads, early riser.",
+  "The woman is not from the village's old families: she married into the bakery ('嫁いできた'); the building is nearly two hundred years old; the bakery was started by her husband's grandfather about a hundred years ago.",
+  "The bakery is the only one in the village and makes nearly all the village's bread, hand-made with natural yeast.",
+  "Jinguji says he expects the travelers to be here to climb, a man and a woman together; he says they came yesterday or today.",
+  "In the second visit she greets him as 'the one from earlier'.",
+  "RBHK (color {c2}) on a plate above the wooden door is a bonus-menu password; Jinguji wonders if it is a house number: keep letters exactly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'さっきの方' = the person from earlier: this is a second visit"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sebastian is the farmer the woman mentioned; he has now heard the name"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二の足を踏む = hesitate",
+   "subtext": "He chides himself for dithering; 'we have no time'"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "ふふ = a light chuckle, not Youko's 'Hee hee'",
+   "subtext": "She notices he is a stranger at this hour"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My husband's grandfather' started the bakery, so she married in"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "家のパン = our bread, the shop's",
+   "subtext": "Typed 家 for うち"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": "woman",
+   "register_level": "polite, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is guessing they came to climb; do not add facts"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人の口が動くのにも時間がかかる = word takes time to spread",
+   "subtext": "Even in a small village, news needs hours: nobody has noticed them yet"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "RBHK: keep letters and {c2}…{c0}; Jinguji treats them as a plate for the address"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

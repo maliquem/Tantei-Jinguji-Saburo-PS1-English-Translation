@@ -1,0 +1,141 @@
+{
+ "summary": "Yasukuni Street at night, headlights and neon. Jinguji meets Shima, who is friendly and gives the May 1 chaser: tall, thin, glasses, very fast, seen in Kabukicho (he is unsure of the place). Jinguji keeps the tip as one clue; in other branches he scouts the bar district for Isozaki.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Shima: eager, a little servile; Jinguji dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0029",
+   "mood": "dry, urban",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0064",
+   "mood": "plain / descriptive",
+   "pacing_hint": "menu, light observations"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0095",
+   "mood": "probing",
+   "pacing_hint": "Shima's talk; Jinguji's short questions"
+  }
+ ],
+ "invariants": [
+  "Shima is a Meiji-gumi man under Mizuno, one of the Three; Jinguji knows Gouzou and Shima is fawning because of it.",
+  "Shima's May 1 account: a chaser, tall and thin, glasses, awfully fast; place Kabukicho, but Shima is unsure ('だったかな').",
+  "Jinguji thinks Shima's eagerness may be too convenient and holds the tip as one clue only.",
+  "This street is not a real bar district; Isozaki is not here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the noise is so loud one couldn't sleep even if one wanted to; play on 'the city that never sleeps'"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "話は通しやすい = easier to get a word with if he's Meiji-gumi",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヘラヘラ = smirking, loose grin",
+   "subtext": null
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "suspiciously cooperative; maybe Imaizumi or Mizuno passed the word to him"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鵜のみ = swallow whole",
+   "subtext": null
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the far sky is lit by neon and looks a pale navy, almost burning"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三人衆の水野 = Mizuno of the Three; チンピラ = low-level punk",
+   "subtext": null
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the other time Shima's manner seemed overbearing; today friendly"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shima fawns because Jinguji is Gouzou's acquaintance"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ええ、何でしょう = polite, unlike his 'su' later"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もちろん = affirming his claim when Jinguji doubts it"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "keep {c1}...{c0} around 'Kabukicho'; Shima is not sure here"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

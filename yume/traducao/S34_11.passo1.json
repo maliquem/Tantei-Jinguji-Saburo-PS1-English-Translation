@@ -1,0 +1,60 @@
+{
+ "summary": "Miki narrates. Noda is standing right behind her. He takes the receiver from her hand in silence and speaks in a low, rough voice: 'You saw it... all of you, making fools of me... I can't let you leave.' She is frozen in place. The block ends with the save prompt.",
+ "tone_profile": "Frozen terror. Short lines, long ellipses. Noda drops his stiff polite manner: low, threatening, clipped. Play it straight: nothing beyond what he says.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "shock",
+   "pacing_hint": "one-line beats, silence"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "011",
+   "mood": "menace, paralysis",
+   "pacing_hint": "Noda's lines fall one by one; ellipses are heavy breaths"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "014",
+   "mood": "neutral",
+   "pacing_hint": "save prompt and options"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Noda appears without warning behind her, takes the phone from her hand.",
+  "Noda's words: 'You saw...', 'Every single one of you, making a fool of me...', 'I can't let you go home.' No mention of a cause, a crime or Oomori.",
+  "Miki's legs will not move although she knows he is approaching.",
+  "Line 008 is only a silence; the same line as the earlier ellipsis style."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Noda",
+   "addressee": "Miki",
+   "register_level": "rough, low",
+   "register_shift": "from Noda's stiff formal speech to a rough private register; no honorifics",
+   "idiom_or_pun": null,
+   "subtext": "見たのか = 'You saw it, didn't you': he knows exactly what she saw."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Noda",
+   "addressee": "unspecified (everyone who gets in his way)",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "どいつもこいつも = every last one of them",
+   "subtext": "Venting at others generally, not only at Miki; keep it unspecific."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Noda",
+   "addressee": "Miki",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I can't let you go home' = a threat, but do not say what he will do."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

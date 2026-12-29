@@ -1,0 +1,50 @@
+{
+ "summary": "Jinguji is on the street near the Nagata house (Izumicho 1-10), by a large apartment building, close to the park. Examine-menu thoughts and the usual choices.",
+ "tone_profile": "Same impatient, grim texture; short and plain.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "oriented",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "032",
+   "mood": "impatient",
+   "pacing_hint": "menu one-liners"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "058",
+   "mood": "practical",
+   "pacing_hint": "cigarette and movement lines"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, night. This place is Izumicho 1-10; the park he visited earlier is very near. Saitou's home is not here.",
+  "He wonders whether police have already canvassed this area and why nobody is out.",
+  "Movement labels: Intersection (交差点), Residential Area, Children's Park, Stay Here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thought: Yuka may have been caught up in something on her way home."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Police patrols alone cannot cover the area's safety."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

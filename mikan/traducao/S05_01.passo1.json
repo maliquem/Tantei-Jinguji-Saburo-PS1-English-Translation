@@ -1,0 +1,81 @@
+{
+ "summary": "Narrated by Inspector Kumano (washi), not Jinguji. At Yodobashi Police Station after briefing Jinguji on the drug investigation. Kumano explains it must be an unofficial, personal request paid from an approved expense budget. He idles, fiddles with his mustache, and ends by leaving the station at the end of his shift. Short comic character beat when he catches himself grumbling about 'kids these days'.",
+ "tone_profile": "Gruff, kindly old cop, self-mocking and comic: washi-speech turned into plain, slightly old-fashioned English thoughts. Past-tense narration with present-tense asides as in the existing lines. Not a cartoon grandpa.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "relieved, businesslike",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "014",
+   "mood": "idle, comic",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "019",
+   "mood": "neutral",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "024",
+   "mood": "grumbling, then a jolt",
+   "pacing_hint": "build to 023-024"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "031",
+   "mood": "calm, winding down",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. 'Jinguji' in the text is the man Kumano just briefed; Kumano calls him 'Jinguji' in narration.",
+  "The police cannot hire a private detective officially: it is informal, a personal request from Kumano, with the fee covered as an approved police expense, not from his own pay.",
+  "Kumano fiddles with his mustache when he thinks (existing fixed phrasing).",
+  "Setting is Yodobashi Police Station; Kumano leaves at shift change."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the police / Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "お墨付き = official stamp of approval",
+   "subtext": "He got the expense formally approved; not his own money (003)."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'...Oops, fiddling with the mustache again': self-aware humor, then 009-011 explain his habit."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He catches himself saying 'kids these days...'."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "オヤジ = old man; most likely his own father, whose catchphrase this was, or a generic 'old geezer'",
+   "subtext": "He realizes he sounds just like his old man (or like an old geezer). Keep it ambiguous; do not decide. Compare S05_04/030."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

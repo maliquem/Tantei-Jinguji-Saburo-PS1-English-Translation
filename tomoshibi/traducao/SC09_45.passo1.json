@@ -1,0 +1,302 @@
+{
+ "summary": "Evening at the Bauer house after Charlotte's dinner. Jinguji works out that Iwatani may be staying at Hotel Astoria, from the photo he saw in Iwatani's room; Fred takes him to the garden (scene SC09_46); the family and friends chat: Fritz admires the detective, Masataka jokes about food and thanks Jinguji, Shouka and Youko reflect. Non-linear menu of targets and a deduction on the hotel's name.",
+ "tone_profile": "Warm, domestic and humorous (Masataka and Fritz), with Jinguji's dry narration and a resolute undertone about Iwatani and Masataka's growing up.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0034",
+   "mood": "warm, then weighty",
+   "pacing_hint": "family banter, then smoking asides and a heavy sense of responsibility"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0107",
+   "mood": "deliberate, deductive",
+   "pacing_hint": "Jinguji reasons through where Iwatani would stay; hotel choice"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0204",
+   "mood": "gentle, light",
+   "pacing_hint": "garden invitation, hotel reveal, goulash talk, good-night"
+  },
+  {
+   "start_line_id": "0205",
+   "end_line_id": "0301",
+   "mood": "comic, affectionate",
+   "pacing_hint": "Fritz and Tess, then Masataka's chatter and thanks"
+  },
+  {
+   "start_line_id": "0302",
+   "end_line_id": "0341",
+   "mood": "tender, resolute",
+   "pacing_hint": "Shouka, Youko, and the plan with Fred"
+  }
+ ],
+ "invariants": [
+  "Iwatani is Masataka's admired senior; stopping him is Masataka's wish, but he will be arrested as a gun smuggler, and Masataka knowingly told Fred about Jinguji.",
+  "Jinguji deduces Iwatani and his companion Mutsumi are at an ordinary hotel, not with acquaintances or an accomplice; from the search of Iwatani's room he recalls a bedside photo of a large, slightly old foreign hotel.",
+  "The correct hotel is Hotel Astoria; wrong options are Hotel Costa Rica and Hotel Maxim and must have the same form.",
+  "Hotel Astoria is well known in Vienna with a huge sign on its front; Fred and Charlotte confirm it exists.",
+  "Jinguji thinks it is a place of memories for Iwatani and Kaoru, and Iwatani lured Mutsumi with the pretext of visiting places tied to Kaoru.",
+  "Shouka has been discharged from hospital and is with them; Masataka stayed close to her.",
+  "Charlotte cooked everything, including the goulash (a family recipe from Mom, stewed half a day); keep Mom's status unstated.",
+  "Fritz studies Japanese and reads Masataka's vague words as Wiener Schnitzel.",
+  "Jinguji will fill Youko in later; Fred and Jinguji agree to work together from tomorrow."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fred and the family",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: the Bauer house is so grand he cannot think of it as home, since his own office is a dump."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He agrees too easily that the office is a dump."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're one to talk / you shouldn't be the one saying that.'"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "the group",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That day at the office': a shared earlier day, unspecific; keep it vague as 'that day'."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Iwatani and his companion",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'They' in 0049-0057 means Iwatani and Mutsumi."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アストリア / オーストリア: Astoria sounds like Austria.",
+   "subtext": "The sound link triggers the idea that it is a memory-hotel in Austria; keep the trailing ellipses."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大黒柱: the pillar of the household.",
+   "subtext": null
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fritz",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He volunteers Masataka as a playmate as if Masataka had offered ('so he says')."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Fritz",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Child's cruelty: 'I'm already bored of Masataka.'"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji (narration under a Fred speaker plate)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate error: translate as narration, no quotes, first person."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The photo in Iwatani's room shows this hotel; the big front sign was visible in it."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Iwatani",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pretext: visiting places of Kaoru's memories to lure Mutsumi."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Fred",
+   "addressee": "Charlotte",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Second only to Mom's' is a family joke; Charlotte answers 'yeah, I knew you'd say that'."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Masataka",
+   "addressee": "Fritz",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He praises Jinguji earnestly, as if modesty were the joke."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: with Masataka's boosting even Holmes and Poirot would look small."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka thinks Jinguji said something; Jinguji just whispered a jab at 'someone' unlike the dignified dog."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tess",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He 'translates' Tess's bark: 'She says she's in top shape.'"
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ウィンナー何とか: 'Wiener something' (Wiener Schnitzel).",
+   "subtext": "He cannot recall the name; Fritz supplies it. English must keep the half-remembered sound pattern."
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He claims it was a hundred times better than what he ate while studying abroad."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You drunk again?' refers to the wine at dinner, a callback to SC02."
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He vows to make Shouka happy and then notices it sounds like a proposal."
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's 'ふっ' (heh) must be the same word as in 0300 where Masataka quotes it."
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "要らぬお世話: unwanted meddling.",
+   "subtext": null
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko does not show it, but she is curious about the Fred talk."
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'祥香ちゃん' is Youko's affectionate way of addressing Shouka; no suffix in English."
+  },
+  {
+   "line_id": "0336",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "東洋系 = Asian/Oriental-looking.",
+   "subtext": "Fred was already hunting an Asian courier."
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ついに来るところまで来ましたね = we've really come this far / no turning back.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,88 @@
+{
+ "summary": "Jinguji recaps his talk with Matsuoka: Sachiko's ex had no contact at all, her last call was last New Year's, and he knew nothing of her whereabouts. The lead is a dead end, but both Mutsumi and Matsuoka put her vanishing at about a year ago.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "reflective",
+   "pacing_hint": "set-up"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0017",
+   "mood": "testing his memory",
+   "pacing_hint": "relationship now"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0027",
+   "mood": "testing his memory",
+   "pacing_hint": "her last call"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0036",
+   "mood": "testing his memory",
+   "pacing_hint": "what Matsuoka knows"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0042",
+   "mood": "deflated",
+   "pacing_hint": "dead end, slow wrap-up"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0055",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Matsuoka dated Sachiko in her Lily days and broke up with her around the time she left Lily.",
+  "Now they are out of touch (音信不通): no contact at all (0014). Wrong: madly in love; hate each other; swap New Year's cards, all contradicted by 'he did not know where she was'.",
+  "After the breakup Sachiko used to phone him on a whim, which rather annoyed him; then contact suddenly stopped (0018). Last call: last New Year's (去年の正月), roughly a year and a half ago, he was not sure (0027). Wrong: night before last (that is not 'out of touch'); this New Year's.",
+  "On her whereabouts he knew nothing at all; Jinguji actually knew more about Sachiko than he did (0030). Wrong: heard it through the grapevine; knows everything (Jinguji got no such news from him).",
+  "Nothing else useful came from Matsuoka (0037). Both Mutsumi and Matsuoka gave about a year ago as when Sachiko dropped out of contact (0040); keep the text as written even though Matsuoka's last call was put at a year and a half.",
+  "Jinguji can report no more than this to the client (0042).",
+  "Wrong-answer boxes end with a stock self-reminder that this is what he must report to the client and must recall properly.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0018",
+   "resolved_subject": "Sachiko calls, Matsuoka is the one annoyed",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気まぐれに = on a whim, when the mood took her",
+   "subtext": null
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji (俺)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Matsuoka knew less about Sachiko than the detective already did; dry understatement."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Had he gathered more testimony something might have become clear; as it is he cannot report anything further."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

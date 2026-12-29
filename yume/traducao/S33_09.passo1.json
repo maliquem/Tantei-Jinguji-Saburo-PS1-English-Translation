@@ -1,0 +1,87 @@
+{
+ "summary": "Miki and Ishizuka reach a cruiser. Miki recognizes it as the one in the photo. Ishizuka goes inside alone, comes out looking pale and shaken, mutters something, tells her to go back to Shinjuku on her own and runs off. Miki is left alone, puzzled at what he saw, and decides to go in and look herself.",
+ "tone_profile": "Miki: alert, a little scared, still sarcastic; the comedy thins out as Ishizuka's behaviour turns strange.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "tense, expectant",
+   "pacing_hint": "arrival; look boxes; Ishizuka waits on her word"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "061",
+   "mood": "uneasy",
+   "pacing_hint": "she is alone, then he reappears, then bolts"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "094",
+   "mood": "puzzled, resolute",
+   "pacing_hint": "thought boxes; she decides to look inside"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The cruiser is recognized from the photo (taken from the same angle, 080-081); the photo shows Oomori's cruiser (S30/S31: photo of Yuka's group in front of it).",
+  "Ishizuka goes inside, comes out pale and says 'As I thought…' (029, once muttered), says 'let's go back to Shinjuku' (054), and leaves her. His shock is unexplained; Miki wonders what he found (069-074). Do not say what.",
+  "Miki does not yet know what he saw. She then sneaks aboard (022).",
+  "Miki's idea that Youko was here last night is a guess (064)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "015",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お姉ちゃん達 = her sister and the others from the lab, who once cruised on it (the photo)."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "超能力者じゃあるまいし",
+   "subtext": "'It's not like I'm psychic.'"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "murmur",
+   "register_shift": null,
+   "idiom_or_pun": "やはり",
+   "subtext": "'As I thought…': he suspected something and found it confirmed; do not explain what."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "シロウトのクルーザー泥棒",
+   "subtext": "A joke: pale and tense, he looks like an amateur boat thief."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "好きにしろ / ご苦労だったな",
+   "subtext": "'Do what you like. Thanks for your trouble; goodbye.' Dismissive, not warm."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "置いてけぼりを食う",
+   "subtext": "'Left behind again'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

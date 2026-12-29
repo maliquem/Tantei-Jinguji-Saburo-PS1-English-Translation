@@ -1,0 +1,91 @@
+{
+ "summary": "Miki's room. Youko sees Miki calmer in her own room; the room and vanity were untouched; chats about the photo in Yuka's room; thoughts on going there; prompts.",
+ "tone_profile": "Youko narrating: tender, a little fussy; Miki cheerful and practical.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "tender",
+   "pacing_hint": "Miki, vanity, room"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "030",
+   "mood": "light",
+   "pacing_hint": "short exchanges about leaving"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "049",
+   "mood": "urgent",
+   "pacing_hint": "thoughts: photo, marina"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "073",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Miki's room was not touched; the intruder went only for Yuka's room (015-016), which is next door (003, 019).",
+  "The photo is in Yuka's room (021), not here. Youko's goal: the photo, then the marina, then back to the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The next room (Yuka's) is the one ransacked."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鏡台",
+   "subtext": "A simple vanity/dressing table with a small mirror."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The mirror is cloudy: she hasn't had time to care for it in these days."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不幸中の幸い",
+   "subtext": "A silver lining; the undamaged room feels odd beside the wrecked one (019)."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko apologizes for intruding into Miki's room."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-scolding: she is flustered and walked into Miki's room by mistake."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

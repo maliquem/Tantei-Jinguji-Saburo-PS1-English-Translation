@@ -1,0 +1,55 @@
+{
+ "summary": "Short closing narration in Vienna. Iwatani went quietly into Austrian Federal Police custody; they returned to Vienna for police statements and hospital visits; Dr. Reinhardt wanted both Jinguji and Shouka admitted but Jinguji politely declined; the night before the flight home Jinguji stands in the quiet living room thinking about the long, short days.",
+ "tone_profile": "Elegiac, reflective, dry understatement; past tense; first person.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "quiet, sad",
+   "pacing_hint": "Iwatani gives in without a word; the last look stays with them"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "weary, reflective",
+   "pacing_hint": "days blur; the night before leaving; closing image of the living room"
+  }
+ ],
+ "invariants": [
+  "Iwatani did not resist and said nothing to the Federal Police.",
+  "He will be sent to Japan once questioning on the smuggling and murders is finished.",
+  "The date {v}月{v}日 is a variable; the flight leaves tomorrow.",
+  "The setting for 0006 is the Bauer family living room in Vienna with everyone asleep.",
+  "0007 (alvo) is empty in the source: nothing to translate."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (we = Jinguji, Youko, Masataka)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの表情 = that expression",
+   "subtext": "The look on Iwatani's face at the end stays with them; do not describe it more than the original does."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Dr. Reinhardt",
+   "addressee": "Jinguji, Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "丁重にお断りさせていただいた = declined with great politeness",
+   "subtext": "A dry, formal joke: he refuses very politely to be hospitalised. The 'I' is Jinguji."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "長く、短かった日々 = days that were long and short",
+   "subtext": "Both at once: it felt long and went by quickly. Keep the paradox in one phrase."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

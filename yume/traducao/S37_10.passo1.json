@@ -1,0 +1,57 @@
+{
+ "summary": "Jinguji narrates, in front of the wine factory. Kumano says it is a famous maker. Jinguji concludes the sketch's chimney was across the lake, so this is not the drawing place; investigating the factory is a last resort. Cigarettes, map menu, move-on choice 'Store'.",
+ "tone_profile": "Jinguji narrating: patient, a little discouraged; dry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "calm",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "039",
+   "mood": "analytic",
+   "pacing_hint": "chimney, factory, surroundings"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "063",
+   "mood": "tense",
+   "pacing_hint": "Kumano suggests moving; sketch logic"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "132",
+   "mood": "methodical",
+   "pacing_hint": "menu; back to the store"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The factory is a wine factory by a famous maker (Kumano saw it on TV); no brand name.",
+  "Sketch viewpoint is across the lake from the factory; not here (062).",
+  "The factory is a last resort to investigate (038)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'some famous maker' = he does not remember the name; keep it vague"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If we investigate, it should be the last resort' because it is a well-known company"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,601 @@
+{
+ "summary": "Non-linear office scene, after Jinguji suspects Iwatani may be the Austria 'Nirasaki'. Branches depend on what the player did: waiting alone in the office for Youko, smoking, thinking back over the case, phone, PC search (finds Nishi-Shinjuku Prince Hotel via 'sky garden'), the notebook, and talking to Youko. Youko reports on her assigned errands (Imaizumi's side hunting the vanished Nirasaki, the manager of Nirasaki's building, sightings in Kabukicho). In the story branch Kumano phones: a search warrant for Iwatani's place is ready (meet at Okubo), or Sachiko Suda's body was found at Asami Wharf, killed long before.",
+ "tone_profile": "Jinguji's tired, dry, self-reflective narration; Youko polite, exact, supportive; Jinguji warm and brisk with her ('Good work' register). Heavy mood after Sachiko's death, quiet resolve, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "quiet, waiting",
+   "pacing_hint": "empty office, phone ringing, Youko's greeting variants; short boxes"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0084",
+   "mood": "wry, reflective",
+   "pacing_hint": "smoking branches: one or two short boxes each, trailing off, each different"
+  },
+  {
+   "start_line_id": "0085",
+   "end_line_id": "0105",
+   "mood": "neutral",
+   "pacing_hint": "menu items and descriptions"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0206",
+   "mood": "pensive, methodical",
+   "pacing_hint": "Jinguji recaps the case in his head; each branch a self-contained recap; grief and guilt about Sachiko at 0194-0206"
+  },
+  {
+   "start_line_id": "0207",
+   "end_line_id": "0245",
+   "mood": "calm",
+   "pacing_hint": "short room/Youko look texts, then save menu"
+  },
+  {
+   "start_line_id": "0246",
+   "end_line_id": "0310",
+   "mood": "steady, then startled",
+   "pacing_hint": "Youko offers report; Jinguji tells her Iwatani may be the Austria Nirasaki; she is stunned but steady"
+  },
+  {
+   "start_line_id": "0311",
+   "end_line_id": "0446",
+   "mood": "businesslike, informal",
+   "pacing_hint": "Youko's field reports in long polite speeches; Jinguji answers briefly; same reports repeat across branches"
+  },
+  {
+   "start_line_id": "0447",
+   "end_line_id": "0502",
+   "mood": "tense then heavy",
+   "pacing_hint": "warrant news, then the news of Sachiko's body; long silence; shared hunch of something bigger"
+  },
+  {
+   "start_line_id": "0503",
+   "end_line_id": "0766",
+   "mood": "businesslike",
+   "pacing_hint": "repeats of the report branches"
+  },
+  {
+   "start_line_id": "0767",
+   "end_line_id": "0799",
+   "mood": "alert",
+   "pacing_hint": "phone rings, Kumano calls; Jinguji heads out"
+  },
+  {
+   "start_line_id": "0800",
+   "end_line_id": "0859",
+   "mood": "light, routine",
+   "pacing_hint": "PC search with result counts, then coffee for Youko; warm and slightly teasing"
+  }
+ ],
+ "invariants": [
+  "Nirasaki (Austria, katakana) and Nirasaki (Meiji-gumi, kanji) are written the same in English. Jinguji himself knows the customer at La Mer/the Prince lounge is NOT the Meiji-gumi Nirasaki (0129), but the text must not settle anything beyond what it states.",
+  "Iwatani is only a suspect here: 'possibility', 'strongest line', not proven (0268, 0270-0272). Only Iwatani among Yuuwa Trading staff was absent during Shouka's trip (0171).",
+  "Youko is assigned jobs by Jinguji (not in this block, previous scenes): she sees Imaizumi, checks Nirasaki's building manager, or canvasses Kabukicho. Her report must match the branch.",
+  "Nirasaki vanished with Hatayama, Shima (Mizuno's man, who switched sides) and others, about seven or eight men in all. Imaizumi called Nirasaki in at 11 p.m.; Nirasaki admitted it at once, promised to explain to Imaizumi only, was sent home before midnight with a night's grace.",
+  "Mizuno is of the Three; Nirasaki is his sworn brother (五分の兄弟). Mizuno feels responsible and is furious. Meiji-gumi is close to expelling Nirasaki; Imaizumi is holding off because Nirasaki is his dear younger brother.",
+  "Numbers: search results about 40000 (Hotel), 753 (Sky Lounge), 17 (Sky Garden), 6 after adding hotel lounge; only Nishi-Shinjuku Prince Hotel is in Shinjuku, the rest are Osaka, Fukuoka etc. Hatayama got the muster call about 1 a.m.",
+  "Nakano sighting: first a tip, then doubt (the source was a street punk who vanished), then confirmed real. Later tip: Shima seen near Hanazono Shrine on the East Exit side, near Nirasaki's home.",
+  "Sachiko Suda's body was found at Asami Wharf, killed long before the investigation; it is murder, not accident or suicide. Sachiko and Shouka were linked through the club Lily; the wharf is where the gun deals are thought to happen.",
+  "The warrant for Iwatani's apartment was forced through by Kumano; the deadline is the arrival of his squad; meet at Iwatani's building in Okubo.",
+  "Waiter at the Prince lounge: the man used the name Nirasaki and once said 'Yuuwa Shouji' on the phone (sound only, reading given).",
+  "Masataka keeps the key to his room in the washing machine and said Jinguji may borrow Iwatani's photo."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko (absent)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji notes her absence; she is working hard on the case too"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "the man calling himself Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he fears the trail is going cold; only the Austria Nirasaki, not the yakuza"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "the smoke / Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "hopes the invisible thread linking Iwatani and the case will become clear"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mockery",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is bad with computers; wants Youko to teach him"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji, in memory",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Shouka / the man who called himself Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "info comes from Masataka's phone call, not first hand"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "the regular customer at La Mer",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji already knows this customer cannot be the Meiji-gumi Nirasaki; do not say what he is instead"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ユウワショウジ in katakana is a spoken sound; Jinguji then links it to written 雄和商事, so keep it as a sound first (Yuuwa Shouji), then the company",
+   "subtext": null
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": "Serizawa, Masataka's boss",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "unwilling thought: the senior Masataka admires could be the man who pushed Shouka"
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwatani takes one or two weeks off every few months: suspicious pattern"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Masataka said it earlier",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrow, polite-jokey; お言葉に甘える = take him up on his offer",
+   "subtext": null
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the bad news is Sachiko's body found; 'her mother' = Mrs. Suda, the client"
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何に対して思えばよいかわからぬ悔恨 = regret with no clear object, he does not know what to blame",
+   "subtext": null
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "hints are often closer than you think; echoes 灯台下暗し later",
+   "subtext": null
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Youko, off-stage voice",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "general truth",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "narration in present: nothing in this world stays the same; the room, the city, people's hearts"
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko offers to report; asks if he wants it now"
+  },
+  {
+   "line_id": "0316",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Nirasaki (called in to the office)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he did not deny the gun dealing and apologized at once"
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he promised to explain to Imaizumi alone"
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一晩時間をやる = gave him until the next day",
+   "subtext": null
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "メンツ = the line-up of men, not 'face'",
+   "subtext": null
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Hatayama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the one who once chased Masataka to the office"
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寝返る = switch sides, betray; 水野の下にいた嶋 = Shima had been Mizuno's man",
+   "subtext": null
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he went as an individual, so not many followed"
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "五分の兄弟 = sworn brother of equal standing",
+   "subtext": null
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "fond",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mizuno is devoted to the Meiji-gumi's code, so betrayal is unforgivable"
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "除名 = expulsion from the organization",
+   "subtext": null
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かわいい弟分 = Imaizumi's beloved younger brother-in-arms; 気持ちはわかります = I understand how he feels",
+   "subtext": null
+  },
+  {
+   "line_id": "0367",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チンピラ = small-time street punk; ガセネタ = false tip",
+   "subtext": null
+  },
+  {
+   "line_id": "0376",
+   "resolved_subject": "Nirasaki's crew",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "the opposite of Nakano (to throw the Meiji-gumi off)",
+   "subtext": null
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "裏をかく = outfox with a double bluff",
+   "subtext": null
+  },
+  {
+   "line_id": "0398",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mizuno looks simple but has wide connections"
+  },
+  {
+   "line_id": "0403",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "灯台下暗し = 'it's darkest under the lighthouse' (proverb: the thing you want is right under your nose)",
+   "subtext": null
+  },
+  {
+   "line_id": "0409",
+   "resolved_subject": "Nirasaki's apartment building manager",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マンション = apartment building",
+   "subtext": null
+  },
+  {
+   "line_id": "0414",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she thinks the info is nearly useless; Jinguji says anything may matter"
+  },
+  {
+   "line_id": "0436",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "招集 = call to assemble",
+   "subtext": null
+  },
+  {
+   "line_id": "0445",
+   "resolved_subject": "Nirasaki's men",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "they would not stroll around Kabukicho"
+  },
+  {
+   "line_id": "0460",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "家宅捜索 = house search warrant",
+   "subtext": null
+  },
+  {
+   "line_id": "0475",
+   "resolved_subject": "Sachiko Suda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "breaking the news with long pauses"
+  },
+  {
+   "line_id": "0480",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she was already dead while they were looking; cause for guilt"
+  },
+  {
+   "line_id": "0484",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asami Wharf is where the gun deal is thought to happen, so the location is not a coincidence"
+  },
+  {
+   "line_id": "0489",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's silence; the English may be a bare '…'"
+  },
+  {
+   "line_id": "0492",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リリー = the (closed) club Lily",
+   "subtext": null
+  },
+  {
+   "line_id": "0493",
+   "resolved_subject": "Shouka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouka was almost killed; Sachiko was found dead"
+  },
+  {
+   "line_id": "0599",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hanazono Shrine, East Exit, is near Nirasaki's home and the Meiji-gumi office/headquarters"
+  },
+  {
+   "line_id": "0771",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0773",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji thinks the Iwatani warrant cannot be ready yet; Kumano had said 'tomorrow at the earliest'"
+  },
+  {
+   "line_id": "0783",
+   "resolved_subject": "Kumano, by phone",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the 'matter' = the Iwatani warrant; he asks Jinguji to drop by the station tomorrow"
+  },
+  {
+   "line_id": "0786",
+   "resolved_subject": "Kumano and his men",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "they went to Asami Wharf after Jinguji's tip and found the body"
+  },
+  {
+   "line_id": "0788",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゴリ押し = forced it through by sheer pushing",
+   "subtext": null
+  },
+  {
+   "line_id": "0792",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano chuckles: you owe me big"
+  },
+  {
+   "line_id": "0796",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "奴のマンション = Iwatani's apartment building (Okubo)",
+   "subtext": null
+  },
+  {
+   "line_id": "0826",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko chuckles; 'I'll take you up on it'"
+  },
+  {
+   "line_id": "0828",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji, pleased with himself, makes coffee"
+  },
+  {
+   "line_id": "0831",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has no other lead to search for"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

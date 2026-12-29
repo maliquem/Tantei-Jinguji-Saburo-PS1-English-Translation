@@ -1,0 +1,113 @@
+{
+ "summary": "Jinguji, alone in his private room, smokes and reviews the case: PCD, Yuka's dose and deadline, the serial disappearances, Murooka, and the staged Kawashima murder-suicide.",
+ "tone_profile": "Jinguji: dry, tired, short sentences; list-like recap with real worry under it.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "028",
+   "mood": "quiet, wry",
+   "pacing_hint": "slow, look-around texts"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "074",
+   "mood": "grim, orderly",
+   "pacing_hint": "steady recap, PCD"
+  },
+  {
+   "start_line_id": "075",
+   "end_line_id": "082",
+   "mood": "urgent",
+   "pacing_hint": "Yuka's dose and one-week limit"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "097",
+   "mood": "puzzled, determined",
+   "pacing_hint": "three recaps ending on Murooka"
+  },
+  {
+   "start_line_id": "098",
+   "end_line_id": "102",
+   "mood": "resolved",
+   "pacing_hint": "short exit"
+  }
+ ],
+ "invariants": [
+  "Jinguji narrates (I).",
+  "PCD kills if stopped; only tapering doses saves a user; the recipe is unknown, so only PCD already in circulation can be used.",
+  "Murooka is a broker and is on the run; several users have died because of that.",
+  "Yuka has already been given PCD; the little seized from Kawashima and the others will be used on her but cannot cure her; she dies unless the broker or the maker is found; about one week left.",
+  "The maker stays unnamed and unknown; do not equate the maker with Murooka.",
+  "Police suspicion of Yuka has been steered back toward the broker; the rest is out of Jinguji's hands.",
+  "Three women are missing in the series Kumano ('Kuma') is chasing; this case is how Kumano came to Yuka's case; how Yuka ties in is unknown; her testimony would help once she wakes.",
+  "The murder-suicide could be faked (already proven); the landlord saw a man who looked like Murooka on the day Kawashima died; why Kawashima and Yuka were the victims of a staged killing is unknown.",
+  "Last cigarette pack is empty; he takes a spare pack from the drawer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "073",
+   "resolved_subject": "Murooka (the broker)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Several PCD users have died while he is a fugitive."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "police (they)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ブローカーヘ is a typo for ブローカーへ: back to the broker they were first chasing."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ブローカー (Murooka) and 製造者 (maker) are different people; keep the maker undefined."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "連続失踪事件 = serial disappearances of women, Kumano's case",
+   "subtext": null
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "landlord",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Testimony: a man like Murooka was seen the day Kawashima died."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "unknown party",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka and Kawashima were the victims of a staged killing; reason unknown."
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The office is where he returns to; 'Back to the Office' is the menu option."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

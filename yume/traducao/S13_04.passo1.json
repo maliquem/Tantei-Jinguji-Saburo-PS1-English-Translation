@@ -1,0 +1,104 @@
+{
+ "summary": "At the bike lot, Jinguji waits and searches for Kawashima, finds a brand-new empty medicine bottle where Kawashima squatted yesterday, and ends up giving the lot up. Next idea: take PCD to Miyoshi at Forensics.",
+ "tone_profile": "Jinguji, dry and stubborn; plain short boxes, patience wearing thin; smoking humour.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "hope fading; suspicion of Kawashima",
+   "pacing_hint": "short, slow"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "073",
+   "mood": "cigarette business, resolve to switch to the PCD lead",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "120",
+   "mood": "dry searching; small find (the bottle); inventory text",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "121",
+   "end_line_id": "153",
+   "mood": "reluctant, heading elsewhere",
+   "pacing_hint": "short, repeated"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kawashima is a drug user who was sweet on (made advances to) Yuka; for Jinguji this is enough to suspect him, no more than suspicion.",
+  "Masuda said Kawashima shows up at this lot almost every day (024).",
+  "The medicine bottle: small, new-looking, no label or printing, empty; found near where Kawashima squatted yesterday (the 'that spot' target); Jinguji picks it up.",
+  "バイク in the targets = motorcycles parked by students; 駐輪場 = bike lot/Bike Parking.",
+  "Fallback plan: Shiho Miyoshi, Yodobashi Police Station Forensics, for PCD.",
+  "Menu names: 掲示板前 = Bulletin Board, 噴水前 = By the Fountain, このあたり/あのあたり/そのあたり = Around Here / Over There / That Spot."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "川島",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "好意を持っていた = was fond of Yuka; 麻薬常習者 = habitual drug user. The point: grounds for suspicion, nothing proven."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バイク here = motorcycles (they ride them to school), not bicycles.",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "益田 told Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji trusted Masuda's word that Kawashima comes nearly every day; the typo 探してまわったても (025) is the original's."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration; 女史 is a slightly formal, wry honorific for a capable woman",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Use plain Shiho Miyoshi of Yodobashi Forensics; no Ms. needed."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "真新しい = looks new, unused. The item text (119) says it is clean, no sign of a peeled-off label."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "言い寄っていた = had been pursuing/making advances to Yuka (not a couple)."
+  },
+  {
+   "line_id": "149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "別路線 = a different line of inquiry.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

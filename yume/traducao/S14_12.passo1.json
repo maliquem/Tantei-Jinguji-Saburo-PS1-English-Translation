@@ -1,0 +1,72 @@
+{
+ "summary": "Youko and Miki walk back to the agency. Jinguji is not back yet. Look boxes on Miki, the office window, the antique shop below, the surroundings. Short talk; Youko's thoughts that Miki has recovered a little and that she is waiting for Jinguji's news.",
+ "tone_profile": "Youko: quiet relief, mild worry. Miki: calmer. Dusk, small and soft.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "028",
+   "mood": "quiet relief at the door",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "067",
+   "mood": "waiting, a little hope",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. This block is the arrival at the agency's door: Jinguji's car is not there, so he is out.",
+  "Order of play: S14_12, then S14_14 (inside, radio news), then S14_13 (Jinguji returns). S14_13 refers back to the 'earlier news' heard in S14_14.",
+  "The agency sits above a new antique goods shop (016). Keep it plausible, not Americanized.",
+  "Menu names fixed (Office Window, Shops, Surroundings, Go Inside, Stay Here)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "How bad she looked when she came to the office this morning."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "しゃれにもならない = it would be no joke",
+   "subtext": "A burgled detective agency would be embarrassing."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "the shop window",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "夢の中のような = dreamlike",
+   "subtext": "Keep the dream image."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "安定 vs マンネリ = stability vs rut",
+   "subtext": "Same cycle every day."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Aren't we going back to the office yet?' A nudge when the player lingers outside."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

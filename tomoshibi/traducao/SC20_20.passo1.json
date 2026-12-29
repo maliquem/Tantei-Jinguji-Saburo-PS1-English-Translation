@@ -1,0 +1,84 @@
+{
+ "summary": "Character files of Tome Kushiharu (landlady of Parkheim Kushiharu) and Shika Honami (landlady of Narukozaka Heights).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Tome Kushiharu: 69, Jan 16, type O, landlady of Parkheim Kushiharu. Shika Honami: 75, Jun 12, type A, landlady of Narukozaka Heights.",
+  "Kushiharu: born and raised in Sendai; came to Tokyo with family and a childhood friend, now her husband, after the war; married at 21; six children (two sons, four daughters); split her Nishi-Shinjuku lot so the eldest son could build, converted the old house into an apartment building and moved in with him; checks the building often; always says the young are hopeless but likes talking to them; worried about her 41-year-old youngest daughter's marriage near divorce and unsure whether to speak up.",
+  "Honami: Shinjuku native since her grandfather's time; her husband, an army doctor, died in the Pacific War; raised a son and daughter alone; lost over half her land to bubble-era buyouts; lives alone in a house on one remaining plot and walks around nearby apartments; visits Hanazono Shrine twice a week; declines her Saitama son's invitation to live with them; adores her grandchild."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kushiharu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "戦後の混乱時: during the postwar confusion; 幼なじみ = childhood friend"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kushiharu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "敷地を二分割: the lot was split in two, one half for the eldest son's family"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kushiharu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "最近の若いもんはなってない: her habitual line that young people these days are hopeless"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Honami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新宿っ子: Shinjuku-born through and through"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Honami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "地上げ: forced land buyouts by developers in the bubble era"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

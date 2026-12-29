@@ -1,0 +1,44 @@
+{
+ "summary": "Inside the Meiji-gumi office at night with Ikeda on duty; asides on reporting Nirasaki to Imaizumi; Ikeda's blank answers about what he does all day.",
+ "tone_profile": "Dry, wary respect; deadpan comic with Ikeda.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0065",
+   "mood": "calculating",
+   "pacing_hint": "short asides"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0104",
+   "mood": "relaxed",
+   "pacing_hint": "menu boxes; Ikeda's lines are slow"
+  }
+ ],
+ "invariants": [
+  "Imaizumi is out all day until midnight in some branches; if in, Ikeda says he is in the back and lets Jinguji through.",
+  "Jinguji will report Nirasaki only with firm proof of his ties to the Eastern European guns; reporting will hurt Imaizumi.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ikeda's half eyebrows"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "respectful, offhand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He truly doesn't know what he does to pass the time; Jinguji's 'Don't ask me' is deadpan"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,121 @@
+{
+ "summary": "Jinguji climbs the stairs and finds the office door ajar. Masataka is inside bragging to a woman he has just met. He claims to be a long-time detective who runs the office with Jinguji, helps the police, has an inspector friend, was nearly shot (only his trousers were ruined), and is related to the Jinguji Group. The woman is impressed but notes he is 23 and a university graduate, so it cannot be many years. Jinguji listens, amused and annoyed, with repeated choices to go in or wait. Eventually he goes in, because he fears what more Masataka may say.",
+ "tone_profile": "Dry, amused first-person narration; Masataka breezy and boastful, over-casual; the woman gently credulous, curious. Comic eavesdropping, light and quick.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "curious, amused",
+   "pacing_hint": "hears voices, peeks, listens to the first boasts; first choice"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0025",
+   "mood": "comic",
+   "pacing_hint": "bigger lies about police work and an inspector friend; Jinguji muses about Kuma; second choice"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0042",
+   "mood": "comic, exasperated",
+   "pacing_hint": "danger and near-shooting boasts; third choice"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0051",
+   "mood": "alarmed, wry",
+   "pacing_hint": "he praises Jinguji and claims a Jinguji Group link; Jinguji decides to step in"
+  }
+ ],
+ "invariants": [
+  "The woman's voice is a stranger to Jinguji; she is not named in the lines. Do not name her; in the next scene she turns out to be Shouka Matsuzawa.",
+  "Masataka is 23, a university graduate (four-year), and has been in the 'trade' about a year at most, per the woman's reckoning; he agrees weakly.",
+  "He lies that the office is in Jinguji's name, that he knows it inside out, that he has helped on police investigations and has a pal who is an inspector, that he nearly got shot, that Jinguji is a veteran of hard cases, and that Jinguji is related by blood to the Jinguji Group.",
+  "Jinguji did not tell Masataka about his family ties; the fact is true, which makes the lie worse. Keep that hint exactly this vague.",
+  "Choices: Go In / Not Yet. Staying out is Jinguji's free decision each time; the wording of later 'Go In' follow-ups (0027, 0040) repeats."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Masataka, to the woman",
+   "addressee": "the woman",
+   "register_level": "casual, show-off",
+   "register_shift": null,
+   "idiom_or_pun": "先輩 = senior colleague",
+   "subtext": "He casts Jinguji as his senior and the office's name-holder, so 'it's practically my office'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the woman",
+   "addressee": "Masataka",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "四大出 = four-year university graduate",
+   "subtext": "She does the arithmetic: he is 23 and a graduate, so 'long' can only be about a year. Gentle catch; she is not hostile."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Masataka",
+   "addressee": "the woman",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "浮気調査 = a cheating-spouse investigation",
+   "subtext": "Beginner's job; typical detective work."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Masataka",
+   "addressee": "the woman",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ツーカーの仲 = on such good terms they barely need words",
+   "subtext": "'Inspector' (警部) is a rank here; he is hinting at Kumano without naming him."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "the woman",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "本格的 = the real thing, serious",
+   "subtext": "She says 'authentic' is a funny word to use, and Jinguji picks that word up in 0024."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ホラ ... 本格的 = a tall tale this elaborate is almost the real thing",
+   "subtext": "Echoes the woman's word 'authentic'. Kuma = Kumano; he wonders what the old man would say."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Masataka",
+   "addressee": "the woman",
+   "register_level": "casual, breezy",
+   "register_shift": null,
+   "idiom_or_pun": "おシャカ = ruined, written off",
+   "subtext": "A glib brag: the narrow escape cost him only a pair of favorite trousers."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan: it only works in comics or TV."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Masataka",
+   "addressee": "the woman",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "血のつながり = blood tie",
+   "subtext": "The claim happens to be true; Jinguji bristles because it is true. Keep 'Jinguji Group'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,70 @@
+{
+ "summary": "Youko walks the student street leading to Bun'ei University, taking in sky, road, hedge and surroundings, and recalling that she has not seen Yuka in four years. Choices: go to the main gate, back to Shinjuku, or stay.",
+ "tone_profile": "Youko narrating in first person: warm, observant, hesitant, soft self-questions, small wry self-observations. Short interior beats; plain words. Quiet anticipation, pleasant weather.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "030",
+   "mood": "calm anticipation",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "040",
+   "mood": "hair habit, self-aware",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "073",
+   "mood": "choosing a destination",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Four years since she last saw Yuka (008).",
+  "Bun'ei University lies beyond the hedge on the right; the road along it leads to the main gate (018-020).",
+  "Boss's car, the Mini Cooper, is not visible: Boss has already left the university (029-030).",
+  "Choices: 文永大学正門前 = In Front of the Main Gate (071); 新宿西口 = Shinjuku West Exit, back to the station (073).",
+  "Hair habit is a bad habit she is trying not to have (034-040)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shinjuku is a special/unusual place compared to the leafy outskirts; blue of the sky is deeper here."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "髪をかきあげた = she pushes her hair back; a recurring nervous habit (later lines call it a bad habit: 'touching my hair again')",
+   "subtext": "Thinking cue, not flirting; shows she is turning something over. Keep the same wording in every scene it recurs."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "愛車 = prized car",
+   "subtext": null
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut-off: she begins touching her hair again; line 040 she notices ('Oh, I did it again!')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

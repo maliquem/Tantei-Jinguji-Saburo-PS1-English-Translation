@@ -1,0 +1,158 @@
+{
+ "summary": "Kumano wakes in a hospital bed after the shock. The nurse says Ishizuka phoned the hospital; Ishizuka is next door, stabbed in the left arm but not badly. Kumano asks about a man called Noda; he was not brought in. Kumano replays what he remembers: Noda's call, the empty factory, the stun gun, Ishizuka fighting someone, and that other man was Noda. He keeps pressing his mustache, shaken, unsure what to do. Item boxes: the missing-girl photo, Murooka's Polaroid, the MO disk.",
+ "tone_profile": "Kumano's dazed, quiet, increasingly shaken narration; the nurse is plain and kind; thoughts trail off when he reaches Noda.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "groggy, uneasy",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "024",
+   "mood": "numb observation of the room",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "057",
+   "mood": "careful, then startled; hides his real question",
+   "pacing_hint": "dialogue, nurse brisk and friendly"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "116",
+   "mood": "memory, denial, dread",
+   "pacing_hint": "halting; broken lines at 066-067 and 103-111"
+  },
+  {
+   "start_line_id": "117",
+   "end_line_id": "161",
+   "mood": "resolve and fear; items and choices",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. It is night in the hospital (S29_06 says lights-out is past).",
+  "He lost consciousness from a light electric shock (stun gun); he does not know how long he was out.",
+  "Ishizuka phoned the hospital himself and is in the next room, stabbed in the left arm, wound not deep (nurse 040-041). The nurse assumed Kumano knew.",
+  "Kumano asks the nurse about Noda; only Kumano and Ishizuka were brought in. He covers with 'never mind' (046).",
+  "In his memory: Noda called, he went to the factory, Noda was not there, he got dizzy, saw Ishizuka fighting someone, and the other was Noda (067, 073). He does not say it aloud.",
+  "He feels he owes Ishizuka thanks and fears facing him (004, 099-100).",
+  "Item boxes (117-149): missing girls photo (girls plural, young, parents worrying; PCD captives); Polaroid: Murooka, dealer, 31, already arrested thanks to Jinguji, said a mystery woman gave the orders; Kumano concludes it must be Oomori from Jinguji's account only.",
+  "MO: Jinguji found it at Yuka Nagata's home and gave it to Kumano; it holds data that backs up the case against Oomori; the culprit tried to take it; it must go to the station.",
+  "Do not name whoever attacked him in neutral narration of the MO (147: 犯人); あいつ in 145 is the one who attacked him (Noda)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "記憶の糸をたぐり寄せる = pull in the thread of memory",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is ashamed and reluctant to face Ishizuka (警視, Superintendent), not afraid."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "nurse",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Mr. Ishizuka called the hospital.' She uses 石塚さん, not a rank."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "nurse",
+   "register_level": "cautious",
+   "register_shift": null,
+   "idiom_or_pun": "という男 = 'a man called'",
+   "subtext": "He asks as if Noda is a stranger, hiding that Noda is his partner and that he is afraid of the answer."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "nurse",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お隣り = she realizes he means Ishizuka's room next door."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Looking back, that was a stun gun.' Hindsight."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boxes 065-067 are three separate beats: Ishizuka... and also... Noda. Keep the pauses."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It can't be… impossible…' about Noda."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda (in his mind)",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why… you…' Addressed to Noda, with お前 (informal, hurt)."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Kumano",
+   "addressee": "the missing girl in the photo",
+   "register_level": "gruff, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "バカモン",
+   "subtext": "Scolding the girl out of concern: 'Fool… making your parents sad.'"
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "the attacker (Noda)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あいつ = the one who attacked him. Kumano knows it is Noda."
+  },
+  {
+   "line_id": "156",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Head still aching, full of questions, I could not sit still.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

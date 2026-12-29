@@ -1,0 +1,107 @@
+{
+ "summary": "Narrated by Jinguji (ore). Inside the plant: strong chemical smell, no plants at all, Sunday so almost no people. The guard scolds Jinguji for lighting a cigarette. Yono recognizes the smell as the same as the factory wastewater at Lemcha in Murson and goes to look at a ditch. The guard explains the smell is harmless treatment chemicals; Jinguji, playing a naive tourist, asks about it, and sees the guard sincerely believes what he was taught.",
+ "tone_profile": "Dry observation with suspicion rising; the guard is warm, rural, kindly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "oppressive entry, comic scolding",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "035",
+   "mood": "quiet observation",
+   "pacing_hint": "short independent boxes by branch"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "045",
+   "mood": "Yono's sudden insight, unease",
+   "pacing_hint": "low voices, whispered"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "062",
+   "mood": "guard's friendly reassurance versus Jinguji's doubt",
+   "pacing_hint": "relaxed talk, narrator undertone"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Inside the plant there is not even a weed on the grounds; the forest has pulled back from the site.",
+  "Smoking on the grounds is forbidden: the guard stops Jinguji before he lights up.",
+  "Yono says the smell matches the industrial wastewater from the factory in Lemcha, Republic of Murson.",
+  "Yono says it to Jinguji in a whisper, then goes to check a nearby ditch.",
+  "The guard says the smell is from chemicals that make the waste completely harmless; he sincerely believes it, having been taught so.",
+  "Jinguji is posing as an innocent tourist while asking.",
+  "The guard then takes them to the landfill site.",
+  "Only guards have been seen; the plant seems highly mechanized."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cut off by the guard's shout (unfinished 'cigarette...')"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual-polite",
+   "register_shift": "uses 与野さん, not the bare 'Yono' of the address table",
+   "idiom_or_pun": null,
+   "subtext": "Jinguji keeps up the tourist act in front of the guard; note for the translator: avoid 'Mr. Yono' if it reads odd, bare 'Yono' is acceptable"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": "same 与野さん as 041",
+   "idiom_or_pun": null,
+   "subtext": "Yono does not respond, lost in thought"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "rural, old, uses わし",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "opposition arose when the plant was built; he is glad it helps people"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Jinguji",
+   "addressee": "the guard",
+   "register_level": "polite, tourist",
+   "register_shift": "narrator ore becomes polite to the guard",
+   "idiom_or_pun": null,
+   "subtext": "playing naive"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "the guard",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he does not seem to be lying, so he was taught this by the company"
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji and Yono",
+   "register_level": "rural, casual",
+   "register_shift": null,
+   "idiom_or_pun": "もちっと = a little more (rural)",
+   "subtext": "landfill is just beyond"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

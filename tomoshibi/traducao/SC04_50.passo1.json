@@ -1,0 +1,43 @@
+{
+ "summary": "Shinjuku Central Park, an inner spot (labelled 'interior 2'). Soft sunlight and cold air; the trees give a moment of peace to a man used to Shinjuku's noise.",
+ "tone_profile": "Dry noir; quiet, restful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "idle",
+   "pacing_hint": "smoking beats; peaceful"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0028",
+   "mood": "restful",
+   "pacing_hint": "trees"
+  }
+ ],
+ "invariants": [
+  "There is nowhere to buy cigarettes in the park (0002).",
+  "The trees give a man used to Shinjuku's racket a moment of peace (0028)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "新宿中央公園内部２ is an internal scene label that leaked into the text",
+   "subtext": "Render it as simply being inside the park; do not number it."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The smoke seems to stop marking time, in step with the calm air."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

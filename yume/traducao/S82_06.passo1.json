@@ -1,0 +1,55 @@
+{
+ "summary": "Explanatory screen about passwords: the four-letter alphabet screen is the password entry screen; entering the right one starts something; this very text appeared because AAAA was entered; passwords are announced in the game, always as text in the message window and not always labelled; the last word is another password to try, OGSJ.",
+ "tone_profile": "Plain help-text voice, polite, a little playful at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "plain, helpful",
+   "pacing_hint": "what a password is and where to find them"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "011",
+   "mood": "playful nudge",
+   "pacing_hint": "a last password to try, then menu"
+  }
+ ],
+ "invariants": [
+  "Passwords are always four letters of the alphabet.",
+  "Example password that opened this text: AAAA (shown in 『』).",
+  "Passwords are always shown as text in the message window, but not necessarily called 'password': watch for any four alphabet letters.",
+  "Last tip: OGSJ, 'try it'.",
+  "The first and last lines are the title 'What is a password?'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "正しいパスワード『ＡＡＡＡ』を入力したので = because the correct password AAAA was entered"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「パスワード」と断って = without announcing it as a password"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the game",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最後に一言…… = 'one last word'",
+   "subtext": "the 'word' is a password, OGSJ"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

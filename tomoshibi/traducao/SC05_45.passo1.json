@@ -1,0 +1,130 @@
+{
+ "summary": "Jinguji visits Masataka's shabby apartment (branches: arriving, leaving after a call). Kumano phones about new handgun information and asks him to come to Yodobashi Police Station. Jinguji shows Masataka the peace-mark key chain, checks the door, washing machine and Masataka.",
+ "tone_profile": "Light, dry, affectionate comedy: Jinguji amused and a little protective, Masataka sheepish and sulky. Plain short narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "casual, then alert",
+   "pacing_hint": "arrival lines short; the phone call is brisk, Kumano wants a face-to-face"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0035",
+   "mood": "idle, wry",
+   "pacing_hint": "each smoke line opens a short private thought"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0065",
+   "mood": "menu text, then comic",
+   "pacing_hint": "key chain scene: Masataka nostalgic, then suspicious, then sulky"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0102",
+   "mood": "domestic, teasing",
+   "pacing_hint": "short descriptions of door, washing machine, Masataka"
+  }
+ ],
+ "invariants": [
+  "Kumano's call is about the handgun case: new information; he cannot leave the station, so Jinguji must go to Yodobashi Police Station. Kumano calls him 'Jinguji' (君), Jinguji calls him Kuma.",
+  "The key chain is the peace-mark one picked up in Shinjuku Central Park (SC05_48). Masataka recognizes the peace mark as popular when he was a kid; Jinguji gives no reason for showing it. Masataka suspects he is being treated like a kid.",
+  "This is Masataka's own place: ground floor, old building, and he moved here only after joining his company. Jinguji has not been here before this visit.",
+  "Masataka still stands in as bait for Isozaki: Jinguji thinks the thin door would not stop Isozaki, but no one has attacked here.",
+  "The washing machine stands outside beside the door. Nothing hidden in it is stated: Jinguji only guesses laundry left inside; keep that guess a guess."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Masataka (the landlady, 大家, is the other person, not the speaker)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He apologizes for dragging Jinguji along into a scene with his landlady; 'that landlady' was surprising."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kumano (offscreen voice on the phone)",
+   "addressee": "Jinguji",
+   "register_level": "Familiar, old-fashioned (ワシ)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He 'can't get out of the station': he is busy, and apologizes for dragging a busy man in."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He expected Masataka to live somewhere stylish; the old building surprises him."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "あいつ/こいつ = same meaning, 'he' (Masataka); the variants only change which branch it plays in",
+   "idiom_or_pun": null,
+   "subtext": "Masataka has his own hard times behind his usual cheer (0026: his cheer is the flip side)."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mutters 'suspicious…' because Jinguji will not say why he showed the key chain."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "あいつ/こいつ both mean Masataka",
+   "idiom_or_pun": null,
+   "subtext": "The dirt on the washing machine tells him Masataka hates cleaning."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka ran off leaving laundry in the machine."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He only assumes it is laundry; Masataka's panic is amusing, not a clue."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

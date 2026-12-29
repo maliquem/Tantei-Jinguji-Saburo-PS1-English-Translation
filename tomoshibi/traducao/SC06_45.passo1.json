@@ -1,0 +1,86 @@
+{
+ "summary": "Behind Mitsukoshi. The phone call from Masataka, or a meeting with Mizuno (colorful shirt, Okayama, one of the Three) who tells Jinguji about the Fulkian broker and Nirasaki's interest in a gun deal. Jinguji reflects that Nirasaki may have been smuggling guns himself. Salted kelp shop; a coffee shop he'd like to try with Youko.",
+ "tone_profile": "Dry noir, thoughtful, with a hunch building; Mizuno is warm and loud in his western-Japan speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense",
+   "pacing_hint": "same call as the other phone scenes"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0131",
+   "mood": "reflective",
+   "pacing_hint": "smoking asides; the hunch about Nirasaki and guns"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0260",
+   "mood": "friendly",
+   "pacing_hint": "Mizuno answers plainly; small talk"
+  },
+  {
+   "start_line_id": "0261",
+   "end_line_id": "0271",
+   "mood": "light",
+   "pacing_hint": "salted kelp shop"
+  }
+ ],
+ "invariants": [
+  "Same phone call as the other call scenes: Masataka rings from Austria; Shouka has woken and says the man who pushed her gave a name (the katakana ニラサキユウイチ); Jinguji doubts it; at dusk he finds Nirasaki at Hanazono Shrine. Keep 'Nirasaki' with nothing that decides if the two are one man.",
+  "Mizuno plays Reversi with a buddy and cooks; his buddy keeps a puppy; he says guns bring trouble for civilians and the Meiji-gumi forbids them.",
+  "Mizuno has two men under him: Soejima (steady) and Shima (a bit of a blockhead), who hang around Kabukicho and the East Exit.",
+  "Jinguji's hunch: Nirasaki once took an interest in a Fulkian broker's gun deal two or three years ago and may have turned to smuggling on his own; Jinguji felt hostility from Nirasaki when they met over Masataka's attack.",
+  "A famous tsukudani shop nearby sells fancy salted kelp; Jinguji may buy one box.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The broker might be from Eastern Europe or bring guns from there; Miyoshi's findings may be the key"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji (choice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The choice is to look for the shop (an object), not a person; the ready English 'Look for Her' is wrong here and needs fixing"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mizuno's loud shirts are visible from far away"
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "blunt, hearty",
+   "register_shift": "western Japan accent (ちう, ～けぇ, ～つかあさい)",
+   "idiom_or_pun": "ボンクラ = lunkhead",
+   "subtext": "Mizuno is honest about Shima; no phonetic dialect in English"
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "hearty",
+   "register_shift": null,
+   "idiom_or_pun": "子犬様様 = thanks to the puppy",
+   "subtext": "Warm joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

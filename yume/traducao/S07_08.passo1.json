@@ -1,0 +1,192 @@
+{
+ "summary": "Night. Jinguji, narrating, goes to Saitou's house to ask about Yuka's disappearance and to check his alibi. Saitou panics, then gives an alibi (night shift at the nearby convenience store). Jinguji half-believes him but must verify. Afterwards Kumano catches him and asks why he is backing off; Jinguji says Saitou is clean and he will prove it. Rest is menu flavor (look, smoke, items, move).",
+ "tone_profile": "Dry, tired noir; Jinguji uneasy about leaning on a nervous kid he mostly believes. Saitou polite, stammering, panicky. Kumano gruff and skeptical, then lets it go.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "uneasy, quiet suburban night",
+   "pacing_hint": "slow, observational"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "057",
+   "mood": "tense, then relieved",
+   "pacing_hint": "quick back-and-forth; Saitou stammers"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "069",
+   "mood": "guilty, thoughtful",
+   "pacing_hint": "short reflective lines"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "091",
+   "mood": "neutral menu text",
+   "pacing_hint": "brief"
+  },
+  {
+   "start_line_id": "092",
+   "end_line_id": "112",
+   "mood": "brisk, friendly argument",
+   "pacing_hint": "Kumano pushes, Jinguji deflects"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (I).",
+  "Saitou was already questioned and panicked in an earlier scene (先日); that earlier case must not be exposed publicly, or police would suspect him.",
+  "Jinguji tells Saitou that Yuka has gone missing; Saitou did not know.",
+  "Saitou's alibi: worked at the convenience store right nearby from yesterday evening until this morning; the manager can confirm.",
+  "Jinguji does not suspect Saitou personally, but he must verify; the check is for Saitou's sake too.",
+  "Kumano calls Jinguji 'Jinguji' (君) and uses ワシ; Kumano is not told the alibi is already proven; Jinguji says 'probably' he can prove it.",
+  "Address is Izumicho 2-20."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji, reading the address he was given",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "arriving at a stranger's house, not a regular visit"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Saitou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先日 refers to the earlier confrontation where Saitou panicked badly; this time he seems calmer"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji, wondering which window is Saitou's room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he catches himself drifting; ties to 016 (lack of focus)"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he feels bad about pressing Saitou but has no choice"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Saitou, answering the intercom",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Saitou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "breaks off, panicked",
+   "idiom_or_pun": null,
+   "subtext": "あんなに... is left unfinished: until just recently things seemed fine with her; do not complete it with a guess"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Saitou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he realizes he may be the suspect"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Saitou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "表沙汰 = the earlier incident becoming public; Jinguji offers help before the police reach Saitou"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": "Saitou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悪いようにはしない = I won't let it go badly for you",
+   "subtext": "reassurance; he also still has doubts (see 059-063)"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Saitou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "drops desu/masu in relief",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "duty to find the truth overrides sympathy"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his hunch about Saitou's innocence confirmed; do not make it a revelation about the culprit"
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Saitou",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シロ = innocent (cop slang, white vs. クロ black)",
+   "subtext": null
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Saitou",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "性格に多少の問題 = his obsessive, odd streak (the stalking); but he is not the type who can lie"
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "fatherly, pushy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": "Kumano's bluster",
+   "idiom_or_pun": "多分て = 'probably?!' picking up Jinguji's hedge",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

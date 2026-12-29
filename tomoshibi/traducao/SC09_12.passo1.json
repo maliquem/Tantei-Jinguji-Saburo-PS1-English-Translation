@@ -1,0 +1,88 @@
+{
+ "summary": "Inside Vienna West Station Jinguji finds the friendly station worker Oliver, who chats about trains and about Salzburg before Jinguji can ask his real question. Targets, train, exit and the worker are the menu; if nobody is there, he gives up for today.",
+ "tone_profile": "Light and friendly with Oliver (open, chatty), dry and urgent in narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "wry, urgent",
+   "pacing_hint": "smoking asides; the worst scenario looms"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0075",
+   "mood": "observational",
+   "pacing_hint": "station, trains, finding a worker, leaving"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0108",
+   "mood": "warm, comic",
+   "pacing_hint": "Oliver introduces himself and rambles; Jinguji tries to steer"
+  }
+ ],
+ "invariants": [
+  "Place: concourse of Vienna West Station; the man is Oliver (introduces himself at 0084), a station worker; before that he is just 'the station worker'.",
+  "Smoking is allowed here (Oliver says so) if he does not litter.",
+  "Oliver's trivia: Salzburg is about three to three and a half hours by express; it is called one of the world's three most beautiful cities, the 'Rome of the North'. A big train accident near the German border caused casualties.",
+  "Jinguji is not a tourist and is not there to talk sightseeing.",
+  "0027-0028: the worst-case outcome of the case is about to reach its climax; he must stop it at all costs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "終焉 = the finale/end of the worst scenario, i.e. it is about to play out, not that the danger is ending.",
+   "subtext": "Urgent: something terrible is close to happening."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Oliver",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お兄さん = a friendly 'mister/pal' from a stranger; no -san."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Oliver",
+   "addressee": "Jinguji",
+   "register_level": "boastful, chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Salzburg praise: use the nickname exactly as an epithet ('the Rome of the North')."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oliver",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tries to say he isn't a tourist but Oliver talks over him; keep the interruption."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "silent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speechless after Oliver's sales pitch."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "the station worker (Oliver)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks permission to smoke out of courtesy, though there is no sign forbidding it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

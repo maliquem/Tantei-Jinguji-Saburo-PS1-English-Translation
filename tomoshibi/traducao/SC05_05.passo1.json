@@ -1,0 +1,306 @@
+{
+ "summary": "Jinguji back at the agency (several evening and morning variants). Youko has just come in or is waiting; her daily report of what she did for the gun-smuggling probe comes in many variants (homeless people, Yodobashi Police Station, barkers, Kabukicho back streets, West Exit, East Exit, dealers, the Meiji-gumi and the Three), each answered by Jinguji with 'good work' and a warning not to take risks. Two phone calls: Imaizumi (Boss Gouzou wants to see Jinguji at the main house, any time from tomorrow) and Masataka (Shouka has not come home from her trip; today's last flight is gone). Also smoking lines, notebook, key chain and a 'thinking' recap of the case: Masataka's attacker Isozaki caught, ringleader Nirasaki questioned and handed over to Imaizumi; gun smuggling: new-model handgun, Eastern European parts, European broker, a Fulkian broker 2.5 to 3 years back that Mizuno remembers.",
+ "tone_profile": "Dry, weary, quietly caring; Jinguji worries about Youko and Masataka without saying it outright. Youko is polite, exact, warm, a little proud when things go well, apologetic when they do not. Phone voices are brief and anxious (Masataka) or ceremonious (Imaizumi).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0053",
+   "mood": "homecoming, routine",
+   "pacing_hint": "short office arrival and smoking boxes"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0101",
+   "mood": "reflective, orderly",
+   "pacing_hint": "inventory, then a few paragraph-like recap boxes that should read like one tidy train of thought"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0134",
+   "mood": "observant, fond",
+   "pacing_hint": "looks at the room and at Youko, one or two lines each"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0187",
+   "mood": "tender, a little teasing",
+   "pacing_hint": "small talk with Youko; ringing phone interrupts some branches"
+  },
+  {
+   "start_line_id": "0188",
+   "end_line_id": "0371",
+   "mood": "professional, careful",
+   "pacing_hint": "Youko's reports: complete, tidy sentences; Jinguji's replies short and kind"
+  },
+  {
+   "start_line_id": "0372",
+   "end_line_id": "0404",
+   "mood": "tense",
+   "pacing_hint": "phone calls: Masataka confused and frightened, Imaizumi courteous but weighty"
+  }
+ ],
+ "invariants": [
+  "Order of events: Masataka's case was settled this morning; Masataka is back in his own home today. Isozaki carried out the attack; Nirasaki, the one who gave the orders, was questioned and left Jinguji unsatisfied; Imaizumi promised to deal with it and Masataka's safety is secured 'for now'.",
+  "Gun probe facts: Miyoshi said the new-model handgun uses Eastern European parts, so Jinguji guessed an Eastern European make and a likely European broker. Imaizumi was asked about European brokers contacting the Meiji-gumi in recent years; later he reports none recently but a Fulkian broker 2.5 to 3 years ago whom Mizuno remembers well.",
+  "The Meiji-gumi forbids guns (御法度). Imaizumi turns gun dealers away himself, before Boss Gouzou or low-ranking men hear of them. The Three (Mizuno, Washizawa, Nirasaki) are next-generation executive candidates introduced to Youko by Imaizumi.",
+  "Youko's report branches are separate days; do not link them. In each she gets little or nothing new except where stated (two homeless people had heard rumors of guns; Washizawa had heard of a small number of well-made new guns; some young Meiji-gumi men had heard it only as barroom jokes).",
+  "Phone: Imaizumi calls at night. The old man (Boss Gouzou) wants Jinguji to come to the main residence; Jinguji reads this as the Meiji-gumi headquarters ({c1}明治組本部{c0}), not far from the group office.",
+  "Phone: Masataka says Shouka has not come home; today's flight is already gone. Jinguji sums it up himself. Masataka wants to come to the office; Jinguji tells him to come now.",
+  "Youko calls Shouka by bare name; Jinguji also. Youko calls Boss Gouzou 豪造親分 and Jinguji says it too: use 'Boss Fuurin' in both mouths."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "the caller: Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone is ringing and it is Masataka; he lets the smoking wait."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka burst in unannounced earlier; he wants him to knock normally next time."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders if the call concerns Nirasaki; 'Nirasaki' only, no more."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji, about Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あいつ = Masataka; Youko looks lonely because he has gone home."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji, about Boss Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一人の男と男になれる = man to man, as equals",
+   "subtext": "Respect for Gouzou's upright, plain-spoken manner."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "保守派 = the conservative/old-guard faction",
+   "subtext": "Mizuno is the traditionalist among the Three."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko usually scolds him for smoking too much; he figures a good mood buys him some slack."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "心を砕く = take pains, worry on someone's behalf",
+   "subtext": "He feels he made her worry."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gouzou rarely shows his face in public, hence calling him in person is unusual."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん = Shouka (affectionate 'chan')",
+   "subtext": "She treats Shouka like a younger sister."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夢見が悪い = it would sit badly with me / haunt me",
+   "subtext": "He would feel guilty if Masataka were attacked because of him; not literal nightmares."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "一市民として = as an ordinary citizen",
+   "subtext": "She went to Kumano's station without using the agency's name."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worry that a young woman asking about guns would become a rumor."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何事もなかったからいいようなものの = it was fine since nothing happened, but...",
+   "subtext": "He is uneasy that she tried to lure dealers."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "貫禄が付く = gain gravitas/an imposing air",
+   "subtext": "Self-deprecating joke: she looked like a cop to the youngsters."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry reassurance: if they run away from her, she is in no danger."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the Three of the Meiji-gumi (first mention)",
+   "subtext": "They are candidates for the next generation of executives."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Youko, about Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Washizawa told her Jinguji already knows the rumor; Jinguji confirms and says Washizawa will hold off reporting to the organization."
+  },
+  {
+   "line_id": "0279",
+   "resolved_subject": "Washizawa (reported)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "聞き捨てならない = can't let that pass",
+   "subtext": "Gun trading on Meiji-gumi turf is intolerable to him, yet he is waiting to see before reporting."
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Mizuno (reported)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "御法度 = strictly forbidden",
+   "subtext": "Mizuno earnestly explained why guns are banned; he had not heard the rumor himself."
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He praises her for keeping away from risky people and apologizes for the dangerous instruction."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Imaizumi (奴)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴 here is Imaizumi, handling dealers before they reach Gouzou or the rank and file."
+  },
+  {
+   "line_id": "0367",
+   "resolved_subject": "Washizawa (reported by Youko)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They do not intend to deal, so they do not look at goods; he cannot rule out a new-model gun showing up."
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka (on the phone)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's own summary of the muddled call; Masataka is at the airport, though the text only says 'here'."
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "curt, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brusque but kind: just come here."
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = 'the old man' (Boss Gouzou)",
+   "subtext": null
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "本宅 = the boss's main residence",
+   "subtext": "Request framed as an invitation, any time from tomorrow."
+  },
+  {
+   "line_id": "0398",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouka has not come home; he does not understand why."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

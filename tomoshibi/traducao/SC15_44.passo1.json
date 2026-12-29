@@ -1,0 +1,89 @@
+{
+ "summary": "Variant of SC15_43 at the same station with the same facts: Oliver recalls the hurried Japanese couple, the refusal to fly and the Avis rental office northeast of the station. Differences: Oliver names the receptionist, Andrea, in the first Avis box; slightly different wording in a few boxes.",
+ "tone_profile": "Same as SC15_43: friendly, chatty Oliver; terse Jinguji.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "neutral, probing",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0047",
+   "mood": "chatty Q&A; rental-car clue at 0034-0038",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0064",
+   "mood": "photo answers, uncertain",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0086",
+   "mood": "small talk, warm",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0104",
+   "mood": "smoke aside and closing",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Same facts as SC15_43: couple seen two days ago, accident on the German side, man refused planes and rented a car at Avis, northeast of the station.",
+  "In this scene Oliver names the Avis receptionist (0045): Andrea, 'a rather cute girl'. Keep it consistent with SC15_45 where the receptionist is labelled Andrea.",
+  "Oliver cannot be sure the photo shows the same man; does not recognize David."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0023",
+   "resolved_subject": "Oliver",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "uses 僕達 (we) where the rest of the scene uses 俺",
+   "idiom_or_pun": null,
+   "subtext": "Pronoun slip in the original; no English difference."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Oliver",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as SC15_43/0033, with a comma instead of 'and'; no change in sense."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Oliver",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Names the receptionist Andrea and says she is cute; the Avis name carries a color mark."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Oliver",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "uses 僕 (I)",
+   "idiom_or_pun": null,
+   "subtext": "Pronoun slip; no English difference."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Oliver",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Missing は in 'all Japanese look alike'; same joke as SC15_43/0060."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

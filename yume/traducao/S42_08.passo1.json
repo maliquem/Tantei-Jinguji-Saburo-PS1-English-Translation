@@ -1,0 +1,52 @@
+{
+ "summary": "A short reflective interlude in Jinguji's voice: time passes, people have emotion but do not understand it, sadness crosses and an ending nears. Then the player picks one of four characters whose thoughts to follow.",
+ "tone_profile": "Poetic, spare, abstract; noir narration at its most lyrical. Present tense for general truths, past for 'another stretch of time flowed'.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "elegiac",
+   "pacing_hint": "slow, each line a beat"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "011",
+   "mood": "menu",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "The four options are full names, given name first: Saburo Jinguji, Sanzou Kumano, Youko Misono, Miki Nagata (in that order).",
+  "The abstract lines (002 'a made-up self', 004 'an end that cannot be reached') stay abstract: no named subject."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "people in general",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People have so complex a means of expression as feeling, yet know so little of it."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "'created ego/self' = a self that was made, constructed",
+   "subtext": "Deliberately ambiguous: manufactured identity (Noda, Oomori, maybe others); do not clarify."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "each of the four",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence is cut: leads into the choice of whose thoughts to see."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

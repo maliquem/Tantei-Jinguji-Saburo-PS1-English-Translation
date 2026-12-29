@@ -1,0 +1,96 @@
+{
+ "summary": "Deduction scene (Jinguji's recall of S02_00): from Youko's half of the phone call he works out who the caller was and why. Options: caller's sex (a woman), age relative to Youko (same age: both wore kimono at the coming-of-age ceremony), purpose (a request, from the investigation mention), who the investigation concerns (the agency, not Youko personally, because the caller phoned the office although Youko had given her home number).",
+ "tone_profile": "Jinguji, dry and methodical, a little pleased with the puzzle; wrong-answer branches are short, self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "analytical",
+   "pacing_hint": "sex of the caller; quoted lines from the call must be exact"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "029",
+   "mood": "analytical",
+   "pacing_hint": "age, then purpose; short wrong-answer boxes"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "037",
+   "mood": "satisfied, then doubtful",
+   "pacing_hint": "who the investigation is for; wrong branch ends 'maybe that's off'"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, past tense; present for direct reasoning. He is recalling the call in S02_00 (Youko's side only).",
+  "Every quoted line must be word for word the English in S02_00/128-134: 'Not since the coming-of-age ceremony?' / 'Oh, you looked lovely yourself, Yuka… The kimono, I mean…' / 'An investigation?' / 'I'm sure I gave you my home number…'.",
+  "The quirk of the original stays: Jinguji says that hearing the caller's name would settle the sex (006), yet Youko's own lines (S02_00/129) say 'Yuka'. Do not reconcile or add an explanation.",
+  "Deduction: the caller is a woman (kimono praise is not said of a man); same age as Youko (both in kimono at the ceremony, 013-016); wants a 'request' (依頼); the investigation concerns the agency, not Youko personally, as she phoned the office (030-031). Option wording is fixed by the glossary."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "相手 = the person on the other end; he judges by how Youko speaks about her."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「着物姿」が「きれい」 = quoting the 'kimono looks lovely' remark",
+   "subtext": "One does not compliment a man's kimono this way; keep 'lovely' as in S02_00/129."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says the name would reveal the sex; leave the original's quirk (see invariants)."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「由香さんこそおきれいでしたよ……着物が」",
+   "subtext": "Youko's reply is a joking answer to a compliment: the caller must have praised Youko's kimono first (015)."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's word 'Investigation?' (S02_00/134) gives away the purpose."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko had given the caller her home number (S02_00/133), yet the caller rang the agency line: so the matter is about the agency."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll ask Youko whether I am right' then goes to the office; matches the ending of S02_00."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,114 @@
+{
+ "summary": "At the South Exit of the station in daylight (or following the pursuit): Isozaki (or the man chasing Masataka) slips through the crowd and Jinguji tries not to lose him. Smoking asides where he loses sight of the man when he looks away. Phone call to Masataka, look around, the crowd, the man (camouflage) and a choice to chase him toward the karaoke building, toward the West Exit or Yakitori Alley.",
+ "tone_profile": "Tense chase mixed with rueful self-mockery about smoking and losing the target. Short dry sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "tense",
+   "pacing_hint": "short, urgent"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0035",
+   "mood": "wry, anxious",
+   "pacing_hint": "smoking asides; a sharp 'Damn!' moment when the man vanishes"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0122",
+   "mood": "tense, resolute",
+   "pacing_hint": "phone call, then crowd observation and choices"
+  }
+ ],
+ "invariants": [
+  "In 0000 the man is named Isozaki (Jinguji assumes it); in 0002 and some looks he is simply 'the man' who is chasing Masataka. Keep each as written.",
+  "The man wears a camouflage jacket and army pants with a chain at the waist, like the attacker described by the witness. He goes round the station toward a karaoke building; the choices are West Exit, Yakitori Alley (or Mitsukoshi in the night version) and the karaoke box.",
+  "If Jinguji looks away (to buy or light cigarettes) the man disappears; the narrator blames himself and fears for his career as a detective.",
+  "After losing him Jinguji plans to see Nirasaki, who is probably at Hanazono Shrine."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "泳ぐように = weaving through like swimming",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捕えられない = cannot catch him here because of the crowd",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji looked away (to buy or light up) and the man was gone."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sky's soft light is wiped out by exhaust fumes: urban melancholy, not a sentiment."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "台風でも来ない限り = unless a typhoon hits",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "the man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His back looks like a confession of guilt (犯行を認めているようなもの)."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The camouflage pattern swims in his eyes; he doubts whether he is seeing a hallucination or the real Isozaki."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "根競べ = a contest of patience",
+   "subtext": null
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lacks even the energy to chase a suspect."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

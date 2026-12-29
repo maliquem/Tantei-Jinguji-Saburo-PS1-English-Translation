@@ -1,0 +1,111 @@
+{
+ "summary": "Twenty-question multiple-choice quiz about the game, in a friendly quizmaster voice, with a score announcement and cheers on a perfect score from Jinguji, Youko and Kumano.",
+ "tone_profile": "Friendly, plain quizmaster; short question stems; options are names, places, times with one decoy that sounds right. Cheers: Jinguji casual, Youko warm, Kumano old-fashioned.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "cheerful",
+   "pacing_hint": "intro and rules"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "124",
+   "mood": "light, plain",
+   "pacing_hint": "twenty questions, four options each"
+  },
+  {
+   "start_line_id": "125",
+   "end_line_id": "130",
+   "mood": "suspense then cheers",
+   "pacing_hint": "score reveal; 128-130 are a trio of cheers for a top score"
+  },
+  {
+   "start_line_id": "131",
+   "end_line_id": "133",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "The quiz has 20 questions; the intro says all answers are knowable from the early story.",
+  "Question and decoy facts that must stay accurate: Q1 (005): which game in the series is At Dream's End: 4th to 7th. | Q2 (011): where can you NOT travel in the game: In Front of Alta, Kabukicho, Meiji Street, In Front of Koma (a theatre). The options are the menu names. | Q3 (017): what floor is Jinguji's office on: 1st, 2nd, 3rd, basement. | Q4 (023): name of the detective who joined Yodobashi this year: Yasuhiro Noda, Masahiro Noguchi, Yasuhiro Noguchi, Masahiro Noda; the fake names swap Noda/Noguchi and Masahiro/Yasuhiro. | Q5 (029): what was NOT in Jinguji's office: Computer, Picture Frame, Potted Plant, Poster. | Q6 (035): month the story starts: February to May. | Q7 (041): which ward is Yuka's university in: Shinjuku, Shibuya, Nakano, Suginami. | Q8 (047): Jinguji's regular bar: Bar Kasumi, Bar Manami, Bar Maiko, Bar Masako. | Q9 (053): Yuka's favorite food: cake, cherries, cookies, kintsuba. | Q10 (059): the Yodobashi detective whose catchphrases are 'ore-sama' and 'buy me (a drink)': Noboru Tanaka, Akihiro Noda, Yutaka Oda, Yuusuke Kobayashi. | Q11 (065): relationship of Youko and Yuka: college junior (大学の後輩), high school classmates, childhood friends, college classmates. | Q12 (071): where Youko met Yuka: bike parking, by the fountain, by Hachiko, a park bench. | Q13 (077): the detective Jinguji calls Kuma: Gouzou, Raizou, Sanzou, 'Naizou' (内臓 = internal organs, a joke name) Kumano. | Q14 (083): name of Yuka's lab: A-205 Chemistry, A-502 Science, B-502 Chemistry, B-205 Science (化学 chemistry vs 科学 science are decoys). | Q15 (089): Yuka's university: Bunka, Bun'ei, Bungaku, Kagaku. | Q16 (095): colour of Youko's organizer (手帳 here = システム手帳, organizer): red, black, blue, brown. | Q17 (101): what Jinguji wore when he woke from the old dream: dress shirt, pajamas, T-shirt, negligee. | Q18 (107): the female forensics officer at Yodobashi who collects odd things: Mari Mikawa, Shiho Miyoshi, Shiori Mita, Yuki Mitsuoka. | Q19 (113): who carries cell phones: Jinguji and Kumano, Kumano and Noda, Youko and Miki, Jinguji and Youko. | Q20 (119): which ward is Jinguji's office in: Suginami, Shibuya, Shinjuku, Minato.",
+  "127: 'your score is... hmm... {v} points': the 'hmm' is hesitation before the number for any score, followed by cheers only on a perfect score.",
+  "Decoy names must remain decoys: only Noda/Masahiro, Kobayashi, Kumano/Sanzou, Bun'ei, Miyoshi are correct names elsewhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the quizmaster",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ストーリー序盤までやっていればわかる = anyone who has played up to the early story will know"
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手帳 in a question about Youko = organizer (システム手帳), per the session decision; not 'notebook'",
+   "subtext": "the S82_03 Q8 手帳 is Jinguji's notebook"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「俺様」「おごれ」が口癖 = his catchphrases, same as S81_01/022 (俺様, 今度おごれ)",
+   "subtext": null
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さんの愛称 = the nickname 'Kuma'",
+   "subtext": null
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊野内臓: 内臓 (naizou, organs) is a gag name next to -zou given names",
+   "subtext": "joke option; decide how to keep it funny"
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "昔の夢を見て目覚めた = the bad dream that opens the game"
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "the quizmaster",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うーん = a drawn-out 'hmm' as a drumroll",
+   "subtext": null
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "やるもんだのう = 'you've got it in you, haven't you'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

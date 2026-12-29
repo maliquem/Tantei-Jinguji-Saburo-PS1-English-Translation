@@ -1,0 +1,263 @@
+{
+ "summary": "Jinguji drops in at Bar Kasumi for a breather. Walking in on one of the sisters changing (Manami in one branch, Kasumi in the other) causes embarrassed comedy; the rest is the usual bar menu: looking around, darts, blackjack, cigarettes, and talk with the sisters.",
+ "tone_profile": "Warm, light, a little self-mocking; Jinguji relaxed and gently affectionate. Kasumi polite, composed, flustered when embarrassed; Manami teasing, sing-song, flirty. Nothing crude.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "sheepish comic",
+   "pacing_hint": "quick, awkward pauses"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "039",
+   "mood": "comic, affectionate",
+   "pacing_hint": "same beat as 000-012 with Kasumi; farewell at 032-039"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "064",
+   "mood": "cosy, reflective",
+   "pacing_hint": "slow look boxes"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "128",
+   "mood": "relaxed",
+   "pacing_hint": "quick menu lines, cigarette and darts patter"
+  },
+  {
+   "start_line_id": "129",
+   "end_line_id": "171",
+   "mood": "gentle, reflective",
+   "pacing_hint": "slow look boxes"
+  },
+  {
+   "start_line_id": "172",
+   "end_line_id": "258",
+   "mood": "teasing, warm",
+   "pacing_hint": "dialogue-driven; blackjack rules at 240-258"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (first person, 俺).",
+  "Two parallel versions of the same event: branch caso 1/101 is Manami caught changing (003-012), branch caso 0/101 is Kasumi (013-022); boxes in different branches are not read in sequence.",
+  "Jinguji says he must go because Yono is in a cell (030-031); he pays and leaves (036) and the sisters see him off.",
+  "Kasumi calls him Mr. Jinguji and is polite; Manami is casual and calls him bare 'Jinguji' in English.",
+  "Smoking: Jinguji is out of cigarettes; the sisters keep a supply of his brand (Marlboro) for him.",
+  "The bar was started by their parents about ten years ago, both now dead; Kasumi raised her younger sister; Manami is 21 and finished junior college last year.",
+  "Blackjack: closest to 21 wins; face cards 10; ace is 1 or 11; ties go to the dealer; ace plus jack of spades pays 5x.",
+  "Setting is daytime, no other customers, the bar not yet open for the evening.",
+  "Gouzou of Kanto Meiji-gumi has been to the bar: 'Boss Gouzou'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Manami",
+   "addressee": "(scream)",
+   "register_level": "scream",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pure scream; do not add words."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不用心 = careless about security",
+   "subtext": "Wry scold: changing without locking the door in a bar where a customer could walk in any time."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "polite, embarrassed",
+   "register_shift": "From her usual casual to polite and flustered",
+   "idiom_or_pun": null,
+   "subtext": "'You can come in now.' The Kasumi branch (021) has the same line."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "scolding big sister, plain",
+   "register_shift": "Switches from polite to plain with her sister",
+   "idiom_or_pun": "無理を言うんじゃない = don't make unreasonable demands",
+   "subtext": "'Mr. Jinguji is working. Don't push him.' She thinks he is on the job."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "目をかけてもらう = to be looked after, taken under someone's wing",
+   "subtext": "Boss Gouzou is a real yakuza boss. The line is dry: his protection lets business run safely. Keep the wry deadpan, no endorsement."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Jinguji (out of cigarettes)",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "切らす = run out",
+   "subtext": null
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, whispered",
+   "register_shift": null,
+   "idiom_or_pun": "いきすぎ = going too far (smoking too much)",
+   "subtext": "Gentle rebuke, said in a low voice (119) so as not to embarrass him."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi's mature manner comes from raising her sister after their parents died: his guess ('maybe')."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, coy",
+   "register_shift": null,
+   "idiom_or_pun": "もう、イヤね = oh, stop it (playful)",
+   "subtext": "She is flustered by his stare; 'Honestly, Mr. Jinguji.'"
+  },
+  {
+   "line_id": "137",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "たまにキズ = her one small flaw",
+   "subtext": "Typo in the original (真面目すぎが for 真面目すぎるのが): translate as 'her one flaw was being a little too serious'."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That scene earlier' = walking in on her changing. Keep it discreet."
+  },
+  {
+   "line_id": "147",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "色っぽい = alluring",
+   "subtext": "Tasteful: the scene made her look more attractive than usual; no leering detail."
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "頭が上がらない = cannot hold her head up before someone, deeply indebted",
+   "subtext": "Manami grumbles about her sister but knows how much she owes her."
+  },
+  {
+   "line_id": "171",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spoken in 「」 although the speaker tag is a dash: it is Kasumi, declining gracefully."
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You've been coming at such early hours lately.' 174 narration: it is broad daylight (真っ昼間), when few customers come."
+  },
+  {
+   "line_id": "182",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": "お上手ね = you do flatter well",
+   "subtext": "He says the bar rests him more than home; she gently teases him as a smooth talker."
+  },
+  {
+   "line_id": "195",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "上ずっている = voice pitched high from nerves",
+   "subtext": "Her usual order-taking voice cracks from embarrassment."
+  },
+  {
+   "line_id": "214",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, concerned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're not drinking today, are you?' She is checking, worried by his tired face; he declines."
+  },
+  {
+   "line_id": "216",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "準備中 = not open yet (getting ready for the evening)",
+   "subtext": "Invitation to stay even though the bar is closed."
+  },
+  {
+   "line_id": "223",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says 'my naked body' as a joke and exaggeration (it was only changing clothes); he denies he saw anything. Keep it cheeky, not explicit."
+  },
+  {
+   "line_id": "226",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "責任とって = take responsibility (marriage-joke)",
+   "subtext": "Joke that he should marry her for having seen her; Kasumi scolds in 228."
+  },
+  {
+   "line_id": "231",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji (whispered)",
+   "register_level": "casual, flirty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing offer to show him in secret when her sister is not around; a joke, not serious."
+  },
+  {
+   "line_id": "249",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing: 'Did you forget the rules of blackjack?' because he chose to skip them."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

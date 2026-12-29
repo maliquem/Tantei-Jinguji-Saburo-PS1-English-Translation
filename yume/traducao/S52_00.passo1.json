@@ -1,0 +1,94 @@
+{
+ "summary": "Chapter recaps (one per narrator and chapter, 000-045) and four prompts asking whether to play as Jinguji, Kumano, Youko or Miki. Recaps retell the case in a few lines each, from each narrator's angle.",
+ "tone_profile": "Back-of-the-box recap style: third person, short, factual; no flourish. Prompts are plain UI.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "045",
+   "mood": "recap",
+   "pacing_hint": "one chapter per box; same event retold by other narrators uses the same wording"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "057",
+   "mood": "menu",
+   "pacing_hint": "play-as prompts and Yes/No"
+  }
+ ],
+ "invariants": [
+  "The label before each recap (神宮寺, 洋子, 熊野, 美貴) is whose chapter it belongs to; it is not part of the text.",
+  "Recaps must not reveal more than each one says: culprit and Noda stay as vague as written (030 'is the culprit the same person as the burglar?', 034 'doubts about the culprit's identity'); Noda's role first appears in 039-041.",
+  "014, 015, 016 (radio news) share their last lines; 042-045 are near-identical endings: same English where the Japanese is the same.",
+  "018/019/020/021: 無理心中 = murder-suicide; 偽装 = staged; 売人 = PCD dealer (Murooka named in 019).",
+  "031-032: マリーナヘ / ヨットハーバーヘ use katakana ヘ for へ (misprint).",
+  "033: 拉致 refers to Youko (as in S53_00/118); Miki's whereabouts are unknown there; do not say both were abducted.",
+  "037-038: Jinguji and Ishizuka chase Oomori, who fled by car, on motorcycles (バイク); Kumano stays with Youko.",
+  "046, 049, 052, 055: 'Play as Jinguji/Kumano/Youko/Miki?' (choice of narrator)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the mysterious memo Yuka had been staring at' was found by Jinguji"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "PCD was not seized, recipe not learned"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "the culprit, ungendered",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'same person as the burglar at Miki's house?' leaves the question open"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a suit she recognized: do not say whose"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Youko (abducted by Oomori)",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reading of an answering machine recording"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'doubts that cannot be dismissed about who the attacker was'"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "プレイヤーは〜でいいですか？ = 'Play as ~?'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

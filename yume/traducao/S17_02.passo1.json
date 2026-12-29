@@ -1,0 +1,38 @@
+{
+ "summary": "Youko stands in front of the hospital, afraid of how to face Yuka, then decides to go in as her friend.",
+ "tone_profile": "Youko: hesitant, frightened, quiet.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "043",
+   "mood": "fearful, then resolved",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Youko narrates.",
+  "She is at the hospital entrance, dreading seeing Yuka.",
+  "She does not yet know about the drug or the murder-suicide story."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why Yuka disappeared without telling anyone keeps bothering her."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hospitals hold many mixed feelings; they scare her sometimes (general truth)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

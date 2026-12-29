@@ -1,0 +1,205 @@
+{
+ "summary": "Inside the karaoke box. Jinguji first does not know which clerk is Matsuoka; once he asks, 'I'm Matsuoka' ends the doubt. He questions him, tries to leave, or touches the phone and is scolded.",
+ "tone_profile": "Tense, sulky, with deadpan comedy; Matsuoka curt and bored.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wary",
+   "pacing_hint": "opens with a lazy greeting"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0015",
+   "mood": "awkward reconciliation",
+   "pacing_hint": "apology after being thrown out; Matsuoka softens"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0031",
+   "mood": "dry",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0059",
+   "mood": "probing",
+   "pacing_hint": "Jinguji finds his man"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0074",
+   "mood": "blunt",
+   "pacing_hint": "Matsuoka short, irritated"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0095",
+   "mood": "stubborn",
+   "pacing_hint": "exit options; phone gag"
+  }
+ ],
+ "invariants": [
+  "Until 0056 Jinguji does not know which clerk is Matsuoka; before that the speaker is 'Clerk'. After 0056 the speaker is Matsuoka.",
+  "Matsuoka is Katsuyuki Matsuoka, Sachiko's former boyfriend; Mutsumi told Jinguji about him.",
+  "In the branch after being thrown out, Jinguji apologizes for earlier behavior and Matsuoka forgives him, warning not to act like he's looking down on people.",
+  "You may smoke only at the ashtray the clerk points out; it was right next to him.",
+  "Touching the shop's phone gets Jinguji told off by Matsuoka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Clerk",
+   "addressee": "Jinguji (customer)",
+   "register_level": "polite, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lazy stretched greeting; 0002 says it is a tired voice."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The clipped 'Welcome… oh, it's you' shows recognition."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Matsuoka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry complaint about the greeting for a possible customer."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Matsuoka",
+   "register_level": "polite-casual",
+   "register_shift": "apologetic",
+   "idiom_or_pun": null,
+   "subtext": "Admits fault for his earlier attitude."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "casual rude",
+   "register_shift": "softening",
+   "idiom_or_pun": "下手に出られる = being approached humbly",
+   "subtext": "If you're this humble, I'm a fool to stay angry alone."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "grudging",
+   "idiom_or_pun": null,
+   "subtext": "Forgives him but warns about condescension."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Clerk",
+   "addressee": "Jinguji",
+   "register_level": "low-polite",
+   "register_shift": "bored",
+   "idiom_or_pun": null,
+   "subtext": "He is not yet identified as Matsuoka; keep him 'Clerk'."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "案ずるより産むがやすし = proverb: acting is easier than worrying",
+   "subtext": "Decides to ask directly."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "羅針盤 = compass",
+   "subtext": "He hopes this man will point him toward Sachiko Suda."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Clerk (it is Matsuoka)",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The moment of identification: 'I'm Matsuoka... what?'"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": "dry",
+   "idiom_or_pun": null,
+   "subtext": "'So you're not a customer.'"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "糸 = the thread (of the trail)",
+   "subtext": "He feels deflated; this is the end of the line."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": "exasperated",
+   "idiom_or_pun": null,
+   "subtext": "I've told you everything; I can't keep dealing with you."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A growl: 'Huh?!'"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The trail to Sachiko has effectively ended here; maybe the police can do more with what he has."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'どうも' is a casual goodbye, not thanks."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He scolds Jinguji for touching the shop's property."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

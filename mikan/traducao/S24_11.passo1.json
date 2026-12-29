@@ -1,0 +1,260 @@
+{
+ "summary": "Narrator: Jinguji (ore). In Gotou's private room (where Yono was knocked out), Jinguji works out the forehead mark and the 'living Gotou' Yono saw: the corpse was propped against the door by rigor mortis and fell on Yono when the door opened. Memory erasure was a crude mind-control staging. Kumano brings the facts: strangled 10+ hours before discovery, pro-looking technique, post-mortem forehead mark. Rest is optional branches: smoking monologues, item and look texts.",
+ "tone_profile": "Dry noir deduction; short sentences; Kumano jovial and old-fashioned, grim humor (zombie movie); Jinguji casual with Kuma, occasionally polite.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "tense, grim",
+   "pacing_hint": "slow, scene setting"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "021",
+   "mood": "confident reveal",
+   "pacing_hint": "quick back and forth, Kuma baffled then convinced"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "030",
+   "mood": "building suspicion of the culprit",
+   "pacing_hint": "list of short points, then a dry closing hint"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "042",
+   "mood": "puzzled",
+   "pacing_hint": "slow, musing"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "050",
+   "mood": "eager",
+   "pacing_hint": "quick; Kuma impatient for the answer"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "102",
+   "mood": "reflective deduction (smoking branches, repeated blocks)",
+   "pacing_hint": "slow, pensive; 082-094 and 127-132 repeat 068-080 and 097-102"
+  },
+  {
+   "start_line_id": "103",
+   "end_line_id": "122",
+   "mood": "urgent news, then grim joke",
+   "pacing_hint": "Kuma bluff and chatter; 133-152 repeat it (136 differs)"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (I). Yono did not see a living Gotou: he saw the propped corpse fall at him.",
+  "Gotou was strangled more than 10 hours before the body was found; Jinguji says 'Kuma told me earlier' (017), so 106/136 must be consistent with 017.",
+  "The forehead mark was made after death (door edge), it has no meaning.",
+  "Gotou used a wheelchair (bad legs); Yono said Gotou appeared in front of the door and attacked.",
+  "Mind control = crude, simplified version, using equipment Miyoshi mentioned earlier (scene absent from this group).",
+  "Burn mark on Yono's temple = electric shock; if absent it would have been a perfect crime.",
+  "Jinguji is out of cigarettes in the smoking branches; he only pretends to smoke (tabaco-less thinking). Pull tabs are 'trash' he keeps.",
+  "Kuma addresses Jinguji by name (no -kun in English) and calls Yono by name; Jinguji calls him Kuma.",
+  "Culprit is hinted as 'a pro in that line' but NOT named here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Gotou's corpse was propped against the door",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Forehead mark formed from resting against the door, not a drawn symbol."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Yono saw Gotou's face (from the front, as the door opened)",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The forehead was against the door, so the body toppled toward Yono; this is what looked like an attack."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "someone propped up a dead man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma literally asks how you can prop up a dead man; answer in 016 is only because he is dead (rigor mortis)."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "culprit; the door is pulled from the outside",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'当然………' trails off",
+   "subtext": "Trails off: naturally the body would fall forward onto whoever opens the door. Keep the unfinished sentence."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Kumano said it earlier (106/136)",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yono arrived' = time Yono came to the room; 106 says 'found'/136 'reported'. Both mean 10+ hours before; keep consistent."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "the killer's method",
+   "addressee": "self/Kuma",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "List of professional touches: strangling, electric shock memory wipe, timing Yono's arrival, using rigor mortis."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "the crime",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'逆に完璧すぎるのが犯人を限定してくれた'",
+   "subtext": "Being too perfect narrows the suspect list."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "the culprit",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "その筋のプロ: 'a pro in that line of work' (underworld hit-man, but left vague)",
+   "subtext": "Dry hint without naming anyone; keep ambiguous."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji repeats Kuma's word 'scare'",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeats a word Kuma used in the preceding (branch) talk; 044 'no deeper meaning' is Kuma brushing it off."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite-casual",
+   "register_shift": "Jinguji slips into desu/masu-ish speech with Kuma (045, 047, 049, 104)",
+   "idiom_or_pun": null,
+   "subtext": "Not formal distance; keep friendly English, no 'sir'."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "'だ、だ、誰ぇ？' stammering",
+   "subtext": "Comic stammer 'Wh-wh-who?'"
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "吸った気になって考えた: thought it over as if I'd smoked one",
+   "subtext": "Out of cigarettes, mimes smoking (leitmotif)."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "the culprit / Gotou's staged attack",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "脅かす = scare/threaten (staged attack)",
+   "subtext": "Refers to the 'living Gotou' scaring Yono; culprit staged it."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "the culprit",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why make a dead man look alive and leave a memorable impression: so Yono would have a vivid false memory."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "the culprit",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "『マインドコントロール』 in quotes = the term",
+   "subtext": "Crude, simplified 'mind control' (planting a false memory)."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "the culprit",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Miyoshi said earlier': scene not in this group; refer to portable equipment she mentioned. Culprit lurked in the next room."
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Gotou and the true culprit",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "仲間割れ = falling out among partners",
+   "subtext": "Hypotheses: accomplice then a falling-out, or a lone culprit."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite-casual",
+   "register_shift": "polite 'desu ka'",
+   "idiom_or_pun": null,
+   "subtext": "'Kuma, did something happen?'"
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Something big came to light just now.'"
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Gotou strangled",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "106: 10+ hours before he was found; 136: 10+ hours before the call/report. Slight variant between branches."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "恩にきる = I owe you / much obliged",
+   "subtext": "Jinguji is thanking Kuma; 111 'なあに,' = 'Don't mention it,' trailing."
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Gotou (the 'living' Gotou)",
+   "addressee": "Jinguji",
+   "register_level": "familiar, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "まるでゾンビ映画じゃな = 'just like a zombie movie'",
+   "subtext": "Kumano's grim joke; keep his old-cop voice."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,55 @@
+{
+ "summary": "Jinguji takes over as quiz host ('Jinguji Edition'), tells the player the rules (deduce only from his account; clues may be in the pictures) and begins the case: actress Shiori Iwakami's villa where she loved to show off her jewels.",
+ "tone_profile": "Casual, dry host voice; a touch of teacher-like confidence.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "rules and banter",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "011",
+   "mood": "setting the scene",
+   "pacing_hint": "narrative, steady"
+  }
+ ],
+ "invariants": [
+  "Narrator/host is Jinguji (俺), speaking to the player as 'you' (君), casual.",
+  "He refers to 洋子君 (Youko) as the previous host: 'Did you solve Youko's puzzle?'",
+  "Rule: the player may only deduce from what Jinguji tells them; pictures may hide a key hint.",
+  "Scene: villa of the big-name actress Shiori Iwakami; she loved showing her jewels and clothes to others; the day before the incident she gathered several entertainers to do so.",
+  "Box 012 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'解けたかい' = friendly check-in"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "絵 = the pictures on the screen",
+   "subtext": "a real clue"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Iwakami",
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "生きがい = reason for living",
+   "subtext": "her vanity is the motive context"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

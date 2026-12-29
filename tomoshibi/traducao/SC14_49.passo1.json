@@ -1,0 +1,76 @@
+{
+ "summary": "Deduction recap in which Iwatani's identity as the Austrian Nirasaki is known (lines 0003-0026 repeat SC14_45; common point Europe). Then a new thread: an earlier tip said Nirasaki was seen with a Japanese man in a suit, unidentified. If that man was Iwatani, where was it? The answer: Asami Wharf, where Nirasaki and David deal in guns (not the hotel, the gumi, Yodobashi Police Station, or 'no such information'). If Nirasaki and Iwatani met there, Iwatani is in the smuggling. Jinguji can ask whether to go to the wharf now or tomorrow (choice Go / Don't Go in two time versions), and again plans the warrant search of Iwatani's home.",
+ "tone_profile": "Methodical, dry. Wrong branches: 'did I misremember? either way, let's move on'.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "methodical",
+   "pacing_hint": "recap, mostly shared lines"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0051",
+   "mood": "methodical",
+   "pacing_hint": "recall the earlier tip about the man in a suit; where they met"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0070",
+   "mood": "practical",
+   "pacing_hint": "go to the wharf now/tomorrow or not; warrant plan"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0087",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Europe; Asami Wharf. Wrong: Yakuza, Trading Company, Mountains; Nishi-Shinjuku Prince Hotel, the Kanto Meiji-gumi, Yodobashi Police Station, No Such Information.",
+  "The Nishi-Shinjuku Prince Hotel is where the Austrian Nirasaki (Iwatani) was, not the yakuza Nirasaki.",
+  "The man in a suit: a Japanese man seen with the yakuza Nirasaki at Asami Wharf, never identified until now (a guess that it could be Iwatani).",
+  "At the wharf, Nirasaki had been seen meeting David (a Fulkian) about guns; this time it was a suited Japanese man.",
+  "Alternative lines for the Go branches (now vs. tomorrow) must stay different: 'Time to go' / 'Start tomorrow with the wharf'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0028",
+   "resolved_subject": "informants",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "背広姿の日本人",
+   "subtext": "A Japanese man in a business suit, said to have been with Nirasaki; identity never known until now."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong-branch reasoning: gumi men often wear suits, so Nirasaki being with one is nothing odd."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "思い立ったが吉日",
+   "subtext": "Proverb: act as soon as you decide; 'no time like the present'."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The warrant search plan (cf. SC14_45 0030): join a warrant search, the only way to look inside someone's home."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

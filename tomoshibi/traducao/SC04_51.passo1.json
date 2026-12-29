@@ -1,0 +1,174 @@
+{
+ "summary": "Night, a residential street. Jinguji walks Shouka home. She laughs, recalling that Masataka tried to smoke to be cool like Jinguji and spilled his coins; Jinguji deduces it. Jinguji and Shouka talk about Masataka: she likes being with him, wants to protect him, and says they met only three days ago. Choice: take her home or stay a while. Florist is the only lit shop.",
+ "tone_profile": "Warm, light; Jinguji dry and fond; Shouka soft, a little shy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "gentle",
+   "pacing_hint": "walking, the florist ahead"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0029",
+   "mood": "amused",
+   "pacing_hint": "cigarette machine; Masataka anecdote; Jinguji deduces the coins"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0043",
+   "mood": "fond",
+   "pacing_hint": "Jinguji's reflections about the pair"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0055",
+   "mood": "menu",
+   "pacing_hint": "take her home or stay"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0092",
+   "mood": "tender",
+   "pacing_hint": "Shouka talks about Masataka"
+  }
+ ],
+ "invariants": [
+  "Masataka does not smoke; today he wondered aloud if smoking would make him cool like Jinguji, took out his wallet at a machine and scattered coins (0014-0018).",
+  "Shouka and Masataka have known each other only three days; he walked her home yesterday and the day before (0075-0076).",
+  "Shouka works until as late as 3 a.m. and has lived here a long time (0074).",
+  "Shouka likes how Masataka is always angry or laughing or making a ruckus; she can be childlike and honest with him; at times she plays the older sister (0081-0085).",
+  "Shouka says she clearly wants to be with him, not hurt him, protect him; she then apologizes (0087-0090).",
+  "Jinguji had not asked how they met (0077); the story is told in SC04_54.",
+  "Florists in Shinjuku stay open late because of gifts for nightlife women (0094-0095)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "plain, casual",
+   "register_shift": null,
+   "idiom_or_pun": "人の縁 = the bonds between people",
+   "subtext": "He responds to what she just said about being acquainted with the florist (or about how people meet); keep it general."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "plain, casual",
+   "register_shift": null,
+   "idiom_or_pun": "スマン = shortened 'sorry'",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quoting Masataka's words: 'If I smoked I'd get cool like Mr. Jinguji'."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A deduction, said as a guess; the answer is yes."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "名探偵 = master detective, half-teasing",
+   "subtext": null
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka as a man who walked out of a comic book."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ワンパターン = always the same pattern, predictable",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Short 'Shall we go?'."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, shy",
+   "register_shift": null,
+   "idiom_or_pun": "会って三日 = three days since they met; counted loosely",
+   "subtext": null
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A strange way to have met: she smiles at the memory."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, shy",
+   "register_shift": null,
+   "idiom_or_pun": "お姉さんぶる = to act like an older sister",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has said a lot; embarrassed; 'maybe I've had a bit to drink' is a self-excuse."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep it between us."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The florist at night is like the women who work in Shinjuku: a quiet simile."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

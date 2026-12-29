@@ -1,0 +1,103 @@
+{
+ "summary": "Youko narrates the kitchen. Unused, dusty, shuttered. She opens the refrigerator (handkerchief on the handle): 5-6 vials labeled PCD, refined 4/2. She calls Kumano, shows him, and both realize Yuka and the other patients can be saved; Kumano has not yet phoned (or has just done so). Her thoughts: Kumano's sorrow over Noda, how to use the PCD and the MO to analyze the recipe, and the end being near. Organizer lines and choices to the living room or bathroom.",
+ "tone_profile": "Youko narrating: relieved, alert, hopeful but aware of Kumano's pain. Tic: brushing hair back. Past tense; present for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "plain",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "055",
+   "mood": "worried for Kumano, then electrified at the find",
+   "pacing_hint": "slow looks; 042-048 quick"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "080",
+   "mood": "relieved, eager",
+   "pacing_hint": "quick exchange with Kumano; joy"
+  },
+  {
+   "start_line_id": "081",
+   "end_line_id": "104",
+   "mood": "resolute, tender, a little sad",
+   "pacing_hint": "thoughts after hair-brushing"
+  },
+  {
+   "start_line_id": "105",
+   "end_line_id": "120",
+   "mood": "plain",
+   "pacing_hint": "organizer and movement"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko. In this telling YOU (Youko) find the PCD in the refrigerator (042-046), using a handkerchief; Kumano finds it in S40_04. 5-6 vials (043); Youko says 4-5 remain in the fridge (064) after one in hand. Label (046) as in S40_04/042: PCD / refined 4/2. Same English.",
+  "057-080 = same exchange as S40_04/059-085 (roles swapped at the start): 071-074 = S40_04/076-079; 075-078 = S40_04/080-083; 079-080 = S40_04/084-085 (そうじゃな = dialect for そうだな). Follow the English already in S40_04.",
+  "Kumano calls Yuka 由香さん (render 'Yuka'); Youko says 由香; the PCD can save Yuka and all current patients (066).",
+  "The police call: 'not yet' (068) or 'just called' (072); do not harmonize.",
+  "082: Yuka has a time limit (タイムリミット) with no number; the point is that if the PCD must be made again from scratch it may not last. 084: Oomori is meticulous (she left the MO); 製法 = recipe (095): the stock can extend lives while the recipe is analyzed.",
+  "100: 犯人逮捕 = the culprit's arrest (no pronoun); Jinguji is after Oomori; Noda remains unspoken here.",
+  "Youko says 野田さん: render 'Noda' (decision list: Youko -> Noda = 'Noda'; the table's 'Detective Noda' does not apply). Youko says 大森さん to Kumano (S41_04/075, 077): per the S30 decision she now says just 'Oomori'; in her thoughts 大森 is bare 'Oomori'.",
+  "Item boxes: システム手帳 = organizer (Youko's; description and the 'I jot down all sorts of things' line repeat in every Youko block, same English). Tic: 私は髪をかきあげた = 'I brushed my hair back' (some variants add ほっとして = relieved)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot rejoice outright because of Noda; Youko sees it (013)."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ハンカチ = handkerchief on the handle (so as not to leave prints)."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もしあれが新たに出回っていたら = 'if that much had gone out onto the streets': fear of a new wave."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そのようだ = 'So it seems': he confirms, still calm."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even if Oomori is arrested, making PCD from her might not last until Yuka's time limit.'"
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The end is surely near,' for her, Yuka and Miki; no more."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

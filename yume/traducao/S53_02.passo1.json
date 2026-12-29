@@ -1,0 +1,296 @@
+{
+ "summary": "Youko's diary (narrator Youko): from April 13 to April 23, Yuka's call, the research with Miki, the radio news, Yuka found, Murooka arrested, the culprit's profile, Pub Azami and the photo, the MO, the cruiser photo, Youko's capture and escape from the lodge, Noda's message, and the trip to the marina. Entries 105 to 141 are written while she is held.",
+ "tone_profile": "Youko's diary: warm, neat, plain-form sentences; past for events, present for worries and questions; soft self-reminders ('I have to be strong'). The captivity entries are urgent and apologetic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "menu",
+   "pacing_hint": "prompt"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "015",
+   "mood": "ordinary, light",
+   "pacing_hint": "Apr 13-16: quiet days and Yuka's call"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "040",
+   "mood": "worried, curious",
+   "pacing_hint": "Apr 17-18: Yuka missing, the memo, the library, Mono/Di/Tri"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "061",
+   "mood": "anxious",
+   "pacing_hint": "Apr 19-20: the day out, the radio, Yuka found"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "073",
+   "mood": "tense, then relieved",
+   "pacing_hint": "Apr 20: Ishizuka, Murooka caught"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "104",
+   "mood": "focused",
+   "pacing_hint": "Apr 21-22: the culprit's profile, Pub Azami, Oomori, the MO, the photo, the marina"
+  },
+  {
+   "start_line_id": "105",
+   "end_line_id": "128",
+   "mood": "afraid, resourceful",
+   "pacing_hint": "Apr 22-23: captured, the lodge, the escape"
+  },
+  {
+   "start_line_id": "129",
+   "end_line_id": "141",
+   "mood": "resolve",
+   "pacing_hint": "Apr 23: Noda's message, Miki's call cut off"
+  }
+ ],
+ "invariants": [
+  "Youko's diary: date + weekday in the header (４／１３（月）); 'つづき' = continued. 先生 = Jinguji = 'the boss' in narration. 野田さん = Noda; 熊野さん = Inspector Kumano; 益田さん = Masuda.",
+  "023-024: こわい顔 = 'a terrible look' (decision), Yuka staring at the PCD memo, as told by Miki.",
+  "032-034: Mono, Di, Tri, Tetra, Penta, Hexa; the original writes 'number of molecules' (sic); keep the original wording. 034 ends '「PCD」のPは、もしかして……': a hint only, no explanation of P.",
+  "047: radio quote: 'PCD is a newly discovered, powerful narcotic.' It must agree with the other notebooks' radio news.",
+  "074: the culprit conditions are 'a woman' and 'knows that Kawashima was pursuing Yuka'.",
+  "064: 偽装殺人 = faked as a murder-suicide.",
+  "108-110: Youko goes to the marina; Noda appears suddenly, Oomori finds her ('見つかってしまった' = Youko was found); Youko overhears Noda and Oomori and asks 'who is Noda?'. No explanation yet.",
+  "113: the 'strange man who bothered me on an investigation' = an earlier incident in which Noda helped her; the text gives no more.",
+  "126: 大森を追って行った = the boss went after Oomori (Kumano stayed with Youko).",
+  "132-135: 例の場所 = 'the usual place': Noda's recorded line to Oomori is 'Let's meet at the usual place.'; 例のクルーザー = 'that cruiser'.",
+  "062: 警察の石塚 = 'a policeman named Ishizuka', no rank (decision S18_08/149); his insult is passed on to the boss.",
+  "082: ママさん = the owner of Pub Azami; do not name her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "決算報告書 = final accounts/settlement report on the finished case",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko honorific: 快く引き受けて下さり"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Yuka's cheerful nature",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "four years apart and it felt like yesterday"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Miki had called the police; Kumano came; Youko meets Noda for the first time",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Miki said Yuka stared at the memo with a terrible look",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "聞きかじる = to pick up a snippet of what Masuda said",
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "分子の数 = the number of molecules (original wording)",
+   "subtext": "Mono/Di/Tri/Tetra/Penta/Hexa name the compounds"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the P could be Penta: unspoken"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "the boss",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kawashima was high and could not answer"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "the radio announcer",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "quote"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Yuka is said to have attempted a murder-suicide (無理心中を図った)",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko does not believe it"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he told her to pass on abuse to the boss"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "偽装殺人 = murder faked as a murder-suicide",
+   "subtext": null
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dramatic irony: Murooka's arrest does not solve it"
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the woman in the photo is someone Kawashima met in secret"
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "the boss's investigation: Oomori said she did not know Kawashima, but the boss thinks she is lying",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko recalls that Yuka once cruised with someone from her lab"
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Noda appears; Oomori finds Youko",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko first sees Noda and Oomori talking together"
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "earlier Noda had helped Youko against a pest"
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she grabbed Youko to inject PCD, which gave Youko her chance"
+  },
+  {
+   "line_id": "123",
+   "resolved_subject": "Oomori left Youko alone",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she sensed the boss's arrival (127)"
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "the boss went after Oomori",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she half-suspected Noda since her capture"
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "例の場所 = the usual place",
+   "subtext": null
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "Miki's call to the boss's cell phone",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cut off mid-conversation: Noda seems to have taken her"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

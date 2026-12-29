@@ -1,0 +1,122 @@
+{
+ "summary": "Evening version of the Ichibangai arch scene (SC05_16): Jinguji spots Isozaki's back (or Soejima), follows or talks. Same menus, same facts: Soejima saw a runner around 10 pm on May 1.",
+ "tone_profile": "Dry noir, alert; evening heat and crowds. Soejima earnest, junior-polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "spotting a target in a crowd",
+   "pacing_hint": "tense, short"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0066",
+   "mood": "smoke lines and urban atmosphere",
+   "pacing_hint": "wry, reflective"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0131",
+   "mood": "questioning Soejima",
+   "pacing_hint": "clear, procedural"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0151",
+   "mood": "tailing the man, choosing a direction",
+   "pacing_hint": "tense"
+  }
+ ],
+ "invariants": [
+  "The man being tailed is Isozaki (0000-0001); menu 'Man'. The aim is to talk, not to tail (0136).",
+  "Soejima (Mizuno's junior) was among the men who chased Masataka on the first day (0108).",
+  "May 1st around 10 pm: Soejima saw a thin young man in a brownish jacket running toward the back alley: Masataka (0124-0129). No pursuer was seen, so the culprit had already lost Masataka (0131).",
+  "{c1}back alley{c0} (裏路地) has a color mark; keep it once.",
+  "Same menu names as SC05_16: Surroundings, Arch, Soejima, Man, Around Here.",
+  "A pack of Marlboro costs 280 yen at the vending machine (0008)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hot air pours out of the arch like a mass; a physical image of the crowd's heat."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: he really is a Shinjuku resident."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Colorfully dressed crowd passing in a rush."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "俺の目は節穴ではない = 'my eyes aren't knotholes'",
+   "subtext": "Wry self-confidence."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The arch swallows people, even a punk like Isozaki."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lit up and imposing; 'but...' he can't be distracted."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "家 = the agency loosely",
+   "subtext": "Soejima followed Masataka the first day."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "junior polite",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "He apologizes for not noticing; Jinguji reassures him."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man heads fast toward the Great Guard; chase or not is the choice."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

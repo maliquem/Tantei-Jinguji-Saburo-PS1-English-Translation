@@ -1,0 +1,62 @@
+{
+ "summary": "Jinguji opens the big closet in Iwatani's room and finds an aluminum case with dozens of new-model handguns, the same type as in Nirasaki's room.",
+ "tone_profile": "Cold, certain; the big find, then dry asides about the suits and scarf.",
+ "beats": [
+  {
+   "start_line_id": "SC17_23_0000",
+   "end_line_id": "SC17_23_0032",
+   "mood": "the closet door",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "SC17_23_0033",
+   "end_line_id": "SC17_23_0060",
+   "mood": "the case",
+   "pacing_hint": "hard, decisive"
+  },
+  {
+   "start_line_id": "SC17_23_0061",
+   "end_line_id": "SC17_23_0091",
+   "mood": "suits, scarf, leaving",
+   "pacing_hint": "dry"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The case holds dozens of handguns neatly packed; unlocked.",
+  "They are the same new-model handguns he saw in Nirasaki's room.",
+  "Dozens of guns are the hard proof that Iwatani is involved in gun smuggling; he cannot deny it.",
+  "Suits: spotless, pockets empty, as if fresh from the cleaners; Iwatani is scarily tidy.",
+  "A stylish scarf hangs there; Jinguji, who ignores fashion, finds it hard to picture Iwatani using it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_23_0015",
+   "resolved_subject": "the door",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マンション",
+   "subtext": "'Like the apartment building itself': solid construction."
+  },
+  {
+   "line_id": "SC17_23_0038",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A hunch that this is the target; the weight feels right."
+  },
+  {
+   "line_id": "SC17_23_0075",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not care about fashion, so a man's stylish scarf makes him uneasy."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

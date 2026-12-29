@@ -1,0 +1,61 @@
+{
+ "summary": "Reception room (second version): same talk as SC05_54 with different poster lines: the police poster says 'I Am Here for Everyone'.",
+ "tone_profile": "Businesslike with light comic touches.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "setting",
+   "pacing_hint": "who sits"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0064",
+   "mood": "wry, planning",
+   "pacing_hint": "smoke lines"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0079",
+   "mood": "observational",
+   "pacing_hint": "room and poster; exit"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0106",
+   "mood": "serious, then comic",
+   "pacing_hint": "Kuma's news"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0139",
+   "mood": "curious, quirky",
+   "pacing_hint": "Miyoshi"
+  }
+ ],
+ "invariants": [
+  "The police poster's slogan is 皆のために私はいる = 'I Am Here for Everyone' (fixed term).",
+  "Same gun facts as SC05_54: a few guns from Ikebukuro, probably the new model, Eastern European, brokers."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0068",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The room is called cluttered here, but plain in 0066: keep both as written (different branches)."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry irony: nobody could say those words straight."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

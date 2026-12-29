@@ -1,0 +1,34 @@
+{
+ "summary": "A dark back street of Kabukicho, one of Shinjuku's darkest areas, as night falls. Smoke lines musing on the town of illusions. Menu: Surroundings (a woman alone here is likely a street tout, not a passerby; already partly translated), Darkness (people fear it by instinct; the neon is the flip side of that fear), Video Shop (adult video store; Jinguji briefly entertains going in, then reminds himself the case comes first).",
+ "tone_profile": "Dry, urban, slightly self-mocking; the video-shop boxes are a wry aside.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "gritty",
+   "pacing_hint": "night falls, neon starts"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0053",
+   "mood": "dryly amused",
+   "pacing_hint": "short descriptive boxes; the shop gag at 0050-0053"
+  }
+ ],
+ "invariants": [
+  "The shop sells adult videos; keep that as vague as the Japanese does (ordinary video store contrast).",
+  "0050-0052: he declines going in, then catches himself having thought about it; then 'the case comes first' (0053)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Neon as the flip side of the fear of darkness (the crowd comfort)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,112 @@
+{
+ "summary": "Jinguji (ore) narrates at Yodobashi Police Station after Kumano has briefed him. Busy station: officers running, a glue-sniffing boy just brought in. Look boxes on reception and Kumano. In conversation Kumano sighs about rising crime and foreigners; Jinguji quips that's why detectives like him can make a living; Kumano says he didn't mean that, hands over 'the matter' to him and hurries back to Criminal Investigations. Smoking is forbidden.",
+ "tone_profile": "Jinguji: dry, observant, short sentences. Kumano: weary, fatherly, sheepish.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "busy, wry",
+   "pacing_hint": "short; no smoking beat at 008-009"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "034",
+   "mood": "observant, fond",
+   "pacing_hint": "Look boxes stand alone"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "047",
+   "mood": "weary, then brisk",
+   "pacing_hint": "short exchange"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "050",
+   "mood": "rueful",
+   "pacing_hint": "smoke boxes stand alone"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kumano is Inspector Kumano, veteran; Jinguji calls him 'Kuma' in narration and addresses him politely.",
+  "The station is non-smoking; Jinguji has no cigarettes in the 'smoke' box 048 and would wait until outside.",
+  "'The matter' (例の件) is the job Kumano just briefed him on, which Jinguji takes; Kumano leaves to Criminal Investigations (刑事課).",
+  "Jinguji still owes Kumano favors (カリ) from an earlier case where Kumano leaked a little information.",
+  "Pull tab item has {num}: keep once."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The talk with Kumano is already over when this box shows."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Every day is a battlefield, I see.'"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It wasn't this bad when he first came here."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "self-mocking irony",
+   "subtext": "'So a detective like me gets to make a living': joke against himself; Kumano takes it as an accusation."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I didn't mean it that way.'"
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "例の件 = 'the matter we discussed'",
+   "subtext": "Don't spell out the job; its details were in the earlier talk."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He expects a busy night himself."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I reached for a smoke… there's none': pack empty, plus no-smoking rule."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,96 @@
+{
+ "summary": "In front of the Helblinghaus in Old Town, Jinguji meets again the elderly lady from Vienna (Belvedere). Shown Iwatani's photo, she says she met him in Vienna and found him pleasant, but has not seen him in Innsbruck. Small talk: she recommends the Alpine Zoo, warns about the last cable car down, and says she enjoys Austria.",
+ "tone_profile": "Gracious, chatty old lady; Jinguji courteous and a little rueful; wistful at missing Iwatani by chance.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "friendly surprise",
+   "pacing_hint": "arrival, greeting, smoke lines"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0076",
+   "mood": "hopeful, then disappointed",
+   "pacing_hint": "photo question, her answer, move on or stay"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0126",
+   "mood": "light, rambling",
+   "pacing_hint": "look, talk, ask: her chat about the zoo and Austria"
+  }
+ ],
+ "invariants": [
+  "She met Iwatani in Vienna at the Belvedere Palace and remembers him as a pleasant young man (0037, 0041).",
+  "She has not seen him or an Asian person in Innsbruck, only a distant tour group (0042-0043).",
+  "She is staying at a lodging near here and is often around (0069).",
+  "Alpine Zoo: on the mountainside, only a funicular goes down; no bus; she was driven down by the ticket-checker at the entrance. Keep these details."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate error: the lady's name on a narration box. Translate as narration, no quotes."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "gracious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She recalls meeting him at the Belvedere Palace in Vienna; 0007 narration: the lady who had met Iwatani is also in Innsbruck."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "gracious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "青年 = young man; she says nothing sinister, he was nice."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "gracious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls him 'that gentleman' and speaks of 'them' (彼ら): she remembers he was with someone, or speaks loosely of the pair; keep the plural."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ironic: a tiny coincidence kept making them miss each other."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Impression of a kind, meddlesome lady; 0090 her vitality is unchanged."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "gracious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Travel tip; the problem is missing the last cable car down. 検札 = ticket-checking at the entrance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

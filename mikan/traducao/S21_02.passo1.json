@@ -1,0 +1,49 @@
+{
+ "summary": "Narrator: Youko (watashi). She walks back to the office exhausted after the questioning at Yodobashi Station. She recounts: Imaizumi took a bullet in the right shoulder and went to hospital on foot against her protests; he survived. She lists the blows (Ikegami's death, Imakura's accident, the attack) and says she heard of Yono's family misfortune right after.",
+ "tone_profile": "Tired, subdued, anxious; short reflective sentences; still polite narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "exhausted, overwhelmed",
+   "pacing_hint": "slow, sad; build to the Yono news"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; scene occurs after the police questioning, walking to the office.",
+  "Imaizumi was hit in the right shoulder, survived, went to hospital on foot against her protest.",
+  "The questioning was a formality but mentally exhausting.",
+  "Ikegami died, Imakura's traffic accident, the attack, then Yono's family: she learned of Yono's after the attack.",
+  "Line 010 is only filler (0123 4): ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "命に別状はなかった = his life was not in danger",
+   "subtext": "She is shocked that yet another person around them was hurt."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "unknown culprit",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who brought all these misfortunes' = she does not yet know who is behind them; do not name Okayasu."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She heard about Yono's family 'soon after' she left the station; in S20_14 Yono tells Jinguji at the office: the two scenes happen in the same period."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

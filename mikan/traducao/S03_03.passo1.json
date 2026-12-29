@@ -1,0 +1,19 @@
+{
+ "summary": "Youko stands in a busy spot that is lively day and night. The noise bothers her; she wants a shady place and considers heading to Shinjuku Station.",
+ "tone_profile": "Light, slightly weary, restless.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "restless, wanting calm",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi).",
+  "She likes crowds but dislikes the pointless din of this place (009).",
+  "Hair-touch phrase is fixed; the notebook look/no-look boxes are shared."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

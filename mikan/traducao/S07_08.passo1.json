@@ -1,0 +1,217 @@
+{
+ "summary": "Narrator: Kumano. Inside the Doukokukai meeting room he is questioned by Kurata. Kurata denies involvement, says the murders are a natural consequence of illegal immigration, and gives vague alibis. Ueda says he released the victim behind the Kima Theater. Kumano notes Ueda's neck wound as odd.",
+ "tone_profile": "Kumano: guarded and polite with suspects; Kurata: formal, sententious, menacing; Ueda: rude, then curt.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "uneasy aftermath",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "041",
+   "mood": "tense atmosphere",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "069",
+   "mood": "formal duel of words",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "083",
+   "mood": "evasive, ideological",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "084",
+   "end_line_id": "095",
+   "mood": "rude deflection, then curt answer",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ) but speaks politely to suspects.",
+  "Kurata: 'answer is no'; he implies the murders are a natural consequence but does not admit anything.",
+  "All members' alibis are vague.",
+  "Ueda says he released the man behind the Kima Theater.",
+  "Ueda has a painful neck wound that Kumano finds suspicious."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "000-007 describe the room and Kumano leaving; likely the closing text."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ueda's neck wound seems wrong."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kurata wears a uniform-like work outfit."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Kurata",
+   "addressee": "members",
+   "register_level": "command",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "全員休んでよし = at ease, all."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kurata",
+   "addressee": "Kumano",
+   "register_level": "courteous but heavy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers a seat."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Kurata",
+   "addressee": "Kumano",
+   "register_level": "ceremonious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先日訪れた男 = another earlier visitor; unidentified."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kurata",
+   "addressee": "Kumano",
+   "register_level": "ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Implies the earlier visitor was roughed up."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Kurata",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answer: no (否)."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Kurata",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Killing is not humane, then 053 concedes it is a natural result."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kurata",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そうは言っていない = I did not say that."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kurata",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Distances himself via 'seems'."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The whispering member is Ueda."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一理ある = has a point."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Kumano",
+   "addressee": "Kurata",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks for alibis."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rehearsed alibis amount to none."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Kumano",
+   "addressee": "Ueda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks what happened after they put him in the car."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Ueda",
+   "addressee": "Kumano",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アンタに関係ないだろ."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Ueda",
+   "addressee": "Kurata",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "倉田先生 = Master Kurata."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ueda bows to Kurata, not to Kumano."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

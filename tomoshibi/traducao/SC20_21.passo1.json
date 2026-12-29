@@ -1,0 +1,102 @@
+{
+ "summary": "Character files of Miyuki Kawai (mama of Bar Cecilia) and Junnosuke Uemura (manager of Flower Shop CQ).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Miyuki Kawai: 36, Jul 9, type B, hired mama of Bar Cecilia. Junnosuke Uemura: 56, Oct 4, type A, manager of Flower Shop CQ.",
+  "Kawai: from Ishikawa; short-college grad, three years as an office lady at an auto parts maker, then hostess, 13 years in the trade; hired mama at Bar Cecilia for four years; has an affair with a married executive 17 years older (all her love affairs have been affairs); says she is clumsy at love; nearly given up on marriage, dreams of her own club; Kaede, the club's top draw, is a thorn in her side.",
+  "Uemura: from Hokkaido; came to Tokyo for university; jazz band; fell in love with a Shinjuku heiress at a live show, her family opposed, even elopement was discussed; the band faded but his bandmates supported the match, and he married into her family; at 30 opened a flower shop on her father's land, her dream; the shop name CQ abbreviates his band 'Colorful Quintet'; one son, two daughters; bandmates propose a CQ reunion and he considers playing trumpet again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kawai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "バーセシーラ = Bar Cecilia; ママ = the bar's mama"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kawai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "不倫中: in an affair with a married man (a senior executive of a large company)"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kawai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her own remark in soft feminine speech"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kawai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目の上のたんこぶ: an idiom, a thorn in her side",
+   "subtext": "Kaede outshines her"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Uemura",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新宿の令嬢: a young lady from a Shinjuku family"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Uemura",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "婿へ入る: he married into her family"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Uemura",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The band name is in full-width letters; CQ is its abbreviation"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

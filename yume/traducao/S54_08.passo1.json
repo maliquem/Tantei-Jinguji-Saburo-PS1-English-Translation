@@ -1,0 +1,136 @@
+{
+ "summary": "Late at night, Jinguji phones the agency, Youko's cell, Yodobashi Station and Miki's number. Youko's phone is off, which he finds odd. Kuma is staking out an apartment building and cannot be reached; the station has no message from him. Jinguji complains about Noda and Kuma both being out of reach, then dials stored numbers.",
+ "tone_profile": "Jinguji: tired, edgy, a little uneasy. The station clerks are stiff and over-polite. Stored-number gags are light.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "uneasy",
+   "pacing_hint": "short beats; ellipses are real pauses; 014 is the odd note"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "060",
+   "mood": "worried, dry",
+   "pacing_hint": "two stiff police replies; 037 and 051 are his puzzled mutters"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "068",
+   "mood": "quiet",
+   "pacing_hint": "one line each; 068 wry correction"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "269",
+   "mood": "comic, drifting",
+   "pacing_hint": "stored-number gags"
+  },
+  {
+   "start_line_id": "270",
+   "end_line_id": "280",
+   "mood": "functional",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense. It is night; Youko and Miki may be asleep at the agency. Miki is staying at the office, not at home (061, 068).",
+  "Youko's phone is off, which is out of character for her on a night like this (014). Do not suggest anything more.",
+  "Kuma is in front of an apartment building on a stakeout (021), so Jinguji cannot just talk to him. The station has no message from him (033-034, 048-049). 'Noda and Kuma' (023): both out of reach; do not hint at anything about Noda.",
+  "The Yodobashi clerk is stiff and shouts his answers: 'Yes, Criminal Investigations!' / 'No, sir!'",
+  "Repeated boxes (=) identical in English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二人共 = both Youko and Miki",
+   "subtext": "He wonders whether the two women have gone to bed."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A night when anything could happen: Youko never switches her phone off, so it is unusual."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "野田といい、熊さんといい……",
+   "subtext": "Complaint that both Noda and Kuma are unreachable; no accusation."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "stiff, deferential",
+   "register_shift": null,
+   "idiom_or_pun": "ご苦労様です = a formula of respect",
+   "subtext": "Parade-ground politeness."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どうしちまったんだ = what's gotten into him",
+   "subtext": "About Kuma."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki should be staying at the office; he dials her home number anyway."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A self-mocking admission: of course she is not at home."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Kitagawa",
+   "addressee": "caller",
+   "register_level": "polite, harried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Signal is bad on his end; the voice breaks into 'こちら…ら…'. Let the English break up the same way."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "answering machine (Uchimura/Nakayama)",
+   "addressee": "caller",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ウチムラ、ナカヤマ = two surnames",
+   "subtext": "Two people sharing a place; Jinguji knows neither name (100)."
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "middle-aged woman",
+   "addressee": "caller",
+   "register_level": "brusque",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She takes him for a salesman: 'No matter how many times you call, no thanks!'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

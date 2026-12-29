@@ -1,0 +1,149 @@
+{
+ "summary": "Daytime downtown Kabukicho. Jinguji meets Hatayama, the young man who chased Masataka to Jinguji's office, a low-level Meiji-gumi member and Nirasaki's man. Hatayama is wary and says he knows nothing about guns; he calls the Meiji-gumi big and scary and Nirasaki scary and smart.",
+ "tone_profile": "Dry noir; Hatayama young, sullen, hot-headed but already shrinking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "tentative",
+   "pacing_hint": "first meeting after the earlier incident"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0037",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking beats; daytime Kabukicho is dead"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0067",
+   "mood": "observational",
+   "pacing_hint": "empty streets, junk, abandoned bicycles; Hatayama looks like a kid"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0094",
+   "mood": "wary",
+   "pacing_hint": "Hatayama answers briefly, sticking to what he knows"
+  }
+ ],
+ "invariants": [
+  "Hatayama is the young man who came to Jinguji's office chasing Masataka (0005-0008); Jinguji had heard Nirasaki's underlings were in this area (0006).",
+  "Hatayama is a very low-level member of the Meiji-gumi (0036, 0066-0067) and knows little.",
+  "Jinguji was introduced through Nirasaki (0070-0071); Hatayama is wary at first and then says he knows nothing (0073-0074).",
+  "The Meiji-gumi forbids pieces; Hatayama says he is not even of a status to touch one (0093-0094).",
+  "He has never seen a real piece (0074).",
+  "Don't hint at any more than the original about Nirasaki: Hatayama only says he is scary, smart and imposing, and that following him makes Hatayama feel safe (0082-0083)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The earlier visit: this man had run into Jinguji's office chasing Masataka."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "チンピラ = low-level thug",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "awkward polite",
+   "register_shift": null,
+   "idiom_or_pun": "この間はどうも = 'about the other day' (awkward, not a thanks)",
+   "subtext": "He is embarrassed about the earlier incident."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "裏 vs 表: the daytime face as the front, then corrected to the back",
+   "subtext": "Wry self-correction: daytime is the 'front', but arguably the back."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "百害あって一利なし = all harm, no benefit",
+   "subtext": null
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hatayama keeps up appearances but resents Jinguji."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "polite-rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts to say he doesn't want to go over that earlier business again; Jinguji cuts in."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "別件 = a separate matter",
+   "subtext": null
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "uneasy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Questioning tone after a pause; suspicious."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeats the question word."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "よその取り引き = some other group's trade",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Hatayama",
+   "addressee": "Jinguji",
+   "register_level": "polite-rough",
+   "register_shift": null,
+   "idiom_or_pun": "一応 = officially, as a rule",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

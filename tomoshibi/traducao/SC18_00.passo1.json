@@ -1,0 +1,37 @@
+{
+ "summary": "Config menu messages: exit confirmation and setting confirmations.",
+ "tone_profile": "Plain system text.",
+ "beats": [
+  {
+   "start_line_id": "SC18_00_0000",
+   "end_line_id": "SC18_00_0006",
+   "mood": "system prompts",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Text is system text, not narration; short and plain.",
+  "Exit config? Yes/No; set to this speed; set to this color; set to stereo; set to mono."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC18_00_0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Text speed setting; the original does not say 'text'. Keep generic."
+  },
+  {
+   "line_id": "SC18_00_0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Window color setting; keep generic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

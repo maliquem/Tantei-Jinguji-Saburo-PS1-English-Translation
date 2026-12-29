@@ -1,0 +1,276 @@
+{
+ "summary": "Noda holds Youko by the neck and demands Jinguji's gun. Jinguji puts it down, lights a cigarette and walks up, then tells Noda he met Murai Tetsuji. Noda reveals his motive (revenge on society with Oomori) and Jinguji and Kumano try to bring him back. Youko feels no fear and knows the boss.",
+ "tone_profile": "Youko: calm, tender, near tears. Noda: flipping between hard clipped menace and a giddy, sing-song rant. Jinguji: low, plain, slow. Kumano: broken, fatherly. Long pauses.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "dread",
+   "pacing_hint": "Youko's thoughts"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "016",
+   "mood": "standoff",
+   "pacing_hint": "short, hard"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "035",
+   "mood": "eerie calm",
+   "pacing_hint": "long pauses; the cigarette ritual"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "057",
+   "mood": "confrontation",
+   "pacing_hint": "Jinguji's accusing questions, Noda's cracked answers"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "121",
+   "mood": "unraveling",
+   "pacing_hint": "Noda's long confession, rising and falling"
+  },
+  {
+   "start_line_id": "122",
+   "end_line_id": "166",
+   "mood": "pleading",
+   "pacing_hint": "Jinguji and Kumano appeal; ends with 'now'"
+  },
+  {
+   "start_line_id": "167",
+   "end_line_id": "178",
+   "mood": "afterglow",
+   "pacing_hint": "Youko's reactions"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Noda holds Youko (この女 = Youko, 013) with a hand at her neck. Jinguji holds a gun, then sets it down (006, 014). 彼 in 031 = Jinguji, who lights a white cigarette.",
+  "村井哲二 = Tetsuji Murai, Oomori's father (named in 038 and 088); the 'あの男' in 078 is Murai. Jinguji says he heard from Murai what Kyouko went through as a small child: no detail of what it was.",
+  "Jinguji says 大森京子 in full each time; Noda says 京子. Kumano calls Noda 'Noda', Jinguji calls Kumano 'Kuma' (060) and Noda 'Noda'.",
+  "Noda's 'あこがれ' (079) and 'われわれの理想' (145) = the dream/ideal he and Kyouko shared, not 'admiration' of someone.",
+  "133-136: Noda did not kill Kumano outright; Oomori did not kill Yuka outright: Jinguji argues neither could.",
+  "032 まるであの時のように and 175 あの時とは違う refer to the same earlier moment between Youko and Jinguji: keep both vague and consistent.",
+  "Do not imply more than the text: no mention of what exactly happened to Kyouko, or of other crimes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he aims the gun at Noda"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the gun' = the one in Jinguji's hand; 'this woman' = Youko, 013"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she feels no fear; she senses Noda's gentleness and sadness"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji, elided",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the boss too must feel it'"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji (彼)",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "何のマネだ = 'What are you doing?'",
+   "subtext": null
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Murai, about Noda",
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Murai hoped Noda would stand by Kyouko"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": null,
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'with you at her side'"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": "Noda should think of Kumano's feelings"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kumano, who lost a man he trusted without being told why",
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I never asked anyone to trust me'"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trails off: 'if you hadn't trusted…'"
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji and Kumano",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kyouko might have been close to her old self again"
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "あこがれ = a shared dream/longing",
+   "subtext": null
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "reg": null,
+   "register_shift": "mock gratitude, sing-song",
+   "idiom_or_pun": "感謝しなきゃなぁ = bitter sarcasm",
+   "subtext": null
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji and Kumano",
+   "reg": null,
+   "register_shift": "flippant mock-polite 〜ましょうよ",
+   "idiom_or_pun": "パァーッと = in a flash, with a bang",
+   "subtext": "giddy suicidal invitation"
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あいつ = Kyouko"
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda attacked Kumano without finishing him"
+  },
+  {
+   "line_id": "147",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシの生き方 = how I (Kumano) live; Noda once said he never understood it",
+   "subtext": null
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'still…' trailing into 'there are plenty of chances'"
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "back then Noda smiled for him; unspecified"
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the place to return to is the present, not the past"
+  },
+  {
+   "line_id": "175",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'unlike that time': same unnamed earlier moment as 032"
+  },
+  {
+   "line_id": "176",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she has known (that the boss would act this way / that Noda is gentle) all along"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

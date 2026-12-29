@@ -1,0 +1,132 @@
+{
+ "summary": "Jinguji searches the bike lot for Kawashima and finds only a young woman student. He questions her about Kawashima (a creepy drug user who hangs out here every day; absent yesterday and today; rumor he once hit someone; reportedly comes for a girl he likes at this university) while hiding that he is a detective: he says he is a loan-shark collector. He finds no trace of Kawashima.",
+ "tone_profile": "Jinguji: dry, a little wry about young women and campus life; the student is flippant, young, chatty, cheeky (calls him おじさん).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "hope against odds",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "037",
+   "mood": "observant, a little wry",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "080",
+   "mood": "casual interview, banter",
+   "pacing_hint": "student quick and chatty, Jinguji brief"
+  },
+  {
+   "start_line_id": "081",
+   "end_line_id": "209",
+   "mood": "fruitless search",
+   "pacing_hint": "short; cigarettes and moves"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The student: a woman about twenty (008), flighty look, faint regional accent, probably Kansai (013-014); her spoken lines are plain casual Japanese: no dialect in English.",
+  "She does not know Kawashima's name (045); he is 'the guy who's always hanging around here' who does drugs here every day. Not seen yesterday or today (049). She finds his staring creepy (052-053). Rumor: he once hit someone (066).",
+  "069-070: she heard he comes every day because he likes someone at this university; 'the girl he likes must find it a nuisance.' Do not name Yuka.",
+  "057-061 and 074-076: Jinguji says 'detective, would you believe it?', then jokes that he is a loan-shark collector; it is a bluff. He says the 'president' is rich, he is a poor salaryman.",
+  "She says 'mister' (おじさん) to a man of thirty: cheeky.",
+  "137 and 147 (yesterday's crouching spot; bottle found 'here') conflict with 049 in the original; keep as written.",
+  "Narration 008-014 may mention her look and accent; do not add more."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "the student",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナンパ = a pickup attempt",
+   "subtext": "she sized him up as if he were hitting on her"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "the student",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "faint regional accent; Kansai is stated in 014; no English dialect"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the student",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the guy who does drugs here all the time'; she says it flatly"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "the student",
+   "addressee": "Jinguji",
+   "register_level": "very casual, cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "おじさん = mister/old guy",
+   "subtext": "teasing about his age"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": "the student",
+   "register_level": "casual",
+   "register_shift": "joke then another joke",
+   "idiom_or_pun": "サラ金の取りたて = loan-shark collector",
+   "subtext": "he first jokes about being a detective, then says he is a collector; both are cover"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "the student",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "好かれた女 = the woman he fancied",
+   "subtext": "she assumes the one he likes is a woman, not named"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": "the student",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the boss has money, I'm a poor salaryman'; part of the loan-shark lie"
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "the student",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hope that guy gets caught soon': she thinks he is chasing a debtor"
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his eyes strayed to the wrong place on the student (not said what); 134-135 he scolds himself; keep exactly as vague, no leering detail"
+  },
+  {
+   "line_id": "149",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "searching the ground with the student watching would look suspicious"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

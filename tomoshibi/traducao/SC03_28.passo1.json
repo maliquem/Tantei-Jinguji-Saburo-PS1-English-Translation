@@ -1,0 +1,175 @@
+{
+ "summary": "Inside the karaoke box. Jinguji meets the clerk and learns he is Katsuyuki Matsuoka, Sachiko's former boyfriend. After a prior quarrel he apologises; Matsuoka reluctantly forgives. Cigarette asides, phone gag, exit.",
+ "tone_profile": "Bored, curt Matsuoka against a polite, wry Jinguji; slightly tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "tense, wary",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0046",
+   "mood": "wry",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0071",
+   "mood": "flat",
+   "pacing_hint": "descriptions"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0092",
+   "mood": "brisk",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The clerk first is anonymous (Clerk); the name Katsuyuki Matsuoka is given by Jinguji at 0052; the label changes to Matsuoka at 0056.",
+  "Mutsumi had mentioned Matsuoka (0003).",
+  "Matsuoka is the one who was offended earlier; Jinguji apologises and is forgiven on condition he not belittle him (0010-0013).",
+  "Jinguji must not leave before confirming Matsuoka (0079-0085).",
+  "The phone: Matsuoka tells him not to touch shop property (0091)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Clerk",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mutsumi mentioned a man named Matsuoka."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude, bored",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recognises him with a click of the tongue."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "You don't look like a karaoke type."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Matsuoka",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apology for the earlier incident."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude, casual",
+   "register_shift": null,
+   "idiom_or_pun": "下手に出る = to act humble; じゃん = casual.",
+   "subtext": "He feels foolish staying angry at someone so humble."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Forgives, but warns him not to treat him as a fool."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Clerk",
+   "addressee": "Jinguji",
+   "register_level": "listless",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Points out the ashtray beside him."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "案ずるより産むがやすし = it is easier done than feared.",
+   "subtext": "Proverb: just ask."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "羅針盤 = compass: hope he will lead to Sachiko.",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Clerk",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives the full name Katsuyuki Matsuoka."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Clerk (Matsuoka)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits it; the label stays 店員 for this box."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Disappointed: not a customer."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Matsuoka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has told everything he knows already."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The trail to Sachiko effectively ends here; the police might act on this."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He expected the scolding."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

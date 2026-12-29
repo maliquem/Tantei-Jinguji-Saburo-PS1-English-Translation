@@ -1,0 +1,318 @@
+{
+ "summary": "Evening at Bar Kasumi. Jinguji returns as he promised and is welcomed by Kasumi and her livelier younger sister Manami. A long, non-linear scene: smoking lines, descriptions of the sisters and objects, and many dialogue branches. Kasumi worries about his health and cooks him gratin; Manami, who proposes her home cooking, nikujaga and the like, is dreaded and then surprisingly good; she asks his taste in women (slim, plump, indifferent) and why he became a detective, which he defers. He may order a gin and lime instead of Camus because he still has work, or open a bottle with one of the sisters and talk about their past (how long he has known Kasumi, why he first came) or about Manami's type (hair, quiet women, a dreamy girl). The evening ends with leaving or staying on the stool.",
+ "tone_profile": "Warm, comic and gently romantic. Kasumi courteous, soft, a little shy; Manami loud, fast, teasing, 'Sis' to Kasumi; Jinguji's narration dry and fond, with ironic self-observation. Heart-to-heart moments are brief and underplayed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "bright, welcoming",
+   "pacing_hint": "arrival, cigarette quips, a gift of Marlboros, Manami's joke about being a pro; Kasumi's silent stare"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0079",
+   "mood": "observational, fond",
+   "pacing_hint": "smoking boxes and descriptions of Kasumi (many already translated)"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0177",
+   "mood": "tender, comic",
+   "pacing_hint": "Kasumi's fussing, the sisters' bickering, the choice of drink or food, the quiet closing silence"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0346",
+   "mood": "comic, rising",
+   "pacing_hint": "Manami's home cooking: dread, brave bite, surprise, secret kept; refusal route; the sushi-chef joke"
+  },
+  {
+   "start_line_id": "0347",
+   "end_line_id": "0449",
+   "mood": "teasing, brisk",
+   "pacing_hint": "Manami's questions: slim or plump, why a detective; quick comic reversals; Jinguji stalls"
+  },
+  {
+   "start_line_id": "0450",
+   "end_line_id": "0519",
+   "mood": "relaxed, reflective",
+   "pacing_hint": "cards, the opened bottle, the first sip; Jinguji decides to start a conversation"
+  },
+  {
+   "start_line_id": "0520",
+   "end_line_id": "0597",
+   "mood": "nostalgic, restrained",
+   "pacing_hint": "with Kasumi: how time passes, whether he remembers the first day; short lines and silences"
+  },
+  {
+   "start_line_id": "0598",
+   "end_line_id": "0907",
+   "mood": "playful, probing",
+   "pacing_hint": "with Manami: her type, hair, a quiet woman, 'dreamy girl'; she laughs; occasional sulk then recovery"
+  },
+  {
+   "start_line_id": "0908",
+   "end_line_id": "0943",
+   "mood": "wry, easy",
+   "pacing_hint": "the bottle runs out; leave or stay on the stool"
+  }
+ ],
+ "invariants": [
+  "Kasumi Amanuma owns the bar; Manami is her younger sister and works the floor. Manami says 'Sis' to Kasumi; Kasumi says Manami's name. Kasumi says 'Mr. Jinguji'; Manami says 'Jinguji'.",
+  "Jinguji's usual drink is Camus (on the rocks). Ordering a gin and lime is unusual and means he still has work to do; Kasumi worries about his health.",
+  "Kasumi fussed over what dishes to prepare because he likes Camus, and Manami blurts it out over her sister's protest.",
+  "Manami's cooking: Jinguji is afraid, takes the bite, and it is good; Kasumi's relieved comment suggests she had expected the opposite. He keeps 'the truth' to himself (0247, 0294) and the text does not say what it is: stay as vague.",
+  "In the refusal branch he blames a bad stomach, a plain lie; Manami half believes him and demands that he eat it next time.",
+  "Manami's 'sushi chef' picture: a stubborn, surly craftsman at a shop written up in magazines; Jinguji finds the image absurd himself; she says she likes him best as the detective Saburo Jinguji.",
+  "On the diet question, Jinguji's three answers lead to three scenes; the 'plump' answer ends with his warning that he dislikes a woman with 'no restraint', which flusters Manami.",
+  "He defers the story of why he became a detective to another time with more time to spare.",
+  "He has known Kasumi about six years (SC03_15). Do not contradict timeline hints in the bottle conversations.",
+  "Manami has drunk most of the bottle by the time the Manami bottle route ends."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0029",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, proud",
+   "register_shift": null,
+   "idiom_or_pun": "プロ = a professional (of hostessing)",
+   "subtext": "Said half-joking: handing over cigarettes is her job; Jinguji's silent laugh follows."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She suspects Manami pestered him into coming back repeatedly; she is both embarrassed and quietly glad."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "casual, teasing sister",
+   "register_shift": null,
+   "idiom_or_pun": "ばらす = spill the secret",
+   "subtext": "A sister's revenge: she is about to reveal how nervous Kasumi was."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Kasumi, as quoted by Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual (Manami voicing Kasumi)",
+   "register_shift": null,
+   "idiom_or_pun": "カミュ = Camus cognac",
+   "subtext": "The anecdote shows Kasumi cares about his taste; Kasumi's 'Manami!' interrupts twice."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He half admits that the sisters' chatter is part of why he comes."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, feminine 'ですわ'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A gin and lime is out of character; she guesses he is on a case."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "母親に諭されている = being gently lectured by one's mother",
+   "subtext": "Teasing; Kasumi is 24, he is 30, so the 'mother' joke is about scolding, not age; she takes it as 'old' (0111)."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "体の相性が合う = our bodies get along",
+   "subtext": "About a food or drink (a hidden box precedes); his phrasing sounds suggestive, which is why Kasumi laughs. Keep the double meaning light."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "外れた = missed, turned out bad",
+   "subtext": "Reassurance to a modest cook."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is openly doubtful, then asks Kasumi for the truth; the sisters' cooking is a running joke."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "覚悟を決めた = braced himself",
+   "subtext": "Comic dread over a plate Manami cooked; 0223 'lump of meat' vs 0270 'something like meat' are different dishes."
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "真実 = the truth",
+   "subtext": "He will not tell Manami something about the food; text never states what. Do not explain it."
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, stammering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A lie to dodge the food; the stammer shows it."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "それまに = typo for それまでに",
+   "subtext": "'By then' you should improve your cooking."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "何も出てこない = nothing will come out of it (no free drink or favor)",
+   "subtext": "'Flattery gets you nowhere now'; affectionate."
+  },
+  {
+   "line_id": "0396",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "自然体 = natural, unforced",
+   "subtext": "He likes a woman who is herself, neither dieting nor posing."
+  },
+  {
+   "line_id": "0416",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "節操のない女 = a woman with no restraint or principles",
+   "subtext": "Said right after she cheered that late-night snacks are fine now; she flinches because it can be read as lack of self-control with food. Keep the ambiguity: do not narrow it to sexual morals."
+  },
+  {
+   "line_id": "0433",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Darn, I almost got it out of you' about his type."
+  },
+  {
+   "line_id": "0443",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why he became a detective is a long story; he is stalling and the narration (0447 to 0449) shows it touches him."
+  },
+  {
+   "line_id": "0520",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "narration, choice label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Topic menu: 'About Kasumi'."
+  },
+  {
+   "line_id": "0558",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "choice label",
+   "register_shift": null,
+   "idiom_or_pun": "名前に惹かれた = was drawn by the name",
+   "subtext": "He came to the bar because of its name, which is Kasumi's; the pun on the name is the reason. Ready label 'It Was the Name.' is already fixed."
+  },
+  {
+   "line_id": "0593",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That day' = the day he first came; she cannot forget it, a hint of affection."
+  },
+  {
+   "line_id": "0596",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないさ = nothing to be done about it",
+   "subtext": "Session rule: 仕方ない is never 'It can't be helped'. The ready choice label (0595) 'It Can't Be Helped.' breaks that rule; see report."
+  },
+  {
+   "line_id": "0597",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, philosophical",
+   "register_shift": null,
+   "idiom_or_pun": "仙人 = a mountain hermit-sage, an immortal",
+   "subtext": "Only immortals escape time; slightly wry."
+  },
+  {
+   "line_id": "0895",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": "夢見る少女 = a girl who dreams, romantic daydreamer",
+   "subtext": "He says it with a straight face; Manami loses it because it sounds like a shojo-manga title. Keep it as a dreamy, romantic phrase, not insulting."
+  },
+  {
+   "line_id": "0909",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The bottle emptied' on the Manami route; he feels Manami drank most of it."
+  },
+  {
+   "line_id": "0943",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "腰がくっついて = stuck to the stool",
+   "subtext": "Comic way of saying he does not want to leave yet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

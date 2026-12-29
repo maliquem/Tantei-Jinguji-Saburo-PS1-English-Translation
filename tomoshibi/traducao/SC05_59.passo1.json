@@ -1,0 +1,75 @@
+{
+ "summary": "Outside Yodobashi Police Station at night: smoke lines, closed shutters, a note that only drunks and he would visit now, and the choice to go in.",
+ "tone_profile": "Dry, still, a little wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "dry, planning",
+   "pacing_hint": "smoke thoughts"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0033",
+   "mood": "menu text",
+   "pacing_hint": "labels"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0044",
+   "mood": "still",
+   "pacing_hint": "night description"
+  }
+ ],
+ "invariants": [
+  "It is night; he may go in for the forensic result or to find Kuma, or go to the Meiji-gumi first."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The station is Shinjuku's last bastion of order."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紫煙: stock phrase; keep it as smoke",
+   "subtext": "Smoke as a refresher."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ideas only come from action."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only drunks and Jinguji come here at night."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Young people caught for not carrying a license."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

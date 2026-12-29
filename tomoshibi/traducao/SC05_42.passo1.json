@@ -1,0 +1,150 @@
+{
+ "summary": "Behind Mitsukoshi, on a shuttered shopping street where Mizuno stands. Jinguji thinks about gun smuggling, forensics, an Eastern European broker and Nirasaki; Mizuno offers his men Soejima and Shima, chats about a puppy and Reversi. A flyer jammed in the coffee shop's menu carries the password THSS. He can move on or save.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Mizuno: blunt, hearty, western-Japan lilt, warm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0077",
+   "mood": "dry, planning",
+   "pacing_hint": "short lines, branch by branch"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0100",
+   "mood": "quiet, shuttered",
+   "pacing_hint": "menu / light observation"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0199",
+   "mood": "warm, chatty",
+   "pacing_hint": "Mizuno's easy patter; Jinguji short"
+  }
+ ],
+ "invariants": [
+  "Mizuno's men: Soejima (steady for his age) and Shima (a lunkhead who can't bend); both hang around 'Kabukicho or the East Exit': the single {c1}...{c0} wraps both places in 0164.",
+  "THSS is a bonus-menu password: copy it letter by letter, ASCII, keep {c2}...{c0}, never explain it. It is on a flyer jammed in the coffee shop's outside menu.",
+  "Jinguji suspects a link between Nirasaki and the gun smuggling and decides to bet on that hunch; later that night another case will trouble him.",
+  "Mizuno's buddy (ツレ) has a new puppy and they play Reversi: keep 'buddy'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "三越裏 = the street behind Mitsukoshi"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he judged wrongly in coming here"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "流す = circulate; 影で = in the shadows",
+   "subtext": null
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the broker may be from Eastern Europe or the guns may come from there"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "foreshadowing: another case will trouble him that night; no detail"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "when the coffee shop closes the shopping street sleeps"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "someone who took the flyer and had nowhere to throw it jammed it here"
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "THSS is a password; do not explain"
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "hearty, western dialect",
+   "register_shift": null,
+   "idiom_or_pun": "ちう = という; 〜けぇ / つかあさい = Okayama-style endings",
+   "subtext": null
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボンクラ = lunkhead, dim",
+   "subtext": "融通の聞かない = can't bend, rigid"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ツレ = buddy / companion: keep neutral and match existing 'buddy'",
+   "subtext": null
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仔犬様様 = thanks to the puppy",
+   "subtext": null
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he suspects he already told this; do not drop the question"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

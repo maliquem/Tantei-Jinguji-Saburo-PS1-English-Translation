@@ -1,0 +1,125 @@
+{
+ "summary": "Night, outside the agency. Jinguji (in one branch just back from Bar Kasumi) smokes, stews over Oomori's lies, and weighs going up to Youko, whose phone report of a photo of a woman he has not yet seen he is waiting to hear, or dropping into the bar.",
+ "tone_profile": "Jinguji alone, dry and tired; self-mocking about smoking and the bar.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "weary, a little guilty",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "015",
+   "mood": "idle looking at the street",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "039",
+   "mood": "smoking and brooding on the case",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "084",
+   "mood": "item and memo descriptions (mostly ready)",
+   "pacing_hint": "neutral"
+  },
+  {
+   "start_line_id": "085",
+   "end_line_id": "093",
+   "mood": "resolve to go up and hear Youko",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "107",
+   "mood": "temptation of Bar Kasumi",
+   "pacing_hint": "wry"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. He stands on the street below the agency; the office window is lit and he sees a figure he takes for Youko (008).",
+  "He knows only by phone that Youko got a photo of a woman (027, 058, 091). He has not seen it and does not know the woman is Oomori. 059 and 092 are 'if'. Do not name Oomori as the woman in the photo here.",
+  "Oomori: much to doubt in her statement but no proof it is a lie (019-021); the 'mysterious woman' holding the key is not yet pinned on her (030-031).",
+  "The agency is up a staircase (088, 090, 093).",
+  "In one branch he has just been to Bar Kasumi (002-003) and feels guilty; in another he is only tempted (095-098). 106: he was in the bar only a short while ago.",
+  "The memo is Fujisawa's note with Oomori's address (Royal Hills, Shibuya Ward, fairly near Bun'ei University). The pack is empty; spare cigarettes are in the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The guilt is about stopping at the bar while Youko works."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "顔が利く = is known and has some pull",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煮詰まる here means stuck, at an impasse (not 'nearing conclusion')",
+   "subtext": "'One step short, and I'd hit a wall.'"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He heard of the photo by phone; he has not seen it."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あきらめが悪い: he cannot give up smoking (after 038 'enough'). Ready text covers it."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hypothetical: only IF the woman is Oomori."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "例の女 = the woman we are after, behind it all",
+   "subtext": "Tentative: 'could she be the same woman?'"
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-justification, with a joke against himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

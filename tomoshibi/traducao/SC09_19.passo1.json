@@ -1,0 +1,452 @@
+{
+ "summary": "Morning at the Bauer house in Vienna. Jinguji smokes, looks at the room, the household and his team, chats with each, and assigns the day's search orders to Youko, Masataka and Charlotte (who drives), or sends Masataka to stay with Shouka. Most boxes are variants by day (day 1 to 3 of the Vienna search) and by what the player already did; they are not read in sequence across branches.",
+ "tone_profile": "Warm, dry morning calm; Jinguji relaxed with the household and brisk when giving orders; light teasing with Masataka and Youko; tension rising under it because time is short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "relaxed, wry",
+   "pacing_hint": "short smoking asides, living-room narration"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0048",
+   "mood": "neutral, menu",
+   "pacing_hint": "inventory descriptions"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0297",
+   "mood": "businesslike, concerned",
+   "pacing_hint": "Jinguji gives orders; Youko answers politely; clear who goes where and by what means"
+  },
+  {
+   "start_line_id": "0298",
+   "end_line_id": "0331",
+   "mood": "quiet, setting out",
+   "pacing_hint": "leaving the house, goodbye to Shouka, Charlotte ready"
+  },
+  {
+   "start_line_id": "0332",
+   "end_line_id": "0420",
+   "mood": "easy, friendly",
+   "pacing_hint": "small talk with Alfred and Masataka; mild comedy about the detective"
+  },
+  {
+   "start_line_id": "0421",
+   "end_line_id": "0468",
+   "mood": "gentle, hopeful",
+   "pacing_hint": "Shouka recovering, wants them careful"
+  },
+  {
+   "start_line_id": "0469",
+   "end_line_id": "0520",
+   "mood": "warm, a little worried",
+   "pacing_hint": "Youko: base at Michaelerplatz, bed vs sofa joke, worry about Mutsumi"
+  }
+ ],
+ "invariants": [
+  "The group is searching Vienna for Iwatani (and Mutsumi, whom he has with him). Hotel Astoria: 'probably staying there' (0089 ff.) vs 'has already checked out' (0111 ff.) are separate branches; keep each as stated.",
+  "Base point is Michaelerplatz: split up there in the morning, meet there at night; Charlotte drives them between the house and the square and takes part in the search (told to Youko in 0494 to 0500).",
+  "Orders are given to Charlotte in the car, not in the house (0297, and in SC09_20).",
+  "'Ticket' (チケット) stays 'ticket': Jinguji only guesses it may be a concert ticket (0212, concert halls) or a transport ticket (0229, Vienna airport, plane ticket). Do not decide which.",
+  "Shouka has been discharged from hospital (somewhat by force) and is recovering at the house; Jinguji tells Masataka to stay with her so she is not agitated (0134 to 0138). Masataka is glad.",
+  "Masataka speaks German (0129, 'seems able to') and is told to be careful because this is abroad and unpredictable.",
+  "The detective who stayed at Shouka's hospital is unnamed in 0390 to 0403 (Masataka dreads him); he is Stefan by 0410. Jinguji plans to see him himself.",
+  "Jinguji has low blood pressure (mornings are hard); Masataka is said to be immune to it (0369).",
+  "Alfred is the narrator-side ally 'Fred'; he leaves for work (the police station) at the same time as the group; the case is close to its climax on his side too.",
+  "Youko calls Jinguji 'Boss' (先生); Jinguji calls her 'Youko'; the sofa line (0507 to 0514) refers to Jinguji sleeping on the office sofa in Japan.",
+  "Smoking: spare Marlboro cartons from Japan are kept in this living room (0009, 0010).",
+  "The fixed echo 'I lit a cigarette.' and other prepared lines are not to be altered."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "既に皆起きていて = 'everyone was already up' (the household, no count)",
+   "subtext": "He is the last to get up; see 0347."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "四人 = four people, unnamed",
+   "subtext": "Do not name who; four of the household/team."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今日こそ = 'today for sure'",
+   "subtext": "Frustration after days without finding Iwatani; same pressure in 0036."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "日本だろうが / オーストリアだろうが = 'whether Japan or Austria'",
+   "subtext": "Dry smoker's joke; pleasure the same everywhere."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "plain, boss to assistant",
+   "register_shift": null,
+   "idiom_or_pun": "言葉の問題もない = 'language is no problem'",
+   "subtext": "Youko speaks several languages."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "睦美 said bare",
+   "subtext": "Name only, no honorific; he is talking about a woman he knows; Mutsumi, not Ms. Ichikawa, here."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko / team",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "おそらく…と思われる = hedge",
+   "subtext": "Only a guess that Iwatani is at Hotel Astoria; do not state it as fact."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko / team",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "チェックアウトしてしまった = 'has already checked out'",
+   "subtext": "Stated as fact in this branch (opposite to 0089)."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "plain, big-brother",
+   "register_shift": null,
+   "idiom_or_pun": "ようだし = 'seems you can'",
+   "subtext": "He is not sure Masataka's German is good; the 'not worried, right?' is half a test."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "祥香の怪我にさわる = 'aggravate Shouka's injury'",
+   "subtext": "A flurry of departures could stress her; the real intent is to keep Masataka calm and by her side too (0138)."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko / team",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "チケット = ticket (concert or transport)",
+   "subtext": "Guess only (かもしれん); keep 'ticket' ambiguous until he names the kind."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "warm, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassuring her she will be alone for a while; no formal tone."
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "大船に乗った気持ち = 'feel as safe as on a big ship'",
+   "subtext": "Idiom: rest easy, leave it to us."
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": "ふふ = small laugh",
+   "subtext": "Series rule: Hee hee."
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "浮かれすぎる = 'get carried away'",
+   "subtext": "Masataka will be happy to be with Shouka; mild teasing, not a scolding."
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "わかってますよう = drawn-out 'I know, I know'",
+   "subtext": "Sulky and sheepish, like a kid told off."
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足を引っ張る = 'drag (him) down'",
+   "subtext": "Fred's investigation depends on Jinguji's progress."
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一瞬で寝ちまった = 'went out like a light'",
+   "subtext": "Colloquial; dropped off at once."
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寝ていた = 'was asleep'",
+   "subtext": "He was the last to wake; applies to all branches that reuse it."
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "署 = the police station where he works",
+   "subtext": "Alfred is going to work; he will ride with them only part of the way."
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "大詰め = final stage",
+   "subtext": "His own case is near its end."
+  },
+  {
+   "line_id": "0362",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "背水の陣 = fighting with the river at one's back",
+   "subtext": "No line of retreat; do not translate literally."
+  },
+  {
+   "line_id": "0365",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual, self-address",
+   "register_shift": null,
+   "idiom_or_pun": "弱気になっちゃいかん",
+   "subtext": "He tells himself not to lose heart; not addressed to Jinguji."
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "シャルロッテが何か話がある = Charlotte has something to say",
+   "subtext": "Sets up the garden talk in SC09_20 (she wants to ask something)."
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "刑事 = the police detective at Shouka's hospital",
+   "subtext": "Unnamed here; Masataka's 'that person' is Stefan (0410)."
+  },
+  {
+   "line_id": "0393",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "苦虫を潰したような顔 = 'a face like he chewed a bitter bug'",
+   "subtext": "Idiom: sour, grimacing face."
+  },
+  {
+   "line_id": "0395",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "相手にしてくれない = 'won't give me the time of day'",
+   "subtext": "Stefan ignores him, which stings."
+  },
+  {
+   "line_id": "0399",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一癖も二癖もある = 'has one or two quirks'",
+   "subtext": "Idiom: a tough, difficult character."
+  },
+  {
+   "line_id": "0405",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "バリバリ = full speed",
+   "subtext": "Over-eager; Jinguji answers with a warning."
+  },
+  {
+   "line_id": "0408",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "その一言が心配",
+   "subtext": "The reassurance itself is what worries him."
+  },
+  {
+   "line_id": "0420",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": "救いに = 'to save/rescue'",
+   "subtext": "He speaks as if Iwatani needs saving; do not make it a judgment of guilt."
+  },
+  {
+   "line_id": "0424",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無理矢理退院した = 'left hospital by force'",
+   "subtext": "Shouka's early discharge was pressed through; she did well after all."
+  },
+  {
+   "line_id": "0426",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自分の体調とは裏腹に",
+   "subtext": "Her body is improving, yet she is worried about the stalled search."
+  },
+  {
+   "line_id": "0446",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": "ふっ / ふふっ",
+   "subtext": "Small laugh: Hee hee."
+  },
+  {
+   "line_id": "0452",
+   "resolved_subject": "Shouka",
+   "addressee": "all",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "特に正隆くん = 'especially Masataka'",
+   "subtext": "Fond teasing."
+  },
+  {
+   "line_id": "0454",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual-earnest",
+   "register_shift": null,
+   "idiom_or_pun": "火の中水の中 = 'through fire and water'",
+   "subtext": "Idiom: I'd go through anything for you; he drops the honorific for her."
+  },
+  {
+   "line_id": "0462",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She felt lonely yesterday and is now ashamed of it; not complaining any more."
+  },
+  {
+   "line_id": "0481",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slept so well she forgot for a moment she was in Austria."
+  },
+  {
+   "line_id": "0494",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "基点 = base point",
+   "subtext": "Michaelerplatz is the meeting and dispersal point."
+  },
+  {
+   "line_id": "0507",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ソファで寝る = sleeping on the sofa",
+   "subtext": "Refers to the office sofa in Shinjuku; she wants him to keep sleeping in a bed."
+  },
+  {
+   "line_id": "0511",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Remember that after we're back in Japan.'"
+  },
+  {
+   "line_id": "0512",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "plain, joking",
+   "register_shift": null,
+   "idiom_or_pun": "余計な事を言ってしまったようだ",
+   "subtext": "Mock regret at having said it."
+  },
+  {
+   "line_id": "0518",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "岩谷さん / 睦美さん",
+   "subtext": "Mr. Iwatani, Mutsumi; she fears for Mutsumi given Iwatani's state of mind."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

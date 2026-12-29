@@ -1,0 +1,54 @@
+{
+ "summary": "Jinguji coughs up blood after one more deep drag, loses consciousness and imagines Youko scolding him about smoking.",
+ "tone_profile": "Quiet, stunned, almost tender; sudden ugliness then fading.",
+ "beats": [
+  {
+   "start_line_id": "SC18_08_0000",
+   "end_line_id": "SC18_08_0004",
+   "mood": "sudden shock",
+   "pacing_hint": "short, abrupt, then slower"
+  },
+  {
+   "start_line_id": "SC18_08_0005",
+   "end_line_id": "SC18_08_0008",
+   "mood": "fading, memory of Youko",
+   "pacing_hint": "slow, trailing"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, past tense.",
+  "Youko's imagined line: smoking too much is bad for the body; she calls him Boss.",
+  "This is a bad-end moment: he passes out, no one rescues him in the text.",
+  "Keep {d2} and {d0} marks around the imagined line."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC18_08_0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wondering if this is what losing consciousness is like."
+  },
+  {
+   "line_id": "SC18_08_0006",
+   "resolved_subject": "Youko (imagined)",
+   "addressee": "Jinguji",
+   "register_level": "polite, scolding",
+   "register_shift": "Youko calls him 先生, which is Boss in this series.",
+   "idiom_or_pun": null,
+   "subtext": "Her usual warning; the 『』 mark remembered speech."
+  },
+  {
+   "line_id": "SC18_08_0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Memory image: Youko laughing and frowning at once."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

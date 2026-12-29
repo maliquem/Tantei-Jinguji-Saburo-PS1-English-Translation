@@ -1,0 +1,387 @@
+{
+ "summary": "Youko, on the day Yuka first came to the agency, phones around: the office (the machine), the Boss as he looks into the job at the university, then Kumano, then Yuka's lab (and a prepared call in which they arrange to meet at the Bun'ei fountain), then address-book strangers. Jinguji answers kindly and a bit dry; Youko is shy and playful.",
+ "tone_profile": "Youko, warm, hesitant, a little shy; Jinguji short and dry but affectionate; Yuka teasing and sisterly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "self-conscious",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "279",
+   "mood": "light, domestic",
+   "pacing_hint": "phone dialogue, varying by branch; short turns"
+  },
+  {
+   "start_line_id": "280",
+   "end_line_id": "295",
+   "mood": "amused",
+   "pacing_hint": "brief, with a joke at the end"
+  },
+  {
+   "start_line_id": "296",
+   "end_line_id": "439",
+   "mood": "warm, teasing",
+   "pacing_hint": "short phone turns with Yuka, some already translated"
+  },
+  {
+   "start_line_id": "440",
+   "end_line_id": "711",
+   "mood": "playful",
+   "pacing_hint": "quick wrong-number scenes"
+  },
+  {
+   "start_line_id": "712",
+   "end_line_id": "723",
+   "mood": "flat",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. 先生 = Jinguji ('the Boss' in narration, 'Boss' in address).",
+  "Setting: 14 April, the day Yuka hires Jinguji. Jinguji has just left Yuka's lab and plans to wait for the suspicious person at Yuka's usual time of going home. Youko has just called Yuka and agreed to meet at the university.",
+  "Jinguji says 由香さん to Youko about the client: 'Ms. Nagata' per the address table, even when talking to Youko.",
+  "Youko tells him she is going to see Yuka; he says she should have come with him from the start (089).",
+  "Kumano mentions the series of disappearances ('Serial Disappearances', 288) as his reason for being busy.",
+  "Recorded voices and strangers are same-wording across variants.",
+  "S54_14/316-348 and 349-356 are already translated and fixed (the call that sets the meeting at the fountain)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She just left the office, so no one is there."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Boss is not back yet."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls as 'Youko' after he answers with もしもし."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "仕事のお話中 = in the middle of talking business",
+   "subtext": "She asks if he is with the client."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "研究室を出たところ = 'just stepped out of the lab'",
+   "subtext": null
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "不審人物 = the suspicious person",
+   "subtext": "He will pass the time, then watch Yuka's route home."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "よろしくお願いします = 'I'm counting on you'",
+   "subtext": "She says it as Yuka's friend."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry, teasing himself",
+   "register_shift": null,
+   "idiom_or_pun": "自由時間を満喫 = enjoying free time",
+   "subtext": null
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hope that doesn't happen': he doesn't want an urgent job."
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "最初から一緒に来ればよかった = 'you should've come with me in the first place'",
+   "subtext": "He means: if she wanted to see Yuka she could have come along."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "おごって下さいね = 'You're treating me, right?'",
+   "subtext": "Light tease."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "silent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His silence is a reluctant beat; keep it silent."
+  },
+  {
+   "line_id": "147",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She explains she called Yuka and arranged to meet."
+  },
+  {
+   "line_id": "177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks where she is and says they might cross paths in Shinjuku."
+  },
+  {
+   "line_id": "232",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "248",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "会わないな = 'we haven't bumped into each other'",
+   "subtext": null
+  },
+  {
+   "line_id": "250",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "gently scolding",
+   "register_shift": null,
+   "idiom_or_pun": "寄り道 = dawdling on the way",
+   "subtext": null
+  },
+  {
+   "line_id": "284",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "hurried, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening greeting of the station."
+  },
+  {
+   "line_id": "288",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "apologetic, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "連続失踪事件 = Serial Disappearances; 手が離せん = tied up",
+   "subtext": null
+  },
+  {
+   "line_id": "291",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "bluff, humorous",
+   "register_shift": null,
+   "idiom_or_pun": "様子見か = 'checking up on me?'; ちゃんと仕事しとる = 'I am working, don't worry'",
+   "subtext": null
+  },
+  {
+   "line_id": "294",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Exaggerated joke: disturbing Kumano would disturb Shinjuku's peace."
+  },
+  {
+   "line_id": "298",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = the Boss",
+   "subtext": "The Boss is probably planning the job with Yuka."
+  },
+  {
+   "line_id": "358",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "先生と大学で会っていた = Yuka was meeting the Boss at the university",
+   "subtext": "So she is not at home."
+  },
+  {
+   "line_id": "373",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She feared Youko would cancel."
+  },
+  {
+   "line_id": "383",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "冷やかし = teasing/just pestering",
+   "subtext": "Playful complaint at repeat calls."
+  },
+  {
+   "line_id": "387",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calling too often could harm the friendship."
+  },
+  {
+   "line_id": "409",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "どっか抜けてる = absent-minded",
+   "subtext": null
+  },
+  {
+   "line_id": "447",
+   "resolved_subject": "a woman (Minami household)",
+   "addressee": "Youko",
+   "register_level": "guarded, polite",
+   "register_shift": null,
+   "idiom_or_pun": "無言電話 = silent prank calls; うちはミナミ = 'this is the Minami house'",
+   "subtext": "She answers silently on purpose because of nuisance calls."
+  },
+  {
+   "line_id": "450",
+   "resolved_subject": "Youko",
+   "addressee": "the woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "御苑 = Misono, her surname",
+   "subtext": null
+  },
+  {
+   "line_id": "465",
+   "resolved_subject": "a recorded man",
+   "addressee": "caller",
+   "register_level": "comic recording",
+   "register_shift": null,
+   "idiom_or_pun": "出しすぎた歯みがき粉をチューブに戻す = putting squeezed-out toothpaste back in the tube",
+   "subtext": "Absurd excuse; keep the image."
+  },
+  {
+   "line_id": "467",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "ホラ吹き = a joker/fibber",
+   "subtext": null
+  },
+  {
+   "line_id": "481",
+   "resolved_subject": "a man (Suzuki)",
+   "addressee": "Youko",
+   "register_level": "gushing",
+   "register_shift": null,
+   "idiom_or_pun": "マリコちゃあん = sweetheart named Mariko, sing-song",
+   "subtext": "Mistakes her for his girlfriend."
+  },
+  {
+   "line_id": "484",
+   "resolved_subject": "Suzuki",
+   "addressee": "Youko",
+   "register_level": "sheepish",
+   "register_shift": null,
+   "idiom_or_pun": "ゴホン = cough; スズキ = Suzuki",
+   "subtext": null
+  },
+  {
+   "line_id": "486",
+   "resolved_subject": "Suzuki",
+   "addressee": "Youko",
+   "register_level": "embarrassed, muttering",
+   "register_shift": null,
+   "idiom_or_pun": "いらん恥かいた = 'what a needless embarrassment'",
+   "subtext": null
+  },
+  {
+   "line_id": "488",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "wistful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sad echo: she has no one; do not say more."
+  },
+  {
+   "line_id": "496",
+   "resolved_subject": "a woman (a cleaner's)",
+   "addressee": "Youko",
+   "register_level": "brisk shop voice",
+   "register_shift": null,
+   "idiom_or_pun": "キューキュー舎 = squeaky-clean pun in the shop name",
+   "subtext": "Keep a squeaky sound in the name."
+  },
+  {
+   "line_id": "498",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is the dry cleaner near her home."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

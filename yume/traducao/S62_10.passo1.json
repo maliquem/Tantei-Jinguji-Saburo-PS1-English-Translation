@@ -1,0 +1,35 @@
+{
+ "summary": "Newspaper (a sports paper with today's horse-race marks) and the closet.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "reflective",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "009",
+   "mood": "neutral, wry",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "A sports paper with pen marks predicting today's horse races; no other newspapers; despite being ravaged by PCD he kept some sanity.",
+  "Closet: same as S62_09."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＰＣＤに犯されていた",
+   "subtext": "犯されて is a typo for 侵されて: 'ravaged / poisoned by PCD'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

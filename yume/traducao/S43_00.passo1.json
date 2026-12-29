@@ -1,0 +1,78 @@
+{
+ "summary": "Youko narrates the same arrival as S42_00: back in Tokyo at dusk, the old man tells them Noda left with 'his sister' on his back; marina; Kobayashi's report; Youko's anxious thoughts about Jinguji, the sky, the sea, the surroundings; they split up to search the park.",
+ "tone_profile": "Youko: worried, hesitant, soft self-questions, gentle resolve. Dialogue is word-for-word S42_00.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "dread, then tense",
+   "pacing_hint": "same as S42_00"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "087",
+   "mood": "anxious, hopeful",
+   "pacing_hint": "slow inner thoughts"
+  },
+  {
+   "start_line_id": "088",
+   "end_line_id": "097",
+   "mood": "determined",
+   "pacing_hint": "short orders"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Dialogue (002-008, 014-031, 063-066, 092-095) must match S42_00 word for word (small dot differences in the original are not meaningful).",
+  "The old man's 'sister' is his belief; Miki is the girl carried.",
+  "Youko wants to stop Noda and be kind to him (011-012, 069, 078): 'stop him' for his sake.",
+  "Youko does not know where Noda and Miki are; Jinguji orders her to contact him and not act alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Noda (and 'the sister' = Miki)",
+   "addressee": "Jinguji and Youko",
+   "register_level": "polite, homely",
+   "register_shift": null,
+   "idiom_or_pun": "see S42_00/003",
+   "subtext": "Follow S42_00 exactly."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "soft thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I felt the same as Boss' = they both want to stop Noda."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko about Noda",
+   "addressee": null,
+   "register_level": "soft thought",
+   "register_shift": null,
+   "idiom_or_pun": "'stop him' as a favour to him",
+   "subtext": "Wants to save him, not catch him."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Youko about Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wonders whether he feels what she feels."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She still trusts Noda's conscience: pre-confrontation hope, do not foreshadow."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

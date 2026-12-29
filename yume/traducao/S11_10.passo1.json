@@ -1,0 +1,85 @@
+{
+ "summary": "Yuka's room. Miki sees Youko looking over it, talks about how little Yuka keeps at home (her research is all at the university), and feels the emptiness. Youko concludes nothing new can be found here, since Jinguji searched it thoroughly yesterday.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. Sadder than the living-room block; jokes (sushi as a worry fee) cover the ache.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "wistful, tender",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "045",
+   "mood": "practical dialogue",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "081",
+   "mood": "heartsick, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "082",
+   "end_line_id": "090",
+   "mood": "menu; interrupted answer",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "Yuka's room is very tidy and bare; only one memo was found (049).",
+  "Yuka keeps her chemistry research at the university lab, not at home; her rule: work is work, home is home (072).",
+  "Miki looked in the drawers before and took nothing; she wonders whether to confess (017-018, 031).",
+  "Jinguji searched the room thoroughly the day before."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A small joke: she sees Youko scanning the room and remembers she is a detective's assistant."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, mild",
+   "register_shift": null,
+   "idiom_or_pun": "学校 = the university where Yuka works, not a school.",
+   "subtext": null
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "心配料 = a made-up 'worry fee' (like a service fee); all-you-can-eat sushi as payment.",
+   "subtext": null
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice, scolding herself",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shown when the player tries to choose a destination while Youko has just asked a question: Miki thinks, 'she is in the middle of asking me something'; rude to walk off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

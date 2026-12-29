@@ -1,0 +1,303 @@
+{
+ "summary": "Jinguji narrates optional phone calls on the day Murooka is in custody. Branches: Youko (office line or cell), Yodobashi Station and Kumano, Miki's home, then idle dials of stored numbers. Youko reports she has learned about a woman who met Kawashima and got a photo; Jinguji reports he spoke with Associate Professor Oomori, who may or may not be the woman behind Murooka. Murooka was not carrying PCD, which Jinguji hesitates to tell Miki.",
+ "tone_profile": "Jinguji, dry and clipped, restless. Warm and careful with Youko, wry with Kuma, quietly protective of Miki. The stray-number gags are light comedy; the Youko/Oomori/photo exchange is the one plot-heavy stretch.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "330",
+   "mood": "restless, then purposeful",
+   "pacing_hint": "Youko exchanges are short; 108-124 and repeats (142-150, 285-324) carry the news and should read the same each time"
+  },
+  {
+   "start_line_id": "331",
+   "end_line_id": "426",
+   "mood": "wary, procedural",
+   "pacing_hint": "Kumano's answers are bluff and brief; Jinguji decides not to follow the police path"
+  },
+  {
+   "start_line_id": "427",
+   "end_line_id": "509",
+   "mood": "worried, tender",
+   "pacing_hint": "Miki calls go unanswered; choices on where she is; he is unsure whether to tell her about PCD"
+  },
+  {
+   "start_line_id": "510",
+   "end_line_id": "829",
+   "mood": "comic, drifting",
+   "pacing_hint": "stored-number gags, each a short complete scene, then a tired quit"
+  },
+  {
+   "start_line_id": "830",
+   "end_line_id": "841",
+   "mood": "functional",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, past tense; present only for direct thought. Youko says 'Boss'; he says 'Youko'. Youko says 'Inspector Kumano'; Jinguji says 'Kuma'.",
+  "The office is next door to where he is in the 0-line branches; he is in Shinjuku or at Bun'ei University in others. Never say he is at the agency unless the box says so.",
+  "Jinguji says he spoke with 'someone of interest' (261) or with 'an interesting woman' (108, 289), Associate Professor Oomori of Bun'ei (110, 291). He has no proof she is the woman Kumano says gave Murooka his orders; Youko's 111 is a guess and his 112 says there is no proof, he cannot rule her out (113).",
+  "Youko learned about the woman who had been meeting Kawashima and also obtained a photo of someone who looks like her; details wait until he is back at the office (118-124).",
+  "Kumano says the police will put all effort into the woman behind Murooka and are combing Murooka's associates; Jinguji reasons that doing the same would add nothing (363-364). Kumano warns him not to go off alone and to report to him (365-366).",
+  "Murooka was not carrying PCD (466, 475). In 466 Jinguji wonders whether to tell Miki; in 475 he fears she is disappointed (she may already know). Keep the two as written.",
+  "Yuka lies asleep in hospital; Miki may be at her side (463).",
+  "Youko's phone being off or out of range means she is driving (218). Voicemail lines, 'not in service' lines and Youko's 'Hello, Misono speaking' are fixed.",
+  "The 'whoever gave the orders' is 'a woman' by now: Kumano's phrase 室岡の背後で指示を出している女 = 'the woman behind Murooka giving the orders'.",
+  "Repeated boxes (=) must be identical in English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He worries Youko may already have left while he dawdled."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is about to go out; 015 gently nudges him to get moving once he has reached a stopping point."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "由香はどんどん…… = Yuka (getting worse) every minute",
+   "subtext": "Trails off; do not complete the sentence."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "確信とは言えない = I can't call it certain",
+   "subtext": "'A woman who bothers me', not 'a suspect'."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "助教授 = associate professor",
+   "subtext": "He has mentioned Oomori before ('以前話した事があるだろう')."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question, not a claim: 'Is she the woman Inspector Kumano said was giving the orders…?'"
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "……か、どうかの確証はない = no proof either way",
+   "subtext": "He picks up Youko's sentence and denies it."
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A woman who met Kawashima; no name, no description."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その女性らしき人物 = someone who looks like that woman",
+   "subtext": "Hedge: the photo is of a person who may be her."
+  },
+  {
+   "line_id": "148",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Combine his lead with her findings."
+  },
+  {
+   "line_id": "232",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is at Bun'ei University, looking for people who know about Yuka and Kawashima."
+  },
+  {
+   "line_id": "234",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kawashima's apartment, then his part-time job; she is investigating his private life."
+  },
+  {
+   "line_id": "261",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一人気になる人物 = a person who bothers me",
+   "subtext": "No gender, no name at this point."
+  },
+  {
+   "line_id": "340",
+   "resolved_subject": "男の声 at the station",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano said he is heading to the agency; Jinguji is surprised ('To my place?')."
+  },
+  {
+   "line_id": "376",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He missed the agency's famous coffee: he went to the agency, then left before drinking any."
+  },
+  {
+   "line_id": "365",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "抜け駆けはなし = no going ahead of us",
+   "subtext": "Friendly warning."
+  },
+  {
+   "line_id": "369",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He ends the call."
+  },
+  {
+   "line_id": "442",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leads into the four choices (Shopping, Asleep, Nursing Yuka, On a Date); 446 doubts 'shopping'."
+  },
+  {
+   "line_id": "455",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まさか = surely not",
+   "subtext": "A joke at his own worry: Miki on a date."
+  },
+  {
+   "line_id": "466",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「ＰＣＤ」 brackets are emphasis, not quotes",
+   "subtext": "No quote marks in English. The question is whether telling Miki would hurt her."
+  },
+  {
+   "line_id": "498",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "短縮されたボタン = speed-dial key",
+   "subtext": null
+  },
+  {
+   "line_id": "517",
+   "resolved_subject": "man on a wrong number",
+   "addressee": "his father, he thinks",
+   "register_level": "casual, cheery",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is thirty and wonders if he sounds old (523)."
+  },
+  {
+   "line_id": "531",
+   "resolved_subject": "woman on a wrong number",
+   "addressee": "a friend named Michiko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "店長に誘われちゃった = the manager asked me out again",
+   "subtext": "She is chattering about a manager hitting on her, then turns on him."
+  },
+  {
+   "line_id": "559",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man who answers",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He gives his name and asks whether the man knows him."
+  },
+  {
+   "line_id": "562",
+   "resolved_subject": "Inoue",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A former client from Otsuka (a real district); he found his dog years ago."
+  },
+  {
+   "line_id": "563",
+   "resolved_subject": "Jinguji",
+   "addressee": "Inoue",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "スコッチテリア = Scottish terrier",
+   "subtext": null
+  },
+  {
+   "line_id": "564",
+   "resolved_subject": "Inoue",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "シーちゃん = the dog's name, Shii",
+   "subtext": "No 'chan'; keep it a plain dog name."
+  },
+  {
+   "line_id": "571",
+   "resolved_subject": "carrier recording",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Number changed due to moving; new number follows (cut)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

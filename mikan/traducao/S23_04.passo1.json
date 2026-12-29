@@ -1,0 +1,375 @@
+{
+ "summary": "Narrator Yono. In Gotou's private room he bluffs that he knows Gotou had an illegal transplant; Gotou denies ordering the attack, blames the Okayasu-gumi, and confesses how he met Okayasu three years ago, took 30% kickbacks, and bought a liver for 100 million yen. He does not know who at Toua hospital is involved. Yono falsely promises not to publish his name, demands evidence within a few days and a 3-day deadline, then leaves; Gotou phones someone in panic.",
+ "tone_profile": "Yono: cold, controlled, sarcastic; Gotou: pompous, then frightened, whining and evasive.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "confrontational",
+   "pacing_hint": "tense, threat then retreat of the secretary"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "037",
+   "mood": "bluff, then forced confession",
+   "pacing_hint": "quick exchanges, Gotou cracks"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "061",
+   "mood": "confessional, defensive",
+   "pacing_hint": "long monologue in boxes; slow, self-justifying"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "077",
+   "mood": "cold interrogation, moral disgust",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "078",
+   "end_line_id": "095",
+   "mood": "ominous, resolved",
+   "pacing_hint": "closing beat plus filler look text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono. Gotou speaks to Yono with 私 (formal); on the phone at 083 he says 'わし' (his private register).",
+  "Gotou is in a wheelchair (S10_09 and later scenes depend on it); box 093 shows him turning it deftly.",
+  "Yono BLUFFS about the transplant (box 019-020 'カマをかけた'), and Gotou admits it; Yono LIES when he promises not to reveal Gotou's name (075).",
+  "Gotou's own claim: he did not order the attack on Yono's son; the Okayasu-gumi acted on their own.",
+  "Numbers: met Okayasu 3 years ago; 30% of profits; several tens of millions of yen per month (数千万); 100 million yen (１億) for the liver; evidence within 2-3 days; Yono's deadline 3 days.",
+  "Okayasu told Gotou only after the operation that one of his 'imported goods' was a transplanted liver; Gotou says he does not know which Toua person is involved (not whether Tanigawa is).",
+  "Yono earlier heard from Gotou that he was on friendly terms with Tanigawa (064-065 'この前僕に話してましたね').",
+  "Okayasu's given name is 仁 (reading Jin vs Hitoshi unconfirmed; use the locked 'Hitoshi Okayasu' only if the term list says so).",
+  "Slogan in 023 is Gotou's campaign slogan, quoted in Yono's sarcasm.",
+  "Yono's family (Yukie, Mamoru) are hurt/in hospital; he plans to visit them (082)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "gruff, imperious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'取材にしては失礼じゃないか' = even for an interview, this is rude."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Gotou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ドスが利いている",
+   "subtext": "A menacing, low growl of a voice that sounds more like a yakuza than a Diet member."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "politely sarcastic (です/ますね)",
+   "register_shift": "polite threat",
+   "idiom_or_pun": null,
+   "subtext": "Threat that Gotou's yakuza ties will become public."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "mock-polite",
+   "register_shift": null,
+   "idiom_or_pun": "国会議員の先生",
+   "subtext": "'先生' here is ironic deference to a Diet member; the sentence continues in 011 (voters would hear about it); box 010 has no closing bracket in the source: it runs on."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "curt request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Alone, please / We talk alone': he wants the secretary out. The 'man' in 015 is the secretary."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "cold, polite",
+   "register_shift": null,
+   "idiom_or_pun": "強請りやタカリ",
+   "subtext": "'I'm not after blackmail or shakedown money.' Ironic, since he is applying pressure, but he wants information, not cash."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "カマをかける",
+   "subtext": "He fishes with a bluff; Yono did not actually know about the transplant."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Gotou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あながち間違っていなかった",
+   "subtext": "The bluff turned out to be not far from the truth: Gotou reacts as if guilty."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "bitterly sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "『子供たちに明るい未来を！』",
+   "subtext": "Throws Gotou's campaign slogan back at him: a man who had someone target his son talks of a bright future for children."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "outraged",
+   "register_shift": null,
+   "idiom_or_pun": "冗談じゃない",
+   "subtext": "'Preposterous / Don't be ridiculous!', an outraged denial, not a joke."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "the Okayasu-gumi",
+   "addressee": "Yono",
+   "register_level": "pleading",
+   "register_shift": null,
+   "idiom_or_pun": "勝手にやった",
+   "subtext": "They did it on their own initiative without his say-so (he disclaims responsibility)."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I thought so' for the yakuza tie; 030 shows the new fact is that the yakuza is specifically the Okayasu-gumi (he knew the gang attacked them, but not that Gotou's partner was them)."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "enraged, wounded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You tricked me! Didn't you know everything already?!'"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "cool, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'But in the end, I did find out', icy: his trick worked, so now he does know."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "gruff, pompous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'丘安仁、つまり、丘安組の組長' = Okayasu Jin, in other words the boss of the Okayasu-gumi; three years ago."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Okayasu",
+   "addressee": "Gotou",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "便宜を図る / 謝礼",
+   "subtext": "'Do favors/ease the way' for his goods; 30% of the profit as a 'thank-you fee' (kickback)."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Okayasu",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'食材' = foodstuffs: the cover story; Gotou says Okayasu claimed to import food from Murson."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "数千万",
+   "subtext": "'数千万' = several tens of millions of yen (not 'millions'); 'monthly windfall' beyond normal."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "polite, probing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You had no idea at all what was being traded at Harumi?'"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "defensive",
+   "register_shift": null,
+   "idiom_or_pun": "一も二もなく",
+   "subtext": "Jumped at it without a second thought; 'I'm no fool': he knew it was probably illegal."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Close to becoming a minister' (大臣)."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Okayasu",
+   "addressee": "Gotou",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "言いおった",
+   "subtext": "'言いおった' is contemptuous. 'One of the goods he imports was a transplanted liver' = the liver came from a smuggled person; he does not say so."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "resigned",
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザの本領を発揮",
+   "subtext": "The yakuza showed their true colors; Gotou could not refuse."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "polite, deductive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reasoning: someone at Toua must know and keep trading."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "polite, pressing",
+   "register_shift": null,
+   "idiom_or_pun": "一枚噛む",
+   "subtext": "'Who at Toua had a hand in this?'"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Gotou",
+   "addressee": null,
+   "register_level": "narration, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'仲間' = his associates/accomplices (Tanigawa etc.); he cares only for his own position."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Gotou",
+   "addressee": null,
+   "register_level": "narration, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "権力という魔物に魅入られた",
+   "subtext": "'魔物' = demon: a man possessed by the demon called power; 'pitiful and ungainly/ugly'."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "cold, polite",
+   "register_shift": null,
+   "idiom_or_pun": "黒幕の一人",
+   "subtext": "'If you aren't one of the men behind this' -> hand over the evidence."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A promise Yono does not intend to keep (075 says so)."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "grudging, trailing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll manage the evidence within two or three days. Don't forget your promise.'"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一方的に",
+   "subtext": "He just tells Gotou his contact number and leaves, not asking."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As I told Youko': he told her earlier he would see Yukie and Mamoru."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Gotou",
+   "addressee": "unnamed person on the phone",
+   "register_level": "panicked",
+   "register_shift": "switches to わし",
+   "idiom_or_pun": null,
+   "subtext": "He phones someone (unnamed; probably Okayasu's side) to report: do not name the recipient."
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji (in thought)",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An apology to Jinguji for acting alone."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Gotou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "体に似合わない器用さ",
+   "subtext": "'Dexterity out of keeping with his body' = a heavy man handling the wheelchair deftly. Wheelchair must be kept."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Gotou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looks more like a real politician when rattled than when boasting."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

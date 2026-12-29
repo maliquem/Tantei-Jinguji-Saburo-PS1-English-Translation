@@ -1,0 +1,157 @@
+{
+ "summary": "Youko narrates, waiting at the agency. A recap (optional) recalls Murooka's statement that a woman ordered the staged murder-suicide, the search that led to Associate Professor Kyouko Oomori, and Miki's call about the break-in; the boss went to Miki's house. Youko waits by the phone, then Jinguji calls to say Miki is fine and is coming with her; Youko is to ask Inspector Kumano to come to the office. She phones Yodobashi Police Station and leaves a message.",
+ "tone_profile": "Youko narrating: calm, careful, soft inner worries; short sentences; polite on the phone.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "recap, dutiful",
+   "pacing_hint": "summary prose, steady"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "108",
+   "mood": "waiting, uneasy",
+   "pacing_hint": "small observations; repeat lines depend on the phone state"
+  },
+  {
+   "start_line_id": "109",
+   "end_line_id": "120",
+   "mood": "relieved, professional",
+   "pacing_hint": "brisk call"
+  },
+  {
+   "start_line_id": "121",
+   "end_line_id": "142",
+   "mood": "practical",
+   "pacing_hint": "call to the police station, message left"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). She calls Jinguji 先生 (Boss; 'the boss' in narration) and Miki 美貴ちゃん, Kumano 熊野さん, Yuka 由香.",
+  "Recap facts (002-009): Murooka's statement shows another person ordered the staged murder-suicide and that person is a woman; the true culprit is needed to get PCD; one woman fits the conditions: Kyouko Oomori, associate professor at Yuka's university; Miki phoned that someone ransacked her home; Jinguji went there.",
+  "Her 手帳 is the システム手帳 = organizer; the phone is her 携帯電話 = cell phone.",
+  "Jinguji's call (110-120): Miki is fine; he is bringing her to the office; Youko must ask Kuma to come. She leaves Kumano a message with a police-station colleague, not Kumano himself (126-142); the colleague says Kumano is away and will be back soon.",
+  "The desk is neat 'for once'; this contradicts nothing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "偽装心中 = 'staged / fake murder-suicide' (two dead); 他にいる事、それは女である事 = someone else, a woman."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "由香と川島の関係を知り得た女 = a woman who could have known about the Yuka-Kawashima relationship."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "真犯人の条件に当てはまる = fits the conditions for the real culprit."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "何者かに = by someone unknown; keep sex unstated."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今日は珍しく片付いている: wry comment on how long the tidiness will last."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Old-fashioned encyclopedias on CD; she loves reading books anyway."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brushing her hair back is her habit when thinking; repeated line."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone rings (！！); she realizes she has been on edge."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Youko",
+   "addressee": "caller",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answers as the agency, not knowing it is the boss."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "電話の声: unnamed voice, speaker is Jinguji; 俺だ = 'It's me.'"
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dials Kumano at Yodobashi Police Station."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Youko",
+   "addressee": "police officer",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊野警部 = Inspector Kumano."
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "Youko",
+   "addressee": "police officer",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives her full name, Youko Misono."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,44 @@
+{
+ "summary": "Youko stands at Shinjuku West Exit at night, looking at the bright sky and buildings, worried whether Oomori is already gone, then sets out for Yumenoshima Marina (or back to the office).",
+ "tone_profile": "Reflective, uneasy. City-at-night musing; no dialogue.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "uneasy, reflective",
+   "pacing_hint": "slow, descriptive"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "052",
+   "mood": "urgent",
+   "pacing_hint": "short thought variants; menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, alone, late at night at Shinjuku West Exit, on her way to the marina.",
+  "She hopes it may be needless worry (Kumano may already have Oomori), but goes anyway (026-027).",
+  "Choice 049: she follows the route in the travel guide to Yumenoshima Marina; choice 'Office' (050-052) is a turn-back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "取り越し苦労 = worrying needlessly",
+   "subtext": "She'd be glad if Kumano has already detained Oomori somewhere."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As the guidebook shows': the route to the marina is read from the travel guide."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

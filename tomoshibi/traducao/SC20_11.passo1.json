@@ -1,0 +1,84 @@
+{
+ "summary": "Character files of Shou Ikeda (Washizawa's man) and Daichi Miura (Gouzou's personal man).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0019",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Shou Ikeda: 26, Mar 20, type O. Daichi Miura: 45, Nov 10, type A. Both Kanto Meiji-gumi members.",
+  "Ikeda: Washizawa's subordinate, from Kanagawa; father a yakuza now in long-term prison; seeks the true way of the yakuza; grooms his eyebrows and mustache as yakuza aesthetics; dreams of rebuilding his father's gang while keeping the Meiji-gumi spirit.",
+  "Miura: Gouzou's personal man stationed at headquarters; 27 years in the Meiji-gumi, about six in prison in total; quiet but a storm when angry; ten years ago beat 17 armed men bare-handed; two daughters and a son; his wife leads the 'Sakura no Kai' of gang wives."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Ikeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "配下: a subordinate in Washizawa's following"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Ikeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "真のヤクザ道: the true way of the yakuza, his personal quest"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Ikeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヒゲ = mustache (series choice)",
+   "subtext": "美学: his personal aesthetic"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Miura",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "素手で十七人: 17 armed men beaten bare-handed; keep the number"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Miura's wife",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『桜の会』: a group name in quotes, e.g. Cherry Blossom Society",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

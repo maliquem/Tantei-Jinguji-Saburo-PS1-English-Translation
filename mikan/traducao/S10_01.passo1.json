@@ -1,0 +1,57 @@
+{
+ "summary": "Narrator: Yono (boku). Outside Soubunsha, where Ikegami worked. He thinks about Jinguji, resolves to finish the report, and notes that the floppy can only be read on Jinguji's PC. Menu/inventory boxes are fixed.",
+ "tone_profile": "Yono: earnest, reflective, longer sentences, grieving, resolved.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "sombre",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "011",
+   "mood": "resolute grief",
+   "pacing_hint": "reflective"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "019",
+   "mood": "practical",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "032",
+   "mood": "loss, inheritance of duty",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono, who now works at Soubunsha (he gave up freelancing).",
+  "Ikegami is dead; Yono refers to him as Mr. Ikegami and means to finish his report.",
+  "The mystery floppy was found in Ikegami's desk; it was made on Ikegami's private word processor, so Yono must read it on Jinguji's computer.",
+  "Yono trusts Jinguji because of his sorrow when told of Ikegami's death."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji knows the underside of society (social underworld) and is reliable."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "別れは成立していない = 'the parting has not taken hold/is not settled'",
+   "subtext": "He has not accepted the loss."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

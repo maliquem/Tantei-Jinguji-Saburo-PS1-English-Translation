@@ -1,0 +1,81 @@
+{
+ "summary": "Outside the Yodobashi Police Station, where Kuma works. Jinguji is out of cigarettes, remembers Miyoshi's habit of collecting odd things, and muses on the station and Shinjuku's problems. He recalls that the present job is a request from Kuma.",
+ "tone_profile": "Dry, observational; wry about traffic slogans and police business; slight humility about his own cases.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "idle",
+   "pacing_hint": "short menu and inventory"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "026",
+   "mood": "observational",
+   "pacing_hint": "short descriptive boxes"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "047",
+   "mood": "resolute",
+   "pacing_hint": "smoke breaks and case reasoning"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person.",
+  "Station is the Shinjuku/Yodobashi Police Station, covering all Shinjuku.",
+  "Youko told him he smokes too much; he concedes she may be right.",
+  "The job comes from Kuma (police commissioned him).",
+  "Miyoshi is a forensics officer who collects strange items (the pull tab).",
+  "The Thomas lead has gone nowhere; Sorada is next.",
+  "Gouzou Fuurin is the great boss of the Kanto Meiji-gumi."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko said so",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子君の言う通り = as Youko says",
+   "subtext": null
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "変な物を集めている = collects odd things",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気休め = mere consolation, false comfort",
+   "subtext": "The traffic-safety slogans are not just empty comfort, yet no day passes without an accident; a dry, half-ironic remark."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compared with Shinjuku's problems, his agency's cases might seem trivial."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The job came from Kuma; he must do it properly."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

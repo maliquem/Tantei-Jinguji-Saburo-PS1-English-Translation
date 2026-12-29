@@ -1,0 +1,70 @@
+{
+ "summary": "Back in Shinjuku at night, Jinguji stands in front of his office building; he may pop in to Bar Kasumi, look around, or go up to the office. Smoking lines vary: no cigarettes (spare pack at the office), or reflections on the cold wind, Austria's climate, and his resolve to uncover the whole case now that he too is going to Austria.",
+ "tone_profile": "Weary, dry, quietly resolved; a bit of self-mockery about staking out his own office; short past-tense sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "tired, wry",
+   "pacing_hint": "setting and smoking asides, each its own branch"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0051",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save menu"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0075",
+   "mood": "quiet, settled",
+   "pacing_hint": "descriptions and entrance choices"
+  }
+ ],
+ "invariants": [
+  "Smoking lines: out of cigarettes in one branch (a spare pack at the office); the last-cigarette line (0016) means last one outside before going in.",
+  "0009-0014: He wonders about Austria's weather at this time of year; he never imagined that he himself (俺まで) would go; and since he is going, he will make the whole case clear.",
+  "0057: Bar Kasumi is his regular bar, he has gone there for years since moving here (ready, ⇒).",
+  "0063: skips Bar Kasumi in some branches since he already told Kasumi about the Austria trip (0063) or went just before (0066).",
+  "0068: Returning to the office ends his day's investigation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "かすれた電灯 = flickering/dim streetlamps"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何だろう = a typo/variant of なんだろう",
+   "subtext": "Casual musing"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺まで = even me",
+   "subtext": "Others have gone or are going before him; vague, do not name them"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already told her about the Austria trip"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

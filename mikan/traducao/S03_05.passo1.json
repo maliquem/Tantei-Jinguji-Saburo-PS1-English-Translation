@@ -1,0 +1,98 @@
+{
+ "summary": "On a bench away from the crowd, Youko learns the older woman is Hideko Sakai from Tohoku, in Tokyo to find her husband Kouichi, who went to work in the city last winter and vanished. A fellow worker saw someone like him in Shinjuku Station's underpass. She blames the waste plant where he worked, which ruined his health. Youko offers her agency's help, and walks her to the office. The older woman's branch covers the rice ball and the introductions.",
+ "tone_profile": "Gentle and warm, turning compassionate; Sakai's grief expressed in homey, run-on country speech.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "relief, calm",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "025",
+   "mood": "musing, guessing",
+   "pacing_hint": "slow; separate cases"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "044",
+   "mood": "compassion, grief",
+   "pacing_hint": "medium; many quotes run across boxes"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "060",
+   "mood": "warmth, light humour",
+   "pacing_hint": "medium; onigiri then introductions"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi).",
+  "The woman becomes Hideko Sakai (name given at 057); before that she is 'Older Woman', afterwards 'Sakai'.",
+  "Youko only guesses (011-013) that the waste plant touched her; she learns the facts from Sakai (035-038).",
+  "Sakai calls her husband 'Dad' (otou-chan), the wife's term for husband; Youko says 'your husband'.",
+  "Husband: went out to work in Tokyo last winter, contact lost; a man who came with him said he saw someone like him in the Shinjuku underpass.",
+  "The husband got sick after working at the waste plant; Sakai blames it.",
+  "Sakai has not filed a missing-person report.",
+  "Youko says she works at a detective agency and the Boss will probably do it cheaply (043).",
+  "Youko Misono and Hideko Sakai exchange names."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recalls news about the plant; sentence runs on to 012."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Sakai (the older woman)",
+   "addressee": "Youko",
+   "register_level": "rural, plain",
+   "register_shift": "'Dad' for her husband",
+   "idiom_or_pun": null,
+   "subtext": "Quote continues across several boxes."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Sakai",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Because he worked there' means her husband took a job at the plant, the cause of his illness."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Youko",
+   "addressee": "Sakai",
+   "register_level": "polite, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Promising a low price on the Boss's behalf is a kind white lie; she assumes he will agree."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Older Woman",
+   "addressee": "Youko",
+   "register_level": "rural",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Criticism of hurried Tokyo people; quote continues to 048."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Sakai",
+   "addressee": "Youko",
+   "register_level": "rural, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives her full name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

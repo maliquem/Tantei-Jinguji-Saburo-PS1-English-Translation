@@ -1,0 +1,79 @@
+{
+ "summary": "Narrator Kumano (washi), outside Yodobashi Police Station, about to search Central Park again for the lost attache case. Maeda, leader of the homeless in the underpass, calls him over. Kumano shows him Nakai's photo; Maeda says he has never seen the man, then reveals that three days ago a fellow resident found an attache case where a salaryman had taken his sleeping spot. Kumano asks him to lead the way to the underpass.",
+ "tone_profile": "Kumano voice: bluster and wry self-awareness, hopeful then electrified. Short spoken-style narration with a chuckle. Maeda: measured, courteous, cultivated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "weary, then startled",
+   "pacing_hint": "heavy steps, then a sudden call"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "029",
+   "mood": "wary hope, comic excitement",
+   "pacing_hint": "short look/menu boxes; Kumano's thoughts hit fast"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "036",
+   "mood": "eager, relieved",
+   "pacing_hint": "Maeda calm and exact, Kumano rushing"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi), first person, past tense; Jinguji is Jinguji-kun to him.",
+  "Kumano is looking for Nakai's attache case, a client job he took on; Nakai is the client who lost it.",
+  "Maeda was a former elite trading-company man, now leads the homeless in the underpass; his manner stays polite and measured.",
+  "Maeda does not recognize Nakai's photo; his lead is the case another resident found, which is probably among that man's belongings in the underpass.",
+  "A resident said a salaryman took his sleeping spot; he found the case there the next morning. Timing: sakiototoi (three days ago, not two)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano, thinking",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders what Maeda wants with him; not yet suspecting the case."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano, thinking",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "しめた = got it / this is it",
+   "subtext": "He guesses Maeda has news of the attache case."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Maeda",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda overheard Kumano at the reception desk mentioning the case, so he came after him."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Maeda",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "さきおとい = three days ago",
+   "subtext": "Hesitant opening ellipsis; story told secondhand about one of his people."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Case 1 of the station look: no case has been handed in; hope is slim."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "At the pier Somchai offers his old boat for the sampling trip. Yono notes the lifeless port; Somchai waits until he is ready and asks whether he has the gear.",
+ "tone_profile": "yono: sombre, determined; Somchai: plain, steady.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "setting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "014",
+   "mood": "Somchai's offer",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "042",
+   "mood": "downbeat observations",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "045",
+   "mood": "departure",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Somchai's boat is the only one at the pier; it is old, rusty but cared for.",
+  "Somchai asks if Yono is ready; if no, he waits; if gear missing, he suggests more tools; once ready, they leave.",
+  "The harbor has lost its life; the port's revival depends on Yono (042)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'村にあるのは そこにある私の船だけだ' = my boat is the only one left in the village."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question box; the following choices are Yes/No."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Yono (inner)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whether the port revives depends on Yono: self-imposed burden, not boasting."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

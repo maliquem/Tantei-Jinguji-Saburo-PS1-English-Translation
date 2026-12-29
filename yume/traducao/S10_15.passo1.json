@@ -1,0 +1,359 @@
+{
+ "summary": "Youko narrates the Bun'ei University library. Jinguji is questioned by Masuda, Yuka's labmate, who names a drug-addled dropout, Kawashima, as someone whose attentions troubled Yuka; Jinguji will look for him at the campus bicycle lot. Youko asks him to let Miki join the investigation; he agrees on condition that Miki stays with Youko at all times. Youko and Miki then search chemistry reference books for 'PCD' and find nothing. Youko notes the TNT naming pattern (mono, di, tri, tetra, penta) and floats, only as a hypothesis, that the P of PCD might be 'penta', five. Closing time ends the search.",
+ "tone_profile": "Youko narrating: warm, observant, hesitant; soft self-questions and worry for Miki and Yuka. Miki is quick, transparent, a little sulky when told to stay back. Jinguji is polite with strangers, short and dry with his team.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "hushed, watchful",
+   "pacing_hint": "quiet library; Youko and Miki side by side, eavesdropping"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "065",
+   "mood": "tense, careful",
+   "pacing_hint": "Jinguji questions Masuda; Masuda hesitant, then volunteers Kawashima"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "087",
+   "mood": "anxious, fond",
+   "pacing_hint": "Miki wants to join the case and shows every feeling on her face"
+  },
+  {
+   "start_line_id": "088",
+   "end_line_id": "168",
+   "mood": "studious, quiet",
+   "pacing_hint": "book search; the TNT prefix pattern; closing time near"
+  },
+  {
+   "start_line_id": "169",
+   "end_line_id": "204",
+   "mood": "earnest, then relieved",
+   "pacing_hint": "Youko and Miki ask Jinguji; his condition; Masuda interrupts"
+  },
+  {
+   "start_line_id": "205",
+   "end_line_id": "297",
+   "mood": "patient, restless",
+   "pacing_hint": "Youko and Miki talk while searching; Miki's outburst; the penta hypothesis"
+  },
+  {
+   "start_line_id": "298",
+   "end_line_id": "404",
+   "mood": "inward, resolved",
+   "pacing_hint": "Youko's thoughts, items, choice of where to go next"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). Jinguji is 先生 = 'Boss' in her mouth and 'the boss' in narration. Miki is 'Miki' to Youko and Jinguji. Yuka is 由香 (Yuka) for Youko and Miki.",
+  "The woman who approaches Jinguji is Masuda (益田). Her speaker plate reads 女子学生 (Female Student) until she gives her name inside 020. She overheard Jinguji, Youko and Miki talking about Yuka Nagata.",
+  "Masuda knows Yuka has been absent from the lab 'for the past few days' without notice; Jinguji says she has been missing 'three days' (三日前). Days since she vanished vary across scenes: keep as written.",
+  "Kawashima: a man with unwanted feelings for Yuka, rumoured to be on drugs and 'not right in the head', a dropout ('so I hear'), often seen at the campus bicycle lot. Masuda says he has not done anything to Yuka. Masuda doubts he could be the one following Yuka (mental state). Nobody has met him yet. Do not call him a stalker or the kidnapper.",
+  "Jinguji's condition for Miki joining: always act together with Youko. Youko and Miki therefore do not go after Kawashima.",
+  "Jinguji tells Youko and Miki he already looked around the library a little and found nothing. 'PCD' is never found in any book here.",
+  "PCD stays three bare letters. The only idea here is Youko's: by the mono/di/tri/tetra/penta naming pattern, P might be 'penta' = 5. It is a hypothesis; Youko and Miki both say it may not even be chemistry. Nobody mentions TCD or a drug.",
+  "Items: システム手帳 = Organizer (Youko's, with decisions list). Her cell phone is switched off in the library.",
+  "The library closes: an announcement is made; Youko and Miki have found nothing. Youko plans to tell the boss about the penta idea later."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko and Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生達 = Jinguji and Masuda, seen from a distance; the two of them listen in side by side as if they had agreed to."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate is 女子学生: she gives her name only in this line."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "三日前 = three days ago, said flatly; Masuda's 'several days' is vaguer. Keep each as written."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": "polite, guarded",
+   "register_shift": null,
+   "idiom_or_pun": "訳あって = 'for certain reasons'",
+   "subtext": "He gives no reason and does not say he is a detective; keep it vague, not 'on my own account'."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その男が由香さんに？ = 'That man, toward Ms. Nagata?', a check-back on the feelings she described, not an accusation that he went after her; Masuda answers that he does nothing."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": "casual-polite",
+   "register_shift": "のかい: a shade more relaxed and paternal than before",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": "polite, probing",
+   "register_shift": null,
+   "idiom_or_pun": "ちなみに / 参考までに: tentative, 'just for reference'",
+   "subtext": "He is testing whether Kawashima could be the person following Yuka (the original job). Keep it a question, not a theory."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji, in his absence",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Probably Miki rehearsing or muttering her plea while Jinguji is away (he returns at 076/078); not clearly said to his face. 072 breaks off: お姉ちゃん = 'my sister'."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "耳をかたむける / 顔中で聞き耳を立てる: Miki listens 'with her whole face'",
+   "subtext": "Fond and amused; 075 is the same joke: her thoughts show straight on her face."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "私と同じように = like Youko: Miki said she is bad at chemistry, as Youko is."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今のアナウンス = the closing-time announcement; Miki startles back to herself after reading with total focus."
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "四人 = Yuka, Miki, Youko and the boss (not named in the original). Cherry blossom is nearly over."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: no element is called PCD, but element symbols are Roman letters, so it looks similar. 126 lists symbols without O although 125 names oxygen: restore O (typo) so the lines agree."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "基 = a radical or functional group (a cluster of atoms that stays together)",
+   "subtext": null
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Tori = トリ romanised: English is 'tri'",
+   "subtext": "The pattern is mono, di, tri, tetra, penta. Use English spelling; TNT = trinitrotoluene, toluene with three nitro groups."
+  },
+  {
+   "line_id": "160",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "159: the person who raised a hand at them is Jinguji; 160 is Youko calling 'Boss' to him."
+  },
+  {
+   "line_id": "171",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": "casual",
+   "register_shift": "calls Yuka 由香 bare here, unlike 'Ms. Nagata' with Masuda",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "178",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "第三者 is gender-neutral: 'someone', 'they'. The ready ⇒ line uses 'he': change it to a neutral word (other groups reusing it too). 君達 = Youko and Miki."
+  },
+  {
+   "line_id": "186",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masuda comes up and speaks to Jinguji (the conversation Youko and Miki overhear in the other branch); he walks over to the bookshelves with her."
+  },
+  {
+   "line_id": "192",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "メモ = the PCD memo (the pink paper from Yuka's room), not the office memo. He means: the note nags at him, but he will look for Kawashima first."
+  },
+  {
+   "line_id": "197",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "childish, deflated",
+   "register_shift": "はーい: a reluctant, schoolgirl 'okay'",
+   "idiom_or_pun": null,
+   "subtext": "She wanted to go after Kawashima; 198 is her making the best of it ('we haven't found PCD yet')."
+  },
+  {
+   "line_id": "209",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "イモづる式 = one lead pulls up the next, like sweet potatoes on a vine",
+   "subtext": null
+  },
+  {
+   "line_id": "213",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "首突っ込む = stick my nose in",
+   "subtext": null
+  },
+  {
+   "line_id": "222",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not a real fear of him: she is nervous about asking permission."
+  },
+  {
+   "line_id": "238",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "angry, rough",
+   "register_shift": "そいつ: rude word for Kawashima; お姉ちゃん = 'my sister' to Youko",
+   "idiom_or_pun": null,
+   "subtext": "Her fear that Kawashima abducted Yuka. Keep it a guess."
+  },
+  {
+   "line_id": "239",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "めったな事言わないの = don't say reckless things",
+   "subtext": "243: Youko privately thinks Miki may be right and apologizes to her in her head."
+  },
+  {
+   "line_id": "249",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Masuda: she said he does not know what he might do."
+  },
+  {
+   "line_id": "256",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "芸術書 = art books, so not the chemistry shelf."
+  },
+  {
+   "line_id": "267",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ペンタ = penta; 270 ペンタゴン = Pentagon",
+   "subtext": "Hypothesis only. Youko checks the 'tri' examples by everyday words (triangle, Tetra Pak, Pentagon)."
+  },
+  {
+   "line_id": "321",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おめでたい = naive, easily pleased (not 'congratulations')",
+   "subtext": "She never noticed Yuka's trouble and was even relieved that Yuka looked well."
+  },
+  {
+   "line_id": "327",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reason she does not go after Kawashima herself: Jinguji's condition, and she will not bring Miki to a man 'who might do anything'."
+  },
+  {
+   "line_id": "385",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone is switched off because she is in a library."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

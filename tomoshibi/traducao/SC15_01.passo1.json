@@ -1,0 +1,217 @@
+{
+ "summary": "Jinguji interviews the nervous client Taeko Suda, who wants her daughter Sachiko found. The player observes, asks questions, tries to ease her nerves (friendly smile, confident act, casual tone, comfort), smokes and ends the interview. Facts: Sachiko left Akita six years ago after high school to become an actress, has not been in touch for a year and a half, and her letters were always postmarked Shinjuku.",
+ "tone_profile": "Polite, gentle client interview. Jinguji is formal with Mrs. Suda in speech and wry and self-mocking in narration; Suda is timid, trailing off and apologizing. Light comedy when his charm attempts backfire; a quiet ache under the missing-daughter story.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "watchful",
+   "pacing_hint": "Short observation lines that vary with how relaxed she is; the last variant turns heavy."
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0046",
+   "mood": "hesitant",
+   "pacing_hint": "Suda's account comes in short broken pieces across boxes; keep the trailing silences."
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0138",
+   "mood": "probing",
+   "pacing_hint": "Topic questions: each gives one fact, then a hint that she is holding something back."
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0200",
+   "mood": "awkward, then warm",
+   "pacing_hint": "Comic misfires when trying to relax her, then a quiet comforting turn."
+  },
+  {
+   "start_line_id": "0201",
+   "end_line_id": "0220",
+   "mood": "wry",
+   "pacing_hint": "Smoking lines are small and dry; two variants end in whether he has enough information."
+  },
+  {
+   "start_line_id": "0221",
+   "end_line_id": "0229",
+   "mood": "decisive",
+   "pacing_hint": "Short prompts to end or continue the interview."
+  }
+ ],
+ "invariants": [
+  "The client is Taeko Suda; address her as Mrs. Suda. The daughter is Sachiko Suda, 24, turning 25 this year.",
+  "Sachiko left home six years ago, right after finishing high school; she wanted to be an actress and had to go to Tokyo. Home is near Lake Tazawa, Akita.",
+  "Mrs. Suda cannot contact Sachiko: only Sachiko contacted her, by phone or letter at least every three months, without ever giving her address or describing her life.",
+  "Sachiko has not contacted her for a year and a half. Mrs. Suda only wants to know if she is well and to have her get in touch; no need to bring her home.",
+  "Letters were always postmarked Shinjuku. Mrs. Suda fears Sachiko works at night: she wrote that she dislikes drunks and sleeps after seeing the sunrise.",
+  "Mrs. Suda first went to the police, who told her missing persons are only registered for matching against bodies, and recommended this office.",
+  "If the pack is empty, he takes a new pack from a carton; whether he smokes changes whether he has heard enough.",
+  "Ending the interview too early is blocked: he has not heard enough yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "polite, client-facing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He uses polite register with clients."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nervous stammer, not yet able to start."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ashamed to be asking a detective; boxes 0027-0028 are one continuous speech."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She quickly says leaving home is not the problem, because her daughter kept in touch."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Closing 'I see' of a speech; the next boxes carry on her story."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He could not tell her not to think the worst, because Shinjuku can swallow anyone."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夜の商売 = hostess or bar work, said discreetly",
+   "subtext": "Her fear and his own guess line up."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "当方 = 'our side', humble for his own office",
+   "subtext": "A pointed question: why choose his agency out of many in Shinjuku?"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "over-formal, joking",
+   "register_shift": null,
+   "idiom_or_pun": "わざわざ…来ていただきまして = mock-grateful phrasing",
+   "subtext": "A failed attempt at teasing; she freezes and he realizes he overdid it (0138)."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes reflexively; she thinks she did something wrong."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "hearty",
+   "register_shift": "Overdone bravado, deliberately not his usual voice.",
+   "idiom_or_pun": "百戦錬磨 = battle-hardened veteran",
+   "subtext": "He is acting a part; her reaction (tenser) shows it backfires."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sincere but intimidated: she finds him impressive and that makes her stiffer."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Oh, so everyone finds it hard to bring up?' She takes comfort in not being alone."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She agrees, then flusters because she just agreed that he is 'unknown'."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "便りのないのはよい便り = no news is good news",
+   "subtext": "A comforting line he does not fully believe."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He could have held out, but took a new pack from his stock."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tastes good, 'but' it looks bad: a nervous client and a smoking detective. He stubs it out early."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'well' / 'at least'",
+   "subtext": "He has the gist; no 'for now'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

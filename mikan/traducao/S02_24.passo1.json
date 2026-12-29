@@ -1,0 +1,68 @@
+{
+ "summary": "Yono rides a villager's tuk-tuk toward Daban through jammed traffic. He reflects that the people displaced by Japanese aid end up in Japan. The villager says people leave the village to find work, and many dream of Japan as a rich country.",
+ "tone_profile": "yono: wry, uneasy; villager: plain, wistful.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "brisk ride",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "010",
+   "mood": "uneasy irony",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "023",
+   "mood": "road observations",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "035",
+   "mood": "villager talk",
+   "pacing_hint": "wistful"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The soft ground prevents railways; roads are chronically jammed; the tuk-tuk zips past the stuck cars.",
+  "The trip to Daban takes about two hours by tuk-tuk.",
+  "Many villagers work in Daban or abroad; most are proud of Lemcha; jobs in Daban are hard to find now.",
+  "Japan is seen as a rich country, a dream destination for migrant workers.",
+  "Yono could not answer a villager's question (unseen) and feels complicated about it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'村人の問い' = a question we do not see; likely about Japan; keep it vague."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Yono (inner)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "irony of aid and migration",
+   "subtext": "Japan's economic aid cost them their jobs, yet Japan is where they end up."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "a villager",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'与野の国、日本は…憧れさ' = Japan, Yono's country, is what those who go abroad dream of."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

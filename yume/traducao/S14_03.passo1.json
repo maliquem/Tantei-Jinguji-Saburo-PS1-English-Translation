@@ -1,0 +1,115 @@
+{
+ "summary": "Youko and Miki in front of Alta on the Shinjuku East side, still killing time. Look boxes on the giant screen, station plaza and crowd; talk about Miki's college plans, crowds that make Youko sad and amuse Miki, and a lonely thought about people living where she cannot see. Youko's thoughts about easing Miki's mind.",
+ "tone_profile": "Youko: warm and reflective. Miki: curious, a little eerie when she imagines the crowd. Soft melancholy under daytime light.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "032",
+   "mood": "quiet observation of the crowd",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "071",
+   "mood": "friendly talk with an undertone of loneliness",
+   "pacing_hint": "relaxed dialogue"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "128",
+   "mood": "private thoughts, menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Yuka is still missing and Jinguji is out canvassing.",
+  "Boxes 034-044 repeat S14_02 conversation (Miki came to Tokyo about two months ago; wants languages); keep the same English for the shared lines.",
+  "Day contradiction in the original: 029 says 'even on a weekday like this', 061 says 'today is Sunday'. Keep each as written (rule: facts the original contradicts stay as in the box).",
+  "Youko says she has been in Shinjuku fairly long (046) and still dislikes crowds.",
+  "Menu names stay fixed (Station Plaza, Screen, Crowd, In Front of Alta, Koma Theater, Yasukuni Street, Shinjuku West Exit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "the Alta screen",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Its weakness: very visible from the train, invisible from the street below."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "the screen's sound",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cheery noise sounds hollow. The city has better drama than the monitor."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "気持ちがバラバラ = everyone's minds scattered",
+   "subtext": "Many people but no connection; this makes her sad."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing-admiring: you even care what a crowd feels."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating: watching people for fun makes her feel a bit mean."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Today is Sunday', see invariants."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Half-playful, half-uneasy thought: the crowd exists when she isn't looking. It echoes how she fears for Yuka out of sight."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = Jinguji",
+   "subtext": "Same lines as S14_02/178-180."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even on a break she cannot stop thinking about the case."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

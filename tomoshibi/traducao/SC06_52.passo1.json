@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji stands before Room 204, Nirasaki's door. The nameplate is blank; he knew the room only because Imaizumi told him. The door has a crude cylinder lock he thinks he can open. He steels himself and decides whether to go in.",
+ "tone_profile": "Tense, tight, short sentences; internal self-steadying.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "nerves and resolve before entering",
+   "pacing_hint": "short; a beat of shame at his own fear"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0043",
+   "mood": "neutral menus and the dark, heavy hallway",
+   "pacing_hint": "terse"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0057",
+   "mood": "ominous, breaking-and-entering decision",
+   "pacing_hint": "short observations of door and lock"
+  }
+ ],
+ "invariants": [
+  "The room is number 204; the nameplate is empty.",
+  "Jinguji knows which room only because Imaizumi gave him details.",
+  "The lock is a coarse cylinder lock; the building is old; he can pick it.",
+  "He will have to work against the clock until Nirasaki returns.",
+  "He does not enter unless the player chooses to go in."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "臆病風に吹かれた = got cold feet",
+   "subtext": "He scolds himself."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The door is personified as shutting out everyone but Nirasaki."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大味なシリンダー錠 = a crude, cheap cylinder lock",
+   "subtext": "Lucky for a break-in; the old building helps him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

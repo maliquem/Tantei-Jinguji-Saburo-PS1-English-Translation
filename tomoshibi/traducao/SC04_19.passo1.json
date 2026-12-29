@@ -1,0 +1,62 @@
+{
+ "summary": "Outside, Jinguji decides what to do next: smoke, think, return to the office or Bar Kasumi, or look at the coffee shop in the building. A cold gloomy day. Next step is canvassing the Meiji-gumi about the gun smuggling.",
+ "tone_profile": "Dry, quiet noir narration; short sentences; self-aware.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "cold, resolute",
+   "pacing_hint": "short narration and smoke lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0048",
+   "mood": "menu text and idle observation",
+   "pacing_hint": "short lines"
+  }
+ ],
+ "invariants": [
+  "The current plan is to question members of the Meiji-gumi about the gun smuggling (拳銃密輸).",
+  "Bar Kasumi: he has been going there for years since moving to this neighborhood.",
+  "The coffee-shop tenant in the building: no shop lasts two years there; Youko once said she would like a cake shop next. The 一応 in 0047 means the shop is technically open."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "春らしからぬ冷たい空気 = cold air that does not feel like spring",
+   "subtext": "Scene opens outside the office; 0000 (just the weather) works for another start."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'The thing I can do right now is...': not 'For now'. Plan: ask the Meiji-gumi men about the gun smuggling."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bar will be empty at this hour (not open yet); if anyone is there, he would only be a nuisance."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "the coffee shop",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一応 = technically",
+   "subtext": "It appears to be open but with few customers."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

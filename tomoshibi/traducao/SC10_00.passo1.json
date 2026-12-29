@@ -1,0 +1,601 @@
+{
+ "summary": "9th Case, Innsbruck (Tyrol). The party reaches Hotel Maximilian at dusk and every reachable box is an exploration menu of the lobby: look at / talk to / ask each person (Alfred, Charlotte, Fritz, Tess, Masataka, Shouka, Youko, Doris), plus the notebook, photos, save prompt and room choice. Branches depend on how the day went: whether Jinguji already knows where Iwatani went, whether Doris has checked the register for a Japanese man and woman who left this morning, and what each search group found that day. Doris first mentions a Japanese pair, then (after Jinguji and Fred explain the case) confirms the register: Satoshi Iwatani and Mutsumi Ichikawa. Ends with the party turning in for the night and leaving for Beirtas village after midnight.",
+ "tone_profile": "Tired, tense, still warm: the hotel is cosy and Doris is gracious while everyone fears being one step too late. Jinguji dry and short; Alfred gruff and easy; Charlotte brisk; Fritz boyish; Masataka tumbling but now quiet; Youko and Shouka gentle. Nothing sinister about Doris.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "weary arrival",
+   "pacing_hint": "chapter card, date, short travel narration, Charlotte unbothered by the drive"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0019",
+   "mood": "tense or anxious depending on branch",
+   "pacing_hint": "lobby arrival variants, short narration"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0060",
+   "mood": "restless, reflective",
+   "pacing_hint": "smoking lines open one or two private thoughts each; last ones describe the departure plan"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0089",
+   "mood": "neutral",
+   "pacing_hint": "menu: notebook, photos, thinking, save"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0114",
+   "mood": "calm",
+   "pacing_hint": "room descriptions, going to the room or staying"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0274",
+   "mood": "businesslike, hopeful, tired",
+   "pacing_hint": "Alfred: looks, talk, and the daily report round with many orderings of who reported what"
+  },
+  {
+   "start_line_id": "0275",
+   "end_line_id": "0400",
+   "mood": "frank, friendly, a little deflated",
+   "pacing_hint": "Charlotte: looks, talk, report"
+  },
+  {
+   "start_line_id": "0401",
+   "end_line_id": "0459",
+   "mood": "sleepy, boyish",
+   "pacing_hint": "Fritz and Tess"
+  },
+  {
+   "start_line_id": "0460",
+   "end_line_id": "0604",
+   "mood": "anxious, then easier",
+   "pacing_hint": "Masataka: looks, talk, report"
+  },
+  {
+   "start_line_id": "0605",
+   "end_line_id": "0767",
+   "mood": "gentle, worried",
+   "pacing_hint": "Shouka and Youko: looks, talk, reports"
+  },
+  {
+   "start_line_id": "0768",
+   "end_line_id": "0838",
+   "mood": "polite, warm; one sharp moment at the news of the Japanese guests",
+   "pacing_hint": "Doris: first meeting, the register, the plea, small talk"
+  }
+ ],
+ "invariants": [
+  "Branches are alternative worlds. In one set (0008-0010, 0015-0016, 0155-0159, 0297-0306 etc.) Jinguji already knows where Iwatani went (a village) and Alfred arranges police before everyone leaves; in the other set the destination is still unknown. Do not mix them.",
+  "Doris tells them that a Japanese man and woman checked out this morning (0778-0779). Everyone suspects Iwatani and Mutsumi. The names are confirmed only at 0785-0786: Satoshi Iwatani and Mutsumi Ichikawa.",
+  "The photos: Iwatani's photo was taken from Masataka's room; David's photo shows a Fulkian gun broker in league with Nirasaki.",
+  "Doris cannot tell Asian faces apart (0071); she refuses to give names for privacy (0797) until Jinguji explains the case and says lives are at stake (0800).",
+  "Sighting report of the day: a car with an Asian man with glasses was seen early this morning on the road past St. Anne's Column, heading from the city centre toward the southern outskirts. Nobody saw whether a woman sat in the passenger seat, so it may not be Iwatani's car.",
+  "Youko phoned Innsbruck car-rental offices (0675-0680): the rented car has not been returned, so Iwatani and Mutsumi plan to drive near the mountain.",
+  "Alfred's map work: the Innsbruck area is ringed by mountains, so the trailhead cannot be pinned down; entering from the wrong trailhead would cost them time.",
+  "Charlotte comes to this area for training and is not tired; Fritz's late mother is mentioned in the past tense (0422); Masataka spent the day walking with Shouka, Fritz and Tess.",
+  "Jinguji's departure is after midnight; last boxes of the thinking menu name Beirtas village as the likely last stage.",
+  "Ending lines: Jinguji returns to his room together with Masataka (shared room).",
+  "The Marlboro in the smoking branch comes from Doris."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chapter card: '9th Case' and a quoted title 'Innsbruck, Tyrol' (チロル州 インスブルック); use the series card format."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls him Saburo. The line answers his 'you must be tired' and is a polite 'you too'."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "the whole party",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tells them in brief that the place Iwatani's pair went to is now known."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fears it is already too late; the dread does not go away even after he hears the reports and sorts his thoughts in his room."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No vending machine and no hotel staff around, so no cigarettes."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker plate says Doris but the box is narration: Doris hands him a new pack."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一味も二味も違う = a good deal different, a cut above",
+   "subtext": "A four-star hotel in Austria compared with a Japanese city hotel."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He suspects the Japanese guests Doris mentioned could be Iwatani; he must get her to talk."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They can move on their own; the police should still be alerted soon because this will get big."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He keeps only the minimum people awake and tells the rest to nap until called."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Doris",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Honest remark that she cannot tell Asian faces apart; 0072 narration agrees it is hard unless the impression is strong. Keep as written."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Fritz",
+   "addressee": "everyone",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A boy's good night; the ≈ ref came from Manami, the voice may differ."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They share a room."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate error: Alfred's name on a narration box (the hotel owner appears). Same for 0291, 0417, 0621, 0652. Translate as narration, no quotes."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Doris",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First meeting; plate reads 'Landlady' but she is Doris, the hotel owner (hostess). 0138 is Jinguji's polite 'Likewise'."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Alfred",
+   "addressee": "himself / Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "神の引き合わせた偶然 = a coincidence arranged by God",
+   "subtext": "He doubts it, but the Japanese guests Doris mentioned might be Iwatani; he wants her to talk."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Learning where they stayed is a gain, but if it is them they were a step ahead; 0146-0147 he does not know which result to wish for."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "神のみぞ知る (only God knows) with Doris added",
+   "subtext": "Only God and Doris know the result."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We got it. Damn.' Mixed feelings: they now know Iwatani was here, but he is gone."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "州警察 = the Tyrol state/provincial police; they pass it to the Federal Police (連邦警察). 'That village' (0159) is the place Iwatani is heading for."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks for the report from Fred, who investigated on his own today."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwatani is believed to be heading to the area of Shouka's fall site, which is on the gun route."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "登山口 = trailhead; a different trailhead means a completely different route, so catching Iwatani would be delayed."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": "the four searchers",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls who he had assigned to collect sightings of Iwatani's pair. The name list varies by branch (four people, or three, or two); keep the names as written."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ちなみに = 'by the way / for the record', adding a detail."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He concludes Iwatani may have left Innsbruck. Reused in many branches."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating: not much use, but that is today's haul."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": "the party",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We must find out where they went quickly.'"
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She did not know what to do (no orders), asked around town; the joke is that everyone in town is nice. 0313 Jinguji admits he should have given her orders."
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "フットワークが軽い事だけが身上 = being quick on her feet is her only asset",
+   "subtext": "She got nothing and admits being an amateur; slightly discouraged."
+  },
+  {
+   "line_id": "0402",
+   "resolved_subject": "Fritz",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He leans on Youko, about to fall asleep."
+  },
+  {
+   "line_id": "0421",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "おばちゃん = a boy's casual 'lady'. His mother was gentle but scary when angry; the past tense means she is gone. Keep the past."
+  },
+  {
+   "line_id": "0424",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "キミョウなグウゼン in kana = a big word he is trying out",
+   "subtext": "'Strange coincidence, like they are drawn to each other.' Precocious boy proud of a word he half knows."
+  },
+  {
+   "line_id": "0429",
+   "resolved_subject": "Fritz",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence; he is shaken by the tension."
+  },
+  {
+   "line_id": "0453",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tess guided them around town today; she knows it best."
+  },
+  {
+   "line_id": "0456",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She's my dog, so of course she won't let this case end like this.'"
+  },
+  {
+   "line_id": "0475",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls Iwatani by surname; sloppy-polite speech. Innsbruck is smaller than expected."
+  },
+  {
+   "line_id": "0481",
+   "resolved_subject": "Masataka",
+   "addressee": "everyone",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Let everyone rest today and start tomorrow."
+  },
+  {
+   "line_id": "0483",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He realizes the Japanese guests may be Iwatani; 0484 Jinguji tells him to stay calm, nothing is certain."
+  },
+  {
+   "line_id": "0494",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He left the search to the others and stayed with Shouka, who looked tired; they walked town with Fritz and Tess. Jinguji had told him to look after Shouka (0512)."
+  },
+  {
+   "line_id": "0589",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Innsbruck has fewer people than Vienna, so he could not get information; if they had seen a Japanese they would remember."
+  },
+  {
+   "line_id": "0625",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing small laugh (Hee hee): he was only riding along and still got tired. She calls him Masataka without -kun in English."
+  },
+  {
+   "line_id": "0626",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That person' = the Japanese guest Doris mentioned; she wonders if he is connected to those they are chasing."
+  },
+  {
+   "line_id": "0629",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fritz acted like a gentleman and was considerate; Tess stayed close."
+  },
+  {
+   "line_id": "0632",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to go with him to the final place."
+  },
+  {
+   "line_id": "0650",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko calls him Boss (先生)."
+  },
+  {
+   "line_id": "0658",
+   "resolved_subject": "Youko",
+   "addressee": "Fritz",
+   "register_level": "casual, older-sister",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't lie to me; you have been yawning all along.'"
+  },
+  {
+   "line_id": "0663",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if it is too late, having a lead beats nothing; the line trails off with 'if possible…' as she hopes. Doris returns at 0664."
+  },
+  {
+   "line_id": "0675",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her own initiative: she phoned the rental offices (found in the phone book); the plan was for Iwatani to drop the rental car in Innsbruck (乗り捨て)."
+  },
+  {
+   "line_id": "0786",
+   "resolved_subject": "Doris",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She reads the register names in Japanese order in kana; in English give Satoshi Iwatani and Mutsumi Ichikawa. 0787 'I knew it!'"
+  },
+  {
+   "line_id": "0784",
+   "resolved_subject": "Doris",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We make our living from our guests': she cannot share guest information."
+  },
+  {
+   "line_id": "0792",
+   "resolved_subject": "Jinguji",
+   "addressee": "the party",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The facts are known but nothing can be done tonight; go to rooms to prepare for tomorrow."
+  },
+  {
+   "line_id": "0802",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "溺れるものはワラをもつかむ = a drowning man clutches at straws",
+   "subtext": "Self-aware: they are desperate."
+  },
+  {
+   "line_id": "0805",
+   "resolved_subject": "Doris",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I will trust you.' She goes to check the records."
+  },
+  {
+   "line_id": "0816",
+   "resolved_subject": "Doris",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sightseeing tip: Old Town to Helblinghaus and St. Anne's Column. 0818 she corrects herself: they did not come as tourists."
+  },
+  {
+   "line_id": "0830",
+   "resolved_subject": "Jinguji",
+   "addressee": "Doris",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He describes Shinjuku (not named here): crowded, noisy, new compared with Austria."
+  },
+  {
+   "line_id": "0832",
+   "resolved_subject": "Doris",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She sees the love in his eyes; 0835 he admits that city suits him best (自分の性に合っている); 0838 nobody who loves their city can be a bad person."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,34 @@
+{
+ "summary": "Narrator: Jinguji. In front of the Yodobashi Police Station where Kuma works. Out of cigarettes with no vending machine in sight; look-around texts about the station; Imaizumi's words still bother him.",
+ "tone_profile": "Dry, mildly worried",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "plain",
+   "pacing_hint": "short setup and item boxes"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "029",
+   "mood": "reflective",
+   "pacing_hint": "look-around and smoking thoughts about the case"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; the station is where Kuma works, and he knows several policemen there.",
+  "The case is back to square one and that troubles him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he doubts that traffic safety banners work"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

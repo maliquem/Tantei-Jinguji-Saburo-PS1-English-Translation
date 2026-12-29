@@ -1,0 +1,66 @@
+{
+ "S55_06/096": {
+  "antes": "I'd already asked Professor Oomori, and all I'd learned was that she didn't know.",
+  "fix": "I'd already asked Associate Professor Oomori, and all I'd learned was that she didn't know.",
+  "motivo": "JP 大森助教授; EN usa 'Associate Professor Oomori' no resto do jogo (glossário 助教授 = associate professor); aqui caiu o 'Associate'.",
+  "certeza": "alta"
+ },
+ "S55_06/098": {
+  "antes": "I'd only just confirmed for myself that Professor Oomori didn't know… / Let's cool down and think about “PCD” again, from the very beginning.",
+  "fix": "I'd only just confirmed that Associate Professor Oomori didn't know… / Let's cool down and think about “PCD” again, from the very beginning.",
+  "motivo": "JP 大森助教授; EN usa 'Associate Professor Oomori' no resto do jogo (glossário 助教授 = associate professor); aqui caiu o 'Associate'.",
+  "certeza": "alta"
+ },
+ "S55_06/102": {
+  "antes": "Unlike Professor Oomori, she was a hands-on researcher, deeply involved in real criminal cases. There was every chance she knew some chemistry that even Oomori didn't.",
+  "fix": "Unlike Associate Professor Oomori, she was a hands-on researcher, deeply involved in real cases. There was every chance she knew some chemistry even Oomori didn't.",
+  "motivo": "JP 大森助教授; EN usa 'Associate Professor Oomori' no resto do jogo (glossário 助教授 = associate professor); aqui caiu o 'Associate'.",
+  "certeza": "alta"
+ },
+ "S60_10/002": {
+  "antes": "If the slip wasn't in this room, I could always try in there…",
+  "fix": "If the scrap of paper wasn't in this room, I could always try in there…",
+  "motivo": "JP 紙切れ; em S60/S61 o mesmo objeto é 'pink scrap of paper' (leitmotiv da bíblia, dezenas de vezes); aqui aparece 'slip'.",
+  "certeza": "media"
+ },
+ "S61_07/014": {
+  "antes": "The last time I searched this room for the slip marked PCD, this spot had looked just like this.",
+  "fix": "The last time I searched this room for the scrap of paper marked PCD, this spot had looked just like this.",
+  "motivo": "JP 紙切れ; em S60/S61 o mesmo objeto é 'pink scrap of paper' (leitmotiv da bíblia, dezenas de vezes); aqui aparece 'slip'.",
+  "certeza": "media"
+ },
+ "S61_12/003": {
+  "antes": "If it had been as easy to find as the earlier slip, the intruder wouldn't have had any trouble…",
+  "fix": "If it had been as easy to find as the earlier scrap of paper, the intruder wouldn't have had any trouble…",
+  "motivo": "JP 紙切れ; em S60/S61 o mesmo objeto é 'pink scrap of paper' (leitmotiv da bíblia, dezenas de vezes); aqui aparece 'slip'.",
+  "certeza": "media"
+ },
+ "S24_01/059": {
+  "antes": "I couldn't bring myself to believe it had nothing to do with the string of incidents we were investigating…",
+  "fix": "I couldn't bring myself to believe it had nothing to do with the string of cases we were investigating…",
+  "motivo": "JP 一連の事件 (igual em S24_01/059, S28_00/123, S28_00/135, S32_21/000, S61_00/005); EN usa 'string of cases' 4 vezes, aqui 'incidents'/'events'.",
+  "certeza": "media"
+ },
+ "S61_00/005": {
+  "antes": "I had to consider a link to the string of events, after all…",
+  "fix": "I had to consider a link to the string of cases, after all…",
+  "motivo": "JP 一連の事件 (igual em S24_01/059, S28_00/123, S28_00/135, S32_21/000, S61_00/005); EN usa 'string of cases' 4 vezes, aqui 'incidents'/'events'.",
+  "certeza": "media"
+ },
+ "S42_08/001": {
+  "antes": "People have emotion, so intricate a way of expressing themselves, and yet they know so little about it…",
+  "fix": "People possess a complex means of expression called emotion, and yet they know far too little about it…",
+  "motivo": "JP 感情という複雑な表現方法を持ちながら…: o EN 'emotion, so intricate a way of expressing themselves' sai ao pé da letra e trava a frase.",
+  "certeza": "media"
+ },
+ "_duvidas": [
+  "S32_31/003 'A huge chimney towered over it' (JP 巨大な煙突, singular) e S32_29/010-011, 014 também singular, mas S32_29/015, S32_35/019 e S37_09/027 dizem duas chaminés. Biblia manda nunca borrar o número; o original é singular nessas caixas. Decisão dela: manter ou pluralizar S32_31/003.",
+  "Grafia de 四輪駆動車: 'four-wheel drive' (9x), '4WD' (4x, S37_11-12 e S53_00/127) e 'four-wheel-drive' (2x, S37_04/008, S37_09/018). Só variação de forma; padronizar se ela quiser.",
+  "S74_04/001-002 diz que as bolinhas estavam no 'houseplant pot' (JP 鉢) mas S74_04/003, 005 e S74_01/110 dizem 'glass' (JP グラス). Contradição já no original; mantida.",
+  "S81_00/011 (Kumano, 55) e S81_01/018-019 (Kobayashi, 49, 'same class at the police academy', JP 同期). Idades não batem no original; mantido.",
+  "S35_04/132 'Three other women' (JP ３名) vs S53_00/136 'Two missing women found safe' (JP ２名): contradição do original; mantida.",
+  "S53_00/140 'April 23, :00' reproduz o original (４月２３日：００, hora faltando). Mantido.",
+  "S20_19/132 'PCD broker' é JP ブローカー; no resto 室岡 é 'dealer' (S53_00/076, S81_10/017). Justificado pelo JP; mantido.",
+  "Citações conferidas e batem: S55_00/014 e 030 com S02_00/129 e 133; S55_04/061 e 077 com S32_18/071-072."
+ ]
+}

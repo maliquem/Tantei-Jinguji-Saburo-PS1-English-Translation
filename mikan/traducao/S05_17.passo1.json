@@ -1,0 +1,121 @@
+{
+ "summary": "At the station again, Kumano checks lost property for Nakai's case with no luck, and meets Maeda being held by an officer. He gets Maeda released; Maeda can't help find the case. Optionally turns in the wrong case.",
+ "tone_profile": "Kumano voice: downcast; some warmth with Maeda; officers brusque.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "downcast, praying",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "027",
+   "mood": "routine, hopeless",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "043",
+   "mood": "tense then smoothed over",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "076",
+   "mood": "dejected",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Kumano is not in a joking mood; case from the park is still with him ('found yesterday').",
+  "Maeda: homeless leaders' head, 2 m tall, polite, formal; a past acquaintance of Kumano.",
+  "Maeda was held (a night) after marching to the Metropolitan Government Building to demand basic human rights.",
+  "Officers address Kumano as 熊野警部; Maeda calls him 熊野さん.",
+  "Nobody knows Nakai; the wrong case may be turned in or kept."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The case belongs to no known owner; thinks of handing it in."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "根城 = base of operations",
+   "subtext": null
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "officer",
+   "addressee": "Maeda",
+   "register_level": "rude, bullying",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda was already held overnight."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Maeda",
+   "addressee": "officer",
+   "register_level": "polite but defiant",
+   "register_shift": null,
+   "idiom_or_pun": "国家権力の横暴 = abuse of state power",
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "officer",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "売り言葉に買い言葉 = tit-for-tat words",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "officer",
+   "addressee": "Maeda",
+   "register_level": "threatening",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warns that luck won't hold twice."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Maeda",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Demonstrated at the Metropolitan Government Building for basic human rights."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits he lost his composure."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda's honest way of life is a liability in Shinjuku."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

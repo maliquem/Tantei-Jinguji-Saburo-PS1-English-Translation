@@ -1,0 +1,51 @@
+{
+ "summary": "Jinguji stands in front of the Ogino Inn at night (same location as SC03_61). The signboard glows faintly. Smoking boxes, surroundings, the sign reading Ogino Inn in large regular script, and the choice to go in.",
+ "tone_profile": "Quiet, dry, first-person past tense; the night stillness.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "wry, quiet",
+   "pacing_hint": "arrival and smoking"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0095",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0110",
+   "mood": "quiet",
+   "pacing_hint": "surroundings, sign, inn"
+  }
+ ],
+ "invariants": [
+  "Night: guests are already settled in; ask someone elsewhere.",
+  "The sign reads Ogino Inn in large block-style kanji; nothing else notable.",
+  "Jinguji suspects Sachiko worked nights near Kabukicho from Mrs. Suda's story.",
+  "Fixed series phrases: 'I lit a cigarette' and 'Out of cigarettes' (no-cigarette boxes). Smoking lines are short, wry and different from each other."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0103",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "楷書体 = standard block script",
+   "subtext": "Only the name matters: Ogino Inn."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "線が強い = the line (of inference) is strong",
+   "subtext": "Likelihood, not fact."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

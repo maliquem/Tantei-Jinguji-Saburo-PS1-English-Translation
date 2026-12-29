@@ -1,0 +1,36 @@
+{
+ "summary": "Daytime. Jinguji stands near the Kabukicho arch when his cell phone rings: Masataka calling from Austria (Shouka has woken, says a man pushed her and gave a name). After the call he wanders Shinjuku and finds Nirasaki at Hanazono Shrine at dusk. The rest here is smoking, items and descriptions of the arch and the buildings.",
+ "tone_profile": "Dry noir narration; the phone call is tense and the rest is idle description.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense",
+   "pacing_hint": "phone call; keep the shock of the name"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0093",
+   "mood": "idle, observational",
+   "pacing_hint": "short descriptions of daytime Kabukicho"
+  }
+ ],
+ "invariants": [
+  "Masataka phones from Austria: Shouka regained consciousness and says the man traveling with her pushed her; she gave a name (the ニラサキユウイチ name, in katakana).",
+  "Jinguji doubts it: the Yakuza Nirasaki he knows was in Japan when Shouka fell.",
+  "Nirasaki (the one Jinguji knows) is found at Hanazono Shrine at dusk; keep 'Nirasaki' with nothing that decides whether the two are the same man.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Nirasaki he finds is the one he knows from the Meiji-gumi side; do not add that the names are the same man"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

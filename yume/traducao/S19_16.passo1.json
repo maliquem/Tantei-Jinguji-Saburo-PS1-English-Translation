@@ -1,0 +1,93 @@
+{
+ "summary": "Kumano rushes into the back alley and finds Jinguji standing over Murooka, who is crouched in pain, with Youko there. Jinguji gives Kumano a curt greeting and tells him to take the man in at once; Kumano scolds him and is relieved. Murooka is captured.",
+ "tone_profile": "Kumano's narration: relief mixed with exasperated admiration; Jinguji is dry and unbothered.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "shocked, then scolding",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "029",
+   "mood": "relieved",
+   "pacing_hint": "short observation boxes"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "046",
+   "mood": "gruff, affectionate",
+   "pacing_hint": "short exchange"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "075",
+   "mood": "satisfied",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Jinguji has caught Murooka in the back alley; Jinguji is unhurt, says it was a bit of a struggle.",
+  "Youko is present and shaken.",
+  "Murooka is to be taken in at once; they have little time (Yuka has about a week).",
+  "Kumano owes Jinguji another favor. They still need to learn about the PCD recipe from Murooka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hey', as if nothing happened."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "『よう』",
+   "subtext": "He is mocking Jinguji's casual greeting."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "無茶しおって = pulling a stunt like that",
+   "subtext": "Affectionate anger."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ハラハラ",
+   "subtext": "Youko is always anxious over Jinguji's recklessness."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "頭ごなしに叱る = scold outright",
+   "subtext": "He cannot scold him because the result is good."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "貸しを作る = to put someone in your debt",
+   "subtext": "Jinguji did the work and Kumano owes him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

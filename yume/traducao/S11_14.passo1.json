@@ -1,0 +1,79 @@
+{
+ "summary": "In the square in front of the university bulletin board. Miki worries about Jinguji's reaction to her joining, mulls over her failed entrance exams, and asks Youko about where to research chemistry. The block closes with a destination menu (library, fountain, bike parking, classrooms, leave).",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. Self-deprecating about failing exams; warm with Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "057",
+   "mood": "observant, rueful",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "087",
+   "mood": "dialogue, reassuring",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "088",
+   "end_line_id": "137",
+   "mood": "tired, menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "Miki failed Bun'ei University's entrance exam this year (022, 039); the Campus Map shows Yuka's lab (049) and a fountain Yuka had mentioned (057).",
+  "Youko reassures Miki that Jinguji is not that frightening: at worst he will warn her about danger (061-062).",
+  "Library visit already happened if the library choice gives 129 ('no new information').",
+  "掲示板 = bulletin board."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "059",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, worried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki fears Jinguji's reaction to her helping."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite, soothing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'dangerous' warning is the worst he would say."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cram-school life has left her unused to physical effort: a kind joke about her exam year."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite, light",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'For us': she is now part of the team."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "天下の = 'the famous X', 'top-ranked' as a mock-reverent phrase.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

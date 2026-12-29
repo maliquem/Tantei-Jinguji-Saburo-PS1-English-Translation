@@ -1,0 +1,204 @@
+{
+ "summary": "Morning at the office after Iwatani is revealed as a culprit, in many branches. Jinguji wakes on the sofa; Youko brings coffee and takes calls; Masataka (from Shouka's side) and Kumano phone in. Jinguji gives Youko the day's orders (Shouka-like cases: Sachiko's body at Forensics, Yoshino Kusama, Miki Fujino, the library), then goes to Gouzou's house or to raid Nirasaki's hideout. Phone talks: he tells Masataka that Iwatani is a main culprit and pushed Shouka in Austria, or answers Masataka's anxious questions about Iwatani; Masataka steadies himself to support Shouka. Includes smoking lines, notebook, save menu, targets.",
+ "tone_profile": "Dry, tired first-person narration that hardens into resolve; Youko gentle and worried, never preachy; the phone talks are grave, fatherly and firm without melodrama; Masataka shaky, then steadier, with his usual casual 'su' speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0049",
+   "mood": "groggy, then worried",
+   "pacing_hint": "short; ellipses; interruptions by the phone"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0096",
+   "mood": "reflective resolve in smoking lines",
+   "pacing_hint": "very short asides"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0177",
+   "mood": "businesslike, grim",
+   "pacing_hint": "orders to Youko in a few lines each; clipped exits"
+  },
+  {
+   "start_line_id": "0182",
+   "end_line_id": "0304",
+   "mood": "observation and quiet talk with Youko",
+   "pacing_hint": "short looks and brief exchanges"
+  },
+  {
+   "start_line_id": "0305",
+   "end_line_id": "0426",
+   "mood": "heavy, supportive",
+   "pacing_hint": "phone dialogue with long silences; Masataka answers haltingly"
+  },
+  {
+   "start_line_id": "0427",
+   "end_line_id": "0436",
+   "mood": "uneasy",
+   "pacing_hint": "short handover of the phone"
+  }
+ ],
+ "invariants": [
+  "Youko calls Jinguji 先生 = 'Boss'; Jinguji calls her 洋子君 = 'Youko'. Masataka says 'Mr. Jinguji'. Kumano calls Jinguji 神宮寺君 and says ワシ. Jinguji calls Kumano 熊さん = 'Kuma' (narration and thought).",
+  "Gouzou is 'Boss Gouzou' in this game (METODO), not 'Boss Fuurin'; narration says 豪造 plain. Gouzou has asked via Imaizumi to see him about Nirasaki, and Jinguji ignored the call yesterday (0072-0073, 0197-0200).",
+  "Nirasaki's gang hideout is known to Mizuno (0075); Kumano's team raids today; Kuma was to phone Jinguji just before (0360, 0418-0419, 0049). Jinguji goes first.",
+  "Branch 0118-0120: Nirasaki's location is known and the situation is now too dangerous for Youko, so Jinguji takes that part himself; 0123-0124 tells Youko to stay away from the Nirasaki lead.",
+  "0125: Iwatani's DIARY names Kusama, Fujino and Sachiko (the women). Youko's tasks: Forensics (Miyoshi, Yodobashi Police Station) for Sachiko's body, cause and time of death; Yoshino Kusama; Miki Fujino; or the library for death notices.",
+  "0134-0138: Kusama and Fujino are treated like Shouka and Sachiko, so they may have been killed; the common point is hostess work, so check bars. 0143: Kusama worked at the club Heaven's Door on Kabukicho Ichibangai. 0156: Fujino worked at the snack Luce in a Kabukicho back alley.",
+  "0165: dates for the library search: Kusama February 12 this year; Fujino November 23 last year, give or take. 0166: Shouka's case was disguised as an accident, so watch for that.",
+  "0321-0329: Jinguji tells Masataka the two main culprits behind the gun smuggling are Yuuichi Nirasaki (who had Masataka attacked) and Satoshi Iwatani, Masataka's senior, and that Iwatani also pushed Shouka off the mountain in Austria.",
+  "0330-0331: he will fax Iwatani's photo to Masataka's side for Shouka to confirm. 0365: Shouka has since identified Iwatani as her companion. 0432 repeats it for the Youko-takes-the-call branch.",
+  "0373-0379: Masataka saw a man who looked like Iwatani once while staying at the office, walking with a yakuza-looking man; he thinks he was mistaken. Jinguji: 'the last piece' fits (0382). 0384-0386: the reason Nirasaki gave when Isozaki attacked Masataka was a flimsy invention; the truth now shows. 0390-0391: Masataka is relieved it was not Shouka's fault.",
+  "0344: Shouka is alone against her injury and the shock; 0336-0337: only Masataka can protect her. 0299, 0403-0404: Masataka will focus only on supporting Shouka.",
+  "0081 (in SC07_05 no password); smoking line 0057-0058: Masataka's bond with Iwatani was deep; 0058 wonders whether Iwatani had a reason to betray that trust.",
+  "0105 'Of course.' lines for orders are ready (⇒); each 'わかりました' line is Youko accepting the order."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "佳境 = the thick of it",
+   "subtext": "he sleeps on the sofa more as the case peaks"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": "お小言 = a mild scolding",
+   "subtext": "she usually scolds him for sleeping on the sofa; today she does not"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'this is his problem': he will not interfere; Masataka must overcome it himself"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Youko",
+   "addressee": "Masataka (caller)",
+   "register_level": "casual-warm",
+   "register_shift": "from polite office tone to a sisterly tone",
+   "idiom_or_pun": null,
+   "subtext": "'おはよう' without ございます shows she knows the caller well"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Iwatani and Masataka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwatani meant more to Masataka than Jinguji had thought; 0058 asks whether Iwatani had a reason to betray that trust"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "討ち入れ = a raid on an enemy's stronghold",
+   "subtext": "a samurai-style charge, said with dry self-awareness; 0177 'Wait for me, Nirasaki'"
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "天下の = 'the great', mock-grand",
+   "subtext": "he cannot keep a boss of the Kanto Meiji-gumi waiting; a little wary"
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'for what it's worth'",
+   "subtext": "he has calmed down some but was badly shaken"
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Youko",
+   "addressee": "caller (Kumano)",
+   "register_level": "polite phone voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0263-0266 are Youko's phone words with no plaque, each in quotes; keep the quotes"
+  },
+  {
+   "line_id": "0288",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he was about to ask for a cigarette; the phone cuts him off (0289)"
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": "reported speech",
+   "register_shift": null,
+   "idiom_or_pun": "吹っ切れた = got over it, made peace",
+   "subtext": "he has shaken off the doubt and committed to supporting Shouka"
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": "突っ込まれる = to be called out",
+   "subtext": "he is teased even by Masataka for sounding half asleep"
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "grave, plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先輩 = Masataka's senior at Yuuwa Trading; stated gently, in two steps"
+  },
+  {
+   "line_id": "0382",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": "ワンピース = the last piece of a puzzle, not a dress",
+   "subtext": "a missing piece fits"
+  },
+  {
+   "line_id": "0385",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "しらじらしい作り話 = a transparent lie",
+   "subtext": "Nirasaki had blamed the attack on Shouka; the real reason is Masataka having seen Iwatani with Nirasaki (see SC07_07)"
+  },
+  {
+   "line_id": "0432",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん",
+   "subtext": "Youko's fond form for Shouka; render as 'Shouka'; 同行者 = her travel companion in Austria"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

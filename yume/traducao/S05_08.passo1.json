@@ -1,0 +1,45 @@
+{
+ "summary": "Daytime at the campus fountain. Jinguji eyes the bench, lawn and students, buys a pack of cigarettes at a vending machine, and picks the next place.",
+ "tone_profile": "Jinguji: easy, sunny, dry; tempted to idle but duty comes first.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "036",
+   "mood": "relaxed, dry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "070",
+   "mood": "neutral menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. Spring sunshine; he is an outsider, so he should not lounge in the open.",
+  "He used to skip lectures and nap as a student.",
+  "The vending machine: he finds one and buys a pack (030). Other cases have him lighting up.",
+  "Destinations: bike park, notice board, stay."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "people in general",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General truth (present tense): people are healed by water."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same silent ellipsis as S05_03/148; he is uneasy and wonders if he is tired."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

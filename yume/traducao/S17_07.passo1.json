@@ -1,0 +1,28 @@
+{
+ "summary": "Jinguji splits the search with Youko: if she finds the man she must not chase him but call Jinguji.",
+ "tone_profile": "Jinguji: curt, firm; Youko: brief, grateful.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "brisk",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; Jinguji's order: split up, no hot pursuit, call him.",
+  "Youko thanks him inwardly (005)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "手分けして = split up; 深追いせず = don't go after him too far."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

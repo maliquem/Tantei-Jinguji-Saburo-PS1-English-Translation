@@ -1,0 +1,119 @@
+{
+ "summary": "April 19, evening. Jinguji, with the PCD lead dead, drifts into the Criminal Investigations room at Yodobashi Police Station. Kuma and Noda are out. He looks around, resists taking cigarettes from Kuma's desk, then goes to Forensics to see Miyoshi as his last hope.",
+ "tone_profile": "Jinguji narration: dry, tired, a little lost; wry warmth about Kuma; self-restraint about smoking.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "aimless, deflated",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "025",
+   "mood": "reflective, wistful about Kuma",
+   "pacing_hint": "slow, observational"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "032",
+   "mood": "wry, polite restraint",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "064",
+   "mood": "brooding over scrap and bottle",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "077",
+   "mood": "hopeful, last resort",
+   "pacing_hint": "medium"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; Kuma and Noda are NOT in the room. Kuma is only 'Kuma' (熊さん), never the dialogue partner here.",
+  "The PCD lead is dead at this point; Jinguji has not yet met Miyoshi in this block (046-047 anticipate it, 048-049 come after).",
+  "Cigarette pack is empty; Kuma keeps given cigarettes in his desk but Jinguji will not open it uninvited. Smoking in the room would be bad manners without Kuma.",
+  "Forensics is the 'last lifeline' for finding what PCD means, which might explain Yuka's grim look and her disappearance.",
+  "The bottle was found where Kawashima sat; unlabeled, empty, no sign a label was removed. Whether it relates to Kawashima is unknown (059-060).",
+  "The scrap was found at Yuka's place, probably torn from a notebook page; nothing on it but PCD."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": "我がいとしき相棒 is a mock-grand phrase for Kuma (my dear partner / pal), affectionate and a little ironic.",
+   "subtext": "Warmth for Kuma, covering for the fact that he came here lost."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "the desk (personified)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "主人 = the desk's owner, Kuma; the desk waits quietly for him like a faithful dog.",
+   "subtext": null
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji and Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刑事部長 is the original's loose wording for Kuma's position (literally a department-head title). Do not make Kuma a chief or director; he is Inspector Kumano.",
+   "subtext": "They talked as partners, not as detective and cop."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "an unnamed assistant inspector, old-timer",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目で挨拶 = a nod or glance of greeting, no words.",
+   "subtext": "Do not name him or make him Kobayashi."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "the officers whose desks are empty",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Includes Kuma and Noda by implication; trailing, not a statement of fact."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "険しい表情 = stern, tense, grim look. It is not the 恐ろしい顔 of the Yuka-with-memo decision; do not choose between fear and anger.",
+   "subtext": "He believes PCD explains why Yuka looked that way."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "預けてくれば = if I had left it (with Miyoshi); regret about the bottle.",
+   "subtext": null
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう一度 = he has been to the front desk before.",
+   "subtext": "He goes to Reception before Forensics in this branch."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

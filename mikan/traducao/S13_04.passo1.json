@@ -1,0 +1,63 @@
+{
+ "summary": "Jinguji returns to the dark, locked office. Youko has left a note. He feels the emptiness; Yan's anguished cry still rings in his mind; he feels helpless and lonely.",
+ "tone_profile": "Jinguji first person. Heavy, lonely, short.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "heavy",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "041",
+   "mood": "lonely, helpless",
+   "pacing_hint": "very slow, trailing off"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Youko left early because he was late; her note is signed 洋子 (022).",
+  "Yan had asked Jinguji for help and Jinguji could do nothing (036).",
+  "Kitchen cups washed and put away by Youko (019-020)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Implies he saw or heard Yan at the station off-screen; not shown in this group."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "氷の手で触れられたように",
+   "subtext": "Simile: cold, as if touched by an icy hand."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite note",
+   "register_shift": null,
+   "idiom_or_pun": "お先に失礼します",
+   "subtext": "Note in 『』; 先生 = Boss; she is leaving first as he is late."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'But…' trails off; then 040 silence; 041 admits being alone hurts."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

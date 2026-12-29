@@ -1,0 +1,64 @@
+{
+ "summary": "Jinguji drifts into his private room instead of leaving for Yodobashi. Look texts on the room, window, desk; smoking loop; items; menu back to the office.",
+ "tone_profile": "Dry, self-mocking, restless.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "restless, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "037",
+   "mood": "idle, reflective",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "063",
+   "mood": "nicotine-loop humour",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "107",
+   "mood": "inventory, resolve",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, April 20 morning. Some variants happen before the visit to Yodobashi, some after (025 さっき話を聞かせてくれた三好 = after). The window group 018-023 is before, 024-030 after.",
+  "The ebony desk is expensive; Youko was shocked by the receipt (033-035)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ビル街の元 is likely a typo for ビル街の下/もと: at the foot of the far towers, ringed by entertainment districts."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi has already told him things (post-visit variant)."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "胡散臭い奴 unnamed, as in S16_00/096."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

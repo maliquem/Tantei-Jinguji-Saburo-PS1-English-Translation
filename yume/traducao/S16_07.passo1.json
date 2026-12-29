@@ -1,0 +1,71 @@
+{
+ "summary": "Jinguji at the reception of Yodobashi Police Station, between Criminal Investigations (Kuma) and Forensics (Miyoshi). He looks around, cannot smoke, and chooses where to go: Criminal Investigations first, then Forensics, or out. Later visits come after he has heard Miyoshi.",
+ "tone_profile": "Jinguji, dry, a little embarrassed at taking advantage of Kuma's goodwill; calm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "calm observation",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "046",
+   "mood": "restrained, cigarette beats",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "083",
+   "mood": "deciding, heading in",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Reception leads to Criminal Investigations (Kuma) and Forensics (Miyoshi, stationed there).",
+  "No smoking inside the station.",
+  "013-014: Kuma arranged that Jinguji may visit Forensics without the receptionists' permission.",
+  "073: PCD was reported in the news last night; Jinguji expects Miyoshi to give details.",
+  "025: he notices he has not smoked once since he woke up today; keep as written (the original may contradict other branches).",
+  "Jinguji is an outsider and says so; the conference room is off limits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "the staff member who nodded at Jinguji (he)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma once introduced this man to him as a new recruit; keep gender masculine, unnamed"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is slightly uncomfortable at getting special treatment as a civilian, but uses it"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大変な事だ = 'hard work'",
+   "subtext": "sympathy for Kuma's meetings, not an exclamation of surprise"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma was not in on the earlier visit either; he drops by again anyway"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

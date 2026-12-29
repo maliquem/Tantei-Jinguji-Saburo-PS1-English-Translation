@@ -1,0 +1,41 @@
+{
+ "summary": "Narrator: Yono. He quickly learns Gotou is a Diet member but cannot see why his name is in Ikegami's report; he vows to finish Ikegami's work. Menu/inventory boxes are fixed.",
+ "tone_profile": "Yono: earnest, determined.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "investigative",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "011",
+   "mood": "resolve",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "033",
+   "mood": "sorrow and duty",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Gotou is a Diet member (国会議員) whose link to Ikegami's report is unclear; Yono must track his recent movements.",
+  "Yono feels no fear about the case."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why the name appeared in Ikegami's report' (the floppy/report), not in the news."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,123 @@
+{
+ "summary": "Jinguji is outside Narukozaka Heights, Shouka's apartment house. Masataka's call from Austria (already translated) can come in. The landlady Honami may be there to open Shouka's room; if not, he is sent to the florist or to Hanazono Shrine. Honami chats about Shouka, her aging building and the land she lost to speculators.",
+ "tone_profile": "Calm daytime street; Jinguji dry and patient. Honami is mild, gentle and rambling, old-fashioned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0043",
+   "mood": "phone call, then arrival at the apartment house",
+   "pacing_hint": "short; the call is dialogue"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0109",
+   "mood": "smoking murmurs and menus; Jinguji weighs where to go next",
+   "pacing_hint": "short lines; each variant stands alone"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0131",
+   "mood": "polite goodbyes with Honami; neutral menus",
+   "pacing_hint": "dialogue, gentle"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0158",
+   "mood": "quiet observation and small talk with Honami",
+   "pacing_hint": "unhurried; Honami rambles"
+  }
+ ],
+ "invariants": [
+  "Narukozaka Heights is Shouka's apartment house; Honami is the landlady.",
+  "Hidden call: Masataka from Austria; same content as in SC06_54.",
+  "Jinguji cannot just walk into Shouka's room; he needs Honami to let him in. If she is not there, he thinks of the florist (who knows her) or of Hanazono Shrine, where the florist said she goes.",
+  "Honami says she will let him in again if he needs to search, but not late at night, which is hard on old people.",
+  "Honami: Shouka is a good girl who has never been late with rent; the building, like her, is worn out; she lost most of her other apartment houses and land to the property-grab (地上げ) a while back; the remaining apartment house is what she lives for.",
+  "Jinguji guesses she is in her seventies; the guess stays a guess.",
+  "Jinguji calls her Mrs. Honami; she calls Shouka Miss Matsuzawa (松沢さん)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji and Honami (俺達)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We' in this variant means the landlady has walked back to the building with him."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Honami",
+   "addressee": "Jinguji",
+   "register_level": "mild, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "おやまあ = oh my",
+   "subtext": null
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "調べたりんな = 調べ足りんな, 'I haven't searched enough'",
+   "subtext": "He left his earlier search unfinished."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Honami",
+   "addressee": "Jinguji",
+   "register_level": "mild, kindly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She offers to unlock the room again."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": "Honami",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he has got a lead; he gives no details."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Seventies, perhaps' is his guess; the wrinkles are described as her history."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "貼り付いたような笑顔 = a smile that looks fixed on her face",
+   "subtext": "Harmless: she is simply always smiling."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Honami",
+   "addressee": "Jinguji",
+   "register_level": "gentle, chatty",
+   "register_shift": null,
+   "idiom_or_pun": "ガタがきちゃって = worn out / falling apart",
+   "subtext": "She compares the building to herself."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Honami",
+   "addressee": "Jinguji",
+   "register_level": "gentle, chatty",
+   "register_shift": null,
+   "idiom_or_pun": "地上げ = forced land buy-up by developers (bubble-era)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

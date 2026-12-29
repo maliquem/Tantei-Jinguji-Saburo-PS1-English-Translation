@@ -1,0 +1,48 @@
+{
+ "summary": "Youko, near Bun'ei University, sees the sky, Jinguji's green Mini Cooper (or its absence), and the hedge around the campus. She recalls Miki crying at the hospital and promises Yuka she will save her; next stop is Kawashima's apartment or Shinjuku.",
+ "tone_profile": "Youko, tender and resolute.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "075",
+   "mood": "tender, resolute",
+   "pacing_hint": "short observation boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko.",
+  "The Mini Cooper is green and belongs to Jinguji (the boss).",
+  "Whether the Mini is still parked there depends on the branch: 010-011 (Mini present, boss at the university) vs 025-026 (gone, boss left). Keep each as written.",
+  "Youko heard Miki crying at the hospital (034); do not add a phone call."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": "thought, intimate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "You (あなた) = Yuka; promise to save her."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "美貴ちゃん",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The voice she still hears: Miki crying at the hospital."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "犯人 = the woman behind it all",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Link between the culprit and Kawashima may lie at the pub."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

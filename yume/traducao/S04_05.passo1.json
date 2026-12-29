@@ -1,0 +1,210 @@
+{
+ "summary": "Kumano narrates. He and Noda reach Shibuya at night and split up to canvass for two hours under a bet: if Kumano turns up no solid lead, he follows Noda's investigative approach. Between menu lines (looking at Noda, crowd, sky, streets; fiddling with his mustache; the police notebook; the photo of the third missing girl; choosing where to go) the story beat is the reunion: Noda reports nothing, braces to be doubted, Kumano waves it off with fatherly trust, then reveals he won the bet with the 'tall man' lead and they head back to the station.",
+ "tone_profile": "Kumano's gruff, self-dramatizing old-cop voice: complete slightly pompous sentences, grumbles about youth and the city, then a short sheepish line. Real worry underneath (third victim). Noda is stiff, clipped, formal. The Noda exchange is quiet and tense, not comic; play it straight.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "determined, impatient",
+   "pacing_hint": "short, thought-like lines; waiting for Noda"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "034",
+   "mood": "grumbling, wry",
+   "pacing_hint": "menu looks: one or two lines each, dry asides"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "046",
+   "mood": "businesslike, a little tense",
+   "pacing_hint": "brisk orders, then the stakes restated"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "083",
+   "mood": "tense then warm then triumphant",
+   "pacing_hint": "Noda's ellipses are long silences; Kumano answers slowly, then a chuckle and the reveal"
+  },
+  {
+   "start_line_id": "084",
+   "end_line_id": "091",
+   "mood": "resolved, uneasy",
+   "pacing_hint": "closing narration, then save prompt"
+  },
+  {
+   "start_line_id": "092",
+   "end_line_id": "139",
+   "mood": "worried, stubborn",
+   "pacing_hint": "short thought lines; photo descriptions are the heaviest"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, past tense for events; present for general truths and direct thought).",
+  "Kumano and Noda split up to canvass and meet again at the same place in about two hours; Kumano wants to go back to the station (Yodobashi) afterwards.",
+  "The bet/promise: if Kumano gets no good lead from this canvass, he follows Noda's investigative approach. Noda reminds him; Kumano confirms he said it.",
+  "Noda reports nothing. Kumano does not press him and says he trusts him. Do not state or hint WHY Noda expects to be doubted; keep 'doubt/suspect' as plain as the original.",
+  "Kumano's lead: a 'tall man' who was with a victim who was screaming like mad. Kumano tells Noda; Noda concedes ('it can't be helped'). The tall man is NOT yet confirmed to exist officially (006).",
+  "This girl in the photo is the THIRD missing person. The victims are flashy girls with almost no close friends, no known link between them, similar disappearance circumstances. Last known: seen playing around Shibuya.",
+  "Hachiko is the Shibuya statue/dog.",
+  "Kumano's habit: he fiddles with his proud mustache when he thinks.",
+  "Noda's attitude: strong passion (for the case or something else, left open); Kumano finds him a man who might do something big, 'for better or worse'. Keep the ambiguity.",
+  "Item: 警察手帳 is both his police ID/badge book and a notebook full of notes: it is proof that he is a detective."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano and Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They are together at the start; the later cases have them already apart."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No such man has been confirmed so far' = officially unconfirmed; the mystery man is a brand-new lead, not a known suspect."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "示しをつける = earn his standing / show he has something to show for it",
+   "subtext": "He must produce results to justify himself to Noda."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'About the case, or something else…': ambiguous on purpose. Do not name the other thing."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Looks like he'll do something, for better or worse; not the worse, of course': dry foreshadowing. Keep literal, no extra menace."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Hachiko would be amazed",
+   "subtext": "Wry nod to the Hachiko statue; keep Hachiko by name."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, formal",
+   "register_shift": null,
+   "idiom_or_pun": "自分 = Noda calls himself 'I' in a clipped, military way",
+   "subtext": null
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reminding him of the bet, not threatening; 'keep your promise'."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, uneasy",
+   "register_shift": "formal to halting; long silences in 050-053",
+   "idiom_or_pun": null,
+   "subtext": "'Don't you doubt me?': Noda braces for suspicion after reporting nothing. Cause unstated; stay neutral."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kumano (as quoted by Noda)",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You said you'd follow my approach if this turned up nothing': the bet, quoted back. Noda addresses him as アナタ here (cold, direct)."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "お前さん = old-fashioned familiar 'you'",
+   "subtext": "Gentle tease that turns into a statement of trust; 'Is being doubted something you enjoy so much?'"
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "賭け = the bet (earlier called a promise)",
+   "subtext": "Chuckling triumph, not gloating."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The information 'just obtained' = what the Shibuya youths told him (see S04_08)."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'There's nothing to be done / fine': grudging, not hostile."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヒゲをいじる = he toys with his proud mustache",
+   "subtext": "Recurring thinking gesture; same English every time."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察手帳 = police ID book; 手帳 in 110 = the book with notes",
+   "subtext": "Item name should read as police notebook/ID; description: it proves he is a detective."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General truth (present tense): too many people in Tokyo prey on the weak."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

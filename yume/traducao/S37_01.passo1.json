@@ -1,0 +1,76 @@
+{
+ "summary": "Jinguji narrates. They arrive in the vacation-home area (Point D) and then a second time. He studies Kumano, the lodges with closed storm shutters, the sky; he suspects this spot because two chimneys could look like one from here (opposite shore of Point B). Cigarettes, map menu, move-on choice 'Outside the Lodge'.",
+ "tone_profile": "Jinguji narrating: quiet, grateful, a little worn; dry. Gratitude to Kumano without sentiment.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "expectant",
+   "pacing_hint": "brief arrival lines"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "028",
+   "mood": "reflective",
+   "pacing_hint": "look-around; praise of Kumano, closed lodges, sky"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "063",
+   "mood": "focused",
+   "pacing_hint": "Kumano checks him; he reasons about the chimney line"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "146",
+   "mood": "methodical",
+   "pacing_hint": "inventory and map menu; decision to go in front of the lodge"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kumano's lines use ワシ and 'Jinguji'; Jinguji calls him 'Kuma'.",
+  "Season: just off-season, spring, shutters closed; nobody around; no 4WD in sight.",
+  "This spot is across the lake from Point B, so two chimneys could look like one (057-058).",
+  "Jinguji worries about Youko and Miki (both missing).",
+  "The menu boxes (map points, notebook, pass holder, memo, cigarettes) are shared by every search scene: same English each time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano has 'taken up residence in his mind': he has become part of Jinguji's life without his noticing; fond"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここに来てまだ二日 = he has been at Lake Kawanaka only two days; he is a Shinjuku man at heart"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "刻まれた時の中 = living inside the time that has been marked (Shinjuku's sense of time vs nature); keep it slightly abstract"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Search until you are satisfied; cutting corners and missing things leads to regret'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,36 @@
+{
+ "summary": "Host consoles a player who failed and asks whether to retry.",
+ "tone_profile": "Warm, encouraging.",
+ "beats": [
+  {
+   "start_line_id": "SC19_03_0000",
+   "end_line_id": "SC19_03_0010",
+   "mood": "consoling, then retry prompt",
+   "pacing_hint": "easy"
+  }
+ ],
+ "invariants": [
+  "Options: Of Course! / That's Enough for Today."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC19_03_0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even he struggled with this one."
+  },
+  {
+   "line_id": "SC19_03_0010",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will always be waiting for the player to try again."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

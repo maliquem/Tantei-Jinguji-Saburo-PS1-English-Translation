@@ -1,0 +1,310 @@
+{
+ "summary": "At Snack La Mer, Jinguji questions the hostess Yurina about Shouka (Serina). He learns of a young, well-dressed man in his late twenties or around thirty who visited Shouka often until about two weeks before, and took her to an expensive hotel lounge whose draw is a sky garden. Yurina does not know David and says the Nirasaki photo is not that customer. Optional drinks, cover story, bad jokes, and a groping misstep that gets him thrown out.",
+ "tone_profile": "Dry noir with warm hostess banter; Jinguji tests how far he can go; humiliations are played deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wary, reading her mood",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0106",
+   "mood": "gently probing; clues build",
+   "pacing_hint": "unhurried"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0145",
+   "mood": "photo checks; denials",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0218",
+   "mood": "comic misadventures",
+   "pacing_hint": "snappy; sudden stops"
+  },
+  {
+   "start_line_id": "0219",
+   "end_line_id": "0250",
+   "mood": "thoughtful speculation, wrap-up",
+   "pacing_hint": "quiet"
+  }
+ ],
+ "invariants": [
+  "Shouka works here under the name Serina; Yurina calls her Serina; Jinguji says he will call her Shouka.",
+  "Jinguji says he is an acquaintance of Shouka's boyfriend; Yurina had heard the boyfriend was younger, which is why she was surprised.",
+  "Nobody at the shop knew about Shouka's trip; she said only that she had an errand when asking for time off.",
+  "The young customer: about thirty or younger, well dressed, nice but unremarkable; came about five times in two to three weeks, up to about two weeks before; has not been seen lately.",
+  "He took Shouka to expensive places, once to a lounge in a high-class hotel whose selling point is the Sky Lounge's sky garden. A big clue, no hotel name.",
+  "Yurina has never seen David (the Fulkian) at the shop and has not seen the Nirasaki photo's man; she says the photo man is not the young customer, who was calmer.",
+  "Jinguji's thoughts at 0231-0238 are speculation, hedged in the original. Do not make them more certain than the text.",
+  "Both drinks and jokes fail or succeed by branch: crude joke and embrace get him thrown out; revealing himself as a detective cools her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Yurina",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warm branch: she likes him more than ordinary customer courtesy."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Yurina",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold branch: pleasant service, but he can tell she does not like him."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": "casual with a hostess",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He uses Shouka's real name; the bar name is Serina."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "……の、知り合いさ",
+   "subtext": "Trails off: 'an acquaintance of his', meaning her boyfriend's. He avoids saying he is a detective."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She heard the boyfriend was younger than Shouka or than he looks; Jinguji (30) seemed too old for the role."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold branch: her reply was dismissive."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Yurina",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji thinks he has offended her."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おじさんのお客さん",
+   "subtext": "Older male customers; 'ojisan' here is neutral, just middle-aged."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold branch: she is vague about the young customer."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "先々週",
+   "subtext": "The week before last snags him: Shouka's trip is after that."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ニラサキ……？",
+   "subtext": "A guess: the young customer might be the Nirasaki who took her abroad (katakana, the name witnesses heard). Hedged with a question mark."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飛躍せずとも",
+   "subtext": "Without leaping that far: at least he may have known she was away."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If she liked him more, she might say more."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "空中庭園",
+   "subtext": "A garden in the sky lounge; the hotel is not named."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not pry into customers' private matters."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "私だって / 真心",
+   "subtext": "Playful self-promotion: she is sincere too."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "flirty",
+   "register_shift": null,
+   "idiom_or_pun": "あなたもステキよ",
+   "subtext": "'You're handsome too'; at 0135 the girls will gossip about him after closing."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こいつ",
+   "subtext": "Asks if the Nirasaki photo shows the young customer; she says no."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-justification for ordering a drink on the job: he settles for beer or something he likes."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コロナ / アーリー / カミュ",
+   "subtext": "Brand names: Corona beer, Early Times on the rocks (double), Camus (cognac). Menu labels carry the same names."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits he is a detective; her face stiffens (0175)."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": "casual storytelling",
+   "register_shift": null,
+   "idiom_or_pun": "スカートが前にしかない",
+   "subtext": "A story about a girl whose long skirt was tucked behind into her stockings, so the back of the skirt was gone; she walked around for five minutes with her underwear showing."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿の次の中野駅 / 次に止まったのが新宿駅",
+   "subtext": "Logic: she fell asleep after boarding at Shinjuku, thinking she'd dozed one stop; woke at Nakano; the next stop was Shinjuku itself. So the train had gone to the end of the line and back without her waking. Yurina's doubt: the end of the Chuo line is very far."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": "crude",
+   "register_shift": null,
+   "idiom_or_pun": "あっちの方が起きない / 息子",
+   "subtext": "Pun on 'wake up': Yurina hears 'can't get out of bed'; he means his penis does not rise in the morning. 息子 = euphemism for it; in youth it woke him up (みぞおち = solar plexus). Keep it a dirty joke."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": "from warm hostess to sharp",
+   "idiom_or_pun": "頭冷やして来い",
+   "subtext": "'Go cool your head.' She throws him out."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yurina",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He puts an arm around her shoulder as a tactic to get closer; it backfires."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ニラサキ",
+   "subtext": "Katakana: the name heard by witnesses in Austria; the question mark keeps it a guess."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オーストリアのニラサキ / 明治組の韮崎",
+   "subtext": "He concludes, with a hedge, the Nirasaki in Austria and the Meiji-gumi Nirasaki are different men; this is Jinguji's reasoning in this branch, not a settled fact. Write both as 'Nirasaki'; tell them apart by the added words."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At least the regular customer is not the Meiji-gumi Nirasaki: seems certain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

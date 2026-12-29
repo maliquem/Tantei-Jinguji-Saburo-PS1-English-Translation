@@ -1,0 +1,415 @@
+{
+ "summary": "Solution round of the Special Edition. The player picks a suspect and a suspicious detail; Jinguji answers each pick (wrong picks get a gentle rebuttal). The right answer: Shimoyama's reflection in the glass shows the camera pressed with the right hand, so the photo is flipped, so the clock shows 10, not 2. Jinguji tells Kuma, who runs off to call it in; a failed run ends with encouragement.",
+ "tone_profile": "Friendly puzzle host: dry Jinguji, a bit smug, fair; each wrong pick gets a short polite 'no, because...'; the reveal is calm and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "host",
+   "pacing_hint": "asks who and why"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "112",
+   "mood": "fair, mildly teasing",
+   "pacing_hint": "Ueyama branch: each wrong detail explained away in 2-3 short lines"
+  },
+  {
+   "start_line_id": "113",
+   "end_line_id": "235",
+   "mood": "fair, teasing, warmer near the answer",
+   "pacing_hint": "Shimoyama branch; 136-139 'close', 147-157 reveal"
+  },
+  {
+   "start_line_id": "236",
+   "end_line_id": "241",
+   "mood": "mock-dismayed",
+   "pacing_hint": "'Neither' is refused"
+  },
+  {
+   "start_line_id": "242",
+   "end_line_id": "256",
+   "mood": "relaxed, affectionate",
+   "pacing_hint": "Jinguji names the culprit to Kuma; Kuma runs off"
+  },
+  {
+   "start_line_id": "257",
+   "end_line_id": "262",
+   "mood": "gentle",
+   "pacing_hint": "failure ending, encourages a retry"
+  }
+ ],
+ "invariants": [
+  "Narrator/host Jinguji. 000-241 speak to the player; 242-256 are the same Jinguji telling Kuma in the office, then narration in the past (245, 253-255).",
+  "Culprit is Mikako Shimoyama (242, 'she' only from 243); the 犯人 in every other box stays neutral ('the culprit'), including 095, 111, 193, 239.",
+  "Solution logic, keep exact: the reflection in the greenhouse glass shows Shimoyama pressing the shutter with her right hand; a real reflection would show the other hand (153), so the photo was flipped left to right (154); everything in it is mirrored, the clock too (156); it was shot at 10 am, not 2 (157). She flipped a 10 o'clock photo and passed it off as 2 o'clock (243).",
+  "Ueyama branch facts: rainbow colors from the outside red, orange, yellow, green, blue, indigo, violet and the photo's rainbow follows that order (008-009); the rainbow really appeared at that time, place and direction (012, 015); Kiyosato Station exists, the kanji are right, the building has not changed (025-031); wet leather suit and wet helmet come from rain just before the rainbow (037-039, 105); shadows run away from the camera: a rainbow forms with the sun at your back, so no contradiction (045-046, 063-064); the street clock points exactly at 2 and has no second hand (060, 070); puddle and tire tracks fit rain (101-110); a snail in the plants is just a snail (086-089).",
+  "Shimoyama branch facts: the dial has no numerals but the hands show about 2 (119, 122); the greenhouse is dim inside, so a clear reflection is no surprise (160-161); the park keeps cacti from all over the world, in bloom in June is normal (177-181); the bird, the visitors, bags, walls are irrelevant.",
+  "'Kuma' = Jinguji's name for Kumano. 熊さん is never 'Mr. Kumano'.",
+  "Choice labels are fixed (⇒): each Jinguji reply should answer exactly that label.",
+  "Quotes: many boxes lack the closing mark in the original; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends. 187 has no opening mark in the original but is Jinguji's speech: quote it. 233 ⇒ opens with a quotation mark and the run continues to 235."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": "host, polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "結果を聞かせてもらおう = 'let's hear your answer'",
+   "subtext": null
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "culprit, no gender",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ズバリ = straight to the point: 'out with it: who is the culprit?'",
+   "subtext": null
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "７色 = seven colors; 外側から = from the outside in: red, orange, yellow, green, blue, indigo, violet (藍 = indigo)",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "軽率 = hasty, careless",
+   "subtext": "Kuma also said it was there; picking this is rash"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gently scolds: if you had listened to the explanation you would not pick this"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "deadpan: 'I thought Kiyosato Station was famous'",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "漢字 = the kanji of the station name; 'The characters should be right'",
+   "subtext": null
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺の記憶では = as I remember it (he has been there)",
+   "subtext": null
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "虹は太陽を背にしてできる = a rainbow appears with the sun behind the viewer",
+   "subtext": "shadows pointing away from the camera fit it"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いまどきピースサイン = 'a peace sign, these days?'",
+   "subtext": "mock offence that anyone would find it odd"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "秒針 = second hand; many clocks lack one",
+   "subtext": null
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "trails off: 柵…ねぇ = 'a fence, hm'; no closing mark",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拍手を贈る = a round of applause",
+   "subtext": "ironic praise: the snail is a red herring"
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺が見つけた犯人のミス = the culprit's mistake that I found",
+   "subtext": "neutral culprit"
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タンデムシート = the pillion seat; 無造作に = tossed carelessly",
+   "subtext": null
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リアリティを増す = adds realism, so tracks make the photo more believable, not less",
+   "subtext": null
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "文字盤に時刻は書かれていない = the dial has no numbers; about two o'clock by the angle of the hands",
+   "subtext": null
+  },
+  {
+   "line_id": "137",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "pause; おしい = close",
+   "idiom_or_pun": null,
+   "subtext": "the pick is nearly right"
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "決定的 = decisive evidence",
+   "subtext": null
+  },
+  {
+   "line_id": "148",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "impressed; さすが = 'as expected of you'"
+  },
+  {
+   "line_id": "149",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "右手でシャッターボタンを押す = a camera is made to be fired with the right hand",
+   "subtext": null
+  },
+  {
+   "line_id": "152",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "虚像 = the image seen in the glass (a reflected image, not the real person)",
+   "subtext": null
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本来 = in a true reflection; 左手 = left hand, as seen in the glass",
+   "subtext": "keep the optics as written; do not rework the explanation"
+  },
+  {
+   "line_id": "154",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "左右反転に加工された = processed (flipped) left-right",
+   "subtext": null
+  },
+  {
+   "line_id": "157",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "午前１０時 = 10 am; the clock reads 2 only because it is mirrored",
+   "subtext": null
+  },
+  {
+   "line_id": "166",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "back to the drawing board: 考え直しだ",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "174",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "dry",
+   "idiom_or_pun": "怪しい形のサボテン = 'cacti with suspicious shapes', a small joke",
+   "subtext": null
+  },
+  {
+   "line_id": "206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "おいおい = come on, you're joking",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "215",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "terse, a quiet no",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "228",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": "sarcastic",
+   "idiom_or_pun": null,
+   "subtext": "have you given up?"
+  },
+  {
+   "line_id": "231",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": "dry",
+   "idiom_or_pun": null,
+   "subtext": "you notice odd things"
+  },
+  {
+   "line_id": "234",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "センスが違う = our tastes differ",
+   "subtext": null
+  },
+  {
+   "line_id": "239",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "this culprit exists and made a mistake; 'neither' is wrong",
+   "subtext": "neutral culprit"
+  },
+  {
+   "line_id": "242",
+   "resolved_subject": "Shimoyama",
+   "addressee": "Kuma",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犯人は下山美佳子 = first time the culprit is named",
+   "subtext": "she: first gendered reference"
+  },
+  {
+   "line_id": "243",
+   "resolved_subject": "Shimoyama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見せ掛けている = passes it off as",
+   "subtext": null
+  },
+  {
+   "line_id": "248",
+   "resolved_subject": null,
+   "addressee": "Kuma",
+   "register_level": "friendly, a little scolding",
+   "register_shift": null,
+   "idiom_or_pun": "お世辞はいい = skip the flattery",
+   "subtext": "go call it in"
+  },
+  {
+   "line_id": "252",
+   "resolved_subject": null,
+   "addressee": "Kuma",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry: 'don't hold your breath for that reward'"
+  },
+  {
+   "line_id": "255",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "narration, past",
+   "idiom_or_pun": "読みかけの新聞 = the paper he was reading in S71_00/003",
+   "subtext": null
+  },
+  {
+   "line_id": "256",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a short satisfied breath"
+  },
+  {
+   "line_id": "260",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事件の方はちゃんと解決している = the case itself is already solved",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

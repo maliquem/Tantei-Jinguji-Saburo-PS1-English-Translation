@@ -1,0 +1,418 @@
+{
+ "summary": "Casebook S19, Youko asks for the player's solution of the 'Monkey Forest' cipher: first the quarter of the year, then the month, then the day in two digits (tens, then units). She echoes the date with small comments on special days or a threat ('Rocket Punch') for impossible dates. A wrong date gets a 'you're wrong' scene with five escalating hints or none; the right date (9/21) triggers a verification quiz (word swaps for Cliff and Spring, what counts, what the first kanji means, final date). Failure or giving up leads to 'try again?' / goodbye.",
+ "tone_profile": "Puzzle-game host voice: polite, warm, brisk, with dry humour on silly dates (mock-menace 'Rocket Punch') and fond asides about birthdays. Complete sentences. Fair and clear in hints; sincere encouragement. Silence lines are '…' only (prefilled).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "pleased, procedural",
+   "pacing_hint": "praise, then first question: which quarter"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0046",
+   "mood": "procedural",
+   "pacing_hint": "echo of quarter, month menu, 'Start Over', then echo of month (each ends with …… leading into the day question)"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0070",
+   "mood": "instructional",
+   "pacing_hint": "tens digit, then units digit in two pages (1-5 / 6-0, either order), with 'None of These' to flip pages"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0072",
+   "mood": "formal confirmation",
+   "pacing_hint": "'let me confirm' then date follows in the next box"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0671",
+   "mood": "light, teasing",
+   "pacing_hint": "short date echoes; special days get a one-line aside; impossible dates get exasperated 'you…' plus Rocket Punch"
+  },
+  {
+   "start_line_id": "0689",
+   "end_line_id": "0696",
+   "mood": "firm, then kind",
+   "pacing_hint": "verdict first: wrong; then offers a hint"
+  },
+  {
+   "start_line_id": "0697",
+   "end_line_id": "0726",
+   "mood": "coaching",
+   "pacing_hint": "hints 1-5 in order, each given on the next request (cases 0-4); or 'No Hints' with cheering"
+  },
+  {
+   "start_line_id": "0727",
+   "end_line_id": "0807",
+   "mood": "gently testing, pleased when right",
+   "pacing_hint": "verification quiz: each right answer is confirmed, wrong ones get '…'"
+  },
+  {
+   "start_line_id": "0808",
+   "end_line_id": "0817",
+   "mood": "encouraging, then kind farewell",
+   "pacing_hint": "retry offer; 'Never Mind' ends the session warmly"
+  }
+ ],
+ "invariants": [
+  "SOLUTION (this is the only correct path): 猿の森 = Monkey Forest = 9/21. Rule: first kanji = zodiac animal, its order in the twelve animals (Rat1 Ox2 Tiger3 Rabbit4 Dragon5 Snake6 Horse7 Goat8 Monkey9 Rooster10 Dog11 Boar12) = month: 虎 Tiger 3rd = March, 龍 Dragon 5th = May, 猿 Monkey 9th = September. Second kanji hides weekday kanji (土 earth/Saturday, 水 water/Wednesday, 木 tree/Thursday); the NUMBER of them = week of the month: 崖 has 土 twice = 2nd Saturday = 3/11; 泉 has 水 once = 1st Wednesday = 5/3; 森 has 木 three times = 3rd Thursday = 9/21.",
+  "Why the calendar matters: 3/11 is the 2nd Saturday and 5/3 the 1st Wednesday on the game's calendar (a year where 3/11 is Saturday, e.g. 1995 or 2000); September's 3rd Thursday is the 21st. The player needs month pages with weekday columns plus the untouched kanji on the cipher plates.",
+  "Right options in the verification quiz, in order: Works (0732) > Land (0737, 陸 has 土 twice, 'Tiger Land' is the 3/11 hint in 0715) > Ice (0757, 氷: one 水) > Number (0764) > Zodiac (0791) > September 21 (0802). Everything else answers with '…' (prefilled). Wrong choices: Doesn't Work, Peak, Valley, Cave, Wilderness, Desert, Waterfall, Cloud, Wind, Thunder, Sea; Reading, Stroke Count, Shape, Size, Place; Phantom Thieves' Mark, Direction, China, Guardian Deity, Twelve Apostles; August 1, April 24, October 28, May 3, February 35.",
+  "No hours, directions or letters are part of the solution. 'Direction' (方角) is only a wrong option: the zodiac also marks directions in Japanese tradition, but the puzzle does not use them. The English must not add any letter, hour or direction logic.",
+  "Language dependence: the solution needs (a) the 12 animals' order, (b) knowing that 崖, 泉 and 森 contain 土, 水 and 木 and how many, and (c) that those three kanji are the weekday names for Saturday, Wednesday, Thursday. This cannot be derived from English words alone: see translator note below.",
+  "Hint order (cases 0-4, one per request): 1) three ciphers each two words; first two point to 3/11 and 5/3, so the third gives a date too; 2) a year has twelve months, the point is the number twelve; 3) why the calendar is shown: the cipher is hard to solve without it (not impossible); compare 3/11 and 5/3 against it; 4) 'Tiger Cliff' also means 'Tiger Land' for 3/11 (Land = 陸/土地); 5) the first kanji is the animal familiar from New Year (zodiac), something is hidden inside the second kanji; no more hints. Keep these exactly that vague and in that order; hint 4 says 土地 (land), not 崖 or 陸.",
+  "0707, 0713, 0717 = 'That's all the hint for now' (0704 prefilled); 0721-0722 is the last hint ('no more hints, think for yourself').",
+  "Date echoes: 'Month Day' plain for valid dates. Special remarks (Youko's side comments, all unrelated to the case): 1/1 = New Year's Day (0074 + 'is this right?' 0075); 2/6 = Boss's (Jinguji's) birthday (0129-0132); 2/14 Valentine's: she makes Boss handmade chocolate every year (0141-0143); 5/5 Children's Day (0285-0287); 7/7 Tanabata, 'a romantic day' (0388-0390); 8/1 = Youko's own birthday (0433-0435); 11/25 = Kumano's birthday ('if I remember right', 0608-0610); 12/24 Christmas Eve (0660-0662); 12/31 New Year's Eve (0669-0671, asks 'really this day?'). 3/11 and 5/3 get 'that is the first/second crime date' + Rocket Punch (0191-0192, 0282-0283). Keep each date correct: 1/10, 2/10, ... are written without a final period in the Japanese (0095 etc.): ignore, it is a typo.",
+  "Impossible dates (day 0 or day 32+ in any month, Feb 30/31, and 31 in 30-day months April, June, September, November): 'X Y... you...' + Rocket Punch threat (0085, prefilled). The four 30-day months get an extra explicit remark (0262 April, 0364 June, 0516 September, 0617 November: 'November can't have a 31st') telling the player to look at the calendar. Feb 29 is accepted as a normal date (the year is a leap year, e.g. 2000).",
+  "The 'Start Over' choice (やり直したい) returns to the quarter question; 0013, 0020, 0027, 0034 = 'Of course.' (prefilled).",
+  "Month choices come after the quarter: 'January to March', 'April to June', 'July to September', 'October to December'. Day digit questions: tens digit first (0-3), then units (two pages 1-5 and 6-0; 'None of These' flips). Example in 0049: for the 24th answer 2; for the 6th, 06, answer 0. 0056: for the 24th, units = 4."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Results of your deduction' (推理の結果): she asks the player to report the solution she is going to grade."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "犯行日時 = date (and time) of the crime; only the date is asked",
+   "subtext": "The cipher encodes the next crime date, so 'the date the cipher gives'. Do not suggest a time of day."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ズバリ = 'bluntly', 'just say it'",
+   "subtext": "Straight question, no hedging."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reply to 'Start Over' (prefilled)."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "０６日 = zero-padded, so the tens digit is 0",
+   "subtext": "Keep both examples (24th gives 2; 6th gives 0, as '06')."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "６〜０の中にはない = 'not among 6 to 0'",
+   "subtext": "The digit list runs 6,7,8,9,0 (zero last), so '6 to 0' is correct, not '0 to 6'. 0064 is the mirror ('not 1 to 5' then 6 to 0)."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "割出した = worked out / deduced",
+   "subtext": "'The phantom thieves' next crime date' (怪盗団, locked term phantom thieves)."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": "mild doubt",
+   "idiom_or_pun": "お正月ですけど…… = 'it is New Year's, though…'",
+   "subtext": "Hints a crime on New Year's Day is unlikely; asks to confirm in 0075."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, then scolding",
+   "register_shift": "politeness cracks: 'あなたねぇ' = 'now really, you…'",
+   "idiom_or_pun": "ロケットパンチ = Rocket Punch (flying-fist weapon of giant-robot anime; a joke threat), お見舞いする = 'treat to / serve up'",
+   "subtext": "Mock threat said with a sweet voice. Keep 'Rocket Punch' as such (no translation of the name), add no violence beyond the joke."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, warm",
+   "register_shift": "off-topic aside",
+   "idiom_or_pun": "先生 = 'Boss' (decision for the series)",
+   "subtext": "Feb 6 = Jinguji's birthday; she stresses it has no bearing on the case (0132)."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, shy",
+   "register_shift": null,
+   "idiom_or_pun": "ささやかながら = 'modest though it is'",
+   "subtext": "Each year she gives Boss handmade chocolate: affection she plays down."
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Youko",
+   "addressee": "herself / the air",
+   "register_level": "soft, muttered",
+   "register_shift": "trails off",
+   "idiom_or_pun": "子供かぁ…… (Children's Day)",
+   "subtext": "Wistful: maybe thinking about having children; keep it a short sigh, no explanation."
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "七夕 = Tanabata (Star Festival), the night the two lovers meet",
+   "subtext": "'A romantic day'; keep Tanabata or 'Star Festival' with the name recognizable."
+  },
+  {
+   "line_id": "0434",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, shy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "8/1 is Youko's own birthday; she then says it has no bearing on the case (0435)."
+  },
+  {
+   "line_id": "0609",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": "unsure",
+   "idiom_or_pun": "確か～と思います = 'if I remember right'",
+   "subtext": "11/25 = Kumano's (Inspector Kumano's) birthday; she says 熊野さん, so 'Inspector Kumano'."
+  },
+  {
+   "line_id": "0662",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "soft",
+   "register_shift": "daydream",
+   "idiom_or_pun": "どんなクリスマスになるかしら = 'I wonder what kind of Christmas it will be'",
+   "subtext": "Hopes for something special with Boss; keep vague."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, irritated",
+   "register_shift": "scolding",
+   "idiom_or_pun": "最初の犯行日時 = the first crime date",
+   "subtext": "3/11 chosen as the next date: not allowed because it is the first crime (and 0282 for 5/3)."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "カレンダーちゃんと見ましたか = 'did you actually look at the calendar?'",
+   "subtext": "April has 30 days. Same pattern in 0364 (June), 0516 (September), 0617-0618 (November, 'there's no way November has 31')."
+  },
+  {
+   "line_id": "0689",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, firm",
+   "register_shift": "kind, then probing",
+   "idiom_or_pun": "結論から言います = 'I'll start with the verdict'",
+   "subtext": "She says the answer is wrong, then jokes about a random pick, then 'I believe in you' (0693) - gentle sarcasm."
+  },
+  {
+   "line_id": "0696",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ヒント差し上げます = 'I can give you a hint'",
+   "subtext": "Offers the hint menu; 'Give Me a Hint!' / 'No Hints!' are prefilled."
+  },
+  {
+   "line_id": "0699",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "二つの言葉から成り立ってます = each cipher is made of two words (X の Y)",
+   "subtext": "First hint: the three ciphers all have the same two-part shape; 3/11 and 5/3 show the third gives a month and day. Keep it vague."
+  },
+  {
+   "line_id": "0705",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "十二 / 十二ヶ月",
+   "subtext": "Hint 2: twelve months <-> twelve zodiac animals. Say 'twelve' in both lines."
+  },
+  {
+   "line_id": "0715",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, a bit shy",
+   "register_shift": null,
+   "idiom_or_pun": "虎の崖 = 虎の土地 (Tiger Land)",
+   "subtext": "'Land' is the word with the same two earth kanji; 'Tiger Cliff' and 'Tiger Land' both mean 3/11. Use the same English word 'Land' as the quiz option 陸 (0737); Youko says it is nearly the answer (0716)."
+  },
+  {
+   "line_id": "0719",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お正月におなじみの動物 = the animals of New Year (zodiac, nengajo cards)",
+   "subtext": "Hint 5: the first kanji is the zodiac animal; the second kanji has something hidden inside. Do not name the kanji or the weekdays."
+  },
+  {
+   "line_id": "0725",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, supportive",
+   "register_shift": null,
+   "idiom_or_pun": "穴があくまで見つめる = 'stare until you wear a hole'",
+   "subtext": "Keep the humour: 'stare at them until your eyes bore holes'."
+  },
+  {
+   "line_id": "0728",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "念のため = 'just to be sure'",
+   "subtext": "The date is right (9/21), now she checks the player really solved it: the quiz that follows. The same box does not mean the date was wrong."
+  },
+  {
+   "line_id": "0729",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "成立する = 'the cipher holds / still works'",
+   "subtext": "Question: besides 崖 (Cliff), could another word replace it for 3/11 and still work? Correct = yes, it works (0732)."
+  },
+  {
+   "line_id": "0734",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "崖以外なら例えば = 'for example, besides Cliff'",
+   "subtext": "Choices are one-kanji words. Only 陸 (Land) works (0738); the two-kanji ones (渓谷, 洞穴, 荒野, 砂漠) are decoys. Keep all as single words."
+  },
+  {
+   "line_id": "0747",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same test for 'Dragon Spring': the one correct replacement is 氷 (Ice, 0757)."
+  },
+  {
+   "line_id": "0762",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "曜日を現す文字 = characters that name days of the week",
+   "subtext": "She says the second kanji contained earth/water characters that name weekdays (Saturday=earth, Wednesday=water). Keep 'earth' and 'water' glossed as weekday characters; do not translate '土曜日' only as Saturday."
+  },
+  {
+   "line_id": "0763",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "更に大事なのは…… (cut)",
+   "subtext": "Question: what else is important? Correct is 'Number' (the count of the characters), see 0776."
+  },
+  {
+   "line_id": "0776",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "第一土曜日 / 第三水曜日",
+   "subtext": "Examples: one earth character = 1st Saturday; three water = 3rd Wednesday. Keep the two numbers as examples, not the real answer."
+  },
+  {
+   "line_id": "0780",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "前の漢字が意味しているのは……",
+   "subtext": "Cut off on purpose; correct choice = Zodiac (0791)."
+  },
+  {
+   "line_id": "0793",
+   "resolved_subject": "the phantom thieves",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "干支 = the twelve animals; 十二匹 = twelve (counter for animals)",
+   "subtext": "They exploited that there are exactly twelve animals to map them to the twelve months. 0794 gives the examples: Tiger = 3rd animal = March; Dragon = 5th animal = May."
+  },
+  {
+   "line_id": "0795",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "最初に答えてもらったように = 'as you answered at the start'",
+   "subtext": "Refers back to the date the player gave first; the final choice repeats it."
+  },
+  {
+   "line_id": "0803",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirms 9/21: 'which makes it September 21.' (Monkey = 9th = September; three trees = 3rd Thursday = 21st)."
+  },
+  {
+   "line_id": "0809",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reached after wrong answers; asks if the player wants to try again."
+  },
+  {
+   "line_id": "0816",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, caring",
+   "register_shift": null,
+   "idiom_or_pun": "お風呂にでも入ってリフレッシュ = 'go soak in a bath and refresh yourself'",
+   "subtext": "Friendly send-off; do not overdo the bath, keep it natural."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

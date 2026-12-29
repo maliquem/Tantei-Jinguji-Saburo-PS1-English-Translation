@@ -1,0 +1,53 @@
+{
+ "summary": "Jinguji at the big crossing near the client's house. Cold night, empty street, no sign of anyone; he notes it is dangerous for a woman alone.",
+ "tone_profile": "Dry noir, quiet cold night, mild disgust at stalkers.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "quiet, chilly",
+   "pacing_hint": "looks at sky and crossing"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "061",
+   "mood": "patient",
+   "pacing_hint": "smoking, searching, no result"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "070",
+   "mood": "routine",
+   "pacing_hint": "menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; April night, breath still white; sky pitch black.",
+  "He is at the large crossing near the client's house, already checked earlier (001).",
+  "Women walking alone here is dangerous (011).",
+  "Disgust at a man who tails women in the dark (025).",
+  "His mental profile of the culprit says he should be easy to spot (053).",
+  "Same menu wording as S05_14/S05_15."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "025",
+   "resolved_subject": "the stalker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Contempt; keep it dry, not melodramatic."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His inferred culprit profile suggests an easy target: the stakeout is fruitless, a small puzzle."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

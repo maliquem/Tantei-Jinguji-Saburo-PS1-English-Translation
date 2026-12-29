@@ -1,0 +1,117 @@
+{
+ "summary": "On the train Jinguji looks for Oomori or a watcher and finds none. Oomori phones and tells him to throw the MO from the window onto the riverbank at the river he is about to cross; when he asks about Youko and Miki she says to look at the message board at the next station. He throws the MO.",
+ "tone_profile": "Jinguji narrating: helpless anger, held down; shame at breaking train manners; short dry lines. Oomori on the phone: cold, mocking, in command.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "071",
+   "mood": "tense, watchful",
+   "pacing_hint": "slow; passengers' cold stares; phone rings interrupt"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "084",
+   "mood": "angry, controlled",
+   "pacing_hint": "call: he is short, she gives orders"
+  },
+  {
+   "start_line_id": "085",
+   "end_line_id": "111",
+   "mood": "grim",
+   "pacing_hint": "item boxes, then he opens the window and throws the MO"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Oomori told him to board; she is not on the train (he checks this car and the next).",
+  "He has to answer the phone on the train: using a phone in a train car is rude, passengers glare. He does not want to do it himself (071); she makes him (072).",
+  "Oomori orders: at the river, throw the MO out of the window onto the riverbank. 'Don't think anything stupid.' Then: look at the message board at the next station.",
+  "He asks if Youko and Miki (二人) are safe; she does not answer, only gives the board.",
+  "He cannot smoke on the train; he wants to.",
+  "PHONE: the many near-identical 'My cell phone was ringing/had a call' boxes (ringing at the moment of the menu action) are the same event; keep them consistent."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "受け渡し = the handover of the MO; he does not know where it will happen."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "人の命がかかっている = lives (Youko and Miki) are at stake: why he ignores the glares."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君達 = Youko and Miki."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're doing rude things to me' = she forces him to take the call on the train."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "cool, mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can you afford to talk like that now?'"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warning: don't try anything clever."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is about to hang up."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "二人 = Youko and Miki together."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "伝言板 = the message board of the station."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

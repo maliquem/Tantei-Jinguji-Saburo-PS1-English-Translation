@@ -1,0 +1,75 @@
+{
+ "summary": "Youko and Miki leave the office to go to Miki's home for the cruise photo. Short look/think boxes in the dark street, then a travel prompt. The block loops: if the player wanders, Youko notes she is back at the office.",
+ "tone_profile": "Youko narrating: gentle, self-reproaching, tender toward Miki; one thread of urgency about Oomori fleeing by cruiser.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "quiet, uneasy",
+   "pacing_hint": "looking at Miki, the window, the street"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "054",
+   "mood": "gentle, brisk",
+   "pacing_hint": "Miki and Youko exchange short lines on going home"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "083",
+   "mood": "self-urging",
+   "pacing_hint": "thoughts: go straight to the house"
+  },
+  {
+   "start_line_id": "084",
+   "end_line_id": "106",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts and destinations"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. 先生 = Jinguji ('the boss'). It is night; Miki is 19 and is scared of going back to the burgled home but insists on it.",
+  "The cruiser is not yet confirmed as Oomori's; Youko wants to find the owner. If it is hers, she could flee.",
+  "The office lights are off: nobody is back, so Oomori is not arrested yet (017-020).",
+  "Options and prompts: see Stay Here / Shinjuku West Exit / In Front of Alta / Go Inside (office). 新宿西口 = Shinjuku West Exit; 中に入る = Go Inside."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "039",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko agrees ('Right. / Yes, we should'). The existing ⇒ 'No, I suppose not.' is wrong."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そう来なくっちゃ",
+   "subtext": "'That's the spirit.'"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The boss is not back yet, so no arrest."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Back at the office although she meant to go to the photo; same as S31_00/250."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

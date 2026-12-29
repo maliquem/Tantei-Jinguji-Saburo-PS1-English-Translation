@@ -1,0 +1,226 @@
+{
+ "summary": "Jinguji enters the Belvedere grounds, collides with a chatty old woman (老婦人, Old Lady), and learns she met a Japanese man, who must be Iwatani, two days ago at St. Stephen's. The man lent her a handkerchief, gave his hotel (Hotel Astoria), and was with a tall short-haired woman who must be Mutsumi. She drifts into her own memories.",
+ "tone_profile": "Comic, sprightly, a little scatterbrained old lady; Jinguji courteous and patient, urgency under the manners.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "light, then alert",
+   "pacing_hint": "bump, her chatter leads to the key remark"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0063",
+   "mood": "neutral, menu",
+   "pacing_hint": "smoking, items, move-on"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0128",
+   "mood": "meandering, then focused",
+   "pacing_hint": "her talk, Jinguji steering back; her account of Iwatani and Mutsumi; extras"
+  }
+ ],
+ "invariants": [
+  "Iwatani (shown by photo or described) met the old lady the day before yesterday, in the afternoon (一昨日のお昼過ぎ), at St. Stephen's Cathedral; she tripped and he lent her his handkerchief (0095 to 0099).",
+  "He told her he was staying at Hotel Astoria (0103). He gave her the handkerchief as a keepsake of their meeting (0106). He was polite and charming; his German was clean (0091).",
+  "She also saw a beautiful woman with him: she assumed a girlfriend (0112). Jinguji's description of Mutsumi (tall, short hair, sharp eyes) fits; she confirms with a hedge ('I think so') (0115 to 0117).",
+  "0008 and 0010: she says 'you too, are you Japanese?', meaning she has seen another Asian; Jinguji picks it up ('あなたも、という事は'). Keep the 'too'.",
+  "Jinguji's cover story: visiting a friend with a minor injury, a woman in her early twenties (0073 to 0080); this is Shouka, unnamed.",
+  "Her old boyfriend was called Frank (0085).",
+  "The old lady is clumsy and chatty; she nearly takes over the conversation (0087).",
+  "Item descriptions are prepared (Photo of Iwatani etc.). Smoking is not allowed in the Belvedere grounds."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Old Lady",
+   "addressee": null,
+   "register_level": "casual surprise",
+   "register_shift": null,
+   "idiom_or_pun": "女性の声 = a woman's voice",
+   "subtext": "Speaker label is only a voice before she is seen."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "おっちょこちょい = scatterbrained, clumsy",
+   "subtext": "Self-description, repeated at 0097."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "あなたも東洋の方ね = 'you too are an Easterner'",
+   "subtext": "The 'too' means she has recently seen another; the key clue."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Lady",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あなたも、という事は",
+   "subtext": "He seizes on the 'too'."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "凛々しい = gallant, dashing",
+   "subtext": "'You're handsome too, but he was gallant.' Mild flirtation."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まさか…… = 'could it be'",
+   "subtext": "He suspects it is Iwatani; do not state it yet."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She identifies the man in the photo with certainty."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "世界は狭いわねぇ = 'it's a small world'",
+   "subtext": "Natural English idiom."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Lady",
+   "register_level": "polite, embarrassed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She misreads his return as wanting more chat; he demurs."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He, of all people, ends up interested in history."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Lady",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "友人の見舞い = visiting a sick friend",
+   "subtext": "Half-true cover for the real purpose."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Lady",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "女性で２０代前半",
+   "subtext": "A woman in her early twenties."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "主導権を握られてしまう",
+   "subtext": "She is about to take over the conversation."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "ドイツ語の発音もきれいだった",
+   "subtext": "Said of Iwatani (clue: he speaks German)."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日のお昼過ぎ",
+   "subtext": "The day before yesterday, past noon: keep exact."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "洗うか買ってお返しするから",
+   "subtext": "She offered to wash or replace the handkerchief and asked for his hotel."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "…………………………… = she thinks",
+   "subtext": "A pause while she remembers; no omission."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "恋人だったのかしら",
+   "subtext": "She guesses the woman was his girlfriend; do not confirm."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Lady",
+   "register_level": "polite, probing",
+   "register_shift": null,
+   "idiom_or_pun": "背が高くて / 髪はショート / 目元がキリッと",
+   "subtext": "Tall, short hair, sharp eyes."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Old Lady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "確か…と思うわ",
+   "subtext": "Hedged agreement, not certainty."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "騎兵 = cavalryman",
+   "subtext": "An equestrian statue; do not name the person."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

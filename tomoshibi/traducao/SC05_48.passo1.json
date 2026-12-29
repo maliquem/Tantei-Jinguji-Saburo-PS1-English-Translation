@@ -1,0 +1,65 @@
+{
+ "summary": "Shinjuku Central Park at night, nothing to find: a few smoke lines, menu text, and the one find, a peace-mark key chain on the ground that Jinguji picks up out of habit.",
+ "tone_profile": "Quiet, lonely, dry; Jinguji half-joking about his Marlboros.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "still, lonely",
+   "pacing_hint": "smoke lines are small private thoughts"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0031",
+   "mood": "menu text",
+   "pacing_hint": "labels and prompts"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0047",
+   "mood": "empty, quiet",
+   "pacing_hint": "short descriptions of nothing"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0050",
+   "mood": "wry",
+   "pacing_hint": "pick-up lines"
+  }
+ ],
+ "invariants": [
+  "The key chain is a peace-mark key chain; found on the ground in Shinjuku Central Park, dim light; it has a chipped edge.",
+  "Jinguji thinks it useless for the case but takes it since it is not bulky.",
+  "He doubts anything useful is in the park at this hour; he is only moving on."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "金具を弾く: flicks the Zippo lid open",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紫色の煙: a stock literary phrase (紫煙) for cigarette smoke; keep it smoke or purple smoke, not a color gag",
+   "subtext": "The smoke sometimes sheds a ray of light on a stalled case."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懐古ブーム: a recent nostalgia boom",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

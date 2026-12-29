@@ -1,0 +1,85 @@
+{
+ "summary": "Jinguji stands outside his office building, thinking about freeing Yono before the police sweep on November 18. Looks at the building and the window still scarred by yesterday's attack; he is worn out after a full day awake. Menu to choose where to go next.",
+ "tone_profile": "Dry, tired, quietly angry; short sentences; luck and fatigue; self-mocking about cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "pensive, driven",
+   "pacing_hint": "deliberate"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "024",
+   "mood": "wry",
+   "pacing_hint": "short asides, menu"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "030",
+   "mood": "weary, relieved to be back",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "040",
+   "mood": "anger rekindled, resolve",
+   "pacing_hint": "short, then steady"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), past tense.",
+  "Police will sweep Okayasu-gumi's deal on November 18 (the shipment from Murson).",
+  "Last night he sneaked into Okayasu-gumi and got back safely; he has been awake a whole day.",
+  "The window glass of his office (second floor) still shows yesterday's attack; Imaizumi was hurt in it (arm wound).",
+  "He wants Yono freed before the 18th so he can toast the destruction of Okayasu-gumi."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "祝杯を上げたい = raise a victory toast",
+   "subtext": null
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "もう戻ってこれないかとも思った = thought he might not make it back",
+   "subtext": "Last night's break-in was close to fatal; understatement."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ツキ = luck",
+   "subtext": "He admits it was reckless."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi (thought)",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "迷惑をかけた = caused him trouble (understated for 'got him shot')",
+   "subtext": "Guilt about Imaizumi's wound (the original says arm here, shoulder in S24_07: keep as written)."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "the police / Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "追いつめる = corner",
+   "subtext": "Murson deal is the moment to catch Okayasu-gumi."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

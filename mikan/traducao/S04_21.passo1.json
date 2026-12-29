@@ -1,0 +1,71 @@
+{
+ "summary": "Narrated by Jinguji. The grass case left a bad taste: foreigners who came to Japan with dreams meet a harsh reality. He tells himself that such cases are routine in Shinjuku and he can't get sentimental about each. What darkens his mood more: Youko's report. She found Mrs. Sakai's husband, but dead; the reunion was with a dead man. A new case then begins to stir the public, matching their dark mood.",
+ "tone_profile": "Dry, weary, humane; understatement over melodrama; short sentences; a flicker of foreboding at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "heavy, resigned",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "010",
+   "mood": "sorrowful",
+   "pacing_hint": "slow, measured"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "011",
+   "mood": "ominous hint",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Youko's job was to find Mrs. Sakai's husband; she did not fail: Mrs. Sakai met her husband, but he was dead (007-009).",
+  "Youko had taken the job eagerly (010), so her sadness is greater.",
+  "A case that matches their dark mood begins to occupy the public (011); no detail yet, do not specify.",
+  "Jinguji lights a cigarette (004).",
+  "Line 012 (０１２３４) is filler and is ignored."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "日常茶飯事 = an everyday occurrence",
+   "subtext": "he plays it down"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "坂井婦人 = Mrs. Sakai",
+   "subtext": "Jinguji refers to her husband as 亭主; Mrs. Sakai = the wife (Hideko), the husband is the missing man"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "はりきって引き受け = took it on eagerly",
+   "subtext": "her disappointment weighs more because she was so motivated"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "the public",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the new incident is not named; it sets up the next arc"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

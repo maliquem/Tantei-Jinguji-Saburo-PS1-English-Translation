@@ -1,0 +1,74 @@
+{
+ "summary": "Leaving the plant, Jinguji (driving) and Yono thank the guard. Jinguji shows the soil sample taken in secret. Alone in thought, he reasons that if Okayasu-gumi uses smuggled foreigners as plant labor, proving why would complete the smuggling report and move against the gang that killed Ikegami.",
+ "tone_profile": "Jinguji first person: dry, satisfied, banter with Yono, then sober reasoning.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "relieved, lightly joking",
+   "pacing_hint": "quick exchange"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "024",
+   "mood": "sober, deductive",
+   "pacing_hint": "measured, one inference per box"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), driving the car.",
+  "Jinguji secretly took the soil sample, wrapped in paper, from his inside pocket; Yono did not notice when.",
+  "The soil should go to forensics (鑑識) to expose the plant's irregularities.",
+  "They lost the bus at the three-way fork yesterday; the plant is the only place that road could lead.",
+  "Okayasu-gumi killed Ikegami (俺達の仇: the enemy of both Jinguji and Yono). Helping Yono's report and cornering the gang advance together.",
+  "Smoking branch: pack is empty."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ikegami's first report (the smuggling one) can now be finished."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "friendly, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls him 与野さん; compliments Yono's acting: even he would have lowered his guard."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "商売 = trade",
+   "subtext": "Echoes Jinguji's 'it's my trade': drawing out information is Yono's."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji (reasoning)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Conditional: if the gang really works smuggled people at the plant."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仇 = personal enemy to be repaid",
+   "subtext": "Ikegami's murder makes it personal; the two goals converge."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

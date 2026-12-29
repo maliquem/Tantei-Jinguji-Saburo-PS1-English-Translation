@@ -1,0 +1,39 @@
+{
+ "summary": "Map menu for the Shinjuku/Kabukicho investigation (early phase): Jinguji picks where to go next; each place has an 'Go/Don't Go' question and a short comment; late-hour variants say a place is closed or too late.",
+ "tone_profile": "Plain, functional first-person narration, past tense for the action, present for his thoughts; short and dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0129",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu prompts; keep each box standalone"
+  }
+ ],
+ "invariants": [
+  "Menu scene: each place is a target with 'Go' / 'Don't Go' (行く / 行かない) and a short narration before and after; place names are locked terms in the sheet.",
+  "Text variants (se > se, se > senão, senão) depend on the time of day; 'it's getting late / the place is closed' lines say the same thing in different degrees of lateness; keep the three distinct.",
+  "Always 'Hold Off' (やめておく) / 'Go Somewhere Else' (他の場所へ移動する) for the move prompt; 'Go Back' / 'Don't Go Back' for the office.",
+  "Maison de Seagull: 'she' (彼女) works nights and will not be in; keep 'she' unnamed. Carrozza opens only at night. Corpo Midori and the two houses (Sachiko's landlady's house / Yuzawa's house) are visited by day only; 'Sachiko's Landlady's House' and 'Yuzawa's House' are two labels for the same person, Yuzawa, so keep them distinct but consistent."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "営業時間は夜から",
+   "subtext": "Carrozza (a restaurant) is open at night only."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彼女",
+   "subtext": "The woman who lives there works nights: unnamed in the source; do not name her."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

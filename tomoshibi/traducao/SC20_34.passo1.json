@@ -1,0 +1,93 @@
+{
+ "summary": "Character files of Stefan Taut (Federal Police section chief) and Bertram Kossel (Hotel Astoria deputy manager).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Stefan Taut: 34, Jan 6, type B, chief of the Federal Police crime division section. Bertram Kossel: 44, Jun 26, type A, deputy manager of Hotel Astoria.",
+  "Stefan: elite, first in his police-academy class, posted straight to the crime division; arrogant and theory-bound at first; changed after being paired with Alfred by the then division head; blunt but the most considerate detective now; became section chief as Alfred's successor when Alfred transferred, an unusually young promotion everyone accepts; talks big to Alfred but respects him; visits the Bauer home and is starting to be drawn to Charlotte's brightness and kindness; says nothing, content to remain good friends.",
+  "Bertram: a hotelier since 18 as a porter at the Astoria; born in Salzburg; orphaned at four (parents died in an accident), three years in an orphanage, then raised by adoptive parents in a modest but warm home; annual trips; decided on hotel work seeing hotel staff; aimed for the best so applied to the Astoria; serious and noticed by the owner; deputy manager five years ago; beloved by staff; still sends money to his adoptive parents and invites them to the Astoria once a year."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Stefan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "嫌味で鼻持ちならないやつ: arrogant and unbearable, a past self"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Stefan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "当時の犯罪部長の判断: the division head of the time paired him with Alfred"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Stefan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大口を叩く: talks big to Alfred; respect is underneath"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Stefan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "惹かれ始めている: starting to be attracted to Charlotte; subtle"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Stefan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "何も言い出せず: he has said nothing; keep it unspoken"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Bertram",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "孤児院: orphanage; 養父母 = adoptive parents"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,79 @@
+{
+ "summary": "Bun'ei University gate. Branches track whether he has met Masuda and Fujisawa. Jinguji looks at the gate, school buildings and students, recalls the suspicious middle-aged man seen near the gate, sorts his thoughts, and decides where to go; if he has Fujisawa's memo he can head for Oomori's building.",
+ "tone_profile": "Jinguji dry, methodical, tired; many repeated cigarette beats.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "impatient, watchful",
+   "pacing_hint": "short looks"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "122",
+   "mood": "thoughtful",
+   "pacing_hint": "sorting thoughts, cigarette beats"
+  },
+  {
+   "start_line_id": "123",
+   "end_line_id": "169",
+   "mood": "indecisive then resolved",
+   "pacing_hint": "choices; 166-169 firm"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense.",
+  "Branches: 003-004 he hasn't yet met Masuda; 005-006 he has, but not yet checked her statement with Professor Fujisawa; 007-008 he has Fujisawa's address memo for Oomori's apartment building, walkable from here.",
+  "The middle-aged man seen near the gate stays anonymous, male, and unexplained; Jinguji finds no reason to suspect him (decision list S09_07).",
+  "Masuda is 'she' (researcher in Yuka's lab); Oomori is 'associate professor Oomori'.",
+  "166-169: the building named by the menu 'Oomori's Building'; he has questions he must put to her (彼女); nothing implies suspicion of Oomori."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "chooses state by prior progress; 'meet Masuda' before 'check her story with Fujisawa'"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "the suspicious man",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wonders if he has anything to do with the case; no answer; keep him anonymous"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "the middle-aged man",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "suspicious-looking, yet there is no reason to suspect him: keep both"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reaches for a cigarette to think about the man; none left"
+  },
+  {
+   "line_id": "167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the memo from Professor Fujisawa with Oomori's address; 168 'something I must confirm with Oomori'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

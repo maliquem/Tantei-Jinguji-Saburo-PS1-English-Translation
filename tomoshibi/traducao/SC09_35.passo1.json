@@ -1,0 +1,121 @@
+{
+ "summary": "Outside and inside the entry to Bar Damals (a pub). Jinguji and Fred prepare to question the master. Variants: first try (Fred asks Saburo to handle it), after being thrown out, after success (he reports; Fred explains why this does not destroy the ring; Jinguji reveals Iwatani went to Innsbruck). In some endings Jinguji collapses on the walk back and is taken to hospital by ambulance.",
+ "tone_profile": "Warm male camaraderie between Jinguji and Fred; Fred is gruff and encouraging, Jinguji dry and self-critical after failure. Tension during the approach, relief after success.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "shame then relief",
+   "pacing_hint": "three variant openings: failure, double failure, success"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0059",
+   "mood": "menu and smoking",
+   "pacing_hint": "short asides, ivy and lamps calm his nerves"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0106",
+   "mood": "encouraging",
+   "pacing_hint": "Fred asks Jinguji to do the final push; choices of yes or more time"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0149",
+   "mood": "reflective",
+   "pacing_hint": "report, the rat-holes metaphor, returning to the square"
+  }
+ ],
+ "invariants": [
+  "Iwatani is suspected of doing a gun deal here; Fred's team could not confirm it and are in the dark about Japanese matters, so he asks Saburo to finish the questioning.",
+  "Jinguji got thrown out by the master the first time (he did not buy a drink); retrying is a point of honor.",
+  "After success: 'confirmed' that a Japanese man did the gun deal; Jinguji reveals Iwatani's destination is Innsbruck; they plan to go there tomorrow.",
+  "Fred's metaphor: the country is riddled with rat-holes; destroying them one by one will rid the country of rats. His belief.",
+  "Walking back to Michaelerplatz, Jinguji collapses (vision narrowing, Youko's voice in his head) and is taken to hospital by an ambulance called by Charlotte, the same hospital and doctor as Shouka. Do not explain the cause here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'またしても' = thrown out again: this is the second failure."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vision narrowing and Youko's voice: he is losing consciousness; keep it dreamlike."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "繰り返しでもしたら: if I were to repeat it.",
+   "subtext": "He would not be able to face Fred."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一仕事追えた = 一仕事終えた (typo).",
+   "subtext": "'The cigarette after a job is done tastes special.'"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The pub is the same place as 'Bar Damals'."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Fred",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate says フレッド here, アルフレッド elsewhere: same person."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Fred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ネズミの穴 / ネズミ: rat-holes and rats = small smuggling dens and the smugglers.",
+   "subtext": "Keep the rat metaphor in both lines, it is Fred's image."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Innsbruck' is where Iwatani went; the information comes from the rental office."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ambulance called by Charlotte; reaches the same hospital and doctor as Shouka. Not explained."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

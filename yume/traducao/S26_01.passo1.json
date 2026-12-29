@@ -1,0 +1,158 @@
+{
+ "summary": "Miki, alone in her own flat while Jinguji waits at the door, drifts into her untouched room and thinks about the burglar who trashed only Yuka's room next door. Mostly interior thoughts, varying by what she has already done; plus inventory and move menus.",
+ "tone_profile": "Miki's first-person thoughts: young, chatty, scared, self-deprecating, quick shifts between fear and small domestic details. No quotes in narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "uneasy, domestic",
+   "pacing_hint": "short thoughts; vanity mirror, dust, packing for a night away"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "081",
+   "mood": "fear and guilt at being spared",
+   "pacing_hint": "short, rambling; one comic beat at 073-077"
+  },
+  {
+   "start_line_id": "082",
+   "end_line_id": "130",
+   "mood": "anxious, hurrying",
+   "pacing_hint": "ear-touch gesture, then 2-4 short thoughts"
+  },
+  {
+   "start_line_id": "131",
+   "end_line_id": "167",
+   "mood": "neutral menus",
+   "pacing_hint": "inventory and where-to-go choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki (private thoughts, no quotation marks). She calls Yuka お姉ちゃん ('my sister'/'Sis' only when addressing her).",
+  "Only Yuka's room was ransacked; Miki's room and the living room were untouched. The burglar is the same person in every box; nothing obvious was taken.",
+  "The visitor kept waiting (お客さん) is Jinguji; she is going to stay a night at his agency and is packing.",
+  "Yuka is no longer missing: Miki speaks of the time she was missing in the past (S26_02/113, 115) and has just come back from the hospital. Keep 'the dust of five days since she first vanished' (007) as written.",
+  "073-077: the book title ＭＣＤＰ is four letters; keep the letters, no explanation of PCD.",
+  "Jinguji is not named by title; Miki says 神宮寺さん = 'Mr. Jinguji'. Notebook (手帳) is hers: 'notebook'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Miki enters her own room (not Yuka's)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is waiting elsewhere; she has drifted off."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "隣の部屋 = Yuka's room; ransacked by a burglar",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "除光液 = nail polish remover Yuka gave her",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Glad it was kept in her own room, not Yuka's."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "お客さん = Jinguji, waiting at the door",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is oddly excited about staying out for the night, then feels guilty (031)."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Miki wishes the burglar had trashed her room and the living room too",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無差別 = indiscriminately; bitter wish for fairness",
+   "subtext": "Feels it is unfair that only her sister suffers."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Miki's room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Normally Yuka's room is the neat one; Miki's is tidier only by comparison now."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Miki's own room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She always worried her room was a mess, but Yuka's room now beats it."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "the book by her bed",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＭＣＤＰ: four letters that faintly echo PCD",
+   "subtext": "She does a double take (076), then drops it. Do not gloss."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Touching her ear = the 'listen/think' command",
+   "subtext": "Opens each thought group; the thoughts that follow vary."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She heard the doorbell and meant to answer, yet found herself in her room."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "呪われている = cursed",
+   "subtext": null
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Miki's notebook",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "舌を噛んで死ぬ = exaggeration",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

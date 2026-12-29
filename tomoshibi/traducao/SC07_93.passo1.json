@@ -1,0 +1,45 @@
+{
+ "summary": "Jinguji returns to the inn district; night has fallen in one branch. Copies the structure of SC07_87 for smoking lines and menus; the player can go in or stay.",
+ "tone_profile": "Same as SC07_87: heavy, quiet, self-reproaching; darker now with night.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0059",
+   "mood": "subdued, dark",
+   "pacing_hint": "smoking asides identical to SC07_87; night setting"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0075",
+   "mood": "quiet",
+   "pacing_hint": "looking around and entering the inn"
+  }
+ ],
+ "invariants": [
+  "Smoking lines vary by how many cigarettes remain and by visit count; each is a separate branch (case 0/1/2): do not link branches or write 'again'. Out of cigarettes from the start of this chapter until a shop sells them (SC08_00).",
+  "Two time variants: dusk-ish ('darker than before') and night fully fallen (0002).",
+  "Many boxes equal SC07_87 boxes; keep them identical.",
+  "0074-0075: Suda has returned home in one branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "旅館街 = inn district"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The white wall reflects the signboard's faint light"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

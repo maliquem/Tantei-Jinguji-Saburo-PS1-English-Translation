@@ -1,0 +1,58 @@
+{
+ "summary": "Kumano searches the south side of Central Park; finds a trash can and a muddy magazine; pep-talks himself.",
+ "tone_profile": "Kumano voice, weary, self-motivating.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "routine",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "025",
+   "mood": "tired, resolved",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "055",
+   "mood": "comic frustration",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Park south side; nothing found.",
+  "Kumano's full name Sanzou Kumano appears in self-address (015, 023)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "015",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガッツだ参造 = pep talk to himself by given name",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If he must repay a debt, he should choose a better job; owes Jinguji."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "男に二言はない = a man never goes back on his word",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

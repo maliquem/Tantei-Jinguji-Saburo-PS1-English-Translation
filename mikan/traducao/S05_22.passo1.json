@@ -1,0 +1,55 @@
+{
+ "summary": "Narrator Kumano. Recap: thanks to Jinguji the marijuana case ended in a sweep of dealers, and Kumano alone solved the client's attache case job. Next comes the Foreign Worker Serial Murders case, which he decides unusually to run with Jinguji's help; the day after, the third victim is found. Last box is filler.",
+ "tone_profile": "Kumano voice: modest pride, then gravity. Plain and short; the tone darkens at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "proud, a bit self-satisfied",
+   "pacing_hint": "short sentences"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "005",
+   "mood": "grave, ominous",
+   "pacing_hint": "slow down; end on the victim found in a brutal state"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi), past tense.",
+  "The marijuana case ended with a sweep of the dealers, credited to Jinguji's help.",
+  "Kumano himself found Nakai's attache case, alone, while the job was Jinguji's client's.",
+  "The decision to ask Jinguji for help in the murders is unusual (異例); the third victim is found the day after that decision.",
+  "Box 006 is filler."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The attache case job came from Jinguji's client (Nakai); Kumano took it on and finished it by himself."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ヤマ = big case",
+   "subtext": "Police slang for a case."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The dreaded third victim: they had feared it would happen."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

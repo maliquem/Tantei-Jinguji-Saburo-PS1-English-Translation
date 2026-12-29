@@ -1,0 +1,25 @@
+{
+ "summary": "Miki in the hospital corridor on the way to Yuka's room, denying it all, shaking, not noticing anyone. The silence frightens her. She steels herself that Yuka will not die and goes in.",
+ "tone_profile": "Miki narrating in broken thought: denial, then fear, then a small stubborn line. Very short boxes, ellipses are pauses.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "denial, fear",
+   "pacing_hint": "003 'Not true!' three times fast"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "037",
+   "mood": "shaky, stubborn",
+   "pacing_hint": "036-037 turns to resolve"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. She is walking to Yuka's room; the hospital is unnaturally quiet and nobody speaks (014-018).",
+  "In the corridor someone may have bumped into her or spoken to her; she did not notice (011-012). Do not name or give that person a face.",
+  "Her last thought is a vow, not a statement of fact: Sis will not die, ever."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

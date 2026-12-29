@@ -1,0 +1,36 @@
+{
+ "summary": "Night variant of SC07_79: Kobayashi tells Jinguji about the young Nirasaki and Yabe, the same account, the same poster gag and the same 'knuckle sandwich' joke. Everything is a copy of SC07_79.",
+ "tone_profile": "As SC07_79: Kobayashi loud, rude, with a soft center; Jinguji dry and polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "gruff, expectant",
+   "pacing_hint": "Kobayashi arrives; smoking lines"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0086",
+   "mood": "wry",
+   "pacing_hint": "poster gag, then the knuckle sandwich exit"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0126",
+   "mood": "serious, then sour-fond",
+   "pacing_hint": "Kobayashi on Nirasaki and Yabe"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0153",
+   "mood": "reflective",
+   "pacing_hint": "questions about Nirasaki, the Meiji-gumi, Yabe"
+  }
+ ],
+ "invariants": [
+  "All boxes repeat SC07_79 (marked =); keep identical wording. Same facts: Nirasaki as a juvenile, Yabe's death six years ago, Kobayashi's reassignment.",
+  "グーパン = knuckle sandwich, with the same circular explanation as in SC07_79."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

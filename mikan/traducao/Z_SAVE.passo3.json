@@ -1,0 +1,22 @@
+{
+ "approved": true,
+ "has_real_conflict": false,
+ "issues": [
+  {
+   "line_id": "011",
+   "kind": "omission",
+   "detail": "Drops 不要な ('unneeded') and 'the manager' alone is unclear (メモリーカード管理画面).",
+   "fix": "Insert another Memory Card, or delete unneeded data in the Memory Card manager.",
+   "blocks_approval": false
+  },
+  {
+   "line_id": "048",
+   "kind": "naturalness",
+   "detail": "Sibling confirmations (012, 024, 043) are a statement plus 'Is this OK?'; 048 is a double question. 戻ります is a statement.",
+   "fix": "Return to the game screen.\nIs this OK?",
+   "blocks_approval": false
+  }
+ ],
+ "summary": "Clear and in console style; 'slot' is used for both card slot (001, fixed) and save number (012, 015, fixed): menu-fixed, noted for the main session. Two small fixes on the free boxes (011, 048).",
+ "model_used": "claude-sonnet"
+}

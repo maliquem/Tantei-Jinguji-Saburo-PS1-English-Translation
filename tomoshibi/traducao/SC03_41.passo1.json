@@ -1,0 +1,233 @@
+{
+ "summary": "Inside Mutsumi's room. Shouka and Masataka (in one branch) introduced Jinguji, who hides his profession and the client; Mutsumi is persistent-tolerant, no smoking allowed. Short descriptions, talk with each, then leaving.",
+ "tone_profile": "Relaxed, domestic; Mutsumi frank and warm, Masataka and Shouka bickering lightly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "cautious, civil",
+   "pacing_hint": "opening setup; Mutsumi's dry greeting"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0016",
+   "mood": "dry",
+   "pacing_hint": "smoking refused"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0044",
+   "mood": "observant, wry",
+   "pacing_hint": "description of the room, sofa joke"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0055",
+   "mood": "polite",
+   "pacing_hint": "leaving with thanks"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0068",
+   "mood": "light comic",
+   "pacing_hint": "Masataka teases, Shouka scolds"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0085",
+   "mood": "candid",
+   "pacing_hint": "Mutsumi answers or presses"
+  }
+ ],
+ "invariants": [
+  "Jinguji did not reveal his identity or the client's request; he only said he wants to hear about Sachiko.",
+  "Mutsumi's home is non-smoking; she is so surrounded by smoke at work she doesn't want the smell at home.",
+  "Mutsumi threw Jinguji out earlier and sent Shouka and Masataka home afterward (0007).",
+  "Mutsumi asks Jinguji to tell her what he learns about Sachiko; she hasn't seen Sachiko in a long time and has things to say to her.",
+  "Mutsumi says Sachiko is not the kind of girl to vanish without word.",
+  "Shouka calls Mutsumi 'Kaede'; Masataka calls her Mutsumi."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her room looks like a magazine spread."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "素性 = background/identity",
+   "subtext": "He left out both who he is (a detective) and what the job is."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "お膳立て = the groundwork/stage is set",
+   "subtext": "The rest depends on him."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": "brusque, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "大概 = rather, quite",
+   "subtext": "'You're pretty persistent.'"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": "brusque, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "放り出す = threw (you) out",
+   "subtext": "Shows she threw him out earlier; あの子達 = Shouka and Masataka."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He remembers the spare pack in his pocket."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A friendly refusal."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない = not 'It can't be helped'",
+   "subtext": "He gives up the cigarette; say it as an American would."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He often falls asleep on his sofa and is scolded by Youko."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Ask me too': she wants Sachiko found."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目配せ = a glance/sign",
+   "subtext": "Only in the branch where Shouka and Masataka are in the room."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka and Jinguji",
+   "register_level": "casual",
+   "register_shift": "joking",
+   "idiom_or_pun": null,
+   "subtext": "He flatters Mutsumi and gets a warning from Shouka."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": "gentle warning",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says only his name as a warning."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": "backing off",
+   "idiom_or_pun": null,
+   "subtext": "'Kidding, just a joke.'"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka and Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "月とスッポン = like the moon and a turtle, i.e. no comparison",
+   "subtext": "His own room is a mess."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": "gentle scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Don't compare Kaede's place with yours."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mutsumi's energy would overwhelm a timid man."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirms Shouka's praise: people are drawn to her."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She hasn't seen Sachiko in a long while."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A girl who wouldn't vanish without a word; an older woman's 'girl'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

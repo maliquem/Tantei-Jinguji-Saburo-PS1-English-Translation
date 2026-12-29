@@ -1,0 +1,54 @@
+{
+ "summary": "Yono reaches the stone temple at the end of the path; he hesitates at the entrance, then walks in anyway.",
+ "tone_profile": "Dark, hesitant; dread building as he steps in.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "awed, foreboding",
+   "pacing_hint": "slow description"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "014",
+   "mood": "torn, then resolved",
+   "pacing_hint": "short boxes; the decision to enter"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first person.",
+  "The temple is old, stone, resembling the many 'wat' temples of the country; it looks like a small National Diet Building with a pointed roof.",
+  "Yono thinks he can still turn back, but walks to the temple anyway (005-006).",
+  "The entrance is wide but too dark to see into, with stones of many sizes around it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the temple",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ワット = wat (Buddhist temple type in this region)",
+   "subtext": "神殿 = temple/shrine; Murson is a fictional Southeast Asian country"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "the temple",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "国会議事堂 = the National Diet Building in Tokyo (Japan's parliament)",
+   "subtext": "a wry comparison; in English use 'Diet Building' with a hint ('Japan's parliament building')"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "次の瞬間 = the very next moment: he acts before he decides"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

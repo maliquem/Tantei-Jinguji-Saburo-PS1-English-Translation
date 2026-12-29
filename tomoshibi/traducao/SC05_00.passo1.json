@@ -1,0 +1,802 @@
+{
+ "summary": "Hub scene of the 4th Case, 'The Attack on Masataka'. Masataka, attacked and scared, stays at the office while Jinguji investigates the man behind it; Youko is meanwhile sent out by Jinguji on the gun-smuggling inquiry and reports back day by day. Branches cover: coming back to the office, smoking lines, the notebook and key chain, deduction conclusions, the sting plan, the phone call to Imaizumi, going to bed, looking at and talking to Masataka and Youko (including a rock-paper-scissors game for the bed), and the final reflection on Isozaki and Nirasaki.",
+ "tone_profile": "Dry noir with light office comedy. Masataka is jumpy, then quickly cheerful again; Youko is warm, exact and a little self-deprecating when her inquiries fail; Jinguji is short and wry, privately uneasy about Nirasaki's hostility. Imaizumi is courteous and apologetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "tense, shaken",
+   "pacing_hint": "title card, date, then Jinguji's order to Masataka"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0055",
+   "mood": "light, domestic",
+   "pacing_hint": "short returns to the office; each branch is a different day"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0108",
+   "mood": "wry, restless",
+   "pacing_hint": "each smoking line opens a short private thought"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0117",
+   "mood": "neutral",
+   "pacing_hint": "item names and descriptions"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0166",
+   "mood": "decisive, relieved",
+   "pacing_hint": "Jinguji tells Masataka his conclusion; the call to Imaizumi is brisk and respectful"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0216",
+   "mood": "calculating, uneasy",
+   "pacing_hint": "inner deliberation, plain and slightly slow"
+  },
+  {
+   "start_line_id": "0217",
+   "end_line_id": "0246",
+   "mood": "quiet, troubled",
+   "pacing_hint": "bedtime, then a long reflective stretch about Nirasaki"
+  },
+  {
+   "start_line_id": "0247",
+   "end_line_id": "0314",
+   "mood": "gentle, wry",
+   "pacing_hint": "room and Masataka observations; short jokes"
+  },
+  {
+   "start_line_id": "0315",
+   "end_line_id": "0463",
+   "mood": "comic, affectionate",
+   "pacing_hint": "Imaizumi explanation, then the rock-paper-scissors game: quick banter, deadpan Jinguji"
+  },
+  {
+   "start_line_id": "0464",
+   "end_line_id": "0737",
+   "mood": "businesslike, caring",
+   "pacing_hint": "Youko's reports: each branch is one complete day's report; Jinguji answers briefly and kindly"
+  },
+  {
+   "start_line_id": "0738",
+   "end_line_id": "0800",
+   "mood": "relaxed to serious",
+   "pacing_hint": "Masataka and Youko at day's end; the explanation of Nirasaki's order"
+  },
+  {
+   "start_line_id": "0801",
+   "end_line_id": "0984",
+   "mood": "businesslike, caring",
+   "pacing_hint": "more of Youko's reports (same shape as above)"
+  },
+  {
+   "start_line_id": "0985",
+   "end_line_id": "1020",
+   "mood": "easy, then serious",
+   "pacing_hint": "Masataka's moods; explanation of the order"
+  },
+  {
+   "start_line_id": "1021",
+   "end_line_id": "1029",
+   "mood": "pensive",
+   "pacing_hint": "going to the private room or staying"
+  }
+ ],
+ "invariants": [
+  "Chapter card: this is the 4th Case, titled 'Masataka Attacked'. Masataka is the victim.",
+  "Attack chain: Isozaki is the street punk who attacked Masataka (in some branches he is only a suspect who matches the description; by the final reflection he has been caught). Nirasaki, a Meiji-gumi man, gave the order. Nirasaki admitted giving the order and said he would not do it again.",
+  "The two stories do not match and neither can be proved: Isozaki says he was told to make sure Masataka died; Nirasaki says he only told him to scare Masataka as a warning. Jinguji suspects but cannot prove a lie.",
+  "Nirasaki's stated motive: Masataka made a move on his woman, who is Shouka. Masataka denies it, says he has never heard of Nirasaki, and is shocked to learn yakuza are involved. Jinguji says he does not believe the motive either, and feels it is tacked on. Do not decide the truth.",
+  "After the confrontation Jinguji reported to Imaizumi (underboss of the Kanto Meiji-gumi, who leads Nirasaki and the others). Imaizumi will check with Nirasaki, keep him in line, deal with the punishment inside the organization, guarantee Masataka's safety from that moment, and visit later to apologize.",
+  "Jinguji keeps catching a feeling of hostility toward himself in Nirasaki's last look; he has no idea what he did to earn it.",
+  "Shouka comes back from a trip tomorrow. Masataka insists on meeting her at the airport alone; Youko would have gone with him. Keep the trip vague. The 'ominous feeling' in 0037 is foreshadowing only.",
+  "Masataka sleeps in Jinguji's bed in the private room, and Jinguji on the office sofa, unless Jinguji takes his own room. The rock-paper-scissors rule: the winner sleeps in the room. Masataka wanted Jinguji to have the bed, yet he is competitive and annoyed when he loses; the outcomes follow the hands: Rock vs fist = tie, vs two fingers = Jinguji wins, vs open hand = Masataka wins; Scissors vs fist = Masataka wins, vs two fingers = tie, vs open hand = Jinguji wins; Paper vs fist = Jinguji wins, vs two fingers = Masataka wins, vs open hand = tie.",
+  "The drool joke must keep its answer: Masataka says he wiped the bed properly, which admits he drooled.",
+  "Youko is carrying out the gun-smuggling inquiry on Jinguji's instructions; only the day's instruction differs by branch. What she learns: Imaizumi is approached by gun dealers who do not know the Meiji-gumi bans guns, and he turns them down at once; Washizawa has heard a rumor of a small number of finely made guns, and will wait before reporting to the organization; Nirasaki and Mizuno have heard nothing; the younger members treat the rumor as a joke; the new-model handgun is not known to be in circulation. Keep each report's wording exactly as informative as the original, and avoid 'again' or 'as before' unless the original says it.",
+  "Youko cannot take a crowd (0592); she was warned by a police officer once and does not want to cause Kumano trouble (0622).",
+  "Youko calls Jinguji 'Boss'; Jinguji calls her Youko; he thanks her with 'good work'.",
+  "Deduction branch 1 is Jinguji concluding the attack was a random street attack; branch 2: lie low at home; branch 3: culprit narrowed down; branch 4: culprit known, so he phones Imaizumi. Keep each conclusion exactly as strong as written.",
+  "The sting (decoy) plan used Masataka as bait; it failed, and the man Jinguji saw escaped. Branch 0: he is convinced but has no proof; branch 1: he is sure it was the attacker. 'Another Sting' and 'Investigate Straight' are the two choices."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "chapter card",
+   "register_shift": null,
+   "idiom_or_pun": "'4th Case' then the title: the attack on Masataka",
+   "subtext": null
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "curt, protective",
+   "register_shift": null,
+   "idiom_or_pun": "'for today at least, stay here'",
+   "subtext": "He is calming a shaken man; the detailed story waits until morning"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "'Jinguji's room' is the private room behind the office",
+   "subtext": "He fell asleep in Jinguji's bed while meaning to clean"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Youko bought it for Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, eager",
+   "register_shift": null,
+   "idiom_or_pun": "'tokumori' = the largest size of beef bowl; 'tsuyudaku' = extra sauce/broth",
+   "subtext": "He is cheerful because he ate something he had been craving"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "Youko uses a pet form of Shouka's name",
+   "subtext": "Big-sisterly; just say Shouka"
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Masataka (says he will go)",
+   "addressee": "Jinguji",
+   "register_level": "polite, worried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He might still be a target' is why she is uneasy"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'an ominous feeling'",
+   "subtext": "Foreshadowing only; add nothing about what will happen"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Masataka",
+   "addressee": "Youko",
+   "register_level": "casual-polite, joking",
+   "register_shift": null,
+   "idiom_or_pun": "'my and Shouka's romantic reunion'",
+   "subtext": "He turns down her offer to come along (0040)"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Masataka, off-screen",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Masataka's voice' = he is heard but not seen",
+   "subtext": null
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Here Isozaki is only a suspect who matches the description"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It was Nirasaki who was moving Isozaki': confirmed in this branch"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'genkin na mono de': quick to change his mood when things go his way (lit. 'cash-minded')",
+   "subtext": "Wry, affectionate"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "'ichido' = 'once' as in 'just one trip home'",
+   "subtext": "Jinguji takes it as a hint that he means to come back and stay, which is what 0140 teases"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'zen wa isogu': proverb, 'a good thing should be done quickly'",
+   "subtext": "He calls Imaizumi at once"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "the person who answers the phone",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "a voice on the phone, before Imaizumi comes on",
+   "subtext": null
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "very courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "'katagi' = a civilian, someone outside the underworld",
+   "subtext": "He is truly embarrassed that one of his own did this to a civilian"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "'otoshi mae' = settling accounts, making him answer for it; 'shobun' = punishment",
+   "subtext": "He asks to handle the punishment inside the family"
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza, musical endings",
+   "register_shift": null,
+   "idiom_or_pun": "'from this moment' he guarantees safety; apology visit later",
+   "subtext": null
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'otori sousa' = a decoy operation, a sting with Masataka as bait",
+   "subtext": "Today's sting failed and the man got away"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'seikouhou' = the by-the-book method: identify the man by ordinary inquiry",
+   "subtext": null
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'junkie' = a drug addict",
+   "subtext": "He doubts a drunk or addict could chase someone that persistently"
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'could just run and shake him off'",
+   "subtext": "Masataka's fear suggests he was followed closely and for a long time"
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lets him drink the brandy if too wound up to sleep"
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'you know your way around'",
+   "subtext": "Masataka has slept there before"
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He keeps looking back as he goes: nervous, reluctant to be alone"
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'jikkouhan' = the one who carried it out; 'shuhan' = the mastermind",
+   "subtext": null
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'tacked on' (a motive that does not fit)",
+   "subtext": "The motive is that Masataka made a move on Shouka; it feels invented"
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'make sure you kill him' (quoted order)",
+   "subtext": "Contradicts Nirasaki's version in 0235"
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'the look he gave me as he left'",
+   "subtext": "Faint hostility toward Jinguji; unexplained"
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'not close enough to him to have earned a grudge'",
+   "subtext": null
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "the tension in the room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A different kind of tension from the one Masataka brought; do not say what causes it"
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "hyperbole: the office will be polished out of existence",
+   "subtext": "Joke about Masataka's cleaning"
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'skill up' is a loanword used jokingly",
+   "subtext": "Masataka's cleaning is getting better"
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "'I should have set the luggage down and gone out this morning'",
+   "subtext": "Meaning is loose (a joke that he could have left Masataka alone). Masataka takes it as a rebuke (0290) and Jinguji says 'Idiot, I'm kidding'. Keep it a joke that is easy to misread"
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "'you didn't drool on my bed, did you'",
+   "subtext": "0307 'I wiped it up properly' gives away that he did"
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": "'naps or whatever, I'll get you to where you can do them at your own home soon'",
+   "subtext": null
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'wakagashira' = underboss, Imaizumi's rank; he leads Nirasaki and the others",
+   "subtext": null
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "'sleep in your own room'; Masataka will take the office",
+   "subtext": "He wants to give up the bed out of gratitude"
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "'the winner sleeps in the room'",
+   "subtext": "A game he proposes; the rule matters for every outcome below"
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'it's annoying to lose after suggesting it yourself'",
+   "subtext": "Competitive streak that contradicts his wish for Jinguji to win the bed"
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "'so you want the room after all?'",
+   "subtext": "Reading Masataka's annoyance as wanting to win"
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "'rules are rules'",
+   "subtext": null
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, wry",
+   "register_shift": null,
+   "idiom_or_pun": "'I lost, so use the bed without holding back'",
+   "subtext": "Jinguji lost the game; Masataka wins the room"
+  },
+  {
+   "line_id": "0351",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'how quickly he changed' (he gave up his plan to give the bed away)",
+   "subtext": "Dry laugh from the narrator"
+  },
+  {
+   "line_id": "0397",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "the call that starts a tie-break round",
+   "subtext": null
+  },
+  {
+   "line_id": "0467",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He handed the gun-smuggling inquiry to Youko and now worries it was too much"
+  },
+  {
+   "line_id": "0475",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, worried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks whether he was hurt at all"
+  },
+  {
+   "line_id": "0485",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'don't worry about the gun inquiry'",
+   "subtext": "She tells him to concentrate on Masataka"
+  },
+  {
+   "line_id": "0502",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asked at back-street Kabukicho shops whether they had seen a gun and was thrown out"
+  },
+  {
+   "line_id": "0504",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Logic: saying you have seen a gun in a shop is as good as saying guns are traded there"
+  },
+  {
+   "line_id": "0516",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'kaizoujuu' = a modified gun (converted from a toy or blank-firing gun), not the new model",
+   "subtext": null
+  },
+  {
+   "line_id": "0524",
+   "resolved_subject": "Imaizumi introduced them",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'jiki kanbu kouho' = candidates for the next executives; 'sanninshuu' = the Three",
+   "subtext": "First mention in this scene: the Three of the Meiji-gumi"
+  },
+  {
+   "line_id": "0528",
+   "resolved_subject": "Washizawa",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'the story has already gone through to Boss' = Washizawa says he already told Jinguji",
+   "subtext": "In this branch Jinguji already spoke to Washizawa; in the other branch Youko is the first to bring it up"
+  },
+  {
+   "line_id": "0529",
+   "resolved_subject": "Washizawa will wait",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'kikisutenaranu' = a rumor one cannot let slide",
+   "subtext": "Washizawa is holding off reporting to the organization"
+  },
+  {
+   "line_id": "0531",
+   "resolved_subject": "Washizawa (the rumor)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'a small number but finely made'",
+   "subtext": "A rumor about the new-model handgun"
+  },
+  {
+   "line_id": "0548",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whoever she asked might have been a dealer: the danger of the approach"
+  },
+  {
+   "line_id": "0555",
+   "resolved_subject": "gun dealers who do not know",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Meiji-gumi forbids guns; dealers approach Imaizumi anyway and he refuses"
+  },
+  {
+   "line_id": "0589",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She worries a rumor could spread that a young woman is asking about guns"
+  },
+  {
+   "line_id": "0592",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Youko was bad with crowds'",
+   "subtext": "New fact: she does not do well in crowds"
+  },
+  {
+   "line_id": "0603",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": "'you're putting your own body on the line'",
+   "subtext": null
+  },
+  {
+   "line_id": "0610",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "'I may have gained quite a bit of presence' (enough to be taken for a cop)",
+   "subtext": "A joke at her own expense"
+  },
+  {
+   "line_id": "0620",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'talked her way out of it'",
+   "subtext": null
+  },
+  {
+   "line_id": "0622",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If she were caught she would cause trouble for Inspector Kumano, who knows Jinguji"
+  },
+  {
+   "line_id": "0671",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'an item that is hard to reach Meiji-gumi ears'",
+   "subtext": "A gun rumor stays outside the group, since the group forbids guns"
+  },
+  {
+   "line_id": "0676",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'wakai shu' = the group's young men; 'sejibanashi' = small talk",
+   "subtext": "She asked them as casual chat"
+  },
+  {
+   "line_id": "0725",
+   "resolved_subject": "Washizawa",
+   "addressee": "Youko",
+   "register_level": "reported speech",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Because they do not intend to deal guns, they seldom see them, so he cannot say the new model does not exist"
+  },
+  {
+   "line_id": "0736",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Letting the young men hear about guns could cause trouble for Imaizumi"
+  },
+  {
+   "line_id": "0751",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "'if you can relax that much, I can stop worrying'",
+   "subtext": "Irony: Masataka has been napping"
+  },
+  {
+   "line_id": "0757",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'even if only to the airport, it is quite a distance'",
+   "subtext": "Youko is also uneasy about Masataka's trip to meet Shouka"
+  },
+  {
+   "line_id": "0768",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'I can understand how Masataka feels'; trails off",
+   "subtext": "She sympathizes with his wish to go to the airport but has doubts"
+  },
+  {
+   "line_id": "0778",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'Then Masataka is...' trails off",
+   "subtext": "She begins to ask whether he is now safe"
+  },
+  {
+   "line_id": "0783",
+   "resolved_subject": "Nirasaki (quoted)",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'jibun no onna' = his own woman; 'te o dasu' = lay a hand on, make a move on",
+   "subtext": "Nirasaki's claim: Masataka made a move on Nirasaki's woman. Masataka asks whose woman, and Jinguji says Shouka. Stay literal and do not decide what this means"
+  },
+  {
+   "line_id": "0788",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His private thought: he does not believe Nirasaki, but cannot say what the real reason is"
+  },
+  {
+   "line_id": "0799",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'knowing him, he will have moved tonight in some form'",
+   "subtext": "Trust in Imaizumi"
+  },
+  {
+   "line_id": "0999",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "'I can't wait for night; I wish it were night forever'",
+   "subtext": "The text does not say why night; keep it unexplained"
+  },
+  {
+   "line_id": "0993",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'good news and bad news'",
+   "subtext": "He is working out how to break the news; the text does not say what each part is"
+  },
+  {
+   "line_id": "1024",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "'sleep here tonight' (here = the office, not the private room)",
+   "subtext": "He wants to be alone with a drink and think"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

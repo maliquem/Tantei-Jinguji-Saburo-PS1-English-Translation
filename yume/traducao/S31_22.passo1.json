@@ -1,0 +1,34 @@
+{
+ "summary": "Hidden under the bed in the lodge's bedroom, Youko holds her breath while Oomori walks around the room; later the sounds fade and she decides whether to come out.",
+ "tone_profile": "Held breath, pounding heart, short boxes. Pure suspense.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "tense, frozen",
+   "pacing_hint": "minimal, quiet boxes"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "034",
+   "mood": "cautious",
+   "pacing_hint": "choice text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, under the bed; Oomori is searching the room (004-012); the silence afterwards is deafening (029).",
+  "Choice: 'Don't Go Out' / 'Go Out'; she crawls out cautiously (034)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "間一髪 = just in time",
+   "subtext": "Oomori arrived just as she hid."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,34 @@
+{
+ "summary": "Vanity (dresser) and drawer: ransacked but valuables untouched, so not mere theft.",
+ "tone_profile": "Dry noir narration; short thoughts on what the intruder wanted; the three-ellipsis search beat; cases grow terse. Do not say who the intruder is.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "thinking, uneasy",
+   "pacing_hint": "short; search beats"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "021",
+   "mood": "thinking",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Second visit to Yuka's room, now ransacked; Jinguji is looking for the MO disk the intruder was after (after Miki came home and the intruder fled).",
+  "The vanity (ドレッサー, menu 'Vanity') is ransacked; valuables remain, so it is not a simple burglary. Is there a drawer the intruder did not ransack?"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "貴重品: valuables",
+   "subtext": "Valuables left means the thief was not after money."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

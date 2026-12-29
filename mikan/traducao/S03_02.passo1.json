@@ -1,0 +1,52 @@
+{
+ "summary": "Youko walks back from the coffee shop, daydreaming. She muses on the crowd, the streets, and the sky, and decides to detour to Shinjuku Station.",
+ "tone_profile": "Wistful, gently melancholic reverie; light self-teasing.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "unhurried",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "015",
+   "mood": "relaxed",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "031",
+   "mood": "reflective",
+   "pacing_hint": "slow; each branch is separate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi).",
+  "Her coffee shop is the Boss's favourite, some way from the office; she often walks back while musing.",
+  "Detours on days like this are tacitly allowed by the Boss (015).",
+  "Her view of Shinjuku: glitter on the surface, lonely underneath (028).",
+  "Hair-touch phrase is fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "024",
+   "resolved_subject": "Youko",
+   "addressee": "self",
+   "register_level": "soft self-question",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Does that mean I'm not young anymore?' is rueful, not bitter."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Youko",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Bleak' streetscape; feminine sentence-final ne."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

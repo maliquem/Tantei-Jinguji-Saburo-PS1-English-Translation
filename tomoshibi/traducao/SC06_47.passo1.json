@@ -1,0 +1,114 @@
+{
+ "summary": "In the square in front of the Alta screen, Jinguji meets Officer Karasuhama. He asks about Nirasaki, then drops it so he does not leak information. Asked where Fulkians hang out, Karasuhama recalls a club in the Kabukicho entertainment district with a name like Fashion or Passion.",
+ "tone_profile": "Light, comic exchange: Karasuhama is pompous and eager; Jinguji is dry and friendly. Narration is plain and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0029",
+   "mood": "everyday, brief opening and smoking murmurs",
+   "pacing_hint": "short lines"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0072",
+   "mood": "neutral menus and light description of the square and Karasuhama",
+   "pacing_hint": "terse"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0092",
+   "mood": "friendly request, then Jinguji backs off",
+   "pacing_hint": "dialogue; hesitant ending"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0133",
+   "mood": "comic, pompous helpfulness yields a clue",
+   "pacing_hint": "fast patter, then closing"
+  }
+ ],
+ "invariants": [
+  "Karasuhama is the officer of the Alta police box; he speaks in pompous, parade-ground style, calls himself 本官 and calls Jinguji Mr. Jinguji.",
+  "Karasuhama does not know Nirasaki. Jinguji drops the subject because he must not leak information; he owes that to Kuma and Imaizumi.",
+  "Karasuhama says the club is in the Kabukicho entertainment district (繁華街, marked with a color tag), popular with Europeans; many patrons speak foreign languages other than English.",
+  "He cannot recall the name: it was something like 'Fashion' or 'Passion' (he is weak with foreign words). The real name is Function. Do not correct it in his lines.",
+  "The club is the club kind, not the kind with young women (hostess club).",
+  "A pack of Marlboro from the vending machine costs ¥280.",
+  "Earlier, Jinguji smoked in front of Karasuhama and got lectured, so he skips the cigarette."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "a familiar face = Karasuhama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "formal, pompous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They keep running into each other lately."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ファッションだか パッションだか = Jinguji repeats Karasuhama's garbled name for the club, Function; the series gag (Function, Fashion, Passion).",
+   "subtext": null
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "casual, flattering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls Karasuhama once boasting he knows the town like his own house, and uses it to ask for help."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "奴のハートに火をつけた = lit a fire in his heart (stirred his pride); echoes the cigarette-lighting motif",
+   "subtext": null
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He warns it is not a hostess-style club."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "語尾のこうあがる『クラブ』 = the 'club' whose ending rises in pronunciation (a dance/music club as opposed to the hostess-club kind); the intonation cannot be carried in English, so it must be said in words (e.g. the kind of club you go dancing at)",
+   "subtext": null
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まんざらでもない = not at all displeased",
+   "subtext": "He pretends it is plain duty but is clearly pleased by the praise."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

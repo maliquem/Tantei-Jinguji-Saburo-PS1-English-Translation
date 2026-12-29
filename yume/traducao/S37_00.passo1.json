@@ -1,0 +1,141 @@
+{
+ "summary": "Jinguji narrates. In the car, Jinguji has explained to Kumano why he came to Lake Kawanaka and where Youko is. Kumano scolds him for not consulting him; Jinguji apologizes. Jinguji, now with a partner, decides where to search by studying the sketch: he picks among map points A-D. Cigarette routine, Marlboros in the car, and the repeated map/menu text.",
+ "tone_profile": "Jinguji narrating: dry, focused, a little moved by Kumano's scolding. Short sentences; understatement.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "tense then warm",
+   "pacing_hint": "the scolding lands and becomes gratitude; pauses on ……"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "041",
+   "mood": "idle, dry",
+   "pacing_hint": "look-around boxes; car details"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "056",
+   "mood": "restless, urgent",
+   "pacing_hint": "Kumano presses; Jinguji deduces from the sketch"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "141",
+   "mood": "methodical",
+   "pacing_hint": "inventory and map-point menu, repeated variants"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. They travel in Jinguji's car; spare Marlboro cartons are in the glove compartment.",
+  "Jinguji went alone because he feared a cornered Oomori might do something; he admits he should have told Kumano. Kumano scolds, Jinguji is secretly grateful (nostalgic).",
+  "The sketch has no hand-shake (050): Youko did not draw it in a moving car, so it was drawn where she is held.",
+  "The factory has TWO chimneys; the sketch shows ONE: the spot must be where two look like one (054).",
+  "The menu boxes (map points, notebook, pass holder, memo, cigarettes) are shared by every search scene: same English each time.",
+  "民家 (Point C) = farmhouse, the same word as the menu target Farmhouse (S37_11/136); the area is open fields.",
+  "Point list: A = campground, B = factory (in 092 'some factory', in 102 'wine factory'), C = private houses, D = vacation-home area. Point B appears twice in the menu; same English each time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar anger",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You could have said one word to me!'; he is hurt more than angry"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "追いつめられた大森 = a cornered Oomori: he feared she would harm Youko if she felt pressed"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バカモン = old-fashioned scolding, 'you fool' in a fatherly way, not an insult",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "なつかしく = being scolded feels nostalgic, like a father's scolding; keep it unexplained"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano asks if Jinguji wants music; 演歌 (enka) is his joking request"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite refusal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'enka's a bit much'"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll just follow you; you choose the route'"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "2本あるのが一本に見える場所 = a place where two chimneys line up and look like one"
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is that all right with you?' before heading to a point"
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "variant 'we went there already; are you sure it's fine?'"
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見覚え = he has seen that chimney and smoke; recognition is partial, not located yet"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

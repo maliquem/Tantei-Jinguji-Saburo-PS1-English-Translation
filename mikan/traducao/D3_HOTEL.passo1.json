@@ -1,0 +1,193 @@
+{
+ "summary": "Yono wanders Kaosun Road in Daban showing locals Ikegami's crude X-marked map to locate his hotel. After dead ends, unintelligible Mursonese speech, a panhandler, and curious stares, a local explains the X marks a narrow side street and a quiet boy points right at the hotel.",
+ "tone_profile": "Polite, earnest Yono narration ('boku', polite desu/masu when asking locals), slightly fish-out-of-water in Murson. Varied local reactions—brusque, thoughtful, laughing, mercenary, shy—plus incomprehensible local dialect.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "wandering, then getting a concrete clue",
+   "pacing_hint": "three inquiries ending with the narrow-alley tip"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "016",
+   "mood": "brushed off, then sudden discovery",
+   "pacing_hint": "cold shoulder followed by the boy pointing straight to the hotel"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "035",
+   "mood": "wry, bewildered, persistent",
+   "pacing_hint": "panhandler, thick Mursonese speech, staring child, laughing woman, dog-walking kid, and map check"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "037",
+   "mood": "anticipatory, tense excitement",
+   "pacing_hint": "slow beat standing before Ikegami's hotel"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first-person, past tense for actions; present/direct reaction for immediate thoughts.",
+  "Called from S02_39 (Kaosun Road in Daban, Murson). Locked terms: 池上 = Ikegami (no -san), ムルソン = Murson (ムルソン語 = Mursonese).",
+  "Ikegami's memo/map shows only roads and an X-mark (バツ印), noting there is only one hotel in the area (034-035).",
+  "Line 021 ('×××、××××××……') represents unintelligible, heavily accented Mursonese speech that Yono cannot understand (022-023); render as garbled/unintelligible speech using only font-allowed characters (no '×' in English font).",
+  "Line 008 ('「ありがとうございます。') lacks a closing quote in JP and runs into 009 ('「細い道か……'); in EN, 008 is spoken to the helpful local and 009 is Yono muttering aloud or thinking to himself."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "speaker: a local",
+   "addressee": "Yono",
+   "register_level": "casual, indifferent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "I (Yono) showed the map to an older local woman ('おばさん')",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "おばさん = middle-aged/older woman (neutral)",
+   "subtext": null
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "the older woman thinking aloud",
+   "addressee": "Yono / herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "squinting at the crude map, second-guessing herself"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the older woman giving vague advice",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "keep walking straight and it'll turn up eventually"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "speaker: a knowledgeable local",
+   "addressee": "Yono",
+   "register_level": "casual masculine",
+   "register_shift": null,
+   "idiom_or_pun": "細い道を出た所 = right after you come out of the narrow street/alley",
+   "subtext": "first real clue from the map"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "I (Yono)",
+   "addressee": "the local from 007",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "missing closing 」 in JP before 009",
+   "subtext": "close the quote at the end of 008 if 009 is treated as separate mutter/thought"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Yono mulling over the clue",
+   "addressee": "himself",
+   "register_level": "plain/muttered",
+   "register_shift": null,
+   "idiom_or_pun": "手がかりはつかんだな = got a lead at last",
+   "subtext": "JP opens 「 again; either muttered under his breath or inner thought"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "the boy (from 013)",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "points silently to the building across the street"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "a local man",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "手を出してきた = held out his hand (palm up for money)",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "he (the man) wants money; I (Yono) should ignore him",
+   "addressee": "himself",
+   "register_level": "dry, annoyed",
+   "register_shift": null,
+   "idiom_or_pun": "こんなヤツは無視するに限る = best to just ignore guys like this",
+   "subtext": "unusually blunt judgment from polite Yono"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "speaker: a local woman ('彼女' in 022)",
+   "addressee": "Yono",
+   "register_level": "local dialect",
+   "register_shift": null,
+   "idiom_or_pun": "××× = unintelligible Mursonese",
+   "subtext": "do not translate into English words; convey incomprehensible foreign speech with allowed ASCII"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "I (Yono) cannot understand her",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "なまりが強くて = heavy accent/dialect",
+   "subtext": null
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "a local child",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ポカンと口を開けている = gaping / staring open-mouthed",
+   "subtext": "not hostile, just fascinated by a foreigner"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "speaker: a cheerful older woman",
+   "addressee": "Yono",
+   "register_level": "casual, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "laughs good-naturedly at the idea of ever staying in a hotel"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "the child walking a dog (032)",
+   "addressee": "Yono",
+   "register_level": "childish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Ikegami's map/memo",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "バツ印 = an X mark",
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "I (Yono)",
+   "addressee": "himself",
+   "register_level": "earnest, emotional",
+   "register_shift": "heightened anticipation",
+   "idiom_or_pun": "胸の鼓動が高まる = heart beating faster",
+   "subtext": "eager/nervous to reunite with Ikegami (foreshadows finding him murdered shortly after)"
+  }
+ ],
+ "model_used": "gemini-helium-high"
+}

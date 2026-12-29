@@ -1,0 +1,164 @@
+{
+ "summary": "Narrator: Inspector Kumano (washi). He returns to the agency to see Youko and Jinguji. Youko found a necklace at the scene; Jinguji says it matches one worn by the Doukokukai man who beat the foreigner. Kumano links it to the scar on Ueda's neck (the victim's dying message) and takes the necklace, planning to confront Ueda with Jinguji as witness.",
+ "tone_profile": "Kumano voice: jovial, grumbling, paternal; warm gratitude toward Youko and Jinguji; rising professional focus as the theory forms.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "expectant",
+   "pacing_hint": "brisk setup"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "022",
+   "mood": "musing, building a theory",
+   "pacing_hint": "short thoughtful beats"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "039",
+   "mood": "fond, self-deprecating",
+   "pacing_hint": "short, unhurried"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "060",
+   "mood": "intent, conspiratorial",
+   "pacing_hint": "quick dialogue, one revealing pause"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "068",
+   "mood": "warm, a little worried",
+   "pacing_hint": "light"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ), narrating about himself; Jinguji is called 神宮寺君, Youko 洋子君.",
+  "Youko picked up the necklace at the crime scene; Jinguji says Ueda's necklace looked identical (so far only 'the Doukokukai man', Kumano says Ueda).",
+  "The scar on Ueda's neck looks like a ligature mark; the theory is the victim grabbed the necklace chain: the scar is the victim's dying message.",
+  "Kumano is the one who keeps the necklace (Jinguji hands it over) and asks Jinguji to be present at the confrontation.",
+  "Kumano calls Jinguji 'Jinguji'; Jinguji calls him 'Kuma'; Youko calls him 'Inspector Kumano' and Jinguji 'Boss'.",
+  "Branch captions (items, menu) are separate branches, not read in sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "old-cop narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He times his visit for when Youko is back; he wants to see her and Jinguji."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two things line up: the scar on Ueda's neck and a necklace like Ueda's. 'Same necklace as Ueda's', not yet proven to be his."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ダイイングメッセージ: dying message",
+   "subtext": "The scar is the dead foreigner's last message: he grabbed the chain, leaving the mark. Jinguji already suspects it."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji's eyewitness account",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The account (necklace seen at the street speech/beating) could rattle Ueda."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "話術",
+   "subtext": "Whether it works now depends on his skill at talking suspects into a corner (his interrogation craft)."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tentative: could this be Ueda's? Item caption, written as his thought."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ashamed that a civilian assistant had to do legwork a police officer should have done."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, friends",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji does not use Ueda's name here: 'that Doukokukai man who was beating the victim'."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "例の男 = Ueda, whose neck has the mark. He says Youko may have told Jinguji; she has not told him in this scene (the 'you've probably heard' is a hedge)."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "立ちあう",
+   "subtext": "Be present as witness at the confrontation with Ueda."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano and Boss",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks both not to take risks; 先生 = Boss, 熊野さん = Inspector Kumano."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boss has the necklace; ask him. (Branch where Kumano has not yet been told.)"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Modest: no credit until the case is solved."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

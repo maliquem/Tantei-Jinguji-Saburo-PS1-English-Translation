@@ -1,0 +1,38 @@
+{
+ "summary": "Closing message from the developer, Data East: thanks for buying 'Detective Saburo Jinguji: At Dream's End', a promise to keep developing the series, and a request for player feedback.",
+ "tone_profile": "Polite corporate thanks, friendly and plain; first person plural for the company.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "polite, warm",
+   "pacing_hint": "short thank-you, request for feedback, signed by the dev team"
+  }
+ ],
+ "invariants": [
+  "Speaker is the company Data East (データイースト), signed by the 'Tantei Jinguji Saburo' development team.",
+  "Game title: Detective Saburo Jinguji: At Dream's End (夢の終わりに, glossary At Dream's End).",
+  "They ask players to send impressions, to use them for the future Jinguji series."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「探偵神宮寺三郎　夢の終わりに」 is the full title shown; use the glossary rendering"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dev team name line, centered: 「探偵神宮寺三郎」開発チーム"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

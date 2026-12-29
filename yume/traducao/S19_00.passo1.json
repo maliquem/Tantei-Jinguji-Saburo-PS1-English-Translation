@@ -1,0 +1,137 @@
+{
+ "summary": "Kumano at Criminal Investigations, Yodobashi Police Station, waiting for Noda. Noda arrives and reports: Yuka found in a Shibuya apartment beside the stabbed Gorou Kawashima; it looks like a forced murder-suicide, a suicide note says Yuka made PCD and Kawashima blackmailed her, and she is alive but badly poisoned by PCD. Kumano bursts out at Noda's 'unlucky she survived', then calls Miki to send her to Nishiyama General Hospital. Many look/menu boxes of Kumano's urge to hurry.",
+ "tone_profile": "Kumano narrating (washi): older cop, weary, gruff and fatherly. Pompous-sounding lines that end short; sudden anger at Noda, then sheepish. Noda clipped, formal, report-like. No dialect.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "stalled, restless",
+   "pacing_hint": "recap of the case; 007-008 Noda not back"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "015",
+   "mood": "tense",
+   "pacing_hint": "Noda bursts in; short exchange"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "041",
+   "mood": "weary, hurried",
+   "pacing_hint": "look boxes; every 'no time' line is a push to hurry"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "070",
+   "mood": "shock, anger, bleak",
+   "pacing_hint": "Noda's report is steady; 067-068 Kumano snaps, 069 Noda apologizes"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "096",
+   "mood": "decisive, anxious",
+   "pacing_hint": "plan and mustache boxes"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "180",
+   "mood": "heavy",
+   "pacing_hint": "132-161: Kumano phones Miki; 146-161 repeats S18_02/074-094 word for word from his side"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. He calls Noda 'Noda', his superior-rank is Inspector; Noda calls him Inspector Kumano (熊野さん) and says 'Miki' (美貴ちゃん) of the sister.",
+  "Noda's report: Yuka was found in a Shibuya apartment room; it appears she tried a murder-suicide (思われます); victim Gorou Kawashima, 24, stabbed to death, time of death 7 to 10 a.m.; first finder was the apartment's landlord; Yuka was lying beside him; a note by Yuka was found at the scene.",
+  "The note: per Noda, it says Yuka herself made PCD and that Kawashima was blackmailing her about it. Noda has only heard (聞いています) that it was printed on a word processor; he has not seen it. Do not signal that the scene is staged or that the note is false: Kumano and Noda take it at face value for now.",
+  "Yuka is alive but severely poisoned by PCD, 'a large dose'; 'lucky or unlucky she couldn't quite die' is Noda's tactless remark and Kumano rebukes it (067-068).",
+  "Hospital: Nishiyama General Hospital, Shibuya. Noda will phone the parents and follow; Kumano calls Miki and goes ahead.",
+  "Kumano's phone call to Miki (146-161) must read exactly as S18_02/074-094 does from Miki's side: same words, not paraphrased.",
+  "Murooka (Takeshi, 31) is still at large in this scene and is not yet arrested (this scene precedes the arrest implied in S18_09). The dealer photo came from a youngster in Shibuya.",
+  "Police Notebook (警察手帳) is Kumano's police ID/notebook, an object distinct from other 手帳.",
+  "Moustache fiddling is a Kumano tic ('my prized mustache'); keep it identical in all ready lines."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the PCD case",
+   "addressee": null,
+   "register_level": "narration, recap",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The PCD case, which began with the Serial Disappearances, has come to today with no real clue.' Review text, keep order of facts."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "the police, a customer of the dealer",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "禁断症状",
+   "subtext": "A customer who had met the dealer was arrested and died the same day from withdrawal. Ready term: 'withdrawal'."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Yuka",
+   "addressee": "Kumano",
+   "register_level": "formal report",
+   "register_shift": null,
+   "idiom_or_pun": "無理心中を図った",
+   "subtext": "'Attempted a forced double suicide' with Kawashima: the thing she was believed to have tried, not proved. Use ready 'murder-suicide'."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kawashima",
+   "addressee": "Kumano",
+   "register_level": "police jargon",
+   "register_shift": null,
+   "idiom_or_pun": "ガイシャ",
+   "subtext": "'The victim'."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Secondhand: 'I hear it was printed on a word processor.' He did not see the note."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Yuka",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "幸か不幸か死に切れなかった",
+   "subtext": "'For better or worse, she didn't quite die': Noda's blunt phrasing, which Kumano takes as callous."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "angry, old-style",
+   "register_shift": "from calm to sudden shout, then 070 low and defeated",
+   "idiom_or_pun": "バカモン",
+   "subtext": "'You fool! Of course being alive is good!'"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda asks Kumano to contact Miki, since he will phone the parents (075)."
+  },
+  {
+   "line_id": "137",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This conclusion' = the police finding (forced murder-suicide, Yuka the maker) which Miki, who adores her sister, will not accept."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

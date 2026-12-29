@@ -1,0 +1,59 @@
+{
+ "summary": "Evening in the agency. Look texts; Miki turns on the radio and hears the news: a man held on suspicion of drug dealing died, a new narcotic, named PCD by the Metropolitan Police. Youko and Miki stunned.",
+ "tone_profile": "Quiet, then a shock. Miki: tired, grateful, then blank with confusion.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "036",
+   "mood": "quiet, tender",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "058",
+   "mood": "calm, wistful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "074",
+   "mood": "sudden shock",
+   "pacing_hint": "clipped, rising"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Happens before S15_13. Radio: a man held on suspicion of drug dealing died suddenly before dawn today; he was addicted to a drug never identified; cause of death = withdrawal; the Metropolitan Police named the drug 'PCD' because of its structure (059-065).",
+  "This is the first time Miki and Youko learn PCD is a drug; the word was announced today but Yuka wrote it days ago (071).",
+  "PCD stays three bare letters in the radio and in Miki's thoughts."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "046",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現金なものだ = 'how fickle I am': she only listens to the news because it may concern Yuka.",
+   "subtext": null
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "radio announcer",
+   "addressee": null,
+   "register_level": "formal news voice",
+   "register_shift": null,
+   "idiom_or_pun": "禁断症状 = withdrawal (decision/glossary).",
+   "subtext": null
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "メモってた = Yuka jotted it in the memo."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,62 @@
+{
+ "summary": "Youko (with Miki, or alone, depending on the case) returns to the office building at night. Jinguji and Kumano are not back; the office windows glow or are dark. Youko worries about Miki and about Oomori fleeing by cruiser, and resolves to find the marina and not let her escape.",
+ "tone_profile": "Soft, observant, worried. Small city details of Shinjuku at night. Gentle with Miki.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "quiet, wary",
+   "pacing_hint": "observational, short"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "042",
+   "mood": "light, anxious",
+   "pacing_hint": "brief exchange with Miki"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "107",
+   "mood": "determined",
+   "pacing_hint": "thought variants; menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. The scene is at the street door of the office. It is the night before the marina; she goes inside to find where the photo's marina is, then goes out.",
+  "000/001/002 are different cases: 'we returned' (Miki and Youko), 'I left the office' (alone), 'for some reason I came back to the office' (alone, 'this is no time for this'). Do not merge them.",
+  "Jinguji and Kumano are not back yet; they have not detained Oomori (011), and they do not know about the cruiser or the marina (048).",
+  "Miki is Youko's friend's younger sister; today she suffered a burglary at home (Miki's home) so staying at the office is hard for her.",
+  "In cases where Youko already knows the marina's name, 053 and 054 name Yumenoshima Marina; in the other cases she only knows she must find it.",
+  "PCD is three letters; 'get PCD' = get hold of the drug/its source."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "029",
+   "resolved_subject": "Shinjuku",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "第２部 = 'second act' / second half of the night",
+   "subtext": "The night life starts its second round at this hour."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual, young",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko has been standing lost in thought; Miki asks if she has somewhere else to go, 042 Youko apologizes."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "今度こそ = this time for sure",
+   "subtext": "'Get PCD' = secure the drug / its recipe, not use it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

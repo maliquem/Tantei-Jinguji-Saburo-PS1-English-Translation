@@ -1,0 +1,66 @@
+{
+ "summary": "Profile cards 08/12: Noriyuki Kubo, Yuuji Kitagawa, Isamu Yamada, Misae Yamagishi.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "neutral, warm",
+   "pacing_hint": "Kubo card"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "013",
+   "mood": "neutral",
+   "pacing_hint": "Kitagawa card"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "018",
+   "mood": "neutral, proud",
+   "pacing_hint": "Yamada card"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "027",
+   "mood": "neutral",
+   "pacing_hint": "Yamagishi card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Kubo: 65, landlord of the apartment building Eikousou, 23 years old; two sons and a daughter all independent; wife died six years ago, lives alone in his house next door; the building was popular with Bun'ei students because of the nearby university but is ageing and students want more upscale places so there are vacancies; tax and upkeep are hard, sons urge him to give up the building and move in with them; he has always cared for students, so keeps agonising; misses being called 'Oyaji-san' (おやじさん) by them.",
+  "Kitagawa: 40, manager of the convenience store TAI, Izumicho branch; ran the liquor store inherited from his parents until it failed three years ago and converted to a convenience store; since then doing well; runs shifts with his wife and five part-timers; lives on the second floor; renovation costs are shrinking; only worries are shoplifting and junior high and high schoolers hanging around the parking lot, about which the neighborhood association has complained.",
+  "Yamada: 40, worker at the Paper Recycling Center; formerly Tokyo sanitation bureau, seconded to the center and stayed on as an employee; lives in metropolitan housing with wife and two daughters; his second-year junior high daughter complains his job is uncool but he is proud it serves society; loves his evening drink; heavy smoker, over 40 a day.",
+  "Yamagishi: 43, head nurse at Namamugi Police Hospital; veteran of 21 years; hard work but never complains; husband a fire department employee, met when he was hospitalized 15 years ago after a fire injury and they married; both on irregular hours so she neglects home, a worry; two elementary school sons left mostly to her mother-in-law."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Kubo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おやじさん = affectionate 'old man/dad' used by tenants",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kubo's sons",
+   "addressee": "Kubo",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アパートを捨て = give up the building",
+   "subtext": null
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Yamada's daughter",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カッコ悪い = uncool",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

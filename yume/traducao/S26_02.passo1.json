@@ -1,0 +1,247 @@
+{
+ "summary": "Miki, back in the living room, lets Jinguji in through the intercom, tells him about the burglar, and waits while he examines Yuka's ransacked room alone. He finds an MO disk hidden behind a lamp shade, takes it, and offers Miki a bed at the agency. Her thoughts alternate between relief at his presence and fear of the empty flat; the end calls Youko and Kuma.",
+ "tone_profile": "Miki's first-person thoughts: warm, shaky, funny in small ways. Jinguji: terse, reassuring, casual with her. Few speech lines; many variant thought boxes by progress.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "fear turning to relief",
+   "pacing_hint": "intercom exchange, short lines"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "110",
+   "mood": "relief, clinginess, dread of being left alone",
+   "pacing_hint": "many thought variants; one short exchange at 099-104"
+  },
+  {
+   "start_line_id": "111",
+   "end_line_id": "188",
+   "mood": "tense report, then reassuring",
+   "pacing_hint": "Miki recounts; Jinguji examines the room, finds the MO, invites her"
+  },
+  {
+   "start_line_id": "189",
+   "end_line_id": "311",
+   "mood": "anxious reflection",
+   "pacing_hint": "ear-touch thoughts, 2-4 lines each"
+  },
+  {
+   "start_line_id": "312",
+   "end_line_id": "369",
+   "mood": "neutral menus, then leaving",
+   "pacing_hint": "menus; Jinguji phones the office at 351-360"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; Jinguji calls her 'Miki' and speaks casually; she says 'Mr. Jinguji' (神宮寺さん).",
+  "Miki's account (115-120): she came back from the hospital, saw a figure of average build (a man) searching Yuka's room, he fled when he noticed her, only Yuka's room was touched, nothing obviously taken; she phoned the police and the Jinguji Detective Agency; police have only just left.",
+  "Jinguji finds the MO disk behind the lamp shade of the desk lamp in Yuka's room; Miki has never seen it; he takes it to the agency to examine. Do not say what is on it.",
+  "Jinguji suggests that Yuka may have known the disk was wanted (154: かもしれない, only a guess).",
+  "PCD (028): the three-letter memo Jinguji found when Yuka first vanished; bare letters, no explanation.",
+  "Yuka is no longer missing, she is being treated in hospital (113, 115, 307); do not call her 'missing' in the present.",
+  "Jinguji alone goes into Yuka's room and asks Miki to stay; he keeps the scene as it was (134).",
+  "At the end Jinguji phones the office and asks that Kuma be told to come (358)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji, heard over the intercom",
+   "addressee": "Miki",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji's habitually stern face (怖い顔)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not the 'terrible look' of Yuka; just his normal severe face."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks of herself as a poor talker; Jinguji listened patiently."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こわもて = intimidating looks",
+   "subtext": null
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji found the memo when Yuka first vanished",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hopeful: he might find something new again."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "犯人 = the burglar",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Left no fingerprints."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "このＭＯ = the disk Jinguji found",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "These thoughts come after he has found it (cases with ＭＯ)."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Miki, speaking of Yuka and herself",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足を向けて寝られない = cannot sleep with feet toward him; owes him deeply",
+   "subtext": null
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Jinguji's arrival",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'a few watts brighter'",
+   "subtext": "Small joke."
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "家相 = house's luck by its layout (feng-shui-like)",
+   "subtext": null
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Yuka's policy of keeping the room bare and neat",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The tidy living room feels cold and empty without her."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Jinguji comes out of Yuka's room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "Miki, recounting",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She came back from the hospital (where Yuka is)."
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 here and in 129 = the burglar, not the culprit of the case."
+  },
+  {
+   "line_id": "154",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He infers Yuka hid it on purpose and knew it was wanted; tentative."
+  },
+  {
+   "line_id": "159",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "うちの事務所 = my agency",
+   "subtext": "An invitation to stay there for a while."
+  },
+  {
+   "line_id": "186",
+   "resolved_subject": "洋子君 = Youko",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "249",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She knows MO only vaguely as a PC data disk; Jinguji has just told her (case with the disk)."
+  },
+  {
+   "line_id": "300",
+   "resolved_subject": "the house/tonight",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "憑いている = something bad haunts it",
+   "subtext": null
+  },
+  {
+   "line_id": "307",
+   "resolved_subject": "Yuka, in hospital",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She cannot burden Yuka in that condition, so only Youko and Jinguji are left."
+  },
+  {
+   "line_id": "353",
+   "resolved_subject": "Jinguji on the cell phone",
+   "addressee": "Youko (at the office, inferred from 358 and 308)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One-sided call; the other end is not heard."
+  },
+  {
+   "line_id": "358",
+   "resolved_subject": "熊さん = Kuma",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

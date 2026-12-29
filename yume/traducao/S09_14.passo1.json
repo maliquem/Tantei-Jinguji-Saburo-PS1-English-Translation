@@ -1,0 +1,482 @@
+{
+ "summary": "Evening of the same day. Jinguji, narrating, is back at the office with Youko and Miki after separate legwork. He examines the room, then the three talk: he met Kawashima (a drug-using ex-student on campus, mentioned by Masuda) and the lab's associate professor, who knew nothing of PCD; Youko explains chemical naming (Mono/Di/Tri/Tetra/Penta/Hexa, TNT = trinitrotoluene), so the P of PCD may be a number; Miki asks to keep helping and Jinguji agrees on three promises. Cigarette, ashtray, notebook-scrap and thinking-it-over menus follow.",
+ "tone_profile": "Dry first-person noir, tired but warm toward the two women; Youko gentle and exact, Miki eager and a little comic; small self-mockery about smoking.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "quiet, homecoming",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "056",
+   "mood": "idle observation, dry, fond",
+   "pacing_hint": "short narration boxes, branch-by-branch"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "082",
+   "mood": "report, flat disappointment",
+   "pacing_hint": "brisk exchanges"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "128",
+   "mood": "lesson in chemical naming, curious",
+   "pacing_hint": "slower; Youko explains, Jinguji interjects"
+  },
+  {
+   "start_line_id": "129",
+   "end_line_id": "179",
+   "mood": "Miki: worry, then bounce; Jinguji indulgent, wary",
+   "pacing_hint": "quick back-and-forth, comic ending"
+  },
+  {
+   "start_line_id": "180",
+   "end_line_id": "264",
+   "mood": "smoke, solitary thinking, restless",
+   "pacing_hint": "short narration, many near-duplicates"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore); Youko calls him Boss, he calls her Youko; Miki calls him Mr. Jinguji and Youko 'Youko'; he calls Miki by name.",
+  "Cases/branches are NOT read in sequence (e.g. 002 Youko and Miki greet him vs 187/190 they have not come back yet; 000 dark office vs 001 from the private room).",
+  "Jinguji already met Kawashima (briefly); Masuda (library, met earlier) said Kawashima had liked Yuka. Nobody knows yet if Kawashima is involved in her disappearance: keep it undecided.",
+  "The associate professor Jinguji met after parting from Youko is a woman who knew nothing about PCD; do NOT name her or hint she is more than that.",
+  "PCD stays three bare letters; no one knows it is a drug. The idea so far: a chemical compound, and P might be a number prefix. Do not say 'five' for P: only the list Mono/Di/Tri/Tetra/Penta/Hexa (1 to 6) is given. TNT = trinitrotoluene, first T = Tri = 3.",
+  "Names in the chemical lesson (PCB, TCD, TNT, Mono, Di, Tri, Tetra, Penta, Hexa) stay as written; PCB = polychlorinated biphenyl (dictionary entry), harmful when burned.",
+  "Jinguji will ask about PCD at Yodobashi Police Station tomorrow, of the Forensics woman; Youko will go around outside tomorrow.",
+  "Miki is a cram school student (予備校生) preparing for university entrance; three conditions: always act with Youko, nothing dangerous, back to ordinary student when the job ends. Miki repeats each one.",
+  "Item 手帳の切れ端 = a scrap torn from a notebook page, with only PCD written; it was found at Yuka's home. Do not add a colour or claim who wrote it beyond the narrator's guess.",
+  "The phone is an answering machine with a recording switch; its lamp shows no messages. Jinguji does not want new work until Yuka's case is settled.",
+  "Cigarettes: he takes a new Marlboro from the desk drawer; Youko scolds about ash in the freshly washed ashtray.",
+  "Menu texts with ⇒ or = are already fixed elsewhere; 'Save?' choice is the standard save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko and Miki",
+   "addressee": "Jinguji (narration)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is introduced with the -kun suffix in his head; keep plain 'Youko'."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "ボウズ = a day with no catch (fishing term for coming home empty-handed)",
+   "subtext": "He means days where the case yields nothing; she doesn't know it is normal."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": "dry, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "現金なもんだ = she changes mood the moment she is useful",
+   "subtext": "Mild joke: mercenary mood swing."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt about whether she enjoys playing detective more than helping her sister; 後者 = the playing-detective reason."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two together = nothing dangerous; Youko bears the burden of babysitting."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "断わざるを得ない = would have to refuse any new client",
+   "subtext": "He wants the phone to ring only with good news about Yuka."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A clean ashtray makes him feel guilty about smoking."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already looked up PCD in the bookshelf once (before); branch asks to try again. 038 is the yes/no prompt, not a question to a person."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dictionary entry: PCB, polychlorinated biphenyl; burning produces toxic substances."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Youko",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko will have to look after Miki during legwork; he hopes it won't hurt the work."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence trails off: 'the one Masuda, whom we met at the library, was talking about…'; Jinguji finishes with Kawashima."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Drugs in broad daylight on a university campus."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is calling Kawashima dangerous because of the drugs, not claiming he did anything to Yuka."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The only evidence is Masuda's remark that Kawashima had feelings for Yuka."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Marker for a long speech continuing 074-077."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off; she is about to say 'a new chemical Yuka was researching, which means…' and Jinguji cuts in."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The woman he met is the associate professor of Yuka's lab, nameless here; keep her vague. 'After that' = after they parted."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reasoning: a lab's associate professor would surely know the research, so her not knowing PCD counts against PCD being lab work (he does not yet conclude anything else)."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence trails off with ……… ; she thinks it may not matter."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "List 1 Mono, 2 Di, 3 Tri, Tetra, Penta, Hexa: keep this order, letters as written."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "硝酸基 is given as 'nitro' group in the original wording; trinitrotoluene = TNT."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He deduces P might be a number; he does not say which."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, slightly sheepish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks to hear it again."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She finishes his thought: '…the one in Forensics?'; 彼女 in 121 is a woman in Forensics at Yodobashi, not the associate professor."
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Forensics woman's sharp mind might give a hint."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassures him; context 126 shows it is about looking after Miki."
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same line as 124."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if she is tired."
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off; she jumps to a kidnapping guess about Kawashima."
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Early conclusion is premature; 'Rushing is forbidden.'"
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks PCD may be an abbreviation."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Story about chemical symbols found with Youko at the library."
+  },
+  {
+   "line_id": "147",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko took the notes, so ask Youko."
+  },
+  {
+   "line_id": "158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual, a little stern",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Challenges her about studying for entrance exams."
+  },
+  {
+   "line_id": "160",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Early in the year, so she has time; she cannot study for worry."
+  },
+  {
+   "line_id": "161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "うまい事を言うな = 'you do have an answer for everything'",
+   "subtext": "Irony: he sees through the convenient excuse but cannot argue with the worry."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Permission with conditions; Miki parrots each condition."
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Happy 'Waa…' that is cut off by his 'But!'."
+  },
+  {
+   "line_id": "174",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Giggle; embarrassed grin."
+  },
+  {
+   "line_id": "176",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Begins tomorrow."
+  },
+  {
+   "line_id": "178",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逮捕したりして…… = 'what if I even arrest the culprit…'",
+   "subtext": "Comic daydream; his silent look says he is not amused."
+  },
+  {
+   "line_id": "184",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoking in the office calms him; he will think when Youko returns."
+  },
+  {
+   "line_id": "197",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's hard look stabs him when he drops ash into the just-washed ashtray."
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Youko's naming scheme applies to PCD, it may be a hint."
+  },
+  {
+   "line_id": "211",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Conditional: IF PCD is a real chemical substance; the lines are tentative."
+  },
+  {
+   "line_id": "240",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Assumes Yuka wrote it; he is asking what she felt."
+  },
+  {
+   "line_id": "262",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decides to wander Shinjuku at night while waiting for Youko."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

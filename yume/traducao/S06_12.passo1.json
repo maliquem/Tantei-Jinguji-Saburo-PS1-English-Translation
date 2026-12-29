@@ -1,0 +1,66 @@
+{
+ "summary": "Youko in Kabukicho by day. Look boxes (sky, area, shops), thoughts, shared item boxes, move menu.",
+ "tone_profile": "Youko narration: gentle, a little wary of the night district; daytime Kabukicho feels asleep.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "030",
+   "mood": "observant",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "041",
+   "mood": "urging herself on",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "076",
+   "mood": "neutral",
+   "pacing_hint": "menu and repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, in Kabukicho during the day; she has not yet met Yuka.",
+  "She only enters this area comfortably by day; at night she avoids it ('swallowed by that chaos').",
+  "Daytime: most shops are closed; the district is 'resting' and comes alive at night.",
+  "Item and gift boxes repeat S06_09 exactly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the daytime/night contrast: she avoids it after dark."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "the shops",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不夜城 = 'the city that never sleeps'",
+   "subtext": null
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she isn't a fan herself but accepts that people come here for dreams and rest."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

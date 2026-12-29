@@ -1,0 +1,86 @@
+{
+ "summary": "Inside Yodobashi Police Station. If the taxi trace is done, Kuma greets him eagerly and leads him away. Otherwise Jinguji asks the receptionist to page Kuma, Kobayashi, Miyoshi or Shirahato; each is available or not. The receptionist chats with him; posters on the wall make a small joke about the police's new image.",
+ "tone_profile": "Casual, friendly station banter; dry humor; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "arrival, Kuma's eager greeting; smoking murmurs",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0083",
+   "mood": "neutral menus and a quiet lobby; banter with the receptionist",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0136",
+   "mood": "paging staff; Kuma comes, Miyoshi comes, others are out",
+   "pacing_hint": "brisk dialogue"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0141",
+   "mood": "wry observation of posters",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Smoking is not allowed in the station.",
+  "The receptionist knows Jinguji and speaks casually; their banter says both have chosen a thankless line of work.",
+  "Kuma is available (he comes), Kobayashi is out and will not be back soon, Miyoshi is out on a crime scene or comes down, Shirahato has just left on patrol.",
+  "Kuma lowers his voice and leads Jinguji to the reception room; Jinguji wants to ask him about the taxi.",
+  "Jinguji calls Kuma 'Kuma' and Kobayashi 'Inspector Kobayashi'; Shirahato is Officer Shirahato.",
+  "Poster: even the police have to polish their image."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has news about 'that matter' (the taxi trace) and is eager."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "例の件 = that matter we discussed",
+   "subtext": "He lowers his voice to avoid being overheard."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "receptionist",
+   "addressee": "Jinguji",
+   "register_level": "casual, weary",
+   "register_shift": null,
+   "idiom_or_pun": "因果な商売 = a thankless trade we got stuck with",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "receptionist",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "小用 = stepped out (a euphemism, may mean the restroom)",
+   "subtext": "Kuma is briefly away."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks for Shirahato."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

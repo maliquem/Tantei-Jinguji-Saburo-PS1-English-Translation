@@ -1,0 +1,184 @@
+{
+ "summary": "Inside the inn's lobby Jinguji can look around (Tokyo sightseeing pamphlets, the old Japanese atmosphere), ring the bell for the innkeeper, ask about Mrs. Suda, who is staying there, and have the innkeeper call her. The innkeeper chats about Golden Week crowds and where tourists go. Talking to Mrs. Suda, he asks for memories of Sachiko: her stubborn streak as a child, shouting matches, her love of red, and her favorite candied sweet potatoes.",
+ "tone_profile": "Quiet, polite, reminiscent. Innkeeper: composed, courteous. Mrs. Suda: timid, dignified, trailing off; the memories are tender.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "calm",
+   "pacing_hint": "lobby; smoking forbidden; room descriptions"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0049",
+   "mood": "wry",
+   "pacing_hint": "pamphlet and front door"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0104",
+   "mood": "polite, practical",
+   "pacing_hint": "ringing the bell, calling Mrs. Suda; innkeeper small talk"
+  },
+  {
+   "start_line_id": "0105",
+   "end_line_id": "0130",
+   "mood": "tender",
+   "pacing_hint": "Suda's memories of Sachiko"
+  }
+ ],
+ "invariants": [
+  "Mrs. Taeko Suda is staying at this inn; Jinguji calls her Mrs. Suda and she calls him Mr. Jinguji. The innkeeper (女将) calls her 須田様, polite.",
+  "It is Golden Week and the inn is almost full.",
+  "Suda gives only everyday memories (他愛のない思い出話): Sachiko was strong-willed from childhood, once came home bleeding after fighting a boy who skipped cleaning duty; mother and daughter shouted at each other and made up; Sachiko ran away to Tokyo without apologizing.",
+  "Sachiko loved red (paint, pencils, clothes); her favorite food was her mother's candied sweet potatoes (大学イモ), which her mother has hardly made since.",
+  "The inn is no smoking."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is interrupted: reaches for a cigarette, then sees the sign (0006-0007)."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "はとバス = Hato Bus, the sightseeing bus company (hato = pigeon)",
+   "subtext": "Keep the real name. The joke is why it is called that: the reader must be able to see that hato means pigeon."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks politely if she was of any help; keep gentle."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says she can offer only trivial memories; she is asking him to continue."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "いらっしゃいませ = welcome (shop greeting)",
+   "subtext": null
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She checked the guest register: Suda is in her room and she offers to call her."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thanks him for coming all this way."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "都庁 = Metropolitan Government Building, アルタ = Alta; real place names."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Innkeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "中央公園 = Shinjuku Central Park, 末広亭 = Suehirotei (a vaudeville theater); tour groups go out into Kabukicho at night."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "話し忘れた = something she forgot to mention."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Suda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks for any memory of Sachiko, even small ones; keep 'Sachiko' (the -san is dropped)."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Suda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "正義漢 = a man of justice",
+   "subtext": "He means she stood up against unfairness; Suda says it was stubbornness instead (0117)."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "timid",
+   "register_shift": null,
+   "idiom_or_pun": "言い出したら聞かない = once she says it, she won't listen",
+   "subtext": "The point is stubbornness, not justice."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "timid",
+   "register_shift": null,
+   "idiom_or_pun": "家出して東京に出た = ran away from home to Tokyo",
+   "subtext": "She never apologized for leaving; Sachiko ran away from home, not an ordinary move."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "timid",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her hope that Sachiko is alive and still wearing red: keep it tender and uncertain."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Suda",
+   "addressee": "Jinguji",
+   "register_level": "timid",
+   "register_shift": null,
+   "idiom_or_pun": "大学イモ = daigaku imo, candied sweet potato",
+   "subtext": "Home dish; mother calls herself 母さん ('Mom')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

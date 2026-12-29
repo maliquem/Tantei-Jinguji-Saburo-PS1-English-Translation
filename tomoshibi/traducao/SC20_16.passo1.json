@@ -1,0 +1,75 @@
+{
+ "summary": "Character files of Toshinobu Saki (JR Shinjuku Station worker) and Hiromi Saitou (food wholesaler admin).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0018",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0019",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Toshinobu Saki: 36, Jul 13, type O, JR Shinjuku Station worker. Hiromi Saitou: 46, Nov 2, type A, general affairs at a food wholesaler. The file gives Saitou no gender: stay neutral.",
+  "Saki: from Chiba; loved ticket punchers and trains as a child; proud of Shinjuku Station; married last month a woman 15 years his junior; serious at work but melts when he talks about his wife; colleagues are fed up with the couple's lovey-dovey talk; lives in JR housing and dreams of a home.",
+  "Saitou: from Gunma, lives with parents, one sister married in Miyazaki; was an indoor child into amateur radio; hooked on computers after touching a friend's machine; shy, learns from books and the net; quiet at work so nobody knows; took paid leave to buy parts in Shinjuku to build a first machine, then Akihabara; single, computers stand in for a lover."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Saki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "思いきり自分を崩してしまう: he completely drops his composure when he talks about his wife"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "his coworkers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "のろけ: lovey-dovey bragging; colleagues are fed up"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Saitou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No pronouns or gender in the source"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Saitou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マシンを自作: build a PC from parts; 有給休暇 = paid leave"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

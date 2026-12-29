@@ -1,0 +1,28 @@
+{
+ "summary": "Jinguji stops in front of the hospital. Only one new line: the arrival narration; the smoking lines and the rest are prepared.",
+ "tone_profile": "Short, plain narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "plain",
+   "pacing_hint": "arrival and prepared lines"
+  }
+ ],
+ "invariants": [
+  "The place is the front of the hospital; nothing else is stated in the new line.",
+  "Prepared boxes (smoking, notebook, look around) must stay as they are."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "足をとめた = stopped in his tracks",
+   "subtext": "He halts in front of the hospital; no extra meaning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,91 @@
+{
+ "summary": "North side of Central Park: Kumano finds a locked attaché case sitting on top of a trash can, brushes off the suspicion that it was just dropped there, and pockets it, delighted. Branches for items and repeated searches.",
+ "tone_profile": "Kumano voice: triumphant, self-flattering, with a note of unease he waves away.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "routine",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "025",
+   "mood": "triumphant",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "034",
+   "mood": "relieved",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "053",
+   "mood": "unease dismissed, then smug",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "080",
+   "mood": "weary search loops",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). The case turns out (S05_15) NOT to be Nakai's; here Kumano wrongly assumes it is.",
+  "It is locked; Nakai should have the key.",
+  "It sat on TOP of the trash can, as if dropped just now; Kumano notices (041-042, 077) then waves it away.",
+  "He found it the same day he was asked; vain about 'veteran detective's instinct'.",
+  "Case was lost the day before yesterday (一昨日)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Suspicion planted: case on top means someone dropped it recently."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The key clue for the reader: a case lost two days ago sits on top, so it was dumped moments ago. He drops it."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カン = hunch/instinct",
+   "subtext": null
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji (imagined)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He pictures Jinguji's astonishment."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joking he could open a detective agency of his own."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

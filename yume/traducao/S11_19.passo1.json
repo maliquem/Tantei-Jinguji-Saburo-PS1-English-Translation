@@ -1,0 +1,62 @@
+{
+ "summary": "Miki and Youko at the on-campus bike lot, where Kawashima is said to hang out. No one is there; Youko will not let Miki check the bikes one by one. As the afternoon fades they decide to go home.",
+ "tone_profile": "Miki's inner voice, light and tired; mild humor about students' bikes; Youko steady.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "idle, a little frustrated",
+   "pacing_hint": "short boxes; Youko's remarks are brief"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "060",
+   "mood": "tired, resigned",
+   "pacing_hint": "very brief thoughts and menu replies"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Nobody is at the bike lot; Kawashima is not present in this scene.",
+  "Youko forbids checking each bike one by one, as it would make them look more suspicious (022-023).",
+  "Move menu: Bulletin Board, By the Fountain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki imagines Youko as a university student."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Youko was a high school student when Miki first met her",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The subject is Youko, not Miki; Miki finds it hard to believe now."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バイク / 二輪車 = motorcycles (big, polished) and bicycles",
+   "subtext": "The target 'Bikes' covers both; the text says バイク for the big motorcycles."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Suggests checking the bikes one by one; Youko says that would make them the suspicious ones."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

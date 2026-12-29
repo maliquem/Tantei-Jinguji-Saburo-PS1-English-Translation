@@ -1,0 +1,66 @@
+{
+ "summary": "Youko steps into a classroom building: bright fluorescent lights, cool empty corridor, a heavy door with a lecturer's nameplate and muffled voices behind it. She remembers Yuka is waiting.",
+ "tone_profile": "Youko narrating in first person: warm, observant, hesitant, soft self-questions, small wry self-observations. Short interior beats; plain words. Hushed, a little sheepish at being an outsider.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "hushed",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "018",
+   "mood": "quiet corridor",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "050",
+   "mood": "urgency",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "059",
+   "mood": "choosing a destination",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. In 018-020 先生 means the lecturer teaching in that room, not Boss.",
+  "Floor is linoleum, cool inside while warm outdoors (012). Her footsteps echo; she walks softly (013).",
+  "Door: heavy, muffled voices inside, a nameplate with the teaching professor's name (015-018).",
+  "Choices: 掲示板前 = In Front of the Notice Board; 図書館 = Library; 研究室前 = In Front of the Lab, i.e. toward Yuka's lab (059)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "先生 = lecturer, not Boss",
+   "subtext": "Do not use 'Boss'."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Class in session: she fears making noise."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Youko",
+   "addressee": "narration",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She knows Yuka's lab direction (from the map), so she can head that way; do not state which room."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

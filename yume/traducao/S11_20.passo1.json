@@ -1,0 +1,448 @@
+{
+ "summary": "Night at the agency. Jinguji comes back and reports: Kawashima was incoherent and clearly on a hard narcotic, but his link to Yuka is unproven; a woman associate professor in Yuka's lab knew nothing of PCD. Youko explains the mono/di/tri naming rule (TNT), so the P in PCD may be a number. Miki is sent home with a promise to stay with Youko, and she worries alone about her sister.",
+ "tone_profile": "Miki's quick, young inner voice, admiring Youko and Jinguji, anxious under the jokes. Youko calm and exact; Jinguji dry, short, steady. Light comic touches (P-word game), real fear for Yuka.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "063",
+   "mood": "waiting, admiration, worry",
+   "pacing_hint": "short inner boxes; the report scene is plain talk"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "141",
+   "mood": "serious report, then small domestic moments",
+   "pacing_hint": "Jinguji's boxes short; Youko's explanation in clean steps"
+  },
+  {
+   "start_line_id": "142",
+   "end_line_id": "256",
+   "mood": "warm, tired, a little playful (P-word game)",
+   "pacing_hint": "each caso is a separate exchange; do not blend them"
+  },
+  {
+   "start_line_id": "257",
+   "end_line_id": "333",
+   "mood": "private doubt, then goodbyes",
+   "pacing_hint": "inner thoughts after the ear touch; leave-taking is brief"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Jinguji (casual, 'ore') reports on Kawashima: no real conversation possible, mentally unstable, on a hard narcotic ('not kid stuff like thinner or toluene'); this matches Masuda's rumor. Whether Kawashima is linked to Yuka is still unknown (only Masuda's account that he pestered Yuka).",
+  "Jinguji met a woman, an associate professor in Yuka's own lab, who knew nothing about PCD (091-094). She stays unnamed and gets no hint of suspicion: it is only his reasoning that an associate professor in the same lab would surely know the research.",
+  "Youko, not Miki, gives the naming rule: 1 mono, 2 di, 3 tri, then tetra, penta, hexa; TNT = trinitrotoluene; three nitro groups on toluene. The original says 'nitrate group' (硝酸基) for nitro: keep her wording. Conclusion: the P in PCD might be a number (045); in later cases it is only a possibility (187-188).",
+  "Words found in the books: similar letter groups such as PCB and TCD (083). Keep TCD and PCD as bare letters; no names behind them.",
+  "Forensics at Yodobashi has a woman whom Jinguji will ask about PCD tomorrow (237-239). Do not name her.",
+  "Condition from S11_15 still holds: Miki always stays with Youko (249-251). Youko is now fully on the case (124).",
+  "Miki lives in a home where nobody is waiting for her now (153); she is alone at night.",
+  "Miki's P-word game (189-192): P of PKO = Peace (peacekeeping), P of PLO = Palestine. Keep the initial P in each answer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If her sister had Youko's composure, Miki would not push back against her sister so much."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Miki, about Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "女性のカガミ = a model of womanhood",
+   "subtext": null
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, trailing off",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is half-asking about Kawashima without saying his name: 'what Ms. Masuda told us about'. Keep the unfinished sentence; Jinguji answers 'Ah, Kawashima'."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I did get to meet him, but it was no use': they could not have a real conversation (019)."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "シンナーやトルエン = paint thinner and toluene (solvent sniffing); 可愛いもん = small-time stuff",
+   "subtext": "He means Kawashima is on something far harder than inhaled solvents."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "言い寄る = pester / make advances",
+   "subtext": "He calls Masuda by bare surname to friends."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki notes Youko only frowned at the word 'drugs'."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "硝酸基 = 'nitrate group' as written; ニトロ = nitro",
+   "subtext": "Keep the original wording (no correction to 'nitro group')."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ＴＮＴ火薬 = TNT explosive; ダイナマイトなどの原料 = raw material for dynamite and the like",
+   "subtext": "He recognises TNT from school and common knowledge."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki sees Youko looks calm but knows she is acting calm to reassure her."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "振り回す = to drag someone around",
+   "subtext": "She worries she was a nuisance."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "PCD itself was not found; 'similar words' such as PCB and TCD were. Bare letters."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is it the name of a chemical after all?'"
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, trailing off",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She starts to say PCD may be the new substance Yuka researched; 089 breaks off and Jinguji interrupts (090)."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'After that' = after Kawashima, a woman he met; she is the associate professor of Yuka's lab. Do not name her or give her any special color."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ツーカー = understanding each other without words",
+   "subtext": null
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "脳細胞 = brain cells",
+   "subtext": null
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She remembers she dragged Youko into helping and feels guilty."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I had an inkling since the library': he knew Youko could not sit still either. 洋子君 = Youko."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'With Miki involved, you join the investigation too': Youko is now officially on the case."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko apologised for what is Miki's fault."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "崇高な研究資料 vs 下世話",
+   "subtext": "She is embarrassed at thinking about the price of the books."
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She lives alone now; going home to nobody."
+  },
+  {
+   "line_id": "162",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, hyperbole",
+   "register_shift": null,
+   "idiom_or_pun": "死ぬほど = 'like crazy'",
+   "subtext": null
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She cannot remember the lesson, so Youko explains it for her."
+  },
+  {
+   "line_id": "185",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her 'that's what I wanted to say' is a bluff; Youko plays along (186)."
+  },
+  {
+   "line_id": "189",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "ＰＫＯ = peacekeeping operations; ピース。平和、のピース = 'Peace, as in peace'",
+   "subtext": null
+  },
+  {
+   "line_id": "192",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "ＰＬＯ = Palestine Liberation Organization; パレスチナ",
+   "subtext": null
+  },
+  {
+   "line_id": "195",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "しょんぼり = down in the dumps",
+   "subtext": null
+  },
+  {
+   "line_id": "226",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "firm, kind",
+   "register_shift": null,
+   "idiom_or_pun": "早計 = premature",
+   "subtext": "He cools her jump to 'Kawashima took my sister'."
+  },
+  {
+   "line_id": "230",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She garbles the lesson as 'chemical symbols'; 233: it is too hard to explain. Keep her vague wording."
+  },
+  {
+   "line_id": "238",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "trailing off",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Ah, the one in Forensics…': she knows the woman he means."
+  },
+  {
+   "line_id": "239",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She' = the woman in Forensics; do not name."
+  },
+  {
+   "line_id": "243",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": "悪い事ばかり考えているとその通りになる = think only bad things and they come true",
+   "subtext": null
+  },
+  {
+   "line_id": "244",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It may sound cold, but we can only do what we can do now.'"
+  },
+  {
+   "line_id": "249",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do you remember the promise?' = stay with Youko."
+  },
+  {
+   "line_id": "258",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji went to find Kawashima, the man Masuda mentioned."
+  },
+  {
+   "line_id": "261",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Several hours have passed since Jinguji left the library."
+  },
+  {
+   "line_id": "278",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい迷惑 = 'a nuisance for her'",
+   "subtext": "She laments her sister being pestered by yet another odd person."
+  },
+  {
+   "line_id": "286",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She rejects the thought that Kawashima has her sister, then falters (287)."
+  },
+  {
+   "line_id": "293",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "化学用語説 = the 'chemical term' theory",
+   "subtext": "If the associate professor of the lab never heard it, the chemistry theory must go."
+  },
+  {
+   "line_id": "300",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リロセイゼン (original typo) = 理路整然, logical and orderly",
+   "subtext": "Youko explained it logically and neatly. Translate as the intended word."
+  },
+  {
+   "line_id": "322",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A 'day worth remembering': her first day on the investigation."
+  },
+  {
+   "line_id": "325",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to say goodbye to everyone properly before leaving."
+  },
+  {
+   "line_id": "330",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "おもり = babysitting",
+   "subtext": "She jokes that Youko had to babysit her."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

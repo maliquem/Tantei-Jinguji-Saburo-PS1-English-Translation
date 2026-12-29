@@ -1,0 +1,25 @@
+{
+ "summary": "Jinguji stops in a hallway of the school building in front of Room 104, where a lecture is in progress. He looks at the hallway, door and classroom, thinks about smoking (no smoking in the building), and chooses where to go next (library or Yuka's lab).",
+ "tone_profile": "Jinguji, dry, quiet, a little curious; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "quiet, observant",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "058",
+   "mood": "restless, then heading on",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. A lecture is going on in Room 104 behind the shut door; he does not peek in.",
+  "No smoking inside the school building.",
+  "058 (ready): he heads for the lab where Yuka had been studying."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

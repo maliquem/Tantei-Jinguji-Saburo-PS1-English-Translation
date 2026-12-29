@@ -1,0 +1,76 @@
+{
+ "summary": "Narrated by Jinguji. Outside the dealer's run-down apartment (corrugated metal walls, rusty stairs). He waits, notes the address and room number, sees the dealer come out and head back toward Kabukicho, and decides to report to Kuma at Yodobashi Police Station. Leaves the rest to the police.",
+ "tone_profile": "Dry, patient noir; sparse; small idle details (pull tab on pinky).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "gritty, idle",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "022",
+   "mood": "patient waiting",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "033",
+   "mood": "confirming",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "042",
+   "mood": "alert, then resolved",
+   "pacing_hint": "quick, clipped"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "The dealer entered the room behind this door and came out again with hands in pockets, heading back to Kabukicho; this confirms the apartment is his stash.",
+  "Jinguji copies the apartment, room number and street address from the utility pole into his notebook (027).",
+  "Jinguji only watches; he reports to Kuma at Yodobashi; anything further is not for a civilian (040).",
+  "Jinguji is out of cigarettes in one branch and won't leave."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he puts the pull tab on his little finger out of boredom (ひまつぶし)"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "today's students would not want to live here"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さんたち = Kuma and his people (police)"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "善良な一般市民 = a law-abiding civilian; slightly ironic since he is a PI"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

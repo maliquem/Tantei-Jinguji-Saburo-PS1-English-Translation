@@ -1,0 +1,130 @@
+{
+ "summary": "Inside the Meiji-gumi office, front room. Jinguji meets Imaizumi and, after a hint of respect, is led to the back executives' room. He notes Imaizumi is a couple of years older but uses keigo with him because Gouzou favors Jinguji. A cardboard box in the corner is passed off by Imaizumi as paper lanterns; Jinguji dismisses any suspicion.",
+ "tone_profile": "Dry noir, alert; slight irony about yakuza customs.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "calm",
+   "pacing_hint": "entering the office"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0027",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking beats"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0061",
+   "mood": "cautious",
+   "pacing_hint": "looking around; the cardboard box"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0049",
+   "mood": "courteous",
+   "pacing_hint": "Imaizumi leads him to the back room"
+  }
+ ],
+ "invariants": [
+  "Imaizumi is a couple of years older than Jinguji but speaks politely because Gouzou has Jinguji's favor (0015-0016).",
+  "Imaizumi says the cardboard box holds paper lanterns (ちょうちん) (0054). Jinguji thinks no real gun would be left lying here (0055).",
+  "Imaizumi is described as feared as the Kanto Meiji-gumi's underboss (若頭) (0044).",
+  "Jinguji wants to ask about the Three's whereabouts (0011-0012, 0024-0026).",
+  "In the front room, young members come and go; Imaizumi invites him to the back (0047-0049)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "顔見知りの組員 is a member he already knows: not Imaizumi unless the next box says so."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After the others left, only Jinguji and Imaizumi remain."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi uses keigo to him because Gouzou likes him."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "任侠の世界独特の風習",
+   "subtext": "Yakuza custom, said with a shrug."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "襲われかねん",
+   "subtext": "A joke: an unfamiliar member returning might jump him."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "plain, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Relieved: 'you being here helps'."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite yakuza",
+   "register_shift": "musical endings",
+   "idiom_or_pun": null,
+   "subtext": "Young men come and go so the talk goes in the back."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only a wry thought: he does not think the box holds guns. Not a statement that it does or doesn't."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ちょうちん = paper lanterns (festival lanterns)",
+   "subtext": null
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice 'Go' = go to the back room to see Imaizumi."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

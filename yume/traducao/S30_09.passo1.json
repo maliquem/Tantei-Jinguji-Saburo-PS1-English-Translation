@@ -1,0 +1,103 @@
+{
+ "summary": "Inside Miki's living room. Miki is nervous about going into her sister's ransacked room; Youko is patient and thinking about the marina. Branches before and after the photo is found.",
+ "tone_profile": "Miki narrating: relieved to be in the living room but still afraid; small comic self-talk and brave resolve. Youko is gentle.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "tense relief",
+   "pacing_hint": "flat, short thoughts"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "041",
+   "mood": "gentle",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "073",
+   "mood": "dread turning to resolve",
+   "pacing_hint": "thoughts as she nerves herself"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "103",
+   "mood": "neutral menu text",
+   "pacing_hint": "save prompt, then move choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "Police said the burglar did not touch the table (017); Miki doubts it (fingerprints may have been wiped).",
+  "The photo of the cruiser should be in her sister's room; branches differ on whether it is found.",
+  "Yuka wrote notes on the photo, which helped Youko (037).",
+  "Miki calls her sister 'my sister', never 'Sis's room'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こんりんざい = never again, emphatic; about the burglar or any intruder",
+   "subtext": "she never wants anyone who shouldn't be there in her home again"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she fears the burglar wiped his fingerprints"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": null,
+   "addressee": "Miki",
+   "register_level": "calm reassurance",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": null,
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko answers Miki's question about the cruiser photo being useful"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Yuka wrote notes on the photo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gratitude, tidy sister"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki leans on Youko but refuses to be a burden"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko came at night instead of waiting for morning because the photo matters"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

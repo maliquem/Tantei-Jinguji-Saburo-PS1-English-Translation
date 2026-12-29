@@ -1,0 +1,234 @@
+{
+ "summary": "In the lobby of Namamugi Police Hospital Jinguji finds Kumano slumped and defeated. Kumano tells him what happened: Noda radioed that he was tailing Oomori to a nearby factory, Kumano told him to wait, found Noda gone, searched the grounds and was knocked out; Ishizuka, chasing a suspect, saved him and was hurt. The attacker said the MO was the target. Jinguji guesses the attacker was Noda and tells Kumano what Murai said about Noda and Oomori; Kumano cuts him off, begging him to stop. Jinguji decides to see Ishizuka.",
+ "tone_profile": "Jinguji narrating: dry and quiet, hurting for his friend. Kumano: broken, halting, pauses and half-sentences; no bluster tonight.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "grief, worry",
+   "pacing_hint": "slow; Kuma slumped, head down"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "039",
+   "mood": "gentle, sad",
+   "pacing_hint": "looking and leaving him alone"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "096",
+   "mood": "heavy, painful",
+   "pacing_hint": "Kumano's account in pieces; silences are real"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "134",
+   "mood": "grim, thinking",
+   "pacing_hint": "cigarette beats and the question why Kuma was attacked"
+  },
+  {
+   "start_line_id": "135",
+   "end_line_id": "167",
+   "mood": "routine item text",
+   "pacing_hint": "menu descriptions"
+  },
+  {
+   "start_line_id": "168",
+   "end_line_id": "186",
+   "mood": "resolute",
+   "pacing_hint": "decides to see Ishizuka or stay"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Setting: the lobby of Namamugi Police Hospital, a smoking area. Kumano does not smoke.",
+  "Order of events as Kumano tells it: right after Jinguji left for the university, Noda contacted him: tailing Oomori, she went into a nearby factory; Kumano told him to wait; on arrival Noda was gone; Kumano searched the grounds and was knocked out (agent not named).",
+  "Ishizuka was at the scene chasing a suspect, saved Kumano and was hurt. The man who attacked Kumano is the suspect, 'apparently'. The attacker told Kumano the MO in his keeping was the target; the MO was saved by Ishizuka.",
+  "Kumano never says Noda's name as the attacker. Jinguji asks 'It wasn't Noda?' and Kumano answers 'How do you know that?'. Jinguji then tells him what Murai said about Noda and Oomori. Keep it exactly that implicit.",
+  "Only Jinguji and Kumano (and the team) knew about the MO Jinguji gave to Kuma; so whoever knew could only be… (121: unfinished).",
+  "Ishizuka's words 『甘い戯れ言など必要ない』 are quoted in 018 and in S28_07/003 and S28_09/133: the English must be identical.",
+  "Kumano is 'Kuma' to Jinguji; Jinguji is 'Jinguji' to Kumano. The phone is switched off; phones are banned in hospital."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's guess at why Kuma is crushed (being saved by his rival), which he dismisses at 010: 'Surely not.'"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Ishizuka (quoted)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji recalls Ishizuka's line; same wording as S28_09/133."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks what happened after Jinguji left the building front."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "halting, plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Right after you headed for the university.'"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She walked into a nearby factory while Noda tailed her."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "unknown (not named)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I was knocked unconscious': passive; no subject, no gender."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Begins 'Superintendent Ishizuka…' and Jinguji interrupts."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chasing a suspect, he happened to be there."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "the attacker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No gender: 'the one who attacked Kuma'."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "the attacker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The attacker told Kumano the MO was what he wanted, spoken as Kumano drifted out of consciousness (072)."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who was it?' Kumano's silence (074-076) is the answer."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Wasn't it Noda?': a deduction from the silence."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'How do you know that?': he confirms without saying yes."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tells Kuma what Murai told him about Noda and Oomori (the childhood link)."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cuts him off: 'Enough! No more, please.'"
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologises for calling him out then not knowing what to do next."
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma does not smoke; ordinary aside."
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He remembers handing the MO to Kuma himself."
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Only we knew about the MO… anyone who knew could only be…' Unfinished: points at Noda without saying it."
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The stakeout that hurt Kuma, hurt in body and heart."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,86 @@
+{
+ "summary": "Profile cards 06/12: Tatsuo Fujisawa, Ryouko Sumida, Taiji Sugimura.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "neutral",
+   "pacing_hint": "Fujisawa card"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "013",
+   "mood": "neutral, comic",
+   "pacing_hint": "Sumida card; her age fib is the joke"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "022",
+   "mood": "neutral, wry",
+   "pacing_hint": "Sugimura card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Fujisawa: 70, professor, Faculty of Science, Bun'ei; Tokyo native; big house in Setagaya with his 68-year-old wife; children independent; in the war a Raiden pilot in the Kure naval air corps but the war ended before he fought; became a teacher right after; published many papers, notably his neutron theory (藤沢理論) which stirred the field; stubborn, hates crookedness, very dissatisfied with students; students rate him poorly because he rarely gives credit; currently paired with Masuda.",
+  "Sumida: 22, student, Bun'ei Japanese literature department, second year; from Shiga; two years of ronin before entering; two years with a boyfriend introduced by a friend, nearly living together; fond of fun, a spendthrift, wants to be a nursery teacher, loves children; worries: thinks the ¥200,000 allowance from her parents is too little; and that her boyfriend will find out she lied that she is 20 (entered straight out of school).",
+  "Sugimura: 62, groundskeeper at Bun'ei; Tokyo native, former Tokyo metropolitan high school social studies teacher; introduced to the job after retirement through acquaintance with a university trustee; his domineering teacher manner still shows so students keep their distance; lives with wife, son, son's wife and child (five in all); irritated by his daughter-in-law's sneering attitude and avoids her; hobby: shigin (chanted poetry)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Fujisawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雷電 = Raiden, a WWII navy interceptor",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Fujisawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "藤沢理論 = 'Fujisawa's theory' on neutrons",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Sumida",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕送り２０万 = ¥200,000 sent by parents (period implied monthly, not stated)",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Sumida",
+   "addressee": "her boyfriend",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "サバを読む = to fudge a number: she claims to be 20, a straight-from-school entrant, but the card shows her real age, 22",
+   "subtext": null
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Sugimura",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煙たがられている = students find him a nuisance and keep away",
+   "subtext": null
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Sugimura",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "嫁 = his son's wife",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

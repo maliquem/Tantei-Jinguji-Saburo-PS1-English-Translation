@@ -1,0 +1,52 @@
+{
+ "summary": "Jinguji stops where he can see the Alta screen in Shinjuku. Daytime smoking beats: crowds, schoolgirls in uniform in the daytime. Looking at surroundings and the screen: it is a firm symbol of Shinjuku, and nobody reacts to the changing images.",
+ "tone_profile": "Dry noir; detached city observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking beats, one per branch"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0034",
+   "mood": "detached",
+   "pacing_hint": "looking at surroundings and screen"
+  }
+ ],
+ "invariants": [
+  "Jinguji has no particular reason to stand there (0001).",
+  "The crowd never thins; the people watching the screen show no change in expression (0034)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Standing alone in the crowd, he feels outside the flow of time (illusion)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A schoolgirl in uniform at daytime: he wonders aloud whether she should be in class."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "垂れ流す = to pour out carelessly",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

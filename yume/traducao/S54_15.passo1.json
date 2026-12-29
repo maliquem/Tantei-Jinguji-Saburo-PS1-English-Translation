@@ -1,0 +1,496 @@
+{
+ "summary": "Yuka has been missing since the day before yesterday and the report was filed yesterday. Youko, with Miki helping, keeps phoning to feel useful: the office, Jinguji at the university, Kumano at the station, Yuka's and Miki's homes, then address-book numbers (a mystery woman who gives a four-letter code, a woman who calls someone 'Jin-chan', a young man telling off his mother).",
+ "tone_profile": "Youko, gentle and anxious, trying not to burden others; Jinguji dry and kind, a little amused by her; Kumano jovial but tired and kind about Miki.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "036",
+   "mood": "restless",
+   "pacing_hint": "short; self-talk"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "170",
+   "mood": "anxious, polite",
+   "pacing_hint": "short phone turns; branch variants"
+  },
+  {
+   "start_line_id": "171",
+   "end_line_id": "278",
+   "mood": "careful, sad",
+   "pacing_hint": "Kumano's turns medium; polite endings"
+  },
+  {
+   "start_line_id": "279",
+   "end_line_id": "352",
+   "mood": "hopeful then flat",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "353",
+   "end_line_id": "624",
+   "mood": "wry, with two odd notes (Jin-chan, DGHV)",
+   "pacing_hint": "quick wrong-number scenes"
+  },
+  {
+   "start_line_id": "625",
+   "end_line_id": "635",
+   "mood": "flat",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). 先生 in her narration and speech = Jinguji: 'the boss' in narration, 'Boss' addressing him.",
+  "Address-book strangers and recordings are irrelevant to the case; carrier announcements and the recorded office greeting keep the same words everywhere.",
+  "Setting: Yuka vanished two days ago (299) and the missing-person report was filed yesterday (208, 218, 236). Youko works with Miki, who is helping the investigation.",
+  "Youko hides from Kumano that Miki is joining the investigation (223-224): he would only worry.",
+  "Jinguji is searching at Bun'ei University ('I just went in', 046); he cannot promise where he'll be (079); Youko will find him (080).",
+  "Kumano knows Youko's voice but not that she is 'on the case'; he calls her 洋子君, Jinguji 神宮寺君; he is tied up with the Serial Disappearances.",
+  "Yuka's home and Miki's home are two different entries (phone numbers); do not merge them.",
+  "395-401 and similar: the woman's four-letter code is meaningless to the case; copy as given, no explanation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Boss is out working; she doesn't expect him back so soon."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks for a clue about Yuka's disappearance."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "重点的に聞き込み = concentrated door-to-door questioning",
+   "subtext": "He is at the university because Yuka works there."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "kindly scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows she is anxious; 'I know how you feel, but don't rush me.'"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "プレッシャー = pressure on the Boss",
+   "subtext": null
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "尾行 = tailing someone",
+   "subtext": "He may have turned his phone off because he is following a lead."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to tell him something in person; she does not say what."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can't promise where he'll be; he's on an active investigation."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll find you.'"
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He may be in a place where phones must be off (lab or building)."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "私達 = Youko and Miki; 図書館 = the library",
+   "subtext": null
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "美貴ちゃん = Miki",
+   "subtext": "Youko calls her 'Miki'."
+  },
+  {
+   "line_id": "152",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Boss is on his way; no rush."
+  },
+  {
+   "line_id": "166",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "shy",
+   "register_shift": null,
+   "idiom_or_pun": "茶目っ気 = playfulness, a bit of fun",
+   "subtext": null
+  },
+  {
+   "line_id": "168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "amused, puzzled",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君、変わっているな = 'you're a strange one, Youko'",
+   "subtext": "Teasing, not harsh."
+  },
+  {
+   "line_id": "176",
+   "resolved_subject": "a junior officer",
+   "addressee": "Youko",
+   "register_level": "stiff, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Station answering."
+  },
+  {
+   "line_id": "187",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano (she thinks)",
+   "register_level": "polite, then flustered",
+   "register_shift": null,
+   "idiom_or_pun": "洋子です = she gives her given name",
+   "subtext": "Wrong man: an officer answers; her mistake embarrasses her (192)."
+  },
+  {
+   "line_id": "188",
+   "resolved_subject": "the officer",
+   "addressee": "Youko",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": "い、いや、あの = fumbling",
+   "subtext": "He thinks she is a personal acquaintance."
+  },
+  {
+   "line_id": "192",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought, mortified",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her 'It's Youko' sounded oddly familiar to a stranger."
+  },
+  {
+   "line_id": "201",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "jovial, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "声が違う = 'your voice sounds different'",
+   "subtext": null
+  },
+  {
+   "line_id": "202",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The signal's bad' is a cover for her cell phone."
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She decides what to ask; the options follow."
+  },
+  {
+   "line_id": "208",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "bluff",
+   "register_shift": null,
+   "idiom_or_pun": "昨日届け出のあった = 'reported yesterday'",
+   "subtext": "He refers to Yuka's missing-person report."
+  },
+  {
+   "line_id": "209",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "tired, honest",
+   "register_shift": null,
+   "idiom_or_pun": "一連の失踪事件 = the series of disappearances",
+   "subtext": "He is vague on whether Yuka's case belongs to the series."
+  },
+  {
+   "line_id": "218",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "昨日捜索願いを出した = who filed the report",
+   "subtext": "The relative clause attaches to Miki: Miki filed it yesterday."
+  },
+  {
+   "line_id": "219",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "kindly",
+   "register_shift": null,
+   "idiom_or_pun": "落ち着いた = settled, calmed",
+   "subtext": null
+  },
+  {
+   "line_id": "223",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She can't tell Kumano that Miki is joining the investigation."
+  },
+  {
+   "line_id": "236",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "捜索願い = missing-person report",
+   "subtext": "'Filed yesterday' (passive): the report for Yuka."
+  },
+  {
+   "line_id": "238",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "せめて = 'at least'",
+   "subtext": "He hopes Yuka at least is not tied to the series."
+  },
+  {
+   "line_id": "245",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "shy, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A small white lie: she says she only wants to hear his voice."
+  },
+  {
+   "line_id": "248",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko / someone beside him",
+   "register_level": "hurried",
+   "register_shift": null,
+   "idiom_or_pun": "…… わかっとる = 'I know' to a colleague",
+   "subtext": "He is called away mid-call."
+  },
+  {
+   "line_id": "254",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "新橋の飲み屋 = his regular bar in Shinbashi",
+   "subtext": null
+  },
+  {
+   "line_id": "264",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano is out questioning people."
+  },
+  {
+   "line_id": "273",
+   "resolved_subject": "the officer",
+   "addressee": "Youko",
+   "register_level": "loud, hurried",
+   "register_shift": null,
+   "idiom_or_pun": "大事なお話 = 'is it important?'",
+   "subtext": null
+  },
+  {
+   "line_id": "286",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki is not at home either."
+  },
+  {
+   "line_id": "299",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "おとといから = since the day before yesterday",
+   "subtext": "Yuka has been out of touch for two days."
+  },
+  {
+   "line_id": "312",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is in Yuka's home, so a call there is pointless."
+  },
+  {
+   "line_id": "339",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is at Miki's house with Miki, so calling it is pointless."
+  },
+  {
+   "line_id": "360",
+   "resolved_subject": "Youko",
+   "addressee": "a woman (Tanaka household)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "御苑 = Misono, her surname",
+   "subtext": null
+  },
+  {
+   "line_id": "361",
+   "resolved_subject": "the woman",
+   "addressee": "Youko",
+   "register_level": "annoyed, polite",
+   "register_shift": null,
+   "idiom_or_pun": "うちは田中 = 'this is the Tanaka house'",
+   "subtext": null
+  },
+  {
+   "line_id": "375",
+   "resolved_subject": "a woman (okonomiyaki shop)",
+   "addressee": "caller",
+   "register_level": "polite recording",
+   "register_shift": null,
+   "idiom_or_pun": "お好み焼きあんず = 'Anzu okonomiyaki'; 定休日 = closed today",
+   "subtext": null
+  },
+  {
+   "line_id": "388",
+   "resolved_subject": "a woman",
+   "addressee": "Youko",
+   "register_level": "familiar, affectionate",
+   "register_shift": null,
+   "idiom_or_pun": "じんちゃん = nickname 'Jin-chan'",
+   "subtext": "Youko wonders if this is the Boss's nickname; leave the identity open."
+  },
+  {
+   "line_id": "391",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She suspects 'Jin-chan' is the Boss; no confirmation."
+  },
+  {
+   "line_id": "398",
+   "resolved_subject": "a woman",
+   "addressee": "Youko",
+   "register_level": "cool, commanding",
+   "register_shift": null,
+   "idiom_or_pun": "一度しか言わない = 'I'll say it only once'; 『ＤＧＨＶ』 = a four-letter code in quote marks",
+   "subtext": "Use nested single quotes; the code means nothing now."
+  },
+  {
+   "line_id": "410",
+   "resolved_subject": "a man",
+   "addressee": "Youko",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": "ミドリ = Midori, his date/girlfriend",
+   "subtext": "He mistakes her for Midori and is impatient."
+  },
+  {
+   "line_id": "412",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "気まずいタイミング = awkward timing",
+   "subtext": null
+  },
+  {
+   "line_id": "527",
+   "resolved_subject": "a young man",
+   "addressee": "Youko",
+   "register_level": "irritated",
+   "register_shift": null,
+   "idiom_or_pun": "うっるせえなあ、もうわかったよお = 'Shut up, I get it already'",
+   "subtext": "He thinks it's his mother (529)."
+  },
+  {
+   "line_id": "531",
+   "resolved_subject": "a young man",
+   "addressee": "Youko",
+   "register_level": "furious",
+   "register_shift": null,
+   "idiom_or_pun": "…っざけんじゃねえよ = 'Don't screw with me!' (cut-off)",
+   "subtext": null
+  },
+  {
+   "line_id": "532",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "血気盛ん = hot-blooded",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

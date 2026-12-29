@@ -1,0 +1,144 @@
+{
+ "summary": "Jinguji at the federal police crime division in Vienna. Stefan questions him about Shouka and Iwatani; Jinguji explains both cases and takes responsibility. Stefan warns him to stop the murder and sends a gruff message to Fred. Non-linear: menu targets (room, desk, Stefan, exit) plus smoking lines.",
+ "tone_profile": "Cold, curt, procedural Stefan against a calm, straight Jinguji; the narration notes Stefan is gruff but decent, like Kobayashi. Dry, tired noir.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "tense, formal",
+   "pacing_hint": "short; smoking refusals are polite restraint"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0043",
+   "mood": "observational",
+   "pacing_hint": "quiet menu descriptions; exit choice with Stefan's parting message"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0089",
+   "mood": "grave, procedural",
+   "pacing_hint": "Stefan fires short questions; long pauses (…); ends on the warning against murder"
+  }
+ ],
+ "invariants": [
+  "Stefan Taut is a federal police section chief; he is investigating the attack on Shouka (he calls her by surname, Matsuzawa) and treats Jinguji as a stranger who must explain himself.",
+  "Jinguji is a private detective from Japan who met Shouka by chance; she is not his client.",
+  "Stefan guesses Iwatani is Jinguji's real target; Jinguji's silence confirms it.",
+  "Jinguji explains the Shouka case, the gun smuggling and Iwatani's aim; Stefan then restates: Iwatani was the courier, his real aim is to kill the woman Ichikawa (Mutsumi), and Iwatani himself is also targeted.",
+  "If the story proves true, Shouka is no longer in danger; Jinguji says he takes all responsibility. Stefan holds him to it.",
+  "Stefan wants Jinguji to tell Fred: do not blunder, or Stefan will not forgive it. He cannot step in himself in this situation.",
+  "Above all murder must be prevented."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Stefan (he has accepted the explanation, somehow)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji reads Stefan as grudgingly convinced, so it is time to leave."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Kuma taught him this",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma (Kumano) is the source of the saying; use the nickname Kuma."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Stefan",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The words from before' is the message at 0079 (tell Fred he will not be forgiven if he blunders); the order of boxes is branching, so keep it self-contained."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (narration under a speaker plate)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate error: narration, no quotes."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Stefan",
+   "addressee": "Jinguji",
+   "register_level": "curt, suspicious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stefan calls Shouka by surname (Matsuzawa), a police habit; Jinguji uses her given name."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Stefan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry acknowledgement, not agreement."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Stefan",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He deduces Iwatani is the real target; the silence at 0056 is Jinguji's yes."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Stefan restating Jinguji's story",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Ichikawa' is Mutsumi Ichikawa; say 'a woman named Ichikawa' as the original does."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Iwatani is also being hunted",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stefan says Iwatani's life is also targeted by others; keep it unexplained."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Stefan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he has not been chasing the Shouka case for fun; he needs a reason to trust the story."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stefan looks nothing like Kobayashi but is like him: not forthcoming, yet plainly and honestly kind."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Stefan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would go himself but, in this situation, cannot act on it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

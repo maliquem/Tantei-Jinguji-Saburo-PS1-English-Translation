@@ -1,0 +1,75 @@
+{
+ "summary": "Night outside Yodobashi Police Station. Branching smoking monologues, notebook/save menus, then looking around and choosing whether to go in. No plot beyond Jinguji setting off to the station.",
+ "tone_profile": "Dry noir, quiet, idle. Short self-mocking smoking lines; no urgency.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "still, dark",
+   "pacing_hint": "one atmospheric box: station glow cutting the dark"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0014",
+   "mood": "wry, idle",
+   "pacing_hint": "branched smoking lines; out of cigarettes or lit one"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0045",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save menus"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0057",
+   "mood": "calm",
+   "pacing_hint": "looking around the outside; go in or not"
+  }
+ ],
+ "invariants": [
+  "Jinguji is outside Yodobashi Police Station at night, deciding to go in.",
+  "Branches: 0001-0003 out of cigarettes and none for sale nearby; 0004-0006 had run out; 0007-0011 lit one (0009-0011 the wind-blown smoke / not a place to smoke); 0012-0014 enough smoking, move on.",
+  "Smoking line 'I lit a cigarette.' (0007, 0009) matches the series fixed line. Marlboro is his brand (0011).",
+  "Menus: Notebook, Surroundings, Entrance, Go In / Don't Go In: same English as elsewhere in the game."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual self-talk",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないな: do not use 'It can't be helped'",
+   "subtext": "he shrugs and puts up with having no cigarettes for a while"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the 'moving on' is a signal that he is ready to act (行動を起こす), not just leave"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず: avoid 'For now/For the time being'; 'Let's move on' type phrasing without 'I decided to'",
+   "subtext": null
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry irony: nothing could happen right outside a police station, which is a joke on his own caution"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

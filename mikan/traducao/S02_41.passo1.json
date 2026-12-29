@@ -1,0 +1,80 @@
+{
+ "summary": "Yono (narrator, first person) reaches Ikegami's hotel room, 403. He knocks, gets no answer, finds the door unlocked and slightly open, and decides to go in and wait for Ikegami. Menu branches are examine/inventory text (door, notebook, hotel map).",
+ "tone_profile": "Quiet, tense, uneasy anticipation; earnest young reporter, plain past-tense narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "uneasy, watchful",
+   "pacing_hint": "slow, one short beat per box"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "013",
+   "mood": "puzzled, hesitant",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "029",
+   "mood": "dutiful, reluctant",
+   "pacing_hint": "neutral; menu/inventory boxes are standalone"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku). Ikegami is always 'Mr. Ikegami' in Yono's speech and thought.",
+  "Room 403 door is not locked; no one answers; it opens slightly on the second knock.",
+  "Yono feels bad about entering someone's room uninvited and does it only to wait for Ikegami.",
+  "Ikegami is only assumed to be out reporting or asleep; no hint of danger is stated yet.",
+  "Recurring tic: Yono pushes his slipping glasses back up (reused in S02_42, S02_44, S02_45, S02_46 as a fixed phrase).",
+  "Branches of a menu are not read in sequence; the first-knock (000-004) and the return visit (005+) are separate cases."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the door (opens by itself a little after the knock)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dim interior seen through the gap; ominous only in hindsight."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "private thought",
+   "register_shift": "trails off into a guess",
+   "idiom_or_pun": null,
+   "subtext": "Yono is guessing Ikegami is out on assignment; not a fact."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Yono",
+   "addressee": "Ikegami (not there) / the door",
+   "register_level": "polite, deferential to a senior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "impersonal: the room gave no sign of anyone being inside",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono is deducing from silence that Ikegami is out or asleep."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Yono",
+   "addressee": "self (waiting for Ikegami)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reluctance to enter, then deciding to wait inside."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

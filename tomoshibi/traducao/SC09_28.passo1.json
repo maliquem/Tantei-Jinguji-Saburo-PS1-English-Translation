@@ -1,0 +1,56 @@
+{
+ "summary": "Jinguji stands outside Shouka's former hospital room. He cannot smoke in the hospital, sees the door closed and the corridor silent, and may go back to the waiting room.",
+ "tone_profile": "Quiet, flat narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0034",
+   "mood": "still, empty",
+   "pacing_hint": "corridor, door, nothing to do"
+  }
+ ],
+ "invariants": [
+  "Shouka has already been discharged (0028), so there is no reason to enter her room.",
+  "The spare cigarettes from Japan are at the Bauer house (0002).",
+  "Prepared lines must stay as they are."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "祥香病室前 = outside Shouka's hospital room",
+   "subtext": "Her old room; she is gone."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "最低限のマナー",
+   "subtext": "Basic manners are universal."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "衣擦れ = rustle of clothes",
+   "subtext": "Even that would break the stillness."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Explains why he does not need to go in."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,58 @@
+{
+ "summary": "Youko at the west side of the park: first visit empty; second visit she sees Noda with Miki running and Jinguji chasing, and sets off after them.",
+ "tone_profile": "Youko: quick, soft, panicked; short exclamations when she spots them.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "049",
+   "mood": "searching",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "057",
+   "mood": "alarm",
+   "pacing_hint": "very fast"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "086",
+   "mood": "urgent",
+   "pacing_hint": "quick menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko. The person who 'ran off the bench' is Noda, with Miki; Jinguji is already chasing (056-057).",
+  "Lines 078, 080, 082 use the man's 'I' in the original (a slip in a Youko block): they are Youko's lines; write them as Youko, first person, no gender."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Noda and Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'They did not go that way': the shade is not where they went."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Noda (the person on the bench)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not yet recognize him; 054 identifies Noda and Miki."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Youko (original uses the male 'I' by mistake)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "wrong pronoun in source",
+   "idiom_or_pun": null,
+   "subtext": "Read as Youko."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

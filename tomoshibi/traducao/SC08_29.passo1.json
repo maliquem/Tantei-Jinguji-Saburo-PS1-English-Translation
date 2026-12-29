@@ -1,0 +1,27 @@
+{
+ "summary": "Jinguji enters Snack Luce, a hostess bar; he eyes the shelf of drinks and reminds himself he is on duty.",
+ "tone_profile": "Dry, tempted; self-mocking about drink.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "wry, tempted",
+   "pacing_hint": "short; two 'of course' lines make the joke"
+  }
+ ],
+ "invariants": [
+  "The place is a snack bar (Luce), not a restaurant. Interior target is 'Interior' (not a bar named Bar)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Of course' in 0037 and again alone in 0038 shows he is tempted and lying to himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

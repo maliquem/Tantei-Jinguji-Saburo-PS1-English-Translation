@@ -1,0 +1,96 @@
+{
+ "summary": "Inside the Times Square department store's travel goods section. Smoking lines depend on whether he has cigarettes (the whole store is no smoking except designated areas). Looking at the section and merchandise: a large pouch is embroidered in yellow with the code JWRS (bonus password). Clerk talks about helping customers with trip preparation. Exit option.",
+ "tone_profile": "Dry noir, self-mocking about smoking and being a detective nobody hires.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "idle, restless",
+   "pacing_hint": "short beats, one per branch; smoking struggle escalates across caso 0-2"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0039",
+   "mood": "wry, observant",
+   "pacing_hint": "brief observations; the JWRS pouch is a throwaway joke about brands"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0062",
+   "mood": "polite service",
+   "pacing_hint": "menu then clerk speech"
+  }
+ ],
+ "invariants": [
+  "JWRS in {c2} marks is a password for the bonus menu: copy letter by letter, never explain or translate (0038).",
+  "The store is no smoking except designated smoking areas (0005, 0008, 0010).",
+  "Clerk speaks in polite shop register; multi-box speech opens quotes in each box and closes only in the last (0060-0061).",
+  "Exit text 0043: Jinguji decides to leave Times Square."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない: do not render as 'It can't be helped'",
+   "subtext": "Resigned acceptance that he must hold off smoking; say what an American would say."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeats 'except smoking areas' as the thought clicks: he realizes a smoking area exists and considers going, then stops (0013-0014)."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "根性 = willpower/guts",
+   "subtext": "Self-mockery: his willpower is weak, so he gives in and goes out to smoke."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "売れない探偵 = a detective who gets no business",
+   "subtext": "Self-deprecating: he is the only one scowling and searching."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The target market is women rather than men; observation about the merchandise being cute."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hints he does not understand brands; the odd letters on the pouch are a joke and a password."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "keigo, store clerk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Customers even consult from the trip-planning stage."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

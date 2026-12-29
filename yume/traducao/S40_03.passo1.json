@@ -1,0 +1,51 @@
+{
+ "summary": "Kumano in the lodge's north bedroom: shuttered, dusty, gloomy; Oomori's bed has surprisingly clean sheets. He imagines her hiding there and wonders what drove her to make PCD. Reflections on a fugitive's life. Inventory lines and a choice to return to the living room.",
+ "tone_profile": "Kumano narrating, musing and a little sad; the fatherly cop moralizing about crime. Past tense; present for direct thought and general truth.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "gloomy, pensive",
+   "pacing_hint": "slow, one thought per look"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "055",
+   "mood": "sorrowful",
+   "pacing_hint": "inventory lines"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "060",
+   "mood": "plain",
+   "pacing_hint": "functional"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano. North-side bedroom; shutters closed; no sound would carry to the nearby lodges (007): keep as a plain observation, no extra hint.",
+  "The bed is Oomori's; the sheets are clean in a dusty room (010).",
+  "013-014: he does not know why Oomori made PCD; no answer, no guess.",
+  "Item boxes (Police Notebook, Missing Person Photo, Polaroid) and their descriptions repeat in every block of this group (marked '=' or already translated): same English everywhere. 警察手帳 = Police Notebook (proof he is a cop, not the organizer or a plain notebook). The dead third girl is the one Youko trusted with a message; Kumano knows she is dead and hopes Youko never learns."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "別荘地 = a district of vacation homes (off season)",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "後悔するのはいつも後になってから = hindsight proverb (後悔先に立たず)",
+   "subtext": "General truth: present tense; a sober moral, not a joke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

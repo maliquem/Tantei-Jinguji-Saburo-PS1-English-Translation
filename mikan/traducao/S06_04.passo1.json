@@ -1,0 +1,363 @@
+{
+ "summary": "Jinguji, narrating in the first person, visits Bar Venice in Kabukicho to learn about Thomas Anderson, a murdered American student who worked there. He waits for closing time, talks with the owner Hirofumi Sasaki, then questions Sasaki's daughter Chika and the foreign staff (Michael) and meets a wall of mistrust. Much of the scene is look/talk/smoke branches; lines 000-005 are atmosphere and the closing reflection on Japan's closed attitude.",
+ "tone_profile": "Jinguji: dry, observant noir narration with small self-mocking beats; polite and careful in dialogue; Sasaki soft and courteous; Chika and Michael guarded; grief under restraint, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "smoky, weary, quietly reflective",
+   "pacing_hint": "slow; 003-005 are the closing reflection on Japan and foreigners"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "030",
+   "mood": "neutral menu/inventory",
+   "pacing_hint": "short UI-like lines"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "055",
+   "mood": "observing, sizing people up",
+   "pacing_hint": "short descriptive boxes, one per look-branch"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "092",
+   "mood": "courteous, grave, a little wary",
+   "pacing_hint": "measured dialogue; time passes until closing"
+  },
+  {
+   "start_line_id": "093",
+   "end_line_id": "107",
+   "mood": "tense, hostile silence",
+   "pacing_hint": "short; stonewalling"
+  },
+  {
+   "start_line_id": "108",
+   "end_line_id": "162",
+   "mood": "discouraged, patient",
+   "pacing_hint": "mixed narration and branch reactions"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), first person, throughout. Sasaki's lines are spoken, not narrated.",
+  "Thomas Anderson was killed (serial murders of foreigners); he studied by day and worked here at night; American, entered last March.",
+  "Staff: six in all; apart from Sasaki and his daughter Chika, all are foreign exchange students. Michael is the leader of the staff.",
+  "Sasaki owns the building and the staff live in the apartments above, rent taken from wages. He runs Venice 'as a hobby' (道楽).",
+  "Michael last saw Thomas two days before the body was found.",
+  "Chika attends the same university as Thomas and had already told the police everything.",
+  "Jinguji is a customer who has been here 2-3 times; Sasaki recognizes him and knows him by name and reputation.",
+  "Jinguji does not know the owner's name until Sasaki gives it (072-073).",
+  "Jinguji gets little information; staff mistrust him and police/press treated them roughly.",
+  "Lines marked = / reused (097-098, 106-107) are the same polite closing handing over the office contact."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kuma (Inspector Kumano) is the one at his wits' end",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "手を焼く = be at a loss / have one's hands full",
+   "subtext": "Kuma struggles with the case because foreigners won't open up to Japanese authorities; sets up 004."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "我々 = Japanese people collectively",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "代償を支払う = pay the price",
+   "subtext": "Japan was closed to foreigners and is now paying for it in distrust; Jinguji includes himself. Not his own guilt over the case alone."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "彼ら = the foreign staff",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hope they will someday open up; he leaves Venice. Closing line of the scene."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "ordinary customers (一般客) left; Jinguji is the only one",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Closing time approaching; repeated at 162."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Sasaki (the owner, 'master') serving",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お待たせしました = serving the drink, not 'sorry for the wait' in a long sense",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "the master",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Estimates his age as late 40s, but his calm voice sounds older."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Sasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dark expression from Thomas's death, yet outwardly very composed."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Sasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His cooperative attitude is not just because Jinguji is a customer; it comes from his decency and anger over an employee killed."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Chika (Sasaki's daughter)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eyes like her father's but a harder temperament."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Sasaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お顔を覚えています = I remember your face",
+   "subtext": "Hospitality trade memory."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sasaki",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compliments Sasaki's memory."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Sasaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is known all over Shinjuku; Jinguji answers with a noncommittal 'Well, thanks'."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Sasaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "看板 = closing time (sign taken in)",
+   "subtext": "Asks him to wait about 30 minutes; the bar then closes after about an hour."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sasaki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ええっと = fumbling for the name",
+   "subtext": "He has to ask the owner's name; Sasaki supplies it (073)."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sasaki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'All of them are exchange students?' Sasaki: 'Except my daughter.'"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Sasaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sasaki studied in America himself, so he sympathizes with foreign students in a closed country; same theme as 004."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Sasaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "道楽 = hobby, pastime (not a business necessity)",
+   "subtext": "He owns the building; Venice is a hobby that happens to pay its way (086)."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sasaki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Michael and Chika (staff)",
+   "register_level": "polite but plain",
+   "register_shift": "drops to casual 'んだ'",
+   "idiom_or_pun": null,
+   "subtext": "Apologetic tone toward tired staff."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Michael",
+   "register_level": "polite, plain question",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アンダーソンさん = Thomas Anderson, surname form because he is speaking to a foreign colleague."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Michael",
+   "addressee": "Jinguji",
+   "register_level": "very basic Japanese, katakana デス",
+   "register_shift": null,
+   "idiom_or_pun": "前々日 = the day before the day before (two days before)",
+   "subtext": "Last saw Thomas two days before the body was found; keep Michael's English simple, no articles."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chika",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "うらみを買う = earn someone's grudge",
+   "subtext": null
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Chika",
+   "addressee": "Jinguji",
+   "register_level": "polite but sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Annoyed at being asked the same questions over and over."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Jinguji asks both Michael and Chika",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Glaring silence; most of the staff resent him."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "the staff (彼女達 used loosely; Michael is male)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Use a neutral 'they'; do not make the whole group female."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "得策 = the wiser course",
+   "subtext": "He decides to withdraw before making a worse impression."
+  },
+  {
+   "line_id": "117",
+   "resolved_subject": "Thomas",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Well regarded at the part-time job."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Chika (speaks for both)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing, grieving."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Chika (she may have felt treated as a suspect)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犯人あつかい = treating as the culprit",
+   "subtext": "Jinguji suspects she thinks he is accusing them; the passive is his guess, not fact."
+  },
+  {
+   "line_id": "137",
+   "resolved_subject": "ambiguous: someone fell ill and went to a hospital (probably Thomas or a student)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "体を壊す = ruin one's health",
+   "subtext": "The question that triggered this is not in the scene; keep the subject neutral ('one of them' or an implied subject) rather than naming Thomas or Michael."
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "Sasaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A hospital acquaintance helped because foreign students have no real insurance; he also had all the staff given health checkups. Foreshadows the organ-theft plot; keep it plain."
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Third bourbon; ordinary customers have to go home (last trains)."
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": "Sasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji hopes the master can give information."
+  },
+  {
+   "line_id": "158",
+   "resolved_subject": "'the two' = people who knew Thomas well (not specified in the scene)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Do not name the two; keep 'these two'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

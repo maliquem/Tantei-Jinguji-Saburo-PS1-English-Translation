@@ -1,0 +1,56 @@
+{
+ "summary": "Outside the chief's house Yono decides to retest the water. The chief asks what to do; Yono proposes collecting factory discharge samples at sea. The chief offers anything in the village and points to Chaiwat's shop.",
+ "tone_profile": "yono: purposeful; chief: gravely warm, now using washi.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "descriptive, calm",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "026",
+   "mood": "purposeful prep",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "033",
+   "mood": "admiration of the chief",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "038",
+   "mood": "practical planning",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono, except for dialogue.",
+  "Plan: go to sea, collect factory discharge samples, retest the water.",
+  "The chief offers any item in the village and recommends Chaiwat's shop; he speaks of himself as ワシ here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "034",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": "gruff, old-fashioned (ワシ)",
+   "register_shift": "Softer, more colloquial than the formal 私 in S02_10.",
+   "idiom_or_pun": null,
+   "subtext": "Warm, plain, not formal."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ワシらにはそれくらいしかできん' = it's all we can do; humility."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

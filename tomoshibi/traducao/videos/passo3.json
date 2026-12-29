@@ -1,0 +1,404 @@
+{
+ "M01": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 13,
+    "kind": "glossary",
+    "detail": "Echo: the Japanese is the same word (いざこざ) as SC01_01_0024 'you come to expect the odd scuffle'; the video says 'Trouble', not 'scuffle'.",
+    "fix": "Scuffles from the nightlife district wash up at my door.",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Fine. One echo (scuffle) to align."
+ },
+ "M02": {
+  "approved": true,
+  "issues": [],
+  "summary": "Fine."
+ },
+ "M02A": {
+  "approved": true,
+  "issues": [],
+  "summary": "Reads well as one speech; game motif kept every time."
+ },
+ "M03": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 19,
+    "kind": "pacing",
+    "detail": "Three English sentences appear together at 52.4s; 'Worrying about you is my job' shows up 3s before she says it. Split to follow the three Japanese beats.",
+    "fix": "…No. It's all right.",
+    "blocks_approval": false
+   },
+   {
+    "n": 21,
+    "kind": "pacing",
+    "detail": "Second half of the split (心配するのも = 'worrying is also part of my job', not the whole job).",
+    "fix": "Worrying about you is part of my job.",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Good. Only the pacing of n19-21 to split."
+ },
+ "M04": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 0,
+    "kind": "naturalness",
+    "detail": "'A mountain is a great thing' reads like a calque of 偉大; Iwatani is courteous and awed, not childlike.",
+    "fix": "Mountains are magnificent, you know.",
+    "blocks_approval": false
+   },
+   {
+    "n": 4,
+    "kind": "naturalness",
+    "detail": "'I remembered Kaoru, too, her heart asleep on this mountain' is garbled: Kaoru and her heart (ここに眠る) are both objects of 'remembered'.",
+    "fix": "Every time I came here, I remembered Kaoru… and her heart, sleeping on this mountain.",
+    "blocks_approval": false
+   },
+   {
+    "n": 66,
+    "kind": "naturalness",
+    "detail": "'the one crying closest to her' is not English; she resented him for being the one with the right to grieve closest to Kaoru.",
+    "fix": "there were times I resented you, the one who got to cry closest to her.",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Meaning right, pronouns right. Three stiff lines to smooth."
+ },
+ "M05": {
+  "approved": false,
+  "issues": [
+   {
+    "n": 0,
+    "kind": "rules",
+    "detail": "Two ellipses in one caption (rule: one …).",
+    "fix": "Why…",
+    "blocks_approval": true
+   },
+   {
+    "n": 33,
+    "kind": "rules",
+    "detail": "Two ellipses in one caption (rule: one …).",
+    "fix": "Shouka…",
+    "blocks_approval": true
+   }
+  ],
+  "summary": "Fine except two multi-ellipsis captions."
+ },
+ "M06": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 6,
+    "kind": "naturalness",
+    "detail": "'The fact is, that Sachiko Suda has turned up dead' is stiff and translated (実はな、その…); Kumano is blunt and gruff.",
+    "fix": "The thing is, Sachiko Suda has turned up dead.",
+    "blocks_approval": false
+   },
+   {
+    "n": 18,
+    "kind": "naturalness",
+    "detail": "'It's a bitter thing' is stilted for 口惜しい限りだよ; Kumano's voice is old-cop plain.",
+    "fix": "To think this is how we'd find the answer. It galls me.",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Two stiff lines, nothing wrong in meaning."
+ },
+ "M07_08": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 6,
+    "kind": "addition",
+    "detail": "'I begged a bit' invents begging; ちょっと無理言って = 'I pushed a little / asked for something unreasonable'.",
+    "fix": "Yes, I'm sorry to have worried you. I pushed a little, and they let me go.",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Right. One invented 'begged'."
+ },
+ "M09": {
+  "approved": false,
+  "issues": [
+   {
+    "n": 9,
+    "kind": "glossary",
+    "detail": "Echo: 終焉を迎えようとしている is the same wording as SC09_12_0027 ('the worst scenario was closing in on its final act'); 'reach their end where we were headed' is also a calque.",
+    "fix": "And both were closing in on their final act, right where we were headed.",
+    "blocks_approval": false
+   },
+   {
+    "n": 13,
+    "kind": "naturalness",
+    "detail": "'a turn for the worst' is a wrong idiom ('for the worse') and misses the echo 'the worst scenario' (最悪の展開の可能性).",
+    "fix": "The worst scenario was still possible.",
+    "blocks_approval": true
+   },
+   {
+    "n": 21,
+    "kind": "glossary",
+    "detail": "Echo: the Japanese repeats the line of n16 (明けぬ夜はない); the English changes the wording ('No night goes on forever') instead of repeating 'no night that never ends'.",
+    "fix": "There is no night that never ends,",
+    "blocks_approval": false
+   },
+   {
+    "n": 22,
+    "kind": "glossary",
+    "detail": "Second half of the same echo fix (決して… trailing).",
+    "fix": "none, ever…",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Narration good; one wrong idiom and echoes to restore."
+ },
+ "M10": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 18,
+    "kind": "naturalness",
+    "detail": "'with everything he's doing' is a calque of 動いている and dangles as a closing fragment.",
+    "fix": "What is this man really after,",
+    "blocks_approval": false
+   },
+   {
+    "n": 19,
+    "kind": "naturalness",
+    "detail": "Idiomatic tail for 何を狙って動いているのだろうか.",
+    "fix": "with every move he makes…",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Riddle kept as unresolved as the Japanese. Last line dangles."
+ },
+ "M11": {
+  "approved": true,
+  "issues": [],
+  "summary": "Fine."
+ },
+ "M12": {
+  "approved": true,
+  "issues": [],
+  "summary": "Fine."
+ },
+ "M13": {
+  "approved": true,
+  "issues": [],
+  "summary": "Fine."
+ },
+ "M14": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 22,
+    "kind": "omission",
+    "detail": "Omits 山中 and 事故 (mountain fall accident); 'A fall occurred' is stiff.",
+    "fix": "A mountain fall in southwest Austria,",
+    "blocks_approval": false
+   },
+   {
+    "n": 23,
+    "kind": "omission",
+    "detail": "Drops 思われる: TV says the body is 'believed' to be a Japanese woman, the English asserts it.",
+    "fix": "has left a woman believed Japanese dead.",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Fine; TV lines drop 'accident/mountains' and 'believed'. 24 is a split mid-sentence, kept."
+ },
+ "M15": {
+  "approved": false,
+  "issues": [
+   {
+    "n": 5,
+    "kind": "rules",
+    "detail": "Two ellipses in one caption (rule: one …).",
+    "fix": "Jinguji, it's about Shouka…",
+    "blocks_approval": true
+   }
+  ],
+  "summary": "Fine except one rule slip."
+ },
+ "M16": {
+  "approved": false,
+  "issues": [
+   {
+    "n": 5,
+    "kind": "meaning",
+    "detail": "'wipe you off the face of the earth' is the English idiom for killing, which contradicts the previous caption ('It's not that I wanted to kill you'). 存在を無くす = make you cease to exist / erase you from this world.",
+    "fix": "I just want you erased from this world.",
+    "blocks_approval": true
+   }
+  ],
+  "summary": "One meaning slip (idiom equals killing)."
+ },
+ "M17": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 14,
+    "kind": "pacing",
+    "detail": "'went out' appears 2.6s before it is said; the Japanese leaves a deliberate pause between 残ってた灯りが and 消えちまった. Split.",
+    "fix": "The light that was left…",
+    "blocks_approval": false
+   },
+   {
+    "n": 15,
+    "kind": "pacing",
+    "detail": "Second half of the split.",
+    "fix": "…went out.",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Good; split n14/15 for the pause."
+ },
+ "M18": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 9,
+    "kind": "pacing",
+    "detail": "Same as M17: whole sentence shown before the pause in the Japanese. Split.",
+    "fix": "The faint light that was left…",
+    "blocks_approval": false
+   },
+   {
+    "n": 10,
+    "kind": "pacing",
+    "detail": "Second half of the split.",
+    "fix": "…went out.",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Good; split n9/10 for the pause."
+ },
+ "M19": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 1,
+    "kind": "naturalness",
+    "detail": "'It can't be…!' (n0) and 'This can't be…' (n1) repeat the same phrase for two different words (まさか / そんな).",
+    "fix": "Boss! No…",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Fine, small repeat."
+ },
+ "M20": {
+  "approved": false,
+  "issues": [
+   {
+    "n": 7,
+    "kind": "omission",
+    "detail": "Omits 数名 (several).",
+    "fix": "Several Japanese are believed aboard.",
+    "blocks_approval": false
+   },
+   {
+    "n": 18,
+    "kind": "meaning",
+    "detail": "'this' points back to Iwatani's confirmed death (n8), but the Japanese means confirmation work in general is under way; as written it contradicts 'has died'.",
+    "fix": "Confirmation efforts are under way.",
+    "blocks_approval": true
+   }
+  ],
+  "summary": "Two TV slips (confirm this; several)."
+ },
+ "M21": {
+  "approved": false,
+  "issues": [
+   {
+    "n": 0,
+    "kind": "meaning",
+    "detail": "'Japanese killed' reads as several people; 邦人死亡 is one death (the body is Iwatani's alone, companion not named).",
+    "fix": "Next, a Japanese national dies in Austria.",
+    "blocks_approval": true
+   }
+  ],
+  "summary": "One ambiguous headline. n15 gap left as is."
+ },
+ "M23": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 0,
+    "kind": "meaning",
+    "detail": "Decision: どうぞ with no visible context; 'After you.' assumes a door/car gesture. Neutral alternative: 'Please, go ahead.' Same at M24 n0.",
+    "fix": null,
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Fine. n0 'After you.' is a guess at the action (speaker unclear in the Japanese): decision."
+ },
+ "M24": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 0,
+    "kind": "meaning",
+    "detail": "Decision (same as M23 n0): 'After you.' is a guess.",
+    "fix": null,
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Fine. n0 same decision as M23."
+ },
+ "M25": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 20,
+    "kind": "naturalness",
+    "detail": "'If I may wish:' is a calque of 願わくば and the colon is stiff; it also shows the title line early.",
+    "fix": "I only hope I can,",
+    "blocks_approval": false
+   },
+   {
+    "n": 21,
+    "kind": "naturalness",
+    "detail": "Second half; 'our hearts' is not in the Japanese (心の灯火), so I used 'my'. Decision for her: my / our / the.",
+    "fix": "while the light in my heart still burns…",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Warm and fine; the closing wish line is stiff and shows the title early."
+ },
+ "M25A": {
+  "approved": true,
+  "issues": [],
+  "summary": "Fine."
+ },
+ "M26": {
+  "approved": true,
+  "issues": [
+   {
+    "n": 2,
+    "kind": "naturalness",
+    "detail": "'for fun, with no case in sight' is stiff.",
+    "fix": "Next time, come for a visit, no case required.",
+    "blocks_approval": false
+   },
+   {
+    "n": 21,
+    "kind": "glossary",
+    "detail": "Echo: n21-22 are the same Japanese as SC11_12_0002, approved “Are you all right, Shouka? You're not hurting your arm, are you?”. The video gives only 3.07s for both, so the exact 64-letter line breaks the 21 letters/s limit; nearest compliant version, one caption. Human decision: accept this, or lengthen the timing.",
+    "fix": "Are you all right, Shouka? You're not hurting your arm?",
+    "blocks_approval": false
+   },
+   {
+    "n": 22,
+    "kind": "glossary",
+    "detail": "Part of the n21 fix: n22 stays on screen with n21.",
+    "fix": "=",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Echoes of SC11_12 right except n21-22 (timing blocks the exact line); farewell n2 stiff. n17 and n19 keep two ellipses because the approved game lines have them."
+ }
+}

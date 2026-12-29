@@ -1,0 +1,28 @@
+{
+ "summary": "Radio drama menu card, 2/3: title and a prompt asking whether to listen again.",
+ "tone_profile": "Menu/profile text: short, plain, friendly, neutral.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "neutral",
+   "pacing_hint": "title card and a yes/no prompt"
+  }
+ ],
+ "invariants": [
+  "Header: Radio Drama: Saburo Jinguji, 2/3.",
+  "Title as in the glossary: 妄想クマノ = Kumano's Daydreams (S80_01); keep the full-width fraction format."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ラジオドラマ神宮寺三郎 = 'Radio Drama: Saburo Jinguji'",
+   "subtext": "the 1/3 style numbering is part of the card, keep the line layout"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

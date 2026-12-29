@@ -1,0 +1,160 @@
+{
+ "summary": "Criminal Investigations room. Jinguji (narrator) visits Kuma. Looks at detectives. Talking to Kumano: he asks whether Jinguji wants a recap of the job; if yes, he repeats the marijuana (grass) sting brief: foreign dealers, police can't buy for fear of entrapment accusations, so Jinguji, as a 'good-faith ordinary citizen', is to get proof; strictly off the record.",
+ "tone_profile": "Dry, observational narration; Kumano jovial and folksy with an older-man cadence.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "neutral, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "018",
+   "mood": "flat, item text",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "030",
+   "mood": "fond, observational",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "040",
+   "mood": "casual",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "041",
+   "mood": "flat",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "050",
+   "mood": "businesslike, confidential",
+   "pacing_hint": "Kumano's briefing, one point per box, last line trails off with …"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are separate; do not read different branches in sequence.",
+  "Kumano is the oldest detective, with a trademark moustache he fiddles with; Jinguji calls him Kuma, Kumano calls him Jinguji-kun (Jinguji).",
+  "Brief: grass (marijuana) is being dealt around Shinjuku, mostly by foreigners who are hard to catch. A police buy would be called entrapment (オトリ捜査) and draw criticism, so Jinguji acts as a good-faith ordinary citizen. All off the record.",
+  "CHOICE MISMATCH: lines 033 (聞く) and 034 (聞かない) answer 032 'Checking on the job details?' (仕事内容の確認か？). Their English (034 ⇒ 'Skip the Rules'; 033 ⇒ 'Listen') comes from the blackjack menu in another scene and is wrong here; they mean roughly 'Hear it again' / 'No need'. 聞く leads to Kumano re-explaining the job (042+), 聞かない to 'Alright, take care, do your best' (050).",
+  "He is out of cigarettes in the first smoking branch; in the second he lights one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Visiting Kuma; 熊さん is the nickname used in his narration."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'熊さんの依頼' = Kuma's request: the marijuana sting; clearing it is the immediate goal."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'どうした' = what brings you here; 032 completes the thought with a question about the job details."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji (player's choice)",
+   "addressee": "Kumano",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "聞く = 'hear it (again)'; 聞かない = 'don't need to hear it'. They answer 'Checking on the job details?', NOT the blackjack rules. The existing English glosses (⇒) are wrong for this scene and should be flagged."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji, half to himself",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nostalgic sigh at how much Shinjuku has changed; 036 shows him gazing out the window."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'もう一度' = it was already explained earlier in the game; this is a repeat."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, informative",
+   "register_shift": null,
+   "idiom_or_pun": "グラス (grass) = 大麻 (marijuana)",
+   "subtext": "Speech continues across boxes 042-049 as one running quote."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence is left open (no closing mark/comma); continues into 046 with 'but the police doing it...'. Meaning: finding a dealer and buying would be strong evidence."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "police",
+   "addressee": null,
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "オトリ捜査 = sting/entrapment operation",
+   "subtext": "Risk is public criticism of police conduct, not illegality per se."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, persuasive",
+   "register_shift": null,
+   "idiom_or_pun": "シッポをつかむ = to catch the tail, i.e. to find evidence/trace",
+   "subtext": "He asks Jinguji, as an ordinary well-meaning citizen, to do what the police cannot."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "オフレコ = off the record",
+   "subtext": "Ends with … : unofficial arrangement, trails off sheepishly."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brief send-off after Jinguji declines the recap."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

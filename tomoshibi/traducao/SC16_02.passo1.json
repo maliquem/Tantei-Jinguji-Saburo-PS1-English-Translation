@@ -1,0 +1,46 @@
+{
+ "summary": "Order menu for sending Youko out in Shinjuku to look for Sachiko, early in the search.",
+ "tone_profile": "Menu text: Jinguji's inner voice weighing risk, usefulness and his assistant's safety; short, dry, a little apologetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "functional menu, dry hesitation",
+   "pacing_hint": "short lines; descriptions are 1-2 clauses"
+  }
+ ],
+ "invariants": [
+  "Orders are: leave it to Youko, ask around station west-south, ask around station east-north.",
+  "Ask Around = 聞き込み; Youko is the one being sent; Jinguji uses 洋子君 in narration (君 = friendly boss tone, no English honorific)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無駄足を踏ませる",
+   "subtext": "'Make her go on a wild-goose chase'; the risk is wasted effort."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "West-to-south of the station is office-building territory, hence safe."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Needs canvassing the nightlife district but it is not a safe place."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

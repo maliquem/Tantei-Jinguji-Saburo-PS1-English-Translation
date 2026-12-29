@@ -1,0 +1,40 @@
+{
+ "summary": "Same Shouka interview as SC15_08 (at the office), with most lines shared. Only the smoking lines at the start differ: he has no cigarettes and pockets the pack kept at the office. Menu-driven: Observe, Ask, Show (photo), Smoke, End Questioning.",
+ "tone_profile": "Soft, polite, a little shy on Shouka's side; Jinguji dry and careful, mindful of not hurting her.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0042",
+   "mood": "quiet, careful",
+   "pacing_hint": "start; duties and the pride-hurting question"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0095",
+   "mood": "gentle, fond",
+   "pacing_hint": "Ask: Sachiko, Mutsumi, address"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0121",
+   "mood": "plain, wry",
+   "pacing_hint": "Show photo; Smoke; End Questioning"
+  }
+ ],
+ "invariants": [
+  "Content identical to SC15_08: Shouka worked at Lily from three summers ago until it went under; used her own name; Sachiko (work name Norika) left soon after she joined; Mutsumi (Kaede) was Sachiko's closest friend; Mutsumi lives in Maison de Seagull, Nishi-Shinjuku (told only at high trust).",
+  "Box 0108: he stuffs the pack kept at the office into his pocket; the cigarette is not lit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sets the setting at the office: stock pack from the office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

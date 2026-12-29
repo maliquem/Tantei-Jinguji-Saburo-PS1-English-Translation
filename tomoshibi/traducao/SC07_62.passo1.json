@@ -1,0 +1,44 @@
+{
+ "summary": "Jinguji stops at another spot inside Shinjuku Central Park: cold wind scattering his smoke, gray-weathered trees, and a pay phone nearly forgotten in the era of cell phones.",
+ "tone_profile": "Quiet, observant, mildly wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "overcast, idle",
+   "pacing_hint": "short descriptive lines"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0045",
+   "mood": "wry, nostalgic",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "0000: the original reads 内部一 (a typo for 内部１); it is the same inside-the-park spot as SC07_63 0000. Translate as just 'inside Shinjuku Central Park'.",
+  "Cell phones have almost completely replaced pay phones, which few people use any more (0045).",
+  "Out of cigarettes in the 'se' branches; the park sells none."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "the cold wind (and the smoke)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "クモの子を散らすように = scattering in all directions like baby spiders",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reaches for a cigarette, remembers he has none; 0003 breaks off on purpose."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

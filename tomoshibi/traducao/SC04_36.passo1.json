@@ -1,0 +1,139 @@
+{
+ "summary": "Night, the arch at Ichibangai. Jinguji finds Soejima, the thug who came to his office earlier. Soejima answers questions about the Meiji-gumi, Mizuno and the guns: he knows nothing about the new-model gun, is loyal to the organization's ban on pieces, and says Mizuno is at Mitsukoshi today.",
+ "tone_profile": "Dry noir; Soejima earnest, junior, straightforward.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "atmospheric",
+   "pacing_hint": "the arch glowing in the dark"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0019",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking beats"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0044",
+   "mood": "atmospheric",
+   "pacing_hint": "crowd, arch, Soejima"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0081",
+   "mood": "earnest",
+   "pacing_hint": "Soejima's answers"
+  }
+ ],
+ "invariants": [
+  "Soejima is Mizuno's man (弟分) and knows he must clear this with Mizuno (0049-0050, 0053-0055).",
+  "Mizuno is at Mitsukoshi today (0052) {c1}.",
+  "Soejima has not heard of the new-model gun; he will report to Mizuno if he does; the Meiji-gumi bans pieces (0072-0077).",
+  "He says he is a low-level man and unrelated to guns (0078).",
+  "Soejima is the same type as Mizuno: earnest (0044)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls the name Soejima with some effort: the thug who came to the office earlier."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry remark of thanks: in this district you never run short of cigarettes."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No more questions for Soejima for now."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "To talk to Soejima he must first go through Mizuno."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful junior",
+   "register_shift": null,
+   "idiom_or_pun": "その節は = on that occasion",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful junior",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴分 = senior member over him",
+   "subtext": "Mizuno is his senior, his 'big brother'."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful junior",
+   "register_shift": null,
+   "idiom_or_pun": "{c1}三越{c0} = Mitsukoshi",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": "Soejima",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji presents himself as sent by Mizuno."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = Gouzou, the old man",
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": "いい兄貴 = a good big brother",
+   "subtext": null
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": "無関係もいいとこ = about as unrelated as it gets",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

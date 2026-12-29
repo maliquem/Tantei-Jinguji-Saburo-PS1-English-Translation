@@ -1,0 +1,34 @@
+{
+ "summary": "A quieter shopping street late at night, shops about to close. Jinguji buys cigarettes at a nearby machine; smoke lines on clearing his head and soft street lamps; nothing more to investigate here. Menu: Surroundings (only the nearby coffee shop's lights and a few street lamps), Coffee Shop (closing; staff tidying up), Streetlight (stylish design to match the shopping street).",
+ "tone_profile": "Quiet, subdued noir; very short boxes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "winding down",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0043",
+   "mood": "still, mild",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "0000: the area is going to sleep (closing time); the place has only the coffee shop's light and sparse street lamps.",
+  "0009: nothing more to investigate here; he'll move on."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "消灯 = lights out",
+   "subtext": "The place's 'waking hours' (生活時間) are ending, like a day closing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

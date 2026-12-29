@@ -1,0 +1,122 @@
+{
+ "summary": "Jinguji in his private room on the morning of April 29, the third day since Masataka moved in and the second day of the Sachiko search. He smokes, reflects on how little time remains, finds a slip of paper bearing the bonus-menu code SRJJ in a book, and chooses whether to go to the office. Includes menu text for room, office, bookshelf, desk and window.",
+ "tone_profile": "Quiet, dry interior monologue; a man gathering himself before the day. Small touches of self-mockery about smoking and loitering.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0072",
+   "mood": "restless, wry, a bit tense about time",
+   "pacing_hint": "short thoughts after each cigarette"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0151",
+   "mood": "calm, at ease",
+   "pacing_hint": "descriptive, relaxed"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0140",
+   "mood": "resolute",
+   "pacing_hint": "short decision lines"
+  },
+  {
+   "start_line_id": "0141",
+   "end_line_id": "0166",
+   "mood": "idle, observational",
+   "pacing_hint": "menu descriptions"
+  }
+ ],
+ "invariants": [
+  "0002-0004: April 29; Masataka's third day at the office; the second day of the Suda search. Both counts are as written, including the apparent mismatch with the three-day search; keep them.",
+  "0066: 'two days left, counting today'. Keep.",
+  "0030-0031: Jinguji plans to see Mutsumi first today but must avoid arriving at the same time as Masataka and the others, who are also going there.",
+  "0146: the slip reads {c2}ＳＲＪＪ{c0}; it is a bonus-menu password. Copy the letters exactly as SRJJ in English; never explain it.",
+  "0144-0148 is the branch where he finds the slip; the ‘…?’ in 0147 is a reused ready line.",
+  "Fixed series lines: I lit a cigarette; Not right now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "気の向くまま = following his mood",
+   "subtext": "He drifted back to the private room without a reason."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Date and day-count lines; keep numbers literal."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where all leads on Sachiko have dried up."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "鉢合わさない = avoid bumping into",
+   "subtext": "Masataka and Shouka are also heading toward Mutsumi's place (向こう); the worry is only about collision, not about hiding anything."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "慎重かつ大胆に = carefully yet boldly",
+   "subtext": "He must plan today based on yesterday's results."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu prompt",
+   "register_shift": null,
+   "idiom_or_pun": "事務所 = Office (Jinguji's agency room)",
+   "subtext": "A prompt with a yes/no choice that follows."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual monologue",
+   "register_shift": null,
+   "idiom_or_pun": "行動ありき = action first",
+   "subtext": "He talks himself into getting moving."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "紙切れ = scrap of paper",
+   "subtext": "He finds the slip tucked between pages; 0148 he assumes it is a note he wrote and forgot."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'いろいろ' = various favorite things on the shelf; ready line 0150 says the liquor is among them."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

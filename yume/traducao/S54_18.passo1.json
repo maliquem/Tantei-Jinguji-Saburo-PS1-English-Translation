@@ -1,0 +1,325 @@
+{
+ "summary": "Youko narrates a menu of optional phone calls during the Kawashima/Masuda day, with Yuka already in hospital and Miki's home burgled. Branches: calling the office (she is in it), Jinguji's cell phone (he goes to Bun'ei University to see Masuda; she is to cover Kawashima's circle; later he heads to Associate Professor Oomori's home), Yodobashi Police Station and Kumano, Miki at the Nagata house, then idle dials of stored numbers (wrong numbers, folk-tale service, small gags).",
+ "tone_profile": "Youko, warm, a little shy, gently self-mocking; the calls to the Boss are short and polite, the stored-number gags are light comedy with mild embarrassment.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "045",
+   "mood": "wry, hesitant",
+   "pacing_hint": "short self-questions; she is in the office or has just left it"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "313",
+   "mood": "careful, affectionate",
+   "pacing_hint": "phone exchanges with Jinguji; each branch is one short call; same lines repeat verbatim"
+  },
+  {
+   "start_line_id": "314",
+   "end_line_id": "378",
+   "mood": "polite, procedural",
+   "pacing_hint": "Yodobashi switchboard and Kumano; keep Kumano's bluster, Youko's courtesy"
+  },
+  {
+   "start_line_id": "379",
+   "end_line_id": "441",
+   "mood": "worried, then reassuring",
+   "pacing_hint": "Miki at home after the burglary; her fright is one short burst"
+  },
+  {
+   "start_line_id": "442",
+   "end_line_id": "808",
+   "mood": "comic, drifting",
+   "pacing_hint": "stored-number gags; each is a self-contained mini-scene then she gives up"
+  },
+  {
+   "start_line_id": "809",
+   "end_line_id": "819",
+   "mood": "functional",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, past tense for events; present only for direct thought and self-questions. She says 'Boss' (先生) to Jinguji; in narration 'the boss'. He says 'Youko'.",
+  "Time: after Murooka's arrest; Yuka is in hospital (379), Miki's home has been burgled (808); Jinguji goes to Bun'ei University to see Masuda (the one who first told them about Kawashima), Youko covers Kawashima (his apartment is near the university); later Jinguji says he is heading to Associate Professor Oomori's home (231-246).",
+  "Youko repeats the name as a question in 232, as if new to it; Jinguji explains she is the associate professor of Yuka's lab and says only that he should meet her 'just in case' (235). No suspicion of Oomori.",
+  "Jinguji is in the office with her in the 046-063 branch (047), so the call is a pure gag; he answers 'You're an odd one, Youko'. In other branches he is out.",
+  "Kumano (Youko says 'Inspector Kumano'; in narration 'Kumano' or 'Inspector Kumano') says the police are combing Murooka's associates and he is going out on rounds (354-355); 'the real culprit' (352) stays neutral, no pronoun.",
+  "The recorded greeting (021-022 and equal) is identical wherever it appears.",
+  "A repeated stored-number gag must read the same in every branch: Rikako's mother (464-470), Pirozhki Co. (490-496), Taguchi (506-514), the folk-tale line (448-450), the 'not in service' announcement (454).",
+  "Miki is frightened on the phone in 408 ('Youko, I'm scared! Come quick!!'); Youko tells her to lock up. She uses casual speech to Youko and calls her 'Youko'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is already in the office, so calling the office is pointless; the whole menu is her half-embarrassed urge to check the phone."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko (recorded voice)",
+   "addressee": "callers",
+   "register_level": "formal business keigo",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recorded answering-machine greeting in Youko's own voice (洋子の声), formal; same words in every branch and in S54_19/S54_20; keep identical."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji ('the boss' in narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is standing in the same office; she is considering phoning him anyway."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, puzzled",
+   "register_shift": null,
+   "idiom_or_pun": "わざわざ電話なんかで = 'why bother phoning, of all things'",
+   "subtext": "Not suspicion; he is baffled."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "茶目っ気 = playful impulse, a bit of mischief",
+   "subtext": "She covers embarrassment with a joke."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "変わっている = 'you're an odd one' (mild, not an insult)",
+   "subtext": "She reads it as exasperation (063)."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "川島の方 = the Kawashima side of the work",
+   "subtext": "He assigned Kawashima to her and the university to himself ('as I said earlier')."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, offering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He offers to swap jobs because her aimless calls worry him; she refuses (087). 川島の周辺 = Kawashima's surroundings and circle."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Did you forget where Kawashima's place is?' is mild teasing; 098 says he gave the address without quoting it."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "例の = 'that Masuda who told us about Kawashima'. 益田 here, 益田さん in 131 and 183: 'Ms. Masuda' is fine for the second; keep her a woman (168 彼女)."
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, worried",
+   "register_shift": null,
+   "idiom_or_pun": "くれぐれも = 'whatever you do'",
+   "subtext": "Kawashima is an addict; he fears she will walk into danger. Same warning in 145, 190."
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is with someone (Masuda); Youko then gets the 'switched off' announcement (156-157) and infers the phone is off because he is talking."
+  },
+  {
+   "line_id": "189",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ちょっと気になる話 = 'something that caught my attention'",
+   "subtext": "She stays vague about what she heard; he asks if it is dangerous (190), she says no (191)."
+  },
+  {
+   "line_id": "201",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'One more place' = Oomori's home, not named yet."
+  },
+  {
+   "line_id": "216",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, gently scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You only just called me. Nothing has changed.' 218 'not like you' and 219 'I know you are anxious, but calm down' are kindly."
+  },
+  {
+   "line_id": "232",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks 'Associate Professor Oomori?' because she does not know her; 233: Yuka's lab associate professor; 234 彼女 = Oomori, woman, 'Does she know something?' (握る = holds key information)."
+  },
+  {
+   "line_id": "268",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He assumes she is hurrying him; 269 she says she did not mean to rush him."
+  },
+  {
+   "line_id": "276",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, sheepish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それが…… = hesitant admission that she is in the office after all."
+  },
+  {
+   "line_id": "317",
+   "resolved_subject": "Yodobashi desk officer",
+   "addressee": "Youko",
+   "register_level": "polite, official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls Kumano 熊野警部 = 'Inspector Kumano'; he is away from his desk."
+  },
+  {
+   "line_id": "324",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊野さん自ら = 'perhaps Kumano himself is questioning a dealer'. 売人 = dealer."
+  },
+  {
+   "line_id": "352",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "例の真犯人 = 'that real culprit' (the one behind Murooka); no he/she. 354 Murooka's circle of associates; 355 外回り = going out on rounds."
+  },
+  {
+   "line_id": "369",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "comic self-scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She tells herself he is not in; 371 'love?' is a mock-flustered joke, not a real feeling."
+  },
+  {
+   "line_id": "379",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka is in hospital; Miki may be at the Nagata house alone."
+  },
+  {
+   "line_id": "408",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual, frightened",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Youko, I'm scared! Come quick!!' Miki is shaken by the burglary; 409 Youko tells her to lock the doors."
+  },
+  {
+   "line_id": "442",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この中には = 'in it', the organizer (システム手帳); 手当たり次第 = indiscriminately",
+   "subtext": "The numbers were collected at random during cases; she no longer knows whose is whose."
+  },
+  {
+   "line_id": "448",
+   "resolved_subject": "Voice of the telephone folk-tale service",
+   "addressee": null,
+   "register_level": "old-fashioned storyteller",
+   "register_shift": null,
+   "idiom_or_pun": "4月のお話 = 'April's story'; さるかに合戦 = The Monkey and the Crab; さるどん = 'Mr. Monkey' (storyteller's affectionate term)",
+   "subtext": "Service called 日本のむかしばなし = 'Japanese Folk Tales'. Youko recognizes it in 450."
+  },
+  {
+   "line_id": "464",
+   "resolved_subject": "Woman on the phone",
+   "addressee": "Youko",
+   "register_level": "rural, maternal, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "なんばしよんね = Kyushu dialect 'what are you doing?!'; 母ちゃん = 'your mom'; 帰れっち言いよろうが = 'I told you to come home!'",
+   "subtext": "She takes Youko for her daughter Rikako. Warm rural scolding; no US dialect, no heavy accent."
+  },
+  {
+   "line_id": "490",
+   "resolved_subject": "Woman at a company",
+   "addressee": "Youko",
+   "register_level": "business keigo",
+   "register_shift": null,
+   "idiom_or_pun": "株式会社ピロシキ = 'Pirozhki Co., Ltd.'; 風呂敷き = furoshiki, the wrapping cloth",
+   "subtext": "The joke is a company named for a Russian pastry that makes furoshiki."
+  },
+  {
+   "line_id": "508",
+   "resolved_subject": "Taguchi",
+   "addressee": "Youko",
+   "register_level": "loud, young, casual",
+   "register_shift": null,
+   "idiom_or_pun": "便所 = 'the toilet', blunt",
+   "subtext": "He rushes to the phone; in 511 he had thought it was the radio prize-quiz call. Keep it brisk and a little rude."
+  },
+  {
+   "line_id": "808",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ends the gag branch: she remembers Miki has just been through something awful."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

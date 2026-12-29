@@ -1,0 +1,157 @@
+{
+ "summary": "Jinguji stands near the departure gate and, if he finds an airport staff member, asks about Iwatani with a photo. The staff member, Hans Kogler, is very polite but cannot remember one man among thousands of Asian travelers a day, and offers future help. Jinguji decides to check the train station before the plane angle.",
+ "tone_profile": "Dry, practical narration; the staff member courtly and apologetic; Jinguji plain and courteous.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "wry",
+   "pacing_hint": "arrival, smoking branches"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0039",
+   "mood": "neutral",
+   "pacing_hint": "inventory, decision to try the trains first"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0075",
+   "mood": "idle",
+   "pacing_hint": "looking around, moving between areas"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0104",
+   "mood": "polite, a little deflating",
+   "pacing_hint": "talk with Hans"
+  }
+ ],
+ "invariants": [
+  "Hans Kogler is a young, lanky, very serious airport staff member (0077); he speaks very formal polite Japanese-style speech. He says he cannot say whether he saw Iwatani: thousands of Asian travelers a day pass the international airport (0087, 0088).",
+  "Jinguji asks plainly, with the photo of Iwatani; he does not push when Hans cannot help. He keeps the option to call on Hans later (0097, 0098).",
+  "Hans introduces himself as Hans Kogler (0099); Jinguji answers as 'Hans' (0100).",
+  "Jinguji decides to set the plane angle aside and check the train station next, so as not to make a fuss and expose Iwatani's case publicly (0034, 0035).",
+  "0045: 'No choice but to give up' is prepared."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "潔く諦める = 'give up cleanly'",
+   "subtext": "Better to quit a dead end than push."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彼 = the airport staff member",
+   "subtext": "He wonders whether the staff man saw Iwatani."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "結論 = conclusion",
+   "subtext": "He must tell the staff man what he has decided: to look elsewhere."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "駅 = (train) station",
+   "subtext": "Next place to try."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "表沙汰 = made public",
+   "subtext": "Danger: raising an alarm about Iwatani would expose the case."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "スカ = a miss, a dud",
+   "subtext": "Slang: if the train lead is a dud, he can reconsider."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "空港の職員らしき男",
+   "subtext": "A man who looks like airport staff; he is not yet confirmed."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hans",
+   "register_level": "plain, courteous",
+   "register_shift": null,
+   "idiom_or_pun": "すまないが / ちょっといいかな",
+   "subtext": "Informal toward a staff member, but polite."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Hans",
+   "addressee": "Jinguji",
+   "register_level": "very formal, keigo",
+   "register_shift": null,
+   "idiom_or_pun": "何でございましょう",
+   "subtext": "Hotel-staff politeness."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Hans",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "…… = silent look at the photo",
+   "subtext": "Silence while he studies it."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Hans",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "一日何千人",
+   "subtext": "Thousands per day; numbers matter."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Hans",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "何か方法を検討",
+   "subtext": "Offers to look for some way to help if it is urgent."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hans",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ハンスさん",
+   "subtext": "Hans, no honorific."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

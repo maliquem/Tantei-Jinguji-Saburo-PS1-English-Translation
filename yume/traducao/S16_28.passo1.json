@@ -1,0 +1,62 @@
+{
+ "summary": "Yasukuni Street, evening traffic and shoppers. Jinguji searches for Murooka, finds only shoppers and families, and keeps thinking about where to go next. Mostly look boxes, cigarette boxes and the move menu.",
+ "tone_profile": "Jinguji: clipped, restless, dry observations about the street.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "042",
+   "mood": "restless search",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "105",
+   "mood": "urgent",
+   "pacing_hint": "items and move menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Some boxes assume the hostess told him to see the old man at the West Exit (011); others the old man's advice to check Alta (014). Keep each as written.",
+  "The chase is on the same day; if he catches Murooka the case may break open (033)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おとなしく = sensibly, without being clever",
+   "subtext": "Self-reproach: he should have simply followed the hostess's advice and gone to the old man at the West Exit."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "the old man (Chou)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou had said to check Alta."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji and his side",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺達 = we (him and the people on the case)",
+   "subtext": null
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wondering where a man like Murooka would go to be less conspicuous."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

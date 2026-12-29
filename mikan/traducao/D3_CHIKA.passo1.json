@@ -1,0 +1,229 @@
+{
+ "summary": "Youko walks through the Shinjuku underpass asking homeless men for Mr. Maeda, hoping he knows about Mrs. Sakai's husband. Met mostly with silence, hostility, or catcalls, she finally gets pointed to Old Man Kuroda, wakes him gently, and learns Maeda is near the far exit.",
+ "tone_profile": "Youko's gentle, polite, observant first-person narration ('watashi', always polite desu/masu to strangers, soft self-questions with 'kashira' in thought). Contrasts sharply with rough, wary, or juvenile street voices, warming up with kind older men.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "tense, wary, awkward",
+   "pacing_hint": "series of cold shoulders, glares, frightened silence, and barked dismissals"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "033",
+   "mood": "unpleasant, briskly brushed off",
+   "pacing_hint": "complaining teen, sleazy catcall ignored, sleeping man"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "046",
+   "mood": "hopeful turn, determined",
+   "pacing_hint": "helpful lead to Kuroda; Youko resolves to press on to the far exit"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "060",
+   "mood": "gentle, relieved, grateful",
+   "pacing_hint": "waking Kuroda politely and getting clear directions to Maeda"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (私), first-person, past tense for actions; present/soft self-questions for immediate thoughts (031, 040, 041, 044-045).",
+  "Called from S03_10 (Shinjuku underpass). Locked terms: 新宿 = Shinjuku, 地下道 = underpass, 前田 = Maeda, 坂井 = Sakai.",
+  "Youko calls Maeda 'Mr. Maeda' (前田さん) and Mrs. Sakai 'Mrs. Sakai' (坂井さん); Mrs. Sakai's husband is 'Mrs. Sakai's husband' (坂井さんのご主人).",
+  "Youko stays polite and respectful even toward homeless strangers; Old Man Kuroda (黒田のじっちゃん) and the newcomer (014) call her 'miss' / 'young lady' (おじょうちゃん / おじょうさん) warmly, not disrespectfully.",
+  "Kuroda calls Maeda 'Mae-chan' (前ちゃん), showing friendly familiarity among the underpass regulars."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "I (a homeless man)",
+   "addressee": "Youko",
+   "register_level": "rough masculine",
+   "register_shift": null,
+   "idiom_or_pun": "知んネェ = blunt/slangy 'dunno'",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the homeless men; I (Youko, an outsider)",
+   "addressee": "herself (narration)",
+   "register_level": "soft feminine",
+   "register_shift": null,
+   "idiom_or_pun": "打ち解ける = open up / warm up to",
+   "subtext": "empathetic observation rather than anger"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "a grumpy homeless man",
+   "addressee": "Youko",
+   "register_level": "rough, irritated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "an angry homeless man",
+   "addressee": "Youko",
+   "register_level": "rough, shouting",
+   "register_shift": null,
+   "idiom_or_pun": "うるせぇ！！ = shut up / leave me alone",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "I (Youko)",
+   "addressee": "herself",
+   "register_level": "feminine, startled",
+   "register_shift": "shock",
+   "idiom_or_pun": null,
+   "subtext": "unquoted inner gasp"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "an elderly homeless man ('わしゃ')",
+   "addressee": "Youko ('おじょうちゃん')",
+   "register_level": "gentle, elderly dialect",
+   "register_shift": null,
+   "idiom_or_pun": "わしゃ = elderly 'I'; よう知らんのよ = don't really know",
+   "subtext": "kindly apologizes for not knowing Shinjuku well yet"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "the homeless person",
+   "addressee": "herself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "frightened gaze makes Youko stop pressing"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "a hostile man",
+   "addressee": "Youko",
+   "register_level": "rough, shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "drives her away"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "speaker: a teenage boy (少年)",
+   "addressee": "himself/to the air",
+   "register_level": "slangy youth",
+   "register_shift": null,
+   "idiom_or_pun": "アタマくんゼ = slang 'drives me crazy / gives me a headache'",
+   "subtext": "complaining loudly about the stench"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "speaker: a flirty young man",
+   "addressee": "Youko ('おねえさーん')",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "おねえさん = miss / pretty lady (catcall); 遊び行かなーい = wanna go hang out?",
+   "subtext": "sleazy pickup attempt"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "I (Youko)",
+   "addressee": "herself",
+   "register_level": "feminine, dry",
+   "register_shift": null,
+   "idiom_or_pun": "無視無視 = ignore, ignore",
+   "subtext": "unquoted brisk dismissal in thought"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "speaker: a helpful homeless man",
+   "addressee": "Youko",
+   "register_level": "casual masculine",
+   "register_shift": null,
+   "idiom_or_pun": "黒田のじっちゃん = Old Man Kuroda",
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "speaker: the helpful man; you (Youko)",
+   "addressee": "Youko",
+   "register_level": "casual masculine",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Youko realizing",
+   "addressee": "herself",
+   "register_level": "feminine thought",
+   "register_shift": null,
+   "idiom_or_pun": "〜の事ね = that must mean (the opposite exit)",
+   "subtext": null
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Youko wondering",
+   "addressee": "herself",
+   "register_level": "feminine, worried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "links the search for Maeda to Mrs. Sakai's missing husband"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "I (Youko); Kuroda (implicit)",
+   "addressee": "himself/narration",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "taps his shoulder gently to wake him"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Kuroda waking up",
+   "addressee": "Youko ('おじょうさん')",
+   "register_level": "casual elderly, mild",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "I (Youko)",
+   "addressee": "Kuroda",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "お休みのところ申し訳ありません = sorry to disturb you while you're resting",
+   "subtext": null
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Kuroda; Maeda ('前ちゃん')",
+   "addressee": "Youko",
+   "register_level": "casual elderly, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "前ちゃん = affectionate nickname for Maeda",
+   "subtext": null
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "the helpful man from 034-037",
+   "addressee": "Youko",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "follow-up after she spoke to Kuroda"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "I (Youko)",
+   "addressee": "the helpful man",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "はい、おかげさまで = yes, thanks to you",
+   "subtext": null
+  }
+ ],
+ "model_used": "gemini-helium-high"
+}

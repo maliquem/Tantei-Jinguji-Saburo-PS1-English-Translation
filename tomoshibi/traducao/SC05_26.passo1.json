@@ -1,0 +1,114 @@
+{
+ "summary": "Kabukicho back alley, day or evening. Jinguji scans for something connected to Masataka's attack. Smoke lines; menus: surroundings, a drunk crying about a woman named Chihiro (harmless), a club whose sign reads Snack Luce (worth asking), a video shop (not the one he wants).",
+ "tone_profile": "Dry noir; neon atmosphere; a short comic beat with a drunk; Jinguji restrained.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "arriving, mood of the alley",
+   "pacing_hint": "atmospheric"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0060",
+   "mood": "surroundings and a drunk",
+   "pacing_hint": "wry, comic"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0078",
+   "mood": "shops: club, video shop",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Masataka said he passed through this alley right before reaching the office (0001).",
+  "The 'Club' target is Snack Luce, per its sign (0064); he decides to ask there (0065-0068) but the video shop is the wrong place (0077-0078).",
+  "The drunk is harmless: lamenting a woman named Chihiro who said she couldn't keep up with him (0055-0059).",
+  "Evening versions show neon lighting up as sunlight fades (0002)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka said he came through here just before reaching the office."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stepped outside a shop; context is a prior visit."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紫色の煙 = purple/violet smoke under neon",
+   "subtext": "He blows it out as if to paint over the dark."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現実よりも真実味を帯びた虚構と幻影 = fiction more real than reality",
+   "subtext": "The aphorism about Kabukicho; keep its pattern."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "the drunk",
+   "addressee": "himself",
+   "register_level": "slurred",
+   "register_shift": null,
+   "idiom_or_pun": "ヒック = hiccup",
+   "subtext": "Sobbing drunk; 冗談じゃねぇよ = 'this is ridiculous'."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "the drunk",
+   "addressee": "himself",
+   "register_level": "slurred",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あなたにはついていけない = 'I can't keep up with you': what Chihiro told him."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "『スナック　ルーシェ』 = Snack Luce",
+   "subtext": "A sign he reads in the dark; 'seems to'."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The recession hurts these shops; they fight to survive."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "There's a shop he should hit first; this isn't it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

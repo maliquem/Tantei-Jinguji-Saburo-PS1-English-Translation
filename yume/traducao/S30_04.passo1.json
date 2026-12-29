@@ -1,0 +1,78 @@
+{
+ "summary": "Kabukicho at night. Miki is dazzled and a little scared by the neon, crowd and drunk salarymen; she compares Youko to the hostesses outside the shops and finds her prettier. They talk briefly. Miki feels she is wasting time and decides to move on.",
+ "tone_profile": "Miki's exclamatory, slangy, comic narration; Youko lightly amused.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "awe at the night district",
+   "pacing_hint": "short exclamations"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "059",
+   "mood": "scared but thrilled",
+   "pacing_hint": "light"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "075",
+   "mood": "plain, choices",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Youko says she finds the area difficult too (032) but is fine because Miki is with her.",
+  "004: お姉さん there = the pretty young women standing outside the shops, NOT Miki's sister.",
+  "046: 呼び込み = barker (touts).",
+  "Miki is nineteen; she says she'll enjoy this area when she is more grown up (048)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "華がかすまない = her radiance does not dim",
+   "subtext": "Youko's elegance outshines even the glitter."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "きれいなお姉さん達",
+   "subtext": "Pretty young women (shop hostesses) standing in front of the shops; not 'sisters'."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "聞きしにまさる = even more than its reputation said",
+   "subtext": "Kabukicho surpasses what she heard."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Afraid a barker will call out to her."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're staring too much, Miki': light humor."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

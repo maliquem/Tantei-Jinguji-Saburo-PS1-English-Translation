@@ -1,0 +1,71 @@
+{
+ "summary": "Night patrol of the playground. Jinguji looks around, recalls the client's testimony that the stalker never shows up on Mondays and Thursdays, and chooses where to go next.",
+ "tone_profile": "Dry, alert, slightly eerie noir; short reflective lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "eerie, quiet",
+   "pacing_hint": "short looks at the lamp and the park"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "027",
+   "mood": "focused, thinking",
+   "pacing_hint": "smoking beats; key clue lines"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "071",
+   "mood": "routine",
+   "pacing_hint": "menu and movement lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, night, in the children's playground (児童公園) near the client's neighbourhood.",
+  "The client testified that the suspicious person does not appear on Mondays and Thursdays (021-022, 027). Today is neither Monday nor Thursday.",
+  "The streetlamp is the only light in the park (003).",
+  "The estate/housing complexes lie beyond the park (004).",
+  "「犯人」 in his thoughts means the unknown culprit, not a proven criminal; keep it loose ('whoever it is').",
+  "Location choices: crossing, client's neighbourhood, residential area; same English as in S05_15/S05_16."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犯人 used loosely for the stalker, not yet a crime",
+   "subtext": "He is wondering if the stalker passes through here."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Only on certain days': he suspects the stalker keeps his own schedule."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Feeling watched, then dismissing it."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

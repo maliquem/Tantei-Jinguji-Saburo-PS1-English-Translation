@@ -1,0 +1,39 @@
+{
+ "summary": "Inside the dark apartment Miki hears a faint noise although no one should be home. She works out it comes from Yuka's room and creeps toward it.",
+ "tone_profile": "Miki, tense and frightened, whispering to herself.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "047",
+   "mood": "tension",
+   "pacing_hint": "short, held-breath lines"
+  }
+ ],
+ "invariants": [
+  "Narrator Miki.",
+  "She is alone; parents are at the hospital with Yuka.",
+  "The noise comes from Yuka's room, not Miki's own (033, 047).",
+  "Noise-maker unknown: no gender."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "022",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "which noise to listen to = which room's noise; the choices are the two rooms (Yuka's / hers)."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "心の準備がまだ = not mentally ready",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

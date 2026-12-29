@@ -1,0 +1,65 @@
+{
+ "summary": "Outside the karaoke building where Matsuoka works. Jinguji either arrives or comes out; menu lines about the building and a monument; smoking asides depend on whether the trail is cold.",
+ "tone_profile": "Dry, light; cultural musing about karaoke and neon.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "still",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0018",
+   "mood": "wry",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0042",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0054",
+   "mood": "descriptive",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Matsuoka works at this karaoke box.",
+  "In the dead-end branch the trail to Sachiko Suda has gone completely cold (0010).",
+  "The monument shows two people, probably a man and a woman, singing; lit as neon at night."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is thrown out in front of the shop (cause not stated here)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Karaoke will be a cultural symbol of late-20th-century Japan."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Matsuoka might still know something."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

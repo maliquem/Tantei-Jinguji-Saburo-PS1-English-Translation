@@ -1,0 +1,148 @@
+{
+ "summary": "Street in front of the Jinguji Detective Agency (nighttime or daytime variants). Jinguji comes out of Bar Kasumi or returns from the day's rounds; menu boxes for the surroundings, Bar Kasumi, the office, the road and the smoking lines (out of cigarettes, spare pack waits at the office). A well-built young man approaches: Shima of the Kanto Meiji-gumi, one of Mizuno's men. He volunteers a tip about the tall, thin, bespectacled man who chased a young man (Masataka) through Shinjuku, places it in Kabukicho but is vague on details. Jinguji is glad of the lead but notes Soejima had only mentioned Masataka at the Kabukicho arch. Non-linear: targets and verbs chosen by the player.",
+ "tone_profile": "Dry, tired noir narration; short observational boxes. Shima is clipped and servile-polite. Jinguji is curt and guarded with him, courteous underneath.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "routine, quietly watchful",
+   "pacing_hint": "short arrival boxes; the stranger variant should feel faintly uneasy"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0035",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking lines and menu boxes, brief"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0068",
+   "mood": "calm, then alert",
+   "pacing_hint": "scenery looks, then Shima introduces himself and Jinguji sizes him up"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0095",
+   "mood": "wary, businesslike",
+   "pacing_hint": "quick question and answer; Shima hedges, Jinguji notes the gap"
+  }
+ ],
+ "invariants": [
+  "Shima is a lower-ranking man of the Kanto Meiji-gumi who works under Mizuno, one of the Three. He is polite and servile to Jinguji because Jinguji knows Boss Gouzou.",
+  "The tip: the man doing the chasing was tall, thin, wore glasses and ran awfully fast. The place: Kabukicho. Shima cannot give details.",
+  "'The young man who ran all over Shinjuku' is Masataka, but Shima never names him; nobody says the chaser's identity.",
+  "Jinguji recalls that Soejima only mentioned seeing Masataka near the Kabukicho arch: a loose end he notes and does not resolve.",
+  "Jinguji has no cigarettes; the spare pack is at the office, so he does not hunt for one outside."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the unfamiliar man at the office",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is guessing: he looks like a Meiji-gumi man, nothing confirmed; keep it hedged."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤキが回る = losing one's edge, getting soft/dull with age or wear",
+   "subtext": "Self-mocking: he is fussing over where to smoke."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (unspoken I)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "There is still somewhere he has to go before returning to the office; it is about unfinished work, not a specific named place."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite street speech (っス)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "yakuza-style humble introduction",
+   "register_shift": null,
+   "idiom_or_pun": "お世話になってます = I am in Mizuno's keeping / I work under him",
+   "subtext": null
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チンピラ = low-level punk",
+   "subtext": "Mildly dismissive; Shima is a small fish."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Shima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガタイ = build; 横柄 = arrogant; 卑屈 = servile",
+   "subtext": "The contrast between his big frame and humble manner is the point."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Shima, about Masataka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The young man' is the one being chased, not the chaser; do not name him."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "the pursuer",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "追っかけている奴 = the chaser, in contrast to the runner (Masataka)."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "hesitant, trailing off",
+   "idiom_or_pun": null,
+   "subtext": "Hedging and vague on detail; keep the hesitation, do not make Shima sound confident or openly lying."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Soejima (reported)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji notices Shima's story does not quite match Soejima's; leave it as an unanswered doubt."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "polite, uses 自分 for 'I'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

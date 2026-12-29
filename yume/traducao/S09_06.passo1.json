@@ -1,0 +1,115 @@
+{
+ "summary": "Jinguji, narrating, returns to the Bun'ei University bike lot to find Kawashima, the man Masuda said had a thing for Yuka. A man crouching behind the bikes proves to be Kawashima, high on a downer drug, unable to talk. Jinguji gets nothing and decides to come back when he is clear-headed.",
+ "tone_profile": "Jinguji, dry noir, short sentences; irritation and quiet pity at the sight of a drugged man in broad daylight on campus; wry cigarette gags.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "wary, probing",
+   "pacing_hint": "slow, scene-setting"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "046",
+   "mood": "observant, disapproving",
+   "pacing_hint": "menu look-around; short reflective boxes"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "068",
+   "mood": "tense, frustrated",
+   "pacing_hint": "clipped dialogue; Kawashima only groans"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "157",
+   "mood": "resigned, determined",
+   "pacing_hint": "cigarette beats, then deciding to leave"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Date is 4/18, daytime. Yuka is missing; Jinguji has not yet spoken to Kawashima.",
+  "Kawashima was described by Masuda in the library as a man who pursued/had feelings for Yuka (002 'pursued', 005 'liked'); keep both wordings distinct and mild.",
+  "Before the man answers (047-051) Jinguji only suspects he is Kawashima; 'It is him' is confirmed only by his reply 'That's… right'.",
+  "Kawashima is high on some drug and just shot up (014); Jinguji judges it a downer-type, not thinner/toluene (012-013). He does not know yet it is PCD.",
+  "Kawashima says almost nothing: groans and fragments, with 'Yu…ka' (063) the only recognizable word. Do not make him coherent.",
+  "Jinguji decides not to hand him to the police because that would end any chance of talking to him (096).",
+  "Cigarette branches: pack empty (070, 076, 085, 103) vs lit (072 etc.); in 'empty' branches he does not light up.",
+  "By 147/154 Jinguji agrees with Masuda: Kawashima is in no state to have stalked Yuka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji (narration), about Kawashima",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "言い寄っていた = was hitting on / pursuing",
+   "subtext": "Masuda's account; hearsay, not confirmed"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "しかし何という事だ = what a sight / of all things",
+   "subtext": "disgust and dismay, not surprise at identity"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "羽振りがいい = flush, doing well",
+   "subtext": "wry: students riding BMWs and Ducatis (ドカ = Ducati)"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man (Kawashima)",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "君 to an unknown younger man; speaker plate is 男 until confirmed"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kawashima",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gives name as 俺; polite-ish but not formal"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": "slurred",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yu…ka' is a reaction to the name, not an answer; ambiguous whether he knows anything"
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "突き出す = turn in",
+   "subtext": "choosing information over an easy arrest"
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Having finally found Kawashima, no need to rush elsewhere' (caso where man is confirmed)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

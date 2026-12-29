@@ -1,0 +1,104 @@
+{
+ "summary": "Narrator: Kumano. In Forensics he talks with the odd, cheerful Miyoshi. He does not need an analysis.",
+ "tone_profile": "Kumano (washi) narrates in first person; self-dramatizing, dry, jovial, pompous with sheepish drops.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "reluctant, stalling",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "033",
+   "mood": "wry observation of Miyoshi and the doll",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "044",
+   "mood": "banter",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miyoshi is a woman; 三好女史 = Ms. Miyoshi.",
+  "Kumano doll is modeled on him by Miyoshi.",
+  "001 and 002 are damaged in the source (blank gaps); they are meant as 'it's been on my mind / why am I here'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A character is missing after が (likely 気 as in 気になる); translate the intended sense: the Doukokukai is on his mind."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A character is missing after こんな (likely 所): why is he here, again stalling."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "べっぴんさん = beauty; joke that she's odd."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Half-joking vanity."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "humble",
+   "register_shift": "self-deprecating",
+   "idiom_or_pun": null,
+   "subtext": "なめられる = be looked down on."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite but odd",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊野さん = Inspector Kumano; 鑑識 = a forensics request."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Complains of her greeting."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hungry for interesting analysis."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

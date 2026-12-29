@@ -1,0 +1,80 @@
+{
+ "summary": "Yono arrives at Gotou's office; the secretary recognises him and shows him straight in. Look-at texts.",
+ "tone_profile": "First person, Yono: calm, watchful, slightly ironic about the servile staff.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "focused",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "007",
+   "mood": "wry",
+   "pacing_hint": "spoken lines"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "016",
+   "mood": "neutral",
+   "pacing_hint": "menu items"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "022",
+   "mood": "wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "030",
+   "mood": "flat/clinical",
+   "pacing_hint": "same printout texts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "He has visited before and made a good impression on the staff.",
+  "Same printout text as S19_01 (025-030 in S19_02 = 025-030 in S19_01)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the secretary (秘書)",
+   "addressee": "Yono",
+   "register_level": "deferential, fawning",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Obsequious because Yono is useful to them."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the secretary and staff",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腰が低い = humble in manner",
+   "subtext": "They are servile only when they smell advantage."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject is Yono: he was let straight into Gotou's room."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "the secretary",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has judged him a useful visitor."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

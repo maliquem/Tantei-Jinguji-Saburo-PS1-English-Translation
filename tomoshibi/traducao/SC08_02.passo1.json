@@ -1,0 +1,208 @@
+{
+ "summary": "Jinguji arrives at Jourenji temple in Nirasaki's hometown, hunting Nirasaki. He explains the situation to the head priest (a very large, kind, elderly man who knows Nirasaki and Chinatsu since childhood). The priest says Nirasaki was seen only a moment ago and is probably still at Chinatsu's grave, up the stairs on the left. The priest shares memories: the two played in the grounds as children; Chinatsu came to say goodbye five years ago when she left for Tokyo with Nirasaki; after her death Nirasaki said this place is the only place she can rest; he came often, then vanished for about a year, and has come almost daily for the last few days. Jinguji rushes up the stairs.",
+ "tone_profile": "Quiet, urgent noir narration at the start (a chase), then gentle and elegiac as the priest remembers. The priest is grave, kind, unhurried; Jinguji is formal and direct with him.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "urgent, driven",
+   "pacing_hint": "short smoking asides tied to the chase for Nirasaki; each its own branch"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0053",
+   "mood": "neutral",
+   "pacing_hint": "notebook menu"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0086",
+   "mood": "calm, atmospheric",
+   "pacing_hint": "descriptions of the temple grounds and priest"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0110",
+   "mood": "tense, then startled",
+   "pacing_hint": "Jinguji explains; the priest's silence; news that Nirasaki is near"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0141",
+   "mood": "elegiac, warm",
+   "pacing_hint": "priest's memories in short statements; each case a separate branch"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0144",
+   "mood": "neutral",
+   "pacing_hint": "end of questions"
+  }
+ ],
+ "invariants": [
+  "Smoking lines: out of cigarettes in the first branches (a temple would not sell them); the later branches say he lights one; all urgency centers on catching Nirasaki before he escapes.",
+  "The priest is a man (head priest of Jourenji, 72), speaks politely with an old man's turns ('おった'); he calls Nirasaki 'Nirasaki-kun' and Chinatsu 'Chinatsu-chan' (use the plain names; do not add -kun/-chan).",
+  "Priest's facts: Nirasaki was seen only a short while ago walking toward the grave and is probably still there (0105-0106, 0116); recently he has come almost daily and talked to the grave (0120); but for about the last year before that he had not shown up at all (0139): both are true.",
+  "Chinatsu came to say goodbye about five years ago because she was going to Tokyo with Nirasaki (0127-0130); the priest never dreamed it was their last meeting.",
+  "When Chinatsu died Nirasaki said this place is the only place she can be at peace and that they would mark eternal time together here (0131-0133).",
+  "Jinguji tells the priest only that Nirasaki is in serious crime, very dangerous, and must be stopped or a tragedy is unavoidable (0100-0101); he gives no details (no guns, no Meiji-gumi).",
+  "The grave is reached by the staircase on the left, not the dim path on the right, which leads to the temple office (0056, 0079, 0114).",
+  "0057: Hanazono Shrine in Shinjuku is the comparison: this temple has quite a different feel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Arrival; a 'だな' of recognition"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cigarettes are not sold at a temple; wry"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "",
+   "register_level": "",
+   "register_shift": "",
+   "idiom_or_pun": "勘 = hunch",
+   "subtext": "If Nirasaki came here, this priest must have seen him"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "確保 = secure, apprehend",
+   "subtext": "He means to catch Nirasaki, not to talk to him"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目礼 = a slight nod of respect",
+   "subtext": "鳥居の下の階段 = stairs under a torii gate"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Where Nirasaki waits' is figurative: he is there, not waiting for Jinguji"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恰幅がいい… = more than 'portly'",
+   "subtext": "Humor: the priest is huge; no insult, just an exaggeration about his field of vision narrowing"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The priest is moved by what Jinguji told him about Nirasaki (case 1 happens after the talk)"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Priest",
+   "register_level": "formal humble (私)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apology for being abrupt; introduces himself"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": "Priest",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Observes: you seem to know him"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": "Priest",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether Nirasaki came here; urgent"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Priest",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence (…), a pause before answering"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Priest",
+   "addressee": "Jinguji",
+   "register_level": "polite, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "つい先ほど = just a moment ago"
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Priest",
+   "addressee": "Jinguji",
+   "register_level": "old man's polite",
+   "register_shift": null,
+   "idiom_or_pun": "おった = old-fashioned 'was doing'",
+   "subtext": "He has been talking to the grave every day for several days"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Priest quoting Chinatsu",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "祐ちゃん = Chinatsu's pet name for Nirasaki",
+   "subtext": "She was going to Tokyo 'with Yuu-chan'"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Priest",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今生の別れ = farewell for this life",
+   "subtext": "Lament"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Priest quoting Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "永遠の時を刻む = to mark eternal time together",
+   "subtext": "He means staying with her forever, in death; a vow, not a threat"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

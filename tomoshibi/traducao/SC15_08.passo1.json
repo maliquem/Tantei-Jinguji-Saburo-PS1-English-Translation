@@ -1,0 +1,274 @@
+{
+ "summary": "At the office, Jinguji questions Shouka, Sachiko's former coworker at the hostess bar Lily, about Sachiko. Shouka is gentle and a little insecure about her hostess skills. She says Sachiko was not a close friend, points him to Mutsumi (work name Kaede) as Sachiko's best friend, and, if she trusts him enough, tells him roughly where Mutsumi lives (Maison de Seagull, Nishi-Shinjuku). Menu-driven: Observe, Ask, Show (Sachiko's photo), Smoke, End Questioning.",
+ "tone_profile": "Soft, polite, a little shy on Shouka's side; Jinguji dry and careful, mindful of not hurting her. Quiet interview scene, no tension beyond her self-doubt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "quiet, careful",
+   "pacing_hint": "start; Observe text varies with Shouka's trust (three levels)"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0042",
+   "mood": "gentle, slightly hurt then warmed",
+   "pacing_hint": "Ask: how long, work name, duties; a choice that can wound or reassure her"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0085",
+   "mood": "helpful, fond",
+   "pacing_hint": "Ask: Sachiko and Mutsumi relationships, how to reach Mutsumi (address only, vague)"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0105",
+   "mood": "plain",
+   "pacing_hint": "Ask: Sachiko's work, whereabouts; Show photo"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0122",
+   "mood": "wry, closing",
+   "pacing_hint": "Smoke lines (vary by trust) and End Questioning prompts"
+  }
+ ],
+ "invariants": [
+  "Shouka worked at Lily from the summer three years ago until Lily went under, a bit less than a year in all. Sachiko left Lily shortly after Shouka started, so they overlapped only briefly and were not close.",
+  "At Lily Shouka used her own name (Shouka) because it was her first job of this kind; she now avoids it out of embarrassment (she works as Serina elsewhere).",
+  "Sachiko is the same age as Shouka. Sachiko's work name at Lily was Norika; Shouka knew her by that name. Shouka confirms the photo is Sachiko.",
+  "Kaede is Mutsumi Ichikawa's work name at Lily; she was the big-sister figure of the girls and Sachiko's closest friend there. Mutsumi quit Lily midway and still keeps in touch with Shouka.",
+  "Shouka has no way to give Mutsumi's phone number today (the notebook with the numbers is at home) and only knows the building by sight: Maison de Seagull, Nishi-Shinjuku. This is told only at the high trust level; at the low level she simply refuses to give a woman's number.",
+  "Shouka does not know where Sachiko is now.",
+  "Sachiko was good at talking and popular with customers, but quick to pick fights (only in the 'se' branch).",
+  "If Jinguji ends questioning too early, Shouka would go home."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rapport is at its lowest here: she looks down, and he feels like he is interrogating a harmless young woman. Mild guilt."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "つぶれる = Lily went out of business; she did not quit.",
+   "subtext": "Answer to 'how long': from last-three-years summer until Lily closed, under a year. Polite desu ending trailing off."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Explains why she used her real name at Lily: as a first-timer she could not feel it was her unless the name was her own."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It' = her real name as a working name. Now she is too embarrassed to use it at work, so she deliberately does not."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'そういうの' = hostess work and its chatting. She suspects he asks because she looks bad at it; hurt pride, but she asks softly."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He means she is too sincere to flatter men or laugh at crude jokes; it is meant partly as praise of her character but she hears it as an insult to her work and her skill."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hurt: 'That's how you see my job (and me)...?' Not angry."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassurance: she could serve any customer drinks pleasantly."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even if it's a lie' = even if he is only being kind, it gives her confidence. Light, grateful, a bit shy."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かえで姉さん: 姉さん = big-sister figure, an affectionate title.",
+   "subtext": "Kaede is the work name of Mutsumi. Jinguji echoes it as a question in 0050."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reveals Kaede is the work name and Mutsumi Ichikawa the real name. From here on Shouka says 睦美さん: in English use 'Mutsumi' (bare name, no honorific); use 'Kaede' only where she says かえで (Biblia: keep the name the speaker uses; the address table's 'Kaede' does not override this)."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She only speculates: 'might still be in touch with Sachiko' (soft わ ending)."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "男らしい = has a man's backbone, bold and straightforward; not insulting.",
+   "subtext": "She apologizes in 0062 for the odd phrasing; Jinguji says he gets it (0063)."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さっきも言ったとおり = 'like I said earlier' (refers to the big-sister remark; keep as in the original).",
+   "subtext": "She admires Mutsumi, who looked after her mistakes."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'途中で' = Mutsumi left Lily before it closed. They still sometimes talk by phone."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: Shouka does not trust him enough to hand over a woman's number."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not a refusal: the notebook with the numbers is at home today."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しょうがない: mild 'Oh well'; not 'It can't be helped'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アバウト = rough, vague.",
+   "subtext": "She apologizes for only being able to say it roughly (she has visited a few times)."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "玉にキズ = the one small flaw in an otherwise fine thing; ケンカっ早い = quick to pick fights.",
+   "subtext": "Fond, a little teasing, said as an afterthought."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sachiko quit Lily soon after Shouka joined; nothing more known."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She first says the name she knew (Norika), then corrects to the real name Sachiko. Confirms the photo."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reads as 'Empty.' (the pack in his hand)."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sensitive' = easily hurt by a careless word. Narration about Shouka."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If he ends now, Shouka will go home; he has not asked enough yet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

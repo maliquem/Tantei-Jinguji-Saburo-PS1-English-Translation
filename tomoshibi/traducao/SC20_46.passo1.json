@@ -1,0 +1,77 @@
+{
+ "summary": "Austria travel guide, part 3: Baden, a high-class hot-spring resort about 30 minutes from central Vienna; the town view from a hill park; casino, hotels with warm pools, Beethoven's house where the Ninth was finished; and a note that the game's Vienna Central Hospital, Badermars and the Bauer house were filmed there.",
+ "tone_profile": "Friendly tourist-brochure voice (です/ます): polite, plain, welcoming, concrete facts; a short cheerful host, no irony.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "neutral, informative",
+   "pacing_hint": "title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0005",
+   "mood": "welcoming",
+   "pacing_hint": "welcome to Baden"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0011",
+   "mood": "neutral, informative",
+   "pacing_hint": "Baden view, filming credits"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0016",
+   "mood": "neutral, informative",
+   "pacing_hint": "casino, hotels, Beethoven house"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0017",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title (repeat)"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0019",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Baden is about thirty minutes from central Vienna by tram or bus; a long-time hot-spring resort with a public open-air hot-spring pool usable for a day trip.",
+  "0010: {c1}Vienna Central Hospital{c0} and {c1}Badermars{c0} in the game were filmed with Baden's cooperation; 0011: the {c1}Bauer family{c0}'s house is the home of an Alfred (same name) living in Baden, used with permission.",
+  "The largest casino in Europe is in Baden; Beethoven finished the Ninth ('Daiku') in a house now a memorial museum."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ウィーン中央病院 and バーダーマルス are filming locations; the colored names must keep the mark"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アルフレッドさん（同名なのです）: the owner is also named Alfred, the same as the game's Alfred Bauer; a friendly coincidence"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "第九: Beethoven's Ninth Symphony"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

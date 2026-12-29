@@ -1,0 +1,71 @@
+{
+ "summary": "Jinguji recaps what Mutsumi told him: she and Sachiko are out of touch, since about a year ago, and Sachiko's ex Matsuoka works at an East Exit karaoke place. He wishes he had had time to talk to Matsuoka properly.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "reflective",
+   "pacing_hint": "set-up"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0016",
+   "mood": "testing his memory",
+   "pacing_hint": "what their relationship is now"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0025",
+   "mood": "testing his memory",
+   "pacing_hint": "when contact stopped"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0042",
+   "mood": "regretful",
+   "pacing_hint": "Matsuoka's whereabouts, then closing"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0056",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Mutsumi (Kaede), Sachiko's friend from Lily, does not know where Sachiko is: they are out of touch (音信不通) and drifted apart; the silence came from Sachiko's side (0010).",
+  "Wrong: they meet often; they hate each other; they swap New Year's cards. All three are rejected because Mutsumi did not know Sachiko's whereabouts.",
+  "Contact stopped about a year ago (一年前, 0025). Wrong: three years ago (both were still at Lily then, 0020); one month ago (a month without contact is nothing unusual, 0023).",
+  "Matsuoka, Sachiko's Lily-era boyfriend, now works at an East Exit karaoke place (same options and reactions as SC14_03). Jinguji would have liked to question him fully if time allowed (0040).",
+  "Wrong-answer boxes end with a stock self-reminder that this is what he must report to the client and must recall properly.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Mutsumi (彼女)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji reasons that Mutsumi could not have known Sachiko's address, so 'often meet' cannot be right."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "年賀状を交わす仲 = people who exchange New Year's greeting cards (nengajo); a loose, friendly tie",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

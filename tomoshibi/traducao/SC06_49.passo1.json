@@ -1,0 +1,69 @@
+{
+ "summary": "Nirasaki leaves the stakeout area by taxi and Jinguji is left on a busy Shinjuku road at night. He may note the taxi company and number (Joutou Taxi, 3231). Thinking Nirasaki is away for a while, he decides to try slipping into Nirasaki's room.",
+ "tone_profile": "Dry noir, restless; city-at-night imagery; short sentences; mild self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "frustration, then resolve",
+   "pacing_hint": "short, clipped; smoking asides"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0059",
+   "mood": "neutral menus and decision to break in",
+   "pacing_hint": "terse; the 'thinking' beat runs a little longer"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0085",
+   "mood": "observational, neon-lit",
+   "pacing_hint": "short, descriptive, reflective"
+  }
+ ],
+ "invariants": [
+  "Nirasaki leaves by taxi from the crossing; Jinguji cannot follow in time.",
+  "If he chooses to write it down: the taxi is a Joutou Taxi (情東交通), number 3231.",
+  "The taxi ride suggests Nirasaki will be away for some time, so Jinguji decides to gamble on that and search Nirasaki's room.",
+  "Jinguji drives; his remark that pedestrians annoy drivers is a general truth (present tense), flipped because he is on foot now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji, thought",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パンドラの箱 = Pandora's box, with a contrast: door to heaven or Pandora's box leading to hell",
+   "subtext": "He mocks his own grandiosity in the next line."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "賭けて = bet on",
+   "subtext": "A gamble that Nirasaki will be away from home for a while."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一つ向こうの信号に引っかかってる = stuck at the next traffic light",
+   "subtext": null
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現実と虚構の境目 = the line between the real and the made-up",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

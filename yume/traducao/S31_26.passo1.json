@@ -1,0 +1,192 @@
+{
+ "summary": "Morning. Youko, with her hands and feet free and one girl missing from the room, has fallen asleep. Oomori returns and notices. Youko lies low, then answers back with growing nerve; Oomori breaks her calm, drops the polite voice, and moves in on her with PCD in mind. Youko watches the open door behind Oomori and tries to slip past; most attempts fail, one succeeds.",
+ "tone_profile": "Youko narrating: scared, alert, trying to act normal. Oomori: soft and mocking, then raw and furious. Short, tight thoughts.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "uneasy, quiet",
+   "pacing_hint": "morning stillness, then Oomori arrives"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "076",
+   "mood": "tense confrontation",
+   "pacing_hint": "polite jabs, then Oomori snaps"
+  },
+  {
+   "start_line_id": "077",
+   "end_line_id": "134",
+   "mood": "cornered, calculating",
+   "pacing_hint": "short thoughts between exchanges"
+  },
+  {
+   "start_line_id": "135",
+   "end_line_id": "147",
+   "mood": "quick, tense",
+   "pacing_hint": "the escape attempt, very short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. She freed one girl yesterday through the shutter; her own hands and feet are free, hidden at first; two girls remain, barely alive.",
+  "Oomori is the culprit and Youko knows it; the 'present' she mentions is the PCD shot (113). Oomori drops from polite to rude at 070.",
+  "Youko wants Oomori to forget the girls; she hopes police are coming. She tells Oomori the girl is outside, maybe at the police by now (061-062).",
+  "The escape depends on the open door behind Oomori; success only in the one branch at 141."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "後ろの扉 = the door behind Oomori"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの子 = the girl who escaped; the others could not have helped her, so Oomori will suspect Youko"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "polite, silky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "プレゼント = the PCD shot, said with a smile; Youko only guesses (113)"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she senses something is off"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "昨日外した雨戸 = the shutter Youko took off yesterday to get the girl out"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "cool, polite",
+   "register_shift": null,
+   "idiom_or_pun": "くつろいで = sarcasm",
+   "subtext": "she saw the free hands and feet"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "cool",
+   "register_shift": null,
+   "idiom_or_pun": "ルームメイト = same sarcasm as S31_24/108",
+   "subtext": "一人足りない = one of the three is gone"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Youko",
+   "addressee": "Oomori",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the missing girl is outside, possibly at the police"
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Youko",
+   "addressee": "Oomori",
+   "register_level": "polite, lamenting",
+   "register_shift": null,
+   "idiom_or_pun": "あなたほどの人",
+   "subtext": "someone as brilliant as Oomori; respect and reproach"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Youko",
+   "addressee": "Oomori",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "おとなしく",
+   "subtext": "cut off: 'give up quietly'; throws back Oomori's own おとなしく (S31_24/004, 098); reuse the same word"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "rude, shouting",
+   "register_shift": "あなた (polite) to あんた and 'shut up'",
+   "idiom_or_pun": null,
+   "subtext": "she loses her mask"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "平和ボケ = dulled by a safe, peaceful life",
+   "subtext": null
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "お仕置き = discipline, as for a child",
+   "subtext": "threat of the PCD shot"
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "電話に入っていない",
+   "subtext": "she wonders if her secret call from the car (S31_24/005) never got through to Jinguji (先生) or he did not listen; 092 それとも…… is a cut-off thought"
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she will check this room first and notice the missing girl and the free hands"
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "魅入られる = be mesmerized, held by the stare",
+   "subtext": null
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逆上 = flying into a rage",
+   "subtext": "she left the door open, a slip unlike her"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

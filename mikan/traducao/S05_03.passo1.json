@@ -1,0 +1,152 @@
+{
+ "summary": "Narrated by Kumano. He climbs to Jinguji's office and finds a client, Kenji Nakai, who lost an attaché case with contract papers after a night of drinking in Kabukicho (the night before last; he slept on a bench in Central Park; last stop was the cabaret K). Jinguji and Youko are busy, and Jinguji means to turn him down. Kumano, in his own words, offers to take the case in Jinguji's place; Jinguji reminds him of the drug job and the rules against side jobs, and Kumano works around them. Ends with Kumano setting out to search.",
+ "tone_profile": "Kumano's gruff, kindly, self-mocking narration; his dialogue is warm and bluff; Jinguji's lines are polite-casual with Kuma, dry and slightly reproachful. Light comedy over a small, human case.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "awkward, comic stumble",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "016",
+   "mood": "recap, businesslike",
+   "pacing_hint": "steady; summary of Nakai's account"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "032",
+   "mood": "tense, comic",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "044",
+   "mood": "wry exchange",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "049",
+   "mood": "sympathetic",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "063",
+   "mood": "friendly bargaining",
+   "pacing_hint": "medium; banter"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano, not Jinguji. Kumano enters while Jinguji is with a client.",
+  "Client: Kenji Nakai. Timeline: the night before last he closed a business deal and celebrated in Kabukicho (izakaya, two snack bars, missed the last train), slept on a bench at Central Park, and on waking the attaché case holding the new contract documents was gone. He remembers the case at the first snack bar; memory ends after the last stop, a cabaret called 'K'. He needs it by a meeting 3 days away.",
+  "Kumano takes Nakai's photo (015) and goes to search Shinjuku.",
+  "Jinguji: he and Kumano speak politely-but-warmly; Jinguji calls him Kuma. His reason to refuse: Youko is on a missing-person case and he himself is on the grass (drug) investigation, which is Kumano's job.",
+  "Kumano says he cannot take a side job as a police officer, so Jinguji will bill the client for expenses and Kumano takes no pay (056-057).",
+  "Kumano speaks politely to the client ('I', formal)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "casual greeting, then abrupt politeness",
+   "idiom_or_pun": null,
+   "subtext": "He starts to say 'Jinguji' then notices a client and switches; the stammer is comic. Not a gap in meaning."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From here through 015 he recaps what Nakai said, in narration; 'the night before last' (005) counts from the present day."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Nakai (the client)",
+   "addressee": "Kumano",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The client turns to Kumano with pleading eyes after Jinguji's refusal."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nakai (client)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He politely turns the client away: 'we are busy; please try elsewhere'."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shouldn't you be at work?' A pointed hint that Kuma has no business here; Kumano replies breezily (034) with 大船に乗った気 (feeling safe as on a big ship) because Jinguji is handling his case."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Nakai (client)",
+   "register_level": "formal-polite",
+   "register_shift": "speaks to the client with わたし",
+   "idiom_or_pun": "'As you heard' refers to his bargain with Jinguji (050-059)",
+   "subtext": "Kumano formally takes the job; branch order: heard after the Jinguji conversation."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses Jinguji must refuse because of the drug investigation Kumano himself assigned."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "グラス = grass, marijuana (the drug case)",
+   "subtext": "'Youko is looking for someone, I'm on the grass case, and the grass case is your request, Kuma...' Mildly reproachful: he cannot take another job because of Kuma. Not about drinking glasses."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "アルバイト = side job (moonlighting)",
+   "subtext": "Police officers are barred from outside work."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's not a side job if I take no pay from you'; Jinguji bills the client expenses normally. Kumano gets nothing."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't come to me if you regret it later': dry, affectionate warning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

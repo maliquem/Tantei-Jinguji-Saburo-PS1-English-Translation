@@ -1,0 +1,88 @@
+{
+ "summary": "Deduction on the stalker case (Yuka's client request): from the pattern of sightings, Jinguji infers the stalker has time constraints (a regular daily routine), appears only in residential streets, waits alone even very late, never harasses Yuka directly yet lets her notice them, and asks sex and personality. Wrong options get short 'not quite' boxes.",
+ "tone_profile": "Jinguji alone, reasoning aloud: dry, short sentences. Wrong-answer boxes are self-mocking one-liners ('Something's off', 'I'm losing it'); correct-answer boxes are the real argument, plain and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "analytical",
+   "pacing_hint": "pattern of sightings: late nights, residential areas"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "019",
+   "mood": "analytical",
+   "pacing_hint": "who the stalker is: acquaintance, neighbor or stranger; stems trail off"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "036",
+   "mood": "reflective",
+   "pacing_hint": "sex and personality; wrong branches are three-dot pauses then 'something is off'"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past for events, present for reasoning. 犯人 here is the stalker (the client's follower), not a criminal in the main case: no he/she; 'the stalker', 'they' (or 'the person').",
+  "Sightings: the stalker does not show up when Yuka gets home early, but always does when she is late, however late (000); only in residential areas (010); waits alone even on the latest nights (017). 'Not on Monday and Thursday' appears in 014; keep it as the original has it, the sentence stops at 'or…' and the options complete it.",
+  "No direct pranks against Yuka although the situation has gone on and she has noticed the stalker (024); the method is 'roundabout' (025).",
+  "Deduction answer wording is fixed by the option text: Money / Age / Time Constraints; Someone Yuka Knows / A Neighbor of Yuka's / A Total Stranger; A Man / A Woman; Introverted / Extroverted.",
+  "Question stems that end in '……' lead straight into the option text shown below them; the English stem must read naturally with every option."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the stalker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現れている = shows up, appears near her",
+   "subtext": "Subject omitted; the stalker, not Yuka."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ねばり具合 = how persistent/tenacious they are",
+   "subtext": "A stem that trails into the three options."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stem: 'The stalker is someone who comes to the residential area on days other than Monday and Thursday, or…'; the options follow."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Conditional: 'if the stalker were a woman, wandering alone at night would be unsafe for her too'; do not turn it into an assertion."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バレてしまっている = 'has been noticed', not 'was caught'",
+   "subtext": "本人 = Yuka; the stalker lets themselves be seen."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stem about the stalker's personality that trails into the two options."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

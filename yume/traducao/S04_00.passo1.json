@@ -1,0 +1,415 @@
+{
+ "summary": "Kumano narrates. At the Criminal Investigations office he is reassigned to the serial disappearances of young women, meets the young sergeant Noda who resents help, and learns from Kobayashi of a third victim whose sightings cluster in Shibuya. Kumano wants to leave for Shibuya and win Noda over by legwork.",
+ "tone_profile": "Jovial old cop, self-dramatizing; fatherly patience with prickly Noda; Kobayashi barks and teases; Noda clipped and cold. Light comedy over a serious case.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "grim, procedural",
+   "pacing_hint": "steady exposition, last line trails off"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "009",
+   "mood": "impatient",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "017",
+   "mood": "wry, fatherly",
+   "pacing_hint": "slow, reflective (Noda look)"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "025",
+   "mood": "warm, amused",
+   "pacing_hint": "slow (Kobayashi look)"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "032",
+   "mood": "weary, thoughtful",
+   "pacing_hint": "slow (window/Shinjuku)"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "050",
+   "mood": "comic friction",
+   "pacing_hint": "quick banter; Kobayashi shouts, Noda stonewalls, ends on silence"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "068",
+   "mood": "resigned, reflective",
+   "pacing_hint": "slow, one-off observations"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "096",
+   "mood": "tense, then dry humor",
+   "pacing_hint": "Kumano coaxes Noda; data vs legwork argument"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "121",
+   "mood": "alarm, then comic",
+   "pacing_hint": "Kobayashi delivers news of third victim, exits with a joke"
+  },
+  {
+   "start_line_id": "122",
+   "end_line_id": "151",
+   "mood": "musing",
+   "pacing_hint": "moustache gesture then 2 to 3 short thoughts"
+  },
+  {
+   "start_line_id": "152",
+   "end_line_id": "171",
+   "mood": "somber",
+   "pacing_hint": "inventory items: notebook and photo of third victim"
+  },
+  {
+   "start_line_id": "172",
+   "end_line_id": "189",
+   "mood": "restless",
+   "pacing_hint": "short hints and move menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ). Past tense for events, present for general truth and habit.",
+  "Two young women have disappeared so far; the first a month ago, the second two weeks later. The third is reported in this scene (Kobayashi). Only common points: both used drugs, few close friends; no direct link between them.",
+  "Kumano is newly assigned today; Noda already had the case. Noda is a Sergeant (巡査部長), Kobayashi an Assistant Inspector (警部補), Kumano outranks Kobayashi (Inspector). Kobayashi and Kumano are academy classmates.",
+  "Third victim's sightings are concentrated in Shibuya, which is outside their jurisdiction but they are told to keep investigating. Kumano insists on legwork ('the basics of investigating are your feet'); Noda wants data-driven, no-waste work. Kumano promises to follow Noda's way if legwork fails.",
+  "Noda says he can investigate alone and needs no backup. Noda speaks stiffly; do not make him warmer or hint at anything beyond the original.",
+  "Kobayashi calls Kumano 'Kuma'; Kumano calls him Kobayashi; Kumano calls Noda by surname; Noda calls Kumano 'Inspector Kumano' or Kumano-san in formal address.",
+  "Kobayashi says Noda's unsociable manner is just like Jinguji; Noda does not react with recognition (121 is a puzzled silence).",
+  "Kobayashi hides a kind heart behind rough words and hates being thought kind."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano (self-introduction as narrator)",
+   "addressee": "reader",
+   "register_level": "familiar, self-important",
+   "register_shift": null,
+   "idiom_or_pun": "このワシ、熊野参造 = 'yours truly, Sanzou Kumano'",
+   "subtext": "Pompous self-naming sets up the comic voice"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the young detective already on the case = Noda",
+   "addressee": null,
+   "register_level": "hearsay (らしい)",
+   "register_shift": null,
+   "idiom_or_pun": "手が回らない = can't keep up / overstretched",
+   "subtext": "Kumano is reporting the official reason; he suspects it is a polite way to say Noda was not coping. Keep 'apparently'."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自分の捜査 = Noda's own case; he resents being helped"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kobayashi (特に彼の方が)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing: 'especially him' = Kobayashi is the one who pays rank no mind at all. Unfinished on purpose."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "people in Shinjuku",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lament: the city has no daily rhythm left (day and night run together); links to next line about convenience having a cost. Not about the case."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": "Kobayashi",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano claims he only just got back too: polite denial that Kobayashi kept him waiting"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Noda (introduced by Kobayashi)",
+   "addressee": "Kumano",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "コイツ = this guy; fond but rude",
+   "subtext": "Gives Noda's full name and rank"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Noda",
+   "addressee": "Noda",
+   "register_level": "rough, scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Scolding Noda for his curt greeting"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Noda (自分 = I)",
+   "addressee": "Kumano",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": "自分 is the formal-institutional 'I'",
+   "subtext": "Blunt rejection of reinforcement, said to Kumano's face"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Noda",
+   "register_level": "rough, caring",
+   "register_shift": null,
+   "idiom_or_pun": "意地になる = dig in your heels",
+   "subtext": "Reassuring: the case is stuck because it is hard, not because of Noda alone"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thoughts on disappearances: how many people notice one person vanishing in Shinjuku. Pensive, not sensational."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "the missing girl (singular)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "偶然 vs 必然: chance or fate",
+   "subtext": "Asks if she was picked by chance or by design; keep both options open"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "the disappearances",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "以前として is a typo for 依然として: 'still'; translate as still."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Info he earned on foot beats any file: ties to his motto"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar, coaxing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Optimistic offer; Noda answers with silence (071)"
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda does not like talking to Kumano; Kumano will wear him down gradually"
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, direct",
+   "register_shift": null,
+   "idiom_or_pun": "無駄のない捜査 = waste-free investigation",
+   "subtext": "Flat disagreement with a superior, stated as procedure"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar, gently ironic",
+   "register_shift": null,
+   "idiom_or_pun": "無駄があるってのは そんなにダメな事なのかね = is waste really so bad?",
+   "subtext": "Counter-argument in a sheepish-wise tone, not a rebuke"
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar, self-referring in third person",
+   "register_shift": null,
+   "idiom_or_pun": "この熊野にだまされたと思って = 'humor old Kumano, think of it as being fooled by me'",
+   "subtext": "Asks Noda to go along on trust, the line to keep warm and a little theatrical"
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "捜査の基本は足 = 'the basis of investigation is the feet' (legwork)",
+   "subtext": "His motto; recurs in later boxes (064 in S04_04 etc.) so keep one wording"
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, challenging",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Holds Kumano to his word: 'can I trust that?'"
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, alarmed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thinks Kumano is dropping the legwork plan, so he moves to return to data (shows he is paying attention)"
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "コラコラ = 'now now'",
+   "subtext": "Playful scold for Noda's sulky face"
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Kumano (interrupted)",
+   "addressee": "Kobayashi",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "じゃ、これで…… = 'so that makes…' unfinished",
+   "subtext": "Kumano is counting victims aloud and Kobayashi finishes: third. Do not translate as a goodbye."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ガイシャ = victim (police slang) in 109",
+   "subtext": "Reports witness sightings concentrate in Shibuya"
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "unspecified superiors",
+   "addressee": "Kumano",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "だとよ = 'so they say'",
+   "subtext": "Order from above, not Kobayashi's own: it is outside their jurisdiction but they are to keep going"
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = 'yours truly', self-important",
+   "subtext": "別件の聞き込み = canvassing for another case"
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "今度おごれよ = 'you owe me a treat next time'",
+   "subtext": "Affectionate demand, not a real debt"
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Kobayashi (about Noda)",
+   "addressee": "Noda (and Kumano)",
+   "register_level": "rough, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is known to both cops; he is the sullen private detective. Noda reacts with a bare puzzled '…?', so he must not seem to know the name."
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自慢のヒゲをいじった = toyed with his pride and joy, his moustache",
+   "subtext": "Recurring tic that opens his musing; same wording every time"
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "負けん気 = stubborn competitive streak",
+   "subtext": "Seeing Noda reminds Kumano of himself young"
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "police notebook",
+   "addressee": null,
+   "register_level": "item description",
+   "register_shift": null,
+   "idiom_or_pun": "警察手帳 = police badge-notebook (ID)",
+   "subtext": "Item name: Police Notebook, distinct from a private notebook; 'proof I am a detective'"
+  },
+  {
+   "line_id": "162",
+   "resolved_subject": "young women",
+   "addressee": null,
+   "register_level": "narration, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "遊び人風の娘さん = girls who look like they party; 娘さん is fatherly",
+   "subtext": "Both victims fit a party-girl type. Keep the paternal word choice, no sneer."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "the victims",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The only common point is that they have few friends"
+  },
+  {
+   "line_id": "171",
+   "resolved_subject": "Tokyo",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Generalization (present tense): too many prey on the weak"
+  },
+  {
+   "line_id": "184",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "モタモタしておれん = no time to dawdle",
+   "subtext": "The 受付 (reception) choice is the way out to start canvassing; the text speaks of going out, not of reception itself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "Kumano arrives at the chemical factory where Noda said he was tailing Oomori. He leaves the car a short way off and searches shadows, trees, stairs, windows and doors, but finds no sign of Noda; he worries Noda is acting recklessly and wonders what Oomori is doing in a chemical plant.",
+ "tone_profile": "Kumano narrating: tense and fatherly worry for Noda, stage-whispers; no humour.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "043",
+   "mood": "anxious, searching",
+   "pacing_hint": "each look ends with 'no one there'"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "068",
+   "mood": "tense",
+   "pacing_hint": "mustache tic and item text"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "075",
+   "mood": "decisive",
+   "pacing_hint": "parking lot or behind the factory"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi). He fears for Noda and says he hopes he has not done something reckless; this is concern for a junior, nothing more.",
+  "It is the night of the stakeout; the factory is not running."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda (thought)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hope he hasn't done something reckless': fatherly worry."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thinks the 2nd-floor door may be the entrance."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ただの薬品工場ではないのか？",
+   "subtext": "Reads as 'Is this more than an ordinary chemical plant?' not as a flat question."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No time to look at the missing-person photo."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

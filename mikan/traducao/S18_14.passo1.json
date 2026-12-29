@@ -1,0 +1,147 @@
+{
+ "summary": "Narrator: Kumano (washi). Crossing Shinjuku Station he grumbles about the noise, then spots Youko and greets her. Flirts, admits he just came from the Doukokukai, and tells her Ueda had a fresh cord-like strangulation mark on his neck. Youko is heading to a crime scene; she asks if he wants the boss; he says he is devoted only to her. Kumano heads back to the station. Look boxes cover Youko and the cityscape; item boxes are police notebook and envelope on the serial murders of foreigners. TWIN: this encounter is the same as S19_06 (narrator Youko), the dialogue lines 037-065 repeat there as 027-052; S19_06 not yet translated.",
+ "tone_profile": "Jovial, self-dramatizing old cop; grumbling about Shinjuku and youth; comic timing with a sheepish ending",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "grumpy, then delighted",
+   "pacing_hint": "grumble then sudden spotting of Youko"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "036",
+   "mood": "idle, comic",
+   "pacing_hint": "look-around and thought branches: mustache fiddling, Youko, cityscape"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "041",
+   "mood": "playful",
+   "pacing_hint": "flirty answer, Youko cuts through"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "060",
+   "mood": "serious, informative",
+   "pacing_hint": "Doukokukai visit and Ueda's neck mark"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "072",
+   "mood": "sheepish, warm",
+   "pacing_hint": "goodbyes, Kumano's failed charm, back to the station"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano, first person (ワシ); he calls Jinguji 神宮寺君 and Youko 洋子君 in narration and speech.",
+  "Youko calls him 熊野さん, as Inspector Kumano.",
+  "Kumano has just visited the Doukokukai; Ueda was not alone and the odds were against him.",
+  "Ueda's neck shows a recent cord-like mark, clear but not old; Kumano says it smells fishy.",
+  "Youko is on her way to a crime scene. Kumano will drop by the office when she gets back.",
+  "Kumano says 'I'm devoted to you' after Youko asks if he has business with the boss.",
+  "Doc-envelope item: the unidentified Southeast Asian man Jinguji said he saw outside Kima Theater beaten by Dai Nippon Doukokukai men."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "神宮寺君 is Jinguji; Kumano doesn't understand why he likes the noisy city"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he suspects Ueda is the serial killer"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "臭う = smells fishy (suspicious)",
+   "subtext": "Kumano's gut says Ueda stinks"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he says he came to see her face; line 039 admits it could even be his true feeling"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she sees through the flattery"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he insists it is true; Youko brushes it off"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "分が悪い = at a disadvantage",
+   "subtext": "admits he did not get far at the Doukokukai; means being alone against many"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "unnatural marks are rare, so something is suspicious"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks if he doesn't need the boss (Jinguji)"
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "一筋 = devoted to a single person",
+   "subtext": "pun-free flirt, which Youko ignores"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "sing-song",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "行ってらっしゃぁい: sheepish, drawn-out send-off"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

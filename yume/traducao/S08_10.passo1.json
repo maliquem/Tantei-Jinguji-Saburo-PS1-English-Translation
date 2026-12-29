@@ -1,0 +1,114 @@
+{
+ "summary": "South side of the residential area; they are nearly at 2-20. Kumano asks Noda to keep speaking his mind, Noda answers without warmth, Kumano changes the subject. Look-around lines about Noda having already met Jinguji, the houses, the sky. When Kumano says it must be close, he admits to Noda that he was relieved they had found the way. Menu: notebook, photo, move (park or look for Jinguji).",
+ "tone_profile": "Kumano is warm and hearty; a short sincere request to Noda, then bluster, then a small accidental admission. Quiet night.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "earnest, then brisk",
+   "pacing_hint": "let 'tell me what you think' breathe; 008 is a quick change of subject"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "036",
+   "mood": "idle",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "045",
+   "mood": "comic",
+   "pacing_hint": "Kumano's boast then slip"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "069",
+   "mood": "routine menu text",
+   "pacing_hint": "same wording as S08_08"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Address: Izumicho 2-10; goal 2-20, 'a stone's throw'.",
+  "Kumano asks Noda to keep talking to him the way he does now (plainly, without deference). Noda replies he would have done that anyway.",
+  "Noda has already met Jinguji before this night; Kumano hopes Noda did not say anything strange to Jinguji, and wants to introduce Youko later.",
+  "The 'person' Jinguji mentioned lives in this neighborhood of comfortable houses.",
+  "Kumano says 'See? Just as I said'; then (040) admits he is glad they could get there, and Noda reacts with 'Eh?': Kumano had been unsure.",
+  "Menu choice 'Look for Jinguji' leads to the 2-20 line: he said it should be around here.",
+  "Menu branches are alternates."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "fatherly, blunt",
+   "register_shift": "Offers an informal footing",
+   "idiom_or_pun": null,
+   "subtext": "'Just as you are now: say what you want to me.' He wants frankness, not deference."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I was going to anyway, you don't have to tell me': mild impertinence, still polite verbs."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Short, pleased and a little moved; then 008-009 quickly returns to the job."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That he had already met Jinguji': Noda met him before (earlier scene). Keep it as a fact."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "縁がある = there is some connection / fate between him and Jinguji.",
+   "subtext": null
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boasting: 'See? Just like I said!', because he had insisted the way was right."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slip: he was relieved to be able to arrive. He had been worried about the route. Funny."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls Jinguji's '2-20' and thinks it should be around here (but they are not there yet)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

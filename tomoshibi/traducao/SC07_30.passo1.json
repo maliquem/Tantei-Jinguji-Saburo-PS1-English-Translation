@@ -1,0 +1,152 @@
+{
+ "summary": "Inside the Meiji-gumi office with Mizuno or Washizawa. Mizuno gives the hideout (Sachisou, a run-down apartment house due for demolition at the East Exit, watched by Soejima), talks about the gang's state, praises Youko; Washizawa speaks in short lines. Jinguji must tell Kumano before moving and then see Imaizumi in the back room.",
+ "tone_profile": "Grim yakuza-office realism; Mizuno warm, humbled, with western Japanese dialect; Washizawa terse and dignified.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "businesslike",
+   "pacing_hint": "who is in the office; smoking musings"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0062",
+   "mood": "neutral",
+   "pacing_hint": "notebook, look texts"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0099",
+   "mood": "earnest",
+   "pacing_hint": "Mizuno's self-blame, the hideout and Youko's boldness"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0115",
+   "mood": "brisk",
+   "pacing_hint": "back room and exit choices"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0127",
+   "mood": "dignified",
+   "pacing_hint": "Washizawa's terse reassurance"
+  }
+ ],
+ "invariants": [
+  "Hideout: Sachisou (幸荘), a worn-out apartment house at the East Exit, due for demolition; Soejima watches it.",
+  "Mizuno blames himself for Shima's defection (Shima was Mizuno's man); Mizuno, Washizawa and Imaizumi will rebuild the family; Youko impressed Mizuno.",
+  "Jinguji intends to tell Kumano before the raid; Imaizumi is in the back room."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": "polite yakuza (やす)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": "western Japan dialect (ちょりますけ, つかぁさい)",
+   "register_shift": null,
+   "idiom_or_pun": "'warm, blunt, unhurried English; no US dialect'",
+   "subtext": null
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he thinks being called one of the Three made him careless"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "灯台下暗し = darkest under the lighthouse (the hideout is right under their noses)",
+   "subtext": null
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ショバ = turf/spot; ハケる = clear out/withdraw",
+   "subtext": null
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Soejima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is on watch and will pull back when Jinguji comes"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shima went over to Nirasaki's side because Mizuno trained him badly"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ライオンがネズミに噛みつかれたよう = a lion nipped by a rat; defiant understatement",
+   "subtext": null
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "Mizuno apologizes in advance",
+   "register_shift": null,
+   "idiom_or_pun": "女だてらに = for a woman, without malice",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko almost insisted on tracking the hideout herself; Mizuno stopped her"
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mizuno blurts admiration, then covers himself"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺の目が黒いうちは = as long as I'm alive and watching",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

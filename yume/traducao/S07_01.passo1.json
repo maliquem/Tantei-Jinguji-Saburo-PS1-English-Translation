@@ -1,0 +1,150 @@
+{
+ "summary": "Jinguji and a silent Youko walk to the Nagata house, then toward Saitou's home. Examine-menu text only: his doubt about his own earlier investigation, the eerie quiet, and the problem of where Saitou lives (Izumicho 2-20).",
+ "tone_profile": "Dry, guilty and restless; very short thoughts. No jokes except the habitual cigarette lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "heavy, silent",
+   "pacing_hint": "two short opening lines"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "026",
+   "mood": "self-doubting, uneasy",
+   "pacing_hint": "examine-menu fragments"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "051",
+   "mood": "tense",
+   "pacing_hint": "Youko is silent; cigarette lines show nervousness"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "076",
+   "mood": "urgent",
+   "pacing_hint": "menu and movement prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. It is night. Youko walks beside him and says nothing.",
+  "Two states of the same street: 'client's house' (Yuka's, 002-003: he found Saitou at this spot) and the state where he is heading for Saitou's home (010, 013).",
+  "Saitou Toshio is the boy he caught following Yuka; Jinguji fears his earlier conclusion (that Saitou was the only follower) was wrong.",
+  "Addresses (Izumicho): the park where he talked to Saitou is 2-1; Saitou's home is 2-20; this street's address is not stated. Keep the numbers exactly.",
+  "'The park' = the children's park (児童公園) of the earlier case.",
+  "Movement choice labels: Yuka Nagata's House (永田由香宅), Near Yuka's House (永田由香宅近所).",
+  "He has no cigarettes or lights one 'to calm himself'; 'I was just about to light a…' is already translated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'依頼人宅前' = in front of Yuka's house (the client's), not Saitou's."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Strained senses: alternately too sharp and then dulled; not drugs, just nerves and fatigue. Keep it vague."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fragment: 'My mistake in the investigation…'. 008 he can not settle it by brooding now."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji; 'he' = Saitou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If he turns out to be the culprit…'; 015 'no ifs in an investigation'."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Feeling watched by many eyes: an illusion, not a fact."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Meaning: Yuka's fear may have been about something other than what he concluded (the schoolboy)."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Crowds calm him more than quiet alleys: ties to his Kabukicho leitmotif."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko would not want his empty comfort; keep it self-aware."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guilt: was it his investigation that failed?"
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The park where he spoke with Saitou the other day is at 2-1 (not 2-20, which is Saitou's home)."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Garbled original ('真相が気になる先を急ごう'): read as 'I want to know the truth; press on'."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Saitou's home is Izumicho 2-20; he will check house numbers as he goes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,37 @@
+{
+ "summary": "At Shinjuku Station West Exit (office district, tall buildings, bus loop). Jinguji decides Lake Kawanaka is within driving distance and resolves to find them.",
+ "tone_profile": "Jinguji narrating: observant, dry, urgent.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "064",
+   "mood": "observant, urgent",
+   "pacing_hint": "city description, then smoke, then hub"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "ロータリー = 'bus loop' in prose (decision list)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "都民の足 = what Tokyo residents travel by."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lake Kawanaka is not far, a drive."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

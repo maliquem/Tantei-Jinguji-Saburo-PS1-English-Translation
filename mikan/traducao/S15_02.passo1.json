@@ -1,0 +1,107 @@
+{
+ "summary": "At the Institute lobby, Imakura, a young researcher, meets Jinguji. He is guarded, calling for authorization for press. Jinguji either confesses he is a detective (Imakura, a mystery fan, warms up and cooperates) or lies he is a Real Monthly writer named Kobayashi (Imakura brushes him off and starts to leave).",
+ "tone_profile": "Jinguji first person: dry; wry amusement at Imakura's naive enthusiasm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "cool, formal",
+   "pacing_hint": "plain, official tone"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "053",
+   "mood": "guarded, then gushing",
+   "pacing_hint": "Imakura's lines speed up when he learns Jinguji is a detective"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "076",
+   "mood": "tense, then improvised bluff",
+   "pacing_hint": "branch-specific, short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Common answer: the shared point of the three facilities is transplants (臓器移植).",
+  "Imakura says media interviews need approval from above and he asks Jinguji's occupation.",
+  "Branch Tell: Jinguji gives his real name and says he is a private detective; Imakura, a mystery buff (Holmes, Poirot, Kindaichi), is thrilled and helps.",
+  "Branch Don't Tell: Jinguji uses the false name Kobayashi and the invented magazine 'Real Monthly'; Imakura has never heard of it and tells him to get approval first.",
+  "Smoking is not allowed in the Institute."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "020",
+   "resolved_subject": "Imakura",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After learning his job, the wariness was replaced by childlike admiration."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Imakura",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Businesslike, unwilling tone."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "polite, wary",
+   "register_shift": null,
+   "idiom_or_pun": "上 = higher-ups",
+   "subtext": "He needs permission from his superiors."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "polite, excited",
+   "register_shift": "formal to excited",
+   "idiom_or_pun": null,
+   "subtext": "Jumps to conclusions like a mystery fan; Kindaichi is a Japanese fictional detective."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He assumes detectives cannot reveal reasons, so he will not ask."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Naive or a bit soft; likable either way."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "polite, excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same speech as 047 in the other branch (048 = 066); branches are not read in sequence."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imakura",
+   "register_level": "formal, polite",
+   "register_shift": "casual to formal cover",
+   "idiom_or_pun": null,
+   "subtext": "Invented name Kobayashi and invented magazine Real Monthly; fake."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

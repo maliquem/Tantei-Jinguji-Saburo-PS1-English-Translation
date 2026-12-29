@@ -1,0 +1,25 @@
+{
+ "summary": "Jinguji arrives at Bar Kasumi while it is still being set up; Kasumi apologizes, then recognizes him, and Manami greets him. Only the opening and the last two boxes are visible here. The middle (736 boxes) is already translated elsewhere. He may leave with the sisters smiling or stay on.",
+ "tone_profile": "Warm, light, friendly banter; Kasumi polite and gentle, Manami bright and teasing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "warm, surprised welcome",
+   "pacing_hint": "quick greetings"
+  },
+  {
+   "start_line_id": "0739",
+   "end_line_id": "0741",
+   "mood": "easy, content",
+   "pacing_hint": "short closing narration"
+  }
+ ],
+ "invariants": [
+  "The bar is still in preparation (準備中) when he arrives, so he is early.",
+  "Kasumi says 'Mr. Jinguji'; Manami calls him Jinguji plain and speaks casually.",
+  "0739 (ready): he leaves with both sisters smiling at his back; 0741 (ready): he stays in the bar."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

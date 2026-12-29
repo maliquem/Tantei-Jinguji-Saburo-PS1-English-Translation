@@ -1,0 +1,51 @@
+{
+ "summary": "In Daban the villager drops Yono near the Fisheries Research Station, which stands beside a suburban temple (wat). Yono hopes analysis of the sample will show pollution over the standard and could shut the factory down.",
+ "tone_profile": "yono: hopeful, tense.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "farewell",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "011",
+   "mood": "setting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "031",
+   "mood": "hopeful anticipation",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The station stands in the suburbs beside a temple (wat); a historic temple, now a tourist asset.",
+  "The station looks like a school.",
+  "If pollution above standards is found, the factory could be forced to suspend operations."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "a villager",
+   "addressee": "Yono",
+   "register_level": "friendly casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Farewell: 'Take care, do your best'."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Yono (inner)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あのサンプル' = the factory discharge sample he carries."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

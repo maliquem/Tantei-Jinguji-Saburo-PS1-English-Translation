@@ -1,0 +1,56 @@
+{
+ "summary": "Miki narrates on Yasukuni Street. Menu looks at the roadway, shops (banks, brokerages) and crowd, the same notebook/card and travel lines.",
+ "tone_profile": "Miki: chatty and funny about traffic and money; drops into worry about the case.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "chatty, wry",
+   "pacing_hint": "light observations; comic asides (take the train!)"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "035",
+   "mood": "anxious, determined",
+   "pacing_hint": "repeats of earlier self-talk"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "058",
+   "mood": "practical",
+   "pacing_hint": "repeats"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "067",
+   "mood": "neutral",
+   "pacing_hint": "travel menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Street name is Yasukuni Street, not 'Yasukuni-dori'.",
+  "She does not drive yet (she would get a licence later); the traffic frightens her.",
+  "Line 014: she fears the unsolved case will drive her to a nervous breakdown (ノイローゼ), i.e. stress."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Miki",
+   "addressee": "the drivers",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mock-imperative, comic: 'Take the train, everybody, the train!'"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Likes crowds from a distance only: wry self-qualification."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

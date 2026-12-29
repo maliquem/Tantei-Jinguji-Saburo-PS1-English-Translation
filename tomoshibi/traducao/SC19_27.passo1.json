@@ -1,0 +1,54 @@
+{
+ "summary": "Jinguji presents four illustrated methods for the answering-machine trick and has Kumano pick one; only Number 4 is right.",
+ "tone_profile": "Jinguji patient; Kumano dithers, groans on wrong picks, is shown the answer.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "calm, explanatory",
+   "pacing_hint": "presenting the four methods"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0025",
+   "mood": "comic, then conclusive",
+   "pacing_hint": "wrong picks and the right one"
+  }
+ ],
+ "invariants": [
+  "Four methods are shown as pictures (text only says Number 1 to 4). Keep the numbers unchanged.",
+  "The phone with the flower-pattern strap is Yuuki's.",
+  "ANSWER: Number 4. Yuuki played Shibata's recorded voice on her own phone, held it against the mouthpiece of Shibata's phone and recorded it onto the answering machine. This lets her fake the time of death, as if he were alive after dying.",
+  "Wrong picks: Jinguji says 'think again, Kuma'; Kumano groans, 'I knew it, wrong again!'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'言わなくてもわかると思うが' = you can probably tell, but…"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふもぉーっ",
+   "subtext": "His groan tic, stretched."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'口に合わせて' = held up to the phone's mouthpiece."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

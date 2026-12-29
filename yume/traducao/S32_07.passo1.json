@@ -1,0 +1,60 @@
+{
+ "summary": "Jinguji arrives in front of his office, torn between waiting and acting. In one branch, after the phone call from Oomori and the mysterious answering-machine message, he accepts Youko and the others may really be held and hurries to Shibuya Station as instructed (Oomori's terms). In another, he swears off the bar until the case is solved. Smoking, thinking, waiting for lab results, he is tempted by Bar Kasumi but scolds himself.",
+ "tone_profile": "Dry, self-mocking, worried; restless.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "arrival, then worry/resolve",
+   "pacing_hint": "normal"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "053",
+   "mood": "looking and smoking, thinking",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "130",
+   "mood": "items, destination choices, temptation of the bar",
+   "pacing_hint": "normal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. 'Do as told' and Shibuya Station (001-006) are Oomori's instructions from the phone call (thirty minutes, bring the MO copy; see G082 S32_08/151-170). The 'mysterious message' on the answering machine (002) is Youko's, not Oomori's.",
+  "Case variants reflect different story stages (before and after he finds Youko missing); do not harmonize 011-014 with 015-017.",
+  "He resolves not to go to the bar (Bar Kasumi) until the case is solved (009, 103, 115, 127); results of the tests are still pending (126, 128).",
+  "Youko likes the antique shop; he wants to buy her something one day (022-023)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Youko and the others (e.g. Miki)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'May really be held'; the message is read as Youko trying to tell him something."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Oomori (the caller who set the terms)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do what she says': her demand to come to Shibuya Station; he keeps it vague and does not name her here."
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "油を売る = to loaf around, waste time",
+   "subtext": "He has no time to dawdle."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

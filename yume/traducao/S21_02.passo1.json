@@ -1,0 +1,154 @@
+{
+ "summary": "Kumano narrates. At the forensics room he talks with Miyoshi, who is eccentric, cheerful, teasing; she prods him to get to the interrogation or asks how it went. Depending on the branch he tells her the broker had no PCD and that the only thing learned is that the counterpart is a woman; or she sees him shaken after reporting to the victim's family, and he vows to save the sisters. Flavor text for room, desk, shelves, door; item descriptions; movement menu.",
+ "tone_profile": "Light and affectionate between Kumano and Miyoshi: she is bright, a bit odd, kind; he blusters and covers feelings. The narration is wry about the lab and its oddballs.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "friendly",
+   "pacing_hint": "quick greetings"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "030",
+   "mood": "wry",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "082",
+   "mood": "light, then concerned",
+   "pacing_hint": "banter; one SPDS nonsense exchange"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "100",
+   "mood": "tender",
+   "pacing_hint": "Kumano bluffs, Miyoshi sees through"
+  },
+  {
+   "start_line_id": "101",
+   "end_line_id": "195",
+   "mood": "resolve",
+   "pacing_hint": "menu flavor"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miyoshi calls him Inspector Kumano style (熊野さん); he calls her 三好君 in narration.",
+  "Murooka had no PCD left and the counterpart is only known to be a woman; that is all Kumano tells Miyoshi.",
+  "Kumano has reported the interrogation results to the victim's family (Yuka's sister) and swears to save 'those sisters' (Yuka and Miki).",
+  "SPDS is a bare four-letter nonsense word from Miyoshi, said to be useful to Kumano but unrelated to the case. Do not explain it.",
+  "Murooka is 31 and in custody thanks to Jinguji."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "物好き: a person with odd tastes; she wants to analyse everything, even Jinguji is troubled."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This is no time for that'; she has heard the broker was caught."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "油を売る = loaf about",
+   "subtext": "'Is it all right to be goofing off here?'"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She guesses that he does not really want to go to the interrogation."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'There was something, but not as much as hoped.'"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Murooka",
+   "addressee": "Miyoshi",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even the little PCD left was already sold."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "the counterpart (the maker)",
+   "addressee": "Miyoshi",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "All that was learned: the person on the other end is a woman. No name, no details."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": "SPDS (four bare capitals)",
+   "subtext": "A random word-game; keep the letters unexpanded. 076: she says it has nothing to do with the case."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "familiar, subdued",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "被害者の身内 = the victim's family (Yuka's relatives, i.e. her sister)."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "bluff",
+   "register_shift": "flustered",
+   "idiom_or_pun": null,
+   "subtext": "あの姉妹 = Yuka and Miki; an outburst that covers a moment of weakness."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, fond",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Putting on a brave front again.'"
+  },
+  {
+   "line_id": "175",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "美貴ちゃん: Kumano uses a fond -chan; in narration just Miki."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

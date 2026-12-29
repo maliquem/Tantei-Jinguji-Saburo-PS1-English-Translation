@@ -1,0 +1,121 @@
+{
+ "summary": "Two days into the stakeout at Okayasu-gumi, early morning around 8:00. A minibus loads about 20 Asian foreigners; Jinguji wakes Yono and they start tailing it at a distance.",
+ "tone_profile": "Jinguji, first person (ore): patient, wry, a little tense when the bus finally moves.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "setup, patience",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "014",
+   "mood": "sudden excitement",
+   "pacing_hint": "quick dialogue"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "048",
+   "mood": "long boredom then action",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "061",
+   "mood": "resolve",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Jinguji and Yono stake out in the car; Yono sleeps in the passenger seat and is woken.",
+  "Front business is Okayasu World Import.",
+  "About 20 foreigners, mostly Asian, tired faces, board the minibus; they follow it from a distance.",
+  "Boxes 006-014 happen after the bus appears; box ids are not chronological with the examine texts."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji and Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two days have passed since the stakeout began."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'これは一体' = what on earth is this."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mostly Asian foreigners; quote opens 007, continues 008."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sharp intake of breath."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Follow with some distance so they are not noticed."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cigarettes out; unbearable on a stakeout."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He usually stakes out alone; two is easier, though Yono is unused to it."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "空振り = coming up empty",
+   "subtext": "Today again looks fruitless."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'組員らしき男' = a man who looked like a gang member."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

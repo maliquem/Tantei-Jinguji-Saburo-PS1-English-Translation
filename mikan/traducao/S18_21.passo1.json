@@ -1,0 +1,107 @@
+{
+ "summary": "Jinguji (ore) back at the office after Gouzou's warning. Menu/inventory/idle-look texts: phone, desk, cigarettes, pull tab, notebook. He worries about Okayasu-gumi and the smuggling report.",
+ "tone_profile": "First person, Jinguji: dry, short, self-mocking about cigarettes; tired and wary.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "wary, tired",
+   "pacing_hint": "short, opening then menu"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "015",
+   "mood": "dry, idle",
+   "pacing_hint": "short items"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "018",
+   "mood": "pensive",
+   "pacing_hint": "one beat each"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "026",
+   "mood": "dry, practical",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "032",
+   "mood": "tense, restless",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "033",
+   "mood": "flat",
+   "pacing_hint": "single"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Gouzou is the one who warned him; Okayasu will not leave them alone forever.",
+  "He is out of cigarettes again (running gag).",
+  "The smuggling report (密入国のルポ) is unfinished and needs material.",
+  "Yono has not yet called.",
+  "Cell phones are not in use in 1996; he only thinks about buying one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "俺 (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He replays Gouzou's warning (Gouzou, not Gami)."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Waiting for Yono's call; no subject spoken."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "携帯電話 = mobile phone; he is thinking of buying one, not that he owns one",
+   "subtext": "Idle thought, not a plan."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "the desk (机)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wear and tear on the desk; he considers replacing it."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "丘安 (Okayasu)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "泳がせる = let someone roam free while watching them",
+   "subtext": "The gang is only letting them run."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as 027 but with no full stop in the original; plain narration."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

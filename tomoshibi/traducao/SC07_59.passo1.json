@@ -1,0 +1,45 @@
+{
+ "summary": "Jinguji is back in front of Shouka's apartment building. Her landlady Honami is not around and nobody else is there to question. He decides to wait for night and try Shouka's club, or look around, or step inside.",
+ "tone_profile": "Dry, quiet narration; a little restless; short description of the building.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "quiet, idle",
+   "pacing_hint": "short; smoke lines"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0055",
+   "mood": "empty, resigned",
+   "pacing_hint": "short descriptions and a plan for the night"
+  }
+ ],
+ "invariants": [
+  "Honami (the landlady) is not there today; nobody else is around to ask (0044-0045).",
+  "Jinguji's fallback: wait for night and hope for something at Shouka's club (0046).",
+  "The building is fairly new and tidy-looking, in keeping with Shouka's image; similar cute buildings are nearby, popular with women (0047-0050).",
+  "0000 and 0001 are alternative openings (first visit / return)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A man lingering and smoking in front of a woman's building in daylight would look suspicious."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない = resigned 'oh well'; not 'It can't be helped'",
+   "subtext": "クラブ = the club/bar where Shouka works as a hostess."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

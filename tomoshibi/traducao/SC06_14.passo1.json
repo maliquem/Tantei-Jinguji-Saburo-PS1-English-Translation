@@ -1,0 +1,53 @@
+{
+ "summary": "Bar Kasumi. Only the opening and the exit are shown in this sheet; the middle (736 boxes) is already translated. Kasumi starts to say they are still setting up, then recognizes Jinguji; Manami is surprised to see him at this hour. At the exit menu, he leaves the bar with the sisters smiling behind him, or stays because he does not want to go.",
+ "tone_profile": "Warm, relaxed bar scene: gentle hostess courtesy from Kasumi, bright teasing from Manami, Jinguji dry and comfortable.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "warm, surprised",
+   "pacing_hint": "quick back-and-forth greeting"
+  },
+  {
+   "start_line_id": "0739",
+   "end_line_id": "0741",
+   "mood": "wry, reluctant",
+   "pacing_hint": "short farewell and a joking refusal to leave"
+  }
+ ],
+ "invariants": [
+  "Kasumi and Manami are sisters; Kasumi owns the bar. Kasumi says 'Mr. Jinguji'; Manami calls Jinguji by bare name and Kasumi 'Sis'.",
+  "Kasumi's first line is cut off mid-sentence (she was about to say the bar is not open yet).",
+  "0741: it is Jinguji's backside/hips that won't leave, a joke that he wants to stay."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji (unseen at the door)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "準備中 = still getting ready, not yet open",
+   "subtext": "she corrects herself on seeing who it is"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual-friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'at this hour' = earlier than the bar's usual hours"
+  },
+  {
+   "line_id": "0741",
+   "resolved_subject": "Jinguji's body",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腰が...言って聞かない = my hips won't listen / refuse to get up",
+   "subtext": "he does not want to leave"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

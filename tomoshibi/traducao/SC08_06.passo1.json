@@ -1,0 +1,320 @@
+{
+ "summary": "Jinguji at Bar Kasumi the night before leaving for Austria. Kasumi (calm, elegant owner) and her lively younger sister Manami, who mixes up Austria and Australia, react: Kasumi worries, Jinguji brushes it off with 'I've been in worse places in America', Kasumi asks him to come back safe and visit first, Manami demands souvenirs. He declines a drink because tomorrow may start early, buys a pack of Marlboro if he has none, calls this his last day of rest, and leaves for the office.",
+ "tone_profile": "Warm, wry, affectionate bar banter. Kasumi: gentle, polite, concerned, a little teasing. Manami: bright, chatty, comic, unfiltered. Jinguji: easy, dry, fond.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0034",
+   "mood": "warm, easy",
+   "pacing_hint": "greetings and smoking asides"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0087",
+   "mood": "tender, light",
+   "pacing_hint": "descriptions of Kasumi; the Austria news; the worry"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0121",
+   "mood": "comic, bright",
+   "pacing_hint": "Manami's descriptions; the Australia mix-up; souvenirs"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0608",
+   "mood": "relaxed",
+   "pacing_hint": "bar activities (cards etc.), then a warm farewell"
+  }
+ ],
+ "invariants": [
+  "Date: the evening before Jinguji leaves for Austria; he says tomorrow may be early (not certain). He says he is going because of the case; he will go for work.",
+  "Manami says 'Australia' (オーストラリア) by mistake, Jinguji corrects 'Austria' (0068), she then says 'either way I'm jealous' and later jokes about koalas and kangaroos (0116): the pun requires the player to see that Manami mixed the countries; later Jinguji's narration (0117) is dry about being asked for koalas.",
+  "Kasumi (a hostess-owner, Kasumi Amanuma) is Mr. Jinguji's polite hostess; Manami is Kasumi's younger sister (Manami Amanuma) and works the floor (ready ⇒).",
+  "Kasumi speaks to Jinguji politely ('Mr. Jinguji' in address; the voice sheet says 'Mr.'; she uses no title in these lines); Manami calls Jinguji 'Jinguji' and Kasumi 'Sis' (お姉ちゃん).",
+  "Jinguji says that when he was in America he went to more dangerous places (0077): consistent with his New York training.",
+  "0032: 'Today may be my last day of rest' is wry, not a premonition."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "bright, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さん = 'Jinguji' only (decision: no Mr.)"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いつもの場所 = his usual seat"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, polite request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マルボロ = Marlboro"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": "かしこまりました = 'Certainly'",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Over there' = Austria; he hopes for a good bar there"
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "最後の休息日 = last day of rest; wry, because the trip will be tiring or risky"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お暇する = to take one's leave",
+   "subtext": null
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A standard offer of a drink"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual-polite, 'I'll pass'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "遠慮しておこう = I'll pass on that; 'tomorrow may be early' is polite excuse"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "excited, casual",
+   "register_shift": null,
+   "idiom_or_pun": "オーストラリア = Australia",
+   "subtext": "She misheard or mixed up the countries; the joke is on her"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "dry, patient",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'first of all, to be clear' (not 'for now')",
+   "subtext": "Corrects her"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どっちにしても = either way; still jealous"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "gently scolding sister",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reminds Manami this is a business trip"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "soft, worried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "海外 = overseas; 危険 = dangerous"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "easy, dry",
+   "register_shift": null,
+   "idiom_or_pun": "ふっ = soft huff",
+   "subtext": "Reassures her"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "肝に銘じる = take to heart",
+   "subtext": null
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "本当かしら = 'Will you really?', teasing doubt"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pretends she wants him in danger"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "embarrassed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She realises her words sounded like she wanted him in danger"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "よろしくお願いします = here: 'please do (come back well)', not 'nice to meet you'",
+   "subtext": "A soft plea"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Come to us first when you're back"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オーストラリア",
+   "subtext": "Same mix-up in a different branch"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Corrects herself"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お姉ちゃん = 'Sis'"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "wry, fond",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He foresaw her request"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: if it were Australia there'd be koalas and kangaroos; she means it as a laugh"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Anything, as long as it's from you: friendly, not flirtatious beyond the original"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She made him promise without waiting for his reply"
+  },
+  {
+   "line_id": "0602",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi/Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leaving the bar to go back to the office"
+  },
+  {
+   "line_id": "0603",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "行ってきて下さい = go and come back",
+   "subtext": "Wishes a safe trip"
+  },
+  {
+   "line_id": "0606",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fixes the faces of the two contrasting sisters in his mind"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

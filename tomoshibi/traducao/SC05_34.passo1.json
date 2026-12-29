@@ -1,0 +1,68 @@
+{
+ "summary": "Jinguji stands in front of the Alta screen, a Shinjuku crowd spot where he hopes to find witnesses. He buys cigarettes, muses about the crowd, and concludes his hunch was wrong: nobody here can help. Atmosphere and menu text.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Weary, observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "dry, resigned",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0040",
+   "mood": "plain",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0048",
+   "mood": "wry",
+   "pacing_hint": "two plain observations"
+  }
+ ],
+ "invariants": [
+  "No witness or clue is found here; Jinguji abandons the spot.",
+  "Masataka said he had passed through here (0007).",
+  "The Alta screen is a Shinjuku symbol that few locals even look at now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勘 = hunch",
+   "subtext": "his guess about this place failed"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "how many people here live with a dream of the future"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thinking that is a sign he is getting old"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "only tourists look up at the screen now"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

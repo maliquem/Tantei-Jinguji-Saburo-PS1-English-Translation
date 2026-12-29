@@ -1,0 +1,275 @@
+{
+ "summary": "Office hub for the Shouka search days. Jinguji wakes at the office (Masataka is there, anxious), takes spare cigarettes, then plans the day. He gives Youko and Masataka their orders for the day (apartment area, Times Square travel-goods shop, airport, Shouka's room, dates revisited), varying with how far the search has gone and whether they go alone or together. Masataka is questioned about Shouka's trip: shopping, apartment, itinerary 1-7 May, landlady, keys. Jinguji borrows a photo of Shouka. Menu and look/talk boxes for Room, Masataka, Youko, notebook, items, save. Non-linear: target and verb chosen by the player; branches are not read in sequence.",
+ "tone_profile": "Dry first-person Jinguji, tired but resolved, wry about cigarettes. Orders are brisk and fatherly. Masataka is eager, anxious, sloppy-polite and tumbling; Youko is gentle, warm and exact.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "groggy, tense",
+   "pacing_hint": "slow wake-up, then the day's worry sets in"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0090",
+   "mood": "wry, planning",
+   "pacing_hint": "short smoke-line reflections, one idea per box"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0119",
+   "mood": "routine menu",
+   "pacing_hint": "item/notebook boxes and a one-line planning opener"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0285",
+   "mood": "brisk, businesslike",
+   "pacing_hint": "orders in 3-4 box runs, firm but kind"
+  },
+  {
+   "start_line_id": "0286",
+   "end_line_id": "0310",
+   "mood": "determined, fond",
+   "pacing_hint": "send-off, parental humor"
+  },
+  {
+   "start_line_id": "0311",
+   "end_line_id": "0355",
+   "mood": "anxious, tender",
+   "pacing_hint": "Masataka's nerves, short exchanges"
+  },
+  {
+   "start_line_id": "0356",
+   "end_line_id": "0473",
+   "mood": "patient interview",
+   "pacing_hint": "question-and-answer, each topic closes with the photo hand-over"
+  },
+  {
+   "start_line_id": "0474",
+   "end_line_id": "0507",
+   "mood": "observational",
+   "pacing_hint": "Youko look/talk one-liners"
+  }
+ ],
+ "invariants": [
+  "Shouka (Masataka's girlfriend) went on a trip 1-7 May and has not come home or contacted anyone; {v} marks the day count. Do not state where she is.",
+  "Masataka and Shouka have been together only four days (付き合ってまだ四日); he has never been to her room without her and has no key.",
+  "Known leads: Shouka bought a big suitcase at a travel-goods shop inside Times Square (Masataka was there, bored; Jinguji ran into them there); her apartment is Narukozaka Heights, room 201; a florist and a ramen shop are nearby.",
+  "Landlady: kindly old woman, can be nagging, does not live nearby, visits a local shrine often, loves salted kelp (hence the kelp gift item). Masataka met her once. Only Shouka and the landlady are known to hold keys.",
+  "Itinerary is certain: 1 to 7 May, confirmed on a calendar; they promised each other she'd be back that day.",
+  "Jinguji borrows one photo of Shouka for canvassing; Masataka asks for it back.",
+  "To get into the room, ask the landlady (at the apartment or the shrine); Jinguji says to mention his name; Masataka may get in on his own as he knows her.",
+  "Masataka's first investigation: Jinguji instructs him closely, tells him to stay polite, not rush, and call Jinguji or Youko when unsure; evening report back to the office is required.",
+  "Branches differ by day and by who goes: the same errand is given to Youko alone, Masataka alone or both together; 'again' wording applies only where the original says it (second visit to the shop, room, landlady)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "someone's presence in the room (Masataka, revealed in 0003)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji: he fell asleep here while thinking last night",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ようだ = a realization on waking, not a guess",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "{v} is a number: the search is on its {v}th day, i.e. {v} days since Shouka was due home and never contacted anyone",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "tobacco smoke",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紫煙 が身体を疾駆する = smoke racing through the body; poetic, keep short",
+   "subtext": null
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji half-expects Masataka to cause trouble; fond, not harsh"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "the florist near Shouka's apartment may know the landlady too",
+   "subtext": null
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual-warm",
+   "register_shift": null,
+   "idiom_or_pun": "感性に任せる = leaves it to her own sense; 洋子君なら旅行に行く時どうするか = what would Youko do when planning a trip",
+   "subtext": null
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the travel-goods section where Shouka shopped' (旅行用品売り場)"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "ええ、まあ…… = reluctant 'yeah, well…': he was bored and remembers little",
+   "subtext": null
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual-firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "tells a rookie to be courteous and not raise suspicion when asking people"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "デートした場所 = places where he and Shouka went on dates",
+   "subtext": "he may remember something he forgot"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko/Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺からだと言って = say it comes from me",
+   "subtext": null
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子さんのを見て知ってます = he has seen how Youko does her end-of-day report and knows the routine",
+   "subtext": null
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "like a parent sending kids off",
+   "subtext": null
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ええ、その……心配で = he came early because he is worried",
+   "subtext": null
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Youko",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん = Youko calls Shouka by a warm diminutive; render as 'Shouka'",
+   "subtext": null
+  },
+  {
+   "line_id": "0353",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is spiraling: wonders if Shouka ever existed; Jinguji (0355) answers it is overdramatic"
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "トランク = large suitcase",
+   "subtext": null
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そこで神宮寺さんに会いましたよね = they met Jinguji at that shop on an earlier day",
+   "subtext": null
+  },
+  {
+   "line_id": "0396",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一度オレの代わりに祥香を送ってもらいましたよね = Jinguji once saw Shouka home in Masataka's place; room 201",
+   "subtext": null
+  },
+  {
+   "line_id": "0438",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "塩昆布に目がない = the landlady is crazy about salted kelp",
+   "subtext": "Jinguji's 0440 'not useless after all' is a hint to the player (the kelp gift)"
+  },
+  {
+   "line_id": "0453",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "家探し = ransacking, searching a place without permission",
+   "subtext": null
+  },
+  {
+   "line_id": "0482",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手がかりを握っている = holds the only lead",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji goes into the underpass under the wide tracks, looking for the homeless man Masataka nearly bumped into. Smoking asides (no cigarettes, or manners in an enclosed space), the notebook, and a key chain scene: he can show it to Chou and give it away. Then thoughts about Maeda, who sleeps near the West Exit, plus look around, a faded notice, and the exit choice.",
+ "tone_profile": "Dry, quiet, a little wry; warm and courteous with Chou. Short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "idle, wry",
+   "pacing_hint": "short smoking asides"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0051",
+   "mood": "gentle, warm",
+   "pacing_hint": "Chou's slow friendly speech; Jinguji polite, softer than usual"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0074",
+   "mood": "thoughtful, restless",
+   "pacing_hint": "short lines; a thought about Maeda"
+  }
+ ],
+ "invariants": [
+  "Masataka said he bumped into (nearly) a homeless man in this underpass; Jinguji finds no one there at first.",
+  "Jinguji speaks polite desu/masu to Chou; Chou calls him a young man (兄ちゃん) and speaks in a drawn-out friendly way. The key chain was picked up in Shinjuku Central Park and Jinguji says so (公園で拾った).",
+  "Giving the key chain to Chou is optional and ends happily (Chou is delighted); declining is out of politeness, not coldness. Asking to show it again is judged rude by Jinguji.",
+  "Maeda: a homeless acquaintance, tall, widely respected, leader of the city's homeless; he sleeps around the West Exit ({c1} mark on that phrase). Jinguji does not know whether 'Maeda Akihiro' is his real name.",
+  "The notice on the wall is too worn to read."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0028",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly slang",
+   "register_shift": null,
+   "idiom_or_pun": "兄ちゃん = kid / young man",
+   "subtext": "Chou thinks Jinguji does not look like someone who collects cute things."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "polite, kind",
+   "register_shift": null,
+   "idiom_or_pun": "こいつ = the key chain",
+   "subtext": "Compliment to Chou: the key chain would be happier with someone like him."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "うまい事言う = say something nicely put",
+   "subtext": null
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is not sure Maeda Akihiro is his real name; keep that doubt."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "a thought",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "掠める = flit through the mind",
+   "subtext": "Homeless -> Maeda: something nags at him but he does not say what yet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

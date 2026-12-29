@@ -1,0 +1,50 @@
+{
+ "summary": "The West Exit electronics district at night. The lonely computer man may still be there trying to talk to Jinguji. Smoking boxes, notebook/save, surroundings and the man as a target. Same man and same exchanges as in the day version (SC03_50), without Miyoshi.",
+ "tone_profile": "Light, wry city noir; the man is gushing and clingy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "wry",
+   "pacing_hint": "arrival and smoking"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0038",
+   "mood": "neutral",
+   "pacing_hint": "notebook, move on, save, surroundings"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0058",
+   "mood": "light, comic",
+   "pacing_hint": "the man talks about computers"
+  }
+ ],
+ "invariants": [
+  "Same unnamed man as SC03_50: hunting for circuit boards, treats Jinguji as a kindred spirit.",
+  "At night the district is still crowded; Jinguji wonders how many people crowd Shinjuku.",
+  "Fixed series phrases: 'I lit a cigarette' and 'Out of cigarettes' (no-cigarette boxes). Smoking lines are short, wry and different from each other."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shadows of people 'dancing' under neon: image, not a literal dance."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うごめいている = teeming/squirming: a crowd as a living mass."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,54 @@
+{
+ "summary": "Hanazono Shrine by day. Jinguji finds an old woman there (Honami, landlady of Shouka's building, Narukozaka Heights) and tries to question her. She is sweet, vague and unhurried.",
+ "tone_profile": "Quiet, sunny, gently comic; Honami is old-fashioned and rambling.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0062",
+   "mood": "calm",
+   "pacing_hint": "smoking and weather asides"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0094",
+   "mood": "gentle, comic",
+   "pacing_hint": "Honami's lines are slow and warm"
+  }
+ ],
+ "invariants": [
+  "Honami is the landlady of Narukozaka Heights, where Shouka lives; her name comes out in the talk at 0078; Jinguji calls her Mrs. Honami.",
+  "She is in her seventies; the target label says old person (老人) but she is a woman and the narration uses 彼女 for her.",
+  "Jinguji says it is something only she can do; she finds that a little scary.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一人の老人 = an elderly person, gender not given until later",
+   "subtext": "Later lines use 彼女; she is Honami"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Honami",
+   "addressee": "Jinguji",
+   "register_level": "mild, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "いいお天気さん = 'nice weather' with a cutesy さん",
+   "subtext": "Charming old-fashioned phrasing, not a person's name"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Honami",
+   "addressee": "Jinguji",
+   "register_level": "mild, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says it sounds a little scary, half joking"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

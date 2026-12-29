@@ -1,0 +1,97 @@
+{
+ "summary": "Youko stands outside the office building on her way to Bun'ei University. Menu observations (street, office window, variety shop), then a choice of destination: Shinjuku West Exit, In Front of Alta, or back inside the office.",
+ "tone_profile": "Youko narrating in first person: warm, observant, hesitant, soft self-questions, small wry self-observations. Short interior beats; plain words. Quiet street musings, mild pride in keeping the office clean.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "setting off / returning",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "036",
+   "mood": "calm street observation",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "054",
+   "mood": "urgency to be on time",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "081",
+   "end_line_id": "089",
+   "mood": "choosing a destination",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; office = our Jinguji Detective Agency (her possessive, 001).",
+  "The agency has no signboard and does well by word of mouth (016).",
+  "Her one pride: Boss smokes heavily, yet the office is not yellowed by tar; she ventilates and cleans (017-018).",
+  "Window locked, nothing changed since she left (019-023).",
+  "Shop = a newly opened variety/sundries shop with cute small items, she never meets other customers there (025-028). Quiet until nighttime (034).",
+  "Yuka's university is in Shibuya, reached from Shinjuku Station (042).",
+  "Return cases (002-005, 048, 054): she went as far as the university, then came back; she wonders why.",
+  "Choices: 新宿西口 = Shinjuku West Exit (station); アルタ前 = In Front of Alta (detour to the Alta building before meeting Yuka, 087); 中に入る = back into the office (089)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Youko",
+   "addressee": "self",
+   "register_level": "",
+   "register_shift": "",
+   "idiom_or_pun": "我が = 'our', affectionate pride in the agency",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as 002: she turns back after nearly reaching the campus."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤニ = tobacco tar",
+   "subtext": "Quiet pride, humor about Boss's smoking."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shop stays like this until night: not busy by day; hints it opens for night trade or just stays dead."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "髪をかきあげた = she pushes her hair back; a recurring nervous habit (later lines call it a bad habit: 'touching my hair again')",
+   "subtext": "Thinking cue, not flirting; shows she is turning something over. Keep the same wording in every scene it recurs."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-questioning, puzzled: why come back all this way."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

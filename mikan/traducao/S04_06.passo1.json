@@ -1,0 +1,90 @@
+{
+ "summary": "In front of Yodobashi station. Jinguji (narrator) recaps Kuma's job: marijuana sold by foreigners around Shinjuku, police can't sting, he must trace dealers and their hideout as an ordinary citizen. He owes Kuma favors. Destination menu.",
+ "tone_profile": "Dry, businesslike narration with a wry note on owing a favor.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "businesslike, resigned",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "014",
+   "mood": "flat, menu",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "024",
+   "mood": "flat, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "029",
+   "mood": "observational",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "035",
+   "mood": "musing",
+   "pacing_hint": "short, trailing off"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Job: find foreign marijuana (グラス) dealers around Shinjuku, buy to get proof, find their hideout; as an ordinary citizen because police stings draw criticism. Kuma's request is 『例の件』 (the matter we discussed).",
+  "He owes Kuma past favors (カリ) and will repay some here.",
+  "Yodobashi station covers the Shinjuku jurisdiction."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano (as client)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "『例の件』 = 'that matter' (the thing they discussed)",
+   "subtext": "The job is the marijuana dealing."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "the police / those involved",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Known that foreigners are the main dealers, but there is no firm evidence yet."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "カリ = debt/favor owed (leitmotif: kari/kashi)",
+   "subtext": "Pays back part of what he owes Kuma."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "the station",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "所轄 = jurisdiction",
+   "subtext": "029: every problem of Shinjuku lands here."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'外国人の売人か…' = reflecting on Kuma's brief that dealers are foreigners. Reused in other scenes; keep neutral and non-judgmental."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,35 @@
+{
+ "summary": "Searching the bedside lamp and the curtains: nothing.",
+ "tone_profile": "Dry noir narration, short sentences; Jinguji's plain observation of objects, mild self-mockery. Each search ends on a fixed beat of three ellipses ('…', '……', '………') used as the search animation, then the result. Cases (caso n/m) are variants shown on repeat visits; later cases grow impatient or terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "idle thought",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "015",
+   "mood": "patient",
+   "pacing_hint": "search beats then a result"
+  }
+ ],
+ "invariants": [
+  "Jinguji is in Yuka's room (first visit) looking for the pink scrap of paper Miki mentioned (ピンク色の紙切れ, the one with PCD on it). Do not name PCD or its content in these boxes.",
+  "Lamp: she probably used it for reading before bed; room lighting is enough, so he does not turn it on now.",
+  "Nothing behind the curtains."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "室内の明かりだけで十分だ: the room's own light is enough",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

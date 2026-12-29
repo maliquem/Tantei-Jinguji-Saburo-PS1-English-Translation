@@ -1,0 +1,103 @@
+{
+ "summary": "Kumano, narrating, visits Cabaret K's bar owner (an old acquaintance) to ask about Nakai's lost attaché case and finds nothing; he decides to try Central Park. Includes search branches (look, talk, show photo).",
+ "tone_profile": "Kumano voice: gruff, old-fashioned, fatherly; dry plodding detective work with small sheepish humor.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "routine, matter-of-fact",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "010",
+   "mood": "hopeful then deflated",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "031",
+   "mood": "routine",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "050",
+   "mood": "friendly, casual, then disappointing",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Kumano is a veteran cop, first person ワシ, speaks old-fashioned.",
+  "The bar owner knows Kumano and calls him 熊さん (Kuma); Kumano is a regular-ish acquaintance, not a stranger.",
+  "Nakai visited the bar the night before last (一昨日の晩) and was seen holding the attaché case when paying and drinking.",
+  "Nothing but lighter, cigarettes, glasses, watch was left behind; no attaché case. The owner already told Nakai this by phone when he inquired.",
+  "Kumano already knew the case wasn't there (それはわかっとる)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He rarely visits such places but knows this owner through his job."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thought; stammer in existing EN is only a style choice, JP is a plain deduction: not at the bar, so the park."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "bar owner",
+   "addressee": "Kumano",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joking: Kumano shoved a photo in his face without a greeting."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": "bar owner",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speech continues in 035 (open quote carries)."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "bar owner",
+   "addressee": "Kumano (not yet recognized)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "外回り = legwork outside the office",
+   "subtext": "Owner first says they aren't open yet, then recognizes Kumano in 041 and is surprised he is out on foot."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Nakai",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Owner implies Nakai kept the case in his arms the whole time, so it wasn't left here."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "owner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Owner had said the same to a man (Nakai) who phoned asking about lost items."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

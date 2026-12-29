@@ -1,0 +1,63 @@
+{
+ "summary": "Narrator: Youko (watashi). She takes trains to visit Naoya Tsuzaki, who found the unidentified body. He is leashing his dog Puu for a walk and offers to take her to the vacant lot.",
+ "tone_profile": "Youko: warm, observant, soft self-questions, careful not to upset the witness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "polite, hopeful",
+   "pacing_hint": "calm"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "023",
+   "mood": "thoughtful, a little anxious",
+   "pacing_hint": "short musings"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; she is alone (the Boss is not present).",
+  "Tsuzaki is the first discoverer of the body; the dog is Puu.",
+  "She calls him 'Mr. Tsuzaki'; he calls her politely.",
+  "Police have already examined the scene; she expects little."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko",
+   "addressee": "Tsuzaki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She confirms who he is before asking for time."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Tsuzaki",
+   "addressee": "Youko",
+   "register_level": "polite, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He suggests she come along on the walk to the vacant lot."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hopes something might help the Boss's deductions."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Police have probably questioned him heavily; she worries about annoying him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

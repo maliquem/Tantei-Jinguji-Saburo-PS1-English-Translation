@@ -1,0 +1,29 @@
+{
+ "summary": "Orders for Youko: dealers, Miyoshi, trace Nirasaki's taxi (Joutou Taxi), stake out his home, Asami Wharf.",
+ "tone_profile": "Jinguji's dry first-person menu voice: each order is a short label plus his one-line private comment.",
+ "beats": [
+  {
+   "start_line_id": "SC16_35/0000",
+   "end_line_id": "SC16_35/0017",
+   "mood": "practical, wry",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "Nirasaki's taxi company is Joutou Taxi (情東交通).",
+  "Staking out Nirasaki's home is too dangerous for Youko: Jinguji refuses to let her.",
+  "Asami Wharf: find what Nirasaki and his men were doing there; second order digs deeper."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC16_35/0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot let Youko do something this dangerous (trailing off)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

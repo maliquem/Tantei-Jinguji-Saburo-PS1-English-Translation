@@ -1,0 +1,75 @@
+{
+ "summary": "Character files of Satoshi Iwatani (Yuuwa Trading) and Katsuyuki Matsuoka (karaoke box clerk).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Satoshi Iwatani: 29, Jan 20, type A, Yuuwa Trading International Planning. Katsuyuki Matsuoka: 28, Oct 1, type B, karaoke box clerk.",
+  "Iwatani: from Saitama; German literature at a private Tokyo university; taught himself conversational German; graduation trip to Germany; first at Maruoki Trading sales (top of his section); at Yuuwa Trading he handles German-speaking deals in International Planning marketing; mild, serious, liked by seniors and juniors; since Masataka joined they are a known pair: 'where there's Iwatani, there's Yagi'. Keep him warm and plain: the file hints at nothing darker.",
+  "Matsuoka: from Tokyo, lives in Mitaka with parents and younger brother; failed college entrance, quit prep school for nightlife; a friend's arrest for assault broke up the group; freeter, current karaoke box is his sixth job, plus traffic control and tissue handouts; popular with women; wavering over the manager's offer of a full-time job."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "取り引き = deal; German-speaking markets"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Iwatani and Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コンビ: a duo",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "coworkers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "岩谷のいるところ八木あり: 'where there's Iwatani, there's Yagi'",
+   "subtext": "Masataka (Yagi) follows Iwatani everywhere"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Matsuoka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "六軒目: his sixth karaoke place; 交通整理 = traffic control at construction sites"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

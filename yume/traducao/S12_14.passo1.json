@@ -1,0 +1,127 @@
+{
+ "summary": "Noda returns from searching and reports that the other man seems to have fled by car; the youths come back with a Polaroid of the dealer and customer, to Kumano's delight. They return to the station for the interrogation.",
+ "tone_profile": "Tired and relieved; comic with the youths; warm toward Noda.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "tense",
+   "pacing_hint": "report"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "031",
+   "mood": "wry",
+   "pacing_hint": "looks and searches"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "055",
+   "mood": "comic, upbeat",
+   "pacing_hint": "reward gag, Polaroid reveal"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "095",
+   "mood": "dry",
+   "pacing_hint": "mustache, notebook and photo items"
+  },
+  {
+   "start_line_id": "096",
+   "end_line_id": "108",
+   "mood": "resolved",
+   "pacing_hint": "short; heading back"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "Noda speaks stiffly and uses 自分; he says 'Inspector Kumano' (熊野さん).",
+  "The dealer fled by car; the customer is in custody.",
+  "The Polaroid shows the dealer on the right and the customer on the left.",
+  "The youths took the Polaroid themselves; Kumano forgot to give them beef bowl money."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": "Noda's 自分 = 'I'",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda is barely out of breath; Kumano envies his youth."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Noda",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda blames himself for losing the other man; Kumano says it wasn't only his fault."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "すいません = sorry (apology for failing)."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Inspector Kumano, could it be you…' (you caught one)."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Youth",
+   "addressee": "Kumano",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": "金一封 = cash envelope",
+   "subtext": "Youth assumes Kumano is handing over a reward; 046 refers to the photo."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Youth",
+   "addressee": "Kumano",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even for this, just beef bowls?' (holding up the photo)."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youth",
+   "addressee": "Kumano",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They always carry a Polaroid camera."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Youth",
+   "addressee": "Kumano",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tell the police brass about us (for a reward)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,85 @@
+{
+ "summary": "Kumano narrates, canvassing the west part of Center Gai (street stalls, mostly accessories) at night. Menu looks at people, the crowd, the stalls; mustache lines; the notebook and the photo; showing the photo to passersby, who all say no. Choices to move on.",
+ "tone_profile": "Kumano alone: grumbling, self-deprecating, a bit lost among the young, then resolved. Passersby are casual and brush him off.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "wry, daunted",
+   "pacing_hint": "short menu lines, a sigh, then a pep talk to himself"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "034",
+   "mood": "worried, stubborn",
+   "pacing_hint": "mustache then short thought"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "059",
+   "mood": "dry, flat",
+   "pacing_hint": "polite question, curt answer; caso 5 has a long hesitant pause"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "077",
+   "mood": "neutral",
+   "pacing_hint": "menu choices and one-line travel narration"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano; Center Gai West is an entertainment area with many street stalls, mostly accessories (skull rings, eyeball rings).",
+  "It is night; he feels conspicuous as a middle-aged man.",
+  "The photo shows the third missing person, still young. Nobody here recognises her.",
+  "Kumano wonders whether Noda has found anything.",
+  "Same Japanese place names get the same English everywhere: Center Gai Entrance / East Side / West Side / Shibuya Downtown (繁華街)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おじさん = he calls himself 'an old guy / middle-aged man'",
+   "subtext": "Self-mocking; he sticks out in Center Gai at night."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ニンゲン written in katakana",
+   "subtext": "Wry, detached 'nothing but humans everywhere' tone."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kumano",
+   "addressee": "passersby",
+   "register_level": "polite, plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite with strangers; 049 and 051 casual-short; answers are offhand."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "passerby",
+   "addressee": "Kumano",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long pause and halting 'I don't… know': evasive or uneasy. Do not explain why."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original drops the 'to' particle; translate as the same sentence as 068 and 075."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

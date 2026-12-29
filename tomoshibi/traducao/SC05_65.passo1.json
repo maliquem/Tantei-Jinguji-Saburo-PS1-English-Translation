@@ -1,0 +1,106 @@
+{
+ "summary": "Jinguji stops at the underground ticket gate of Shinjuku Station, having lost his man, and phones Masataka to call off the decoy operation. Smoking asides (no smoking in the station), the ticket gate, restroom and station worker. He talks to the station worker (who remembers the 1 May commotion in the restroom when two young men ran out) and takes him to the restroom.",
+ "tone_profile": "Dry, brisk on the phone, mildly comic with the smoking urge. The station worker is polite and earnest.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "deflated, practical",
+   "pacing_hint": "phone call, then wry smoking asides"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0073",
+   "mood": "idle",
+   "pacing_hint": "menu looks and small decisions"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0104",
+   "mood": "light, cooperative",
+   "pacing_hint": "polite exchange with the station worker, a wry narration line"
+  }
+ ],
+ "invariants": [
+  "Date of the commotion: 1 May (５月１日), in the restroom near here; two young men ran out of it (Masataka and the attacker). Masataka had mentioned a station worker who came to look.",
+  "The station worker remembers it because it looked suspicious, not because it was a big commotion; he says commotions are everyday at a station.",
+  "The branches distinguish first meeting and repeat meetings; do not write 'again' where the box is the first-meeting line.",
+  "Whether the station worker is present at the ticket gate depends on the day; he is always the same man.",
+  "Jinguji never smokes in the station; he buys cigarettes at a kiosk 'for later'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'first of all', not 'for now'",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼 = the station worker, in the case where Jinguji has no more questions."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The only people drawing attention are those who forgot to adjust the fare and get stopped by the gate."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "station worker",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お恥ずかしい所をお見せしちゃって = I'm embarrassed you saw me like that",
+   "subtext": "He is embarrassed about how he behaved at the previous meeting."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "station worker",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ふっ = a small amused breath, not a laugh at him."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "station worker",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "日常茶飯事 = an everyday matter",
+   "subtext": "0090-0091 continue in one speech: he says he might have forgotten the 1 May incident if Jinguji had come later."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "station worker",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "この間の = that thing from the other day",
+   "subtext": "He recalls it only now."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "付き合いのいい = obliging, game",
+   "subtext": "Wry: maybe he just wants to skip work."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

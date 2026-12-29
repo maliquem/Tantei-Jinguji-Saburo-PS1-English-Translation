@@ -1,0 +1,36 @@
+{
+ "summary": "Daytime at Ichibangai: Jinguji buys cigarettes, comments on how colorful the signs look by day and how few people know Kabukicho in daylight.",
+ "tone_profile": "Dry, observant; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0050",
+   "mood": "flat, wry",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "It is daytime; Ichibangai is in Kabukicho."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even he would not come here by day unless on a case."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "the signs",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Every sign dresses up sweet temptations to pull in customers."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

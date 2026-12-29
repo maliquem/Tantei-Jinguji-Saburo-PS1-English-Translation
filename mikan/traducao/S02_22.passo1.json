@@ -1,0 +1,50 @@
+{
+ "summary": "At the pier Somchai asks whether the samples have been tested. Yono says no, and Somchai is disappointed; he asks to be told the results later.",
+ "tone_profile": "yono: awkward, apologetic; Somchai: hopeful then dejected.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "setting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "013",
+   "mood": "hopeful question",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "041",
+   "mood": "awkward admission",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The sample has not yet been tested; Yono admits it haltingly.",
+  "Somchai wants to hear the result when it arrives."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Greeting continues in the next box (011), as in S02_18/012."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Yono",
+   "addressee": "Somchai",
+   "register_level": null,
+   "register_shift": "Stammering 'い、いや…' shows embarrassment.",
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

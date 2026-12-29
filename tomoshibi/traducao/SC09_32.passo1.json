@@ -1,0 +1,78 @@
+{
+ "summary": "Night outside Hotel Astoria. Jinguji arrives (first time, or again), smokes or doesn't, and may enter. Menu: surroundings, the neon sign, entrance (the door bears a password), flags (silly options of taking or climbing them).",
+ "tone_profile": "Tired, dry, slightly self-mocking night narration; Kabukicho memories and fatigue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "tense, focused",
+   "pacing_hint": "short lines; time pressure is repeated"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0050",
+   "mood": "observational, tired",
+   "pacing_hint": "descriptions; entry choice"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0061",
+   "mood": "wry, exasperated",
+   "pacing_hint": "flag actions end in Jinguji scolding his own fatigue"
+  }
+ ],
+ "invariants": [
+  "Time: night; little of the day is left. Iwatani is not at the hotel in the variant where Jinguji is leaving; the trail is not cold.",
+  "The spare cigarettes are at the Bauers' house.",
+  "A password {c2}MFSR{c0} is written in a corner of the door: copy letter by letter (MFSR); Jinguji is too tired to think about it.",
+  "The hotel's neon sign reminds him of Kabukicho."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Typo: 日本とこ事の = 日本とこの.",
+   "subtext": "Air quality differs from Japan; he did not notice by day."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "陽炎: heat haze, a wavering shadow.",
+   "subtext": "Iwatani's trail wavers like a mirage."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Password MFSR is wrapped in {c2}...{c0}; keep as is, do not explain."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji (to himself)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Player tried to take down a flag; he scolds himself for the silly idea."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "よしんば: even if (it were reachable).",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

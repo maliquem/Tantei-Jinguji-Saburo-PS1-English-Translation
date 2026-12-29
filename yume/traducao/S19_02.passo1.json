@@ -1,0 +1,41 @@
+{
+ "summary": "Kumano in the Interrogation Room, still stalling before leaving for the hospital: the silence of the room, the desk he has kicked many times, the chair where suspects sit, and doubts about his duty. He keeps telling himself the hospital comes first.",
+ "tone_profile": "Kumano narrating: gruff, reflective, dry humor about the kicked desk.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "self-reproach",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "027",
+   "mood": "grim, reflective",
+   "pacing_hint": "look boxes; 020-025 weighty, plain"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "073",
+   "mood": "restless",
+   "pacing_hint": "menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The room is the interrogation room at Yodobashi Police Station; he conducts the questioning here.",
+  "He has kicked this desk countless times (a habit); it is rickety (010). Tone: comic, affectionate.",
+  "Everything in this scene is stalling: 'the hospital comes first' repeats."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "the room",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不気味の一言につきる",
+   "subtext": "'Eerie, in a word'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

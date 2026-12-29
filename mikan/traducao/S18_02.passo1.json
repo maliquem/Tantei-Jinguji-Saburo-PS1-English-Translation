@@ -1,0 +1,60 @@
+{
+ "summary": "Narrator: Jinguji. Having left the Meiji-gumi after the short talk with Gouzou, he looks around, picks up an old-style pull tab, and decides to go see Kuma because Imaizumi's news worries him: the serial murders are back to square one. Choosing to visit the Kanto Meiji-gumi again is refused as an imposition.",
+ "tone_profile": "Dry, observant, slightly uneasy; Shinjuku skyline contrast",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "pensive",
+   "pacing_hint": "short, then destination choice"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "031",
+   "mood": "wry, descriptive",
+   "pacing_hint": "look-around: skyscrapers vs people at their feet; Meiji-gumi history"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "040",
+   "mood": "uneasy, thoughtful",
+   "pacing_hint": "short; he spots something, then thinks of Imaizumi's news"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he was out of cigarettes and regrets not bringing more from the office.",
+  "The pull tab found here is an old-style type and is added to his pull tab count.",
+  "Kanto Meiji-gumi stays in Shinjuku only (Gouzou's policy).",
+  "He decides to go to Kuma first because of what Imaizumi said."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "024",
+   "resolved_subject": "the Meiji-gumi yakuza",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ショバ = turf (street word, like シマ)",
+   "subtext": "the narrator admits it sounds contradictory that yakuza keep order"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior exclamation",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he spots something on the road (the pull tab, picked up in the item branch 011)"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ふりだしに戻る = back to square one",
+   "subtext": "the serial murder case, as Imaizumi inferred"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

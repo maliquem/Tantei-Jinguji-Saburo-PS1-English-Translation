@@ -1,0 +1,78 @@
+{
+ "summary": "Youko, narrating, in the underpass. Introduces Maeda as leader of the underpass homeless and the unwritten rule that newcomers present themselves to him. Before she can act, a commotion at the exit: young men are beating an elderly man; she resolves to stop them, and a familiar voice (Jinguji) behind her says 'What's all the fuss?' and she cries 'Boss!!!'.",
+ "tone_profile": "Youko: soft, observant, then alarmed; builds to a sudden entrance.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "somber, curious",
+   "pacing_hint": "slow exposition"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "017",
+   "mood": "tension rising",
+   "pacing_hint": "build to the voice behind her; 016 is spoken by Jinguji, 017 by Youko"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "041",
+   "mood": "worried, watchful",
+   "pacing_hint": "Look boxes in order of case within each target"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Maeda is the leader of the underpass; he has left his past behind.",
+  "Box 016 has no speaker plate but is Jinguji; 017 is Youko answering 'Boss!!!'.",
+  "The victim is an elderly man (appears again in S03_11); attackers are several youths.",
+  "Look boxes 024-026 and 029-031 repeat the same text."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "newcomers",
+   "addressee": "Maeda",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hearsay (そうで): newcomers always show their face to Maeda; this is an unspoken rule."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wonders whether she, too, as a 'resident' of the underpass, must present herself to Maeda: playful self-question."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and the crowd",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Familiar voice behind her = Jinguji; casual, easy, dry."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The word 'homeless' cannot dismiss these lives; keep respect."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "several youths",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An older man is being roughed up; she is alarmed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

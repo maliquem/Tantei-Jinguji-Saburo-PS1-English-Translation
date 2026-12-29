@@ -1,0 +1,91 @@
+{
+ "summary": "Washizawa of the Meiji-gumi told Jinguji of a punk who matches the attacker's look. Jinguji recalls the look, the man (Isozaki) and his link to the gang (Nirasaki's errand boy), and decides he cannot yet name the culprit; he will check Isozaki.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0010",
+   "mood": "reflective",
+   "pacing_hint": "set-up, aimed attack"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0023",
+   "mood": "testing his memory",
+   "pacing_hint": "the look and the lookalike"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0035",
+   "mood": "testing his memory",
+   "pacing_hint": "the name and the link to the Meiji-gumi"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0046",
+   "mood": "cautious",
+   "pacing_hint": "who is the culprit, answers rejected as too hasty"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0073",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Masataka was attacked in the Shinjuku Station restroom by someone. This was an attack aimed at Masataka (0008: he was chased persistently). Wrong: a random attack (0015 'just bad luck').",
+  "Washizawa of the Kanto Meiji-gumi told Jinguji about a man who matches the attacker's look (0009). Look options: Mao suit and nunchaku / camouflage and a chain / stand-collar uniform and school cap / biker jacket and helmet; resemblance options: singer Hikaru Koshikawa / actor Masahiko Sawamura / politician Shunji Saitou. Right options not confirmed; keep labels.",
+  "Name of the man: Hatayama / Isozaki / Hamazaki / Soejima. The text points to Isozaki (0044, 0046). Hamazaki is a false option.",
+  "His link to the Meiji-gumi: Mizuno's underling / Washizawa's relative / Nirasaki's errand boy (the man is Nirasaki's tool). Washizawa said it was a personal tie, not a link to the gang itself (0033); Jinguji dislikes that the culprit may be tied to someone he knows.",
+  "Who is the culprit so far: can't say yet (right, 0042). Wrong: Nirasaki (possible, but even Isozaki has not been checked, 0044); Isozaki (likely, but only a similar look so far, 0043); Washizawa and Soejima (a baseless snap judgement, 0045).",
+  "Tomorrow he will look into Isozaki: without finding and questioning him he cannot even suspect him (0046).",
+  "Nirasaki here is the Meiji-gumi's 韮崎 (kanji). Say nothing that links him to any other 'Nirasaki'; keep him as vague as the original.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He suspects that the excitement over new information is muddling his memory of the look."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Washizawa (said so)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man has a personal tie to someone in the Meiji-gumi, not to the gang as such; 顔見知り = an acquaintance (of Jinguji)."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一枚噛んでいる = has a hand in it, is involved",
+   "subtext": null
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察も商売あがったりだ = the police would be out of business",
+   "subtext": "Mocking himself for naming a culprit on a hunch."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

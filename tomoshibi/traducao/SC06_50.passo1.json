@@ -1,0 +1,148 @@
+{
+ "summary": "Late at night on the shuttered shopping street behind Mitsukoshi, Jinguji talks with Mizuno. The talk covers Meiji-gumi's ban on guns, brokers turned away by Imaizumi, Mizuno's two men (Soejima and Shima), and small talk about cooking, a puppy and Reversi. Jinguji suspects Nirasaki once took an interest in a Fulkian broker's gun deals and decides to look into a link to the smuggling.",
+ "tone_profile": "Mizuno is warm, hearty, blunt, with western-Japan speech; Jinguji is friendly and thoughtful. Narration is quiet and concrete.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "quiet street, light smoking murmurs",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0092",
+   "mood": "neutral menus, then Jinguji works out a hunch about Nirasaki and guns",
+   "pacing_hint": "terse items; the reasoning builds line by line"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0109",
+   "mood": "closing, movement and scenery",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0172",
+   "mood": "warm, earnest talk with Mizuno about the Meiji-gumi's code and guns",
+   "pacing_hint": "conversational, with Mizuno's rolling speech"
+  },
+  {
+   "start_line_id": "0173",
+   "end_line_id": "0210",
+   "mood": "friendly small talk, then a lingering unease about Nirasaki",
+   "pacing_hint": "light, then reflective"
+  }
+ ],
+ "invariants": [
+  "Place: the shuttered shopping street behind Mitsukoshi at night; a coffee shop is the only lit window.",
+  "Mizuno says Meiji-gumi forbids guns; other yakuza still sell them on the sly. Brokers sometimes try to sell to the Meiji-gumi and Imaizumi turns them all down.",
+  "Mizuno's boss (the old man) has told him to cooperate with Jinguji; Mizuno had earlier been angry and Jinguji apologizes.",
+  "Jinguji's reasoning, flagged as his own speculation without proof: two or three years ago Nirasaki took interest in a Fulkian broker's gun deal; if that interest never ended he could now be smuggling guns on his own, which would explain the hostility Jinguji felt from him over Masataka's attack.",
+  "Jinguji decides to look into a link between Nirasaki and gun smuggling and to hear Youko's report at the office first.",
+  "Mizuno has two men, Soejima (steady for his age) and Shima (a stubborn lunkhead). They usually hang around Kabukicho or the East Exit (color-tagged). Shima is Mizuno's man, not Nirasaki's.",
+  "Mizuno's small talk: he has taken up cooking; a buddy (ツレ) just got a puppy; they play Reversi.",
+  "Keep Mizuno's honorific for Imaizumi: Mr. Imaizumi."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつもの奴 = his usual brand",
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reacts to the word 'broker' that Mizuno just used."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "friendly, polite-ス",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks if Jinguji is tailing someone."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A joke at the stereotype that detectives are always tailing people."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Meiji-gumi's rules each exist for a reason that many other yakuza do not understand."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect, respectful",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = the old man (the boss)",
+   "subtext": null
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He apologizes for having made Mizuno angry on an earlier occasion."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect, polite",
+   "register_shift": null,
+   "idiom_or_pun": "ご随意に使ってやってつかあさい = use them however you like, please (western dialect)",
+   "subtext": null
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": "ボンクラ = lunkhead",
+   "subtext": "Said fondly."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": "ツレ = buddy",
+   "subtext": null
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants quiet to sort his thoughts about Nirasaki's interest in guns."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

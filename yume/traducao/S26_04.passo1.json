@@ -1,0 +1,202 @@
+{
+ "summary": "Outside the apartment, Miki stops, overwhelmed. Jinguji tells her what he and Youko learned today: Murooka was only a pawn, and the true culprit must be a woman who knew Kawashima's feelings for Yuka and has chemistry skills, which points to Associate Professor Kyouko Oomori. Miki resolves to stop wallowing. Branching thoughts and menus follow.",
+ "tone_profile": "Miki's first-person thoughts: shaky, then resolved. Jinguji explains patiently, in short plain sentences, casual with her.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "dread, loneliness",
+   "pacing_hint": "slow, short"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "029",
+   "mood": "serious, steady",
+   "pacing_hint": "Jinguji speaks in measured steps"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "110",
+   "mood": "attentive, a bit lost",
+   "pacing_hint": "deduction explained step by step; branches by choice"
+  },
+  {
+   "start_line_id": "111",
+   "end_line_id": "131",
+   "mood": "determination",
+   "pacing_hint": "brief exchange, hopeful end"
+  },
+  {
+   "start_line_id": "132",
+   "end_line_id": "219",
+   "mood": "doubt turning into resolve",
+   "pacing_hint": "ear-touch thoughts; menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Jinguji and Youko re-investigated today (026) and have a prime suspect: Kyouko Oomori, associate professor in Yuka's lab (087-088).",
+  "Murooka (arrested dealer) was only a pawn acting on someone's orders; he did the staging of the murder-suicide (021-022); Miki already knew this from Kumano (025).",
+  "Culprit conditions (from Murooka's interrogation): a woman; someone who knew Kawashima liked Yuka (otherwise the staging would have been impossible); possibly a chemistry expert if she makes PCD herself. Wording in 059-083 must be the same on all choice branches.",
+  "The staging: Yuka made to seem to have killed Kawashima and herself. Kawashima had been rejected and kept pestering her; the culprit made it look as though his persistence was blackmail, not affection, so Yuka could plausibly have snapped (073-078).",
+  "Jinguji says it is likely but not certain that Oomori is the culprit; open questions: why she turned to drugs, why Yuka, and who the man who trashed Miki's flat is and how he fits (113-118). Do not link him to Ishizuka here.",
+  "Yuka is hospitalized (050 住人は入院): her flat's windows are dark. If Oomori admits her lie and PCD is obtained, Yuka will surely be saved (121). PCD stays as three bare letters.",
+  "Kuma (Kumano) is expected at the office (124); the MO disk still needs analysis (126).",
+  "Miki has heard of Oomori as a teacher close to Yuka (172)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Miki; イシヅカみたいな人 = a person resembling Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The spot where she saw the fleeing figure."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji's eyes",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "透明 = clear, unreadable",
+   "subtext": "Cannot tell whether kind or stern."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "噛んで含めるように = explaining slowly, spelling it out",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "室岡 = Murooka, the arrested PCD dealer",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "駒 = pawn",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Murooka, doing what 'a certain person' told him",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "心中に偽装 = staging Yuka and Kawashima as a murder-suicide. The orderer stays unnamed and without gender until 059."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "the person who moved Murooka",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep neutral until 059; 真犯人 = the real culprit."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence: she is thinking of what she did not tell him (the Ishizuka resemblance)."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "the true culprit",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time the culprit is called a woman."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Kawashima",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He kept stalking Yuka despite rejection; the culprit made it look like blackmail."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "the culprit",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If she makes PCD herself, she must know chemistry; a hypothesis ('予想される')."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "大森京子 = Kyouko Oomori",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time the name is given to Miki; she is Yuka's associate professor (助教授)."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Oomori",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Likely, not proven."
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Oomori",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "嘘を認め = admits her lie (an earlier denial); PCD itself, to wean Yuka off it, is the key to saving her."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "熊さん = Kuma",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "偽装殺人 = staged murder (the murder-suicide)",
+   "subtext": null
+  },
+  {
+   "line_id": "168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "尻を叩かれる = being spurred on",
+   "subtext": "He treats her as a grown-up."
+  },
+  {
+   "line_id": "172",
+   "resolved_subject": "大森助教授 = Associate Professor Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki has only heard of her as a teacher on good terms with Yuka."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

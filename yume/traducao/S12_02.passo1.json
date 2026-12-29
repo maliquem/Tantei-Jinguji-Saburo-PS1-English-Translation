@@ -1,0 +1,176 @@
+{
+ "summary": "Superintendent Ishizuka of Headquarters briefs Yodobashi: two PCD addicts died today, PCD kills whether one keeps using or stops, the serial disappearances are very likely linked, and a task force opens at Yodobashi. Afterwards Noda blames himself for losing the dealer, Jinguji phones about PCD and Yuka's memo, and Ishizuka coldly tells Kumano no more mistakes.",
+ "tone_profile": "Ishizuka: low, short, contemptuous, rough. Kumano: bluster then wounded. Noda: stiff, guilty, clipped. Dry tension, no jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "grim briefing",
+   "pacing_hint": "each of Ishizuka's lines is a separate blow"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "032",
+   "mood": "uneasy, evening",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "069",
+   "mood": "guilt, shared blame, then humiliation",
+   "pacing_hint": "the call from Jinguji is brief; the Ishizuka exchange is cold and short"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "104",
+   "mood": "resolve",
+   "pacing_hint": "notebook items are short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Ishizuka is Superintendent (警視) Keigo Ishizuka of Headquarters; Kumano is Inspector (警部). Ishizuka addresses Kumano as 'Inspector'.",
+  "Briefing facts: two PCD addicts confirmed dead today; likely cause: brokers wary of the police, so PCD is hard to get; PCD kills whether you keep using or stop; unknown how many regular users; if the brokers slip away, more will die; the link between the serial disappearances and PCD is strong at this point; task force at Yodobashi starting today.",
+  "Keep ブローカー = broker and 売人 = dealer as two different words.",
+  "The dealer (室岡) escaped earlier through Kumano and Noda's failure (034, 071). Ishizuka has 'heard the rumors' about Kumano; do not say what they are.",
+  "Jinguji phoned and told Kumano that Yuka Nagata, the woman he is looking for, left a memo reading PCD before she disappeared. Kumano starts to tell Noda, then sees Ishizuka and stops: Ishizuka hates private detectives. Keep the break-off at 052.",
+  "Noda's 'self-blame' and Kumano's 'we share the blame' are the emotional core: Noda straight, no hints."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the station chief",
+   "addressee": "staff",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is introducing Ishizuka; 001 hands him the floor."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Ishizuka",
+   "addressee": "the staff",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "ＰＣＤ中毒患者 = PCD addicts (users who died)",
+   "subtext": null
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Ishizuka",
+   "addressee": "the staff",
+   "register_level": "blunt, rough",
+   "register_shift": null,
+   "idiom_or_pun": "代モン = 'stuff / goods' (rough 代物)",
+   "subtext": "'A damned nuisance of a drug: keep using or quit, you die.'"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda is still brooding about 'the other day', when the dealer got away."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ishizuka looks people over as if appraising goods."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, choked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Because I let him get away…': the unfinished sentence is the point."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "scolding, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "バカモン = 'you damn fool'",
+   "subtext": null
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji saw PCD on the news and called Kumano about it."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The memo: Yuka Nagata left a memo reading PCD before vanishing. The lead is not in Ishizuka's briefing, and Jinguji is shaken (049)."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "startled, breaking off",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sees Ishizuka and stops. Keep the abrupt cut."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He deliberately gives only the topic, not details, with Ishizuka nearby."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Kumano",
+   "addressee": "Ishizuka",
+   "register_level": "formal 'watashi'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano greets him politely and is cut off."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "curt, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "警部 = Inspector (his rank)",
+   "subtext": "'Inspector Kumano, right? I've heard rumors.'"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "名誉挽回 = clearing one's name",
+   "subtext": "'I don't expect you to redeem yourself, but no further mistakes.'"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The dealer (Murooka) got away on their watch; Kumano vows to make it up."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

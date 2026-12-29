@@ -1,0 +1,130 @@
+{
+ "summary": "Kumano searches in front of Alta for Murooka. He sees Youko slip into a back alley, apparently hunting the broker herself, and fears for her. He blames himself for handing out photos and blames Jinguji for letting her do something so dangerous.",
+ "tone_profile": "Kumano's narration: anxious, urgent, with fatherly worry for Youko; short abrupt thoughts.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "tense, watchful",
+   "pacing_hint": "crowd, short observation boxes"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "039",
+   "mood": "alarmed",
+   "pacing_hint": "fast beats: he spots Youko, realizes the danger, blames himself"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "079",
+   "mood": "anxious, impatient",
+   "pacing_hint": "short thoughts; he cannot wait"
+  },
+  {
+   "start_line_id": "109",
+   "end_line_id": "147",
+   "mood": "resolute",
+   "pacing_hint": "choosing a destination, brief inner lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. He is in front of Alta (Shinjuku) looking for Murooka, as Chou said.",
+  "He sees Youko go into the back alleys; he concludes she is searching for the broker (Murooka) herself and that it is dangerous.",
+  "Kumano gave Jinguji two photos of Murooka by mistake (he meant one; see S19_10/063); he blames himself.",
+  "Kumano has dealt with desperate people before; that is why he fears for her.",
+  "PCD is being reported on the screen on Shinjuku every day."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Youko, who is searching for the broker alone; the box is the same in two cases."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "老人 = Chou; 奴 = Murooka."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブローカー = broker",
+   "subtext": "He fears Youko is also searching for Murooka; this is his guess, not fact."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "追いつめられた人間の怖さ = how dangerous cornered people are",
+   "subtext": "A drug dealer cornered by police is a danger."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "写真を二枚渡しさえしなければ",
+   "subtext": "He blames himself for handing out the photos so Youko could get hold of one."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unclear chance: probably the chance to find Murooka; do not specify."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シマ = turf",
+   "subtext": "Murooka may have moved his turf."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts the mustache gesture, then breaks off: no time."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already got Chou's information at the West Exit, so no need to go back."
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji (in thought)",
+   "register_level": "angry, worried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He blames Jinguji, assuming he sent Youko; not confirmed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

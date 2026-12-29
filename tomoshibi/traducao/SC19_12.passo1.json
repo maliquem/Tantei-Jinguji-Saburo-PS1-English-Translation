@@ -1,0 +1,127 @@
+{
+ "summary": "Kumano, as host, introduces himself with comic vanity, then sets up the case he solved: a courier for a drug ring, Hiroshi Sawada, who knew he was being tailed and kept contacting the organization anyway.",
+ "tone_profile": "Bluster and self-parody from a fatherly cop, then storytelling with growing indignation; ends sheepish. Puzzle-host clarity under the jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "boastful, jokey",
+   "pacing_hint": "self-introduction, tries to ramble, gets nudged to the question"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0027",
+   "mood": "storytelling, indignant",
+   "pacing_hint": "case background, building heat, sheepish stop"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0029",
+   "mood": "brisk",
+   "pacing_hint": "turn to the photos"
+  }
+ ],
+ "invariants": [
+  "Sanzou Kumano, 55 this year, born 11/25 (Sagittarius). Matches his profile card in SC20_01.",
+  "Self-titles are jokes: 'everybody's idol, Lovely Kuma' (ラヴリー熊さん); SC19_16 has 'Pretty Kuma' (プリチー熊さん). Keep the pair parallel.",
+  "He picks one of his many solved cases for the player to solve.",
+  "Narration (— boxes 0014-0027) is Kumano telling the story in his own gruff voice, past tense, no quotation marks.",
+  "Case facts: the police were chasing a huge drug-trafficking ring that used its own way of contacting members and always slipped away at the last moment. They caught one man, the ring's go-between: Hiroshi Sawada, 28, 'officially' (一応) jobless.",
+  "They did not arrest him at once because that would not solve the root problem. A tipster had told them that THAT day Sawada would contact the organization by some means. The plan: follow that contact to the hideout and sweep up the whole ring.",
+  "Sawada noticed the tail and knew his every move was watched, yet he kept contacting the ring. He even made suspicious-looking moves on purpose, several times, to throw the police off. So the decoys in the photos are deliberate.",
+  "Kumano has photos of that day and will walk through Sawada's day with the player."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ラヴリー熊さん = Lovely Kuma",
+   "subtext": "Vain idol parody in katakana-English; keep the self-flattery."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "スィート射手座 = sweet Sagittarius",
+   "subtext": "Birthday 11/25 is Sagittarius; the 'sweet' is the joke."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pretends to be hurt that the player does not care about him; 'つれないのぉー' = how cold of you."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'そんなにせかさんでも' = no need to rush me; he gives in with 'わかった、わかった'."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'麻薬密売組織' = drug-trafficking ring."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "the ring",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'用いていたようで' is Kumano's hedge about the ring's own contact method; do not make it 'it seems' everywhere."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'連絡係' = liaison/go-between for the ring."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'一応無職' = nominally unemployed."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'タレコミ屋' = informant/tipster."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふもっ",
+   "subtext": "His tic, here a throat-clear after ranting; 'Hmph' family, as in the pre-filled 'Hmph?' of SC19_20."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

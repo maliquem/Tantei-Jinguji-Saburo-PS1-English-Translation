@@ -1,0 +1,45 @@
+{
+ "summary": "Shopping street near the East Exit: busy by day, a mere thoroughfare at night; he buys cigarettes, looks at the closing street and the one coffee shop still open (same code on the menu).",
+ "tone_profile": "Idle, urban, gently wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0040",
+   "mood": "idle",
+   "pacing_hint": "opening (day or night), smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0049",
+   "mood": "quiet",
+   "pacing_hint": "surroundings, coffee shop, streetlight"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000 is the daytime version, 0001 the night version.",
+  "0042-0043: most shops are closed; only the coffee shop in front is still open.",
+  "0046-0047: the menu shows a four-letter code, same text as SC08_39/0058-0059. Four-letter code in {c2}…{c0} is a bonus-menu password: copy letter by letter in ASCII capitals, never explain or translate it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつもの奴 = my usual brand",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rhetorical 'is it only me?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

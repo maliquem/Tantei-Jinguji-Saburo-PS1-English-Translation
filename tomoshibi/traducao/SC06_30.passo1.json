@@ -1,0 +1,56 @@
+{
+ "summary": "Imaizumi's room again. He has checked his old schedule and found that a European broker did approach him: a Fulkian, about two and a half to three years ago, who pushed guns. He suggests Mizuno remembers more. Jinguji thanks him, offers a cigarette (declined: the old man is quitting), and looks at the crystal ashtray.",
+ "tone_profile": "Courteous, steady; small comic moments around smoking and the ashtray.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0071",
+   "mood": "businesslike",
+   "pacing_hint": "short beats; Imaizumi shows a little pride"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0179",
+   "mood": "cooperative",
+   "pacing_hint": "answers come slowly and carefully"
+  }
+ ],
+ "invariants": [
+  "Imaizumi found the broker in his old schedule: a Fulkian, met once about two and a half to three years ago, very persistent, then said to have gone to Shibuya.",
+  "Fulkia is a small country surrounded by Italy, Austria and Slovenia.",
+  "Mizuno remembers such things better; Jinguji will ask him.",
+  "Imaizumi asks if the new-model handgun comes through that broker's route; Jinguji says it is not settled and promises to tell him.",
+  "The boss is quitting smoking, so Imaizumi has quit; Jinguji is glad he did not smoke at Gouzou's.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0031",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = the old man (Gouzou)",
+   "subtext": "Declines out of loyalty to the boss"
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "水野 = Mizuno, one of the Three"
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers the crystal ashtray as a gift; Jinguji declines in a wry joke at himself"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

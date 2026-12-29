@@ -1,0 +1,41 @@
+{
+ "summary": "Kumano narrates the moment of verification: he steels himself to confirm Youko's death, remembers her warm smile, then sees the body and realizes with a jolt that it is not Youko. He shouts so to Jinguji, who stares; both wonder why this girl had Youko's pass holder.",
+ "tone_profile": "Kumano: slow dread breaking into a sharp, repeated denial; short lines, a rush of relief and confusion.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "grieving, dread",
+   "pacing_hint": "slow, with ellipses"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "015",
+   "mood": "shock turning to certainty",
+   "pacing_hint": "repetition accelerates"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "022",
+   "mood": "bewildered",
+   "pacing_hint": "same as the end of S35_03"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The body is not Youko; he sees it himself at 010-015.",
+  "Lines 016-021 are identical to S35_03/012-017; Jinguji's reaction at 018-022 matches that scene too.",
+  "The girl carried Youko's pass holder; neither man knows who she is."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Triple 'No!' building: keep the repetition."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

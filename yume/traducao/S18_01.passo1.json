@@ -1,0 +1,57 @@
+{
+ "summary": "Miki in Yuka's room: the neat, frozen room, a dent in the wall from a book she threw in a fight, and her longing for the phone to ring with news. Some branches end with a phone ringing and Miki hoping it is Yuka (the call from Kumano comes in S18_02).",
+ "tone_profile": "Miki narrating: lonely, pleading, childlike. Short lines, ellipses as pauses, a few cracking exclamations.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "hopeful then hollow",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "020",
+   "mood": "regretful, tender",
+   "pacing_hint": "dent in the wall is a small sharp guilt beat; 010-011 jump: she thinks she hears Yuka"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "046",
+   "mood": "lonely, pleading; phone-ringing branches urgent",
+   "pacing_hint": "042-046 fast, exclamations"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "064",
+   "mood": "listless",
+   "pacing_hint": "menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The room is Yuka's; Miki lives in the same apartment (S18_00 is her own room).",
+  "The wall damage: Miki, angry, threw a book she had borrowed (from Yuka) at the wall in a quarrel. 008-009 is her regret; keep who threw what.",
+  "In 011 Miki thinks she hears or sees Yuka and cries out; it turns out nothing is there (a false alarm; text shows no actual return).",
+  "In the phone-ringing branches (042, 044, 046, 061, 064) the phone is ringing now and she hopes it is Yuka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka",
+   "register_level": "casual, childish with her sister",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spoken aloud, calling out: 'Sis' (お姉ちゃん), not the thought-form 'Yuka'."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "the empty room",
+   "addressee": null,
+   "register_level": "casual thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bare room seems to erase even the feel of Yuka's life there."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

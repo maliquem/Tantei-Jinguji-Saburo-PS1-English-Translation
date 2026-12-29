@@ -1,0 +1,93 @@
+{
+ "summary": "Deduction after searching Iwatani's home. Found: dozens of new-model handguns in an aluminum case (same as Nirasaki's gun) so Iwatani is in the smuggling with Nirasaki; and, on a bookshelf, his diary with odd pages containing only dates and names: Shouka Matsuzawa (5/{v}, the day she was pushed and badly hurt), Yoshino Kusama (2/12), Miki Fujino (11/23 last year), Sachiko Suda (5/4 last year). Meaning of the pages: crime victims and the dates the crimes happened (not travel companions, not women he met, not bodies and dates found). The diary was written by the culprit. Conclusion: the Austrian Nirasaki is Iwatani, Sachiko, probably Kusama and Fujino also his victims. New questions remain: how did Iwatani and Nirasaki meet; is there a link between four cases and gun smuggling; what do the four women have in common. Next: work with Youko to find Nirasaki's gang.",
+ "tone_profile": "Grave and cold; cautious inference. A chill when he imagines a man logging the days he killed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "methodical",
+   "pacing_hint": "guns found; the diary choice"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0034",
+   "mood": "methodical",
+   "pacing_hint": "the page content, with wrong branches"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0058",
+   "mood": "methodical",
+   "pacing_hint": "what the pages mean; wrong branches argue by evidence"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0083",
+   "mood": "grave, uneasy",
+   "pacing_hint": "culprit conclusion, open questions, next step"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0104",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Diary; Only Dates and Names; Crime Victims and Dates; The Culprit in the Cases. Wrong: The TV, Drugs, A Date from Three Years Ago, A Photo Pasted In, Nothing Written, Travel Companions and Dates, Women He Met and the Dates, Bodies and Dates Found, Searching for Those Women, Investigating the Cases.",
+  "Dates: Shouka 5/{v}; Kusama 2/12; Fujino last year 11/23; Sachiko last year 5/4. The names come in this order.",
+  "Sachiko was killed about a year ago and her body was found 'just yesterday' (昨日) at Asami Wharf; so the pages are dated by the day of the act, not the day found.",
+  "Shouka's date is the day she was pushed and badly hurt; Iwatani took her for dead.",
+  "Iwatani had frequented Shouka's club before the trip (witness testimony), so the page date is not the day they met.",
+  "No place names or case details on the pages, only names and dates: that is why it reads as a culprit's log.",
+  "Jinguji had asked Kuma for the warrant on a hunch (ヤマを張って)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong-branch line: 'did I really ask Kuma to stretch things and get the warrant, only to be vague about what I found?'"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Iwatani's diary",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "５月{v}日",
+   "subtext": "Month fixed (May), day variable. Same as the dates below: write it 5/{v}."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Argument against 'bodies and dates found': Sachiko's body was found yesterday, but her page has last year's date."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The page is the victim's name written on the day he killed."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤマを張る",
+   "subtext": "Played a hunch and it paid off beyond expectations."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

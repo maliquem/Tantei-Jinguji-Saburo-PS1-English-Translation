@@ -1,0 +1,59 @@
+{
+ "summary": "They wander the mountain roads, many forks, give up and head back; lost, they find lights of a settlement and decide to ask directions.",
+ "tone_profile": "Jinguji, first person (ore): tired, a bit self-reproaching. Yono relieved.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "fading hope",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "013",
+   "mood": "relief",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "035",
+   "mood": "routine",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The bus is completely lost.",
+  "The light belongs to a house; they need directions and warmth."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "尾行どころの騒ぎじゃない",
+   "subtext": "Tailing is no longer the issue; they might not get back at all."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worried about getting home."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Blames his own fatigue for losing the tail at the last moment."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

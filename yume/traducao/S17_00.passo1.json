@@ -1,0 +1,114 @@
+{
+ "summary": "Youko alone at the office, worried about Yuka (missing four days). Miki phones: Yuka was found at Nishiyama General Hospital. Youko tells Jinguji and sets out.",
+ "tone_profile": "Youko: gentle, anxious, short trailing sentences; relief at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "066",
+   "mood": "anxious, lonely",
+   "pacing_hint": "slow, trailing thoughts"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "091",
+   "mood": "urgent",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "092",
+   "end_line_id": "106",
+   "mood": "frantic, then calm",
+   "pacing_hint": "Miki's rush, Youko steadies her"
+  },
+  {
+   "start_line_id": "107",
+   "end_line_id": "134",
+   "mood": "relieved, determined",
+   "pacing_hint": "phone to Jinguji, then decision"
+  }
+ ],
+ "invariants": [
+  "Youko narrates (I); 先生 in narration = the boss.",
+  "Four days since Yuka vanished.",
+  "Jinguji left before noon to investigate PCD; the ashtray is empty.",
+  "Yuka was found; Miki heard by phone from the police; she only caught the hospital: Nishiyama General Hospital near Yuka's university.",
+  "Youko answers the office phone, not her cell phone.",
+  "Youko tells Jinguji; he says he will go at once.",
+  "Youko does not yet know Yuka's condition."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = the boss."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shown after the news: Yuka has been found."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worrying is not bringing Yuka back; she wants to act."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Already contacted Jinguji, so no need to call; the hurry is to the hospital."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "police",
+   "addressee": "Youko",
+   "register_level": "casual, panicked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お姉ちゃん = Miki's sister Yuka; the police phoned Miki."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rattled, she got only where the hospital is, not Yuka's condition."
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お願いします = please come / please go there."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お願いします = please go too."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

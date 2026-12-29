@@ -1,0 +1,70 @@
+{
+ "summary": "Jinguji opens the closet in Nirasaki's room and finds a handgun in a travel suitcase; it matches the new-model gun Miyoshi described.",
+ "tone_profile": "Tense, controlled; the find lands hard.",
+ "beats": [
+  {
+   "start_line_id": "SC17_14_0000",
+   "end_line_id": "SC17_14_0018",
+   "mood": "the closet",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "SC17_14_0019",
+   "end_line_id": "SC17_14_0042",
+   "mood": "the suitcase and the gun",
+   "pacing_hint": "tight, the discovery"
+  },
+  {
+   "start_line_id": "SC17_14_0043",
+   "end_line_id": "SC17_14_0082",
+   "mood": "suits and closing the closet",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Inside a small travel suitcase: one handgun, black, small, dull gloss, finely made (copies are usually crude).",
+  "The Kanto Meiji-gumi forbids handguns, so a gun here means Nirasaki is involved in gun dealing.",
+  "He does not know yet if it is a modified gun or the new-model handgun; on a repeat look it strongly matches Miyoshi's description.",
+  "Closet holds several dark suits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_14_0027",
+   "resolved_subject": "Kanto Meiji-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The organization bans guns: owning one here breaks house rules."
+  },
+  {
+   "line_id": "SC17_14_0028",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dealing in guns (売買): buying and selling."
+  },
+  {
+   "line_id": "SC17_14_0034",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Never heard of this type of gun."
+  },
+  {
+   "line_id": "SC17_14_0044",
+   "resolved_subject": "suits",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The dark suits feel as oppressive as Nirasaki himself standing there."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

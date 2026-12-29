@@ -1,0 +1,68 @@
+{
+ "summary": "In the warehouse district of Asami Wharf. Smoking monologues, menus, looking at the warehouses, with Jinguji concluding it was probably a wasted trip; back to the wharf or stay.",
+ "tone_profile": "Dry, a little deflated; empty industrial quiet under a cloudless sky.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "wry",
+   "pacing_hint": "arrival; smoking lines; doubt about this place"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0038",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save menus"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0049",
+   "mood": "dry",
+   "pacing_hint": "the warehouses; back to the wharf or stay"
+  }
+ ],
+ "invariants": [
+  "Jinguji thinks the place is too obvious to hide smuggled guns (0009, 0042) and probably a mistake (0011, 0043).",
+  "0042 'the guns that that Nirasaki smuggled' is his working assumption, not a proven fact.",
+  "0045 repeats the 'Return to the wharf?' prompt (= SC06_72/0065). Targets: Surroundings, Warehouses, Wharf; choices Go Back / Don't Go Back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ここは我慢するしかなさそうだ: 'no choice but to do without here'; no 'It can't be helped'",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雲一つない青空のキャンパス: the sky as a blue canvas for the smoke, a small poetic image",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'いかにも' = it looks exactly like the kind of place you'd expect (for hiding things), so there is likely nothing; his reasoning is that it is too obvious"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの韮崎 = 'that Nirasaki', slightly sardonic, assuming he'd be clever; 'smuggled guns' is Jinguji's hypothesis"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

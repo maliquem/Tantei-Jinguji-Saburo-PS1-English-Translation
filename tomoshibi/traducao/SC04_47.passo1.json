@@ -1,0 +1,64 @@
+{
+ "summary": "Night version of the East Exit scene with Mizuno. Shops are closed; only the coffee shop is lit. Same conversation as SC04_43.",
+ "tone_profile": "Dry noir; quiet late evening; Mizuno warm, dialect.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "calm",
+   "pacing_hint": "dusk or night; Mizuno still here"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0029",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking beats; Mizuno is straightforward"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0056",
+   "mood": "light",
+   "pacing_hint": "closed shops, coffee shop, Mizuno"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0109",
+   "mood": "warm, earnest",
+   "pacing_hint": "same conversation as SC04_43"
+  }
+ ],
+ "invariants": [
+  "All invariants of SC04_43 apply to the shared lines.",
+  "Only the coffee shop is lit; Jinguji thinks of coming with Youko when there is no case (0048-0052)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calmer than in the daytime."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shinjuku's night air has its own smell; stronger with a case; he's probably the only one who notices."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "噂に違わぬ = just as rumored",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

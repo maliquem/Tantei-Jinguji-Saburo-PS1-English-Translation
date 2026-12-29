@@ -1,0 +1,49 @@
+{
+ "summary": "Memory card system messages: save, load, copy and delete flows with their errors and confirmations.",
+ "tone_profile": "Polite system text (desu/masu).",
+ "beats": [
+  {
+   "start_line_id": "SC18_02_0000",
+   "end_line_id": "SC18_02_0058",
+   "mood": "system prompts",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Text is PS1 system text; terms: Memory Card, Memory Card Slot 1/2, Save, Load, Copy, Delete, block.",
+  "Saving one new game needs one free block.",
+  "Load prompt asks where to play from: Continue from Save Point, Start of This Chapter, Stop.",
+  "Warnings: do not remove the memory card while saving, loading, copying or deleting.",
+  "Line 0058: press Confirm or Cancel to go back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC18_02_0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No memory card inserted in slot 1."
+  },
+  {
+   "line_id": "SC18_02_0027",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks where in the story to resume the data."
+  },
+  {
+   "line_id": "SC18_02_0051",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original uses leading full-width spaces on lines 2 and 3; they are layout, not meaning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,295 @@
+{
+ "summary": "Daytime visit to Kasumi's bar before opening hours. Kasumi is cleaning when Jinguji drops in; he sits at his usual place. Many short branches: smoking lines (out of cigarettes, lighter out of oil), the notebook and menu boxes, small talk with Kasumi (the apologizing gag, her sister Manami asleep, the cleaning question with a Dislike/Like choice, coffee with long silences, a worried 'don't overdo it'), cards, the kept bottle, and leaving.",
+ "tone_profile": "Quiet, intimate, gently teasing. Kasumi is courteous and soft-spoken, a little playful; Jinguji is off duty, easy and slightly awkward. Silences carry the feeling; nothing is ever spelled out.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "surprised, warm",
+   "pacing_hint": "Kasumi's startled welcome, then short narration of the unexpected daytime visit"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0035",
+   "mood": "relaxed, small domestic details",
+   "pacing_hint": "short smoking and lighter lines; each branch stands alone"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0062",
+   "mood": "reflective, fond",
+   "pacing_hint": "notebook entry and looking-at-Kasumi descriptions, plain and measured"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0112",
+   "mood": "playful, affectionate",
+   "pacing_hint": "light banter; the apology gag and the cleaning joke need quick, even timing"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0135",
+   "mood": "tender, hesitant",
+   "pacing_hint": "slow; silences are beats, not gaps"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0364",
+   "mood": "neutral, menu and bar business",
+   "pacing_hint": "cards, bottle, other targets"
+  },
+  {
+   "start_line_id": "0365",
+   "end_line_id": "0374",
+   "mood": "calm, a little reluctant",
+   "pacing_hint": "short goodbye or staying on"
+  }
+ ],
+ "invariants": [
+  "It is daytime and the bar is not open yet; Kasumi was in the middle of cleaning when he arrived. Nobody normally comes at this hour.",
+  "In the talk branch where Kasumi laughs, Jinguji has been saying he is sorry again and again (the 'sumanai / warui na' lines). Kasumi points this out and he starts to say sorry once more, breaks off and says 'Ah'. Every one of his earlier lines in that branch (0067, 0070) and the cut-off 0074 must use a plain 'sorry' so the joke lands.",
+  "Cleaning choice: 'Dislike' is his honest answer (he is calmer in a mess). In the 'Like' branch he is bluffing; Kasumi offers to take him up on it, he looks alarmed, and he admits she can always tell he is lying. Make the bluff and the admission clear.",
+  "Kasumi says Jinguji sometimes stops coming for a while, so a visit at an odd hour is welcome. This is a gentle reproach, not anger.",
+  "Manami is Kasumi's younger sister; she went out drinking last night with friends from junior college and is still in bed. Kasumi's 'am I not enough company?' is teasing and he denies it.",
+  "Cigarettes: Marlboro. In one branch Kasumi keeps a pack under the counter for him; in another his Zippo is out of oil and she lights the cigarette with a match and lets him keep the matchbook.",
+  "In the coffee branch Kasumi starts to say something ('Um, Mr. Jinguji'), then drops it. Never say what it was.",
+  "Kasumi tells him not to push himself too hard (about his work). He says he knows."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kasumi, cleaning, who has not yet seen who is at the door",
+   "addressee": "an unseen early visitor",
+   "register_level": "polite shop-keeper",
+   "register_shift": null,
+   "idiom_or_pun": "'The shop isn't ... yet' trails off: we are not open yet",
+   "subtext": "She is about to turn the customer away; 0001 is the moment she recognizes him"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gently surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'At this hour' means daytime, well before opening"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, low-key",
+   "register_shift": null,
+   "idiom_or_pun": "bare greeting, no apology yet",
+   "subtext": "He is a little embarrassed to have shown up at this hour"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'sudden rare guest' is Jinguji joking about himself",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "'standing around talking is awkward' is a set phrase for 'please sit down'",
+   "subtext": "She invites him in without any fuss"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She noticed he was out of cigarettes before he asked; she keeps his brand for him"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji (his Zippo)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Zippo oil has run out",
+   "subtext": null
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She strikes the match and holds it to his cigarette herself: a small intimate gesture, keep it literal"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'warui na' = apologetic thanks, 'sorry, that helps'",
+   "subtext": null
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels bad taking up her time while she was cleaning"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual but uses the formal verb for 'take my leave'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He offers to go so as not to be in her way"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "soft, feminine-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Cleaning can be done any time': she would rather have his company"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji (stops coming)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'suddenly stops coming' for stretches",
+   "subtext": "Gentle reproach: she misses him when he is away, so today is fine by comparison"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'you keep saying sorry' refers back to his earlier sorry lines",
+   "subtext": "She apologizes for laughing while pointing out he apologizes constantly"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "He starts 'Is that so? Sorry I...' and stops mid-word",
+   "subtext": "He catches himself doing it again; 0075 is his 'Ah'"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "'Am I not enough company for you?' (she uses a formal word for 'not enough')",
+   "subtext": "Playful fishing because he asked after Manami; his 0084 is a denial"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A joke: 0090 confirms she is kidding"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "'so you really don't like cleaning' (the word 'after all' reacts to his earlier answer)",
+   "subtext": "Leads into the Dislike/Like choice"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'Believe it or not'",
+   "subtext": "He is bluffing to look good; 0106 and 0107 expose it"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, playful",
+   "register_shift": null,
+   "idiom_or_pun": "'you made an oh-no face'",
+   "subtext": "She noticed his alarm at the offer to help"
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "'I see through everything about you' then 'I'm a scary woman'",
+   "subtext": "Playful, with real warmth"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, coaxing",
+   "register_shift": null,
+   "idiom_or_pun": "'I was just about to make you coffee'; 'one cup's worth of time'",
+   "subtext": "She asks him to stay a little longer"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'If you put it that way, I can't leave'",
+   "subtext": "He is glad to be asked and says so indirectly"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to say something; 0128 she lets it drop. Do not guess what it was"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, worried",
+   "register_shift": null,
+   "idiom_or_pun": "'don't do anything reckless' (about his detective work)",
+   "subtext": "Real concern, said quietly; he answers 'I know'"
+  },
+  {
+   "line_id": "0374",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Since I'm here anyway'",
+   "subtext": "He decides to stay and talk a bit longer"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

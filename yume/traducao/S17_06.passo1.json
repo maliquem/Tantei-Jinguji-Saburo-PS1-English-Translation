@@ -1,0 +1,158 @@
+{
+ "summary": "Back at the office Youko, leaning on Jinguji and Kumano, asks to join the search for the broker. Kumano says the faked murder-suicide clears Yuka, gives Jinguji a Polaroid of Murooka and is called away with Noda. Jinguji agrees to take Youko along.",
+ "tone_profile": "Youko: relieved, shaky, grateful. Jinguji: terse, quietly kind. Kumano: heavy but fatherly; Noda: stiff and formal.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "relieved, shaky",
+   "pacing_hint": "Youko arrives, reads Jinguji"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "077",
+   "mood": "grave",
+   "pacing_hint": "Kumano and Noda; Polaroid"
+  },
+  {
+   "start_line_id": "078",
+   "end_line_id": "113",
+   "mood": "tender",
+   "pacing_hint": "comfort, Kumano's news, long silence"
+  },
+  {
+   "start_line_id": "114",
+   "end_line_id": "158",
+   "mood": "resolved",
+   "pacing_hint": "interior; exits"
+  }
+ ],
+ "invariants": [
+  "Youko narrates.",
+  "Kumano suspects the murder-suicide is faked: Yuka is probably not the culprit, the broker is surely involved, Yuka is caught up via PCD if the broker is the culprit.",
+  "Kumano says he does not know where Murooka is; Murooka took the risk of the faking and is either shielding someone or being used: keep 'someone' vague.",
+  "Polaroid shows two people; the one on the right is Murooka (PCD key).",
+  "Jinguji tells Youko to get ready and go out with him.",
+  "Noda is polite to Kumano, brisk, reluctant; play him straight."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After lecturing Miki to be strong, she herself leans on Jinguji."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already got a Polaroid from Kuma."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He must have been too flustered to give Youko one."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "手段 = a means of catching the broker."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asking if Jinguji has worked out his thinking."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴 = Murooka; the faking of the murder-suicide."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone, gender unknown; do not hint."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "irritated",
+   "register_shift": null,
+   "idiom_or_pun": "repeating Noda's words",
+   "subtext": null
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Faking = the murder-suicide may be staged."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 = the one behind the incident (not Yuka)."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一枚噛む = to have a hand in it",
+   "subtext": "The broker is certainly involved."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders how Yuka came to know PCD at all."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "怖じ気づいた = lost your nerve, 'got cold feet'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,135 @@
+{
+ "summary": "Inside the Asahi Industries office, Jinguji (narrator) speaks with the gruff but kind factory president and then with Yan. Yan, a Murson worker who came on the same boat as Sorada, says they both still owe money to a yakuza broker named Maehara, who pressed Sorada repeatedly for payment before he died. The president asks Jinguji not to drag Yan in any further; Jinguji agrees and thanks both. Jinguji concludes the hint is 'a yakuza broker' and decides to ask Fuurin (Gouzou).",
+ "tone_profile": "Warm, dry noir; first person, past tense. The president is gruff, plain-spoken, kindly; Yan speaks simple broken English with dropped articles and short sentences, dignified, never comic (katakana mix in the original). Jinguji is polite to both.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "gloomy but lively",
+   "pacing_hint": "descriptions, menus, item and cigarette text"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "036",
+   "mood": "observant, sympathetic",
+   "pacing_hint": "short observations of staff and Yan's fear"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "054",
+   "mood": "tense, guarded",
+   "pacing_hint": "Yan's halting answers; president steps in"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "073",
+   "mood": "wry, introspective",
+   "pacing_hint": "cigarette branches and first meeting with the president"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "089",
+   "mood": "protective, humane",
+   "pacing_hint": "president pleads for Yan; Jinguji yields"
+  },
+  {
+   "start_line_id": "090",
+   "end_line_id": "094",
+   "mood": "reflective",
+   "pacing_hint": "short cigarette branch lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Past tense in narration.",
+  "The president is the gruff owner/president of Asahi Industries (speaker tag 社長).",
+  "Yan and Sorada came from Murson on the same boat; both still owe money to the broker, Maehara, a yakuza broker.",
+  "Maehara repeatedly demanded money from Sorada before his death.",
+  "The fee to come to Japan was 5,000,000 yen (500万).",
+  "The president asks Jinguji not to involve Yan further; Jinguji agrees and will investigate on his own.",
+  "The usable hint is 'yakuza broker'; Jinguji will ask Fuurin (Gouzou) next."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yan",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Careful, formal opening with a frightened witness."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Yan",
+   "addressee": "Jinguji",
+   "register_level": "broken Japanese in katakana/hiragana mix, 'desu/masu'",
+   "register_shift": null,
+   "idiom_or_pun": "同じ船 = the same boat; they sailed together",
+   "subtext": "Both came by ship, i.e. smuggled in together; also a shared-fate sense."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Yan",
+   "addressee": "Jinguji",
+   "register_level": "broken Japanese, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not know the cause of the murder; he only reports that Maehara demanded money from Sorada several times."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Yan",
+   "addressee": "Jinguji",
+   "register_level": "broken Japanese, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We paid Maehara to come to Japan'; 'broker' means a smuggler's agent."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": "ダンナ = affectionate form of address ('boss/guv')",
+   "subtext": "Calls Fuurin Gouzou 'Fuurin no danna' as a friendly, slightly wry nod."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "president",
+   "addressee": "Yan (over intercom)",
+   "register_level": "gruff, imperative",
+   "register_shift": "softens to Jinguji in 073",
+   "idiom_or_pun": null,
+   "subtext": "Speaks into PA equipment on the desk; tells Yan to switch off his lathe. Then offers Jinguji a seat and tea."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "president",
+   "addressee": "nobody in particular",
+   "register_level": "gruff, colloquial ('mitee na')",
+   "register_shift": null,
+   "idiom_or_pun": "詐欺みてぇな話 = sounds like a swindle",
+   "subtext": "He means charging 5 million yen just for getting here."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "president",
+   "addressee": "Jinguji",
+   "register_level": "gruff, colloquial",
+   "register_shift": null,
+   "idiom_or_pun": "なんのため聞いてんのかしんないけどさ = I don't know why you're asking, but",
+   "subtext": "Wary but not hostile; says Jinguji's name to remember it."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": "president",
+   "register_level": "polite with casual 'ore'",
+   "register_shift": "drops formal 'watashi' for 'ore'",
+   "idiom_or_pun": null,
+   "subtext": "Admits he was thoughtless and yields."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

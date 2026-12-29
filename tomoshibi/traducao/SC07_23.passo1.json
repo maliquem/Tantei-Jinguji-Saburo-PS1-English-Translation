@@ -1,0 +1,168 @@
+{
+ "summary": "Jinguji enters Iwatani's apartment with Kumano and searches. Very bare, tidy living room, rich furnishings; the private room has the evidence: a handgun and a diary. Branches: Kumano's reaction, conversation about the gun and the diary, Jinguji's thanks, the choice to leave.",
+ "tone_profile": "Tense, procedural; Kumano fatherly and bluff, Jinguji dry and grateful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "tense",
+   "pacing_hint": "entrance, smoking musings tied to the search"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0046",
+   "mood": "neutral",
+   "pacing_hint": "notebook, deduction prompts"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0063",
+   "mood": "neutral",
+   "pacing_hint": "save, room and sofa looks; unsettling tidy room"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0076",
+   "mood": "warm",
+   "pacing_hint": "leaving with thanks to Kumano"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0111",
+   "mood": "businesslike",
+   "pacing_hint": "Kumano and Jinguji talk; handgun found; diary"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0117",
+   "mood": "decisive",
+   "pacing_hint": "search the private room"
+  }
+ ],
+ "invariants": [
+  "A handgun was found in Iwatani's private room: proof of his gun smuggling.",
+  "Iwatani's diary hints that he attempted to kill Shouka; no certain proof.",
+  "The living room is nearly empty and tidy; the room shows no life.",
+  "Kumano waits for the police squad; Jinguji put everything back so the police can search; Kumano's cleverness with the warrant was based on Jinguji's hunch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "strict security does not stop him now; the real work begins"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ミッシングピース = the missing piece (katakana loanword)",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he lights a Marlboro since he cannot think without one"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "gruff, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'why thank me now? let's go'"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he stays so Jinguji does not run into the squad"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "they exchange a look at the barren room"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤマが当たる = the hunch hit; ヤマ = lead/case",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the Shouka case suspect; evidence is only a diary hint"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouka's case and the gun smuggling must be linked somewhere"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he could not plausibly have found it all in such a short time; the squad must search too"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "むほっ = Kumano's chuckle; 'flattering me here of all places'",
+   "subtext": null
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano staked it on Jinguji's hunch and it was right"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "why would Iwatani smuggle guns? motive still unclear"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

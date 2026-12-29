@@ -1,0 +1,103 @@
+{
+ "summary": "Jinguji, narrating, searches around Alta for Murooka. Boxes vary with how long he has waited. He finally spots Murooka (the man in the photo) slipping from the Alta crowd into an alley toward the nightlife district; the wrong-direction boxes are him realizing he lost him.",
+ "tone_profile": "Jinguji: tense, impatient, terse, swearing under his breath; looks and cigarette boxes are single thoughts.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "061",
+   "mood": "straining to spot him",
+   "pacing_hint": "very short, repetitive scanning"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "083",
+   "mood": "impatient waiting",
+   "pacing_hint": "one thought per cigarette"
+  },
+  {
+   "start_line_id": "084",
+   "end_line_id": "128",
+   "mood": "grim",
+   "pacing_hint": "item boxes"
+  },
+  {
+   "start_line_id": "129",
+   "end_line_id": "167",
+   "mood": "urgent",
+   "pacing_hint": "move menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Chou (the old man) said Murooka should appear in front of Alta.",
+  "In 033-036 he sees Murooka push through the Alta crowd into the alley; 016, 024, 037, 038 and 159-167 are the same pursuit when the player looks or goes elsewhere: Murooka went toward the nightlife district.",
+  "The PCD news plays on the big screen daily (040); Jinguji hates sensational coverage (042).",
+  "Phone stays off while tracking (098-102)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji (to himself)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong place: Murooka has already gone into the alley toward the nightlife district. Self-rebuke."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "繁華街 = busy entertainment district",
+   "subtext": "Not the word Kabukicho; the choice menu uses Kabukicho for the same direction (159)."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He mutters Murooka's full name, Takeshi Murooka."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt about whether the man will really turn up (repeats 021)."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "振り出しに戻る = back to square one",
+   "subtext": null
+  },
+  {
+   "line_id": "152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why not West Exit: he already got what he needed from the old man."
+  },
+  {
+   "line_id": "167",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He left the station area for the nightlife district."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

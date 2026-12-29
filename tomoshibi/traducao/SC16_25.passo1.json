@@ -1,0 +1,17 @@
+{
+ "summary": "Order menu stub: only the Leave-It-to-Youko order is filled; other slots empty.",
+ "tone_profile": "Empty slots.",
+ "beats": [
+  {
+   "start_line_id": "SC16_25/0000",
+   "end_line_id": "SC16_25/0011",
+   "mood": "none",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "Only Youko's Leave It to Youko is present; slots 0006-0011 are empty and need no translation."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

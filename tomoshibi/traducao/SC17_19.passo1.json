@@ -1,0 +1,117 @@
+{
+ "summary": "Jinguji searches Iwatani's shelf: books, notebooks, CDs, a clock, and his diary with pages holding only a date and a woman's name.",
+ "tone_profile": "Methodical, then unsettled by the diary.",
+ "beats": [
+  {
+   "start_line_id": "SC17_19_0000",
+   "end_line_id": "SC17_19_0034",
+   "mood": "books and what they say about him",
+   "pacing_hint": "wry"
+  },
+  {
+   "start_line_id": "SC17_19_0035",
+   "end_line_id": "SC17_19_0211",
+   "mood": "repeat looks, CDs and clock",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "SC17_19_0212",
+   "end_line_id": "SC17_19_0270",
+   "mood": "the diary",
+   "pacing_hint": "slowly rising dread"
+  },
+  {
+   "start_line_id": "SC17_19_0271",
+   "end_line_id": "SC17_19_0388",
+   "mood": "diary repeats",
+   "pacing_hint": "same beats"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Paperbacks: recent bestsellers and a guide to good restaurants in Tokyo: an ordinary young salaryman.",
+  "Pocket-size books: how-to books on presentations and marketing, plus a few healing-type psychology and self-help books; titles like 'Forgiving Yourself', 'Psychology of Healing', 'Self-Improvement'.",
+  "Notebooks and big books: a world map, photo books of mountains around the world, and Iwatani's diary; Iwatani likes mountains.",
+  "CDs: neatly aligned; fusion, easy listening, healing ambient music.",
+  "Diary: four pages hold only a date and a name; no other text. Pages: Shouka Matsuzawa (a May {v} date, the day she fell and was badly hurt), Yoshino Kusama (2/12), Miki Fujino (11/23 of the previous year), Sachiko Suda (5/4 of the previous year). Keep {v} as it is.",
+  "Sachiko Suda was found dead last night; she was killed about a year ago and sunk at Asami Wharf.",
+  "Sachiko and Shouka are of similar age, both hostesses, and both had worked at Lily; the other two women are unknown.",
+  "Other diary pages are ordinary and abnormally neat; they even mention Masataka in a calm way.",
+  "Do not state that Iwatani is the killer; Jinguji only senses a link."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_19_0015",
+   "resolved_subject": "titles of the books",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three Japanese self-help titles in quotes; render as plausible English book titles."
+  },
+  {
+   "line_id": "SC17_19_0016",
+   "resolved_subject": "the bookshelf",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Impression of someone with a worry."
+  },
+  {
+   "line_id": "SC17_19_0221",
+   "resolved_subject": "Shouka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "滑落",
+   "subtext": "'Fell' (slipped and fell down a slope); later lines say 'pushed off'; keep each verb as written."
+  },
+  {
+   "line_id": "SC17_19_0232",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "２月１２日",
+   "subtext": "Dates are written 2/12, 11/23, 5/4; the first one belongs to this year, the other two to the previous year."
+  },
+  {
+   "line_id": "SC17_19_0236",
+   "resolved_subject": "Sachiko Suda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The Sachiko Suda found dead last night.'"
+  },
+  {
+   "line_id": "SC17_19_0253",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One branch says 'a long time ago', another 'about a year ago'; keep the difference."
+  },
+  {
+   "line_id": "SC17_19_0268",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off before the thought is complete: 'perhaps…' vs 'surely not…' at 0326; keep it open."
+  },
+  {
+   "line_id": "SC17_19_0326",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: 'Surely not…'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

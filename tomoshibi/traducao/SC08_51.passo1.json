@@ -1,0 +1,45 @@
+{
+ "summary": "A noisy crossing beside the Great Guard: cigarette machine under a familiar sign, people crossing before the green, the elevated train, a sign that makes him crave a cigarette.",
+ "tone_profile": "Dry, observational, mildly philosophical.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0048",
+   "mood": "noisy, weary",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0055",
+   "mood": "wry",
+   "pacing_hint": "surroundings, Great Guard, sign"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0006-0009: people start crossing before the light fully turns green; he wonders what modern people have lost by rushing so.",
+  "0052: trains pass overhead with a roar that overwhelms the noise.",
+  "0054-0055: the cigarette sign conditions him like Pavlov's dog."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a small thing, but he feels something lost in modern life"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パブロフの犬 = Pavlov's dog",
+   "subtext": "self-mockery"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

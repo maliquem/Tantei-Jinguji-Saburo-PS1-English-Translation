@@ -1,0 +1,15 @@
+{
+ "approved": true,
+ "has_real_conflict": false,
+ "issues": [
+  {
+   "line_id": "0101",
+   "kind": "rules",
+   "detail": "Fixed phrase (fixas.json) is in present tense ('spill') in past-tense narration. Shared across the game, so not changed here; decide in fixas.json.",
+   "fix": null,
+   "blocks_approval": false
+  }
+ ],
+ "summary": "Faithful, natural, no blocking problems.",
+ "model_used": "claude-sonnet"
+}

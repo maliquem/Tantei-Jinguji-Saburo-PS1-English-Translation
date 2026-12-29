@@ -1,0 +1,108 @@
+{
+ "summary": "Kumano narrates. Kumano returns to the empty interrogation room or finds Noda there. The Noda exchange, the flavor text, the item descriptions and the recap of Kumano's three questions repeat S21_00 word for word (G055). Menus: Reception, Criminal Investigations, Forensics.",
+ "tone_profile": "Kumano's weary, fatherly narration; Noda stiff, polite, worried.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "quiet",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "025",
+   "mood": "somber",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "053",
+   "mood": "stiff, caring",
+   "pacing_hint": "short exchanges with Noda"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "100",
+   "mood": "reflective",
+   "pacing_hint": "flavor and item lines"
+  },
+  {
+   "start_line_id": "101",
+   "end_line_id": "129",
+   "mood": "analytical",
+   "pacing_hint": "three questions"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. 013 'interrogation is a hard job' is about the work, not any named suspect.",
+  "The wording of 000, 001-002, 027-032, 033-049 and 101-117 matches S21_00 (000/013-015 and 214-236 and 397-413): same words.",
+  "Noda: play straight; no hint of anything more.",
+  "The leak inside the police (111) is Kumano's suspicion; no one is named."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda must have thought this would solve the case; so did Kumano."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hope he is not blaming himself again'; hint of an earlier episode: keep it light, no detail."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has kicked this desk in frustration many times; do not make it violent against a person."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 = culprit(s), no gender."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "the mystery woman",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "らしい: hedged ('apparently'); ready English drops the hedge, passable."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leak from inside the police 'cannot be ruled out'; nobody named."
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The memo marked PCD found at Yuka's home; keep the three bare letters."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

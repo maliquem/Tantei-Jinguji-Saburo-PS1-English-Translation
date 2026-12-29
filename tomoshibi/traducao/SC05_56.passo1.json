@@ -1,0 +1,80 @@
+{
+ "summary": "West Exit at night (also day-lines): Jinguji arrives, finds Maeda, and repeats the scene SC05_49: Maeda offers to find the old man; a man slips away toward the South Exit.",
+ "tone_profile": "Dry noir at night; weary, self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "tense",
+   "pacing_hint": "arrive, find Maeda or lose the man"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0070",
+   "mood": "wry, idle",
+   "pacing_hint": "smoke lines at the rotary"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0094",
+   "mood": "menu text",
+   "pacing_hint": "labels, surroundings"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0170",
+   "mood": "friendly, businesslike",
+   "pacing_hint": "Maeda talk repeats SC05_49"
+  },
+  {
+   "start_line_id": "0171",
+   "end_line_id": "0188",
+   "mood": "urgent, self-reproach",
+   "pacing_hint": "the man vanishes"
+  }
+ ],
+ "invariants": [
+  "The tailed man is the attacker believed to be Isozaki; Jinguji's lines about 'him' (奴/男) are about that man. The decoy operation with Masataka is already called off by phone.",
+  "Maeda talk follows SC05_49: Chou, the homeless witness, usually at the Great Guard or underpass; Jinguji asks quietly, an acquaintance was attacked.",
+  "The two big streetlights at the rotary are compared to a lighthouse on a cape; keep the lighthouse image."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＢＧＭ: background music, used as a figure for ambient noise, not a code",
+   "subtext": "At this hour, car noise gives way to construction noise."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A city that shows its true self after dark."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two streetlights guide cars like a cape lighthouse."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks he might quit being a detective."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

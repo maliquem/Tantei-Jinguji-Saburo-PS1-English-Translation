@@ -1,0 +1,236 @@
+{
+ "summary": "A silhouette challenges Jinguji near the client's house: it is plainclothes Noda of Yodobashi Police on the disappearance case, who checks his ID and learns Jinguji knows Inspector Kumano. They exchange names, Noda leaves, then Jinguji spots the real prowler at the client's house and gives chase.",
+ "tone_profile": "Dry noir with a wry beat (Noda's resemblance to Jinguji, Kuma's trouble); then fast, urgent chase.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "alarmed",
+   "pacing_hint": "short sudden lines"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "026",
+   "mood": "wary, then wry",
+   "pacing_hint": "looks; he realises it is a cop"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "086",
+   "mood": "tense, then amused",
+   "pacing_hint": "interrogation turns friendly"
+  },
+  {
+   "start_line_id": "087",
+   "end_line_id": "134",
+   "mood": "suspicious, then friendly",
+   "pacing_hint": "branches; names exchanged"
+  },
+  {
+   "start_line_id": "135",
+   "end_line_id": "142",
+   "mood": "urgent",
+   "pacing_hint": "short chase decision"
+  },
+  {
+   "start_line_id": "143",
+   "end_line_id": "216",
+   "mood": "edgy",
+   "pacing_hint": "menus, reminders, second silhouette"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, night, outside the client house. First man: a plainclothes cop, checked as 'mystery man' (謎の男), then 'detective' (刑事), and only after 122 'Noda'. The targets 野田 and 刑事 are the same man.",
+  "Noda does not name himself until 122. Do not reveal his name or his later role before then; line 199-202 is Jinguji's private thought about him: sour, tough to read; Kumano must be having a hard time.",
+  "Noda presents police ID ('I'm this sort of guy', 058) and asks for name and job because of the recent disappearances.",
+  "Noda says Jinguji resembles him in unfriendliness: Kumano said so at the station (077-078). Noda's manner: curt, informal with Jinguji.",
+  "Jinguji calls Kumano 'Kuma'; Noda says Inspector Kumano. Kumano is working elsewhere (085).",
+  "Noda is looking for clues to the serial disappearances but says it is not about this area (126).",
+  "At 052-055 a second prowler peers into the client's house: it is not Noda but the person the client described. Jinguji challenges him (136) and he bolts (137).",
+  "Choices: 素直に名乗る / 拒否する converge on the same exchange; 後を追う / 先回りする: chase or cut him off towards the park.",
+  "Narration 014-019: he first thought the man was the stalker; reality, police, from Yodobashi; 'bad luck / old ties'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Noda, unnamed",
+   "addressee": "Jinguji",
+   "register_level": "curt, commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouted police challenge; no name or rank yet."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had suspected the man of being the stalker; 勘違い = a misjudgement."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腐れ縁 = an inescapable old tie (here with Yodobashi PD), rueful, not hostile",
+   "subtext": null
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": null,
+   "register_shift": "polite/guarded to challenging",
+   "idiom_or_pun": null,
+   "subtext": "'You're the one who should explain what you're doing here.'"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "the cop",
+   "addressee": "Jinguji",
+   "register_level": "casual, curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This kind of guy' means 'I'm police'; he shows ID."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "polite with a stranger; 'my job is...' trailing off",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "the cop",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recognises the name but cannot place it."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "the cop",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses Jinguji might know someone at Yodobashi PD."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = 'Kuma', affectionate nickname for Kumano",
+   "subtext": null
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "the cop",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At the station he was told he is as curt as Jinguji; hence 'it's you'."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "dry, rueful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'People say awful things about me when I'm not there.'"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Noda, still unnamed",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Knows Inspector Kumano' clears Jinguji; then 'coincidences happen'."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "firm refusal, polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "the cop",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If you're clean you should say so' = soft pressure."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "easygoing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji says it is natural to be suspicious of someone prowling at night."
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "curt but civil",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time his name is given: Masahiro Noda."
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Denies that the area is a lead; 'we're looking for a lead' i.e. fishing."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "formal, stiff",
+   "register_shift": null,
+   "idiom_or_pun": "自分 = Noda's first person, police-style 'myself/this officer'",
+   "subtext": "Time to leave, his shift or patrol window is up."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Jinguji",
+   "addressee": "the second prowler",
+   "register_level": "polite but sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts to question him and the man runs."
+  },
+  {
+   "line_id": "199",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Private thought; do not hint at more than the original."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

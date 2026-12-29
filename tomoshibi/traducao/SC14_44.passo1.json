@@ -1,0 +1,86 @@
+{
+ "summary": "Deduction after Serizawa of Yuuwa Trading gave a surprising name. The waiter at the Nishi-Shinjuku Prince Hotel lounge said the Nirasaki who pushed Shouka had ties to Yuuwa Trading, yet no employee or client is called Nirasaki. So Jinguji looked for someone connected to the firm who could have gone on Shouka's trip. The man is Iwatani, Masataka's senior and supervisor in International Planning, a good-natured, serious young man who took about ten days off from late April over Golden Week. He often takes long leave: every few months, a week or two each. Wrong options are Serizawa himself, Nirasaki, and Numata. Iwatani is on leave again and not at home, so he must be investigated on suspicion of being the Nirasaki.",
+ "tone_profile": "Methodical and tense; mildly stunned at the name. Wrong branches get short flat 'surely not'.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "methodical",
+   "pacing_hint": "recap of how he looked for a candidate"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0026",
+   "mood": "surprised, methodical",
+   "pacing_hint": "choosing the name, then what he knows about the man"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0050",
+   "mood": "methodical, wary",
+   "pacing_hint": "two choices about his leave, ending on suspicion"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0065",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Iwatani; Once Every Few Months; A Week or Two.",
+  "Iwatani: supervisor (主任) of Yuuwa Trading's International Planning, the department Masataka belongs to; Masataka looks up to him.",
+  "He took about ten days off from late April (Golden Week), matching Shouka's trip, and takes long leave often. He is on leave again and not at home.",
+  "Serizawa is the one who gave the information; Numata is a false option.",
+  "No employee or client of Yuuwa Trading is called Nirasaki; 'Nirasaki in Austria' is probably not a real name.",
+  "Do not state that Iwatani is guilty; it is a strong suspicion, 'the most suspected man at this point'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Serizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man's name came from Serizawa just now, which is why it is called 'unexpected'."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "韮崎………？",
+   "subtext": "Option 韮崎 = the yakuza Nirasaki: Jinguji rejects it as wrong because Nirasaki is not connected to Yuuwa Trading; the dedução label is just 'Nirasaki'."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Serizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: 'is the man who told me this himself the one?'"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "好青年",
+   "subtext": "Descriptive: a serious, likable young man. Kept neutral; do not hint at guilt."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "とりあえず = for now / as a working assumption (the decisions list warns against 'for now' habits); say plainly that he must investigate on the suspicion."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

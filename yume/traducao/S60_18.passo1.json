@@ -1,0 +1,45 @@
+{
+ "summary": "Searching clothes pockets (green, gray, a jacket, a suit) and the wardrobe: only an old convenience-store receipt for a magazine.",
+ "tone_profile": "Dry noir narration, short sentences; Jinguji's plain observation of objects, mild self-mockery. Each search ends on a fixed beat of three ellipses ('…', '……', '………') used as the search animation, then the result. Cases (caso n/m) are variants shown on repeat visits; later cases grow impatient or terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "patient",
+   "pacing_hint": "search beats"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "062",
+   "mood": "patient; small disappointment",
+   "pacing_hint": "search beats"
+  }
+ ],
+ "invariants": [
+  "Jinguji is in Yuka's room (first visit) looking for the pink scrap of paper Miki mentioned (ピンク色の紙切れ, the one with PCD on it). Do not name PCD or its content in these boxes.",
+  "In the jacket's inner pocket: an old convenience-store receipt for a magazine purchase; unrelated to the case.",
+  "Gray outfit's inner pocket: only a handkerchief. Suit breast pocket: nothing. Wardrobe: nothing.",
+  "Target names: Green Outfit, Gray Outfit, Jacket, Suit, Inside the Wardrobe."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A false alarm; the receipt follows in 033-035."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "wry",
+   "idiom_or_pun": "いくら捜したって、ない物はない: no matter how I search, what isn't there isn't there",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

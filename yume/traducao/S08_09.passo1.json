@@ -1,0 +1,96 @@
+{
+ "summary": "Kumano and Noda reach the east side of the residential area (still not at 2-20). Look-around lines about Noda's background, buildings, a man smoking on a veranda who watches two suited men, the sky, and Kumano's worry that Jinguji may already be ahead. Noda asks if this way is right; Kumano bluffs. Same notebook, photo and move menus as S08_08.",
+ "tone_profile": "Kumano: affectionate grumble, a little lost, bluffing. Plain, low-key. Light humor from the veranda man and from Kumano's pride.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "mild, slightly lost",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "029",
+   "mood": "idle",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "038",
+   "mood": "bluff and worry",
+   "pacing_hint": "Noda's doubt, Kumano's hollow confidence"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "064",
+   "mood": "routine menu text",
+   "pacing_hint": "identical to S08_08; keep wording the same"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Address on this street is Izumicho 1-20; goal is 2-20 ('a bit off').",
+  "Noda's home town is in Tohoku (東北). He has no wife: he says a wife would keep him from pushing himself. Keep it flat; no extra meaning.",
+  "Noda does not like to talk about his private life.",
+  "Kumano worries Jinguji has met the suspect already and may be moving on; he calls the person Jinguji is seeing 'the suspect' (容疑者) in 021 only as a guess.",
+  "The man smoking on the veranda is watching them: two men in suits at this hour look odd. Kumano fears being reported and losing face with Noda (示しがつかん).",
+  "Repeat boxes (=) must read the same as in S08_08. Move choice 'West Residential Area' is the S08_08 'North Side' pattern for the west.",
+  "Menu branches are alternates."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He says a wife would stop him from pushing himself': the reason Noda gave; keep it matter-of-fact."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Veranda man is looking at them; a mild joke with 'Is he looking at us?'"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "示しがつかん = I could not set Noda a proper example / would lose face in front of him.",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Suspect' is Kumano's guess about the stalker; Jinguji never said he is a criminal."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Now that the commonality is gone': the older Yuka does not match the three earlier cases, so the pattern has broken."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably': an unsure answer, then a hollow 'It's fine!' next box."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

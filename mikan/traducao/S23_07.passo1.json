@@ -1,0 +1,59 @@
+{
+ "summary": "Narrator Yono. Unable to reach Jinguji, and without consulting Youko, he drives alone to Gotou's Diet office, haunted by the sight of his wounded wife and son. The office is dark and quiet; he expects Gotou to have arrived early and hopes the case will end tonight.",
+ "tone_profile": "Guilty, driven, inward; calm exterior with tension.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "guilty determination",
+   "pacing_hint": "reflective"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "013",
+   "mood": "anticipation, restlessness",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "034",
+   "mood": "menu/item text, quiet observation",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono, alone; Jinguji remains unreachable; Yono did not talk it over with Youko.",
+  "Tonight: no light in the Diet office; he thinks it is too early; appointment time implied by S23_09 (about 14-15 minutes left).",
+  "Items/printout boxes are identical to S23_02 and S23_05; D:/R: stay bare."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "犯す価値",
+   "subtext": "Going alone is risky but worth it: do not make it sound reckless-casual."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Yono",
+   "addressee": "Youko (absent)",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "脳裏に焼き付く",
+   "subtext": "Branded in his mind: the pitiful sight of Mamoru and Yukie in hospital."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No sign of anyone, but...' trailing doubt."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

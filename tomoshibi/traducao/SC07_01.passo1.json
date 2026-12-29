@@ -1,0 +1,72 @@
+{
+ "summary": "Jinguji is back at the office door, then heads out (to Asami Wharf, or from Bar Kasumi, depending on branch). Mostly menu text: smoking lines, notebook, look-at-surroundings, Bar Kasumi, coffee shop. The smoking lines are wry musings on the case, people, and spring following winter.",
+ "tone_profile": "Dry, quiet, self-mocking noir narration in first person past; the smoking lines are small reflective asides, not jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "grey, resolved",
+   "pacing_hint": "short; ellipses before the decision to move"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0067",
+   "mood": "idle, observational",
+   "pacing_hint": "menu look-texts, each standalone"
+  }
+ ],
+ "invariants": [
+  "Only branch 0003 says the destination: Jinguji drives his Mini Cooper to Asami Wharf (浅見埠頭).",
+  "0004-0006: he comes out of Bar Kasumi out of cigarettes and plans to buy some on the way; 0005/0006 are one thought.",
+  "0063-0064: the master of the coffee shop was seen having coffee at the coffee shop behind Mitsukoshi (East Exit) when Jinguji passed there on a past investigation; 敵情視察 = scouting a rival. Say nothing more about the man.",
+  "0065-0067 (ready): businesses in that space never last two years; Youko wants a cake shop next."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'at least', he got as far as the office door; not 'for now'",
+   "subtext": "ellipsis hints that something is still unresolved"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "the sky",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "grey cloud with no light mirrors the stalled case"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, reflective",
+   "register_shift": null,
+   "idiom_or_pun": "winter always becoming spring",
+   "subtext": "faith that every case yields a lead eventually; it is a hopeful metaphor"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "people in general",
+   "addressee": null,
+   "register_level": "narration, reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "list: love, hate, betray, then still believe; 'that is what a human being is'"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "敵情視察",
+   "subtext": "the shop's master was seen on a rival's turf; keep wry tone"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

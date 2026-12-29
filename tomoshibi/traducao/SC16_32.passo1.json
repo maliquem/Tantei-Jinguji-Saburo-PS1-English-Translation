@@ -1,0 +1,28 @@
+{
+ "summary": "Third-stage orders: search Shouka's room (via the landlord), ask at travel goods again.",
+ "tone_profile": "Jinguji's dry first-person menu voice: each order is a short label plus his one-line private comment.",
+ "beats": [
+  {
+   "start_line_id": "SC16_32/0000",
+   "end_line_id": "SC16_32/0016",
+   "mood": "practical, wry",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "Landlord must be asked to let someone in; Masataka seems to know the landlord.",
+  "Travel goods section: women talk more easily with women, or the clerk may remember Masataka and Shouka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC16_32/0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nothing left unasked, but a woman may get more talk from a woman."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

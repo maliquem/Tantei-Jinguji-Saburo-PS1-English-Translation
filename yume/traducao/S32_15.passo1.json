@@ -1,0 +1,136 @@
+{
+ "summary": "Jinguji reaches Shibuya Station within the 30 minutes Oomori allowed, waits for her instructions while watching the crowd for a lookout, then her call orders him onto a Toyoko Line train for Sakuragicho leaving in five minutes. Menu views of crowd, sky, screen, items.",
+ "tone_profile": "Jinguji narrating: tense, helpless, tightly controlled; short dry sentences, bitter at obeying. Oomori on the phone: cool, mocking, commanding like a teacher.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "055",
+   "mood": "tense, waiting",
+   "pacing_hint": "slow; ellipses are real pauses; repeated phone-ringing boxes are interruptions"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "062",
+   "mood": "cold, humiliating",
+   "pacing_hint": "brisk call; Oomori dominates, he answers in fragments"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "084",
+   "mood": "grim, resigned",
+   "pacing_hint": "item descriptions, then he hurries to the train"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Oomori (Kyouko Oomori) has taken Youko and Miki; the text of this block only implies it (no names of hostages in the box text). He must get on a train she names, in five minutes.",
+  "He kept her 30-minute deadline: arrived at Shibuya Station within it.",
+  "The train: Toyoko Line, bound for Sakuragicho, leaving five minutes after the call.",
+  "The MO is a copy of the disk found in Yuka's room; it is locked and cannot be read. Oomori wants it.",
+  "He suspects someone is watching him in the crowd but sees no one; he cannot be sure Oomori is not near.",
+  "066-069, 088-091 etc: the scrap note reading is Jinguji's reconstruction (hypothesis), not fact: Yuka, Oomori's student, scribbled PCD in anguish, took the MO and hid it hoping to change her teacher's mind. PCD stays three bare letters.",
+  "Jinguji addresses her by bare full name (大森京子か？) and she objects: she is not 'Professor' to him now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "約束の30分以内に = within the thirty minutes she had promised/set (set by Oomori in an earlier call)",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Oomori's lookout (unknown person)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He suspects a watcher; nobody identified."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Oomori's call coming in",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "来た！！ = the call he has been waiting for."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori",
+   "register_level": "blunt, no title",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Naming her in full with no honorific, flat: a challenge."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "cool, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's quite a way to address me, isn't it?' Mock offence at the missing 'Professor'."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "cold command ('-nasai', teacher to pupil)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toyoko Line to Sakuragicho, in five minutes."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Line cut off by her; she starts to scold, then rephrases."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "cold, controlled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'少しくらいの苦労' is ironic understatement: a threat. 邪魔をした = he got in her way."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hypothesis, not fact (he is picturing events); 恩師 = Oomori is Yuka's mentor (teacher)."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "機能がロックされている = the disk is locked; data cannot be read. Not a password prompt."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Instruction not yet received: he should not move."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

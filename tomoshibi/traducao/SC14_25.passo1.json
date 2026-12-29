@@ -1,0 +1,104 @@
+{
+ "summary": "Jinguji confronted Nirasaki, who calmly admitted ordering the attack and said he did it over a woman, Shouka, as a mere scare. That clashes with Isozaki's account and leaves Jinguji uneasy; he chooses who should rein Nirasaki in: Imaizumi.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0014",
+   "mood": "tense",
+   "pacing_hint": "the confession and the motive"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0026",
+   "mood": "suspicious",
+   "pacing_hint": "what Isozaki was told, the clash with Nirasaki's story"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0041",
+   "mood": "deciding",
+   "pacing_hint": "who can keep Nirasaki in check"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0055",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Jinguji pressed Nirasaki, who surprisingly admitted it at once; his motive was even more unexpected (0004).",
+  "Motive: a woman, Shouka (right, 0009; wrong: money, liquor). Nirasaki said Masataka touched his woman, Shouka (0010). Shouka is a hostess, so a yakuza might have taken her as his own, but Jinguji doubts it (0010-0011).",
+  "Nirasaki said it was only a scare, a prank to make an example of Masataka (0013). This clashes with Isozaki's account.",
+  "Isozaki's instruction from Nirasaki: 'Make sure you kill him' (kill him is right; wrong: threaten, beat up, chase, 0020-0023). Isozaki's frightened eyes could not be a lie (0020).",
+  "Jinguji sensed hostility toward himself from Nirasaki and thinks there is more darkness in him (0024-0026). Nirasaki promised not to do it again; Jinguji wants his movements held in check for Masataka's safety (0027).",
+  "Who should watch Nirasaki: Imaizumi (right: he oversees the Three of the Meiji-gumi, 0033). Wrong: Gouzou (would be a jump straight to the top, 0035); Youko (he will tell her what happened, but she can't control Nirasaki, 0038); Washizawa (a fellow member of the Three who could watch him, but there is a better candidate, 0040). He will report tomorrow (0036).",
+  "Gouzou Fuurin is the boss of the Meiji-gumi; for pass 2: the same man appears as 豪造 here and as 風林 in SC14_27's options.",
+  "Nirasaki here is the Meiji-gumi's 韮崎 (kanji). Say nothing that links him to any other 'Nirasaki'; keep him as vague as the original.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Nirasaki said it; Jinguji comments",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手を出した = made a move on (a woman)；自分の女 = his woman",
+   "subtext": "Nirasaki claims Shouka as his; Jinguji is uncomfortable."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "美人局 = badger game (a woman lures a man so her partner can shake him down)",
+   "subtext": "Jinguji recoils at the thought that Shouka might be part of such a game; Shouka is a woman."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見せしめ = making an example of someone; 悪ふざけ = a prank, a bad joke",
+   "subtext": "Nirasaki downplays it."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji, recalling Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そう、それも = 'Yes, and that was also what...' pointing to the order quoted next",
+   "subtext": "Do not make it sound as if 'threaten' was also part of the order."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "違和感 = a nagging sense that something is off",
+   "subtext": "He senses more behind Nirasaki's calm."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "風林豪造 = Gouzou Fuurin, the boss; narration then calls him Gouzou",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,68 @@
+{
+ "summary": "Character file of Hidehisa Kimura, owner of Kimura Electric in Onomichi.",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "one person: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0011",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0013",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Hidehisa Kimura: 54, Jul 1, type A, owner of Kimura Electric.",
+  "Born and raised in Onomichi, never traveled beyond the Chugoku region; organizer of the Onomichi Ginza shopping street, trusted and consulted on all neighborhood matters; leads events such as the summer Bon dance and the autumn festival; people say leave Onomichi Ginza to Kim-san and he is pleased; only daughter married at 17, three grandchildren who call him 'jiji'; loves walking them around festivals he planned."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kimura",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "中国地方: the Chugoku region of western Honshu, not China"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kimura",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "世話役: coordinator/organizer for the street"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "locals",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キムさん: 'Kim-san', nickname from 木村",
+   "subtext": "まんざらではない: secretly pleased"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kimura's grandchildren",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "じいじ: 'grandpa' in baby talk",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,82 @@
+{
+ "summary": "Department store entrance: busy shoppers, a vending machine that rejects a 10,000 yen note, and the couple Jinguji once saw waiting for each other, now happy together. A baseball metaphor ends the look.",
+ "tone_profile": "Light, wry; a rare relaxed beat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "wry, idle",
+   "pacing_hint": "smoke lines: the vending machine gag"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0033",
+   "mood": "menu text",
+   "pacing_hint": "labels"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0048",
+   "mood": "warm, amused",
+   "pacing_hint": "the couple"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0053",
+   "mood": "brief",
+   "pacing_hint": "go inside or not"
+  }
+ ],
+ "invariants": [
+  "The couple was 'the couple who met the other time'; it worked out for them.",
+  "The vending machine does not take a 10,000 yen note; he lacks coins."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ホクホク顔: beaming, pleased with their purchases",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "万札を崩す: break a 10,000 yen note into change",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "油を売る: to loaf around",
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The couple he saw meeting earlier in the case."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逆転サヨナラ満塁ホームラン: a comeback walk-off grand slam; keep the baseball image",
+   "subtext": "The man went from losing to winning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

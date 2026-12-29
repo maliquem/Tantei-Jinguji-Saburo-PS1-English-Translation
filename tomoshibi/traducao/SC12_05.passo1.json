@@ -1,0 +1,20 @@
+{
+ "summary": "Map menu for Shinjuku (sixth phase: Bar Cecilia, Maruoki Trading, Maison de Seagull, Yuuwa Trading): Jinguji picks where to go next; each place has an 'Go/Don't Go' question and a short comment; late-hour variants say a place is closed or too late.",
+ "tone_profile": "Plain, functional first-person narration, past tense for the action, present for his thoughts; short and dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0127",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu prompts; keep each box standalone"
+  }
+ ],
+ "invariants": [
+  "Menu scene: each place is a target with 'Go' / 'Don't Go' (行く / 行かない) and a short narration before and after; place names are locked terms in the sheet.",
+  "Text variants (se > se, se > senão, senão) depend on the time of day; 'it's getting late / the place is closed' lines say the same thing in different degrees of lateness; keep the three distinct.",
+  "Always 'Hold Off' (やめておく) / 'Go Somewhere Else' (他の場所へ移動する) for the move prompt; 'Go Back' / 'Don't Go Back' for the office.",
+  "Bar Cecilia and Maruoki Trading are glossary names. Maison de Seagull: 'she works nights': unnamed."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

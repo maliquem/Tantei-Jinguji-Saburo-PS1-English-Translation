@@ -1,0 +1,341 @@
+{
+ "summary": "Jinguji and Kumano confront Izumi Yuuki and break her alibi step by step, with multiple-choice deductions (where was Shibata's phone, what did she use, what function, where). Wrong answers get Kumano's objection, Yuuki's refrain and Jinguji's silence.",
+ "tone_profile": "Courtroom-style confrontation: Yuuki sullen and sarcastic, Kumano indulgent and a bit slow, Jinguji confident and patient. Comic refrain on wrong picks.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "tense, sneering",
+   "pacing_hint": "interrogation opens"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0040",
+   "mood": "confident, then deflated",
+   "pacing_hint": "first claim: phone not at hotel; wrong tries"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0074",
+   "mood": "sharp",
+   "pacing_hint": "decisive proof via Kitayama"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0107",
+   "mood": "sharp, tense",
+   "pacing_hint": "where was the phone 5 to 6: bowling alley"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0162",
+   "mood": "probing",
+   "pacing_hint": "what she used in the trick"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0201",
+   "mood": "explanatory",
+   "pacing_hint": "which phone function: recording"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0225",
+   "mood": "explanatory, then playful",
+   "pacing_hint": "the voice recording and pauses; four methods"
+  },
+  {
+   "start_line_id": "0226",
+   "end_line_id": "0263",
+   "mood": "confident, then deflated",
+   "pacing_hint": "where she did it: karaoke"
+  },
+  {
+   "start_line_id": "0264",
+   "end_line_id": "0275",
+   "mood": "triumphant, then relaxed",
+   "pacing_hint": "arrest and goodbye"
+  }
+ ],
+ "invariants": [
+  "SOLUTION in full. (a) Yuuki's alibi needs Shibata alive at 3:10 p.m.: his voice is on his home answering machine, left from his own cell. From 3:00 she was with Uchiko (karaoke 3 to 5, bowling 5 to 6). (b) The phone was NOT at the hotel: Kitayama phoned it repeatedly from about 5 to 6 and never got through, yet the hotel never loses signal; the bowling alley has no signal (Uchiko). So at that time the phone was at the bowling alley with Yuuki. (c) Hotel staff say only Yuuki went in and out of the room, and Shibata never left the hotel, so only she could have carried the phone out (she left about 2:30) and put it back quietly when she 'found' the body.",
+  "(d) The trick used TWO phones: Shibata's and Yuuki's own. Shibata phoned her cell almost daily (Uchiko), so her recording function could capture his voice from past calls. The message ('Hello, it's me. … I'm coming now. … Bye.') has odd pauses where her replies were; she hid those parts on purpose. (e) Of the four pictured methods (SC19_27) the right one is Number 4. (f) She did it at the KARAOKE, right after meeting Uchiko at 3: Uchiko says she went straight to the toilet. That is the moment she used the trick on Shibata's home machine.",
+  "Why wrong answers fail: the hotel was fine for calls (so 'Calls Can't Be Made from the Hotel' is false); everyone knows their own number; Keiko's and Uchiko's statements do not show where the phone was (only Kitayama's does); Shibata's home and Yuuki's home are not where she was 5 to 6; she was at karaoke only 3 to 5; Keiko says Yuuki never came to Shibata's house (so a message tape / tape tampering is impossible); no radio-cassette player appears in the story; Text Message sends characters, not voice; Vibrate, Ringtone, Caller ID Block are unrelated.",
+  "The pre-filled refrains must read the same every time: Jinguji 'What?' and '…', Yuuki 'I'm not playing along. I'm going home.' (付き合ってらんないわ), Kumano's 'That can't possibly be relevant, Jinguji.'",
+  "'Yuuki's cell' and 'Shibata's cell': 自分の in 0129, 0155, 0164 is Jinguji addressing Yuuki, so 'your own cell phone', not his.",
+  "Kumano 'Hmph?' style tics are fixed elsewhere; keep Kumano's rough old-cop voice (ワシ)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kumano",
+   "addressee": "Yuuki",
+   "register_level": "stern",
+   "register_shift": null,
+   "idiom_or_pun": "重要参考人",
+   "subtext": "'Person of interest'; 事情聴取 = to question her."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Yuuki",
+   "addressee": "the police",
+   "register_level": "rude, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She uses Takahiro's given name (孝弘): 'Takahiro was alive until after three'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kumano",
+   "addressee": "Yuuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'高飛車' = haughty, high-handed."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "narration",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふっ、熊さんも調子いいな",
+   "subtext": "Amused aside: Kuma plays it up."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuuki",
+   "register_level": "plain, hard",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'結城よ' = Yuuki, vocative; he uses お前 (rough 'you') with her."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'虚構' = a fabrication."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'自信満々のところ申し訳ないが' = sorry to spoil your confidence, but…"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Yuuki",
+   "addressee": "the police",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "付き合ってらんないわ",
+   "subtext": "Refrain: I won't play along; I'm leaving."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Absurd option 'Shibata didn't know his home number'; Kumano's incredulity is the joke."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'お前もあの部屋にいたと言う事だったな' = you told us you were in that room when he was found (so you had a chance to put the phone back)."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refrain: surely that can't be relevant."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ホテルマン' = hotel staff (Kajita)."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuuki was at karaoke 3 to 5."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Uchiko complained she had no signal at the bowling alley; 'むかついた' = got annoyed."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シラを切る",
+   "subtext": "'Keep playing dumb'."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "往生際が悪い",
+   "subtext": "You don't know when to give up gracefully."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'まずは' = first of all; 0153 and 0155 are the second item without 'first of all'."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'自分の携帯電話' = your own cell phone."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'これ以外に考えられないだろう' = nothing else it could be."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'本気か？' = are you serious?"
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Callback to Uchiko's remark: Shibata phoned Yuuki's cell constantly, so she had endless chances to record."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'妙な間' = odd pauses in the message."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Shibata (tape)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Message text; keep the same wording as in SC19_24/0006. 'I'm coming now' must not say 'home' (the destination is ambiguous, because it was meant for Yuuki)."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gaps = where Yuuki replied to Shibata; she blanked those parts."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'おとなしくなっちまったな' = she has gone quiet."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'しっかりしてくれよ' = pull yourself together, Kuma."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'いくらワシでも' = even I can tell."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'駆け込んだと言う' = according to Uchiko's statement she dashed into the restroom."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'今度酒でもおごろう' = I'll buy you a drink sometime."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'期待しないで待ってる' = I won't hold my breath (friendly)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

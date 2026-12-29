@@ -1,0 +1,23 @@
+{
+ "summary": "Narita lobby area, no plot. Smoking line, menus (mostly pre-translated), and a look around.",
+ "tone_profile": "Neutral, minimal.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "stopping in the lobby; smoking line"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0036",
+   "mood": "neutral",
+   "pacing_hint": "menus and a look around"
+  }
+ ],
+ "invariants": [
+  "Smoking: 0001 no cigarettes left; 0002 lit one (fixed line 'I lit a cigarette.')."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

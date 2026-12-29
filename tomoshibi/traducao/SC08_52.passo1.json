@@ -1,0 +1,45 @@
+{
+ "summary": "Outside Yodobashi Police Station: no smoking in front of a police station; he might greet Kuma. A bulletin board shows a blunt weekly slogan he is sure Kobayashi wrote. He may enter.",
+ "tone_profile": "Dry, comic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0049",
+   "mood": "idle",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0062",
+   "mood": "comic",
+   "pacing_hint": "surroundings, bulletin board, entrance"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0001: he has come out of the station.",
+  "0054: the weekly slogan is rude and blunt ('the road belongs to everyone, don't fly down it like an idiot'); it is the joke.",
+  "0056: he is certain Kobayashi (the loud assistant inspector) wrote it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0054",
+   "resolved_subject": "the board, quoting the station slogan",
+   "addressee": null,
+   "register_level": "rough colloquial, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "『…馬鹿みてぇにとばすなよ！』 = crude, not official-sounding",
+   "subtext": "sign is in Kobayashi's coarse voice"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry certainty"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,45 @@
+{
+ "summary": "Jinguji watches the Alta screen alone, buys cigarettes from the familiar machine, thinks about the crowd going into the night.",
+ "tone_profile": "Detached, urban, lonely-wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0040",
+   "mood": "idle",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0046",
+   "mood": "detached",
+   "pacing_hint": "surroundings and the Alta screen"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "He has been here many times and knows where the vending machines are.",
+  "0043-0044: people gather here then vanish into night Shinjuku; the spot is a 'gate to a dream world' of night.",
+  "0046: the screen no longer works as a screen; it blends in as one more neon light."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "誰の気にも留められない modifies the screen (ignored by everyone) most naturally; do not turn it into 'unnoticed by anyone' about himself unless it reads naturally",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the passersby",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "people absorbed in their own worlds, ignoring each other"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

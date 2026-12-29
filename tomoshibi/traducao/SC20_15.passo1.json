@@ -1,0 +1,93 @@
+{
+ "summary": "Character files of Mutsumi Ichikawa (hostess at Bar Cecilia) and Toshiko Hayashi (innkeeper of the Ogino Inn).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0019",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Mutsumi Ichikawa: 29, Sep 18, type O, hostess at Bar Cecilia. Toshiko Hayashi: 55, Feb 28, type A, innkeeper of the Ogino Inn.",
+  "Mutsumi: from Shizuoka; girls' school basketball ace; big-sisterly, popular with seniors and juniors, countless gifts; design school plus club part-time; failed to land interior-design jobs; stayed a hostess; studies interior coordination by correspondence; dreams of being mama of a club she decorates herself.",
+  "Hayashi: runs the prewar Ogino Inn with her younger sister who returned after a divorce; her husband took up with another woman and disappeared; no children; the inn burned in an air raid and was rebuilt; more foreign guests but fewer guests overall; no heir, expects the inn to end with them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Mutsumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "バー・セシーラ = Bar Cecilia; her hostess name Kaede is not in this file"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Mutsumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "姉御肌: big-sister type, takes charge warmly"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Mutsumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "門前払い: turned away at the door; 挫折 = gave up"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Hayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "出戻りの妹: a younger sister who divorced and came back home"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Hayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "空襲 = air raid; 戦前 = prewar"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Hayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "跡継ぎもいない: no heir"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

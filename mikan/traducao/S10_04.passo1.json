@@ -1,0 +1,24 @@
+{
+ "summary": "Narrator: Yono. Back at Soubunsha he reflects that all searchable spots are done, the floppy is the only lead left, and he has a duty to find the truth fast. Menu/inventory boxes are fixed.",
+ "tone_profile": "Yono: earnest, impatient.",
+ "beats": [
+  {
+   "start_line_id": "005",
+   "end_line_id": "010",
+   "mood": "driven, urgent",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "020",
+   "mood": "resigned, stuck",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Yono cannot search colleagues' desks; the floppy is the only remaining lead."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

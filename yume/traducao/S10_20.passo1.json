@@ -1,0 +1,231 @@
+{
+ "summary": "Evening at the agency. Miki asks to come again tomorrow; Jinguji agrees and reminds her of the condition. Youko, relieved, is told by Jinguji to join the case officially. Jinguji reports he met Kawashima and found him unfit to talk to, almost certainly on drugs. Youko explains the number-prefix naming idea (mono, di, tri, tetra, penta; TNT) and says PCD appears in no chemistry book; Jinguji adds that the associate professor in Yuka's lab did not know PCD either, and plans to ask Forensics at Yodobashi tomorrow. Miki plays P-C-D word games and goes home.",
+ "tone_profile": "Youko narrating: steady, polite, a little worried. Jinguji: tired, dry, plain. Miki: quick, shy with Jinguji, joking when stuck.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "tired, expectant",
+   "pacing_hint": "office at night; waiting for the boss"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "099",
+   "mood": "warm, light",
+   "pacing_hint": "paperwork; Youko and Miki chat; Miki's word games"
+  },
+  {
+   "start_line_id": "100",
+   "end_line_id": "171",
+   "mood": "focused",
+   "pacing_hint": "Jinguji's report; the prefix explanation; plans for tomorrow"
+  },
+  {
+   "start_line_id": "172",
+   "end_line_id": "226",
+   "mood": "inward, neutral",
+   "pacing_hint": "Youko's thoughts, items, phone choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. 先生 = Jinguji (Boss). Miki calls Jinguji 'Mr. Jinguji' and Youko 'Youko'. Jinguji calls Miki and Youko by bare given names; Youko by 洋子君 = Youko.",
+  "Jinguji's condition (Miki always with Youko) is restated in 014-015.",
+  "Kawashima: Jinguji did meet him but could not hold a conversation; he judges from the man's unstable state that he is on some drug (not the milder inhalants: thinner, toluene). He did not see drugs and does not link him to PCD or to Yuka: 'we cannot say yet'.",
+  "The associate professor in Yuka's lab is a woman, nameless, and Jinguji says she did not know PCD. His reasoning: a colleague in the same lab could not be ignorant of the lab's work, so PCD is not a lab project. Keep her featureless, no hint of lying.",
+  "PCD stays three bare letters. Youko names TCD and PCB as lookalike words in the books; do not expand them. P = penta is a possibility, Jinguji says 'might be a number'. The word-game answers must start with P, C, D in order.",
+  "Jinguji plans to ask about PCD at Yodobashi Police Station tomorrow, from a woman in Forensics (鑑識課) with a sharp mind.",
+  "Youko had set the paperwork aside on her own initiative; Jinguji says it can wait and tells her to join the case. Lines 130-137 and 145-152 are the same explanation told in two branches: the wording must match."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "おもり = babysitting",
+   "subtext": "Thanks Youko for 'minding' her."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "独断で = on her own initiative",
+   "subtext": "She put Jinguji's paperwork aside without asking."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Join the investigation' means she is officially on the case, not just giving permission."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一石二鳥 = two birds with one stone",
+   "subtext": null
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "食傷気味 = fed up from too much of it",
+   "subtext": null
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "張り合い = a feeling of purpose, someone to work against",
+   "subtext": null
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Alone at home' because her sister is gone; no mention of parents."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to tell him the penta idea; 074 'chemical symbols' is her loose word for the naming rule, so she is vague on purpose; she then fumbles (076-078) and hands over to Youko."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "PKO: P = Peace(keeping)",
+   "subtext": "082: Youko answers with the word the P stands for: peace. 083-084: PLO, P = Palestine."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Word game: P-C-D",
+   "subtext": "Punch, Chest, Ducking (nonsense on purpose). 090: Panda, Koala, Dodo, then 'oh, koala's a K' works in English. 092: Pudding, Cocoa, Dessert. Biblia: English words must start with P, C, D in order."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "可愛いもんじゃない = it's no small-time thing",
+   "subtext": "Thinner and toluene = solvent sniffing, treated as kid stuff."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": "益田 bare here (third person, to his team)",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言い寄る = pester, pursue",
+   "subtext": "He turns Masuda's 'feelings' into 'pursuing Yuka'. Still hearsay."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "PCB and TCD are just look-alike abbreviations she saw in the books."
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その化学の本 = the chemistry books in general (she went through several); the ready ⇒ says 'that chemistry book': make it plural."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Decision list: the associate professor stays unnamed and without clues, as in S09_14/085. 126 is his reasoning, keep it plain."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "硝酸基 is the original's term for the nitro group; keep as written and repeat it in 137 and 151-152."
+  },
+  {
+   "line_id": "160",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "鑑識課 = Forensics (a woman, 161 'her mind'); she has no name here."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "焦っては負けだ = rush and you lose",
+   "subtext": null
+  },
+  {
+   "line_id": "186",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一枚噛む = to have a hand in it",
+   "subtext": "A suspicion, not a conclusion."
+  },
+  {
+   "line_id": "193",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She cannot take the P = penta idea further because she does not know what 'CD' is."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

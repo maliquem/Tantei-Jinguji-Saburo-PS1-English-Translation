@@ -1,0 +1,60 @@
+{
+ "summary": "In front of Alta at night. Miki marvels at Youko's face in neon light, the sky swallowed by city glare, the big screen and the drunk crowd. Short talk about being too bright and staying up late. Miki feels she has wasted time and decides to move on.",
+ "tone_profile": "Miki's chatty, delighted narration, mild teasing; Youko calm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "dazzled",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "040",
+   "mood": "easy talk",
+   "pacing_hint": "light"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "089",
+   "mood": "plain, choices",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Alta = the big-screen building at Shinjuku; keep 'In Front of Alta' style naming.",
+  "050: Miki recalls Youko said she wants to look something up at the office (調べ物): an original detail in this branch; do not explain it.",
+  "034: it is a weekday evening/night and tomorrow is also a weekday.",
+  "The drunk man: tie on his head, carrying a boxed souvenir, staggering: a cliche she finds delightful."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "019",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She doesn't see why cigarettes taste good; Jinguji smokes non-stop."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "お土産の折 = a boxed (folded cardboard) souvenir, usually food",
+   "subtext": "The classic drunk salaryman with tie around head; she is amused."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing reply to being asked if she's sleepy: 'staying up late is bad for you…'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

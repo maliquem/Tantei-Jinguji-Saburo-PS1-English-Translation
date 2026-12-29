@@ -1,0 +1,55 @@
+{
+ "summary": "Inside the Meiji-gumi office, where Ikeda (half-eyebrows) is on duty; Imaizumi may or may not be in. Many smoking asides about reporting Nirasaki's gun to Imaizumi, a painful report for him. Chat with Ikeda, door and exit choices.",
+ "tone_profile": "Dry, wary respect for Imaizumi; Ikeda is comic, deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0064",
+   "mood": "calculating",
+   "pacing_hint": "asides on when to report; keep their different intentions"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0103",
+   "mood": "relaxed, comic",
+   "pacing_hint": "Ikeda's blank answers; Jinguji's wry reaction"
+  }
+ ],
+ "invariants": [
+  "Imaizumi is in or out depending on the branch; if out, he is away all day and returns around midnight; Ikeda lets Jinguji through to Imaizumi if he is in.",
+  "Jinguji knows Nirasaki's address in some branches; he will report only when he has firm proof that Nirasaki is tied to the Eastern European guns.",
+  "Reporting Nirasaki to Imaizumi will hurt Imaizumi, who is the future head of the organization.",
+  "Ikeda speaks politely with 'yasu/su' endings; he addresses Jinguji as Mr. Jinguji.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ikeda's eyebrows are half-width; he has grown used to them"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "respectful, offhand",
+   "register_shift": "uses 自分",
+   "idiom_or_pun": "～やす, ～っス endings",
+   "subtext": "Imaizumi is out all day; he can only deal with him"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He truly has no hobbies he can name; Jinguji's narration 'Don't ask me' is deadpan"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

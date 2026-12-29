@@ -1,0 +1,118 @@
+{
+ "summary": "The promenade. Jinguji searches for the wallet among bushes while Masataka and Shouka search too; a scrap of paper with letters, women mutter about his smoking.",
+ "tone_profile": "Quietly comic, small gags; pastoral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "calm",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0025",
+   "mood": "dry comedy",
+   "pacing_hint": "smoking gag with onlookers"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0061",
+   "mood": "light",
+   "pacing_hint": "talk with the couple"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0093",
+   "mood": "wry",
+   "pacing_hint": "searching; the SYAJ note"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0107",
+   "mood": "calm",
+   "pacing_hint": "menu lines"
+  }
+ ],
+ "invariants": [
+  "Masataka said the old lady never came this way; Jinguji checks anyway.",
+  "The scrap of paper bears the letters SYAJ in color 2; copy exactly, once, never explain (bonus-menu password).",
+  "He smokes and is scolded by two middle-aged women nearby; he stubs it out.",
+  "No wallet is found in the promenade.",
+  "Ants mean it is spring."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "万が一 = just in case",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Woman nearby (voice 1)",
+   "addressee": "Woman nearby (voice 2)",
+   "register_level": "gossip",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They talk about him in his hearing."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Woman nearby (voice 2)",
+   "addressee": "Voice 1",
+   "register_level": "gossip",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mentions the portable ashtray, 'that thing'."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Woman nearby (voice 2)",
+   "addressee": "Voice 1",
+   "register_level": "gossip",
+   "register_shift": null,
+   "idiom_or_pun": "近頃の若い人 = young people these days",
+   "subtext": "She calls a 30-year-old man 'young': deliberate, comic."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Object not stated: likely the cigarette pack he reached for; keep vague, flat."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "調子がいい = glib/lighthearted",
+   "subtext": "Masataka seems sincere underneath."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ants everywhere, so spring."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悪戯書き = a scribble/prank",
+   "subtext": "SYAJ is a password: keep as is."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,104 @@
+{
+ "summary": "Jinguji steps into Miki's room for the first time. He looks around the vanity and the tidy, girlish room while Miki fidgets, embarrassed. Items: MO disk, Oomori's address memo, PCD scrap. Choices: stay, go back to the living room, or go to Yuka's room.",
+ "tone_profile": "Dry, slightly sheepish Jinguji narration; gentle, mildly comic awkwardness of a man in a young girl's room. No crime tension beyond item descriptions.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "awkward, curious",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "019",
+   "mood": "fond, self-conscious",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "033",
+   "mood": "shy, polite",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "100",
+   "mood": "practical",
+   "pacing_hint": "neutral"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He has already searched Yuka's ransacked room; the search of the scene comes after hearing Miki out.",
+  "Miki is 19, just out of high school; her room is plain, tidy and girlish. Jinguji is out of cigarettes; Miki asks him not to smoke because of the smell.",
+  "Miki speaks politely to him (Mr. Jinguji); she is embarrassed, not angry.",
+  "Memo: Oomori's address from Professor Fujisawa; Royal Hills is a high-class building in Shibuya Ward, fairly close to Bun'ei University.",
+  "MO disk found hidden in Yuka's room; contents unknown; the intruder was probably after it. PCD scrap: three letters only, no explanation.",
+  "At 092-093 Jinguji has not yet heard Miki's account; at 094-097 he decides to examine the ransacked room and tells her to wait in the living room."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "さもしい好奇心 = self-deprecating: his petty, nosy curiosity",
+   "subtext": "He admits the room has nothing to do with the case; he just wanted to see it"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki (she)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same sentence as Youko's version; subject is Miki, not Jinguji"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The jar/bottle is cosmetic; his ignorance is a dry joke, not a judgment of Miki"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wishes she had cleaned up if she had known a man would come in"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "変なものが出てくるかも = something odd/embarrassing might turn up",
+   "subtext": "Light joke, not a hidden clue"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "the person who ransacked the house",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 here = the intruder; keep gender and identity open"
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Label says 美貴 but this is narration (Jinguji leaves her room); no quotes"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

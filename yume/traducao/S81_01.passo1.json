@@ -1,0 +1,93 @@
+{
+ "summary": "Character profile cards 02/12: Kasumi, Manami, Miyoshi, Kobayashi.",
+ "tone_profile": "Menu/profile text: short, plain, friendly, neutral.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "neutral",
+   "pacing_hint": "Kasumi card"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "012",
+   "mood": "neutral",
+   "pacing_hint": "Manami card"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "017",
+   "mood": "neutral",
+   "pacing_hint": "Miyoshi card"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "025",
+   "mood": "neutral",
+   "pacing_hint": "Kobayashi card, then finish/back options"
+  }
+ ],
+ "invariants": [
+  "Kasumi Amanuma: 24, owner of Bar Kasumi in Kabukicho; runs it with her sister Manami; the bar was her father's; the parents died in a traffic accident; she was a university student when she took over; gentle, popular with customers; weak with alcohol.",
+  "Manami Amanuma: 21, staff at Bar Kasumi; graduated from junior college last year; parents died when she was in high school; Kasumi quit university and paid her way through high school and junior college; she is thankful but cannot thank her openly; bright, lively, strong drinker.",
+  "Shiho Miyoshi: 23, forensics officer, Yodobashi; national university science graduate, then a pharmaceutical firm, then the civil-service exam; slightly off-beat sensibility, top-class forensic skill; specialty chemistry; also forensic anatomy, pathological psychology, materials and acoustic engineering, information processing; hobbies are collecting odd things and forensics.",
+  "Yuusuke Kobayashi: 49, Assistant Inspector, Criminal Investigations, Yodobashi; Inspector Kumano's classmate (同期); sports university, then police academy; baseball, judo, rugby; manager and captain of the station baseball team; pushes new recruits to join; reputed rowdy but trusted for his generosity and responsibility; catchphrases 「俺様」 and 「今度おごれ」."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "店長 vs オーナー: Kasumi both runs the bar and owns it"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大学を辞め働き始めたかすみ = Kasumi quit university and started working to pay Manami's schooling"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "素直に礼を言う事ができない = she is too proud to say thanks plainly"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "病心理学 = pathological/abnormal psychology; 検死解剖学 = forensic autopsy anatomy"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "同期 = same cohort/class at the police academy",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "口癖 = habitual phrases: 俺様 = a boastful 'I, the great me'; 今度おごれ = 'you're buying next time'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

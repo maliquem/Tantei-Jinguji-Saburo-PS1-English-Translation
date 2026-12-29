@@ -1,0 +1,148 @@
+{
+ "summary": "Miki and Jinguji leave the apartment. Miki wavers over telling him that the burglar she chased looked like Detective Ishizuka; whether she tells him depends on the branch. Mostly her thoughts, plus short exchanges and menus.",
+ "tone_profile": "Miki's first-person thoughts: shy, anxious, chatty, with small comic touches; Jinguji is brief and kind, casual with her.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "057",
+   "mood": "scared, leaning on Jinguji",
+   "pacing_hint": "short thoughts per look"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "103",
+   "mood": "hesitant confession, then reassurance",
+   "pacing_hint": "short spoken exchanges; 082-087 slow, halting"
+  },
+  {
+   "start_line_id": "104",
+   "end_line_id": "149",
+   "mood": "agonizing over telling him, then relief",
+   "pacing_hint": "ear-touch thoughts, 2-4 lines"
+  },
+  {
+   "start_line_id": "150",
+   "end_line_id": "177",
+   "mood": "neutral menus and a last hesitation",
+   "pacing_hint": "inventory and move choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; thoughts carry no quotes.",
+  "Miki chased the burglar (a man, see S26_02) out to the front of the apartment building and lost him: the running figure looked like Detective Ishizuka (刑事のイシヅカさん), judged only by its general look, not its face (090). She does NOT say Ishizuka is the burglar (091).",
+  "Her thoughts call him bare 'Ishizuka' (イシヅカ); in speech 'Mr./Detective Ishizuka'. In 126 犯人 = the burglar, not the culprit of the case.",
+  "Miki was a track runner in high school (068); Jinguji has told her before not to be reckless (064).",
+  "Jinguji assures her he will handle it (102-103: 悪いようにはしない = he won't let it turn out badly)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Miki; イシヅカ = Detective Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She debates whether to tell Jinguji; the secret is Ishizuka's resemblance to the fleeing man."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "怖い顔をして固まった = his usual severe face when thinking, not anger."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Miki, speaking of the flat door",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refers to when she came home earlier and sensed the intruder."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "burglars",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "天災 = natural disaster; burglars as unavoidable",
+   "subtext": null
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Miki, telling Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She ran out in front of the building chasing the burglar."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "豪傑 = a bold hero (tease)",
+   "subtext": "Half-joking, half-worried."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leading question: if she is a fast runner, how did the man escape (070-073)?"
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "the man she saw running",
+   "addressee": "Jinguji",
+   "register_level": "polite, halting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She froze because the silhouette looked like someone she knows."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asking whether she is sure; it is the same question in another voice."
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "犯人 = the burglar",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If it was Ishizuka, that matters a lot; not yet the culprit of the whole case."
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fear that her word could get Ishizuka arrested."
+  },
+  {
+   "line_id": "175",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She starts to speak; he answers 'Yeah, let's go' without knowing what she meant."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

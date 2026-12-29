@@ -1,0 +1,57 @@
+{
+ "summary": "Jinguji wakes in his private room after long sleep, senses someone next door (Youko). Looks at desk, window, darts, inventory items (notebook, pull tab, soil sample from the waste plant). Morning sun, around 10 a.m. He restocks cigarettes.",
+ "tone_profile": "Jinguji first person. Dry, groggy, self-mocking about smoking.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "groggy waking",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "043",
+   "mood": "idle, domestic, dry",
+   "pacing_hint": "short observation boxes by branch"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Branches (desk/window/darts/items/smoking) are not read in sequence; within a branch they are.",
+  "Out of cigarettes again (013).",
+  "Soil sample was taken at the waste plant (024).",
+  "Pull tab is of an old type rarely seen now (022).",
+  "The ebony desk: 025-026 already fixed; 029 too.",
+  "He has been too busy lately to read (031)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'洋子君' is the usual affectionate-boss address to Youko; he only guesses she is there."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Estimates time from the angle of the sun; 'plenty of sleep' is wry."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "こたえる = hits hard",
+   "subtext": "Night owl: sunlight on waking is rough."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

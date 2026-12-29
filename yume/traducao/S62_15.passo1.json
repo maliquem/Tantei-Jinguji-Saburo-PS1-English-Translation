@@ -1,0 +1,34 @@
+{
+ "summary": "Exhaust fan, gas stove, electric kettle, sink, shelf and front door: a neglected kitchen; Jinguji recalls coffee in New York.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "neutral",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "025",
+   "mood": "resolute",
+   "pacing_hint": "short; prompt at 021"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "Fan: grimy, long untouched. Gas stove: unused, not connected. Kettle: indispensable to a bachelor; in his New York days he lived on coffee alone for days. Sink: dry, unused for a while. Shelf: a few seasonings, an ordinary single life."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ニューヨークにいた頃: when I was in New York",
+   "subtext": "Past habit, so past tense; refers to his time in New York."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

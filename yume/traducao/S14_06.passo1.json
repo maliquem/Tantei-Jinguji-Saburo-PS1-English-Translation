@@ -1,0 +1,78 @@
+{
+ "summary": "Youko and Miki in front of the Koma Theater. Look boxes: the square plaza and square sky, the theater's crowds, a movie billboard. Chat: Miki's story again, a quieter corner of the district, warm weather. Youko's thoughts on sunlight and getting Miki outdoors.",
+ "tone_profile": "Youko: gentle, wistful, a trace of humor (airing out the gloom). Miki: easy, a bit warm in her clothes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "036",
+   "mood": "wistful, observing",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "059",
+   "mood": "easy conversation",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "101",
+   "mood": "private thoughts, menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Yuka is missing; Jinguji is out canvassing.",
+  "The Koma Theater plaza is square and so is the patch of sky above it; there is a small theater underground too (028).",
+  "Miki is dressed warmly: it is almost hot for her (053).",
+  "Menu names fixed (Koma Theater, Sign, Sky, Shinjuku West Exit, Kabukicho, In Front of Alta, Yasukuni Street)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Square plaza, square sky: she feels boxed in and wrapped at once. Leads into 020, already translated."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "客筋から見当を付ける = guess the show from the type of audience",
+   "subtext": null
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Movie theaters are places to kill time, so they mean nothing to her when busy."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "こんなかっこ = dressed like this",
+   "subtext": "She is too warmly dressed."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "鬱屈の虫の虫干し = airing out the gloom-bugs, like airing clothes to get the moths out",
+   "subtext": "A playful image of airing out the gloom she and Miki have built up."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,35 @@
+{
+ "summary": "The same park at night: echo of his leather shoes, silence, a cold wind, lamps like fireflies; there is nothing to investigate here.",
+ "tone_profile": "Quiet, nocturnal, brief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0044",
+   "mood": "hushed",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0054",
+   "mood": "empty",
+   "pacing_hint": "surroundings, plaza, promenade, lamps"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0013: coming here at night was his misjudgment; he moves on.",
+  "0047-0049 and 0050-0052 are the same text for plaza and promenade: wandering the park at this hour will not help the case."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "蛍火 = firefly light",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

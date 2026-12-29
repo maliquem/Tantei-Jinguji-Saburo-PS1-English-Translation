@@ -1,0 +1,67 @@
+{
+ "summary": "Deduction after searching Nirasaki's room. Main find: he owns a gun. Since the gumi bans guns, he bought it himself, probably from a Fulkian broker who approached the gumi earlier. The gun matches the new-model gun Miyoshi described (black, small, glossy, well made). Other things in the room: a memo, an answering machine, a commuter pass. The memo said 'David' and 'Function' (not Linda/Passion or James/Falcon). David looks like a name; Function turns out to be the Kabukicho club Fulkians frequent, so David may be a dealer. His hunch of gun smuggling was right; next he will track the Fulkian and the link to Nirasaki, starting with Function.",
+ "tone_profile": "Methodical, concrete; wrong branches get flat 'I don't recall that' lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "methodical",
+   "pacing_hint": "gun origin, with the usual wrong-branch lines"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0037",
+   "mood": "methodical",
+   "pacing_hint": "gun description, then the memo's contents"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0054",
+   "mood": "methodical, resolved",
+   "pacing_hint": "what 'Function' is; closing resolve"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0071",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Acquired on His Own; Memo; David, Function; Kabukicho Club.",
+  "Wrong memo choices are Linda, Passion and James, Falcon (Ｌｉｎｄａ、Ｐａｓｓｉｏｎ etc.): keep the full-width names as normal English names.",
+  "The gun is black, small, with a distinctive sheen, well made; matches Miyoshi's description of the new-model gun.",
+  "Other objects found in the room: memo, answering machine, commuter pass.",
+  "0039 and 0048-0050 are alternative lines depending on whether the player knew Function earlier; do not merge."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "デビッドか、ダビッドか",
+   "subtext": "Two katakana readings of the same Latin name 'David'; in English just 'David'. Do not make a joke of the spelling."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The club 'Function' is written in quotes 「」 as a place name."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'David' may be the name of Nirasaki's trading partner; he admits this may be getting ahead of himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

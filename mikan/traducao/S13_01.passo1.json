@@ -1,0 +1,54 @@
+{
+ "summary": "Yono has left with Gami's key. Kumano, who said he'd return to the station, stands at the door giving Jinguji a meaningful look. He asks Jinguji to come to the station, sad and silent. Jinguji follows uneasily.",
+ "tone_profile": "Jinguji first person. Dry, uneasy, foreboding.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "uneasy",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "031",
+   "mood": "foreboding",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Kumano asks him in a whisper to come to the station (021-022).",
+  "Kumano looks sad (020, 026).",
+  "Jinguji is out of cigarettes again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "立ちつくしている",
+   "subtext": "He had said he was going back to the station but is still lingering at the entrance."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Out of cigarettes; wonders how many he's smoked."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ",
+   "subtext": "Hushed, hesitant request."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

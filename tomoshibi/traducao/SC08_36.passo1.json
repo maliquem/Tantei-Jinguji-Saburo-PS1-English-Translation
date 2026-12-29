@@ -1,0 +1,36 @@
+{
+ "summary": "Jinguji stands opposite the Alta building in the Shinjuku crowd, watching the giant screen, and decides it is time to act.",
+ "tone_profile": "Dry, urban, a little lonely; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0049",
+   "mood": "wry, lonely",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "Alta Screen is the target name (the big screen of the Alta building)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Being in a crowd confirms he exists, for no reason."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "the screen",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The funnier the picture, the emptier it feels."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

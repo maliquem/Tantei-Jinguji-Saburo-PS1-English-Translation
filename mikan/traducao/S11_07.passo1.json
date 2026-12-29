@@ -1,0 +1,91 @@
+{
+ "summary": "Next morning they leave; Gotou's smiling slogan poster is on a pole. Yono sneers at the poster; they decide to head for the waste plant.",
+ "tone_profile": "Jinguji, first person (ore): wry, grateful. Yono's sarcasm about Gotou.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "morning cold",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "019",
+   "mood": "planning",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "028",
+   "mood": "puzzling",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "047",
+   "mood": "dry observations",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "062",
+   "mood": "resolve",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Poster slogan: A Bright Future for Our Children! Gotou with fist raised.",
+  "Yono dislikes Gotou, hints he's a fraud.",
+  "Jinguji will have Yono investigate Gotou later.",
+  "They choose to visit the waste plant first."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slogan is the poster text; Gotou is fresh-faced on it."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If he were one-tenth as fresh and sincere as the poster, Yono might like him."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タヌキ = sly old fox",
+   "subtext": "Fits his looks."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お見合い写真",
+   "subtext": "Poster photos are retouched like arranged-marriage photos."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chain: Okayasu-gumi, smuggled workers, waste plant, plus Gotou and yakuza."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,57 @@
+{
+ "summary": "Shinjuku Station, West Exit. Jinguji, tired, walks the city waiting for lab results. Youko has gone missing and left a message on the office answering machine; the tape holds what seems to be a conversation between Youko and Oomori but is full of noise. He holds the locked MO disk copy and wonders how Oomori knew he had it.",
+ "tone_profile": "Dry, restless, noir city description; urgency under the weariness; short self-addressed commands.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "city description, a heavy skyline",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "047",
+   "mood": "smoking, forcing himself to think and wait",
+   "pacing_hint": "normal"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "087",
+   "mood": "inventory of clues (MO disk, tape)",
+   "pacing_hint": "normal"
+  },
+  {
+   "start_line_id": "088",
+   "end_line_id": "123",
+   "mood": "decide where to go",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Youko is missing; the tape is from the office answering machine, noisy, and seems to record Youko and Oomori Kyouko talking; its meaning is unknown.",
+  "The MO disk is a copy of the one found in Yuka's room: locked, password needed, shows Oomori Kyouko as creator of the PCD refining data.",
+  "Oomori wanting the MO means she has no backup; but he does not know how she knows he has it.",
+  "He is waiting for analysis results (the tape, by Miyoshi). He walked around all night (030)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "people in general; general truth",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Present tense in the original, a habitual truth about the station."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "彼女 = Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Oomori is a woman by now."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,35 @@
+{
+ "summary": "Jinguji looks at Iwatani's bed side: a painting, side table, closet, and a king-size bed with cute cushions that suggest a girlfriend.",
+ "tone_profile": "Light, deductive.",
+ "beats": [
+  {
+   "start_line_id": "SC17_17_0000",
+   "end_line_id": "SC17_17_0011",
+   "mood": "choosing targets",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "SC17_17_0012",
+   "end_line_id": "SC17_17_0046",
+   "mood": "the bed and the end prompt",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "King-size bed with a few cute cushions that do not fit Iwatani: Jinguji infers he has a girlfriend (a guess).",
+  "The end-search prompt repeats the one in SC17_16."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_17_0015",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inference only (ようだな); do not state it as fact."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

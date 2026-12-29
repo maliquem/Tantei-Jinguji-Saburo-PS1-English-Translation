@@ -1,0 +1,75 @@
+{
+ "summary": "Profile cards 09/12: Mitsuo Nagata, Yoshiko Nagata, Tarou Ishida, Kaoru Mukaihara.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "neutral, cosy",
+   "pacing_hint": "Mitsuo card"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "012",
+   "mood": "neutral",
+   "pacing_hint": "Yoshiko card"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "018",
+   "mood": "neutral, dry",
+   "pacing_hint": "Ishida card"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "028",
+   "mood": "neutral, gentle",
+   "pacing_hint": "Mukaihara card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Mitsuo: 53, section chief, Sales Department, Shinkou Electric; lives in Kanagawa; father of Yuka and Miki; from Wakayama; met his wife Yoshiko after joining the firm; Miki failed the university exams and goes to a Tokyo cram school so lives with Yuka; he thought he and his wife would finally have peace and quiet, and dug his old golf clubs out of the barn to start playing again.",
+  "Yoshiko: 46, housewife in Kanagawa; mother of Yuka and Miki; married 26 years; quit Shinkou to marry and has been a full-time housewife since; always concerned about Miki's middling grades compared with studious Yuka; took Miki's failure the hardest; a worrier, unlike her easygoing husband; opposed her daughters living in Tokyo to the end.",
+  "Ishida: 46, internist, Nishiyama General Hospital; seven years at a Tokyo clinic, recommended to Nishiyama; department head of internal medicine since last year; hobby golf, spends days off golfing at pharma company hospitality; leaves home to his wife (two sons); currently having an affair with an internal medicine nurse. The nurse is NOT named; do not link her to Mukaihara.",
+  "Mukaihara: 22, nurse, internal medicine, Nishiyama; assigned straight from nursing school; her father was hospitalized with stomach cancer when she was in fourth grade and died after half a year; inspired by the dedicated nurse she saw, she vowed to become one; eager but error-prone, scolded by senior nurses, lately down on herself; her 52-year-old mother lives with her brother's family and pushes her to marry though she has no boyfriend."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "次女 Miki is the second daughter"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Mitsuo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "水入らず = just the two of them",
+   "subtext": null
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Ishida",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不倫中 = in an extramarital affair; plain statement",
+   "subtext": "the nurse is unnamed; the next card is a different person"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Mukaihara",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "看護婦 = nurse (1990s term), no sex mismatch"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

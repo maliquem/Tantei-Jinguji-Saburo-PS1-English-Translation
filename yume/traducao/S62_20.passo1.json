@@ -1,0 +1,41 @@
+{
+ "summary": "Gas stove, electric kettle and sink: all unused; Kawashima's eating habits.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "noting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "013",
+   "mood": "pensive",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "018",
+   "mood": "noting",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "Gas stove: not connected to the main valve; the valve is shut and dusty; so not used recently. Kettle: electric; today anything can be eaten with hot water and a microwave; in New York he once lived on coffee alone for days. Sink: more unused than clean; no dishes.",
+  "Jinguji wonders what Kawashima's diet was like."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お湯と電子レンジ: hot water and a microwave",
+   "subtext": "Convenience-food remark."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

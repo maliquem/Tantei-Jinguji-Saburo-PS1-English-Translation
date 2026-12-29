@@ -1,0 +1,187 @@
+{
+ "summary": "Same phone-round as S54_09 but Kumano is right next to Jinguji. He redials the office, Youko's cell and Miki's house out of habit and false hope, then tries address-book numbers: a flirty woman, a cut-off line, a noodle shop, Bar Kasumi's recording, a father waiting for his son's audition result.",
+ "tone_profile": "Jinguji, dry first person, weary and self-aware that the calls are pure comfort. Wrong numbers are light and gently funny.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "resigned",
+   "pacing_hint": "short, repetitive"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "034",
+   "mood": "anxious",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "038",
+   "mood": "doubt",
+   "pacing_hint": "two or three beats"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "057",
+   "mood": "tired",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "122",
+   "mood": "wry",
+   "pacing_hint": "quick wrong-number scenes, slow closing line"
+  },
+  {
+   "start_line_id": "123",
+   "end_line_id": "134",
+   "mood": "flat",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Youko and Miki are unreachable; he knows the calls are only a sop to himself (気休め, 008 is a typo variant).",
+  "Kumano is physically with Jinguji (038); he is not at the hospital here. Do not harmonize with S54_09.",
+  "037: he is weighing whether to tell Kuma everything and ask for help; he has not decided.",
+  "Recorded greetings (office, carrier) use the same words as everywhere else.",
+  "The address-book strangers (flirty woman, Apache-ken, the father, Bar Kasumi) are irrelevant to the case."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "気安め (typo for 気休め) = false comfort, a sop",
+   "subtext": "Same word as 011, 028, 050."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders if telling Kuma everything and getting his help is the best move; no answer yet."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma is right in front of him, no call needed."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "a woman",
+   "addressee": "Jinguji",
+   "register_level": "playful, languid",
+   "register_shift": null,
+   "idiom_or_pun": "もしもしぃ？だあれぇ？ = drawn-out, flirty",
+   "subtext": "The speaker label has a question mark: it is a woman, tone teasing."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "flirty",
+   "register_shift": null,
+   "idiom_or_pun": "渋い声 = a cool, deep voice",
+   "subtext": "She is teasing him; 'wait, do I know you?'"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "つれない = cold, standoffish",
+   "subtext": null
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "a recorded voice",
+   "addressee": "Jinguji",
+   "register_level": "carrier recording",
+   "register_shift": null,
+   "idiom_or_pun": "お客様の都合により通話できなくなっています = service suspended at the customer's request or for non-payment",
+   "subtext": null
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "電話を止められている = service cut off",
+   "subtext": null
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "a man (Apache-ken)",
+   "addressee": "Jinguji",
+   "register_level": "brisk shopkeeper",
+   "register_shift": null,
+   "idiom_or_pun": "アパッチ軒 = name of a noodle/restaurant delivery place; 出前 = delivery; 二人前以上 = minimum two servings",
+   "subtext": null
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: a business that thanks you even for a wrong number."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Kasumi (recording)",
+   "addressee": "caller",
+   "register_level": "polite recording",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bar Kasumi's recorded hours: 6 p.m. to 2 a.m."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "a man",
+   "addressee": "Jinguji",
+   "register_level": "excited, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "カズオ = his son's name (Kazuo); オーディション = audition",
+   "subtext": "He mistakes Jinguji for his son."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Politer register to a stranger."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses the son is trying out for something; keep the guess a guess."
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admiring: 'a good dad'; brief human warmth amid the dread."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

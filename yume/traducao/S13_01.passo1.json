@@ -1,0 +1,173 @@
+{
+ "summary": "Jinguji is back on campus looking for Kawashima and is cornered by an elderly university staffer who demands to know his business and whether he has an appointment. Jinguji can bow out, plead, or lie; each gets him back to searching (bike lot, fountain, library) with the staffer in the way.",
+ "tone_profile": "Dry comedy of being nagged; Jinguji polite on the surface, scheming underneath; frustration at stalled leads.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "grim",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "051",
+   "mood": "wry",
+   "pacing_hint": "looks, staffer nagging in the background"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "118",
+   "mood": "comic, tactical",
+   "pacing_hint": "dialogue with the staffer, three tactics"
+  },
+  {
+   "start_line_id": "119",
+   "end_line_id": "180",
+   "mood": "dry",
+   "pacing_hint": "cigarettes and items while stuck"
+  },
+  {
+   "start_line_id": "181",
+   "end_line_id": "212",
+   "mood": "restless",
+   "pacing_hint": "where to go; staffer might make a scene"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (first person, 俺), past tense; terse, dry; polite 'I' with strangers.",
+  "The staffer is a man, over 60, in an office uniform (008, 158 彼); stern and scolding; he stays 'the staffer' (no name).",
+  "Jinguji gives a false story only in the 'Lie' branch: alumnus helping a junior with job hunting; the person he calls out to (Kawamoto, 111) is invented, not Kawashima.",
+  "Jinguji says he has an appointment with Yuka Nagata of the qualitative analysis lab in the chemistry department (062); keep that lab name, it differs from 'Chemistry Lab'.",
+  "Kawashima hangs out at the bike lot daily (Masuda told him last time); Jinguji already checked it once.",
+  "Items: the scrap said “PCD”; the bottle was found where Kawashima sat; do not hint at more."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "020",
+   "resolved_subject": "Staffer",
+   "addressee": "Jinguji",
+   "register_level": "scolding, casual",
+   "register_shift": null,
+   "idiom_or_pun": "あんた = you (rude)",
+   "subtext": "He is mid-lecture; repeated interruptions are comic."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Staffer",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Are you a student?'"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Staffer",
+   "addressee": "Jinguji",
+   "register_level": "suspicious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アポ = appointment."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": "staffer",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "化学科の定性分析研究室 = Qualitative Analysis Lab of the Chemistry Department; do not turn it into 'Chemistry Lab'."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Staffer",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "化学研究室 = Chemistry Lab (menu term); beyond the library."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bows exaggeratedly; 072 'Naturally…' = he will sneak back."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Jinguji",
+   "addressee": "staffer",
+   "register_level": "polite, lying",
+   "register_shift": null,
+   "idiom_or_pun": "OB = alumnus",
+   "subtext": null
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Staffer",
+   "addressee": "Jinguji",
+   "register_level": "skeptical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Still April and already job hunting?"
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": "staffer",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fake sighting to dodge him; invented name Kawamoto."
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Labelled 大学職員 with no quotes: narration of the staffer leaving, not speech."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うざったい = 'annoying'."
+  },
+  {
+   "line_id": "168",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "このじゃまもの = 'this nuisance' (the staffer)."
+  },
+  {
+   "line_id": "194",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探偵はしつこさが肝心 = a detective's key is persistence",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ゴールデンウィーク = Golden Week (long spring holiday); holiday coming soon."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

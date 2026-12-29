@@ -1,0 +1,44 @@
+{
+ "summary": "Outside the Hotel Astoria: the flags, the busy avenue, a decision to go in. Jinguji thinks about getting cigarettes inside and pressing on after Iwatani.",
+ "tone_profile": "Dry; determined; short travelogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "determined, wry",
+   "pacing_hint": "smoking asides pointing him inside"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0055",
+   "mood": "observational",
+   "pacing_hint": "building, flags, go in or not"
+  }
+ ],
+ "invariants": [
+  "Place: outside the Hotel Astoria, on a main avenue in the middle of Vienna; first visit uses 'This is the Hotel Astoria', return uses 'again'.",
+  "The weather has been stable, which helps. Iwatani is out of reach but the trail is not cold.",
+  "Flags from many countries, including Japan's, hang from the balcony."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "陽炎のように揺らぐ岩谷の影 = Iwatani's shadow wavering like a heat haze: elusive, always just ahead.",
+   "subtext": "Poetic, keep the image."
+  },
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First visit; 0001 is a later return ('again')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

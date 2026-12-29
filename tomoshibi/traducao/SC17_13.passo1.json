@@ -1,0 +1,96 @@
+{
+ "summary": "Jinguji searches the desk drawers in Nirasaki's private room: writing tools, an unused air-mail envelope, Meiji-gumi papers, old photos of Nirasaki with a woman, and business magazines.",
+ "tone_profile": "Dry, watchful noir; short observations, trespasser's caution.",
+ "beats": [
+  {
+   "start_line_id": "SC17_13_0000",
+   "end_line_id": "SC17_13_0010",
+   "mood": "opening the drawers",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "SC17_13_0011",
+   "end_line_id": "SC17_13_0033",
+   "mood": "envelope, papers, photos",
+   "pacing_hint": "slow, each find a beat"
+  },
+  {
+   "start_line_id": "SC17_13_0034",
+   "end_line_id": "SC17_13_0052",
+   "mood": "the photo decision",
+   "pacing_hint": "reflective"
+  },
+  {
+   "start_line_id": "SC17_13_0053",
+   "end_line_id": "SC17_13_0073",
+   "mood": "middle and bottom drawers",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, past tense for actions; present for thoughts.",
+  "This is Nirasaki's desk; the Kanto Meiji-gumi's important papers lie loose among junk flyers.",
+  "The air-mail envelope is blank and unused: suggests dealings abroad (Fulkians) but is no proof yet.",
+  "Photos: mostly of a woman with her hair tied back and a gentle smile, shown beside young Nirasaki; Jinguji only guesses she is his lover. Do not name her or say what became of her.",
+  "If Jinguji takes photos he takes one of Nirasaki and one of the woman alone; if he leaves them it is because a missing photo would tell Nirasaki someone broke in.",
+  "Magazines: world-affairs periodicals for businessmen, nearly every issue, a regular subscription; Jinguji thinks Nirasaki is more ambitious than expected.",
+  "Drawer labels: top, middle and bottom drawer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_13_0014",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is it the Fulkians after all?': he already suspects Nirasaki deals with Fulkians; he stops himself, one envelope proves nothing."
+  },
+  {
+   "line_id": "SC17_13_0027",
+   "resolved_subject": "Meiji-gumi papers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Important documents tossed in carelessly with junk mail: Nirasaki is careless about them or hides them in plain sight."
+  },
+  {
+   "line_id": "SC17_13_0036",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Looks like Nirasaki when young': uncertain identification."
+  },
+  {
+   "line_id": "SC17_13_0044",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reasoning: if a photo of the woman alone exists, somewhere it may show who she is; so he takes one of her alone too."
+  },
+  {
+   "line_id": "SC17_13_0048",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unless he finds proof strong enough that Nirasaki cannot complain about the break-in."
+  },
+  {
+   "line_id": "SC17_13_0052",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "幹部候補",
+   "subtext": "Executive material of the yakuza; a smiling man next to a woman does not look like one."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

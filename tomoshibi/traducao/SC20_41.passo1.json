@@ -1,0 +1,102 @@
+{
+ "summary": "Character files of Sebastian Ratzel (dairy farmer) and David Stelzer (gun-smuggling broker).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0026",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Sebastian Ratzel: 42, Dec 12, type B, dairy farmer. David Stelzer: 39, Feb 18, type B, handgun smuggling broker.",
+  "Sebastian: from Beirtas; studied dairy farming at Innsbruck University; progressive, tries new methods but basically a naturalist, his wife's dairy goods all handmade; hobby hunting with dogs in the back mountains, content even without game; talks with his son in Vienna about monthly; tolerant of his son's life but never to let him worry his mother; son's letters urge him to start the internet but he has not bothered to buy what he needs.",
+  "David: a Fulkian who plotted with Nirasaki to smuggle a new-model handgun into Japan; had targeted Japan for years and proposed it to the Kanto Meiji-gumi, which rejected it outright; met Nirasaki, a perfect partner, and the plan revived; the smuggling went ahead on Nirasaki's sharp plan; in the contract, when Nirasaki founded his new gang, guns would be smuggled to Japan in bulk; hot-tempered and impulsive, he seems to have been used by Nirasaki in Japan; he handled the route from Austria through Fulkia to Japan; the scale suggests an organization, perhaps the Fulkian mafia; details are shrouded."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Sebastian",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "酪農: dairy farming"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Sebastian",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "趣味は狩猟: hunting is his hobby; not poaching"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Sebastian",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "息子 = his son in Vienna"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "David",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "韮崎と共謀: conspiring with Nirasaki, the yakuza; fact as written in the file"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "David",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一蹴される: dismissed outright by the Meiji-gumi"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "韮崎に使われていた節もある: there are signs David was being used by Nirasaki"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "思われている: only suspected; the Fulkian mafia is a guess"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

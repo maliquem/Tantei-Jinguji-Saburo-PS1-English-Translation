@@ -1,0 +1,80 @@
+{
+ "summary": "Inside the Meiji-gumi office with various men present by branch (Washizawa, Soejima, Ikeda, Shima). Jinguji asks about Masataka's attacker (a punk, Isozaki) and guns, or leaves when Imaizumi is out. Washizawa and Soejima are cooperative on Imaizumi's orders.",
+ "tone_profile": "Tense and stiff with Washizawa; polite and rough-edged with the juniors; Jinguji dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0074",
+   "mood": "wary",
+   "pacing_hint": "stiff manners; the men are curt but polite"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0143",
+   "mood": "calculating",
+   "pacing_hint": "smoking asides while deciding what to ask"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0275",
+   "mood": "routine",
+   "pacing_hint": "menu dialogue; short answers"
+  }
+ ],
+ "invariants": [
+  "Washizawa, one of the Three of the Meiji-gumi, was told by Imaizumi to cooperate; he and Jinguji had friction earlier.",
+  "The witness description suggests the attacker of Masataka was a punk; the suspect's name Isozaki comes from here in some branches.",
+  "Soejima is the young man who earlier chased Masataka; he says he hates guns and the Meiji-gumi forbids guns; he follows Mizuno.",
+  "Ikeda has half eyebrows and a punch perm and mustache; Shima works under Mizuno.",
+  "Imaizumi is out until night in some branches; the back room is the door past the main room.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "terse, polite",
+   "register_shift": null,
+   "idiom_or_pun": "鷲沢: Washizawa, an underling of Imaizumi",
+   "subtext": null
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The look at Washizawa is wary; his silence reads as menace"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パンチパーマ, 口ヒゲ, half-width eyebrows",
+   "subtext": "Description of Ikeda before he is named"
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful junior",
+   "register_shift": null,
+   "idiom_or_pun": "受け売り = secondhand ideas",
+   "subtext": "He lives by what Mizuno tells him"
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "polite, clipped",
+   "register_shift": null,
+   "idiom_or_pun": "タメ口 = talking as an equal",
+   "subtext": "He is in awe that Jinguji speaks to Imaizumi as an equal"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

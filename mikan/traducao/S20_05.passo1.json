@@ -1,0 +1,93 @@
+{
+ "summary": "Jinguji outside Alta, among crowds and bright streets, thinking that one death changes nothing for the city; Imakura admired detectives and helped him.",
+ "tone_profile": "First person, Jinguji: numb, observational, bleak.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "dazed",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "014",
+   "mood": "heavy",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "022",
+   "mood": "neutral",
+   "pacing_hint": "menu items"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "036",
+   "mood": "bleak",
+   "pacing_hint": "reflective, short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Place is outside Alta (Shinjuku).",
+  "Imakura admired detectives and cooperated with him.",
+  "Tokyo has no stars; the sky is gray with city light."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "今倉",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探偵にあこがれ = admired detectives",
+   "subtext": "Subject is Imakura (the previous line was about his death)."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Regret: they could have been friends."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "河のような人の流れ = a river of people",
+   "subtext": "Metaphor."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No change from one death."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "東京の空に、星は無い = 'Tokyo has no sky/stars' echo",
+   "subtext": "Echo of a well-known saying; here stars."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "よく言ったものだ = well said / how true",
+   "subtext": "He agrees with the old saying."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

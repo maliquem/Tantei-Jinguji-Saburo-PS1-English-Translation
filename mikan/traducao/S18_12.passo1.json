@@ -1,0 +1,69 @@
+{
+ "summary": "Narrator: Jinguji. He asks for Imakura at reception and waits on the sofa like any patient; no smoking. Hospital waiting rooms make him uneasy (disinfectant smell recalls his past stay in hospital). A TV shows Toua General; Imakura, behind him, praises Toua's surgeons and facilities and calls it Japan's top transplant center, better than this state-supported Institute. He leads Jinguji to the lab.",
+ "tone_profile": "Dry, slightly uneasy; Imakura hesitant then gushing",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "restless",
+   "pacing_hint": "waiting; pull tab fiddling"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "024",
+   "mood": "uneasy, quiet",
+   "pacing_hint": "look-around: sparse waiting room, smell of disinfectant"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "036",
+   "mood": "attentive",
+   "pacing_hint": "TV reveal, then Imakura's enthusiasm"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he waits for Imakura in the waiting room of the Institute.",
+  "Imakura compares Toua General Hospital with the Institute (national, state-aided): Toua is better and Japan's top transplant center.",
+  "Smoking is banned here.",
+  "Jinguji once spent time in hospital in the past."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "手癖が悪い = light-fingered (here a joke: restless fingers)",
+   "subtext": "self-mocking aside about fiddling with the pull tab"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "にが手 (typo for 苦手) = not good with, dislikes",
+   "subtext": "translate as the intended word"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "polite, gushing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker is only revealed in 029; he speaks from behind"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "メスさばき = skill with the scalpel",
+   "subtext": "praise of the Toua surgeons"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

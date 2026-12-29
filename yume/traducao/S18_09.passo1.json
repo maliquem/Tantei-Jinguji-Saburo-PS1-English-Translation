@@ -1,0 +1,45 @@
+{
+ "summary": "Evening: Youko phones Miki at home. She says she caught a drug broker, the most useful lead so far, and that she is telling Miki because of it. Miki hopes it means Yuka will live; Youko will not promise. Miki is happy after hanging up. Save prompt.",
+ "tone_profile": "Miki narrating: tired, then lifted. Youko warm and tactful, a little proud of the news but careful. Short, natural phone talk.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "curious, then hopeful",
+   "pacing_hint": "phone call; 009 is a stunned silence"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "025",
+   "mood": "relieved, glowing",
+   "pacing_hint": "short thought lines, then the save prompt"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Youko calls her Miki; Miki calls her Youko.",
+  "What Youko says: she caught a drug broker (ブローカー = broker; do not say dealer, do not name him). He has not been questioned yet, so she cannot say what it means for Yuka. It is the most needed lead at the moment.",
+  "Miki's 'waited for you at the hospital' (004) means she expected Youko back there; Youko apologizes (005).",
+  "Miki's hope that Yuka will be saved is hers, not a fact the text confirms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "そのかわりと言ってはなんだけど",
+   "subtext": "'To make up for it, in a way, I have big news'; she is apologizing for not being at the hospital."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "affectionate, casual",
+   "register_shift": null,
+   "idiom_or_pun": "水くさい (don't be so formal)",
+   "subtext": "Answering Miki's thanks: 'Don't stand on ceremony.' Not a scolding."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

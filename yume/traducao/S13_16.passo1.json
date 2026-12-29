@@ -1,0 +1,307 @@
+{
+ "summary": "Forensics. Miyoshi, odd and cheerful, listens to Jinguji's questions. He works out that PCD might be pentachlorodolcien, as TCD is trichlorodolcien. She says no such substance exists at present, only that it would be a powerful narcotic if it did. She knows nothing else. Side talk: Bun'ei University, similar abbreviations, the empty bottle (she wants to keep it).",
+ "tone_profile": "Jinguji narration dry and fond of Miyoshi; Miyoshi bright, polite, science-nerdy; the PCD reasoning must feel like a clean, satisfying click for the player; comic beats are small.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "familiar, comic greeting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "044",
+   "mood": "wry observation of Miyoshi and the lab",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "107",
+   "mood": "serious, then the click of the PCD deduction, then a letdown",
+   "pacing_hint": "dialogue, uneven"
+  },
+  {
+   "start_line_id": "108",
+   "end_line_id": "189",
+   "mood": "casual information gathering",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "190",
+   "end_line_id": "194",
+   "mood": "comic, no smoking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "195",
+   "end_line_id": "288",
+   "mood": "puzzle logic, then comic about the bottle",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "289",
+   "end_line_id": "309",
+   "mood": "forced cheer over a dead end",
+   "pacing_hint": "slow close"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Miyoshi is Shiho Miyoshi, a forensics officer, 23, polite but odd.",
+  "Miyoshi's PCD claim (086, 093, 095): pentachlorodolcien does not exist AT PRESENT / in the world right now. Keep 'at present' as in the original: it is her honest belief and must later be checkable, not a lie.",
+  "Reasoning chain: TCD = trichlorodolcien, tri = 3; 5 = penta; so PCD = pentachlorodolcien. Chlorine (塩素) is the 'chloro'; with three it is a strong anesthetic (麻酔), with five it would go past anesthesia into a powerful narcotic (麻薬).",
+  "At 077 Jinguji says he recalls the name 'trichlorodolcien' (たしか), while in another branch (174) he finds TCD an unfamiliar word. Different branches; do not harmonize, keep 'if I remember right' at 077.",
+  "Puzzle prefixes (215-249): 1 Mono = M, 2 Di = D, 3 Tri = T, 4 Tetra = T (the same T as 3), 5 Penta = P, 6 Hexa = H. The text writes 'Tori' for 3; in English use 'Tri'. Only 5 is correct. 223-224 is Jinguji berating himself for forgetting what he just thought.",
+  "Similar words list (154-155, 168-182): CCD = electronic part in video cameras, not chemistry; TCD = anesthetic used in military circles, short for trichlorodolcien; PCB = polychlorinated biphenyl, which Miyoshi calls an ordinary vinyl material, once used widely, reduced because of pollution; PCM = recording format (PCM broadcasting), not chemistry.",
+  "Bun'ei facts from Miyoshi (134-149): heavy equipment investment, top class in Japan in chemistry, 'maybe even better than Tokyo University for a private school'; professors poached from corporate labs; free school spirit; merit-based, no cliques, so very young professors and associate professors exist. Do not hint at Oomori.",
+  "The other examiners are out at a murder in Okubo (111). Miyoshi stays to work on a skull reconstruction; the head model in the back may be real (032, joking).",
+  "Bottle: Miyoshi is eager (262, 267: it will be worth analyzing, 'surely something will come out'), result in two or three days (269). If Jinguji refuses she is crushed (275, 288, lover simile). If he declines then later says yes, nothing changes in meaning.",
+  "No smoking in the lab; Miyoshi gives long lectures about it (193).",
+  "At the end Jinguji hides his sense that the investigation thread has been cut (300)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "何か鑑識ですか uses 鑑識 as a verb: 'Got anything for forensics?'. 002 and 005 call it her 'odd greeting', so the English must read as an odd little catchphrase. 004 has the same shape (何を鑑識しましょう, 'What shall we analyze?').",
+   "subtext": "Cheerfully eager for work."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チャームポイント = her signature charm point.",
+   "subtext": null
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "1998 Jinguji thinking she'd be pretty with makeup; keep it mild, no censoring and no extra edge."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いや、もしかすると本物か？ = a dry joke that the head model might be a real skull.",
+   "subtext": "034 (skull reconstruction) half confirms it."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She notices his grave face at once; he rarely brings her anything to discuss."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "049 has no closing quote in the original: the speech continues in 050."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself, then Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He catches on while she is musing aloud that the only chemistry-related word like PCD is TCD."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "トリ = tri-, the prefix for 3. The English reveals this directly with 'tri-'.",
+   "subtext": null
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "よくご存知で = 'you know your stuff', a little ironic from a chemist.",
+   "subtext": null
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long silence; she is stunned that the guess is sound. 084 Jinguji nudges her."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, admiring",
+   "register_shift": null,
+   "idiom_or_pun": "よく調べたんですね = 'you looked into this well / you did your homework'.",
+   "subtext": "She thinks he reasoned or researched it, not that it is real."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Up to three they react, but five…' trails off: five chlorines are hard to get, which is why she says it cannot exist."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, reassuring",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comforting him. She takes the danger as hypothetical."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm not doubting you, but...' He is checking, not accusing."
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "お相手 = keep you company / take your questions.",
+   "subtext": "Friendly and a little coy; not a romantic offer."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "コロシ = police slang for a killing / homicide. 大久保 = Okubo, a district of Shinjuku.",
+   "subtext": "She uses cop slang casually; 113 'an ordinary murder' shows her indifference to routine cases."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You came all the way to ask me that?' Gentle tease."
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Similar words' sets up the later menu; she is not hiding anything."
+  },
+  {
+   "line_id": "154",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, listing",
+   "register_shift": null,
+   "idiom_or_pun": "CCD, TCD, PCB, PCM listed one by one; the letters stay Latin.",
+   "subtext": "Includes TCD (the anesthetic) without comment."
+  },
+  {
+   "line_id": "178",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "一般的なビニル素材 = 'an ordinary vinyl material'; the original is loose, keep it that way rather than correcting the chemistry.",
+   "subtext": null
+  },
+  {
+   "line_id": "174",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "軍関係で使われる麻酔 = an anesthetic used in military circles.",
+   "subtext": "Ordinary people never hear of it."
+  },
+  {
+   "line_id": "216",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ｔｏｒｉ = tri; the T is the first letter of Tri. In English 'T stands for Tri, which is 3'.",
+   "subtext": "The player picks a number; each wrong pick gets a specific rebuttal."
+  },
+  {
+   "line_id": "226",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Tetra also begins with T, so 4 would give T, not P.",
+   "subtext": null
+  },
+  {
+   "line_id": "263",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, eager",
+   "register_shift": null,
+   "idiom_or_pun": "預からせてもらっても = 'may I hold on to it?'",
+   "subtext": "She stares at the bottle, hungry for a sample."
+  },
+  {
+   "line_id": "288",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "別れ際の恋人のように = like a lover at the moment of parting.",
+   "subtext": "Comic exaggeration."
+  },
+  {
+   "line_id": "296",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, concerned",
+   "register_shift": null,
+   "idiom_or_pun": "元気ないですよ = 'you seem down / you look low on energy'.",
+   "subtext": "He covers with a bright goodbye (297, 306) but is shaken."
+  },
+  {
+   "line_id": "300",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "糸が断ち切られた = the thread (of the investigation) has been completely cut.",
+   "subtext": "Cheerful act over a real dead end. In S13_17 this is reversed by the radio news."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,44 @@
+{
+ "summary": "Ending of the drama club case: Shouko Shinohara did it, over a trivial grudge against the club president. The host is relieved nothing worse happened and gives the same password, BEST, in the standard sign-off.",
+ "tone_profile": "Casebook host voice (Jinguji): casual, confident, speaks to the player as 'you' (君). Short lines, quiz-show swagger, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "relieved, flat",
+   "pacing_hint": "solution in one breath"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "008",
+   "mood": "pleased",
+   "pacing_hint": "same praise and password as the first case"
+  }
+ ],
+ "invariants": [
+  "Culprit = Shouko Shinohara; motive = a grudge against the president over a very minor thing.",
+  "Nobody was seriously harmed (大事に至らなくて).",
+  "Lines 003-008 are identical to S72_05/003-008 (password BEST)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Shinohara",
+   "addressee": "the club president",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ほんの些細な事 = a trifle; do not add a specific reason"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "the host",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それにしても…… trails into the praise"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

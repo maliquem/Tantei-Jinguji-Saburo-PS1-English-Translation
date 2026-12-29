@@ -1,0 +1,60 @@
+{
+ "summary": "Kumano narrates, behind the lodge. Kumano sees the 4WD and Oomori at the wheel; Jinguji shouts her name; she accelerates, rams Jinguji's car and drives off. Kumano takes the lodge; Jinguji goes for the motorcycle.",
+ "tone_profile": "Kumano narrating: shocked, quick, helpless.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "shock",
+   "pacing_hint": "discovery of car, motorcycle, driver"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "036",
+   "mood": "frantic",
+   "pacing_hint": "the escape"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "053",
+   "mood": "decisive, resigned",
+   "pacing_hint": "Jinguji goes for the bike, Kumano the lodge"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. This is the same event as S37_04 told by Jinguji; shared lines (Jinguji 022, 033; Kumano 024, 029) read the same.",
+  "Oomori is the driver and 'the source of PCD' (025: ＰＣＤの元凶)",
+  "Oomori's car rams Jinguji's; his car cannot give chase. Kumano cannot ride the motorcycle (011).",
+  "Jinguji says 'Someone may be inside the building'; Kumano takes it (045-048)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'But I can't (ride one)': the thought is cut off"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "やっぱりそうか = 'I knew it!' about the driver being Oomori"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You…' the sentence breaks off as he understands what Jinguji will do"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

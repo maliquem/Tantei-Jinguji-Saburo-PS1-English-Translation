@@ -1,0 +1,142 @@
+{
+ "summary": "In the room at Hotel Maximilian that Jinguji shares with Masataka. Masataka jokes about a school camp but is shaken about Iwatani; Jinguji tells him to rest. Thinking menu: they have caught up to Iwatani's trail (Iwatani left this morning); the mountains ring the town, so the trailhead is unknown; in the other branch they found nothing today and Jinguji plans to check the market at the New Town square. Menu items: look at the room, Masataka, door, bathroom.",
+ "tone_profile": "Dry, intimate, tense; Masataka cheerful on the surface and shaken underneath; Jinguji short and fond.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "forced cheer, then quiet",
+   "pacing_hint": "short exchange, Jinguji asks for time alone"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0036",
+   "mood": "resolute",
+   "pacing_hint": "smoke lines and item boxes"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0063",
+   "mood": "determined, anxious",
+   "pacing_hint": "inner monologue, one short line per box"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0081",
+   "mood": "neutral",
+   "pacing_hint": "save, room, exit"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0110",
+   "mood": "tender, tense",
+   "pacing_hint": "Masataka looks and talk"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0117",
+   "mood": "light",
+   "pacing_hint": "door and bathroom descriptions"
+  }
+ ],
+ "invariants": [
+  "Iwatani left the hotel this morning, so they are close behind him (0040).",
+  "Mutsumi may already be on the mountain if they left yesterday morning and climbed today (0049): fear, not a fact.",
+  "The market is in the New Town square (0060) and visitors come from many villages; Jinguji plans to ask there.",
+  "Masataka is still unsure about Iwatani, wants to see for himself (0092-0094).",
+  "Nirasaki's earlier remark about a time limit comes back to Jinguji (0108-0109); the fight is tomorrow."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'すまんか' is a typo for すまんが: 'Sorry, Masataka, can you leave me alone to think a bit?'"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "だてに...居候してませんからね = I have not been your freeloader all this time for nothing",
+   "subtext": "He has learned Jinguji's habits."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The photo description names Nirasaki in kanji: by now Jinguji knows this is the Meiji-gumi man; do not add anything."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Mutsumi by now…' trails off; subject of the unfinished thought is Mutsumi's fate."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "市 = market (not city)",
+   "subtext": "A market held in the New Town square, where people from many villages gather."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "踏ん切りが付かない = cannot make up one's mind / cut ties",
+   "subtext": "He still carries the kind Iwatani of his memory."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not want to regret again."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even now Iwatani is…' trails off, the unspoken fear is for Mutsumi."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Callback to a remark Nirasaki made about a time limit; keep it a vague callback, no new details."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He checked the door as soon as he entered; Jinguji smiles, he is like a child on a trip."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

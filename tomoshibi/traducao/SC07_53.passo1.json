@@ -1,0 +1,61 @@
+{
+ "summary": "Outside Snack La Mer, where Shouka works, whether arriving, returning, or stepping out after a falling-out with the hostess (he is sore: 'a woman's strength is something when it counts'). Smoke lines are about dithering outside and going in again to talk to Yurina. Menu: Think (after angering her he still got valuable information: a young customer who often visited Shouka and vanished when she left for her trip; too early to say he is the Nirasaki of Austria; she was taken by this man to a luxury hotel lounge famous for a sky garden in its sky lounge; Jinguji can't name the hotel yet but it should be easy to find; back to the office), Surroundings (an italic La Mer plate on the door; stairs to another, younger shop), Shop (La Mer; Shouka moved here right after Lily closed), enter or not.",
+ "tone_profile": "Dry, deductive Jinguji; light wry note at the sore arm; clear, orderly reasoning in the 'Think' box.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0030",
+   "mood": "restless, wry",
+   "pacing_hint": "short smoke musings"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0066",
+   "mood": "focused, analytical",
+   "pacing_hint": "stepwise reasoning, steady"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0081",
+   "mood": "quiet",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "0003-0004: he is sore after being on the wrong end of a woman's anger; the cause is not stated: do not specify slapped or thrown.",
+  "0058-0060: the young customer visited Shouka often for a time and stopped appearing as soon as she left on her trip.",
+  "0059: at this point the young customer CANNOT be identified with the Nirasaki of Austria; keep 'the Nirasaki in Austria' vague, no claim they are the same man.",
+  "0062-0065: the customer took Shouka to a luxury hotel lounge whose selling point is the sky garden in the sky lounge; Jinguji cannot yet say which hotel.",
+  "0076: Shouka moved to La Mer right after Lily closed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": "いざとなると = when it comes down to it",
+   "subtext": "Rueful: a woman's strength surprised him."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, deductive",
+   "register_shift": null,
+   "idiom_or_pun": "オーストリアのニラサキ (katakana)",
+   "subtext": "'The Nirasaki of Austria' is the man Shouka went with; this reflects only what Shouka said, not the yakuza Nirasaki."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "the hotel",
+   "addressee": null,
+   "register_level": "reported",
+   "register_shift": null,
+   "idiom_or_pun": "空中庭園 = sky garden",
+   "subtext": "Secondhand ('何でも…だという'): Shouka's description."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

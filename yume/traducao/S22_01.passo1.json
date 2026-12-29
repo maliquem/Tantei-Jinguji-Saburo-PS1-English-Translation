@@ -1,0 +1,38 @@
+{
+ "summary": "Miki is back in the corridor outside Yuka's room, drained, unwilling to go in or leave. Short bleak thoughts; she is glad she told her parents nothing about the arrest.",
+ "tone_profile": "Miki, flat, tired, lonely.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "numb",
+   "pacing_hint": "very short thoughts"
+  }
+ ],
+ "invariants": [
+  "Narrator Miki.",
+  "Parents have NOT been told about the dealer's arrest; Miki is relieved because they will not hope in vain (014-015).",
+  "Miki plans to nurse Yuka again from tomorrow."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "お姉ちゃん",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "クスリ = drug (PCD), 'devil-like'."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "現実逃避させて = let me escape reality",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

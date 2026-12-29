@@ -1,0 +1,60 @@
+{
+ "summary": "Outside the Vienna police station. A plain building with an eagle crest, and a scribbled password on the logo. Jinguji remembers Stefan said to come at night and decides not to go in yet.",
+ "tone_profile": "Dry travelogue observation with a nervous edge about entering.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "wry",
+   "pacing_hint": "smoking asides in front of the police"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0043",
+   "mood": "observational",
+   "pacing_hint": "building and crest"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0054",
+   "mood": "hesitant, practical",
+   "pacing_hint": "go in or not; it is not yet night"
+  }
+ ],
+ "invariants": [
+  "Place: in front of a police station in Austria; the building is plain.",
+  "Stefan told him to come at night; going in now would find nobody, so he should keep investigating.",
+  "0042: the logo carries the password MKJU in {c2}..{c0}; he wonders if it is an abbreviation or graffiti. Copy exactly.",
+  "The crest is an eagle; Jinguji compares it to Japan's police cherry-blossom emblem."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0037",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "桜の大紋 = the cherry-blossom crest of the Japanese police (slang 桜の代紋); write it as the police emblem, not a flower."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "MKJU is a bonus-menu password; do not explain."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Right.' agrees with his own decision not to go in; fixed line."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

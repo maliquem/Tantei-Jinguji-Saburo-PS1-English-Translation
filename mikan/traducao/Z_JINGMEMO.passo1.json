@@ -1,0 +1,529 @@
+{
+ "summary": "Jinguji's case-notebook entries, in order, for the whole game: the slow days, Gami's airmail key, Kumano's drug-dealer job, the serial murders of foreign workers, Yono and the Okayasu-gumi, the Tohoku waste plant, Toua General Hospital, the organ-transplant plot, Yono's arrest scare, the raid, and the closing line that the case file ends here.",
+ "tone_profile": "Terse private notebook: telegraphic, subjectless, dry; mostly plain 'da/de aru' endings, numbered findings lists, a few wry asides about himself. Tired and humane; the closing entries turn quietly bitter. Summary-of-events voice, not scene narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "bored, idle",
+   "pacing_hint": "slow, two short entries"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "016",
+   "mood": "light, businesslike, wry",
+   "pacing_hint": "quick day-by-day log of the drug dealer job and the three cases closing"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "026",
+   "mood": "curious, then grim",
+   "pacing_hint": "steady; numbered intel lists"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "039",
+   "mood": "tense, suspicious, building",
+   "pacing_hint": "steady, findings lists, Yono enters"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "056",
+   "mood": "uneasy, then angry",
+   "pacing_hint": "Tohoku trip, then Gami's two reports"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "076",
+   "mood": "investigative, dread rising",
+   "pacing_hint": "steady, Imakura's death at 070"
+  },
+  {
+   "start_line_id": "077",
+   "end_line_id": "088",
+   "mood": "urgent, no more half-measures; shock at 082, relief at 088",
+   "pacing_hint": "fast, short entries"
+  },
+  {
+   "start_line_id": "089",
+   "end_line_id": "092",
+   "mood": "resolved but hollow",
+   "pacing_hint": "slow, last line is a closing note"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), writing about himself in his own notebook; he calls Youko 洋子君 (Youko), Kumano 熊さん (Kuma), Ikegami ガミさん (Gami), Yono by bare name 与野.",
+  "These notes are summaries of events from the main story; keep each fact exactly: who did what, numbers, dates (Nov 18), places.",
+  "1st day / 2nd day of the grass (marijuana) investigation: 007 is day 1, 010 is day 2.",
+  "Jinguji takes Kuma's drug-dealer job to repay a favor (004); Kuma takes over Nakai's attache case job; Youko takes Mrs. Sakai's husband search (005, 009). Three jobs end at once (016).",
+  "Mrs. Sakai's search ends in meeting her husband's body (016).",
+  "Ueda is taken in as a person of interest (033), not stated as arrested here; the Kumano memo says arrested.",
+  "Ikegami (Gami) was killed in Murson while reporting; his last word was Okayasu-gumi (029).",
+  "Ｒ and Ｄ stay as bare letters in 035 and 064; 066 item 3 explains R = patient who receives an organ.",
+  "Gami left two reports: smuggling and illegal organ transplant (054). Three facilities in the second one (056).",
+  "The killer of the foreign workers' organ extraction is Maehara of the Okayasu-gumi (078); Tanigawa performed the surgeries (079) and is later arrested as Gotou's killer (088).",
+  "Raid date Nov 18, Harumi (079, 089). Itagaki arrested at 091. Okayasu-gumi collapsed (092)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "I (Jinguji); the key is inside the airmail letter",
+   "addressee": "himself",
+   "register_level": "plain notebook",
+   "register_shift": null,
+   "idiom_or_pun": "飲み友達 = drinking buddy",
+   "subtext": "Gami's key is a plot seed; Jinguji just keeps it for now (預かっておく)"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kuma phoned; wants him to come at once",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma's side of the same call is Z_KUMAMEMO/001"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "カリを返す = repay a favor I owe (kari/kashi leitmotif)",
+   "subtext": "he owes Kuma; takes the job out of obligation, not enthusiasm"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "I; the client is Mrs. Sakai",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "こんな時に限って = typically at the worst moment",
+   "subtext": "wry: clients only show up when he is already busy, after being idle (000)"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "the dealer",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "グラス（麻薬）: 'grass', with the gloss 'drugs' in brackets; marijuana"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the political group (street speakers) beat a foreigner and took him away",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the foreigner is later learned to be a victim (Kumano 018); the group is Doukokukai, not named yet"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Kuma took Nakai's job; I took Kuma's",
+   "addressee": "himself",
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": "変な話だ = funny how that works / odd arrangement",
+   "subtext": "the cop hired the detective, then the cop does the detective's job; the irony is the point"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Yodobashi Police Station sent notice that the dealer job is over; Kuma's case went fine; Youko's search ended",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "３者３様 = each of the three in their own way; カタが付く = gets settled",
+   "subtext": "遺体との対面 = Mrs. Sakai's husband is found dead; sad, understated"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "I looked at the victims' files and told Kuma about the assault",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "links the assault in front of the Kima to the murders (Kumano 018)"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko; I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "バーベニス = Bar Venice",
+   "subtext": "Youko starts from the first person who found the body (Tsuzaki, Youko memo 011)"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Sorada was smuggled in by yakuza; Yan is Sorada's friend",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yan works at Asahi Industries"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "I; the Kanto Meiji-gumi",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "slightly wry",
+   "idiom_or_pun": "ヤクザと言うより仁侠組織 = more a chivalrous outfit than yakuza",
+   "subtext": "Gouzou is a mild acquaintance (ちょっとした知り合い); respect for the old-school code"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "a suspicious man, who turns out to be Yono (029)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "do not name him here; the reveal is next entry"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "the man at the Okayasu-gumi was Yono, Gami's junior; Yono says Gami was killed in Murson",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "『丘安組』の言葉 = Gami's last word, 'Okayasu-gumi'",
+   "subtext": "Yono's side of the same meeting is Z_YONOMEMO/029-031; 'at the Okayasu-gumi' means near it"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko found evidence at the crime scene; Kuma narrows to Ueda",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "容疑がしぼられる = suspicion narrows",
+   "subtext": "the evidence is the necklace (Youko memo 013, Kumano 023); do not name it here"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kuma took Ueda in",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "連行 = took in / brought in",
+   "subtext": "Kumano's note calls the same event 逮捕 (arrest); the two scenes need not use the same word, but the facts match"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "I; my job from the police ended",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "形としては = on paper / formally",
+   "subtext": "he does not believe the case is truly solved"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "手始めに = as a start",
+   "subtext": "concludes Ueda did not act alone"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "I (questioning)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "『丘安組』の言葉を残して殺した相手を伝えようとした = Gami left the words 'Okayasu-gumi' to name his killer",
+   "subtext": "hypothesis, not fact: phrase it as a question"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Mrs. Sakai, items 1-3; the speaker of 2 is Mrs. Sakai about Gotou",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "地上げ屋 = land shark / property-clearing thug; 誘致 = bringing the plant in",
+   "subtext": "Gotou brought the plant to the area; yakuza appeared when land was being bought up; Jinguji wonders about a Gotou-yakuza link"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "目の当たりにした = saw with my own eyes",
+   "subtext": "smell and conditions are appalling"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "丘安組−密入国−強制労働",
+   "subtext": "a dash chain: Okayasu-gumi - smuggling - forced labor"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kuma and Yono met; Yono will fetch the box",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the locker is at Narita Airport (Kumano memo 033, Yono memo 039)"
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Yan was caught for illegal work and is being deported; I could do nothing for him",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "不法就労 = illegal employment",
+   "subtext": "quiet regret"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Gami; I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "未完のルポ = Gami's unfinished report",
+   "subtext": "the title The Unfinished Report belongs to the game and book; here it is the plain phrase 'unfinished report'"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Yono",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "hope in the last sentence",
+   "idiom_or_pun": "カタキうち = avenging; 遺志を引きつぐ = carry on his wishes",
+   "subtext": "信じたい = I want to believe"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "I take the National Organ Transplant Institute; Yono, Toua; Kuma, Tsukasa University Hospital, forced on him",
+   "addressee": "himself",
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": "ヒマをもてあましている = has too much time on his hands; むりやり = by force of necessity",
+   "subtext": "Kuma's side: Z_KUMAMEMO/033-035"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Imakura; I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ミステリーオタク = mystery-novel fan",
+   "subtext": "he answered willingly once I told him my job (detective)"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "the Meiji-gumi called me in; I learned of a fourth murder; the message is that Okayasu-gumi is after us",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "意外な事実 = surprising fact; the quoted line is a message from the Meiji-gumi",
+   "subtext": "『丘安組が俺達を狙っている』 reaches Jinguji from the Meiji-gumi; 'どこで俺達の事を知ったのか' is his own worried question"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kuma told me; the case is back to square one",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ふりだしに戻る = back to square one",
+   "subtext": "Ueda's arrest no longer holds as the answer"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Yono, exhausted from writing the report; I meet Imakura again",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "疲れはてた = worn out",
+   "subtext": "Yono is bothered by what R: and D: on Gami's disk mean"
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "item 1: a person who offers transplants to patients; item 2: the patient who was offered was an inpatient at Toua; item 3: R = patient who receives an organ",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "item 2 is ambiguous: 'that talk was offered while (to someone) hospitalized at Toua'; do not name Gotou; item 4: rumor 'has ties with yakuza'; the last line is a question: Okayasu-gumi again?"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Itagaki (director) and Tanigawa (deputy director), as I saw them",
+   "addressee": "himself",
+   "register_level": "plain, character sketches",
+   "register_shift": null,
+   "idiom_or_pun": "腰ぎんちゃく = hanger-on / lackey; インテリぶった学者肌 = scholarly type who plays the intellectual; 風格 = presence",
+   "subtext": "Itagaki dignified and strict; Tanigawa a toady, brittle (精神面ではもろそう = likely weak mentally)"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "まとをしぼる = narrow the target; 守りも固める = tighten our defenses",
+   "subtext": "he asks the Meiji-gumi for bodyguards; Youko is not told (Youko memo 015)"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Kuma phoned; Imakura died",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "…… trailing off",
+   "subtext": "cause of death not stated; leave it unstated"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Imakura left a cassette tape",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "『手術を持ちかけた』『東亜に…』 = fragments of the tape, quoted",
+   "subtext": "his last words are unfinished: keep the fragments broken"
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "I; Youko",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "辛い思いをさせている = making her suffer",
+   "subtext": "the cause is not stated: Youko is grieving or in danger. Keep it open, no invented reason"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Yono visits Gotou's office, then moves his family out; I stay at Toua",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sets up the fire in 077"
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "items 1-4, findings from Tanigawa's charts",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "特別に谷川がスケジュールを管理する = Tanigawa personally controls the schedule",
+   "subtext": "3: the surgery dates match the dates foreigners were killed; 4: Tanigawa owes the yakuza a lot"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "while I was away, Youko and the others were attacked and Imaizumi was hurt; Yono's house was set on fire; his family was hospitalized",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "hardens at the end",
+   "idiom_or_pun": "手段は選んでいられない = no time to be choosy / I can't pick my methods",
+   "subtext": "Yono's and Youko's memos give their side (Yono 043-044); he decides to break into the Okayasu-gumi"
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "items 1 and 3 both name Maehara; item 2: foreigners had organs removed and were killed for transplant",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "1: Maehara killed Gami; 3: Maehara carried out the killings of the foreign workers. Both facts are meant; the repeated '実行犯' is deliberate"
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "the ledger found in a hidden safe: items 1-3",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "臓器適合者 = compatible donor (organ match)",
+   "subtext": "the Nov 18 date is the next move; keep the date format as written"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "I showed Kuma the memo",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "現行犯で捕らえる = catch red-handed",
+   "subtext": "the memo is the ledger's content (079)"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Kuma arranges the sweep",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "一斉検挙 = coordinated mass arrest; 手はずをととのえる = make arrangements",
+   "subtext": null
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Gotou, who had received a transplant, was killed; suspect is Yono",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "shock",
+   "idiom_or_pun": "容疑者は与野！？ まさか……！ = Suspect is Yono!? It can't be!",
+   "subtext": "disbelief, not accusation"
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Yono says Gotou was already dead when he got to the office; I believe him",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "俺は与野を信じる is a decision; short, firm"
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Imaizumi is already back",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "おどろくべき回復力！ = amazing recovery",
+   "subtext": "light, almost joking"
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "the person who killed Gotou, probably...",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "…… trailing off",
+   "subtext": "intentionally unfinished; the culprit (Tanigawa) is named next entry. Do not complete the sentence"
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Okayasu, who had managed to run, was arrested too; I go to Toua",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "何とか逃亡した = somehow got away",
+   "subtext": "Itagaki's role is still unknown: a question"
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Itagaki",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "pained",
+   "idiom_or_pun": "彼ほどの人間がなぜ…… = why would a man of his stature...",
+   "subtext": "respect and grief; echoes Itagaki's own 'stepped off the rails'"
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "closing formula",
+   "idiom_or_pun": "心に大きなしこりを残した = left a big knot in the heart; 事件簿 = casebook/case file; とにかく = anyway, for now",
+   "subtext": "he avenged Gami but feels no victory; the last sentence closes this volume of his notes (今回の...これで終了とする)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,101 @@
+{
+ "summary": "Inside Miki's home, in the living room. Youko notes the untouched room and Miki's wariness; Miki and Youko talk about the photo; Youko offers to look alone, Miki refuses; travel prompt and save prompt.",
+ "tone_profile": "Youko narrating: gentle concern and urgency; Miki: brave and honest.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "tender",
+   "pacing_hint": "looking at Miki, room, table"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "040",
+   "mood": "supportive",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "060",
+   "mood": "urgent",
+   "pacing_hint": "thoughts on the photo and the marina"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "099",
+   "mood": "neutral",
+   "pacing_hint": "save and travel prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. The living room was not ransacked (014-016); only Yuka's room was. Tidy and neat, kept ready for Yuka's return (017).",
+  "Branch: after finding the photo (caso 1/2), Youko says it was very useful because Yuka wrote notes on it (036): the handwritten caption 'In front of Professor Oomori's cruiser'.",
+  "Miki is not a child and does not want to be left alone here (026-027)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "引き上げて = take her out of here."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "夜中 = late night; go straight to the office."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki: 'I'm not a child'; then admits she doesn't want to be alone here either."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka's neat annotations on the photo; refers to the caption naming Oomori's cruiser."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さて……",
+   "subtext": "'Now then…': starting the search."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生達 = the boss and the others, still unable to move because they don't know where Oomori is."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild self-reproach: there is nothing more to do here, and Miki is hurting."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,213 @@
+{
+ "summary": "Kumano goes looking for Chou, an old homeless man named by a hostess as Jinguji's source. He finds him. Chou says Jinguji came earlier, that a man beat his friend Toku into hospital yesterday, and that the man has stood in front of Alta since yesterday evening. Kumano confirms it is Murooka with the photo, and learns Jinguji got the same information.",
+ "tone_profile": "Kumano's narration: patient street work, wry remarks on crowds. Chou is gentle, rustic, drawn-out; Kumano is polite and cautious with him.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "082",
+   "mood": "restless, observing",
+   "pacing_hint": "short observation boxes; crowd and bus area; time of day varies by case"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "124",
+   "mood": "alert, polite",
+   "pacing_hint": "Chou's talk with Kumano; careful questions"
+  },
+  {
+   "start_line_id": "125",
+   "end_line_id": "165",
+   "mood": "calculating",
+   "pacing_hint": "inner thoughts, then the old man appears; Murooka confirmed"
+  },
+  {
+   "start_line_id": "197",
+   "end_line_id": "240",
+   "mood": "resolute",
+   "pacing_hint": "photo check, then he chooses where to go"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The old man with a hat and white goatee is Chou (長さん). A hostess told Jinguji where to find him; Kumano learned it from that.",
+  "Chou is gentle, avoids trouble. He thought Jinguji (the 'sharp-eyed young man') looked like a hero, then feared he was the thug's friend because police were after him.",
+  "The thug beat Toku (徳ちゃん), Chou's friend, badly 'yesterday', without provocation; Toku is in hospital.",
+  "The thug has stood in front of Alta (the big-screen building at Shinjuku Station) since yesterday evening, handing out or selling something. He is Murooka (confirmed by the photo; he is the man on the right in the photo).",
+  "Chou told Jinguji all this because Jinguji promised to avenge Toku. Jinguji has the same photo.",
+  "Time of day varies between cases (dusk, 'about evening', 'night'): keep each box as written.",
+  "Murooka is a wanted drug dealer (broker); keep 'broker' and 'dealer' where used."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "万が一 = just in case",
+   "subtext": "Noda's tip said Kabukicho, but Kumano also checks this area."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "a hostess",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "長さんなる人物 = a person called Chou",
+   "subtext": "He has not met Chou; he knows him only by name and by description."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders if this is the old man Jinguji went to question."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "the old man",
+   "addressee": "Kumano",
+   "register_level": "friendly, rustic",
+   "register_shift": null,
+   "idiom_or_pun": "おめえさん",
+   "subtext": "The speaker label changes from 老人 to 長さん after he admits who he is."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Chou",
+   "addressee": "Kumano",
+   "register_level": "rustic",
+   "register_shift": null,
+   "idiom_or_pun": "～だべか (regional, rustic)",
+   "subtext": "Friendly and slangy; no US dialect."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Chou",
+   "addressee": "Kumano",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "兄ちゃん = young fellow",
+   "subtext": "He means Jinguji; he thinks police are after him."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Kumano",
+   "addressee": "Chou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼 = Jinguji; they are looking for the same person (Murooka) but Kumano does not say the name."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Chou",
+   "addressee": "Kumano",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "あいつ",
+   "subtext": "あいつ = the man who beat Toku; Chou thought Jinguji was the man's partner."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Chou",
+   "addressee": "Kumano",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The man the young fellow came asking about': Chou does not name him."
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Chou",
+   "addressee": "Kumano",
+   "register_level": "friendly, defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not a fight: Toku did nothing, the man started it."
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "the man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "配る/売る = hand out or sell",
+   "subtext": "Chou doesn't know whether he sells or gives away; keep both."
+  },
+  {
+   "line_id": "117",
+   "resolved_subject": "Kumano",
+   "addressee": "Chou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks whether Chou told this to the sharp-eyed man (Jinguji); the sentence is cut off."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Chou",
+   "addressee": "Kumano",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "仇をとる = avenge",
+   "subtext": "Jinguji promised to avenge Toku; Kumano then realizes Jinguji is already on his way."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Murooka may be raising money to run."
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あいつ",
+   "subtext": "Kumano doesn't yet know who Chou means."
+  },
+  {
+   "line_id": "158",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man who beat Toku and showed up at Alta yesterday is Murooka."
+  },
+  {
+   "line_id": "197",
+   "resolved_subject": "Kumano",
+   "addressee": "Chou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The photo shows two men; he points at the one on the right."
+  },
+  {
+   "line_id": "200",
+   "resolved_subject": "Chou",
+   "addressee": "Kumano",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The man from before' = Jinguji; he had the same photo."
+  },
+  {
+   "line_id": "210",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has not yet met or questioned Chou: this is the 'stay' reply before the talk."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

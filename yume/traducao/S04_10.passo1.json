@@ -1,0 +1,105 @@
+{
+ "summary": "Kumano narrates. He and Noda are at Shinjuku Station at night, meant to take the train to Shibuya. Menu looks (Noda, the terminal where a country boy is lost, sky, west-exit buildings), mustache lines, notebook, photo, and choices. Picking anything but Shibuya makes Noda sarcastic about Kumano's 'legwork is the basis' motto.",
+ "tone_profile": "Kumano is comic, sentimental, determined, jealous of youth. Noda is clipped and sharp; sarcastic when Kumano wavers.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "fond, competitive",
+   "pacing_hint": "short lines, comic escalation at 'I won't lose!'"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "035",
+   "mood": "nostalgic, restless",
+   "pacing_hint": "terminal story (009-016) is a small vignette, then sad sky and quiet buildings"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "051",
+   "mood": "tense, comic",
+   "pacing_hint": "Noda snaps; Kumano appeases"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "099",
+   "mood": "neutral to sarcastic",
+   "pacing_hint": "menu choices; Noda's retort in ellipses"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. They are at Shinjuku Station and will go by train to Shibuya; the time of day makes the train quicker.",
+  "Noda is impatient to go; Kumano will not be outdone by his youth.",
+  "The west exit is office district (contrasted with the east exit); department stores line the west exit; only restaurants are open late.",
+  "Kumano's wish: to retire somewhere with a full starry sky.",
+  "Shinjuku canvassing is already being done by colleagues at the station; he and Noda focus on Shibuya.",
+  "Noda sarcastically quotes Kumano's motto: 'The basis of an investigation is legwork'.",
+  "Choices other than Shibuya: In Front of Alta, In Front of Koma Theater, Yodobashi Police Station (all Shinjuku); each asks 'Did you give up on Shibuya?' with answers 'Not at all' / 'I did'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vignette of a young man new to Tokyo, looking lost; 014-015 'found it' means he found his way; Kumano's thought is a nostalgic one-off."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-doubt cut off ('am I tired? ...no'); the 'catch the culprit and tiredness blows away' is a pep talk."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, curt",
+   "register_shift": null,
+   "idiom_or_pun": "自分 = I; ブラブラ = loafing around",
+   "subtext": "'If you're going to loaf here I'm going back to the station.'"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "青筋たてて = with veins bulging, i.e. fuming",
+   "subtext": "'No need to hit the roof.'"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "プロハイリング",
+   "subtext": "Almost certainly a typo for profiling (プロファイリング): Noda's data-driven method that Kumano refuses to lose to. Not fully certain; keep it as 'profiling' unless the glossary says otherwise."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, sarcastic",
+   "register_shift": "polite words, biting tone",
+   "idiom_or_pun": "『捜査の基本は足』 = quote of Kumano's motto",
+   "subtext": "'Is THIS what your answer to \"legwork\" comes to?' Cold, not shouting; 085 'I see…' is flat."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice labels are Alta (Shinjuku), Koma Theater (Shinjuku), Yodobashi Police Station; all are in Shinjuku; Noda assumes Kumano is wasting time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

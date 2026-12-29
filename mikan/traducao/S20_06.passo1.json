@@ -1,0 +1,93 @@
+{
+ "summary": "Jinguji stands outside Yodobashi Police Station, afraid to enter; if Imakura's death is tied to the case he feels he killed him indirectly. Look-at texts and choices.",
+ "tone_profile": "First person, Jinguji: guilt, hesitation.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "guilty",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "015",
+   "mood": "uneasy",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "023",
+   "mood": "neutral",
+   "pacing_hint": "menu items"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "029",
+   "mood": "dread",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Kumano called from Yodobashi; he is waiting inside.",
+  "Imakura's body was brought here.",
+  "He fears the death is linked to the investigation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "間接的に殺した = indirectly killed",
+   "subtext": "Self-blame, conditional (もし)."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He prayed it was unrelated."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is afraid of the reason."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "熊さん",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano phoned from here."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "熊さん",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano is inside waiting for him."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hesitation again."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

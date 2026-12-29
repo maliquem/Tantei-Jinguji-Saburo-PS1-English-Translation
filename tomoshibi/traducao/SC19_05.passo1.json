@@ -1,0 +1,84 @@
+{
+ "summary": "Youko hosts the Fantastic Bravos cipher case: the thieves send a cipher and a challenge to the police before each theft; she asks for help solving it.",
+ "tone_profile": "Polite, bright host; short comic flash of anger, then back to manners.",
+ "beats": [
+  {
+   "start_line_id": "SC19_05_0000",
+   "end_line_id": "SC19_05_0005",
+   "mood": "host greeting",
+   "pacing_hint": "light"
+  },
+  {
+   "start_line_id": "SC19_05_0006",
+   "end_line_id": "SC19_05_0012",
+   "mood": "setup of the case",
+   "pacing_hint": "clear"
+  },
+  {
+   "start_line_id": "SC19_05_0013",
+   "end_line_id": "SC19_05_0017",
+   "mood": "her angry slip",
+   "pacing_hint": "quick, comic"
+  },
+  {
+   "start_line_id": "SC19_05_0018",
+   "end_line_id": "SC19_05_0022",
+   "mood": "the request",
+   "pacing_hint": "earnest"
+  }
+ ],
+ "invariants": [
+  "The thieves call themselves the Fantastic Bravos.",
+  "Before each crime they send the police a cipher text with a message stating the date of the crime.",
+  "They have sent another one, so another theft is near; without breaking the cipher nothing can be done.",
+  "Youko asks the player to solve it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC19_05_0002",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Appearing like this again: ambiguous (look or form); keep it neutral."
+  },
+  {
+   "line_id": "SC19_05_0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "エヘン",
+   "subtext": "Clearing her throat to change the subject."
+  },
+  {
+   "line_id": "SC19_05_0012",
+   "resolved_subject": "the Fantastic Bravos (message text)",
+   "addressee": "the police",
+   "register_level": "taunting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls the police fools (間抜け); boastful."
+  },
+  {
+   "line_id": "SC19_05_0014",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "プンプン",
+   "subtext": "Huffing sound of annoyance, comic."
+  },
+  {
+   "line_id": "SC19_05_0022",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鼻をあかす",
+   "subtext": "Outwit them."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

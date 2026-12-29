@@ -1,0 +1,81 @@
+{
+ "summary": "Same recap, but the second timeline is Sachiko's landlady: Sachiko vanished from the apartment about a year ago like a night flit, rent unpaid, unseen. Mutsumi, Matsuoka and the landlady all point to one year ago.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0037",
+   "mood": "reflective",
+   "pacing_hint": "same recap as SC14_05"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0048",
+   "mood": "methodical",
+   "pacing_hint": "landlady timeline"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0070",
+   "mood": "methodical",
+   "pacing_hint": "Mutsumi, Matsuoka, what can be inferred"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0086",
+   "mood": "testing his memory",
+   "pacing_hint": "time of disappearance"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0115",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "First half repeats the SC14_05 facts (Matsuoka out of touch, last call last New Year's, knew nothing).",
+  "Sachiko's apartment: she left with no warning, as if skipping out in the night (夜逃げ). The landlady has not seen her and has had no rent for about a year (一年前, 0042). Wrong: three months ago (rent has been unpaid since long before, so she would have chased it, 0045); six years ago (that is when Sachiko came to Tokyo, so living there at all would be doubtful, 0048).",
+  "Mutsumi: contact ended about a year ago (wrong: three weeks; five years, since she worked at the same shop as Mutsumi until a little over two years ago).",
+  "Matsuoka testified no call from Sachiko for the past year. The disappearance is certain; the time is inferable (a year ago; wrong: twelve years ago, five months ago); the reason and the people involved he cannot report.",
+  "Notebook question 0100 asks when Sachiko stopped being in her room: a year ago / three months ago / six years ago. Keep it consistent with the dedução wording.",
+  "Wrong-answer boxes end with a stock self-reminder that this is what he must report to the client and must recall properly.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0039",
+   "resolved_subject": "Sachiko (left); the landlady is the source",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夜逃げ = skipping out in the night, typically to dodge debts",
+   "subtext": "Rent unpaid; implies she left in a hurry without telling anyone."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "the landlady of Sachiko's apartment (a woman)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大家 here is a woman: use 'landlady'."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Six years ago = when Sachiko first came to Tokyo, so she would never have lived in the apartment at all; shows why the option is wrong."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

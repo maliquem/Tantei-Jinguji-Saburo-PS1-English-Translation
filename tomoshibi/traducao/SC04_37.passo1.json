@@ -1,0 +1,77 @@
+{
+ "summary": "Night version of the back-alley scene with Washizawa. The conversation is the same as in SC04_29 (about the Meiji-gumi, Imaizumi, the smuggling rumor and Ikeda), with extra observations about neon, the video shop sign and women alone in the area (probably touts).",
+ "tone_profile": "Dry noir; night-neon description; Washizawa terse, polite and low.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking beats, night version"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0047",
+   "mood": "wry",
+   "pacing_hint": "street, video shop; brief self-mocking slip"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0104",
+   "mood": "same as the day scene",
+   "pacing_hint": "questions to Washizawa"
+  }
+ ],
+ "invariants": [
+  "All invariants of SC04_29 apply to the shared lines (0051-0102).",
+  "A woman walking alone here is not a passerby but a tout (客引き) (0037-0038).",
+  "Video shop: flashy sign; the business is hurt by the recession; Jinguji briefly considers going in then drops it: the case comes first (0040-0047)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "裏露地 is a typo for 裏路地; translate as 'back alley'",
+   "subtext": null
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "客引き = a woman who solicits customers on the street (not a barker)",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says he isn't interested, then falls silent and surprises himself: self-mocking, he was tempted for a moment."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why did he even think of it: wry embarrassment."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Customers do come in for flashy copy: wry fact."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

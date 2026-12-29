@@ -1,0 +1,43 @@
+{
+ "summary": "The glittering heart of Kabukicho at night, 'a paradise of light'. Jinguji waited for night to start acting; buys cigarettes from a machine half-hidden in the neon. Smoke lines on people and cars refusing to give way, and the scenery looking unreal, like the devil's temptation into a dream. Menu: Surroundings (light multiplying in the glass), Neon Signs (a good picture of a dream or illusion made real).",
+ "tone_profile": "Dry noir with lyrical neon imagery; brief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "dazzled, wry",
+   "pacing_hint": "night begins; smoke musings"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0043",
+   "mood": "contemplative",
+   "pacing_hint": "two short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "0002: he deliberately waited for night before starting to move (case investigation).",
+  "0011: he must stop being mesmerized by the scenery and get to work."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "桃源郷 = paradise / utopia",
+   "subtext": "Ironic: the place is a dazzling fake paradise."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The farther away, the more unreal': the view from a distance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

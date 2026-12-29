@@ -1,0 +1,89 @@
+{
+ "summary": "Youko narrates her return to the isolation ward where she was held overnight with two young women who are still slumped against the wall, barely responsive but breathing. She looks over the dark, foul-smelling room, may crack a shutter to let in air, and speaks to the girls. She is terrified they will die when their PCD dose runs out; she cannot help thinking of Yuka. Hospital can only give first aid without PCD. Inventory lines and a choice to go back to the living room to find a phone.",
+ "tone_profile": "Youko narrating, anxious and caring; gentle voice with the girls. Tic: brushing hair back. Past tense; present for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "tense",
+   "pacing_hint": "short, entering"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "037",
+   "mood": "heavy, pitying",
+   "pacing_hint": "slow, sensory (dark, sweat, stale air)"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "053",
+   "mood": "soft, urgent",
+   "pacing_hint": "her lines are gentle reassurances; replies are faint sounds"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "079",
+   "mood": "anxious, resolute",
+   "pacing_hint": "thoughts in short bursts"
+  },
+  {
+   "start_line_id": "080",
+   "end_line_id": "086",
+   "mood": "plain",
+   "pacing_hint": "organizer"
+  },
+  {
+   "start_line_id": "087",
+   "end_line_id": "095",
+   "mood": "plain",
+   "pacing_hint": "functional choices"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko. The room is the one she was held in (000); two girls (女の子達; 001 spells 女の娘, a variant). She was with them overnight (009 一晩見慣れた), now startled again at how corpse-like they look.",
+  "Their PCD 'wears off' (011, 057, 069): the dose runs out; no one knows when. 075-076: hospital only gives first aid; without PCD there is no real treatment (the PCD is not yet found in this scene).",
+  "Shutter: opened a little by her yesterday, so it opens easily (023-025); she wants only a crack because they have been in the dark (015-017). The branch where she does not open it is for forensics (020).",
+  "Yuka: the girls' state overlaps with Yuka (061); saving them also means hope for Yuka (062).",
+  "094: she will not move them; she keeps searching the lodge.",
+  "Item boxes: システム手帳 = organizer (Youko's; description and the 'I jot down all sorts of things' line repeat in every Youko block, same English). Tic: 私は髪をかきあげた = 'I brushed my hair back' (some variants add ほっとして = relieved)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "PCD (the dose), which drains them",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ＰＣＤによって = their bodies are wasted by PCD; yet they need it to live."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日 = yesterday (she opened a shutter while held)",
+   "subtext": "Time word kept as written; the escape was 'a while ago' elsewhere."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the girl",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent reply; same ≈ ellipsis as elsewhere."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "the two girls",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Their image overlaps with Yuka; the hope of saving Yuka is a self-admitted motive."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

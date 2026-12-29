@@ -1,0 +1,70 @@
+{
+ "summary": "Jinguji stops on a corner of the small mountain village (the one reached from Innsbruck) early in the morning to search for Mutsumi and Iwatani. Menu scene: cigarette lines, notebook, Surroundings, Woodshed (a scrap of cloth embroidered with a four-letter bonus-menu password), Mountain (north slope; border mountains lie east, west and south).",
+ "tone_profile": "Quiet, empty village, solitary, time-pressured; dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "still, urgent",
+   "pacing_hint": "cigarette boxes: each alternative stands alone"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0028",
+   "mood": "neutral menu text",
+   "pacing_hint": "ready lines; keep fixed phrases"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0044",
+   "mood": "observing, searching",
+   "pacing_hint": "short descriptive boxes; the cloth at 0037 is a small find"
+  }
+ ],
+ "invariants": [
+  "Time is short: someone's life is at stake (Mutsumi); he must find which mountain path leads to the border.",
+  "The new cigarettes are in the car back in the square (広場), so he cannot smoke without going back.",
+  "CIRL in 0037 is a four-letter bonus-menu password, embroidered on the cloth: copy it letter by letter inside {c2}...{c0}, do not explain it; he thinks it might be an abbreviation but moves on.",
+  "The north slope is the mountain road from Innsbruck; the village is ringed by mountains of different heights; the border-side mountain has a trail somewhere between east-west and south, and he cannot narrow it down without a clue.",
+  "Locked terms: Woodshed (木材小屋), Mountain (山), Surroundings (周辺)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He left the new pack in the car (not 'lost' it)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'There seems to be nobody here' then a hard stop: 'no time, hurry'. Two thoughts in one box."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The letters are a bonus-menu password; he treats them as a possible abbreviation and sets them aside. Keep the colour marks."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "North slope of the village: the trail they came up from Innsbruck."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

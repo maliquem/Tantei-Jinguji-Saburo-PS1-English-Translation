@@ -1,0 +1,94 @@
+{
+ "summary": "Shinjuku West Exit, Miki and Youko walking. Miki's thoughts about Youko (same age as Yuka, calm, tough) and the tower-block skyline. Youko asks whether Yuka came to Shinjuku much; Miki says probably not. Nothing found; they plan to research PCD somewhere quiet.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. Jokey about the skyline, tender about Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "026",
+   "mood": "observing, light, then wistful",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "045",
+   "mood": "chatty, then deflated",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "070",
+   "mood": "memories, worry",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "083",
+   "mood": "menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "Youko is the same age as Yuka (同い年) as the box says; keep, even though the voice sheet gives different ages.",
+  "Yuka and Youko had just met again after four years (Miki says so in 033).",
+  "Nothing is learned about Yuka and Shinjuku: Miki thinks she rarely came, Shibuya was nearer for the sisters.",
+  "Destination choices include Miki's home, the agency, Alta, Koma, Bun'ei University."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "019",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice, joking",
+   "register_shift": null,
+   "idiom_or_pun": "Jokes that the Metropolitan Government Building will stand up like a combat robot and the (unnamed) hotel will fire missiles from its middle.",
+   "subtext": "Anime-mecha gag; keep the hotel unnamed."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko teases: if Yuka came often she would have called me sooner."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The last time the two friends met was four years earlier (Yuka and Youko had been out of touch)."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mock-dramatic: 'the two of them were secretly on frosty terms!'; a joke, nothing real."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Yuka kept coming to Shinjuku and ignored me, that would be awful: playful complaint."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time in days she can talk about her sister in a normal tone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

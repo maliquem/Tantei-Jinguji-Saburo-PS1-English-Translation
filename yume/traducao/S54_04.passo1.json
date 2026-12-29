@@ -1,0 +1,695 @@
+{
+ "summary": "Optional cell-phone side scene, Jinguji narrating, later in the case (Yuka missing; Youko and Miki search Yuka's home and Shinjuku while he follows leads at Bun'ei University and Yodobashi). He phones the office, Youko's cell, the police (Miyoshi of Forensics, then Kumano) and Miki's home, or random stored numbers. Real information appears in some branches: his leads on PCD and Kawashima came to nothing; a news item announces a new drug named PCD, which stuns Youko and Jinguji; Kumano gives the drug's full name, effects to ask Miyoshi about, and links it to the disappearance cases. Youko gently notices his worry about Miki; Miki plays detective.",
+ "tone_profile": "Jinguji: dry, tired, self-mocking, ironic about being a worrier; sudden gravity at the news. Youko warm, perceptive, gently amused. Miki bubbly, then quiet and serious about her sister. Kumano pompous-fatherly, shifting to urgent. Wrong numbers deadpan comic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "141",
+   "mood": "idle, then stunned",
+   "pacing_hint": "office-line variants; the news branch (102-141) is the one real shock"
+  },
+  {
+   "start_line_id": "142",
+   "end_line_id": "371",
+   "mood": "warm, searching, discouraged",
+   "pacing_hint": "Youko's cell: real status checks; gentle teasing; the news branch again (332-371)"
+  },
+  {
+   "start_line_id": "372",
+   "end_line_id": "416",
+   "mood": "dry, hopeful",
+   "pacing_hint": "police switchboard, hold music, then the cheerful Miyoshi call"
+  },
+  {
+   "start_line_id": "417",
+   "end_line_id": "490",
+   "mood": "tense, then gripped",
+   "pacing_hint": "failed calls to Kuma, then the urgent call and the PCD briefing; hand trembling"
+  },
+  {
+   "start_line_id": "491",
+   "end_line_id": "615",
+   "mood": "worried, rueful",
+   "pacing_hint": "Miki's house: her playful act, then her quiet fear for her sister"
+  },
+  {
+   "start_line_id": "616",
+   "end_line_id": "927",
+   "mood": "absurd, light",
+   "pacing_hint": "memory-dial gags"
+  },
+  {
+   "start_line_id": "928",
+   "end_line_id": "939",
+   "mood": "wry, closing",
+   "pacing_hint": "menu text and ringer settings"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Youko (office / Yuka's home / Shinjuku) and Miki search for traces of Yuka. Jinguji works the Bun'ei University and Yodobashi leads. Branches differ on where each person is; [lugar]/[caso] headers are not a sequence.",
+  "Jinguji's leads on PCD and on Kawashima gave nothing (086-093). Kawashima carries no gender and no description here.",
+  "He suspects PCD might have nothing to do with chemistry (092) before the news; he is at a bar with a glass in front of him in the news branches (099, 139, 369).",
+  "The news: a new drug has been found, named PCD. Youko heard it too (110, 340, 360). Jinguji then confirms with Kumano (112, 132). Youko: 'PCD...? How can that be...' Both are shocked; 'surprise and excitement' in her voice (116).",
+  "Kumano (451-483): a drug case has the station in uproar; new stimulant-type drug spread among young people in Tokyo, a few arrests and seizures, completely new ingredient; its full name is pentachlorodolcien, called PCD. Tell Jinguji to ask Miyoshi about its effects, come tomorrow; Kumano will phone Miyoshi first.",
+  "Jinguji tells Kumano the story from the PCD memo, including the client (475-476). Kumano: they met when Yuka vanished; the women-disappearance case he works may be linked to PCD; he will check serial disappearances against PCD (478-481).",
+  "Associate professor of chemistry at Bun'ei (224): unnamed, no clue.",
+  "Miki is 19, still a minor in Japan (264); Youko says 19 is a full adult (267).",
+  "Miki calls Yuka 'my sister' (お姉ちゃん) when speaking to Jinguji (558); Youko calls Miki 'Miki'; Miki calls Jinguji 'Mr. Jinguji' and Youko 'Youko'.",
+  "Miki's 'no abnormalities, continuing the investigation' (160-161, 535-536) is the same playful patrol-report phrase in both places.",
+  "Miyoshi is a woman (Forensics, 23); calls him 'Mr. Jinguji'; he calls her 'Miyoshi'.",
+  "Wrong numbers are gags only: Kurosuken (who recognises his voice), Matsuoka Detective Agency (a rival), Choujuan (soba shop), Shimano (machine), the woman who thinks he is 'Yoshio', the woman who calls him 'Jin'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks Youko is out and decides to try her cell."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko and Miki are in Shinjuku; 041 in another branch they are at Miki's house."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants to pass on what Miyoshi said first."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "結論から言うと = 'to cut to it'",
+   "subtext": "Report: no result on PCD or on Kawashima. English keeps the bluntness."
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She and Miki searched Yuka's home for clues and found nothing."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あの三好さん = 'even Ms. Miyoshi'",
+   "subtext": "Miyoshi is the chemistry expert they relied on; Youko is surprised she could not help. Youko addresses her as Ms. Miyoshi when speaking about her."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe PCD has nothing to do with chemistry': his guess, to be overturned by the news. 093 'my day was wasted'."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is sitting with a drink; the glass matters more to him than a pointless report."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Were you listening to the news just now?' It is the broadcast about the new drug."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, shaken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing ellipses: she can barely say it. Stay unsure, do not explain."
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll call Kuma to confirm.' 132 variant: he has already spoken to Kumano and got the outline."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's voice shows surprise and excitement; he shares it."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls her cell to see how things are."
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "美貴ちゃん = Miki",
+   "subtext": "She took Miki to Shinjuku to cheer her up."
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "気が紛れる = distracted from worry",
+   "subtext": "Miki is surprisingly lively: taking part in the investigation distracts her; sometimes she remembers Yuka and looks lonely."
+  },
+  {
+   "line_id": "158",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite but playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cheery greeting; 160 'on patrol around Shinjuku', 161 'nothing unusual!', 162 giggling. She is playing detective."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologises for Miki's act."
+  },
+  {
+   "line_id": "170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あの手合い = that type of person",
+   "subtext": "He is not good with bubbly girls. Present tense (direct thought)."
+  },
+  {
+   "line_id": "184",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ふふふ = a soft laugh: she senses he called for no reason (188)."
+  },
+  {
+   "line_id": "197",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's rare for you to call me this often, Boss.' 198 ready English 'Don't I?' fits."
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Like a child with his first cell phone.'"
+  },
+  {
+   "line_id": "223",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "最後の頼みの綱 = last lifeline",
+   "subtext": "He is on his way to Yodobashi; Miyoshi is his last hope for a PCD lead (225, 229)."
+  },
+  {
+   "line_id": "224",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "助教授 = associate professor, unnamed; no clue from them."
+  },
+  {
+   "line_id": "250",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yes, what is it?' No change of meaning."
+  },
+  {
+   "line_id": "260",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, perceptive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She guesses he calls often because he worries about Miki. 261-263 he first denies, then admits."
+  },
+  {
+   "line_id": "264",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "未成年 = underage (under 20 in Japan)",
+   "subtext": "'She's still a minor': he is afraid she will do something rash (265)."
+  },
+  {
+   "line_id": "267",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A 19-year-old is a full adult; Miki is steadier than he thinks."
+  },
+  {
+   "line_id": "272",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "心配風を吹かせる = playing the hovering worrier (coined on 先輩風を吹かせる)",
+   "subtext": "He will stop fussing. 274: 'a woman will understand a girl better than I, a man.'"
+  },
+  {
+   "line_id": "289",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She guesses he met Miyoshi."
+  },
+  {
+   "line_id": "298",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hangs up gloomy: nothing to report."
+  },
+  {
+   "line_id": "340",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She heard the news at the office."
+  },
+  {
+   "line_id": "378",
+   "resolved_subject": "woman (switchboard)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A different officer answers, a woman this time; Kumano is away from his desk."
+  },
+  {
+   "line_id": "389",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls before going to see Miyoshi."
+  },
+  {
+   "line_id": "396",
+   "resolved_subject": "man (switchboard)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "外回り = out on the beat/in the field",
+   "subtext": "Kumano is out and will be back at night (397)."
+  },
+  {
+   "line_id": "398",
+   "resolved_subject": "Jinguji",
+   "addressee": "man",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks to be put through to Miyoshi of Forensics."
+  },
+  {
+   "line_id": "404",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi calls him 'Mr. Jinguji'; 406 she assumes he wants forensic analysis; 409 'anything for you'."
+  },
+  {
+   "line_id": "407",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, favour-asking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is not forensics but a chemistry question."
+  },
+  {
+   "line_id": "415",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "わらにもすがる = clutching at straws",
+   "subtext": "A guilty note about using the police for a private job; desperation."
+  },
+  {
+   "line_id": "431",
+   "resolved_subject": "man (station)",
+   "addressee": "colleagues",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma (nickname used by the squad too)",
+   "subtext": "The man hollers across the room: Kuma, phone! Jinguji hears it."
+  },
+  {
+   "line_id": "434",
+   "resolved_subject": "man (station)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano cannot come to the phone; he asks him to call back later."
+  },
+  {
+   "line_id": "436",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "修羅場 = scene of chaos",
+   "subtext": "He pictures the squad room in turmoil."
+  },
+  {
+   "line_id": "441",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His hand trembling slightly: foreboding or tension about what he is going to hear. Do not explain why."
+  },
+  {
+   "line_id": "448",
+   "resolved_subject": "Jinguji",
+   "addressee": "man",
+   "register_level": "urgent, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks for Kumano urgently; the man silently transfers him because of the tension (450)."
+  },
+  {
+   "line_id": "453",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "pompous, harried",
+   "register_shift": null,
+   "idiom_or_pun": "ドタバタ = flurry; すまんのお = 'sorry, my friend'",
+   "subtext": "He cannot talk long; 455 'What?!' when drugs come up: he does not expect Jinguji to know."
+  },
+  {
+   "line_id": "457",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives the name 'pentachlorodolcien', and the code name PCD, in one breath."
+  },
+  {
+   "line_id": "460",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "bargaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He agrees to share but wants Jinguji's story in return."
+  },
+  {
+   "line_id": "464",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "アゲる = to arrest (slang); ブツ = the goods; バカもん = fools",
+   "subtext": "Several users were arrested and the drug seized; the goods were strange."
+  },
+  {
+   "line_id": "469",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "蜂の巣をつついた = like a poked hornets' nest",
+   "subtext": "The station is in an uproar; come tomorrow."
+  },
+  {
+   "line_id": "474",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts from finding the 'PCD' memo."
+  },
+  {
+   "line_id": "476",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sets client confidentiality aside because the drug may be tied to Yuka's disappearance."
+  },
+  {
+   "line_id": "477",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It was when Yuka Nagata vanished that we met'. 478 links the women-disappearance case to PCD."
+  },
+  {
+   "line_id": "483",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial flattery",
+   "register_shift": null,
+   "idiom_or_pun": "さすがは名探偵 = 'as expected of the great detective'",
+   "subtext": "A mock-compliment, but he means it."
+  },
+  {
+   "line_id": "485",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The drug's name nobody else could have known: the memo in Yuka's room. All the possibilities he imagines end badly."
+  },
+  {
+   "line_id": "530",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "永田です = 'Nagata residence'",
+   "subtext": "She answers the home phone with the family name."
+  },
+  {
+   "line_id": "532",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "excited, loud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her shout makes him hold the receiver away (533)."
+  },
+  {
+   "line_id": "535",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No abnormalities. We will keep investigating.' Same playful report as 160-161."
+  },
+  {
+   "line_id": "537",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This girl seems to have got the wrong idea': she is treating it as a game."
+  },
+  {
+   "line_id": "546",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "探偵ゴッコ = playing detective",
+   "subtext": "Yesterday low about her sister, today cheerful at playing detective; better than constant gloom."
+  },
+  {
+   "line_id": "558",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, subdued",
+   "register_shift": "bright to quiet",
+   "idiom_or_pun": null,
+   "subtext": "'my sister' (お姉ちゃん), not 'Sis'; she speaks of Yuka to a third person. 559-560 her tone drops."
+  },
+  {
+   "line_id": "565",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, covering",
+   "register_shift": null,
+   "idiom_or_pun": "えへへ = embarrassed giggle",
+   "subtext": "She laughs it off and asks him to help; 567 'playing the clown'; 568 he glimpsed her heart."
+  },
+  {
+   "line_id": "572",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ぬか喜び = false joy",
+   "subtext": "Calling too often would raise false hopes."
+  },
+  {
+   "line_id": "623",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "クロスケン = 'Kurosuken' (name unclear: man's name or shop)",
+   "subtext": "He recognises Jinguji's voice (626); 627 'that guy again'. Keep the name romanised; do not invent more."
+  },
+  {
+   "line_id": "635",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Matsuoka Detective Agency; 638: a rival in his trade."
+  },
+  {
+   "line_id": "646",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, then curt",
+   "register_shift": null,
+   "idiom_or_pun": "長寿庵 = Choujuan, a soba shop",
+   "subtext": "She scolds him for tying up a busy line (648); 649 he wonders idly whether he has a connection to the shop."
+  },
+  {
+   "line_id": "665",
+   "resolved_subject": "man (machine)",
+   "addressee": "caller",
+   "register_level": "recorded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This is Shimano. I'm out. If you need...' cut off."
+  },
+  {
+   "line_id": "671",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After the 'not in service' message: 'I did think it was an odd number.'"
+  },
+  {
+   "line_id": "679",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "hurried, intimate",
+   "register_shift": null,
+   "idiom_or_pun": "うちの旦那 = my husband",
+   "subtext": "She mistakes him for her lover Yoshio and tells him to call later because her husband is home."
+  },
+  {
+   "line_id": "689",
+   "resolved_subject": "unknown",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silent line, then a woman's voice (691)."
+  },
+  {
+   "line_id": "691",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "じんさん = 'Jin' (nickname)",
+   "subtext": "She calls him 'Jin'; 693 he wonders whether that means him."
+  },
+  {
+   "line_id": "928",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He stops: prank-call feeling."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

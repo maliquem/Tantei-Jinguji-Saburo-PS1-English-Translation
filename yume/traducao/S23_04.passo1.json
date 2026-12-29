@@ -1,0 +1,28 @@
+{
+ "summary": "Youko in Kabukicho in daytime: the sky, the night shops, her wariness of the place after dark. She looks for Pub Azami and asks passers-by.",
+ "tone_profile": "Youko, reflective, mildly uneasy about Kabukicho at night.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "118",
+   "mood": "quiet unease, purpose",
+   "pacing_hint": "short observation boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko.",
+  "Pub Azami is not in Kabukicho (044)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "混沌に飲み込まれそう = about to be swallowed by the chaos",
+   "subtext": "She avoids the area at night."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,50 @@
+{
+ "summary": "Narrator: Jinguji. In his private room behind the office, he relaxes: ebony desk bought on impulse, a messy book on it, windows overlooking the street, darts. He worries that Okayasu's reach may extend to Youko and Yono because Gouzou's warning shook him.",
+ "tone_profile": "Dry, relaxed, then uneasy; self-mocking about smoking",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "relaxed",
+   "pacing_hint": "short setup and pull tab fiddling"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "036",
+   "mood": "wry, homely",
+   "pacing_hint": "look-around descriptions of desk, window, darts"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "041",
+   "mood": "uneasy",
+   "pacing_hint": "smoking thoughts about Okayasu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; this is his private room, where even Youko never goes.",
+  "He keeps cigarettes in this room too.",
+  "Okayasu may go after Youko and Yono as well, according to his fears after Gouzou's talk."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "habit, in the present tense: he sits here and reasons through his cases"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "conjecture (おそらく...はず): he has not checked; assume the glass is filthy with tar"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

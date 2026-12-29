@@ -1,0 +1,28 @@
+{
+ "summary": "Searching the bed, a stuffed cat and the side table, magazines on the floor in Yuka's room.",
+ "tone_profile": "Dry noir narration, short sentences, Jinguji's plain observation; mild self-mockery; searches take three ellipsis beats ('…', '……', '………') as a timed search animation.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "patient, mildly amused",
+   "pacing_hint": "search beats"
+  }
+ ],
+ "invariants": [
+  "The 'pink slip' (ピンク色の紙切れ) is the pink scrap of paper with three letters, PCD; Jinguji is searching Yuka's room for it. Never name PCD or its contents in these boxes.",
+  "A small single bed. The stuffed toy is a cat (? uncertain), no zipper on its back. Magazines were read before sleep."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ネコ……？' = he thinks it is a cat but is not sure."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

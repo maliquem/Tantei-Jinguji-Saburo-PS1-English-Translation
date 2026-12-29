@@ -1,0 +1,93 @@
+{
+ "summary": "Character files of Rolf Brecht (Beirtas farmer) and Hanna Kuhn (Beirtas bakery clerk and housewife).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0026",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Rolf Brecht: 49, Nov 2, type O, farmer. Hanna Kuhn: 26, Apr 8, type A, clerk at the Beirtas bakery and housewife.",
+  "Rolf: from Beirtas; came to Innsbruck as the village lottery's duty man this time; potato farmer who also picks berries for homemade jam and liqueur; hated the village when young and wandered abroad; met his wife in Hamburg and married there; lost heavily on stocks and had a huge debt; worked years with his wife and baby daughter to repay it; swore off city life and returned to live with his parents; farming suits him and he now loves the village; his worry: his dear only daughter seems to have a boyfriend.",
+  "Hanna: from Karaffen, the next village; never left this region or wished to; met her husband at the joint festival held every two years, three years of courtship, married two years ago; new to bread baking, now used to it; busy inventing original breads with her husband as daily guinea pig; gets on with her in-laws like real parents and is popular; the village's only baker, so she hears gossip first; she is three months pregnant but neither her family nor she herself knows yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Rolf",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "くじ引きで当番: the village lottery chose him for duty; 当番 = the one on duty"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Rolf",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ハンブルグ: Hamburg, Germany"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Rolf",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "株に手を出し大失敗: speculated on stocks and lost"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Rolf",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "恋人が出来たらしい: his daughter apparently has a boyfriend; he worries"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Hanna",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "パンバイルタス = the Beirtas bakery; this is the bakery counter"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Hanna",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "妊娠三ヶ月: three months pregnant; known to nobody including herself; keep exactly"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

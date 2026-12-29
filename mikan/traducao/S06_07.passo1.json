@@ -1,0 +1,71 @@
+{
+ "summary": "Jinguji's private room next to the office: a desk with a half-read mystery novel, a window, a dartboard. He smokes, relaxes, and the usual case reasoning leads again to Gouzou Fuurin.",
+ "tone_profile": "Relaxed, cozy Jinguji; dry contentment (book, window, whisky, cigarette); mild humor about Youko's scolding.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "at ease",
+   "pacing_hint": "short, menu and inventory"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "041",
+   "mood": "contented, reflective",
+   "pacing_hint": "slow, small pleasures"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "057",
+   "mood": "back to work",
+   "pacing_hint": "short case reasoning"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person.",
+  "The room is completely private; it is effectively his home, next door to the office.",
+  "The desk here is the fine one; he reads, thinks cases through, smokes.",
+  "He reads any genre (mystery, SF, literature) when the mood strikes; it is not that he particularly likes mysteries.",
+  "He is mid-case, so darts must wait.",
+  "The existing =/⇒ English lines are already fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thought breaks off when he finds the pack empty."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ひらめき = a flash of inspiration",
+   "subtext": null
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Window open, favorite book, as many cigarettes as he likes."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Youko's scolding",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小言 = nagging",
+   "subtext": "Smoking freely here: no Youko nagging in this room; already fixed by an existing line."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

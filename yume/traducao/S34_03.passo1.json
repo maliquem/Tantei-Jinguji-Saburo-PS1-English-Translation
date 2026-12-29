@@ -1,0 +1,56 @@
+{
+ "summary": "Miki narrates at Shinjuku West Exit (office district, skyscrapers, bus loop). Menu looks at the sky, surroundings and buildings, musings about going to Yoyogi by train without telling Jinguji, notebook and card, and a travel menu that adds Yoyogi once she knows where Noda lives.",
+ "tone_profile": "Miki: bright, easily distracted, a little in awe of the skyscrapers; sudden drops into worry when she thinks of the case.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "bright, wistful",
+   "pacing_hint": "descriptive looks; one or two lines each"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "036",
+   "mood": "anxious, determined",
+   "pacing_hint": "short self-talk"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "059",
+   "mood": "practical",
+   "pacing_hint": "notebook and card (repeats)"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "079",
+   "mood": "neutral",
+   "pacing_hint": "travel menus; Yoyogi is a choice only in the second variant"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. West Exit = office district; she comes here less than the East Exit.",
+  "From here Yoyogi is a short train ride; 'Yoyogi' appears as a destination only after the card shows Noda lives there.",
+  "The bus loop (バスロータリー) is 'bus loop' in prose."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "skyscrapers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "tops 'pierce' the sky",
+   "subtext": "Playful image; keep it vivid, not technical."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wishes the case would be solved on a day like this: the case is a missing-person case (Yuka)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

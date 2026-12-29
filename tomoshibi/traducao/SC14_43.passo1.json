@@ -1,0 +1,68 @@
+{
+ "summary": "Deduction after raiding the hideout of Nirasaki's gang with Kuma's help. Neither Nirasaki nor Iwatani is there; only Hatayama and Shima, punks who left the gumi to follow Nirasaki, are taken. They truly do not know where the two are, but their story reveals Nirasaki's real aim: to destroy the Kanto Meiji-gumi (not monopolize the gun market, not kill David). The gun smuggling was part of that. His reason, per them: revenge (not personal gain, not taking over the gumi). Neither knows what he resents; there must be a past event, and learning it could reveal where he is.",
+ "tone_profile": "Methodical, then thoughtful and puzzled about a man who spent his youth in the gumi. Wrong branches: stern reminders to keep the facts straight.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "methodical",
+   "pacing_hint": "recap of the raid and what the punks said"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0021",
+   "mood": "methodical",
+   "pacing_hint": "the aim of the plan; wrong branches repeat the same reminder lines"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0037",
+   "mood": "thoughtful, uneasy",
+   "pacing_hint": "the reason (revenge) and the open question of why"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0045",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Destroying the Kanto Meiji-gumi; Revenge.",
+  "Hatayama and Shima left the gumi to follow Nirasaki; they say they do not know where Nirasaki and Iwatani are, and Jinguji believes them.",
+  "Nirasaki said 'revenge' (復讐) (reported by the two). They do not know what he resents.",
+  "Nirasaki has been in the gumi since youth and is called one of the Three (明治組三人衆).",
+  "Taking over the gumi would require a coup against Gouzou, not destroying the gumi.",
+  "0014 and 0017 are alternative wrong-branch texts for 'monopolize the gun market' and 'kill David'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Hatayama and Shima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チンピラ",
+   "subtext": "Street punks, dismissive; they followed Nirasaki out of the gumi."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明治組三人衆",
+   "subtext": "First use in this scene: the Three of the Meiji-gumi."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "豪造 here = Gouzou (the boss), written without a title in narration: Gouzou."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,35 @@
+{
+ "summary": "Intro of the second casebook case (drama club). Same host opening as S72_06, then the setting: a newly founded drama club's rehearsal room, small, with only the entrance and a single token window.",
+ "tone_profile": "Casebook host voice (Jinguji): casual, confident, speaks to the player as 'you' (君). Short lines, quiz-show swagger, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "confident, teasing",
+   "pacing_hint": "repeat of the standard host opening"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "008",
+   "mood": "neutral, expository",
+   "pacing_hint": "scene-setting"
+  }
+ ],
+ "invariants": [
+  "Lines 000-005 repeat S72_06 exactly.",
+  "The club is new; everyone except the club president is a rank amateur, even with props.",
+  "The rehearsal room is small: the entrance and one small window are its only openings."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "everyone but the president",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "演劇どころか道具の扱いも素人 = amateurs even at handling stage equipment, not only at acting"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

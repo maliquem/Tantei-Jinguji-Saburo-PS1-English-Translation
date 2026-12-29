@@ -1,0 +1,50 @@
+{
+ "summary": "Jinguji arrives at the apartment-complex area (Izumicho 1-20), which is off the route to Saitou's home. Examine-menu lines about the dark, the chill and Yuka's danger; he wants to question Saitou before the police do.",
+ "tone_profile": "Anxious, determined; terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "oriented",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "031",
+   "mood": "anxious",
+   "pacing_hint": "menu one-liners; trailing thoughts"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "054",
+   "mood": "practical",
+   "pacing_hint": "cigarette and movement lines"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, night, in April (it has been getting warmer but nights are chilly). Izumicho 1-20: the housing-complex area. Saitou's home (2-20) is in the direction of the children's park, i.e. the other way.",
+  "He expects the police to suspect Saitou sooner or later and wants to speak to him first.",
+  "Movement labels: Intersection, Near Yuka's House, Children's Park, Stay Here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji; 'he' = Saitou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even without his own questioning the police will come to suspect Saitou; 026 'Before that…' = he wants to reach him first. Leave the sentence unfinished."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrapped in darkness it unsettles him; 005-006 but his course is set."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

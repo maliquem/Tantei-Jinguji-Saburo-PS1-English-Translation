@@ -1,0 +1,155 @@
+{
+ "summary": "Daytime visit to the shrine. Masataka and Shouka have found a starving kitten; Jinguji chats with them, pets it, talks to the priest, then leaves. Smoking lines: no cigarette machine here.",
+ "tone_profile": "Quiet, sunny, gently comic; dry narration, warm banter between the young couple.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "calm, wry",
+   "pacing_hint": "short narration boxes; smoking asides stay small"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0097",
+   "mood": "teasing",
+   "pacing_hint": "quick exchange, Jinguji exits with a joke"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0115",
+   "mood": "peaceful, tender",
+   "pacing_hint": "short descriptive boxes"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0160",
+   "mood": "light comedy",
+   "pacing_hint": "banter, Masataka tumbling over his words; Shouka soft"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0175",
+   "mood": "serene",
+   "pacing_hint": "priest speaks slowly and formally"
+  }
+ ],
+ "invariants": [
+  "The kitten is only two or three months old, was found behind the stone lantern, and is starving; it clings to Masataka.",
+  "Shouka lives in an apartment, so she cannot keep it; Masataka's landlord would object too.",
+  "Jinguji tells Masataka not to bring the cat to the office; Masataka says he understands (he is staying at the office).",
+  "The priest has served at this shrine about ten years.",
+  "There is no cigarette machine at the shrine.",
+  "Speaker 0096-0097 implies Jinguji has come back to the shrine; he denies that the cat is the reason."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The two 'familiar-looking' figures are Masataka and Shouka; narration does not name them yet."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": "self-mocking",
+   "idiom_or_pun": null,
+   "subtext": "He knows there is no machine here, yet still wants a smoke."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "邪魔者は消えるさ = I'll get out of the way (third wheel)",
+   "subtext": "Teasing the couple; Masataka's earlier line was 'you're leaving?'"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": "teasing",
+   "idiom_or_pun": null,
+   "subtext": "Masataka assumes Jinguji came back for the cat; 0097 denies it."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Priest",
+   "addressee": "Jinguji",
+   "register_level": "formal-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Politely sending him off; 0100 asks, kindly, if he has forgotten something."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka's smile is not only because Shouka is beside him: he truly likes cats."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka (about the kitten)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hunger and cold beat the kitten's wariness: it clung to him before it could flee."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka and Jinguji",
+   "register_level": "soft-polite",
+   "register_shift": null,
+   "idiom_or_pun": "飼ってあげたいのは山々 = I'd love to keep it, but...",
+   "subtext": "Apartment: pets not possible."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": "comic",
+   "idiom_or_pun": null,
+   "subtext": "Joke about secretly keeping the cat; then admits he can't take care of it and his landlord is strict."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry: 'optimistic to the bone'."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "hurt, joking",
+   "idiom_or_pun": "何で疑うんすか = why do you doubt me",
+   "subtext": "Answers Jinguji's 'don't bring the cat to the office'."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Priest",
+   "addressee": "Jinguji",
+   "register_level": "formal-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A small invitation to feel nature in the city; keep gentle, not preachy."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

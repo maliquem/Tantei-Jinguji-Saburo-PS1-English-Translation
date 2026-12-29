@@ -1,0 +1,172 @@
+{
+ "summary": "Night in front of the Alta screen, the meeting place. Karasuhama the patrolman is around; Jinguji speaks to him and asks about the district, and Karasuhama lectures him about lung cancer.",
+ "tone_profile": "Neon, crowded, a bit flat; Karasuhama's pompous formality gives the comedy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "drifting, crowded",
+   "pacing_hint": "opening description"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0036",
+   "mood": "dry",
+   "pacing_hint": "smoking asides, Jinguji picks up a pack"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0093",
+   "mood": "comic",
+   "pacing_hint": "the nagging cop"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0128",
+   "mood": "observant",
+   "pacing_hint": "cop spotted in the crowd"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0158",
+   "mood": "formal comedy",
+   "pacing_hint": "Karasuhama's declarations, Jinguji amused"
+  }
+ ],
+ "invariants": [
+  "Karasuhama is a patrolman at the nearby police box; he calls himself 'honkan' (this officer) and is very formal.",
+  "He says lung cancer is now the top cause of death among cancers.",
+  "Jinguji refuses to smoke before him because he nags.",
+  "Kuma had said Karasuhama was often seen near here and had been Kabukicho's district officer for years.",
+  "Karasuhama proudly says nobody loves the district more; he says helping citizens is a patrolman's duty."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Greets him with 'another investigation?'"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "parade-ground",
+   "register_shift": null,
+   "idiom_or_pun": "本官 = this officer (self-reference)",
+   "subtext": "Cheerful dismissal."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "区民のお手伝い = helping the ward's residents",
+   "subtext": "'It is a patrolman's duty!'"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous lecture",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts the lecture and trails off ('くれぐれも……'), cut off by Jinguji."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "casual",
+   "register_shift": "impatient",
+   "idiom_or_pun": null,
+   "subtext": "'All right, all right.'"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He keeps his cigarette to himself because Karasuhama is a nag."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It has been a while."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "どうもこうも = nothing special / same as ever",
+   "subtext": "Public order in Shinjuku is the same as always."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お勤めご苦労さん = thanks for your hard work (on duty)",
+   "subtext": null
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "parade-ground",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not at all! Naturally!'"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "豪語 = boasted",
+   "subtext": null
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "口はばったい = I'm a bit presumptuous to say",
+   "subtext": "He boasts he loves his district more than any other officer."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "はばかりながら = with all due modesty",
+   "subtext": null
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts questioning the officer."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

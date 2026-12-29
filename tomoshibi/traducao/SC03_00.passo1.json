@@ -1,0 +1,109 @@
+{
+ "summary": "Case 2 title card, then the client Mrs. Suda finishes the paperwork, bows and leaves; Youko's voice sees her out. Jinguji gets up and heads back to the office. Later hub boxes: the letter Sachiko wrote to her mother (handed over by Yuzawa), a prompt to go back, a save prompt and a look around. (10 boxes in the middle are already finished.)",
+ "tone_profile": "Dry first-person Jinguji; formal and professional with the client; plain and brief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "formal, calm",
+   "pacing_hint": "title card, client's bow, exit; he stands up"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0033",
+   "mood": "quiet, practical",
+   "pacing_hint": "smoking lines, items, the go-back prompt, save prompt"
+  }
+ ],
+ "invariants": [
+  "Title card: 2nd Case, 『須田佐知子　捜索』 = The Search for Sachiko Suda (given name first). Two lines; ASCII Latin.",
+  "Date line is {v}/{v} (fixed).",
+  "Mrs. Suda leaves the reception area; Youko's voice is offstage (plaque Youko's Voice).",
+  "0028 'ここ' is wherever he currently is: keep it neutral ('here'), do not name a place.",
+  "The letter is from Sachiko to her mother and came from Yuzawa; he must give it to the client."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捜索 = search (for a missing person)",
+   "subtext": "Title card."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "よろしくお願いいたします = 'I'm counting on you'",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "深々と頭を下げた = bowed deeply",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "formal, polite",
+   "register_shift": null,
+   "idiom_or_pun": "全力を尽くしましょう = 'I'll do everything I can'",
+   "subtext": "Promise, not a guarantee."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "失礼いたします = 'I'll take my leave'",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko (offstage)",
+   "addressee": "Mrs. Suda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ご足労様 = 'thank you for coming all this way'",
+   "subtext": "Said as she sees her out; Youko's Voice plaque."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "重い腰を上げる = to finally get up (reluctant)",
+   "subtext": "Idiom: heavy hips; wry reluctance."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Narrator",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所へ戻ろうか？ = 'go back to the office?'",
+   "subtext": "Go Back / Don't Go Back."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう少しここでゆっくりしていく = 'stay here a bit longer'",
+   "subtext": "Neutral about where."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

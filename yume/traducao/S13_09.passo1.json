@@ -1,0 +1,70 @@
+{
+ "summary": "In front of Alta, Jinguji looks at the plaza, the screen and the crowd, remembers Kawashima's hopeless eyes, smokes, and decides to move on toward Yodobashi Police Station.",
+ "tone_profile": "Jinguji, dry, lonely in a crowd; Shinjuku noir; the cheerful screen deepens his emptiness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "bustling daytime; a flicker of unease at 004-005; emptiness at the screen",
+   "pacing_hint": "short descriptive boxes"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "060",
+   "mood": "smoking, zoning out, then forcing himself on",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "082",
+   "mood": "route choices",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Daytime Alta (Shinjuku) vs. its night energy.",
+  "004-005: he thinks he glimpsed a familiar face in the crowd, then dismisses it. Do not say whose, or whether it was a man or a woman.",
+  "009: Kawashima's eyes, which he met earlier at the university, looked as if they had given up on everything.",
+  "The day's yield was poor, but not zero (026-027).",
+  "Menu names: 広場 = Plaza, スクリーン = Screen, 人ごみ = Crowd, 新宿西口 = Shinjuku West Exit, 歌舞伎町 = Kabukicho, 靖国通り = Yasukuni Street."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Familiar face in the crowd, unidentified. Keep it that vague: 'someone I seemed to know'."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "川島",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The eyes that seemed to have given up on everything': what did they want to say?"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "street solicitors",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナンパ = pick-up artists; 勧誘 = recruiters/solicitors; アンケート調査 = street surveys.",
+   "subtext": "No judgement; 020 says they too are Shinjuku workers."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders what feeling Yuka put into the memo when she wrote it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

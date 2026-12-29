@@ -1,0 +1,71 @@
+{
+ "summary": "Night stakeout outside Yuka's home. Jinguji watches the car and the street, finds nothing, is out of cigarettes, and keeps searching. All lines are repeatable look/think/menu reactions.",
+ "tone_profile": "Dry first-person noir, patient, tired; short sentences; mild self-mockery about cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "quiet, watchful",
+   "pacing_hint": "brief opening: she goes inside"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "036",
+   "mood": "wary, routine",
+   "pacing_hint": "short reactions; ellipsis-heavy pauses"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "065",
+   "mood": "patient, slightly bored",
+   "pacing_hint": "menu texts and idle thoughts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. It is night, he is watching the client's home; the 'she' in 000-001 is the client Yuka Nagata.",
+  "He has no cigarettes in some variants; in others he lights one. Keep both states as written.",
+  "The car in front of the house is judged unrelated; no one is inside.",
+  "Phone is switched off during the stakeout (046-048).",
+  "The memo reads: Bun'ei University, Building A 205, Chemistry Lab; written in Youko's hand; the talk with the client is already done (055). Same wording as the other scenes' memo boxes.",
+  "Menu texts are shared by other scenes: keep the same English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "she = client Yuka, who has just arrived home with him tailing at a distance",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had been escorting/watching her walk home."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "she = Yuka; he = Jinguji; she glances back at him before going inside",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さてと = 'well then', closing a check; plain reaction, not a joke."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "空振り-ish: 'today may be a miss' (nothing turns up)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,372 @@
+{
+ "summary": "Evening at the regular izakaya, start of the third case (gun smuggling). Kumano has just asked Jinguji to look into a new small gun-smuggling route from an angle the police cannot take. Jinguji decides to ask around the Meiji-gumi tomorrow. Branches: smoking (Kumano lectures him on chain-smoking), look-around targets, talk-to-Kumano cases, and a phone call from Masataka (answer or hang up) who wants to bring Shouka to the office on his last night and meet Kumano. Pay phone and exit targets are drunk-joke filler.",
+ "tone_profile": "Warm, relaxed after-dinner banter between old friends; Jinguji dry and self-mocking in the first person, past tense for narration; Kumano fatherly, bluster then sheepish; Masataka bubbly. The gun-smuggling musing is plain and thoughtful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "warm, relieved",
+   "pacing_hint": "Kumano's thanks; Jinguji accepts the case"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0036",
+   "mood": "wry, comic",
+   "pacing_hint": "smoking branches; the long Kumano lecture is a running gag, ends with Jinguji just listening"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0062",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes: notebook and save prompts"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0079",
+   "mood": "reflective, then cozy",
+   "pacing_hint": "Jinguji thinks through gun smuggling and decides to approach the Meiji-gumi; counter and Kumano descriptions"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0099",
+   "mood": "practical, then curious",
+   "pacing_hint": "talking to Kumano; this morning's odd phone call; the phone rings"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0194",
+   "mood": "light, comic",
+   "pacing_hint": "phone branches: Masataka asks to bring Shouka and meet Kumano; hang-up branch; repeat call; Jinguji relays to Kumano"
+  },
+  {
+   "start_line_id": "0195",
+   "end_line_id": "0212",
+   "mood": "chuckling",
+   "pacing_hint": "Kumano accepts; leaving together"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0231",
+   "mood": "drowsy, tipsy humor",
+   "pacing_hint": "exit and pay phone targets; Jinguji half drunk"
+  }
+ ],
+ "invariants": [
+  "Kumano asked Jinguji to investigate gun smuggling from a different angle than the police; Jinguji agreed and starts tomorrow.",
+  "Gun smuggling is new in Japan, mostly in yakuza hands; the route is still small-scale and information is thin.",
+  "Jinguji will visit the Meiji-gumi office tomorrow; Boss Gouzou Fuurin is a man of honor who never troubles civilians; the Meiji-gumi probably does not smuggle guns but hears the news.",
+  "Today is Masataka's last night at the office (three-day limit); he asks to bring Shouka and to meet Kumano; Kumano agrees and goes to the office with Jinguji.",
+  "Kumano phoned the office this morning; Masataka answered and mumbled, then Youko took over; Kumano does not know who he is.",
+  "Kumano does not drink alcohol at this place.",
+  "Choices 0101 and 0135: 出る means answer the phone and 切る means hang up; do not render as leaving the place."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano (熊さん)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji has just said yes to the request; Kumano's face lights up."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Really?': Kumano is delighted and a little surprised he agreed so fast."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふもっ is Kumano's snort/tic, not a word; render as a sound or drop it.",
+   "subtext": "Pride about being called old."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He boasts that the young women at the station say he looks young; the sentence is cut off by Jinguji."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ここはそういう事にしておこう = 'let's leave it at that', humoring him, not agreeing.",
+   "subtext": "Kumano takes the humoring as an insult in 0026."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fears what Kumano would say, so he skips the cigarette."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "親分 = boss; keep Fuurin as a boss, not 'oyabun'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "堅気 = civilians, people outside the yakuza world.",
+   "subtext": null
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano does not drink here, so he would sit idle while Jinguji is on the phone."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worried Kumano will dislike meeting such a flippant young man; then recalls Kumano's childlike curiosity."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The person who answered was a stranger mumbling: Masataka, who was flustered."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He remembers Masataka flustered at the phone."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Masataka (unseen caller)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Box 0105 is labeled 'voice on the phone'; the caller says his name in the same box.",
+   "subtext": null
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shouka' here is Masataka's girlfriend; he asks as if Jinguji's permission were needed."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Last night at the office; he wants everybody together for fun."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "年のいった = 'older'; he is about to say 'old man' and is cut off."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't say that, it's uncalled for.' He is scolding, not shocked."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He turns to ask Kumano."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hangs up on purpose, to keep his quiet time."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if it is all right to just hang up."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The one who answered the phone this morning is Masataka; 'has been through a lot these past few days' is vague on purpose."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks the first call was cut off by the line; it was Jinguji who hung up."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes for the phone ringing and interrupting; 'something with the phone' is a dodge."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You hung up on me over and over, didn't you?' He has realized; half teasing, half worried he called at a bad time."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprised the boy knows him."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only from the morning call, which Masataka overheard."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ふっふっ = pleased chuckle."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji (thinking aloud)",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Marvels at how game or how young at heart Kumano is."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飽きる事がないわい = 'you never get dull', fond.",
+   "subtext": null
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Kumano",
+   "addressee": "Waiter",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おあいそ = 'the check, please', restaurant jargon.",
+   "subtext": null
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Waiter",
+   "addressee": "Kumano and Jinguji",
+   "register_level": "shop-staff cheer",
+   "register_shift": null,
+   "idiom_or_pun": "ヘイッ、毎度ォ = 'Right! Thanks for coming!'",
+   "subtext": null
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ピンク電話 = a pink pay phone, the old coin-only kind.",
+   "subtext": null
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tipsy: he almost picked up the phone though nothing rang."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wondering whether he is drunk."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

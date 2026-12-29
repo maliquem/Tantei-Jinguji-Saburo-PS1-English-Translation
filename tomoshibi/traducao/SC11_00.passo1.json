@@ -1,0 +1,336 @@
+{
+ "summary": "Final Case opens. The team reaches Beirtas at dawn, parks in the square, and learns (Alfred) that Iwatani and Mutsumi took a southeast mountain trail toward the Fulkian border. Hub scene in the square: car, church, and a goodbye round with each person; the group splits into those who climb and those who wait. Masataka asks to go up and promises Shouka he will protect her; Youko insists on coming. Non-linear.",
+ "tone_profile": "Dry, taut first-person Jinguji at the edge of the climax: quiet, early morning, determination under tension. Allies speak briefly and warmly; Masataka earnest, Shouka brave and soft, Youko resolute.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "tense, quiet",
+   "pacing_hint": "title card, arrival at dawn, news of the trail"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0033",
+   "mood": "steadying",
+   "pacing_hint": "smoke lines: calm down, plan"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0061",
+   "mood": "neutral",
+   "pacing_hint": "inventory, move, save"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0118",
+   "mood": "observational, grave",
+   "pacing_hint": "square, car, church; Alfred, Charlotte, Fritz, Tess"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0156",
+   "mood": "emotional, resolute",
+   "pacing_hint": "Masataka's vow to Shouka; Shouka's brave wait; Youko's resolve"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0160",
+   "mood": "still",
+   "pacing_hint": "the church"
+  }
+ ],
+ "invariants": [
+  "Title card: 'Final Case' and the title 結末 (the ending / outcome). Keep two lines. Date line {v}月{v}日 is given as {v}/{v}.",
+  "Time: they reach the village at dawn, early morning; the village has not woken. In the 'late' branch (caso 1 > 1) noon is approaching and Jinguji is frustrated: keep as written, do not harmonize.",
+  "Alfred's news: Iwatani and Mutsumi went toward the southeast mountain trail, meaning to cross the Fulkian border from there.",
+  "Only one other car stands in the square, with a Vienna plate: it must be the rental Iwatani and Mutsumi drove. Jinguji is sure of it.",
+  "Not everyone can go to the summit: Shouka and Fritz stay below; Charlotte and Tess wait to lead the later police search team up; Alfred, Youko and Masataka (when he insists) go with Jinguji.",
+  "Charlotte drove the whole way; her 'I want to know the truth' (『真実を知りたい』) drives her. Use the same words as her earlier line.",
+  "Masataka had promised Jinguji he would be responsible for Shouka; this time he swears he will protect her (the 'this time' implies he failed once before).",
+  "Alfred has joined rescue training with Charlotte and is confident in his stamina; he must arrest the culprit as his duty.",
+  "Shouka does not climb because she would slow them down; she asks that nobody else be hurt.",
+  "Youko says she will go anywhere Jinguji goes; Jinguji finishes her unfinished sentence 'This is my…' with 'job'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "title card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "結末 = ending, outcome; do not read as a literal 'conclusion of a story' only",
+   "subtext": "The English title card should read 'Final Case' with the title in curly quotes, two lines"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration of self-reproach: he feels useless in such a small village"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "direct, urgent, 俺",
+   "register_shift": null,
+   "idiom_or_pun": "どうやら = apparently; reported info, not certain",
+   "subtext": "He has found out where they went, from asking around"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "全員で山頂へ向かえる訳ではない = not all of us can go to the summit",
+   "subtext": "He is already thinking of splitting the group"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Masataka",
+   "addressee": "Alfred",
+   "register_level": "polite, eager",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shouka and I will move only as much as is easy': Shouka is still recovering"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vague memory: Charlotte once said every village center has a church"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I was sure' marks the moment he confirms the pair came here"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The narration suggests Alfred did not sleep in the car, yet is eager"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His duty is to take the culprit into custody: he is police"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Charlotte (the one who drove)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She drove alone, as when coming to Innsbruck, to spare her father"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Charlotte",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quotation in 『』 = her own earlier words 'I want to know the truth': reuse that wording"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Thanks for the drive' then his 'お互いに' = same to you / we are both worn out"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "brisk",
+   "register_shift": null,
+   "idiom_or_pun": "捜査班 = the investigation/search team (police) following later; 仰せつかった = be assigned (formal)",
+   "subtext": "She waits here to lead the later team up the mountain with Tess"
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Charlotte",
+   "addressee": "the climbers",
+   "register_level": "motherly, firm",
+   "register_shift": null,
+   "idiom_or_pun": "待機組 = the waiting group",
+   "subtext": null
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yesterday's departure was also late' = they set out late yesterday too"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "boyish, proud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He takes Masataka's place beside Shouka; only in the branch where Masataka climbs"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tess",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捜索隊 = search party",
+   "subtext": "Tess will guide the search party when it comes"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "earnest, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same Masataka who earlier hid his reasons: now he wants to see the end himself"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "stern, お前→おまえ",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reminds him he promised to take responsibility for Shouka"
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, brave",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She gives permission for him to go"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "intimate, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Just this once I can't stay with you'"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": "casual, loving; polite with Jinguji elsewhere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her trust is complete: she is telling him it is okay"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いてくれるって = you'd be by my side / I believed you would be",
+   "subtext": "Ambiguous between his promise and her belief; read: she believed he would always be at her side, even in the hospital"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今度こそ = this time for sure",
+   "subtext": "He failed to protect her once; this time he vows not to"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "approving, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do not forget those words'"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "kind, おまえ",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'one in your place' is Masataka, who will go to the top for her"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, pleading",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was hurt herself: 'no more hurt people'"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, resolute",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The unfinished 'これも、私の……' is her catchphrase 'this too is my job'; Jinguji completes it"
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "gentle, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He finishes her sentence: 'This is my job, too, right?'"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "devoted, polite",
+   "register_shift": null,
+   "idiom_or_pun": "お供します = accompany, humble",
+   "subtext": "She means it professionally but warmly"
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He imagines the bells ringing in the village; no bell is actually heard"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

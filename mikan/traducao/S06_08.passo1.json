@@ -1,0 +1,104 @@
+{
+ "summary": "Daytime Kabukicho. Jinguji reflects on the district's shops and its after-dark sex-trade side. Out of cigarettes, he considers going to Bar Kasumi for Marlboros but weighs that against the investigation. The case reasoning toward Gouzou Fuurin repeats.",
+ "tone_profile": "Dry noir observations of the city; slightly rueful; cigarette craving turned into tension between duty and temptation; restrained, no sensationalism about the sex trade.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "idle, busy street",
+   "pacing_hint": "short menu and inventory"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "038",
+   "mood": "observational, wry",
+   "pacing_hint": "short city commentary"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "060",
+   "mood": "craving versus duty",
+   "pacing_hint": "short, dithering; ellipses in 043 are a long pause"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "071",
+   "mood": "resolute",
+   "pacing_hint": "case reasoning"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person.",
+  "Kabukicho is described by day; the sex-trade shops (風俗店) take over at night.",
+  "Jinguji's Marlboro is not in the nearby vending machines; Bar Kasumi nearby stocks it.",
+  "He chooses between going to Bar Kasumi (cigarettes and a coffee) and staying on the case; the 'go' branch only justifies one quick visit.",
+  "Several acquaintances of his work in these businesses; he meets them at dawn.",
+  "The pull tab: he again put it on his little finger without noticing and finds it childish."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小指にはめる = slip on the little finger",
+   "subtext": "A repeated nervous habit ('again')."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "表向き = on the surface",
+   "subtext": "Safe by day only on the surface; danger lurks beneath."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "the sex-trade shops",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "風俗店 = adult-entertainment businesses",
+   "subtext": "Neutral, factual tone."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even the sex trade sells customers a good time, like any shop; no moral judgment."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "……… = long silence",
+   "subtext": "A long pause while he thinks; already fixed as '…'."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Remembers Bar Kasumi nearby, which stocks Marlboro."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "たかだか = merely, no more than",
+   "subtext": "Going to a bar merely for cigarettes during a murder investigation would be foolish."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

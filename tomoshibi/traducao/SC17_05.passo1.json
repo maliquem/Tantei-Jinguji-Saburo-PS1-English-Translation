@@ -1,0 +1,29 @@
+{
+ "summary": "Trash can: scraps, an empty voltage converter pack (220-240 V), outlet with answering machine plug.",
+ "tone_profile": "Jinguji's search narration: dry, short, observant, alone in the room.",
+ "beats": [
+  {
+   "start_line_id": "SC17_05/0000",
+   "end_line_id": "SC17_05/0026",
+   "mood": "quiet, curious",
+   "pacing_hint": "short caption boxes; each target examined separately"
+  }
+ ],
+ "invariants": [
+  "Pack says 220-240V: Africa, Europe, Middle East.",
+  "Converter belongs with the adapter plug pack; she probably took it on the trip.",
+  "Converter is the small travel size."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_05/0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing realization."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

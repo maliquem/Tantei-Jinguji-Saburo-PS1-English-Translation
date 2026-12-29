@@ -1,0 +1,131 @@
+{
+ "summary": "After the office raid and Youko's attack, Jinguji sits in the dark office, resolves to fight alone, and plans to infiltrate Okayasu-gumi. He blames himself for Imakura, Yono's family, Imaizumi and Youko; a bullet hole in the window mocks him.",
+ "tone_profile": "First person, Jinguji: bitter, resolved, self-lacerating; no humor.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "resolute",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "014",
+   "mood": "grim",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "029",
+   "mood": "guilty",
+   "pacing_hint": "reflective, run of short lines"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "036",
+   "mood": "bleak",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Youko is safe (he drove her home).",
+  "The raid and shooting were the Okayasu-gumi's doing (suspected).",
+  "He decides to go alone, no one else is to get hurt.",
+  "'Less than two days since Imakura died' is kept as written.",
+  "The bullet hole in the window is the reminder."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He drove Youko home, then returned."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "甘え = indulgence/naivety; leaning on others",
+   "subtext": "He ends his reliance on others."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Whatever it takes' implied; he'll use force too."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "根絶やし = eradicate",
+   "subtext": "Gather evidence to wipe the gang out."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "俺",
+   "addressee": "Okayasu-gumi",
+   "register_level": "hostile (貴様)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vow addressed to the enemy."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "煙",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Purple smoke drifting."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imakura dead less than two days."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The case began as a personal revenge for Gami."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "甘える = lean on someone",
+   "subtext": "He relied on Yono's help and got carried away."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-contempt: 'what kind of detective...'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

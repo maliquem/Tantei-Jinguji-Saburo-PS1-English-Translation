@@ -1,0 +1,25 @@
+{
+ "summary": "Same phone-call event, this time at the back alleys of Kabukicho by day; then smoking and a quiet, shuttered street.",
+ "tone_profile": "Dry, quiet; daytime emptiness.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense",
+   "pacing_hint": "same call as SC06_21"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0087",
+   "mood": "idle",
+   "pacing_hint": "empty alley by day; no one around"
+  }
+ ],
+ "invariants": [
+  "Same call content as SC06_21: Shouka woke and named the man who pushed her.",
+  "By day the alley is quiet; few shops are open and none has customers.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

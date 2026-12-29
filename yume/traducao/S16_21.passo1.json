@@ -1,0 +1,45 @@
+{
+ "summary": "In the hospital lobby and corridor Jinguji, shaken, walks the short distance to Yuka's room. He looks around (hallway, emergency door), rules out smoking and phone use (phones are banned and can disrupt pacemakers), and finally enters the room, unable to look away from reality.",
+ "tone_profile": "Jinguji narrating: dry, short, muted dread; no melodrama, ellipses are real pauses.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "dread, held-in",
+   "pacing_hint": "slow, short lines"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "060",
+   "mood": "restrained, resolved",
+   "pacing_hint": "item checks quick; ends going in"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The room is Yuka's hospital room (病室), just off the lobby; the door he looks at is an emergency exit, not the room.",
+  "In the branch where he returns to the lobby (003) he left the room heavy-footed and goes back to find out the truth.",
+  "Phones are forbidden inside the hospital; they can disturb pacemakers. He is not that thoughtless.",
+  "Item names: 手帳 = Notebook, 手帳の切れ端 = Notebook Scrap."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-reproach: 'Do I want to run away from the situation?'"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I am not allowed to look away from reality now': duty, not choice."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,54 @@
+{
+ "summary": "Jinguji arrives at the Nishi-Shinjuku Prince Hotel in daytime to ask about the man who met Shouka in its lounge. Outside he looks around, and when he leaves in his Mini Cooper he heads for Asami Wharf.",
+ "tone_profile": "Dry, businesslike, a little out of place in a luxury hotel.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "businesslike, restless",
+   "pacing_hint": "short narration; cigarette and ash jokes"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0065",
+   "mood": "wry, observant",
+   "pacing_hint": "short descriptions, then a choice"
+  }
+ ],
+ "invariants": [
+  "The hotel is the Nishi-Shinjuku Prince Hotel; the lounge is where a man using the name Nirasaki met Shouka.",
+  "Shouka reportedly said it was her first time in this lounge (0057).",
+  "0002-0003: when he leaves, he drives his Mini Cooper to Asami Wharf; this is the exit branch, not the arrival.",
+  "He puts out a long cigarette in a portable ashtray because the hotel floor is so clean (0014-0016)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0057",
+   "resolved_subject": "Shouka (reported speech)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "らしいが = 'supposedly', hearsay",
+   "subtext": "Jinguji did not hear it directly; Masataka or someone else told him."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels out of place; a man like him only comes here for a case."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No time to stand around: urgency about Shouka."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

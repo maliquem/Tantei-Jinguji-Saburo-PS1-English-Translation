@@ -1,0 +1,50 @@
+{
+ "summary": "Jinguji is on the terrace in front of the Times Square department store in Shinjuku. Smoking (280 yen from a vending machine), the cold wind, shopping crowds, showcases of women's clothes, and the entrance. He wonders about fashion and notes he has seen Youko in clothes like these. Choice to go in.",
+ "tone_profile": "Dry, mildly bemused observer; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wry",
+   "pacing_hint": "arrival and smoking"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0085",
+   "mood": "neutral",
+   "pacing_hint": "notebook, save"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0105",
+   "mood": "light",
+   "pacing_hint": "surroundings, showcase, entrance"
+  }
+ ],
+ "invariants": [
+  "Jinguji does not follow fashion; he thinks he has seen Youko wear such clothes.",
+  "The store is the department store Times Square; he goes inside through the entrance.",
+  "Fixed series phrases: 'I lit a cigarette' and 'Out of cigarettes' (no-cigarette boxes). Smoking lines are short, wry and different from each other."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自販機に２８０円 = the cigarette price: 280 yen; keep the yen figure."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Understated, slightly shy: he guesses Youko wears such clothes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

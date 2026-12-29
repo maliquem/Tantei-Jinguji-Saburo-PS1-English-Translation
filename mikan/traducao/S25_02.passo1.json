@@ -1,0 +1,87 @@
+{
+ "summary": "Jinguji watches the Kabukicho back streets, the other face of Shinjuku, reflecting on trouble, strangers and his place in the city; out of cigarettes, he thinks of heading back to the office, where Youko may be in.",
+ "tone_profile": "Dry, reflective, hardboiled; the seedy side of the city, treated with fondness. Short, concrete sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "moody, observant",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "020",
+   "mood": "wry, reflective",
+   "pacing_hint": "slow look boxes"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "030",
+   "mood": "idle",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "This is the back street (the 'back face') of Shinjuku, in contrast with the Alta scene (S25_01), the 'front face'.",
+  "Out of cigarettes; stock at the office; Youko may already be at the office.",
+  "He notices many foreigners; the city takes everyone in."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "夜はない = there is no night",
+   "subtext": "Not literal: the district never sleeps."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "表の顔 / 裏の顔 = front face / back face",
+   "subtext": "Alta is the public face; this is the underbelly. Companion of S25_01, same narrator, different place (not the same encounter)."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "因果な商売 = a trade with a karmic curse, a sorry line of work",
+   "subtext": "Self-mocking: detective work as a cursed trade. Keep it dry."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People like him can live here because trouble needs someone like him."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Foreigners are a large share of the crowd; echoes the case (smuggled workers). Do not add commentary."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko (君 = friendly, no honorific in English)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

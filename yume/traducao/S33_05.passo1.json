@@ -1,0 +1,65 @@
+{
+ "summary": "Yasukuni Street in daylight. Miki watches traffic, shops and crowds and thinks barbed thoughts about Ishizuka. He says she is wasting time with detours and she snaps back. Same hub of look, talk, think and move boxes.",
+ "tone_profile": "Miki: playful, observant, a little rueful; Ishizuka: curt.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "030",
+   "mood": "wry, idle",
+   "pacing_hint": "look boxes; jokes about Ishizuka's face and about people as ants"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "047",
+   "mood": "bickering",
+   "pacing_hint": "he barks; she retorts"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "061",
+   "mood": "anxious",
+   "pacing_hint": "thought boxes, reuse of earlier lines"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "086",
+   "mood": "neutral menu",
+   "pacing_hint": "notebook and destination menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; place is Yasukuni Street.",
+  "Ishizuka accuses her of stalling; she insists it was a small mistake.",
+  "I vs we in the menu depends on Ishizuka being with her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "せまい日本、そんなに急いでどこへ行く (road-safety slogan)",
+   "subtext": "A familiar slogan: 'Japan is small, where are you rushing to?'"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "デート",
+   "subtext": "Sneer: he has no time to date her; she answers that she would never think it was a date."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "間違ってんじゃねえ",
+   "subtext": "'Don't get it wrong': rebuke of her slip."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

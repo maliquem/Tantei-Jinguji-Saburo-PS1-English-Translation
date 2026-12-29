@@ -1,0 +1,817 @@
+{
+ "summary": "Jinguji visits Yodobashi Police Station while working on the Sachiko Suda case. Depending on the visit he meets Kobayashi (loud, bullying, secretly kind), Kumano (Kuma, his drinking buddy and the station's warm veteran) and rookie officer Shirahato, who handles Kobayashi's insults with a smile. Branches cover first meetings and later visits, banter, menu targets (Inside the Station, Reception, Kobayashi, Kumano, Shirahato, Poster, Exit), a smoking-attempt monologue, and Jinguji telling Kobayashi about Sachiko; Kobayashi agrees to look up the missing-person report. Kumano points him to Karasuhama at the Alta police box. Second half of the block repeats earlier boxes for the second Shirahato target.",
+ "tone_profile": "Warm, comic cop-shop banter in Jinguji's dry first person, past tense. Kobayashi barks and bluffs; Shirahato is cheerful, polite and quietly lethal; Kumano is fatherly with a chuckle. Short sentences. The Sachiko disclosure is the only serious beat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "casual, friendly",
+   "pacing_hint": "arrival and greetings; short boxes, many branches"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0057",
+   "mood": "wry, routine",
+   "pacing_hint": "reunion with Kumano or Kobayashi, smoking monologue (no cigarettes, no smoking in the station)"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0088",
+   "mood": "relaxed",
+   "pacing_hint": "Inside the Station descriptions and first sight of Shirahato"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0100",
+   "mood": "practical",
+   "pacing_hint": "Reception; Kumano's whereabouts: near the arch in Kabukicho"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0204",
+   "mood": "comic, then serious for 0132-0145",
+   "pacing_hint": "Kobayashi: description, banter, the Sachiko briefing, Shirahato introductions and sparring"
+  },
+  {
+   "start_line_id": "0205",
+   "end_line_id": "0217",
+   "mood": "bickering",
+   "pacing_hint": "Kobayashi and Shirahato quarrel in front of Jinguji"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0304",
+   "mood": "warm, chuckling",
+   "pacing_hint": "Kumano: description, small talk, hurried exits, Kumano introduces Shirahato"
+  },
+  {
+   "start_line_id": "0305",
+   "end_line_id": "0327",
+   "mood": "neutral",
+   "pacing_hint": "Exit choices and farewells"
+  },
+  {
+   "start_line_id": "0328",
+   "end_line_id": "0465",
+   "mood": "playful",
+   "pacing_hint": "Shirahato: description, long awkward pauses, Kobayashi sparring, Kumano teased"
+  },
+  {
+   "start_line_id": "0466",
+   "end_line_id": "0470",
+   "mood": "light",
+   "pacing_hint": "Poster descriptions"
+  },
+  {
+   "start_line_id": "0471",
+   "end_line_id": "0608",
+   "mood": "playful",
+   "pacing_hint": "Second Shirahato target: same boxes as before"
+  }
+ ],
+ "invariants": [
+  "Kobayashi is an Assistant Inspector (警部補), Kumano's same-year colleague; Kumano is an Inspector (警部). Jinguji calls Kumano 'Kuma'; Kumano calls him 'Jinguji'.",
+  "Kobayashi calls himself 俺様 (I, the great me) and never calls Shirahato by a title; she calls him and Kumano by title.",
+  "Shirahato Marie was posted to Yodobashi this April (今年の４月). Jinguji is meeting her for the first time in most branches (Kumano or Kobayashi introduces her); in two branches he says he was introduced to her by Kumano yesterday.",
+  "Kobayashi deliberately gets her given name wrong (Yurie for Marie) and she corrects him; the correct name is Marie Shirahato.",
+  "Shirahato holds a 3rd-dan in aikido and a 2nd-dan in karate (合気道三段、空手二段).",
+  "Kumano is out at the arch in Kabukicho (アーチ付近) asking questions; the reception desk says so.",
+  "When Jinguji asks Kumano about Sachiko-related business, Kumano is in a hurry and points him to Karasuhama, the officer at the Alta police box by the East Exit.",
+  "Jinguji tells Kobayashi: a client's daughter has been out of contact; she quit her job without a reason, cut off her friends at the same time, left her belongings in her room, and there is no known event that made her abandon her life. He asks for a check on the missing-person report; about a year ago. Kobayashi promises to look into it.",
+  "Cigarettes: Jinguji has none; the slip of paper in his pocket reads YMSK (a password, copy letter by letter, keep {c2}...{c0}).",
+  "The police station is no-smoking; Jinguji will not break the rule.",
+  "Kobayashi's 余裕くしゃくしゃ (for 余裕しゃくしゃく) is a malapropism he passes off as a gag; Jinguji corrects him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "淀橋所 is a typo for 淀橋署: Yodobashi Police Station."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He assumes Jinguji came for Kuma; 熊さん is Kumano's nickname, spoken here by Kobayashi."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "追っかけ = following like a fan or groupie",
+   "subtext": "Mocks him for showing up again: 'what, are you chasing me now?'"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, friends",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: 'at least you're still alive'; the visit follows a long gap."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He means they keep running into each other around town lately, not here only."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's inference: Kumano walked past without noticing him, so he is deep in a case."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ＹＭＳＫ is a bonus-menu password; copy exactly, no explanation."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teases Jinguji for spacing out: 'seen an alien?'"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Shirahato",
+   "addressee": "Kobayashi",
+   "register_level": "polite, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": "宇宙人 (alien)",
+   "subtext": "She overhears and pretends to think he called her the alien; polite menace."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺様",
+   "subtext": "Self-important 'I, the great Kobayashi' will do the introduction."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "warm, proud",
+   "register_shift": null,
+   "idiom_or_pun": "婦警 = female police officer",
+   "subtext": "Proud of the new rookie; 自慢の = 'our pride'."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Reception clerk",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "アーチ = the arch (gate) at the entrance to Kabukicho",
+   "subtext": "The colored words are the clue: the arch area in Kabukicho."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's narration: 同期 means same entering class as Kumano, i.e. peers."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji thinks Kobayashi would punch him if he said it aloud: the warmth is affectionate, not stated to his face."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "loud",
+   "register_shift": null,
+   "idiom_or_pun": "余裕くしゃくしゃ: a mangling of 余裕しゃくしゃく (cool composure); くしゃくしゃ means crumpled",
+   "subtext": "Kobayashi mixes the idiom with 'crumpled'; the English must keep a garbled-idiom joke Jinguji can correct."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "mock-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan correction in desu-form to an older colleague; the stiffness is the joke."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ギャグ = gag",
+   "subtext": "He pretends it was intentional and scolds Jinguji for missing it."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "貧乏暇なし = the poor never have free time",
+   "subtext": "Gibe that Jinguji is poor and busy."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "感じにくい",
+   "subtext": "Calls Jinguji dense and slow to take a hint."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "蒸発 = vanishing without a trace, by choice",
+   "subtext": "Not just a disappearance of her own accord."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is surprised: Kobayashi usually shows no interest."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Shirahato",
+   "register_level": "bossy, rough",
+   "register_shift": null,
+   "idiom_or_pun": "ちゃきちゃき = briskly",
+   "subtext": "Telling her to get on with her work."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Shirahato",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She leaves to give them privacy, reading the mood."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The missing woman is Sachiko; the client is her mother. He now suspects she was caught up in an incident."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Sachiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The odd way she quit: stopped showing up one day with no reason and has been unreachable since."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "クサい = smells fishy",
+   "subtext": "Cop slang for suspicious."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "家出人捜索願い = missing-person (runaway) report; 公開捜査 = going public with the search",
+   "subtext": "If it can be shown to be a crime, the police can open a public investigation."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He confirms the date: about a year ago."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ビール百億兆万杯: absurdly huge number of glasses",
+   "subtext": "Exaggeration: 'you owe me a hundred billion trillion beers'."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "へばる = to wilt, give out",
+   "subtext": null
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん課 puns on 刑事課 (Criminal Investigations)",
+   "subtext": "Kobayashi jokes that he is not 'the Kuma Division'; the pun on the department name is the point."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "へそが茶を沸かす = so funny the navel boils tea (means ridiculous)",
+   "subtext": "He misuses it to mean 'huge'; Jinguji finds his similes baffling (0165)."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The other day's matter' is the request Jinguji already made; keep it vague."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rant: with beer you eat only beer, with rice only rice; absurd 'logic' (0177)."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji / Shirahato",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "由里江 vs 麻里江: Kobayashi's wrong name differs from hers by one syllable",
+   "subtext": "On purpose; she answers 'totally different' (0183) and he says 'close enough' (0182)."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "生意気 = cheeky, sassy",
+   "subtext": null
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives her full name; 麻里江 is correct (麻理江 elsewhere is the original's typo)."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flatters Kumano in order to jab at Kobayashi: 'unlike Kobayashi'."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Shirahato",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "大先輩 = the senior of seniors",
+   "subtext": null
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Shirahato",
+   "addressee": "Kobayashi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her backtalk is something she 'learned from him'."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Shirahato",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks Kumano should discipline her."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Shirahato",
+   "addressee": "Kobayashi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Coy: 'I'll leave it to your imagination'."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shirahato / station staff",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A brief thanks in a branch where Kobayashi walks up."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This branch: Kumano introduced them yesterday."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, whispering",
+   "register_shift": null,
+   "idiom_or_pun": "ビビった = got scared",
+   "subtext": null
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犬猿の仲 = dog and monkey relationship: sworn enemies",
+   "subtext": null
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'警部' Kumano, 'my good friend'."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "通称 = popular nickname; Kuma is what everyone calls him."
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "こき使う = to work someone like a mule",
+   "subtext": null
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A sound of sudden realization: he remembers he is in a hurry."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Karasuhama is the officer on duty at the Alta police box."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes for yesterday; keep the reason as vague as the original."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捜査の基本は足 = 'a detective's first tool is his feet'",
+   "subtext": "His stock saying; Jinguji has heard it dozens of times (hundreds, says Kumano)."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "後手を踏む = to be a step behind",
+   "subtext": null
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouted from offscreen as he flees."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Kumano",
+   "addressee": "Shirahato",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "好漢 = a good, upright man",
+   "subtext": "He looks rough but has real backbone."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He insists it was praise."
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worried what rumors Kumano has been spreading."
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "後ろ手 = hand raised behind him without turning",
+   "subtext": null
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shirahato",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is making small talk about her senior colleague."
+  },
+  {
+   "line_id": "0342",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The long silence before a faint-praise 'he's a good person' is the joke (0343)."
+  },
+  {
+   "line_id": "0356",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shirahato answers at once, the opposite of the earlier pause."
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "polite, cutting",
+   "register_shift": null,
+   "idiom_or_pun": "針小棒大 = making a needle into a pole: exaggerating",
+   "subtext": "She says Kobayashi exaggerates to make stories more fun."
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Shirahato",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "嫁のもらい手 = anyone to take you as a wife",
+   "subtext": null
+  },
+  {
+   "line_id": "0391",
+   "resolved_subject": "Shirahato",
+   "addressee": "Kobayashi",
+   "register_level": "polite, cutting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worrying about me means it will rain."
+  },
+  {
+   "line_id": "0392",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Shirahato",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would rather worry about the poor man who marries her."
+  },
+  {
+   "line_id": "0394",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "漫才 = Japanese stand-up comedy double act",
+   "subtext": null
+  },
+  {
+   "line_id": "0397",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warns him that talking to her makes him her next target."
+  },
+  {
+   "line_id": "0399",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mock fear."
+  },
+  {
+   "line_id": "0415",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "warm, proud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Introducing the rookie."
+  },
+  {
+   "line_id": "0417",
+   "resolved_subject": "Kumano",
+   "addressee": "Shirahato",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is embarrassed by the praise; he teases."
+  },
+  {
+   "line_id": "0429",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brags about her martial arts; she is the reason he cannot throw his weight around."
+  },
+  {
+   "line_id": "0434",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji sees them as like father and daughter."
+  },
+  {
+   "line_id": "0438",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls him a gentleman and says she likes him (as a person), flustering him."
+  },
+  {
+   "line_id": "0445",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "確信犯 = someone who does it knowing exactly what they are doing",
+   "subtext": "Jinguji means she teased Kumano on purpose."
+  },
+  {
+   "line_id": "0448",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "腰が痛い = aching back",
+   "subtext": null
+  },
+  {
+   "line_id": "0450",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "だらしない = slack, sloppy",
+   "subtext": "Kumano tells her she is slack; she says back that he should watch his own back (0451)."
+  },
+  {
+   "line_id": "0453",
+   "resolved_subject": "Shirahato",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She imitates Kumano's comeback."
+  },
+  {
+   "line_id": "0460",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "可愛らしい = adorable",
+   "subtext": "About a stout, white-mustached man: the joke is the word choice."
+  },
+  {
+   "line_id": "0465",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji, wryly: 'hang in there, Kuma'."
+  },
+  {
+   "line_id": "0469",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キャッチコピー = advertising slogan",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

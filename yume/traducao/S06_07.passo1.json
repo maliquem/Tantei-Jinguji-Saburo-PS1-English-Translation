@@ -1,0 +1,75 @@
+{
+ "summary": "Youko reaches the staff bicycle and motorbike lot behind a building. A student stares at her from a window above; she feels like an outsider and hurries on.",
+ "tone_profile": "Youko narrating in first person: warm, observant, hesitant, soft self-questions, small wry self-observations. Short interior beats; plain words. Mild humor, self-conscious.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "observing, then startled",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "025",
+   "mood": "observing",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "059",
+   "mood": "self-conscious, hurried",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "066",
+   "mood": "choosing a destination",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Lot is behind the building, for school personnel (000).",
+  "Student leaning from an upper classroom window stares at her (008-009); later the student is gone (012), maybe both embarrassed (013).",
+  "She suspects noticing things is a professional hazard (006).",
+  "Choices: 噴水前 = Fountain; 掲示板前 = In Front of the Notice Board."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "職業病 = occupational hazard",
+   "subtext": "Her job as detective's assistant."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "a student",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "！！ shows her shock at being watched."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Awkward silence marked by dots; keep the beat before she moves on."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「大学」 in quotes = 'so university-like'",
+   "subtext": "Messy parking has a university feel for better or worse."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

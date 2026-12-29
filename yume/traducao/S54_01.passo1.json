@@ -1,0 +1,265 @@
+{
+ "summary": "Optional cell-phone side scene, Jinguji narrating, early in the case (Yuka's job: he has reached Bun'ei University and is tailing her). With nothing to report he phones the office line, Youko's cell, Kumano at the station, or dials random old numbers from the phone's memory. Every call is idle: Youko politely sees through him, Kumano teases him, and the random numbers give small comic wrong-number gags. Ends with a choice to go back to work or keep calling.",
+ "tone_profile": "Jinguji: dry, self-mocking, short sentences; narration in the past, with direct thoughts in present. Phone talk is brisk and casual; Youko polite and a little amused; Kumano pompous-fatherly with a teasing last line; wrong numbers are deadpan comedy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "113",
+   "mood": "idle, sheepish",
+   "pacing_hint": "ring pauses (the ellipsis boxes) are real waiting; short exchanges"
+  },
+  {
+   "start_line_id": "114",
+   "end_line_id": "231",
+   "mood": "idle, sheepish",
+   "pacing_hint": "same calls as the first part, on Youko's cell; repeated wording"
+  },
+  {
+   "start_line_id": "232",
+   "end_line_id": "275",
+   "mood": "teasing, warm",
+   "pacing_hint": "Kumano blusters then jokes; Jinguji is dry"
+  },
+  {
+   "start_line_id": "276",
+   "end_line_id": "507",
+   "mood": "absurd, light",
+   "pacing_hint": "memory-dial gags; each wrong number is a short comic sketch"
+  },
+  {
+   "start_line_id": "508",
+   "end_line_id": "519",
+   "mood": "wry, closing",
+   "pacing_hint": "menu text and ringer settings; keep them plain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He calls the office line (lugar 0, Youko answers formally, 'Jinguji Detective Agency'), Youko's cell (lugar 1, 'Misono'), the police (lugar 2) or random stored numbers (lugar 3).",
+  "Setting: he has just arrived at the university, working on Yuka's case; he is tailing her (104-105: 'I'm tailing her'). Youko asks him to look after Yuka. He is not supposed to be wasting time on the phone (111).",
+  "Boxes of different branches (the [caso n/12] and [lugar] headers) are NOT read in sequence. The 'caso' variants reuse the same lines in both lugar 0 and lugar 1; ready English and '=' boxes must stay identical across them.",
+  "Youko never left the office: she was washing dishes and did not hear the phone (087-089, 204-207). Jinguji said 'oh, you're back' because nobody answered earlier.",
+  "Kumano is at Yodobashi Police Station, busy with a disappearance case (251). He answers himself in 237; a junior officer answers in 266-271 (not Kobayashi).",
+  "Kumano calls him 'Jinguji' (神宮寺君); Jinguji calls him 'Kuma' (熊さん, 232, 259, 261).",
+  "Menu terms: 着信音 = ringer; バイブ = vibrate; 戻る/戻らない = Go Back / Don't Go Back.",
+  "Phone-memory numbers: wrong-number gags only; none is a clue. 'Yamada', 'Elizabeth' (a cat), 'Masahiko' (a small child on his first errand) and the mother are throwaway characters."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has no real reason to call; it is a pretext. Keep the self-aware tone."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks where he is as a worker would; no suspicion yet."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If nothing is wrong, fine.' Youko answers with a puzzled はあ…: she is baffled, not annoyed."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko has gone out (nobody answers). The same wording returns in 055, 063 etc."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders where Youko went; the call that follows is one where she answers."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're back?' assumes she went out; Youko says she never left (087)."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "surprised, then explains",
+   "idiom_or_pun": null,
+   "subtext": "Real answer to 'you're back': she did not go anywhere. 088 あ… is the moment she realises why he thought so; 089 gives the dish-washing excuse."
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Explains that she was washing dishes and so did not hear the phone ring."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Her' = Yuka, the client he is tailing. Gender is stated by 彼女."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-reproach: he forgot he is on the job. Past tense in English except for direct thought."
+  },
+  {
+   "line_id": "232",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ヘソ曲げる = to sulk, get offended (lit. bend one's navel)",
+   "subtext": "Kuma would be hurt if Jinguji never called. Keep the fond, joking sense."
+  },
+  {
+   "line_id": "243",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "ワシを誰だと思っとるんだね = 'Who do you think you're talking to?'",
+   "subtext": "He recognised Jinguji's voice and is showing off. 242 is his big laugh."
+  },
+  {
+   "line_id": "249",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "pompous, then curt",
+   "register_shift": null,
+   "idiom_or_pun": "ひまつぶし = killing time; ひまじゃあない = not that idle",
+   "subtext": "'I am not idle enough to keep you company while you kill time.' Kobayashi repeats this joke in S54_02/098."
+  },
+  {
+   "line_id": "253",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "teasing, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "寂しん坊 = lonely baby (寂しがり屋 + 甘えん坊)",
+   "subtext": "He teases Jinguji for wanting attention. 255 Jinguji is left speechless; 256 he retreats."
+  },
+  {
+   "line_id": "257",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Half-apologetic to cut the call: 'Is that so? Sorry about that.'"
+  },
+  {
+   "line_id": "261",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Impulse to call Kuma for no reason. Leads to the junior officer's call (266)."
+  },
+  {
+   "line_id": "268",
+   "resolved_subject": "junior officer",
+   "addressee": "Jinguji",
+   "register_level": "stiff, military",
+   "register_shift": null,
+   "idiom_or_pun": "はっ！ = sharp 'Sir!'",
+   "subtext": "A subordinate, not Kobayashi: clipped, over-polite. Kumano is out."
+  },
+  {
+   "line_id": "282",
+   "resolved_subject": "old woman (Yamada)",
+   "addressee": "Jinguji",
+   "register_level": "plain dialect",
+   "register_shift": null,
+   "idiom_or_pun": "ヤマダだけんどもー = 'this is the Yamadas'', rural dialect",
+   "subtext": "Slow, rustic, elderly. Label changes 老女 -> ヤマダ for the same person. Keep her plain and a little blunt, not a US dialect."
+  },
+  {
+   "line_id": "286",
+   "resolved_subject": "Yamada",
+   "addressee": "Jinguji",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": "じいちゃん畑さ行っとる = 'Grandpa has gone to the field'",
+   "subtext": "She offers to take a message, then snaps at him for not speaking up (289)."
+  },
+  {
+   "line_id": "303",
+   "resolved_subject": "cat",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ニャー = meow",
+   "subtext": "Answered by the cat. 306: the woman is the owner; 'Elizabeth' is the cat; it picked up/started the call 'on its own'."
+  },
+  {
+   "line_id": "329",
+   "resolved_subject": "woman",
+   "addressee": "Masahiko (child)",
+   "register_level": "motherly, sing-song",
+   "register_shift": null,
+   "idiom_or_pun": "初めてのおつかい = 'first errand' (TV show about toddlers sent shopping)",
+   "subtext": "She thinks her small son is calling from a shop. 'Mr. Carrot and Mr. Potato' = baby talk. 333 Jinguji cheers him on dryly."
+  },
+  {
+   "line_id": "317",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "留守宅 = house with nobody home",
+   "subtext": "The line rang out."
+  },
+  {
+   "line_id": "322",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders what the number once belonged to; same thought as 277 ('what was it for')."
+  },
+  {
+   "line_id": "508",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He stops: prank-call feeling. Ready English fits."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

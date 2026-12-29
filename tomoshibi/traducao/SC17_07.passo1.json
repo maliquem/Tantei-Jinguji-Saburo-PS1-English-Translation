@@ -1,0 +1,29 @@
+{
+ "summary": "Dressing mirror and basket vanity: pouch, hair products, dryer, perfume, music box, cosmetics, cotton box.",
+ "tone_profile": "Jinguji's search narration: dry, short, observant, alone in the room.",
+ "beats": [
+  {
+   "start_line_id": "SC17_07/0000",
+   "end_line_id": "SC17_07/0041",
+   "mood": "quiet, curious",
+   "pacing_hint": "short caption boxes; each target examined separately"
+  }
+ ],
+ "invariants": [
+  "Basket is her makeup station.",
+  "Cosmetics left behind: he reasons she doesn't need them when traveling (casual wry).",
+  "Bear music box holds rings."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_07/0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cosmetics were left behind, so unnecessary on a trip."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,241 @@
+{
+ "summary": "Jinguji asks Officer Karasuhama, the pompous Alta police box cop, whether he knows Sachiko Suda. By asking about her, praising him (work ethic, duties, looks, smile, uniform), showing the photo and smoking, the player can learn that Karasuhama once met a feisty hostess who looked like her in Shinjuku early last spring. Several flattery options backfire into comedy.",
+ "tone_profile": "Light comedy. Jinguji is casual and a bit sly in speech with Karasuhama; Karasuhama is booming, pompous, earnest, refers to himself as 'this officer'. Keep it funny but not mocking beyond the original.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wry",
+   "pacing_hint": "Short observation lines about his smile."
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0052",
+   "mood": "probing, comic",
+   "pacing_hint": "Karasuhama's fussy hedging, then a memory that builds step by step."
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0066",
+   "mood": "expectant",
+   "pacing_hint": "Photo shown; three outcomes depending on how well Karasuhama recalls."
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0130",
+   "mood": "comic",
+   "pacing_hint": "Flattery options; some earn a pompous outburst and a stomp-off, others a pleased reply."
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0156",
+   "mood": "deadpan",
+   "pacing_hint": "Smoking under Karasuhama's eye; dry narration."
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0168",
+   "mood": "decisive",
+   "pacing_hint": "Prompts to end the questioning or not."
+  }
+ ],
+ "invariants": [
+  "Karasuhama has no memory of the name Sachiko Suda; the photo is what jogs his memory.",
+  "If the memory fully comes back: during a brawl between customers at a club some time ago, a feisty hostess who looked like her got in his face; he thinks it was around Kabukicho Ichibangai (in some branches he is only sure it was Kabukicho), around early spring last year. He cannot recall her stage name or the club's name.",
+  "He claims he recalls faces; the woman in the photo wears different makeup but is probably the same person.",
+  "Praise outcomes: work-ethic praise makes him storm off to complain to other police boxes or take offense; calling Shinjuku safe offends him (a 1,000-yen bill left on the street vanishes in minutes) and he walks off; looks and smile praise pleases him; uniform praise gets 'disorder in dress is disorder of the mind'.",
+  "Karasuhama is wary of smoking: he asks about a portable ashtray and watches every move."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He talks to Karasuhama as an equal, not 'Officer' in speech."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": "はて = 'now then', mock-puzzled; ですな endings",
+   "subtext": "He thinks she might be famous."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": "記憶に混同がなければ = 'unless my memory is mixed up', bureaucratic phrasing",
+   "subtext": "{c1} marks Ichibangai for the notebook; keep the marks."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": "入れ替わり立ち替わり = places changing constantly",
+   "subtext": "Many clubs open and close; he has trouble keeping them straight."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Karasuhama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "取りつく島がない = no foothold, cold shoulder",
+   "subtext": null
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "furious",
+   "register_shift": "Courteous to outraged in one breath.",
+   "idiom_or_pun": null,
+   "subtext": "He reads Jinguji's praise as proof that other officers slack off."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Karasuhama",
+   "addressee": null,
+   "register_level": "furious",
+   "register_shift": null,
+   "idiom_or_pun": "けしくりからん = a slurred けしからん, 'outrageous'",
+   "subtext": "Slip of the tongue in his rage; keep it a funny mangled word."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Absurd logic: if admiring his diligence is remarkable, then Jinguji condones slackers."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": "皮肉 = irony or sarcasm",
+   "subtext": "He suspects Jinguji is mocking him."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "declamatory",
+   "register_shift": null,
+   "idiom_or_pun": "見返して差し上げる = prove you wrong, politely",
+   "subtext": "A vow, with a sting."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "べんちゃら = cheap flattery",
+   "subtext": null
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The actor is left unnamed on purpose; Jinguji is making it up (0114)."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "giddy",
+   "register_shift": null,
+   "idiom_or_pun": "〜 = lilting, bashful tone",
+   "subtext": "Pleased and playing modest."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His smile never leaves his face; the praise is half in earnest (ironic admiration)."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's just my natural face': Jinguji realizes (0122) the smile is not an effort."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "declamatory",
+   "register_shift": null,
+   "idiom_or_pun": "服装の乱れは精神の乱れ = proverb: untidy dress, untidy mind",
+   "subtext": null
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sentence is cut off by Karasuhama's interruption; keep the trailing dots."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": "携帯灰皿 = portable ashtray",
+   "subtext": "A stern reminder not to litter."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Passive-aggressive: he disapproves of smoking without forbidding it."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is aghast: one cigarette after another."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'in any case'",
+   "subtext": "Ending early to take a breather; avoid 'for now'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

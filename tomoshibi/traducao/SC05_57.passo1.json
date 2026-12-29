@@ -1,0 +1,89 @@
+{
+ "summary": "Great Guard at night: the same Chou scene as SC05_50 with night details (steady footsteps, cigarette butts in a bin ashtray). Jinguji jokes about picking up butts and may give Chou the key chain.",
+ "tone_profile": "Dry, wry; warm with Chou.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0058",
+   "mood": "wry, idle",
+   "pacing_hint": "smoke lines: crowd and night"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0131",
+   "mood": "menu text, warm",
+   "pacing_hint": "key chain and surroundings"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0141",
+   "mood": "comic",
+   "pacing_hint": "cigarette butts"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0180",
+   "mood": "gentle, slow",
+   "pacing_hint": "Chou"
+  },
+  {
+   "start_line_id": "0181",
+   "end_line_id": "0198",
+   "mood": "urgent",
+   "pacing_hint": "the man; choices"
+  }
+ ],
+ "invariants": [
+  "The tailed man is the attacker believed to be Isozaki; Jinguji's lines about 'him' (奴/男) are about that man. The decoy operation with Masataka is already called off by phone.",
+  "Jinguji will not pick up cigarette butts; the joke is that Marlboro makes him lose his head.",
+  "Chou, the key chain and Chou's description match SC05_50."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Footsteps sometimes fall in a strangely steady rhythm."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The crowd appears and vanishes in the gaps of the dark."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even with no cigarettes he would not go that far."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Marlboro makes him lose his sense of limits."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Picking up butts would cost him his dignity."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

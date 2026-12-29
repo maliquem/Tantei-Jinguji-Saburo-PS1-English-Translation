@@ -1,0 +1,114 @@
+{
+ "summary": "Jinguji pulls the cupboard aside and finds the hidden safe; the code panel (letters A to F) takes E, D, A (from the portrait's 枝), and the magnetic key opens the lock. The ledger documents Okayasu-gumi's smuggling route from Murson, patient charts naming Japanese recipients, and the organ-transplant scheme at Toua General Hospital; Maehara did the killings; Jinguji realises what Gami was investigating.",
+ "tone_profile": "Stunned and grim at the revelation; short, clipped examine lines; quiet grief at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "tense, focused",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "028",
+   "mood": "stunned, then grieving",
+   "pacing_hint": "explanatory narration building to a trailing, broken address to Gami"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "066",
+   "mood": "procedural",
+   "pacing_hint": "short state-variant lines"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "107",
+   "mood": "puzzle mechanics",
+   "pacing_hint": "letter prompts and error/success feedback"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), alone. He addresses Gami directly at 027-028 (second person, polite: 'you were investigating this').",
+  "The safe has two locks: a keyhole (opened by the magnetic key from the president's office) and an electronic keypad with letters A to F; the code is E, D, A in order. The first letter must be E, the second D, the third A; every other input gives the same error.",
+  "Ledger content: smuggling schedule from the Republic of Murson (names, number of people, dates, planned workplaces in Japan); copies of medical charts naming Japanese people as recipients.",
+  "Scheme: Okayasu-gumi smuggled Murson workers, bound them with debt, worked them in bad conditions for profit (confirmed by Meiji-gumi information and Yan's group), and under a fake health check searched for transplant donors, charging rich Japanese clients large fees on the promise a donor would be found right away.",
+  "Operations were performed at Toua General Hospital. The Foreign Worker Serial Murders: apart from the man killed by Ueda of the Doukokukai, the victims were foreigners supplied as donors and had their organs removed; Maehara did the killing.",
+  "Ｄ and Ｒ are not mentioned here; 'recipient' and 'donor' appear in plain words at 015 and 019 (the game's own text); do not conflict with later explanation.",
+  "The ledger is put back afterward (S22_11); he copied the important parts into his notebook.",
+  "029, 032, 034, 035 use a semicolon after the item name in the original where other scenes use a colon: an original typo, same meaning."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "息の根を止める = finish off / deliver the final blow",
+   "subtext": "the ledger is what can destroy the gang"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シノギ = a yakuza's income/racket",
+   "subtext": "smuggling plus debt bondage is the gang's income stream"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヘルスチェック = health check (a pretext)",
+   "subtext": "the workers were screened for matching donors under a fake health check"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "foreigners",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "all victims except Ueda's were donors whose organs were taken"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Ikegami",
+   "addressee": "Gami (second person, polite あなた)",
+   "register_level": "polite, mournful",
+   "register_shift": "normally casual to Gami, here a more distant, reverent あなた",
+   "subtext": "grief; he understands what Gami was chasing"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ｅ、Ｄ、Ａ in fullwidth letters",
+   "subtext": "the code entered; this line, with 044, is the 'already solved' variant"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "the safe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "electronic lock, so the wire will not open it"
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "the panel",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "only success line: code correct; all other inputs share the error line"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

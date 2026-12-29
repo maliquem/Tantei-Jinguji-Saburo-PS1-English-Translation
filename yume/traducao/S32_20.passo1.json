@@ -1,0 +1,45 @@
+{
+ "summary": "Jinguji at the Yodobashi Police Station lobby, with views of reception, hallway and a door. He cannot smoke indoors; he decides to go on alone, not to Criminal Investigations or Forensics, and leaves. Menu hub for next movement.",
+ "tone_profile": "Jinguji narrating: restless, dry, self-reproach at the edges.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "restless, dry",
+   "pacing_hint": "flat observations"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "058",
+   "mood": "resolved",
+   "pacing_hint": "hub choices; he refuses to seek help"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "He goes alone because Oomori could notice (and he fears an informant); he does not go to Criminal Investigations or Forensics.",
+  "He knows the lobby staff by sight because of Kuma (熊さん).",
+  "No smoking in the station."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "staff",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さんの知人 = a friend of Kuma; Kuma is Kumano."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Do not want help from the police now."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

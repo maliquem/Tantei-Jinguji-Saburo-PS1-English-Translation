@@ -1,0 +1,96 @@
+{
+ "summary": "Kumano takes Jinguji to the run-down apartment where Kawashima died and Yuka was found. Jinguji thanks him for bending the rules; Kumano teases him. They go in; Kumano reflects that time left for Yuka is short and the scene is the key.",
+ "tone_profile": "Kumano's narration: weary, dutiful; light banter between old friends in the dialogue.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "quiet, tense",
+   "pacing_hint": "arrival, short observation boxes"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "026",
+   "mood": "warm, teasing",
+   "pacing_hint": "banter, then a push to go in"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "067",
+   "mood": "determined",
+   "pacing_hint": "short inner thoughts; time is short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The apartment is the scene of the murder-suicide where Kawashima died and Yuka was found.",
+  "The apartment is at the end of a narrow alley, set back from the main street.",
+  "Kumano is letting Jinguji in against normal procedure; Jinguji knows it and thanks him.",
+  "Yuka has very little time left (about a week)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders whether Jinguji also doubts the murder-suicide."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whether Yuka's case is really a murder-suicide; the answer should be in the apartment."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano (Kuma)",
+   "register_level": "casual, friends",
+   "register_shift": null,
+   "idiom_or_pun": "わがまま = favor, a selfish request",
+   "subtext": "He thanks Kumano for letting him onto the scene."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "gruff, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "しらじらしい = don't play innocent",
+   "subtext": "Affectionate; he mocks the apology because Jinguji has always used the police."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そういう事にしておこう = let's leave it at that",
+   "subtext": "Mild irony: he doesn't quite believe the thanks, but accepts it."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "面倒な奴 = troublesome people",
+   "subtext": "Others who might object (other cops, press); keep it vague."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "製造に関った人間",
+   "subtext": "Whoever was involved in making PCD; no gender, no name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

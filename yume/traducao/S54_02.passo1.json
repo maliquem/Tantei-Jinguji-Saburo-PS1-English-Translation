@@ -1,0 +1,246 @@
+{
+ "summary": "Second batch of optional phone calls, Jinguji narrating, in the building next to the office. Calls to Youko or the office are pointless and he is gently scolded; when Youko is out with someone who is taking something hard, they speak briefly. Calls to the police reach Kobayashi, who brushes him off. Memory-dial wrong numbers include a hair salon named Monica, a pizza shop, a forwarding message and a company called Kabutogani.",
+ "tone_profile": "Jinguji: dry, self-mocking, short. Youko polite, firm when scolding. Kobayashi loud, gruff, rude but friendly; wrong numbers deadpan comedy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "054",
+   "mood": "idle, scolded",
+   "pacing_hint": "calls to the office next door; short and silly"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "070",
+   "mood": "worried, subdued",
+   "pacing_hint": "a real short check-in; softer than the rest"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "109",
+   "mood": "brusque, comic",
+   "pacing_hint": "Kobayashi barks and hangs up"
+  },
+  {
+   "start_line_id": "110",
+   "end_line_id": "421",
+   "mood": "absurd, light",
+   "pacing_hint": "memory-dial gags"
+  },
+  {
+   "start_line_id": "422",
+   "end_line_id": "433",
+   "mood": "wry, closing",
+   "pacing_hint": "menu text and ringer settings"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Place: he is in his own room, with the office right next door (001, 033). Calling the office from there is pointless; Youko tells him to come out if he needs something (018).",
+  "Different [lugar]/[caso] headers are different branches, not a sequence.",
+  "Kobayashi (Assistant Inspector) answers the police line: 淀橋署刑事課！ shouted. Narration 077 and 094 name him. He calls Jinguji 'Jinguji', talks big (俺様) and hangs up. Kumano is out.",
+  "Kobayashi's 098 repeats Kumano's S54_01/249 joke (not idle enough to humour Jinguji's time-killing): keep the same wording.",
+  "055-070: Youko is with someone who is badly shaken; Jinguji asks her to stay with them. Subject is not named in Japanese.",
+  "Numbers and names are throwaway gags: Monica hair salon, Pizza Cut Kabukicho branch, answering machine '*126 / 4126', Kabutogani Co.",
+  "Answering-machine voice of Youko in lugar 0/3 ('We're sorry...'), forwarding announcement, and ringer menu lines are fixed phrases."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The office is next door, so a call is silly. Same idea at 033 and 053."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お部屋 = his room (not the office)",
+   "subtext": "She is surprised: she thought he was in his room next door."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He claims he wanted to know how things had been going since; thin excuse."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, exasperated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her silence (017 ends in ellipsis) then a polite telling-off: 'If you need something, please come out.'"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "うっ = a wince",
+   "subtext": "He winces. 020 'scolded' (怒られて) but 052 'hung up on' (切られて): different branches."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He worries about Youko; the call is a real check-in."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "落ち込んじゃってて = quite down (casual contraction)",
+   "subtext": "Subject of 'depressed' is unstated: someone in her care (most likely Miki, with 070 'everyone'). Keep it vague; do not name or sex it unless the scene needs it."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Understandable in this situation.' He asks her to stay at their side."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Everyone' = those worried about Yuka. He must find the truth."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "鬼刑事 = 'demon detective', feared hard-liner",
+   "subtext": "Names the speaker as Assistant Inspector Kobayashi."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, boastful",
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = 'yours truly', arrogant 'I'",
+   "subtext": "He cuts the call short; rude but not hostile."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man in front of him may be Kuma, so he decides to speak to him first instead of phoning; same at 101 and 105."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You again!' Kobayashi remembers the earlier call (088-100); shouting is the joke."
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has just met Kuma, so a call to the station would be pointless; 109: Kuma is standing next to him."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "はい、モニカです = 'Monica speaking' (a hair salon), answered by a man",
+   "subtext": "Jinguji assumes Monica is a foreign woman's name (133: 'fluent Japanese?'); 134 he asks 'You're Monica?'; 136 the man says the salon is called Monica. Keep the confusion about name vs business."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "answering machine",
+   "addressee": "caller",
+   "register_level": "recorded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This is star-one-two-six, four-one-two-six.' Keep the digits and the odd phrasing."
+  },
+  {
+   "line_id": "154",
+   "resolved_subject": "pizza clerk",
+   "addressee": "caller",
+   "register_level": "fast patter",
+   "register_shift": null,
+   "idiom_or_pun": "立て板に水 = speaks without a pause",
+   "subtext": "She recites the greeting at speed; 158 Jinguji half admires it."
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Youko (recording)",
+   "addressee": "caller",
+   "register_level": "recorded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He dialed at random and hit his own office machine (167)."
+  },
+  {
+   "line_id": "176",
+   "resolved_subject": "announcement",
+   "addressee": "caller",
+   "register_level": "recorded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Your call will be forwarded to a cell phone. Please hold.'"
+  },
+  {
+   "line_id": "177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I had no business important enough to be forwarded for.' 178 admires busy people being reached anywhere."
+  },
+  {
+   "line_id": "185",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "business",
+   "register_shift": null,
+   "idiom_or_pun": "かぶとがに = horseshoe crab (comic company name)",
+   "subtext": "Kabutogani Co., Ltd. The name is a joke; translator decides whether to keep it as a name or give it a crab pun. He apologises: 'sorry to bother you, wrong number'."
+  },
+  {
+   "line_id": "422",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He stops: prank-call feeling."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

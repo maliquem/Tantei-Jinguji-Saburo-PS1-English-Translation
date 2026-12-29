@@ -1,0 +1,160 @@
+{
+ "summary": "Kumano narrates at the reception desk of Yodobashi Police Station. Noda impatiently pushes to leave or to return to Criminal Investigations, a friendly desk officer chats with Kumano about the big case, and the menu offers Criminal Investigations, Interrogation Room, Forensics or going outside.",
+ "tone_profile": "Same Kumano voice as S04_00: fond, wry about Noda, brief musings; reception chat is warm male banter.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "neutral",
+   "pacing_hint": "scene opener"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "018",
+   "mood": "observational",
+   "pacing_hint": "looks: Noda, door, reception"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "025",
+   "mood": "edgy",
+   "pacing_hint": "Noda presses, Kumano soothes"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "043",
+   "mood": "friendly, cheerful",
+   "pacing_hint": "quick back-and-forth with the desk officer"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "054",
+   "mood": "resolute",
+   "pacing_hint": "moustache gesture then thoughts"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "086",
+   "mood": "functional",
+   "pacing_hint": "inventory, shared boxes, move menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Location: reception desk, Yodobashi Police Station. The door is the station meeting room, where Kobayashi is in a meeting.",
+  "Noda wants to leave or go back; Kumano keeps saying don't rush.",
+  "The desk officer is an unnamed colleague who calls Kumano 'Kuma' and knows about the big case.",
+  "Boxes marked = reuse S04_00 text (notebook, photo, moustache line): same English there.",
+  "Kumano still means to head to Shibuya."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "reception",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "station's face = 署の顔",
+   "subtext": "Reception as the face of the station"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "police staff, including Kumano",
+   "addressee": null,
+   "register_level": "narration, grumbling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Meeting room is where staff are summoned even off duty; a grumble, not a neutral fact"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "reception staff",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "かなわん = can't stand",
+   "subtext": "They complain young people are hard to deal with (ties to Noda)"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Wasting time' is aimed at Kumano's dawdling in the station"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Threat to return to CID if Kumano is not going"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "desk officer",
+   "addressee": "Kumano",
+   "register_level": "casual, male, colleague",
+   "register_shift": null,
+   "idiom_or_pun": "ヤマ = a big case (cop slang)",
+   "subtext": "Warm greeting; the 'big case' is the disappearances"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "desk officer",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts to vent, then stops (032); offers drinks after the case. Leave the unspoken complaint unspoken."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "desk officer",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "本庁 = Headquarters",
+   "subtext": "Might get taken over by Headquarters; Kumano's answer is that they will solve it first"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "desk officer",
+   "addressee": "Kumano",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "強気 = confident, bold",
+   "subtext": "Surprised at Kumano's boldness"
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same stay-here refusal as the others but unique box here; keep similar wording to S04_00/182"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice 'Criminal Investigations' = back to the office"
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Kumano and Noda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'外に出る' leaves the station; ワシら = both of them"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

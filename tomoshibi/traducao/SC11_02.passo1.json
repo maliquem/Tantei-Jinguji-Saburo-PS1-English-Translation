@@ -1,0 +1,152 @@
+{
+ "summary": "Sebastian's farm at the village edge. Jinguji finds the cowshed man (first called just 'a man', then Sebastian), a gruff, rustic old farmer. Sebastian saw a black-haired man and woman who looked East Asian going toward the southeast trailhead, from where there is one path up to the Fulkian border. Jinguji gets route details and returns to the square to rally the others (about thirty minutes of waiting). Non-linear.",
+ "tone_profile": "Quiet pastoral, tense underneath. Sebastian speaks like a blunt country elder: slow, forgetful, earthy, no phonetic spelling. Jinguji polite and focused.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "quiet, hesitant",
+   "pacing_hint": "at the farm; looking for him"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0025",
+   "mood": "wry, urgent",
+   "pacing_hint": "smoke lines; the lead"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0047",
+   "mood": "neutral then resolving",
+   "pacing_hint": "inventory; listen; think and go back to the square"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0061",
+   "mood": "observational",
+   "pacing_hint": "save; farmhouse and cowshed"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0101",
+   "mood": "gruff, rustic",
+   "pacing_hint": "talk with the farmer; the sighting and the trail"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0103",
+   "mood": "calm",
+   "pacing_hint": "the sign"
+  }
+ ],
+ "invariants": [
+  "Sebastian (the cowshed man) says he saw two people with black hair who looked East Asian (he does not know if they were Japanese), a man and a woman, at the trailhead to the southeast. Beyond that spot there is one path; keep climbing and you reach the Fulkian border.",
+  "Sebastian answers 'how many trailheads in the southeast?' with a non-answer: he only says the one path after the place he saw them. Do not invent a number.",
+  "Farm facts: 18 dairy cows (milk cows only), 10 chickens in the back yard, a dog (or dogs), a wife who helps with the dairy work but not the cows, one son who left for Vienna and never returns.",
+  "Jinguji gets detailed directions to the trailhead; he then returns to the square and waits about thirty minutes for the others.",
+  "The sign: pale green, with a cow, says they sell handmade dairy products.",
+  "In the 'caso 1 > 1' branch the farmer is already visible in front; his name is known from the baker."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = first of all (not 'for now')",
+   "subtext": "Nothing can happen until he finds someone awake"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神がもしいるのなら祈りたい = if there is a god, I would pray",
+   "subtext": "Wry, half-serious: he is not religious"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would not have noticed the sounds, had the baker not told him about the farm"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その時は…長く感じた = it felt long at the time",
+   "subtext": "About thirty minutes passed before everyone returned"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "gruff, rustic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is annoyed at being interrupted so early; he speaks bluntly but not hostile"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": "farmer",
+   "register_level": "polite, careful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asking by name: 'Are you Sebastian?'"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Sebastian",
+   "addressee": "Jinguji",
+   "register_level": "rustic elder",
+   "register_shift": null,
+   "idiom_or_pun": "女房 = my wife; 加工 = processing (dairy products), not the cows",
+   "subtext": "Local speech such as 〜しよらん is a country elder voice, no phonetic spelling"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Sebastian",
+   "addressee": "Jinguji",
+   "register_level": "rustic, curious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Those two' refers to the couple Jinguji asked about; he guesses Jinguji knows them"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Sebastian",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot tell nationality: he says East Asian-looking with black hair"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Sebastian",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The word 登山口 (trailhead) is highlighted in color {c1}: keep the marks around 'trailhead'"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Sebastian",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He evades the count question; 'once you get to where I saw them it's a single road'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,84 @@
+{
+ "summary": "Narrator Yono. At the Fisheries Research Station counter in Daban, Yono hands a polluted seawater sample to a surly clerk to be tested. The clerk takes it into the back and never returns. Most boxes are optional looks, item checks and glasses-pushing branches.",
+ "tone_profile": "Yono voice: earnest, mildly anxious, dry observations of a rude clerk. Plain short narration; slightly wry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "bare, uneasy",
+   "pacing_hint": "short setup, menu labels"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "020",
+   "mood": "wary, wry",
+   "pacing_hint": "short observations; keep the deadpan about the clerk"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "030",
+   "mood": "tense bureaucratic",
+   "pacing_hint": "terse clerk lines, Yono polite and hesitant"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "035",
+   "mood": "quietly ominous",
+   "pacing_hint": "understated; last box lands flat and sinister in hindsight"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku), first person; he wears glasses that slide down.",
+  "The clerk is a man; he is blunt and silent, not a comic villain.",
+  "Yono gives the clerk the sample bottle; the clerk walks into the back and never comes back (sample is never properly tested).",
+  "The sample is polluted seawater from near the factory outflow, visibly with floating impurities."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yono (first impression)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plain, unadorned office; a rural police station feel, nothing superfluous."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Yono",
+   "addressee": "clerk",
+   "register_level": "polite request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing off; he expects a cold reception."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "clerk",
+   "addressee": "Yono",
+   "register_level": "curt, officious imperative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Emotionless bureaucrat; 'We will notify you of the result later.'"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: a type like this probably has few friends."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "clerk",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flat understatement; he vanished and never returned. Do not explain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

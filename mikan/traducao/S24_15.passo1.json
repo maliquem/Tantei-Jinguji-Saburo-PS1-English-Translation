@@ -1,0 +1,154 @@
+{
+ "summary": "Narrator: Jinguji (ore). Aftermath of the Harumi and Ueno raids: summary of how Okayasu-gumi ran drugs, illegal entry and organ harvesting from Murson, the Anderson link, the gang's confession, Maehara's escape, and Jinguji's bitter, unresolved feelings (Yan thanked the gang; some patients were saved).",
+ "tone_profile": "Dry, reflective, bitter; expository narration with moral ambivalence.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "cold, explanatory",
+   "pacing_hint": "steady exposition"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "027",
+   "mood": "tension and regret",
+   "pacing_hint": "short beats; Maehara escape lands"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "036",
+   "mood": "weary, uneasy",
+   "pacing_hint": "slow, unresolved"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Raids on Harumi and Ueno were simultaneous; most gang members were taken in as persons of interest; seized evidence includes a list of needed organs with delivery deadlines.",
+  "Okayasu-gumi began smuggling from Murson three years ago: drugs (marijuana), then illegal entry of foreign workers, then their organs.",
+  "Foreigners were examined under the pretense of health checks before entry to select victims.",
+  "Thomas Anderson was the only Western victim because the health check taken by all Bar Venice staff matched a patient's organ.",
+  "The gang admitted killing Imakura (fake accident), setting fire to Yono's house, and shooting into Jinguji's office.",
+  "Maehara (killer of Gami) escaped.",
+  "Yan was grateful to the gang for bringing him to Japan; some people were saved by transplants. Jinguji does not believe everybody can be happy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Search of the Okayasu-gumi office in Ueno."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Three years ago.'"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They targeted the growing number of illegal foreign workers as a business."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "gang",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足がつきにくい = hard to trace",
+   "subtext": "Illegal workers' organs are hard to trace."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "gang",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They tested foreigners before smuggling them in, pretending it was a health check, to pick people to kill."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Thomas Anderson",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Venice staff all had a checkup; his organs happened to match a waiting patient's; tragic coincidence."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Okayasu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一石三鳥 = three birds with one stone",
+   "subtext": "Drugs, illegal entry and organs in one trip."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "背筋が凍った = a chill ran down my spine",
+   "subtext": "Okayasu's devilish cunning."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They readily confessed to all three crimes."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Maehara",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Killed for pleasure."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Yan",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Some, like Yan, were grateful to the gang for bringing them to Japan."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "甘っちょろい = naive, soft",
+   "subtext": "He does not believe in a happy ending for everyone."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やるせなさ = helplessness, a lingering ache",
+   "subtext": "No catharsis."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

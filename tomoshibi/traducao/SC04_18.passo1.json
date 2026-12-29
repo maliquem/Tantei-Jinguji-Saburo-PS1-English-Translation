@@ -1,0 +1,27 @@
+{
+ "summary": "Manami, leaning in, jokes that by his own answers she is Jinguji's ideal woman; he decides not to scold her about modesty.",
+ "tone_profile": "Comic, teasing from Manami; Jinguji dry and indulgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "playful",
+   "pacing_hint": "quick joking build, then a quiet aside"
+  }
+ ],
+ "invariants": [
+  "Manami teases; no real confession. Jinguji lets it go ('I'd let it go, for now')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, mock-formal",
+   "register_shift": "refers to him in the third person for comic effect",
+   "idiom_or_pun": "総合すると = adding it all up",
+   "subtext": "Reads out the 'conclusion' of their chat like a verdict."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

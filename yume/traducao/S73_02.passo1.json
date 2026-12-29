@@ -1,0 +1,55 @@
+{
+ "summary": "The vice president, ignorant of technical matters, had to tie a rope holding a stage device to a pillar and used a simple bow knot, with Sasaki watching. Both left at the same time. Next day the rehearsal room's only window was smashed by someone, and there was more damage.",
+ "tone_profile": "Casebook host voice (Jinguji): casual, confident, speaks to the player as 'you' (君). Short lines, quiz-show swagger, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "neutral, expository",
+   "pacing_hint": "this is the key clue: the bow knot and who saw it"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "007",
+   "mood": "ominous but restrained",
+   "pacing_hint": "build to the reveal of the damage"
+  }
+ ],
+ "invariants": [
+  "The vice president knew most things but nothing technical, so tied the rope in a plain bow (蝶々結び).",
+  "Shin'ichi Sasaki was present when the knot was tied (he saw it).",
+  "The vice president and Sasaki went home at the same time.",
+  "The next day the room's only window had been broken by someone.",
+  "There was further damage beyond the window."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the vice president",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "たいていの事は理解している but technical matters unknown"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "the vice president",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "蝶々結び = ordinary bow knot (easy to undo by hand)",
+   "subtext": "this is the clue for 知る者/知らない者"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "someone unidentified",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "何者か, keep the culprit without sex"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

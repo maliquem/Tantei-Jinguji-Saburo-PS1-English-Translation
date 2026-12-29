@@ -1,0 +1,294 @@
+{
+ "summary": "Kumano hosts his own casebook: a 20-question police-slang quiz. Each question gives a term, then four choices (six from Q15 on). Right and wrong answers get a short reaction; the last box leads into the score screen.",
+ "tone_profile": "Jovial old cop showman: bluster, 'ワシ', his ふおっふおっ laugh, comic buzzers and groans. Plain, fair quiz-host voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "jovial, showman",
+   "pacing_hint": "title, rules, 20 questions, no hints on the first run"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "153",
+   "mood": "playful",
+   "pacing_hint": "one short prompt per question, then a one-line reaction"
+  },
+  {
+   "start_line_id": "154",
+   "end_line_id": "223",
+   "mood": "playful, building",
+   "pacing_hint": "from Q15 six choices; the buzzers get sillier"
+  },
+  {
+   "start_line_id": "224",
+   "end_line_id": "238",
+   "mood": "teasing",
+   "pacing_hint": "last question; 238 hands over to the score"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano, talking to the player (諸君). 神宮寺君達 in 005 = Jinguji and the others who ran the other casebooks.",
+  "Title 000: Mystery Casebook, Sanzou Kumano Edition (S72_00 is the Saburo Jinguji Edition, S71_00 the Special Edition). 006 = police slang test.",
+  "20 questions, no hints at first (009). Q1-14 four choices, Q15-20 six. Choice English is fixed (⇒); wrong-answer reactions are shared (=).",
+  "Right answers (the hint boxes in S70_01/S70_02 repeat them word for word): Deka=Detective; Musho=Prison; Wappa=Handcuffs; Gaseneta=False Information; Yama=Case; Hako=Holding Cell; Tataki=Robbery; Chaka (glossary: piece)=Handgun; Shiro=Innocent; Maruboo=Anti-Yakuza Cop; Bankake=Street Questioning; Gaisha=Victim; Fuda=Arrest Warrant; Yasa=Hideout; Gasa-ire=House Search; Tobu=Go on the Run; Mon=Fingerprints; Maruhi=Suspect; Maru-B=Yakuza; Kisu=Booze.",
+  "Terms need English slang a player can guess (METODO bible), but most wrong choices are built on sound-alikes or sense-alikes of the Japanese term (see notes). Where the trap cannot survive in English, a romanized term (Yasa, Gaisha, Mon, Maru-Hi) keeps it fair; the quiz decision is the translator's.",
+  "213, 215, 219, 221, 223: each repeats the wrong choice just picked ('X isn't it!'): use the exact English of the matching choice.",
+  "Quotes: in this casebook many boxes lack the closing mark; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends. 015 and the other question boxes: 014 closes the speech; from 025 on the question box closes the quote opened in the box before it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺君達 = Jinguji and his friends (the other casebook hosts)",
+   "subtext": null
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察用語認識テスト = police slang recognition test",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "デカ is only an example here; it is also Q1",
+   "subtext": null
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現場適正 = your aptitude for field work",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "passing this proves nothing about the real police exam; self-mocking"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "デカ: でかい = 'big', so 'Big Case' is the bait; the answer (detective) is what TV dramas say (S70_01/106)",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ムショ = prison slang; the other choices are unrelated",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワッパ = handcuffs (bracelets); other choices unrelated",
+   "subtext": null
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガセネタ = false tip; 'Rumor' and 'Canvassing' are the near misses",
+   "subtext": null
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤマ = a case / job; the distractors are other police nouns",
+   "subtext": null
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ハコ = box: car, interrogation room, holding cell and coffin are all boxes, so the three wrong ones get 'close, close!' (067)",
+   "subtext": "the answer is the holding cell; English 'the box' would make all four fit"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タタキ = a beating; the three wrong choices are all violent crimes, the answer is robbery",
+   "subtext": "English slang must not make 'Assault' look right"
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チャカ = piece (glossary) = a handgun; Knife, Handcuffs, Murder Weapon are wrong",
+   "subtext": null
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シロ = white/innocent; the baits all play on shiro: patrol car (black-and-white), amateur (shirouto), home base (根城, castle)",
+   "subtext": null
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マルボウ: Yakuza, Biker Gang and Assault get 'close but wrong' (107); the answer is the cop who handles yakuza",
+   "subtext": null
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バンかけ = stopping and questioning a person on the street; Leading Question is the near miss",
+   "subtext": null
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガイシャ = victim. Baits: 加害者 (assailant, 127 'not assailant, you know'), 部外者, and 外車 = foreign car, a homophone (133 'well, you could say that…')",
+   "subtext": "133 only works if the term sounds like 'foreign car': keep it romanized or find a pun"
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まあ、そうともいうがの = 'well, that's one way to hear it…'; Kumano concedes the homophone",
+   "subtext": null
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フダ = tag / paper: arrest warrant is right; 'Bad Guy' (札付き), 'Ticket Scalper' (tickets) and 'Prison Term' are baits",
+   "subtext": null
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤサ = hideout. Baits are sound-alikes: やせた人 (skinny), 優しい人 (kind), 野菜 (vegetables)",
+   "subtext": "keep the term as 'Yasa' or the baits stop working"
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガサ入れ = house search/raid; five baits incl. pickpocket, roadblocks",
+   "subtext": null
+  },
+  {
+   "line_id": "169",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飛ぶ = to fly: skip town; die, suicide, surrender are the baits",
+   "subtext": null
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "モン = 紋/門: fingerprint (指紋) is right; baits are all mon-words: tattoo (monmon), police notebook (crest), 警視庁 (Sakuradamon), front door (gate), analysis",
+   "subtext": "keep 'Mon'"
+  },
+  {
+   "line_id": "197",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マルヒ = 被(疑者): every choice starts with hi (被害者, 非常…, 放火犯), the answer is suspect",
+   "subtext": "keep 'Maru-Hi'"
+  },
+  {
+   "line_id": "211",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マルＢ = B for 暴力団: the baits all carry a b-sound (爆弾犯, 暴走族, 防衛, ブラックリスト, 配備); the answer is yakuza",
+   "subtext": null
+  },
+  {
+   "line_id": "213",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'It isn't [choice]! That is a buzzer too!' with the choice name inserted",
+   "subtext": null
+  },
+  {
+   "line_id": "225",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キス = booze; the obvious readings (lover, buddy) are wrong; Kumano sighs (227)",
+   "subtext": null
+  },
+  {
+   "line_id": "238",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "goes straight into S70_01/000; the quote stays open"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

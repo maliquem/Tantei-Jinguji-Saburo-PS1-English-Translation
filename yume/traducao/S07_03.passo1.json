@@ -1,0 +1,70 @@
+{
+ "summary": "Jinguji reaches the big intersection (Izumicho 1-1) near the Nagata house, realises it is away from Saitou's home, and decides to find the children's park as the safe route. Examine-menu text, cigarette lines and movement choices.",
+ "tone_profile": "Impatient, grim; very short lines with a faint dry note.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "oriented, anxious",
+   "pacing_hint": "three plain opening lines"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "034",
+   "mood": "impatient",
+   "pacing_hint": "menu one-liners about wasted time"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "064",
+   "mood": "grim, practical",
+   "pacing_hint": "cigarette lines and movement prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, at night. This street is Izumicho 1-1 (big intersection). Saitou's home is Izumicho 2-20: keep the numbers.",
+  "He recalls passing this spot when tailing Yuka during the earlier job.",
+  "Goal: reach Saitou's home via the children's park (児童公園).",
+  "He thinks police cannot open an investigation on one day of absence unless there are special circumstances.",
+  "Movement choice labels: Near Yuka's House, Residential Area (住宅街), Children's Park (児童公園), plus Stay Here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'尾行' = when he tailed Yuka (to catch the follower) during the earlier job."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "deadpan tautology: no cigarettes, so he thought without smoking",
+   "subtext": "Keep the flat humour; do not tidy the repetition away."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General thought: after only one day missing the police normally cannot launch an investigation. Stay generic."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'住宅街' = residential neighbourhood; label must differ from 住宅街の外れ in S07_06/07."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

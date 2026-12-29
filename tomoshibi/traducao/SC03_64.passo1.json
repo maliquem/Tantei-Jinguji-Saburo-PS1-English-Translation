@@ -1,0 +1,65 @@
+{
+ "summary": "Inside the Ogino Inn at night (same boxes as SC03_62's lobby, with a few new ones). Smoking is forbidden by a large sign; Jinguji reflects on the anti-smoking boom. The room feels like an old Japanese inn. Targets: Room, Framed Picture (the inn's license), Front Door, Doorbell, Innkeeper, Suda. Same exchanges with the innkeeper and Mrs. Suda as SC03_62.",
+ "tone_profile": "Quiet, dry, first-person past tense; polite exchanges.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "wry",
+   "pacing_hint": "lobby and smoking ban"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0045",
+   "mood": "calm",
+   "pacing_hint": "room, license, front door"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0100",
+   "mood": "polite, practical",
+   "pacing_hint": "doorbell and innkeeper"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0126",
+   "mood": "tender",
+   "pacing_hint": "Suda's memories of Sachiko (repeated from SC03_62)"
+  }
+ ],
+ "invariants": [
+  "Same facts as SC03_62 for the innkeeper and Suda (Golden Week almost full; Sachiko loved red, candied sweet potatoes, ran away from home to Tokyo).",
+  "No smoking in the inn: a large sign on the wall.",
+  "The framed item is the license officially certifying the inn."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "禁煙ブーム = anti-smoking boom",
+   "subtext": "Wry remark that bans are everywhere now."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is a smoker: 'the world has become hard to live in for people like me'."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "許可証 = permit/license showing it is an officially certified inn."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

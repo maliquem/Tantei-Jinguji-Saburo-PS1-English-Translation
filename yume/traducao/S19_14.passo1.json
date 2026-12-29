@@ -1,0 +1,69 @@
+{
+ "summary": "Kumano searches Yasukuni Street for Murooka and for Youko, who he fears is hunting the dealer alone. He thinks of going back to Alta, blames himself for the photo, and chooses where to go.",
+ "tone_profile": "Kumano's narration: anxious and impatient, short thoughts.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "watchful",
+   "pacing_hint": "short observation boxes"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "032",
+   "mood": "worried",
+   "pacing_hint": "mustache gesture, then a thought"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "087",
+   "mood": "urgent",
+   "pacing_hint": "choice responses"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. He is on Yasukuni Street (a main road with heavy traffic, shops, a different crowd by day and night).",
+  "He follows the old man's tip (Alta) and a hostess's advice to go to the old man at the West Exit.",
+  "He fears Youko will meet Murooka; he wants to stop her. He blames the photo he handed over by mistake.",
+  "There is no need to go back to Jinguji's office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おとなしく = meekly, as told",
+   "subtext": "A hostess told him to ask the old man at the West Exit (Chou); he wonders if he should have listened."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Broken thought about Youko; the 'と' trails off. Keep it unfinished."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji (in thought)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders why Jinguji involved Youko; this is his guess."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "間違えて渡した写真",
+   "subtext": "The photo he handed over by mistake."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

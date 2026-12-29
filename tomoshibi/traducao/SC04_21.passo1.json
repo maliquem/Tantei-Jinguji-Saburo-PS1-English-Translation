@@ -1,0 +1,331 @@
+{
+ "summary": "Next morning in the office (Masataka's last day) and later visits. Youko, Masataka and Jinguji: first smoke of the day, Masataka cleaned up and says goodbye to go carry Shouka's luggage to the airport, Jinguji tells Youko about Kuma's new job on the gun-smuggling route and plans to see the Meiji-gumi. Also the front-door menus.",
+ "tone_profile": "Warm, wry, domestic; Jinguji sleepy and dry; Masataka earnest and slightly comic; a quiet wistfulness about the end of his stay.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0066",
+   "mood": "sleepy, fond, wry",
+   "pacing_hint": "short narration between smoke lines"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0098",
+   "mood": "plain, businesslike with Youko",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0145",
+   "mood": "earnest thanks from Masataka, brisk, then a little wistful",
+   "pacing_hint": "tumbling speech, then a quiet exit"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0185",
+   "mood": "quiet, practical",
+   "pacing_hint": "short lines and menu text"
+  }
+ ],
+ "invariants": [
+  "Today is the third and last day of Masataka's stay (0026, 0112). He promised to carry Shouka's luggage to the airport; Shouka's trip lasts a week (0136).",
+  "He says he will go back to work properly after Golden Week (0133); he had been in a slump, had ruined a project at work, and had been acting out. He does not describe what happened.",
+  "Iwatani: Masataka's senior at work; he either came by to check on him (0129) or phoned several times (0131). Keep him kind and ordinary.",
+  "Kuma asked Jinguji to look into the new gun-smuggling route (拳銃密輸ルート) that has become noticeable lately and to pass him information. Jinguji did not mention it last night because Masataka and Shouka were there (0084).",
+  "Youko is working on papers for the Suda case (須田さんの件); this is the search for Sachiko, not the gun case.",
+  "Jinguji thinks the Meiji-gumi is probably not involved in the smuggling, but they will hear things (0094). Youko says to give her regards to Boss Gouzou (Boss Fuurin).",
+  "Jinguji is a poor morning person (low blood pressure); the first cigarette of the day is a ritual; Youko does not like him smoking too much.",
+  "Masataka slept in the bed two of his three nights here (0104)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり = as I expected",
+   "subtext": "He slept on the office sofa again (he gave Masataka the private room's bed); she is not surprised."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お早いお戻り = you're back early",
+   "subtext": "He returns to the office earlier than she expected."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "煙草は、と…… = now, where were my cigarettes",
+   "subtext": "He looks around for the pack; Masataka steps in with it."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "ビシっと決める = do it sharply, with style",
+   "subtext": "'At least on the last day I want to look sharp.'"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The pack was warm: he had been holding it, waiting for Jinguji to look for it (0014). Fondly amused (0015)."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "男のそれ = a man's (face)",
+   "subtext": "Masataka looks serious and grown-up for once."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "気付け薬 = restorative, smelling-salts type",
+   "subtext": "A joke: the first smoke after waking is the best eye-opener."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "だった (past)",
+   "subtext": "He looks back on Masataka as if the stay were already over; keep the past tense."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It has been a while since he heard 'You smoke too much, Boss'; the stay has changed their routine."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "そうはいきませんよ = it won't work",
+   "subtext": "He tried to deflect with a sentimental remark; she does not let him."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He gives up smoking for the moment because of Youko's glare; not quitting for good."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "今度は = this time (adjusting to the office without Masataka)",
+   "subtext": "After the storm of three days, getting used to the quiet will take time again."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "よきパートナー = good partner",
+   "subtext": "She understood the Kuma job at once."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Boss, are you awake?' He mumbles yes; mornings are hard (0070)."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "男前 = good-looking, manly",
+   "subtext": "He ironically lists what Masataka lacks: thoughtful, calm, serious, handsome. Youko scolds fondly (0080 'Oh, Boss!')."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "情報を流す = pass information along",
+   "subtext": "Jinguji gives Kuma information on the smuggling route; he is not being given it."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Of course.' Ready-made echo of Imaizumi's line is only a helper."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "須田さん = Mrs. Suda",
+   "subtext": "She still has some paperwork on the Suda case (Sachiko's search) and cannot help today."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'Today I'll go to the Meiji-gumi first'; not 'for now'."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "豪造親分 = Boss Fuurin",
+   "subtext": "She assumes he will see the old boss himself."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sorry I fell asleep again last night; two of my three nights I took the bed.' He cleaned hard to make up for it."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "寝しなに飲んだ酒 = the nightcap",
+   "subtext": "Last night's nightcap still lingers: a mild hangover. Dry humor about low blood pressure (0107)."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "逃げ込む = run in to take refuge",
+   "subtext": "'I only happened to run in here and you looked after me.'"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "五月病 = the 'May blues': a slump after the spring start of work or school",
+   "subtext": "'In hindsight, a slightly early case of the May blues.' English reader needs a light gloss; it is still April."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "ヤケになって荒れる = to go reckless and act out",
+   "subtext": "He was sick of drifting through life and acting out."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "知り合う = got to know / got acquainted",
+   "subtext": "Keep it as 'got to know Shouka' (they are now a couple); do not say they first met here unless the sentence needs it."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I won't go starting fights for nothing anymore.' Do not say what fight."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Masataka",
+   "addressee": "Youko",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "以下同文 = 'the rest is the same' (the line used in certificates and commendations)",
+   "subtext": "A joke: he skips a long thank-you list by saying 'and so on, ditto'."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A little… I'm more awake now': the morning haze lifts after Masataka leaves."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, light",
+   "register_shift": null,
+   "idiom_or_pun": "私が直す事になりますしね = I'd end up fixing it anyway",
+   "subtext": "Tactful: his paperwork would need her to redo it."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The line is tagged Youko in the data but the text is Jinguji's narration without quotes (the ≈ marker shows the same sentence as Jinguji's). Translate it as narration, not as Youko's speech."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "天下の明治組 = the mighty Meiji-gumi",
+   "subtext": "Meeting the boss is not easy; he will start with a Meiji-gumi man he knows."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,82 @@
+{
+ "summary": "Examination of Shimoyama's photo (clock, glass, cacti, plants, visitor, greenhouse) and her profile.",
+ "tone_profile": "Same host voice as S71_02: short, plain, clues exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "plain",
+   "pacing_hint": "one or two short sentences per object"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "029",
+   "mood": "plain, file-like",
+   "pacing_hint": "profile; who to ask next"
+  }
+ ],
+ "invariants": [
+  "Facts, word for word: the street clock points at 2 and Shimoyama could not have moved its hands (a bit hard); Shimoyama's reflection shows in the greenhouse glass and it is certainly her; many cacti, Jinguji cannot name them; the plants/trees are unremarkable; the visitors are too small to identify; the greenhouse is full of cacti and its windows have dew on them, probably because it is hot inside.",
+  "Profile: Mikako Shimoyama, staff photographer of the ad agency; drove her own car to Cactus Park in Izu to take photos; alone; says she was in the middle of shooting when the crime happened.",
+  "004 is the same sentence as S71_02/014.",
+  "Do not hint at mirror images or at a flipped photo; the reflection is just described.",
+  "Present tense for what the photo shows."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちょっと無理 = 'a bit much to ask / hard to see her doing it'",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Shimoyama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "映り込んでいる = is reflected",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺にはわからない = beyond me",
+   "subtext": null
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おかしなところはないような気がするが = 'nothing looks odd, I feel, but…'",
+   "subtext": "a bit unsure"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "露 = dew (condensation)",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Shimoyama states",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "証言している = she testifies",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

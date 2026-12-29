@@ -1,0 +1,74 @@
+{
+ "summary": "Kumano searches the entrance and surroundings of Shinjuku Central Park for the case: bushes, trash can, sidewalk; finds nothing but humiliations.",
+ "tone_profile": "Kumano voice, comic self-pity, plodding.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "routine",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "026",
+   "mood": "resolved",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "046",
+   "mood": "comic frustration",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "063",
+   "mood": "weary, self-deprecating",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Kumano is searching for the case Nakai lost two nights ago (it could be at the park where Nakai slept rough or at Cabaret K).",
+  "Nothing found here.",
+  "Paths lead north, east, south from the entrance."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Disgust: a bag with a half-eaten curry bun."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "blurted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-pity: why is he doing this?"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nakai slept rough on a bench, location unknown."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

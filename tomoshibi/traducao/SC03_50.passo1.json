@@ -1,0 +1,183 @@
+{
+ "summary": "Jinguji walks into the electronics district near the West Exit. He may run into Miyoshi, the Yodobashi forensics officer who wants to analyze everything, or a lonely stranger obsessed with computers who keeps trying to chat. Smoking boxes, menu targets (Surroundings, Miyoshi, Man) and small talk. Miyoshi lectures him on nicotine if he lights up in front of her.",
+ "tone_profile": "Light, wry city-street noir. Miyoshi: bright, sudden enthusiasm, lab terms as small talk, polite. The man: gushing, clingy, a bit odd. Jinguji: dry, patient, slightly worn out.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry",
+   "pacing_hint": "arrival and who he meets"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0036",
+   "mood": "wry, comic",
+   "pacing_hint": "smoking monologues; Miyoshi's nicotine lecture"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0064",
+   "mood": "neutral",
+   "pacing_hint": "notebook, move on, save"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0101",
+   "mood": "light, comic",
+   "pacing_hint": "Surroundings, Miyoshi, the computer man"
+  }
+ ],
+ "invariants": [
+  "Miyoshi is Shiho Miyoshi, a top forensics officer at Yodobashi Police Station; her hobby is forensic analysis and she wants to analyze anything. She calls him Mr. Jinguji; he calls her Miyoshi.",
+  "The man is a stranger who looks new to the city; he wants to buy circuit boards (基板) and keeps trying to talk to Jinguji, who is not into computers.",
+  "Jinguji does not buy cigarettes in front of Miyoshi (she would lecture him); in other branches he buys Marlboro from a vending machine.",
+  "Miyoshi denies keeping a forensic kit at home but calls it 'a dream' (see notes)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "鑑識官 = forensics officer; 腕利き = skilled, top-rank."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "趣味が鑑識 = her hobby is forensic work; 閉口する = to be worn down by something",
+   "subtext": "Jinguji finds the constant urge to analyze things exhausting."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見付かってしまった = 'He spotted me again' (the man who keeps wandering about)."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi would lecture him if he went to buy cigarettes in front of her."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "ライフワーク = life's work",
+   "subtext": "Mock-grand way to call smoking his life's work."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, lecturing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts a lecture as small talk: she is a lab person at heart."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Begging her to stop; 勘弁してくれ."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was enjoying herself and is mildly disappointed."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "つつがなく = without any trouble (old-fashioned formal phrase)",
+   "subtext": "Formal answer, then immediately asks if he has something to analyze."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is also interested in computers because forensics now uses them."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, suspicious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He half suspects she keeps a forensic kit at home."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": "それは夢ですって = 'that's just my dream'",
+   "subtext": "Ambiguous: she denies owning a kit but says it is her dream; Jinguji's silence (0080) shows he does not quite believe her."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "The man",
+   "addressee": "Jinguji",
+   "register_level": "casual, gushing",
+   "register_shift": null,
+   "idiom_or_pun": "基板 = circuit boards (computer parts)",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "The man",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "頭と足 = brains and legs, a detective's tools",
+   "subtext": "His own livelihood is still just thinking and legwork."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "The man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "落涙もの = enough to bring tears",
+   "subtext": "He means computers are so convenient they could make you cry."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "The man",
+   "addressee": "Jinguji",
+   "register_level": "casual, clingy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takes Jinguji for a kindred spirit; Jinguji wonders where he got that idea (0099)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,310 @@
+{
+ "summary": "Youko narrates the same morning from her side. In the office she wants to answer the ringing phone, then takes a call from Yuka, an old friend who asks the detective to look into someone following her. After the call Jinguji appears and Youko briefs him on the memo; the look menus show her small domestic worries about him. She is still not used to Shinjuku.",
+ "tone_profile": "Youko: warm, observant, hesitant, soft self-questions; affectionate worry about Jinguji; teasing with Yuka.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "043",
+   "mood": "gentle, domestic",
+   "pacing_hint": "looking-around menus; the unanswered phone nags"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "075",
+   "mood": "light banter, then briefing",
+   "pacing_hint": "same exchange as in S02_01, in her voice"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "101",
+   "mood": "soft, a little anxious",
+   "pacing_hint": "short thoughts; phone keeps ringing"
+  },
+  {
+   "start_line_id": "102",
+   "end_line_id": "143",
+   "mood": "playful reunion, then quiet worry",
+   "pacing_hint": "the phone call, with a small unease when Yuka goes silent"
+  },
+  {
+   "start_line_id": "144",
+   "end_line_id": "163",
+   "mood": "soft",
+   "pacing_hint": "moving menu; she thinks of telling Jinguji about Yuka"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). She calls him 先生 = the boss in narration, Boss to his face. In the call she talks to Yuka casually, by first name.",
+  "Youko's phone call with Yuka is quoted again in S02_00 (overheard, Youko's side only) and S03_00 (both sides), and as evidence in S55_00: every shared line must read word for word the same in all places.",
+  "Yuka says the university lab is Building A, Room 205, Chemistry Lab (Bun'ei University); she is unable to leave the lab.",
+  "Yuka denies any idea who is following her after a pause (125-132): a hint of hiding something; keep it ambiguous, never state she is lying.",
+  "Yuka is 24 and a high school classmate of Youko (同級生). The money matter (140) is left unspecified.",
+  "The phone ringing in this scene is the office phone, not her cell phone (101).",
+  "Youko never enters Jinguji's private room unless to clean (150, 160).",
+  "Boxes 044-056 and 060-071 repeat S02_01 lines word for word (⇒ markers); 045-046 are one sentence of Jinguji's across two boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shinjuku itself I haven't gotten used to': she is relatively new to the city and the job; this room is the exception."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He apparently always falls asleep in his clothes when tired': observation, not criticism."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boss glances idly at 'the memo I wrote': the memo is the one on the table."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'That's so like him, or whatever': 先生らしいというか、何というか = fond, exasperated.",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe I should go and see her for a bit': a passing thought about Yuka, before the call."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'When I take a short break, this table goes to ruin': she does the tidying.",
+   "subtext": null
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Needle and thread, did I bring them?': she keeps a sewing kit with her.",
+   "subtext": null
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One sentence split across two boxes: 'Is that so,' / 'what about lunch?' (quotes open in each box)."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A long silence: she gives up arguing."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'About the memo... a friend of mine phoned just now with a job': friend not named yet; she is the one briefing him."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The details are on the memo. Please take care of it': polite close."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Yuka",
+   "addressee": "receptionist (unknown)",
+   "register_level": "polite, tentative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka expects a stranger at a detective agency: 'Um, is it...'; then recognises Youko's voice."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprise: 'Huh... Youko?'; she did not expect her friend to answer."
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's me, don't you know?': playful; keep 'Yuka, it's Yuka' as one running gag."
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "成人式 = coming-of-age ceremony at twenty.",
+   "subtext": "Yuka says Youko looked beautiful in a kimono; this is what Youko answers in 115."
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": "mock-formal",
+   "register_shift": "casual to exaggerated politeness as a tease",
+   "idiom_or_pun": null,
+   "subtext": "'Oh, you were quite pretty too': 'なかなか' = quite/rather; S02_00/129 omits it (the overheard version is shorter)."
+  },
+  {
+   "line_id": "117",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言ってくれるじゃない = 'Well, look who's talking / aren't you something', with a laugh.",
+   "subtext": null
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have something I want a detective to look into': she uses 探偵さん, the detective, not Jinguji by name."
+  },
+  {
+   "line_id": "123",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Lately it seems someone is following me': みたい = she is not sure."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence: she avoids answering; worry she keeps to herself."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts, then stops: 'Huh? Oh, sorry... what were you saying?': she had zoned out."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No...' then 'I have no idea': a hesitation before denying; leave the doubt."
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I can't leave the lab': busy; she cannot come to the agency."
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'And about the money...': the fee; unspecified."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassures: 'It's all right, just wait without worrying': answers the money concern and the fear."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Thank you, Youko.'"
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'It's nothing / don't mention it, bye.'",
+   "subtext": null
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Unless it's to clean, I avoid going in': respect for his privacy."
+  },
+  {
+   "line_id": "163",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have to ask the boss about Yuka...': she is thinking of her friend, not the job."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

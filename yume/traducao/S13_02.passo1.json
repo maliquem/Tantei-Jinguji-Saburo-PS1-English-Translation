@@ -1,0 +1,148 @@
+{
+ "summary": "Jinguji's second day at the university (the library). He killed time waiting for Kawashima to turn up at the bike lot, searched the chemistry shelves for PCD in vain, bought no clues, and finally gave up the campus for the day. The librarian still takes him for a supplier.",
+ "tone_profile": "Jinguji, dry and tired; short deadpan boxes, small self-mockery (smoking, chemistry he never learned). Quiet library mood; nothing dramatic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "patient, wary",
+   "pacing_hint": "short, slow"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "048",
+   "mood": "quiet, observant, faintly wry",
+   "pacing_hint": "short descriptive boxes; librarian talk is brisk and polite"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "098",
+   "mood": "dry, fruitless search; nostalgia at the periodic table",
+   "pacing_hint": "list-like, light humour, headache"
+  },
+  {
+   "start_line_id": "099",
+   "end_line_id": "148",
+   "mood": "wry (no smoking), then neutral inventory text",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "149",
+   "end_line_id": "229",
+   "mood": "restless, slowly deflating as Kawashima is nowhere",
+   "pacing_hint": "short transitional boxes; many repeat"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (I). Youko and Miki searched this library yesterday; he checks again himself.",
+  "Kawashima is expected at the bike lot; he is not found anywhere on campus today.",
+  "The librarian still thinks Jinguji is a supplier (vendor), not a detective or investigator. He lets her.",
+  "No index of any book on the shelves contains PCD. Right-hand shelves = specialist analytical/physical chemistry; left-hand shelves = Basic Chemistry volumes.",
+  "Oomori told him (yesterday) she had never heard of PCD; he is not fully convinced.",
+  "The number prefixes 1 Mono, 2 Di, 3 Tri, 4 Tetra, 5 Penta, 6 Hexa, 7 Hepta, 8 Octa, 9 Nona, 10 Deca stay as written; he does NOT connect them to PCD here.",
+  "His pack is empty; smoking in the library is out of the question.",
+  "Menu names: 掲示板前 = Bulletin Board, 教室前 = Outside Classroom, 研究室前 = Outside the Lab; 手帳 = notebook."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "彼女達 = Youko and Miki, who searched here yesterday",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He trusts them; he just wants to see for himself."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji waits for Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The library is a place to pass time until Kawashima shows up at his usual spot (the bike lot)."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "the librarian",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan joke: her real job is watching the students. Keep it dry, do not add a punchline."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "the librarian",
+   "addressee": "Jinguji",
+   "register_level": "polite, shop-clerk courtesy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She greets him as a supplier doing his rounds (今日も = again today; ごくろうさま = thanks for your trouble). She knows nothing else about him."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "the librarian",
+   "register_level": "polite (stranger)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ＰＣＤとういう and かいかがですか (044) are typos in the original (という, いかがですか). He says he thinks PCD is a chemical's name."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すいへーりーべ… = the Japanese schoolroom chant for memorizing the first elements of the periodic table. It has no English twin: do not transliterate it.",
+   "subtext": "Nostalgia; he learned it in high school."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "モノクロ, ペンタゴン, オクターブ = monochrome, pentagon, octave: everyday words that use the same number prefixes (single color, five-sided, eight-note scale).",
+   "subtext": "Pure aside, no clue. Do not stress Penta."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大森助教授から聞いた話 = what Oomori told him: she does not know PCD. He judges it of little use."
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "the librarian",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ちょっと、わかりませんね is a polite non-answer, not a clue. Her 139 (use the books here) is a sensible, slightly prim suggestion; his 140 is a dry sigh: if only it were that easy."
+  },
+  {
+   "line_id": "156",
+   "resolved_subject": "the librarian",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "またいらして下さいね = Please come again; same courtesy she shows any visitor."
+  },
+  {
+   "line_id": "199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "挨拶もそこそこに = he barely said goodbye, in a hurry to look for Kawashima."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

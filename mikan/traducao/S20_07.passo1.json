@@ -1,0 +1,54 @@
+{
+ "summary": "Kumano meets Jinguji at the station entrance, hands over a report with Imakura's death certificate, tells him the hit-and-run car is still at large and that Imakura was killed on the way to the office, and asks if he wants to see the body. Jinguji nods.",
+ "tone_profile": "First person, Jinguji: grim, minimal; Kumano subdued.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "grim",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "004",
+   "mood": "heavy",
+   "pacing_hint": "spoken lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Car that hit Imakura is still fleeing.",
+  "Imakura was on his way to Jinguji's office.",
+  "Box 005 is filler (０１２３４): ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "熊さん",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano waited and handed the report."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "熊野",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "はねる = to run over",
+   "subtext": "Hit-and-run; details unknown."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "熊野",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遺体を見るかね = 'will you see the body?'",
+   "subtext": "Gentle, careful offer; he is not being flippant."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

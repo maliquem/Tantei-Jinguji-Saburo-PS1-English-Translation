@@ -1,0 +1,134 @@
+{
+ "summary": "Jinguji on the campus trying to find Kawashima, but a nosy, bossy male staffer (past sixty) in an office uniform interrogates him. Jinguji pretends to leave, begs, or invents a story (he is an alumnus come to see a junior; he shouts 'Kawamoto!' at the fountain and runs). Later he meets Associate Professor Oomori (in ready boxes), and he picks his next stop.",
+ "tone_profile": "Jinguji: dry and irritated, light comic scene; the staffer is gruff, suspicious, talky and rude.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "uneasy calm; watched",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "048",
+   "mood": "comic annoyance",
+   "pacing_hint": "staffer barks, Jinguji sighs"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "115",
+   "mood": "bluffing, quick-witted",
+   "pacing_hint": "fast exchanges; the lie runs smoothly"
+  },
+  {
+   "start_line_id": "116",
+   "end_line_id": "204",
+   "mood": "dogged search, cigarette beats",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The staffer is a man (he, 'the old man' 老人), 60+, firm and suspicious.",
+  "The staffer keeps interrupting him: 'Are you listening?' (018), 'What are you looking at?' (027), 'Where are you looking?' (036) in different branches.",
+  "Jinguji lies in 105-113: an alumnus of the university visiting a junior about job hunting; the junior is invented, called 'Kawamoto' (河本; not Kawashima). He fakes seeing him by the fountain and runs.",
+  "059: he claims an appointment with Ms. Nagata (Yuka) at the Qualitative Analysis Lab in the Chemistry Department (his words in the original; 059 is not the same string as the glossary 定性化学研究室, keep the ready 059).",
+  "062 is Jinguji's line (plate says staffer): 'I know where it is. I'll be fine on my own.'",
+  "053 plate says staffer but it is Jinguji's narration prompt: 'What should I say?'",
+  "202: Jinguji counts having met Associate Professor Oomori as the one gain of the day (the meeting is in the ready boxes).",
+  "138: Kawashima, who came daily, has not shown up yesterday and today (original day references vary; keep as written).",
+  "Jinguji is polite to the staffer; the staffer is rude to him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "the staffer",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is staring openly; 事務服 = office uniform"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "the staffer",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Where are you looking?' same pattern as 018 and 027: he scolds when Jinguji looks away"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have to do something about this person'"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker plate says 大学職員 by mistake; it is narration: 'What should I say?' (the ready ≈ is correct)"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": "the staffer",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker plate says 大学職員 by mistake; the words are Jinguji's (the ready ≈ is correct)"
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Jinguji",
+   "addressee": "the invented junior across the grounds",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": "河本 (Kawamoto), a name made up on the spot",
+   "subtext": "must read as a different name from Kawashima; 'Kawamoto!' twice, one with 'Hey,'"
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Jinguji",
+   "addressee": "the staffer",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he starts smoothly, then cuts himself off to shout (108); the trailing ellipsis is the cut"
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うざったい = irritating",
+   "subtext": "'this staffer is a pain'"
+  },
+  {
+   "line_id": "157",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "making a phone call mid-conversation might make the staffer explode"
+  },
+  {
+   "line_id": "186",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "persistence is what a detective is made of (ready; fits)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

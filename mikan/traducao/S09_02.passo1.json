@@ -1,0 +1,87 @@
+{
+ "summary": "Narrator: Jinguji (ore). He and Kumano meet Ueda outside the Doukokukai; Kumano bluffs about initials on the necklace, Ueda contradicts himself, and Kumano asks him to come in as a person of interest. Same beats as S07_11, from Jinguji's side.",
+ "tone_profile": "Jinguji: watchful, quiet; Kumano sharp; Ueda rude and rattled.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "tense",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "018",
+   "mood": "cat and mouse",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "027",
+   "mood": "triumphant, final",
+   "pacing_hint": "slow, short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; Jinguji knows the necklace had no initials (so Kuma is bluffing).",
+  "Jinguji nods silently when asked about the necklace.",
+  "Ueda's slip: denying initials on 'my necklace' reveals he had one.",
+  "Many boxes repeat S07_11 text exactly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Ueda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The neck wound is visible."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Ueda",
+   "addressee": "Kumano",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Annoyed: you again."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He nods silently, no need to add anything."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows the necklace had no initials."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かまをかける",
+   "subtext": "Kumano is bluffing to trick Ueda."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "Ueda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano promptly shows him the necklace."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

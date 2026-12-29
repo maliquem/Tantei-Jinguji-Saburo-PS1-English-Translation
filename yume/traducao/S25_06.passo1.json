@@ -1,0 +1,143 @@
+{
+ "summary": "On the way through the West Exit. Kumano muses about Noda (perhaps troubled, but this is a job where worry is normal), the high-rises, Shinjuku Station crowds, and the sky. Kumano asks Noda if he is from Tohoku and says it must be a nice place; Noda is cold and silent. Noda hurries him along. Mustache musings about Youko's unusual call.",
+ "tone_profile": "Kumano: reflective, grumbling about Tokyo; Noda curt.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "quietly worried",
+   "pacing_hint": "thought, then a self-correction (003)"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "027",
+   "mood": "grumbling",
+   "pacing_hint": "scenery observations"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "039",
+   "mood": "tense, understated",
+   "pacing_hint": "brief dialogue; Noda shuts down"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "046",
+   "mood": "musing",
+   "pacing_hint": "thoughts after the mustache gesture"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "084",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano, past tense.",
+  "Noda is from Tohoku (029). Keep 'Tohoku'. His coldness is the whole reaction: no hint at anything more.",
+  "Kumano's thought in 002-004: Noda may be worried about something, but a cop has plenty of reasons to be. Do not make it ominous."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悩んでいる = troubled/worried",
+   "subtext": "Kumano's guess; leave it as vague as the original"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシがどう動くか気になっておる = curious how Kumano will act",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あきる程 = to the point of boredom",
+   "subtext": null
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": "the buildings",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こんなモン = 'these things'",
+   "subtext": null
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "PCDで苦しむ者 = people suffering from PCD",
+   "subtext": null
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "生まれは東北 = born in Tohoku",
+   "subtext": "Idle small talk"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, cold",
+   "register_shift": "clipped",
+   "idiom_or_pun": null,
+   "subtext": "'…Yes. What of it?'; wary"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A kind, idle remark; Noda's silence (034) is the beat"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, curt",
+   "register_shift": null,
+   "idiom_or_pun": "おしゃべり = chatter",
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Urging; unfinished sentence"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お前さん = 'you' (Kumano's fatherly address)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

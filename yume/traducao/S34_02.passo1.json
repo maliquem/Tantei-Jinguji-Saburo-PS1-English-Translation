@@ -1,0 +1,56 @@
+{
+ "summary": "Miki narrates in front of Alta. Menu looks at the plaza, the big screen and the crowd (Alta as the famous meeting spot), thoughts about sneaking off without telling Jinguji, notebook and card, and a travel menu.",
+ "tone_profile": "Miki, light and observant; tourist-in-her-own-city musings, small jokes, then a quiet firmness about going on alone.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "light, observant",
+   "pacing_hint": "short descriptive musings about the plaza, screen and crowd"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "032",
+   "mood": "anxious, stubborn",
+   "pacing_hint": "self-talk; decision to go without telling Jinguji"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "055",
+   "mood": "practical",
+   "pacing_hint": "notebook and card, same as S34_01"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "068",
+   "mood": "neutral",
+   "pacing_hint": "destination menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. In front of Alta (アルタ前, the big screen on the Alta building) is Shinjuku's classic meeting place.",
+  "Miki will not contact Jinguji: he would scold her and tell her to stay at the office.",
+  "Notebook, card and travel lines repeat S34_01 word for word where marked = or identical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "people waiting for friends",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'アルタに溢れた待ち合わせの人' = the overflow of people meeting up spills out of Alta onto the plaza; not people inside the store."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Alta screen",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "先駆者というのは偉大なものだ = 'trailblazers are great'",
+   "subtext": "Dry quip: this was the first big street screen."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

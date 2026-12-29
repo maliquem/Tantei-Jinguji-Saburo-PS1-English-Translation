@@ -1,0 +1,53 @@
+{
+ "summary": "Ending of the Nashimoto casebook case: the culprit is revealed as Mishima, who held an old grudge against Nashimoto. Jinguji (host) praises the player's deduction and hands over a password, BEST.",
+ "tone_profile": "Casebook host voice (Jinguji): casual, confident, speaks to the player as 'you' (君). Short lines, quiz-show swagger, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "flat, matter-of-fact",
+   "pacing_hint": "narrated solution, a beat of dry regret on 001"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "008",
+   "mood": "pleased, generous",
+   "pacing_hint": "short praise, hand over the password, quick sign-off"
+  }
+ ],
+ "invariants": [
+  "Culprit of the Nashimoto case = Mishima (三島), motive an old grudge against the victim, Nashimoto (spelled 梨元).",
+  "Password given = BEST (four capital letters), nothing else.",
+  "Lines 003-008 are the host speaking to the player; 000-002 are unquoted narration."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Mishima (三島) committed the crime; first and only mention of the name",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "梨元 is the correct spelling of the victim (梨本 elsewhere is a typo)"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "the host",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "訳ではないんだが = 'not that it brings him back'",
+   "subtext": "dry, slightly sombre aside"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the password line sits alone in 『』 brackets; keep it as a bare display, BEST"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,36 @@
+{
+ "summary": "Night in the main strip. Jinguji hunts for the club Function; it may be open yet he has little to ask there, or David will come only on the next day. Items and menu boxes; description of neon.",
+ "tone_profile": "Dry noir, restless.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "calculating",
+   "pacing_hint": "asides on whether to go into Function"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0106",
+   "mood": "atmospheric",
+   "pacing_hint": "neon description and door choices"
+  }
+ ],
+ "invariants": [
+  "Function is the club Karasuhama's clue points to; it opens after 9 p.m.; David is expected to come again the next day in some branches.",
+  "A girl will bring a photo of the Fulkian man; until then Nirasaki's movements come first.",
+  "Mission is not a club but a seedy shop (as in SC06_24).",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの娘 = a girl who knows the Fulkian; she will bring a photo"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,157 @@
+{
+ "summary": "Kumano narrates. At Jinguji's office Kumano reports the interrogation: Murooka confessed he staged the murder-suicide of Kawashima and Yuka on someone's orders, sold nearly all his PCD on the same orders, is only a broker and knows no recipe. The orderer is a woman who used coin lockers and phone instructions and also abducted Yuka first. Jinguji and Kumano reason that whoever knew Kawashima pursued Yuka could stage it. Youko learns the real culprit must be caught before Yuka can be dosed; Kumano warns Youko against recklessness and leaves.",
+ "tone_profile": "Kumano blustering and sad; Jinguji dry, sharp; Youko polite, gentle, shaken; little jokes about the ashtray and Kuma's surprise visits.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "heavy, wry",
+   "pacing_hint": "entrance"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "030",
+   "mood": "reflective",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "058",
+   "mood": "grave",
+   "pacing_hint": "report to Jinguji and Youko"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "115",
+   "mood": "grave, thinking",
+   "pacing_hint": "deduction exchange"
+  },
+  {
+   "start_line_id": "116",
+   "end_line_id": "166",
+   "mood": "closing",
+   "pacing_hint": "menus and farewell"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano; Jinguji answers the door and calls him Kuma.",
+  "Murooka confessed he staged the murder-suicide himself, on orders from someone he cannot identify (何者か) until Kumano says it is a woman (048).",
+  "Murooka sold nearly all his PCD on that someone's orders and knows nothing about making it; no PCD was seized.",
+  "The woman: handed PCD over via coin lockers, directed the staging by phone, and abducted Yuka first (April 16 night).",
+  "Yuka cannot be given PCD until the real culprit is caught; she has a time limit.",
+  "Kumano has told (or must tell) Yuka's family.",
+  "Unresolved question: who could have known Kawashima was after Yuka and exploited it. Nobody is named.",
+  "Jinguji calls Kumano Kuma; Youko calls Jinguji 先生."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "昨日のような無茶 = a reckless thing Youko did yesterday; do not say what."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji, Youko",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自分が = Murooka himself staged it as a double suicide; he confessed (白状)."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "unknown person",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "何者か = someone; gender revealed only in 048."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = Jinguji; she speaks about him in his presence, so 'the boss' in third person."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma's specialty, dropping in without an appointment.'"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": "hesitant",
+   "idiom_or_pun": null,
+   "subtext": "'Does Yuka's family…' trails off: asks if they have been told."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "the mystery woman",
+   "addressee": "Kumano",
+   "register_level": "casual, sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "April 16 night: the woman met Yuka (the night Yuka vanished)."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "unknown person",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The two variants differ: 083 says the staging made it look as if Yuka set up the murder-suicide; 107 says Kawashima. Follow each."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whichever of the two was meant to die, the stager needed to know Kawashima loved Yuka."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "タイムリミット = Yuka's deadline (she will die without PCD in tapering doses)."
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do not do anything reckless'; echoes 010."
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He just thought of it and said it; the content is in the boxes before (157-162)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

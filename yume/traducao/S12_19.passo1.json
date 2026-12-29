@@ -1,0 +1,164 @@
+{
+ "summary": "Evening of 18 April. Kumano interrogates Miura, who is jittery, memory-blank and repeating himself. Whatever Kumano asks (the man who fled, the drugs, the disappearances), Miura says he cannot remember; Kumano tries pressure, kindness and the photos, then ends the day, planning to try again tomorrow.",
+ "tone_profile": "Tense, repetitive, claustrophobic. Kumano gruff then softened; Miura slurred, desperate, childlike; the heavy irony is the reader knowing what comes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "oppressive",
+   "pacing_hint": "narration, long pauses"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "039",
+   "mood": "pressured",
+   "pacing_hint": "first round: three questions, same answers"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "120",
+   "mood": "grinding",
+   "pacing_hint": "second and third rounds, repeats; Kumano turns suspicious"
+  },
+  {
+   "start_line_id": "121",
+   "end_line_id": "138",
+   "mood": "wearing",
+   "pacing_hint": "Kumano ends the session"
+  },
+  {
+   "start_line_id": "139",
+   "end_line_id": "195",
+   "mood": "dry then strained",
+   "pacing_hint": "mustache, items, katsudon gambit, breakdown"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; he calls Jinguji 'Jinguji' and Miyoshi by name only if needed.",
+  "Miura is Keiichi Miura, 27, in withdrawal, memory blank; his speech must show it: repeated words, plain, run together, no phonetic spelling.",
+  "Miura really cannot recall, or seems unable to; Kumano suspects an act (093, 193) but is not sure (144).",
+  "Kumano names Murooka at 173 and in narration at 000; keep the name.",
+  "Kumano decides to continue tomorrow (130) and spend the night at the station; the ready 'But…' (138) hints at what follows. Do not foreshadow more.",
+  "Kumano uses お前 (you) harshly to Miura; no honorific."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The silence crushes him, and more so the person across the table."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": "Miura",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "何モンだ = 'who the hell is he'",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Miura",
+   "addressee": "Kumano",
+   "register_level": "slurred, desperate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "思い出せない = 'I can't remember'; repeat exactly, no spelling tricks."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": "Miura",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ウソつけ = 'Don't lie!'"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miura",
+   "addressee": "self",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "What has happened to me?"
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Kumano",
+   "addressee": "Miura",
+   "register_level": "sharp",
+   "register_shift": null,
+   "idiom_or_pun": "芝居 = act, put-on",
+   "subtext": "'Drop the act.'"
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Miura",
+   "addressee": "Kumano",
+   "register_level": "desperate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "しばいなもんか = 'It's no act!'"
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu echo with no quotes: choice text shown in Kumano's slot, not speech."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His creed: interrogation fails without trust."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pride: 'Sanzou Kumano will not be made a fool of'; keep the full name."
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": "Kumano",
+   "addressee": "Miura",
+   "register_level": "pressing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この男は室岡だな = 'This man is Murooka, isn't he?'"
+  },
+  {
+   "line_id": "181",
+   "resolved_subject": "Kumano",
+   "addressee": "Miura",
+   "register_level": "softened",
+   "register_shift": null,
+   "idiom_or_pun": "カツ丼 = katsudon (pork cutlet bowl; the cliché cop-drama interrogation meal)",
+   "subtext": "Gambit to soften him; keep the dish."
+  },
+  {
+   "line_id": "193",
+   "resolved_subject": "Kumano",
+   "addressee": "Miura",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今時そんな手が通用するか = 'That trick doesn't work these days!' (thinks it is an act)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

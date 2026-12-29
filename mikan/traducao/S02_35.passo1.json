@@ -1,0 +1,31 @@
+{
+ "summary": "Narrator Yono. Mitsubeni Murson sides with the village against the factories; a settlement of halted operation and compensation is mediated by Mitsubeni Murson, with Mitsubeni Group threatening expulsion of non-compliant firms. Villagers raise no objection.",
+ "tone_profile": "Yono: formal, report-like, mildly relieved. Narration summarizing events briskly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "relief, summarizing",
+   "pacing_hint": "continuous narration; last box a placeholder"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Settlement: factory shutdown and compensation to villagers; mediated by Mitsubeni Murson.",
+  "Mitsubeni Group itself pressures the firms (expulsion from the group if they refuse).",
+  "Villagers had no objection.",
+  "Box 006 is a placeholder (digits 01234)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "critics",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Background: criticism that big-company aid serves only profit."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

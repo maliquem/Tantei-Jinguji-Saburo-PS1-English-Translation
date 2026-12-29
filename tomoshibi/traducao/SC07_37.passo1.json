@@ -1,0 +1,43 @@
+{
+ "summary": "Another stretch of Kabukicho's Ichibangai at night, 'town where angels and devils live'. Smoke lines; listening (a drunk muttering the password YMKS twice; otherwise the noise of crowd and touts, the 'BGM of Shinjuku'); Surroundings (more people flow than stop; the arch far off; shops vying for customers); Crowd (young people, each with their own thoughts); Arch (seen from inside, it draws a line against the outside world).",
+ "tone_profile": "Dry noir city description, wry fondness for the crowd.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "glittering, wry",
+   "pacing_hint": "night, smoke"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0053",
+   "mood": "reflective",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "0032: the password YMKS twice in {c2}...{c0}; copy letter by letter, never explain.",
+  "0033 is identical to SC07_35 0033 (the warm-weather quip)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "天使と悪魔の住む町",
+   "subtext": "Stock phrase for the district, not literal."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He likes standing among people who keep moving: a loner's comfort."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

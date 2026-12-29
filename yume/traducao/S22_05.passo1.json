@@ -1,0 +1,38 @@
+{
+ "summary": "Miki stands at the door of the empty apartment, feeling alone and dreading turning on the light herself. She goes in (or steps out again) before the noise in the next scene.",
+ "tone_profile": "Miki, lonely, self-pitying, tired.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "070",
+   "mood": "lonely",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator Miki.",
+  "The doorknob was replaced recently (006); a passing thought, treat it as a plain detail, don't stress it.",
+  "The apartment is empty: parents at hospital."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Yuka",
+   "addressee": "Miki",
+   "register_level": "memory",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka used to be home with dinner ready and nagged her to wash her hands."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "doorbell rings → she half-expects Yuka discharged"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

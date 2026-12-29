@@ -1,0 +1,59 @@
+{
+ "summary": "The park at night: empty, lamps, nothing to find. Jinguji smokes or leaves; a streetlight is described.",
+ "tone_profile": "Hushed, a little lonely.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "empty, still",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0077",
+   "mood": "dry",
+   "pacing_hint": "he concludes the trip was wrong"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0107",
+   "mood": "quiet",
+   "pacing_hint": "closing images"
+  }
+ ],
+ "invariants": [
+  "The park is empty at night.",
+  "Cigarettes are not sold here.",
+  "Jinguji concludes the park is the wrong place to be and moves elsewhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Of course no one is here at this hour."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The lamps among the trees create a scene not seen by day."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No one comes here at this hour; the joke is that he is here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

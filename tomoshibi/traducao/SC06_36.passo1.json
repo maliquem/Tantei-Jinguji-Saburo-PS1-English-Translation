@@ -1,0 +1,35 @@
+{
+ "summary": "Night in front of the Meiji-gumi office; smoking asides about when to report Nirasaki to Imaizumi; a black sky, a convenience store bag in the gap between buildings, with TKSH on it.",
+ "tone_profile": "Dry noir, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0062",
+   "mood": "calculating",
+   "pacing_hint": "short asides"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0083",
+   "mood": "atmospheric",
+   "pacing_hint": "menu boxes; small oddity at the end"
+  }
+ ],
+ "invariants": [
+  "Same situation as the earlier Meiji-gumi entrance scene: in some branches Jinguji has already told Imaizumi about Nirasaki; in others he waits for firmer proof.",
+  "The convenience store bag carries {c2}TKSH{c0} (copy letter by letter; a password, leave unexplained).",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders if TKSH is a shop name; do not answer"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

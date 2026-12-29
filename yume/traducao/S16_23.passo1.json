@@ -1,0 +1,71 @@
+{
+ "summary": "Kumano brings Jinguji to the scene: a quiet cluster of run-down apartments. Jinguji thanks him for letting him in, studies the place and the alley (the only way in from the main street), lights a cigarette and goes in, determined to expose the murder-suicide as a staged scene and find a foothold in the Serial Disappearances.",
+ "tone_profile": "Jinguji narrating: dry, observant, a little wry, with weight under it; Kumano gruff and warm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "033",
+   "mood": "quiet, uneasy",
+   "pacing_hint": "slow scene-setting"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "052",
+   "mood": "determined, wry",
+   "pacing_hint": "short banter, cigarette beats"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "089",
+   "mood": "resolved",
+   "pacing_hint": "short; ends entering"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kumano brings him to the scene of the murder-suicide (川島's flat) in a run-down, deserted area of old one-room (1K) apartments.",
+  "The apartment is a little way back from the main street and can be reached only through a narrow alley (027, 028, 031, 032).",
+  "Letters TIGS on one building: meaningless to the case; copy as TIGS. He dismisses it.",
+  "Kumano is tired from days of hard work and seems to doubt the murder-suicide too; Kumano has been away from the office lately.",
+  "Jinguji thinks Yuka would never do a double suicide; PCD must be traced or Yuka dies (without the recipe she certainly dies); he wants a lead on the maker of PCD and a foothold on the 連続失踪事件 (Serial Disappearances).",
+  "Item names: 手帳 = Notebook."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "お前さん",
+   "subtext": "'Frankly I'm counting on you.' 038 フッ… is Jinguji's wry snort."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Before any troublemaker shows up': probably Ishizuka, but unnamed; keep it vague."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yuka could never have done a double suicide': 心中 here = suicide together with someone."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'At any cost, I want to expose the truth of the murder-suicide and use it as a foothold into the Serial Disappearances.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

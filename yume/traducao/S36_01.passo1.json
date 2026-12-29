@@ -1,0 +1,51 @@
+{
+ "summary": "Kumano narrates in the interrogation room: gloomy, haunted by Noda; he looks at the desk he has kicked countless times and the suspects' chair. Items include a Polaroid of the dealer Takeshi Murooka, now in custody thanks to Jinguji; Murooka says a mystery woman gave him his orders; Kumano wonders if Jinguji's Kyouko Oomori, associate professor at Bun'ei University, is that woman.",
+ "tone_profile": "Kumano: wry and weary; plain police prose, older cadence, sheepish at his own bad habits (kicking the desk).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "gloomy, wry",
+   "pacing_hint": "menu looks; short, worn lines"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "050",
+   "mood": "analytical",
+   "pacing_hint": "items; the Polaroid and Murooka's account; deduction lines"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "058",
+   "mood": "restless",
+   "pacing_hint": "destination menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Murooka is Takeshi Murooka, 31 (original reads 31 'dai', a typo for 'sai'), arrested with Jinguji's help and in custody.",
+  "Murooka claims there is a woman behind him and he only followed her orders; Kumano wonders whether Kyouko Oomori is that woman; by Jinguji's account she is, so the evidence points to her.",
+  "Priority: taking Oomori into custody.",
+  "Photograph: a Polaroid obtained from a youngster in Shibuya; 売人 = dealer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "044",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "３１大 (typo for ３１歳)",
+   "subtext": "He is 31; translate the intended word."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "神宮寺君の言う大森京子 = the Oomori Kyouko Jinguji spoke of; still a conjecture for Kumano."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

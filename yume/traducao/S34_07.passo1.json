@@ -1,0 +1,66 @@
+{
+ "summary": "Miki narrates in the residential area near Yoyogi Station. Menu looks at sky, surroundings and a parked truck; self-talk that she is checking on Noda's home and hopes he is innocent; notebook, card, and a choice between going back to Shinjuku West Exit or finding the apartment.",
+ "tone_profile": "Miki: tense and hopeful, worried that she is wrong about Noda; short thought-lines, a few nervous jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "tense, wary",
+   "pacing_hint": "look around, find the street; short lines"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "030",
+   "mood": "anxious, hopeful",
+   "pacing_hint": "she hopes Noda turns out innocent; 030 is the emotional point"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "045",
+   "mood": "practical",
+   "pacing_hint": "notebook and card"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "052",
+   "mood": "neutral",
+   "pacing_hint": "destination menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. She is near Noda's apartment (Yoyogi); the card's address leads her here.",
+  "She wishes the check will be a wasted trip (029-030): she wants Noda to be clean.",
+  "The truck (トラック) is nothing suspicious; she checks and moves on.",
+  "Noda commutes to Shinjuku from here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If Noda has nothing to hide' = she is spying on a man she likes; note the guilt."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無駄足 = wasted trip",
+   "subtext": "She would rather the trip prove pointless."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu option 'アパート前' = in front of the apartment building."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

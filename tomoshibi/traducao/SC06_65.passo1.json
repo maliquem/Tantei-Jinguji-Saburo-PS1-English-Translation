@@ -1,0 +1,159 @@
+{
+ "summary": "In the reception room at Yodobashi Station, Miyoshi explains the forensics on the new-model handgun (three seized in Ikebukuro; Eastern European parts; titanium grip; accurate but weaker). Jinguji decides the gun he found in Nirasaki's room matches. Kuma reports that the taxi went to Asami Wharf; Jinguji asks Kuma to trace the taxi if not yet done. Jinguji decides whether to go to the wharf.",
+ "tone_profile": "Business-like and friendly; Miyoshi bright and odd; Kuma fatherly and eager; Jinguji dry. Narration in the thinking section is a careful chain of reasoning.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0065",
+   "mood": "arrival, reactions to forensic news, smoking murmurs",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0115",
+   "mood": "neutral menus, then reasoning about smuggling and a decision to go to the wharf",
+   "pacing_hint": "steady, building"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0146",
+   "mood": "plain room description, poster joke, menus",
+   "pacing_hint": "short, dry"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0211",
+   "mood": "informative Miyoshi talk, small jokes",
+   "pacing_hint": "dialogue; technical detail delivered clearly"
+  },
+  {
+   "start_line_id": "0212",
+   "end_line_id": "0266",
+   "mood": "Kuma's news and favor",
+   "pacing_hint": "friendly, brisk"
+  }
+ ],
+ "invariants": [
+  "Only three guns were seized, from a gang office in Ikebukuro; they were a new type, so they went to Forensics.",
+  "Results: very accurate, lower destructive power (useful for close-range sniping), many Eastern European parts, probably an Eastern European gun; grip is titanium with a baked finish and unusual shine; low center of gravity steadies shooting; otherwise similar to the old Tokarev.",
+  "Brokers probably bring such guns from Europe; Jinguji agrees it is common for yakuza to carry guns now.",
+  "Jinguji is sure the gun he found in Nirasaki's room is this new model.",
+  "The Kanto Meiji-gumi bans guns, so Nirasaki, if armed, must have obtained it by himself; the port may be where it came in.",
+  "Jinguji gives Kuma the taxi (Joutou Taxi, number 3231), a man picked up on Yasukuni Street on the night of May {v}, with a description of the man (no name).",
+  "Kuma: it was not certain, so he cannot act openly but will use his own network; he will answer tomorrow or later; Jinguji promises to explain later.",
+  "Kuma's answer in the branch where the trace is done: the taxi went to Asami Wharf on Tokyo Bay in the time frame Jinguji gave.",
+  "Miyoshi's Tibet joke: she wants a figure of the Dalai Lama; Jinguji is stunned.",
+  "Jinguji's 'someday' joke: Miyoshi says his 'someday' is like a ghost, never seen."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0120",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A list: sofa, table, ashtray, nothing else; the poster behind the sofa stands out."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『皆のために私はいる』 = the poster slogan, 'I Am Here for Everyone'",
+   "subtext": null
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "焼き付け = baked-on finish / heat-treated coating",
+   "subtext": null
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ブローカーのような連中 = broker types",
+   "subtext": null
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, a little wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A wry comment on yakuza now carrying guns as a matter of course."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That place' (あそこ) is not named; earlier he planned to ask Imaizumi, so it is left vague."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "そのうちとオバケは見た事ない = nobody has ever seen 'someday' or a ghost (a Japanese saying)",
+   "subtext": "She does not believe he will ever pay."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A random, odd wish that stuns Jinguji."
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "narration by Jinguji (the speaker tag says Kuma, an error)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lines 0244 to 0246 are narration and thought in Jinguji's voice, not speech by Kuma: Kuma has gone off at a trot."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot move openly since nothing is certain, so he will work through his own contacts."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "５月の{v}日 = May {v}; the {v} is the day number inserted by the game",
+   "subtext": null
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Jinguji, narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He describes Nirasaki's looks to Kuma but, as in this scene, withholds the name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

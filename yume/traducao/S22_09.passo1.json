@@ -1,0 +1,47 @@
+{
+ "summary": "Miki, shaken by the burglary, goes into the apartment and tries to remember what to do first. She settles on phoning the police and the Jinguji Detective Agency and dials with trembling fingers, afraid her voice won't come out.",
+ "tone_profile": "Miki, panicky and scatterbrained; self-talk that stumbles, small flashes of humor in her confusion.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "038",
+   "mood": "panic, then forced calm",
+   "pacing_hint": "short, stuttering thoughts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; she is alone at home right after the burglary and the sighting of Ishizuka.",
+  "She decides to call the police AND the Jinguji Detective Agency.",
+  "Her notebook is a plain 手帳 (notebook), not an organizer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looking at the table, then the door, she is trying to recall the first thing to do; 'the table/the door has nothing to do with it' is comic muddle."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: 'Do I look in my notebook for this?' then 023 scolds herself."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "呼び出し音が途切れた時 = when the ringing stops (when someone picks up)",
+   "subtext": "afraid she will freeze when the line connects"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

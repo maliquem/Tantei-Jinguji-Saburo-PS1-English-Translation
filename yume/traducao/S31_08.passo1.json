@@ -1,0 +1,110 @@
+{
+ "summary": "At the door of Miki's home inside the building. Youko watches Miki's fear; look boxes about the door, doorbell and corridor; chat on Oomori and Yuka; Miki asks Youko to unlock the door; the case loops if Youko returns.",
+ "tone_profile": "Youko narrating: protective, sad, unsettled; Miki: wounded but brave; reflective.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "032",
+   "mood": "unsettled",
+   "pacing_hint": "door, bell, building"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "058",
+   "mood": "tender, wondering",
+   "pacing_hint": "Miki on Oomori; they go on"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "083",
+   "mood": "urgent",
+   "pacing_hint": "thoughts: marina and photo"
+  },
+  {
+   "start_line_id": "084",
+   "end_line_id": "116",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts and entering"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Miki heard a sound when she opened this door earlier: someone was inside (015, 017). The intruder is not gendered in narration.",
+  "Oomori is known to Miki as Yuka's lab professor (034-036); Miki cannot understand why she did it.",
+  "Youko had not seen other residents here (031). The intercom is no use against an intruder (024-025)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko now understands Yuka's worry about Miki: Yuka-like fretting."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "娘",
+   "subtext": "娘 = young woman (Miki), not 'daughter'."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki: Yuka and Professor Oomori really were close (e.g. cruising together), so why?"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki cannot forgive her but wonders if there was a reason; do not turn it into sympathy for Oomori."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki asks Youko to unlock the door for her (nerves); 049 Youko's silence is understanding."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どうやらわかりそう = expecting to find the marina."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大森がクルーザーを持っていると わかった = once she sees the photo she knows Oomori owns it; branch-sensitive."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: why on earth did we come all this way?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

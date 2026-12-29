@@ -1,0 +1,58 @@
+{
+ "summary": "The Great Guard at night: trains, cars, footsteps. A Marlboro sign across the road; Pavlov joke.",
+ "tone_profile": "Busy, noisy; wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "noisy, sure-footed",
+   "pacing_hint": "sound list"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0010",
+   "mood": "dry",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0095",
+   "mood": "amused",
+   "pacing_hint": "self-mocking"
+  }
+ ],
+ "invariants": [
+  "The place is recognizable by sound alone.",
+  "A Marlboro sign hangs across the road; the sight makes him crave a smoke."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大ガード: use 'the Great Guard' (first time with 'underpass')."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Few ordinary roads in all Japan gather so many people."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoke tossed by the crowd."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,35 @@
+{
+ "summary": "The underpass between West and East Exits: dim, flashy young people, smoke wandering, notices half peeled off.",
+ "tone_profile": "Short, dim, observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0042",
+   "mood": "idle",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0046",
+   "mood": "dim",
+   "pacing_hint": "surroundings and posted notice"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0010-0011: smoking back to back is bad for his body and bothers others; after this one he goes outside.",
+  "0044-0046: only minimal lighting and peeling notices; the posted notice is likely a manners notice but torn and rubbed out, unreadable."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0046",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'manners' means manners notices; he only guesses"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

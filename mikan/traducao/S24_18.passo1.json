@@ -1,0 +1,133 @@
+{
+ "summary": "Narrator: Jinguji (ore). In the director's office Itagaki, still dignified, is arrested by investigators. He says he stepped off the rails, takes responsibility, notes the irony of a doctor saving lives while people were killed, and thanks Jinguji (unexplained). Kumano reflects: perhaps he wanted relief; he wonders why they arrest those who saved lives.",
+ "tone_profile": "Somber, quiet, restrained; Itagaki calm and final; Kumano sad.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "heavy",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "017",
+   "mood": "procedural calm",
+   "pacing_hint": "slow (look branches)"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "024",
+   "mood": "puzzled gravity",
+   "pacing_hint": "slow; pauses"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "043",
+   "mood": "confessional, bitter irony",
+   "pacing_hint": "slow; long pauses"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "050",
+   "mood": "sorrowful",
+   "pacing_hint": "slow; Kuma's pause before the last line"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "055",
+   "mood": "quiet observation",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Itagaki says he 'stepped off the rails' (レール), taking responsibility for Tanigawa's misconduct and the yakuza ties; he calls Tanigawa 谷川君.",
+  "Itagaki calls Jinguji 'Jinguji' (神宮寺君) and thanks him ('Thank you'), which Jinguji cannot explain; Kuma offers a guess.",
+  "Itagaki's irony: a doctor who saves lives by transplants while people are killed behind it: a farce.",
+  "Kuma says 'we', ワシら, arrest a man who has saved lives."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "dignified",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pause before the thanks; unfinished."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "dignified",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thanks, with long pauses."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "dignified",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Expected Jinguji to come."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": "Itagaki",
+   "register_level": "respectful",
+   "register_shift": null,
+   "idiom_or_pun": "あなたほどの人が = someone of your stature",
+   "subtext": "'Why would a man like you…'"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "dignified",
+   "register_shift": null,
+   "idiom_or_pun": "レールを踏み違えた = stepped off the rails",
+   "subtext": "Keep the rail image (lock term: stepped off the rails)."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "dignified",
+   "register_shift": null,
+   "idiom_or_pun": "精算する = settle accounts",
+   "subtext": "'In my own way, as director.' Responsibility for concealing."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "dignified, bitter",
+   "register_shift": null,
+   "idiom_or_pun": "滑稽 = farce",
+   "subtext": "'Isn't it absurd?'"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "逮捕せにゃならんのかのぉ",
+   "subtext": "'Why must we arrest a man who saved lives, eh?' Sad, not pompous."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "楽になりたかった = wanted to be eased of his burden",
+   "subtext": "Kuma's guess about why Itagaki thanked him: relief."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

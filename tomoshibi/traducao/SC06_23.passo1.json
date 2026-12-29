@@ -1,0 +1,25 @@
+{
+ "summary": "Same phone-call event at Ichibangai; then smoking and short views of the street and the arch.",
+ "tone_profile": "Dry noir; idle observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense",
+   "pacing_hint": "same call as SC06_21"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0086",
+   "mood": "idle",
+   "pacing_hint": "street and arch descriptions"
+  }
+ ],
+ "invariants": [
+  "Same call content as SC06_21.",
+  "Ichibangai is the first street a visitor meets after the arch.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

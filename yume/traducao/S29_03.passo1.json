@@ -1,0 +1,58 @@
+{
+ "summary": "Kumano keeps searching the factory grounds for Noda: the lot, two parked cars, the back of the lot, under the light. He finds no one and begins to fear something has happened to Noda, wondering if he is inside.",
+ "tone_profile": "Kumano narrating: nervous, vigilant, short sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "026",
+   "mood": "anxious, searching",
+   "pacing_hint": "looking at cars and the lot"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "050",
+   "mood": "tense",
+   "pacing_hint": "mustache tic, item text"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "057",
+   "mood": "decisive",
+   "pacing_hint": "where next"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi). The cars may be Oomori's; he stays away in case someone is inside.",
+  "Noda is not found; keep it that way."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If someone is in the car that is bad: he stays back."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The near car might be the one Oomori came in."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ただの薬品工場ではないのか？",
+   "subtext": "'Is this more than just a chemical plant?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

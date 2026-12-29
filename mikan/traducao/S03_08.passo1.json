@@ -1,0 +1,59 @@
+{
+ "summary": "Youko, narrating, in front of Alta (the big screen). Hub with destination choices and Look boxes about information overload and indifferent crowds; recalls Mrs. Sakai said Kouichi was seen near Shinjuku Station underground.",
+ "tone_profile": "Youko: gentle, anxious, soft self-questions; trailing off.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "restless",
+   "pacing_hint": "slow; labels"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "017",
+   "mood": "determined, a little daunted",
+   "pacing_hint": "short, thoughtful"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "025",
+   "mood": "uneasy, sad",
+   "pacing_hint": "each Look box stands alone"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. The look-alike of Kouichi Sakai was reported underground at Shinjuku Station, per Mrs. Sakai.",
+  "Alta is a meeting spot; locked term Alta.",
+  "Box 008/010/025 equal S03_07 lines; 'hair' line is a repeated gesture."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Mrs. Sakai said it; Youko decides to check",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone closely resembling Kouichi was seen underground at the station, so she will go look."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lots of individualists gather and still look all the same: she finds it strange."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "the crowd",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sad indifference to others; keep the sadness, no joke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,89 @@
+{
+ "summary": "A flashback narrated by Jinguji: how he met Yasuaki Ikegami, 'Gami'. At the end of a certain year, after botching a hard case, he wandered into a night oden stall near Central Park and drank heavily. A man kept pouring for him and said that some things can only be forgotten by drinking, but tomorrow he'd have to be a different man. That was Gami. Jinguji kept returning to the stall; they talked about work, hobbies, politics, religion and philosophy and got along as if they were old friends of ten years.",
+ "tone_profile": "Warm, wistful, dry noir; first person, past tense; understated gratitude and loss. Ikegami is firm, fatherly and brief.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "low, self-mocking",
+   "pacing_hint": "slow set-up of the night at the stall"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "007",
+   "mood": "quiet, tender",
+   "pacing_hint": "Ikegami's two brief lines, then silence"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "012",
+   "mood": "warm, nostalgic",
+   "pacing_hint": "summary of the friendship; closes on the simile"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Past tense.",
+  "The meeting happened at the end of a certain year, at an oden food stall near Central Park (Shinjuku Central Park).",
+  "Jinguji had just made a small blunder on a hard case and was low.",
+  "The man who poured him sake is Ikegami (Gami), Yasuaki Ikegami.",
+  "Ikegami says little: drink if you must to forget, but be a different man tomorrow.",
+  "Box 013 is filler (0 1 2 3 4) and is not translated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "屋台のおでん屋 = a street-stall oden vendor",
+   "subtext": "Central Park is the park near the Shinjuku skyscrapers."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "stall owner",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "浴びるほど = drink like pouring it over himself (to excess)",
+   "subtext": "The stall owner tried to stop him; the stranger kept pouring anyway."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Ikegami",
+   "addressee": "Jinguji",
+   "register_level": "plain, fatherly, casual",
+   "register_shift": null,
+   "idiom_or_pun": "浴びるほど飲まなきゃ = echoes 003",
+   "subtext": "Not scolding: he says there are things you can only forget by drinking like that. 006: but tomorrow you have to be a different self."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man silently kept pouring; that is how Jinguji met Gami."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji and Ikegami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ウマがあう = to get along well",
+   "subtext": "A wide range of topics; they clicked."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji and Ikegami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "10年来の友人 = a friend of ten years",
+   "subtext": "A simile (as if), not a fact about how long they knew each other."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

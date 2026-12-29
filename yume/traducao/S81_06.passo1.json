@@ -1,0 +1,75 @@
+{
+ "summary": "Profile cards 07/12: Satoru Shirakawa, Megumi Shimizu, Reika Yamazaki, and the couple Makoto Sasaki and Chie Murata.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "neutral, wry",
+   "pacing_hint": "Shirakawa card"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "012",
+   "mood": "neutral, light",
+   "pacing_hint": "Shimizu card"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "018",
+   "mood": "neutral",
+   "pacing_hint": "Yamazaki card"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "027",
+   "mood": "neutral, upbeat",
+   "pacing_hint": "Sasaki and Murata share one card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Shirakawa: 21, part-timer (freeter); finished Tokyo high school, drifts through part-time jobs; family of four with parents and a younger brother in Ota Ward; resents his nagging mother but cannot support himself; avoids his father, so wanders Shinjuku with friends every night chasing girls; knows he can't go on like this but hates doing what his parents say.",
+  "Shimizu: 17, second-year general course at private Keisei Girls' Academy, Suginami; family of six (parents, grandmother, a fourth-year university brother, a third-year junior high brother) in Edogawa Ward; cram school three days a week, window-shopping in Shinjuku with friends on other days; a bit of a brother complex, admires grown-up men; worries: no boyfriend, thinks her legs have got fat.",
+  "Yamazaki: 19, department store clerk at a large Shibuya store, joined this year, women's wear; no staff her age, so she serves middle-aged women and is unhappy; no weekends off, can't see school friends, seriously thinking of changing jobs; relaxes by wandering Shibuya; confident of her looks, hopes to be scouted as a model; recently broke up; hates indecisive men.",
+  "Sasaki and Murata: both 19, design vocational school, fashion; classmates dating about six months; living together at Makoto's apartment; pledged to marry after graduation, plan to visit their parents this summer; dream of making clothes under their own shop brand and owning a store; both cheerful, into ecology, like strolling Shibuya without spending."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Shirakawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナンパ = picking up girls",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Shimizu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブラコン = brother complex",
+   "subtext": null
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Yamazaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おばさん = middle-aged women (mildly rude, her view)",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "the two",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "one card for two people: 共に１９才"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

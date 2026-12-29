@@ -1,0 +1,35 @@
+{
+ "summary": "Night outside the rental car office the station worker mentioned. Jinguji smokes (buys Marlboro), looks at the sign and the office, may enter. Variants note that he knows Iwatani headed for Innsbruck and must report to Fred.",
+ "tone_profile": "Calm night observation; hopeful as the trail tightens.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "hopeful",
+   "pacing_hint": "smoking asides and progress"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0054",
+   "mood": "observational",
+   "pacing_hint": "descriptions and entry choice"
+  }
+ ],
+ "invariants": [
+  "The station worker (Oliver) told Jinguji about this rental office.",
+  "In the late variant, Jinguji is sure Iwatani's party headed for Innsbruck and must report to Fred and the others at the square first.",
+  "The company is a big chain with branches worldwide; he recalls a branch in Shinjuku."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has not yet finished questioning the receptionist: smoking is a distraction."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

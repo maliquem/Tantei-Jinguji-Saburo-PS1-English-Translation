@@ -1,0 +1,535 @@
+{
+ "summary": "Jinguji, with time to kill before Youko and the others come back, drops into Bar Kasumi. Look-menus describe the Amanuma sisters, the bar and its props (cards, jukebox, slot machine, kept bottle). Branches: he can play a game (winner gets a free bottle), urge Kasumi or Manami to drink from his kept bottle (Kasumi keeps refusing 'I'm weak with alcohol'; Manami drinks like a fish until he cuts her off), or drink alone; every branch of the bottle ends with the narrator somehow finishing the bottle. Chat branches with each sister (Kasumi gentle and concerned, Manami nosy and teasing). Ends with cigarettes, the PCD scrap, and leaving.",
+ "tone_profile": "Jinguji's dry, self-mocking noir voice in a warm, low-stakes bar. Kasumi calm, polite, gently concerned; Manami quick, sing-song, teasing, a little drunk. Light comedy, no heaviness except the worry about Yuka in the cigarette/item boxes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "relaxed, dry",
+   "pacing_hint": "short, wry arrival"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "023",
+   "mood": "fond, observant",
+   "pacing_hint": "descriptive look-text; sisters' backgrounds"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "056",
+   "mood": "playful",
+   "pacing_hint": "quick bar games and props"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "281",
+   "mood": "comic, teasing",
+   "pacing_hint": "bottle branches with Kasumi, Manami; repeated refusal gags"
+  },
+  {
+   "start_line_id": "282",
+   "end_line_id": "481",
+   "mood": "comic, teasing",
+   "pacing_hint": "same bottle branches, second variant (Manami offers to open)"
+  },
+  {
+   "start_line_id": "482",
+   "end_line_id": "489",
+   "mood": "calm",
+   "pacing_hint": "quiet bar description"
+  },
+  {
+   "start_line_id": "490",
+   "end_line_id": "593",
+   "mood": "warm, light",
+   "pacing_hint": "small talk; Kasumi soft pauses, Manami chatter"
+  },
+  {
+   "start_line_id": "594",
+   "end_line_id": "620",
+   "mood": "pensive",
+   "pacing_hint": "cigarette, case worries"
+  },
+  {
+   "start_line_id": "621",
+   "end_line_id": "649",
+   "mood": "quiet, uneasy",
+   "pacing_hint": "items, PCD scrap, leaving"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), first person, dry; he is a regular who keeps a bottle (Camus) at the bar.",
+  "Kasumi is the real owner (parents died in a traffic accident), Manami her younger sister. Manami's age is given as 'if I remember right, twenty': keep the hedge.",
+  "The kept bottle is a prize: won at games, exchanged for 1000 chips; his name is written on it (he signed it).",
+  "Kasumi repeatedly says she is weak with alcohol; narrator's 'that's what she says, but...' casts mild doubt. Keep it open (S09_17 shows she is not that weak).",
+  "Manami is a heavy drinker; Jinguji cuts her off in the final choices.",
+  "Kasumi knows Youko by name and asks him to bring her; Manami is nosy about his work and money. He answers evasively and does not confirm the case type or his wealth.",
+  "Today's finding: only that a man named Kawashima exists. Youko and the others are still out and he will compare notes with their report.",
+  "The disappearance is on day two (original line 618); other scenes differ: keep as written.",
+  "PCD is a bare three-letter scrap from Yuka's home; do not explain it. Do not say who wrote it.",
+  "Cell phone stays in the pocket: calling from the bar would be tactless; work talk waits for the office.",
+  "Every cigarette-lighting box 'I lit a cigarette' is already translated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry narration",
+   "register_shift": null,
+   "idiom_or_pun": "'soak a little alcohol into the brain' is a self-mocking joke for 'have a quick drink'",
+   "subtext": "Youko and the others (洋子君達) are out working; he is idling and slightly guilty"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After her parents' death in a traffic accident she took over the bar; she and Manami run it together"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The narrator is not sure of her age (たしか): keep 'if I remember right, twenty'"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A customer told him the regulars split into two fan groups, sister by sister; he was asked which he backs and has forgotten his answer. Do not invent one."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kasumi (032: Manami)",
+   "addressee": "Jinguji",
+   "register_level": "polite (Kasumi); casual-cheery (Manami)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As promised' = the prize for winning the game: one free bottle (see 059, 1000 chips). Jinguji won."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His name on the kept bottle is his own signature, written when he got it"
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers to open the bottle for him"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm weak with alcohol, so I'll pass.' The following 'that's what she says, but...' (071) is the narrator hinting she may not mean it or is not that weak"
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not dislike drinking, she just fears getting drunk; refusal stays courteous"
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": "laughs, then firm in 079",
+   "idiom_or_pun": "'unexpectedly good at pushing drinks'",
+   "subtext": "Flattered but still saying no"
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Kasumi",
+   "addressee": "herself/Jinguji",
+   "register_level": "polite, half to herself",
+   "register_shift": "slips from warm to alarmed 'careful, careful'",
+   "idiom_or_pun": null,
+   "subtext": "She nearly gave in and catches herself"
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wavering; the long silence in 096 leads to her yielding in 097 ('just a little')"
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry narration",
+   "register_shift": null,
+   "idiom_or_pun": "目の毒 = something too tempting to look at",
+   "subtext": "She has just taken off her thin jacket; he notices and says so dryly. Not crude."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stock ending of the bottle branches: 'in the end I had emptied a bottle'. In Manami's branches it is the same line though she drank most of it; keep literal, do not add who drank what."
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Of course I'll have some!' She drinks fast; 175 'Can I have another?' repeats as a refrain"
+  },
+  {
+   "line_id": "174",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "酒豪 = hard drinker",
+   "subtext": "Her glass is empty as soon as he finishes pouring"
+  },
+  {
+   "line_id": "198",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She seems to be speeding up'"
+  },
+  {
+   "line_id": "204",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "うわばみ = big snake, i.e. someone who can drink without limit",
+   "subtext": "Cute face, drinks like a fish"
+  },
+  {
+   "line_id": "209",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "'Yes, sir!' in katakana",
+   "subtext": null
+  },
+  {
+   "line_id": "211",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "There is only one glass left and it is his"
+  },
+  {
+   "line_id": "220",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "姉さん = Manami's sister Kasumi ('your sister'); he would get scolded"
+  },
+  {
+   "line_id": "215",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takes off her thin jacket without any self-consciousness; same 'eyeful' reaction (108)"
+  },
+  {
+   "line_id": "229",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'get drunk again' = he has seen her drunk before (see S09_18)"
+  },
+  {
+   "line_id": "247",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'interfere with your work': she works the bar; keep it general"
+  },
+  {
+   "line_id": "250",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "'the engine's started up' = she is warming up and wants more",
+   "subtext": "Cutting her off backfires comically"
+  },
+  {
+   "line_id": "256",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'knowing you' = once you start there is no end"
+  },
+  {
+   "line_id": "265",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi (or Manami)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Open it for me, I feel like a little'; 269/478 the sister keeps the rest for him"
+  },
+  {
+   "line_id": "384",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Give me more!' (different from the 'Can I have another?' refrain)"
+  },
+  {
+   "line_id": "494",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle reproach and missing him: he says 'I was here just recently', she says three days ago and two days since she saw his face. Keep her numbers."
+  },
+  {
+   "line_id": "500",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お通し = the small starter served with the first drink",
+   "subtext": "Hijiki (seaweed) side dish she made herself; 502-503 stress the homey food against the stylish bar"
+  },
+  {
+   "line_id": "508",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Youko, wasn't it?': she knows Youko by name and wants him to bring her. He promises to pass it on."
+  },
+  {
+   "line_id": "510",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She starts to say something and drops it ('nothing'); leave the reason unsaid"
+  },
+  {
+   "line_id": "515",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, loud",
+   "register_shift": "Kasumi scolds her in 517",
+   "idiom_or_pun": null,
+   "subtext": "She butts in because he looks gloomy; 520 'your work isn't going well, is it?'; 523 her bluntness is forgivable thanks to her smile"
+  },
+  {
+   "line_id": "535",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'But you prefer it that way, don't you?': teasing and tender about the empty bar"
+  },
+  {
+   "line_id": "548",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking joke: it is his first job in a while; she knows he is always idle"
+  },
+  {
+   "line_id": "553",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Evasive 'Who knows' / 'Maybe': he confirms nothing; 'まあな' in 551 is a shrug, not a yes to 'big case'"
+  },
+  {
+   "line_id": "558",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Startled by 'are you rich?'; he deflects ('I earn enough to drink here'). Do not mention his family wealth."
+  },
+  {
+   "line_id": "562",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks him to take her somewhere on his next day off; he cannot say when that will be"
+  },
+  {
+   "line_id": "566",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Your eyes': he stares into the distance when he thinks; echoed at 609"
+  },
+  {
+   "line_id": "570",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She answers her own question ('Right, I thought so')"
+  },
+  {
+   "line_id": "574",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": "578 she doubts herself",
+   "idiom_or_pun": "Garbled customer hearsay: people who don't spend energy chatting die early",
+   "subtext": "Joke: she is not sure she got it backwards. Keep the confusion; do not fix the logic."
+  },
+  {
+   "line_id": "590",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Spend more and help the bar's sales'; he promises next time"
+  },
+  {
+   "line_id": "592",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Take your work easy, but come back for sure'"
+  },
+  {
+   "line_id": "596",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She keeps a fresh Marlboro pack behind the counter for him"
+  },
+  {
+   "line_id": "601",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Today's only gain: learning that a man named Kawashima exists; he must match it with Youko's report"
+  },
+  {
+   "line_id": "611",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo in the original (酒をむ): read as 'drinking'"
+  },
+  {
+   "line_id": "618",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second day since Yuka vanished; the longer it goes the worse things get. Other scenes count differently: keep."
+  },
+  {
+   "line_id": "633",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A ringing phone in this bar would be tactless (無粋)"
+  },
+  {
+   "line_id": "636",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The three letters carry enough meaning to trouble Yuka; who wrote them is not stated. Keep PCD bare."
+  },
+  {
+   "line_id": "638",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Found at Yuka's home; 'probably a page torn from a notebook'. Do not say whose notebook."
+  },
+  {
+   "line_id": "643",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Stay here': have one more drink first"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,88 @@
+{
+ "summary": "In front of Times Square, a big department store in Shinjuku. Jinguji buys cigarettes, smokes, and muses that Youko often wanders around here, while he does not feel at home in such places. Look-at texts: shoppers, women's clothes in the showcases (the same clothes Youko wore recently), the lavish entrance; the choice to go inside.",
+ "tone_profile": "Dry, wry narration with a touch of fondness for Youko and a bit of awkwardness about shopping places.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "wry",
+   "pacing_hint": "the store, cigarette lines, Youko's habit of strolling here"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0057",
+   "mood": "light",
+   "pacing_hint": "the surroundings, showcases, entrance, and the choice to go in"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Place: Times Square (タイムズスクエア), a department store in Shinjuku, entrance side. Youko is his assistant.",
+  "Youko wore the same outfit Jinguji sees in the showcase; he guesses she bought it here, not that she did."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "デパート = department store",
+   "subtext": "the store serves every age group"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she told him she strolls here when she has time off"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sentence trails off: such places are not for him"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そろそろ = time to; 山ほど = a mountain of",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ショーアップ = lit up like a show",
+   "subtext": "brand clothes above the entrance"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko",
+   "subtext": "he recognizes the outfit from the other day"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タイムズスクエア = Times Square",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

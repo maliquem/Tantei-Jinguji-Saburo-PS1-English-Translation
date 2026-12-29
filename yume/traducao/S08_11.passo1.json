@@ -1,0 +1,172 @@
+{
+ "summary": "At the children's park, in the first visit Kumano tells Noda about the man who looked like him: a former subordinate who disagreed with him on how to investigate, who died. Rooftop pursuit of a serial burglar on a rainy day; Kumano hesitated, the subordinate approached, the suspect threw himself off the roof; the case was called overzealous; days later the subordinate took his own life without telling anyone. Noda asks if he is meant to resemble that man; Kumano, embarrassed, backpedals into comedy and Noda almost laughs. A second visit shows the street signs wrong ('we are back'). Menus: park looks, notebook, photo, moves.",
+ "tone_profile": "Two registers. Story: Kumano low, slow, grave, short sentences, almost no adornment. Comedy after: fumbling, loud, self-contradicting. The gap between the two is the point.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "calm",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "009",
+   "mood": "grave, restrained",
+   "pacing_hint": "few words, long pauses"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "026",
+   "mood": "bleak, factual",
+   "pacing_hint": "short flat past-tense sentences; the pain is in understatement"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "043",
+   "mood": "awkward, then comic relief",
+   "pacing_hint": "fast overlapping stammering; Kumano losing control, Noda dry"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "046",
+   "mood": "comic",
+   "pacing_hint": "one beat: they have looped back"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "108",
+   "mood": "idle and routine menu text",
+   "pacing_hint": "same wording as S08_08"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Caso 0/2 is the first visit (address 2-1) and holds the whole story. Caso 1/2 is a later visit where the address shows 2-10, so Kumano says they are back where they started.",
+  "The man who resembles Noda was Kumano's subordinate two years ago and is dead. They often argued about investigation methods.",
+  "The story: a rainy day, a serial burglar, a building rooftop, nowhere to run. Kumano hesitated because something warned him. The subordinate walked up to the suspect. The suspect jumped off the roof. Criticized as excessive investigation by the public. A few days after the case closed, the subordinate took his own life without telling anyone.",
+  "Kumano says he hoped, in some part of himself, then it turned to despair (018-019). Keep that vague; it is not said what he hoped.",
+  "Noda then asks whether Noda himself is the one said to resemble him; Noda uses 自分 (I) and says he is not laughing.",
+  "Kumano says (032-034) it was a lie, Noda is not like him, and Noda is 'worse'. Noda objects to being called bad (たちが悪い = nastier / more of a pain).",
+  "Noda calls Jinguji 'Mr. Jinguji' in 074.",
+  "Menu branches are alternates."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "tired, matter-of-fact",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That man' (そいつ) is the dead subordinate from S08_08; start in the middle of the story."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Dead': Kumano says it quietly, flatly."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hesitated; 'something' warned him. Keep it unspecified."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hoped what? Left open: perhaps that the suspect would surrender. Do not explain."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "行き過ぎ捜査 = overzealous / overly aggressive police work; the press label.",
+   "subtext": null
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're saying I look like that man?' with 自分 as 'I'."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stammer in the original."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "blustering",
+   "register_shift": null,
+   "idiom_or_pun": "たちが悪い = more trouble / nastier / worse company: a joke insult, since he said Noda looked like a dead man and then 'worse'.",
+   "subtext": "Slapstick: tries to cover and makes it worse."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'...Fine about what?!' He cuts himself off, annoyed at his own nonsense."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A startled grunt, not a word."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He catches Noda smiling: 'Did you just laugh?'"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda denies it; keep it a flat denial. No hint of anything beyond a small human slip."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "戻っとるじゃないか = we are right back where we started.",
+   "subtext": "Dry joke at his own bad sense of direction."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

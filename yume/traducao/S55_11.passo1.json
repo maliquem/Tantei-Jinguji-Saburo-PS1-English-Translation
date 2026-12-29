@@ -1,0 +1,59 @@
+{
+ "summary": "Deduction screen on the intruder who ransacked Yuka's home and fled when Miki came back: sex (man), aim (theft), and what they were after (still in the room), leading to a room search.",
+ "tone_profile": "Dry, short interior reasoning; a hesitant wrong-answer box.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "thinking",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "009",
+   "mood": "doubtful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "015",
+   "mood": "firm, then restless",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "犯人 here is the intruder who broke into Yuka's home, not the culprit of the whole case (see S55_12).",
+  "The intruder fled in a hurry when Miki came home, so what was being sought is still in the room.",
+  "Answers: a man; theft. Do not say who the man is."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犯人: the intruder/burglar",
+   "subtext": "犯人 = the person who broke in, not the culprit."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "the intruder",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's about it' before the real problem."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "the intruder",
+   "addressee": "Miki (came back)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hurried escape implies the target was not found."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

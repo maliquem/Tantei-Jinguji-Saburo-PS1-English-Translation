@@ -1,0 +1,81 @@
+{
+ "summary": "Jinguji searches Iwatani's desk drawers: stationery box, a German dictionary, a videotape labelled 'Austria trekking, with Kaoru', old mountain magazines, and a black box of outdoor gear.",
+ "tone_profile": "Methodical, curious, a little uneasy.",
+ "beats": [
+  {
+   "start_line_id": "SC17_20_0000",
+   "end_line_id": "SC17_20_0028",
+   "mood": "first and second drawers",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "SC17_20_0029",
+   "end_line_id": "SC17_20_0054",
+   "mood": "paper and magazines",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "SC17_20_0055",
+   "end_line_id": "SC17_20_0099",
+   "mood": "the black box and the bottom drawer",
+   "pacing_hint": "wondering"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "A German-Japanese dictionary: German is Austria's official language, but owning one proves nothing.",
+  "Videotape label in neat, print-like handwriting: 'Austria Trekking, with Kaoru'. Jinguji links it to Shouka's fall and wonders who Kaoru is.",
+  "Writing pad and white envelope: nothing written; the top sheet shows no impressions.",
+  "Mountaineering monthlies all end five years ago; none are recent.",
+  "Black box: compass, aluminum cup and a portable mess kit (kocher); Jinguji thinks these are outdoor items kept like mementos or sealed away for a reason.",
+  "Bottom drawer is large and almost empty: a few magazines and the black box."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_20_0026",
+   "resolved_subject": "Iwatani, writer of the label",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kaoru' appears here first and unexplained; keep the name as given, with 'with' as in 'with Kaoru'."
+  },
+  {
+   "line_id": "SC17_20_0047",
+   "resolved_subject": "the magazines",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "All issues stop five years ago: a gap that makes Jinguji suspicious."
+  },
+  {
+   "line_id": "SC17_20_0061",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コッヘル",
+   "subtext": "Kocher: a portable camping cook set; explain it plainly if needed."
+  },
+  {
+   "line_id": "SC17_20_0062",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鎮座ましましていた",
+   "subtext": "Comic solemn phrase: the items sat enthroned in the box."
+  },
+  {
+   "line_id": "SC17_20_0065",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Either dear keepsakes or something sealed away on purpose."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

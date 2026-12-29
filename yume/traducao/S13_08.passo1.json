@@ -1,0 +1,77 @@
+{
+ "summary": "Shinjuku Station West Exit. Jinguji looks at the city, buys cigarettes, smokes, and decides to go to Miyoshi at Yodobashi Police Station. The gray Shinjuku sky and the crowds echo his mood; Yuka is somewhere under it.",
+ "tone_profile": "Jinguji, dry, melancholy, fond of the city; Shinjuku noir observations, self-mocking at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "city observation turning wistful about Yuka",
+   "pacing_hint": "short descriptive boxes"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "060",
+   "mood": "smoking, belonging, resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "085",
+   "mood": "choosing where to go; impatient to see Miyoshi",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The Mini is parked in a lot near his office; Yodobashi Police Station (Miyoshi, Forensics) is a short walk from here.",
+  "Kawashima could not be found, so the PCD scrap is now his only lead: he relies on Miyoshi.",
+  "Menu names: 文永大学周辺 = Around Bun'ei Univ., 事務所 = Office, アルタ前 = In Front of Alta, コマ劇場前 = Koma Theater, 淀橋署 = Yodobashi Police."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A glare of streetlight reflection, then the blurred afterimage of a building: an image, not an event."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "無数の人達",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recurring theme: people wandering in search of a place of their own. 034: the familiar din comforts him."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry self-mockery: this grimy town suits him. Keep it short, no self-pity."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His feet refuse to move: reluctance he does not name."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もやもや = the fog in his head; he wants it cleared by seeing Miyoshi."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

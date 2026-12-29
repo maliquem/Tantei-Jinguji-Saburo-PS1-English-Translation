@@ -1,0 +1,76 @@
+{
+ "summary": "Narrator: Kumano. After the meeting he checks the Traffic Division's records for the assault date at Kima Theater and finds the political group's name, Dai Nippon Doukokukai. He is at the station deciding where to go.",
+ "tone_profile": "Kumano (washi) narrates in first person; self-dramatizing, dry, jovial, pompous with sheepish drops.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "focused",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "017",
+   "mood": "reluctant musing",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "032",
+   "mood": "item and station descriptions",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Street speeches require notification to the police; that is how he found the group's name: Dai Nippon Doukokukai.",
+  "He has not yet gone to the Doukokukai."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Went straight to Traffic (交通課) after the meeting."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nothing starts until he investigates."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "政治結社 = political group; dreads dealing with them."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "方向性 = the direction of the inquiry, now clearer thanks to Jinguji."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jokes that the shabby building matches him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,153 @@
+{
+ "summary": "Back inside the station, at Reception. Kumano muses about Noda (more at ease, fewer clashes), Reception staff and the meeting-room door. Noda needles Kumano about hesitating to go to Jinguji's after Youko's call; Kumano denies it hotly. Mustache musings: why did Youko call him in person, and is it about PCD or the disappearances? He feels indecisive and fears losing Noda's trust.",
+ "tone_profile": "Kumano: self-mocking, fatherly; comic denial against Noda's dry teasing.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "warm, wry",
+   "pacing_hint": "observation about Noda"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "032",
+   "mood": "light",
+   "pacing_hint": "station-life sketches; 016-017 is a setup and a reveal"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "047",
+   "mood": "comic",
+   "pacing_hint": "quick back-and-forth, Kumano protesting too much"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "064",
+   "mood": "self-doubting",
+   "pacing_hint": "thought after the mustache gesture"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "104",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano, past tense.",
+  "Youko has called Kumano to Jinguji's office; neither he nor Noda knows why.",
+  "Kumano insists he is NOT reluctant (036, 042-043) although his dithering looks like it.",
+  "Noda is teasing, not hostile; Kumano feels he has softened toward him. Play Noda straight."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano and Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "戻ってきてしまった = ended up back inside (wandering)",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Noda (the subject is 奴/野田)",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "突っかかる = pick at, snap at",
+   "subtext": "Noda has softened, in Kumano's eyes"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "年の差 = the age gap (Kumano 55, Noda 25)",
+   "subtext": "The old fear proved needless"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "reader",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "016 states it as fact; 017 reveals it is only a wish ('I'd like word to get around that…')",
+   "subtext": "Keep the reveal; do not turn it into a claim of fact"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "the meeting",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "はずだ = should be (conjecture)",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, dry",
+   "register_shift": "teasing",
+   "idiom_or_pun": null,
+   "subtext": "'Aren't you wavering about whether to go to Jinguji's?'; Noda calls him 'Mr. Jinguji' elsewhere"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "断じて = absolutely (stiff, over-the-top)",
+   "subtext": "Protests too much; comic"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やめます？ = 'Shall we call it off?' (the visit)",
+   "subtext": "Innocent-sounding dig"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal ('Inspector Kumano')",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You don't really want to go, do you?'"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano (thought)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "伝言 = her message (the call)",
+   "subtext": "わざわざ = going out of her way to call Kumano"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "優柔不断 = indecisive",
+   "subtext": null
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "促して = urged along",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,72 @@
+{
+ "summary": "Narrator: Jinguji (ore). Outside Asahi Industries, closed for the day, he talks to the half-dressed company president, who points him to Yan's apartment (Matsuzaki Apartments No. 2, room 203). Jinguji says he comes as Yan's friend, not as a threat. Menu/inventory boxes (000-024, 041) are fixed.",
+ "tone_profile": "Jinguji: dry, short, plain. President: gruff, kindly working-class Tokyo speech.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "quiet, weekday-empty shitamachi",
+   "pacing_hint": "slow, descriptive"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "040",
+   "mood": "wary-friendly exchange",
+   "pacing_hint": "conversational, short turns"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person, past tense in narration.",
+  "Jinguji asks the president for Yan's address; the president gives it and the number 203.",
+  "The president fears Yan and his friends could be reported to Immigration but trusts Jinguji enough to help.",
+  "Jinguji says he comes as Yan's friend and that this has nothing to do with the foreign workers murder case; he does not mention the investigation of Ikegami's death."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "Habit: he reflexively reaches for/thinks of the pull tab; the joke is that collecting them has become a habit.",
+   "subtext": "Self-mocking."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "the president",
+   "addressee": "Jinguji",
+   "register_level": "casual, gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You don't look like the type who would report them to Immigration' (trailing off): half question, half hesitation about helping."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": "the president",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassurance and a cover: 'this time' it has nothing to do with the earlier case he asked about. Not a confession of his real aim."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "the president",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "話せるねぇ = 'you're someone one can talk to / a reasonable fellow'",
+   "subtext": "Approval."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "the president",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite brush-off to end the talk (用事あっから = got something to do)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,37 @@
+{
+ "summary": "Miki leaves the hospital. The bright day looks unreal; she feels hospitals cannot fix Yuka; she wonders whether Jinguji and Youko know PCD was not obtained. She walks away unconsciously.",
+ "tone_profile": "Miki, hollow, resentful of the cheerful day.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "numb",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator Miki.",
+  "Youko only knew about the arrest (she told Miki); Miki doesn't know whether Jinguji and Youko know the dealer had no PCD (018)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "私の目がゆがんでる = my eyes are distorted",
+   "subtext": "she knows her view of the building is warped by grief"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "忌まわしいもの = something accursed",
+   "subtext": "the hospital, not a person"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

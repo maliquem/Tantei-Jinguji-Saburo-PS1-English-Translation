@@ -1,0 +1,87 @@
+{
+ "summary": "Inside the pub, Jinguji questions the bartender (master) while Fred waits at a nearby table. The master is gruff: pubs are for drinking. After he finally talks, he explains why he talked. Menu: interior, shelf, exit, master.",
+ "tone_profile": "Gruff, plainspoken bartender; Jinguji tense and determined; Fred supportive. The master is a big man who reminds Jinguji of Kuma.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "tense",
+   "pacing_hint": "entry, smoking buy, determination"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0075",
+   "mood": "observational",
+   "pacing_hint": "menu descriptions"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0091",
+   "mood": "blunt",
+   "pacing_hint": "master's lines and the interview prompts"
+  }
+ ],
+ "invariants": [
+  "The master is a man with a round belly, like Kuma, wary of Jinguji because he brought trouble.",
+  "Rule of the pub: one does not ask questions without ordering a drink. The master later says he did not want trouble inside, but crime must not be ignored (he quotes: standing by while evil is done is the same as helping it).",
+  "Fred sits near the bar and waits to be called, saying he expects results; Jinguji will not leave until he has everything.",
+  "A third of the shelf is local craft beer, plus wine and spirits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "master",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Oh, it's you again.'"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "master",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He buys Marlboro from the bar."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "奇異に移る: typo for 映る (looks strange).",
+   "subtext": "A Japanese in a suit stands out."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ready English says 'her'; the master is a man: change to 'him' in this block."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "master",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "兄さん = casual 'mister/pal', not a brother.",
+   "subtext": null
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "master",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Quoting some big shot: a bystander to evil is an accomplice.",
+   "subtext": "Master is proud of his learning; keep a faint joke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

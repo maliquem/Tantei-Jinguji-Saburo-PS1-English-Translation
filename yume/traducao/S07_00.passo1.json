@@ -1,0 +1,262 @@
+{
+ "summary": "Jinguji narrates three idle days at the office after the Yuka Nagata case closed, with comic phone calls (a wrong number, a gushing woman who wants the 'handsome detective'). Then Miki phones: Yuka has been missing since yesterday. Youko and Jinguji head to the Nagata house, he fearing his earlier verdict was wrong.",
+ "tone_profile": "Jinguji's dry, lazy-morning humour (cigarettes, phone, Youko's tidying) that turns tense and guilty once the call comes. Short sentences, self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "reflective, calm",
+   "pacing_hint": "short recap lines; the player may choose Yes/No"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "052",
+   "mood": "idle, wry",
+   "pacing_hint": "examine-menu one-liners; light, a little bored"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "072",
+   "mood": "comic",
+   "pacing_hint": "quick banter around the phone ringing; Youko's lines short and bright"
+  },
+  {
+   "start_line_id": "073",
+   "end_line_id": "099",
+   "mood": "comic, then uneasy",
+   "pacing_hint": "cigarette gags; the bored mood holds until the Miki call"
+  },
+  {
+   "start_line_id": "100",
+   "end_line_id": "110",
+   "mood": "alarmed",
+   "pacing_hint": "fast, clipped; Youko drops her office tone for Miki"
+  },
+  {
+   "start_line_id": "111",
+   "end_line_id": "167",
+   "mood": "tense, guilty",
+   "pacing_hint": "menu one-liners now urgent; the phone gags (137-151) are comic relief"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (first person). Yuka Nagata was his client; the job (find the person following her) ended without trouble. The follower was a high-school boy who admired her (Saitou, not named in this block).",
+  "The Yuka case ended 3 days before this scene (line 008); the office has had no new client since.",
+  "Yuka went missing yesterday; Miki phones the agency and Youko takes the call. 'Missing since yesterday' is hearsay from Miki.",
+  "Youko is shaken and wants to go at once; Jinguji decides to go with her ('I'll come too'). Destination: the Nagata house (Yuka and Miki's home).",
+  "Running gags: he is out of cigarettes / takes a spare pack; Youko makes the coffee and tidies; he normally lets Youko answer the phone.",
+  "Phone calls in the menu branches: first a wrong number (two women, one says 'Takashi', the other is 'Kanako'), then a talkative woman who wants to visit the office because she heard of a 'handsome detective'. Neither has anything to do with the case.",
+  "Youko calls Miki 'Miki' (warm, informal on the phone); Jinguji calls Yuka 'Ms. Nagata'.",
+  "The bottle on the desk is empty: he finished it when the job before last ended."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Saitou (the high-school boy; unnamed here)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'suspicious person' was a boy with a crush on Yuka, so it was harmless: do not name him or call him a stalker in a menacing way."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The real gain of the job was getting to know Yuka Nagata as a person, not the fee."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko has seemed happier lately because she saw her old friend again."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Youko; destination = the Nagata home",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shown only after the call: Youko, normally calm, is badly shaken."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He usually makes Youko answer the phone; this time he decides to take it himself."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji (thinking of Yuka)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls her 'Yuka-san' here; render as Ms. Nagata, not just Yuka."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He drank it when the job before last ended (not the Nagata job)."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Youko, off screen (in the kitchen making coffee)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "058 'あら、早速': the phone rings right after she wished for a job, so she sounds amused."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rare for him to answer the phone: contrasts with 019."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Youko (about the call Jinguji just took)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She hears from his face or silence that it was a wrong number; 062 'this time surely a job'."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Jinguji (about the second call)",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hedged yes: it is a client, but a silly one (the woman who wants the handsome detective); 068 'mixed feelings' follows from that."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "Starts a scolding about too much smoking, then drops it",
+   "idiom_or_pun": "",
+   "subtext": "Gentle exasperation; 078 means saying it is pointless. Keep the cut-off."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bored thought: wishing for free time when busy, then not knowing what to do with it. No joke to add."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong number, so unlucky; 094 he blames it on doing something out of character (answering the phone himself)."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: things go badly whenever he answers."
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Youko (on the phone with Miki)",
+   "addressee": "Miki",
+   "register_level": "formal opening",
+   "register_shift": "Shifts to warm and informal at 101 when she recognises Miki",
+   "idiom_or_pun": null,
+   "subtext": "'美貴ちゃん' is affectionate: just 'Miki'. 104 'And the police?' means whether Miki has called them."
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "108 'だそうです': she is reporting what Miki said; Yuka has been missing since yesterday."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Miki's place' = the Nagata house, where Miki is."
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "Caller (a young woman on a phone; not the same as Kanako)",
+   "addressee": "Takashi at first, then Kanako (her friend beside her)",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks she is talking to Takashi, then laughs and tells Kanako she dialled the wrong number. Keep the quick, giggly chatter."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Middle-aged woman caller",
+   "addressee": "Jinguji",
+   "register_level": "chatty, polite-feminine",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flirty gossip about a 'handsome detective'; 147 he is embarrassed and polite; 150 she is delighted. Comic only."
+  },
+  {
+   "line_id": "156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'私室' = his private room behind the office; the choice label needs a short noun."
+  },
+  {
+   "line_id": "162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guilt: the case he thought he had solved may be the cause. 165 is a half-formed fear, keep it a question."
+  },
+  {
+   "line_id": "167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Said if he picks the private room while urgent: 'no time for that now'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

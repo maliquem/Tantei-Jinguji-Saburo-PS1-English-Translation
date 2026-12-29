@@ -1,0 +1,157 @@
+{
+ "summary": "Inside Sachisou Jinguji finds Hatayama and Shima instead of Nirasaki and Iwatani, and tells them the police are coming. He questions them (about Nirasaki's whereabouts, Iwatani, Nirasaki's aim), pressuring with threats when they stall. What he learns: Nirasaki left yesterday, saying to wait two or three days, and neither knows where; Iwatani used to meet Nirasaki at Function and has not been seen since the gang went into hiding; Nirasaki's aim is revenge on the Kanto Meiji-gumi: destroy it and then build their own; Shima joined because he hates old ways and wants to use guns; and Nirasaki got Isozaki to attack Masataka on account of Iwatani. Shima slips on this, Hatayama tries to cover for him. At the end the police arrive.",
+ "tone_profile": "Cold, intimidating Jinguji (kisama, flat threats, dark humor); Hatayama and Shima rude, then cowed and whiny; internal narration dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "tense confrontation",
+   "pacing_hint": "short barked exchanges"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0045",
+   "mood": "cold, deliberate",
+   "pacing_hint": "smoke musings and mounting menace"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0133",
+   "mood": "interrogation",
+   "pacing_hint": "short Q&A per branch"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0162",
+   "mood": "violent threat, breaking point",
+   "pacing_hint": "escalating"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0250",
+   "mood": "interrogation, tension",
+   "pacing_hint": "Shima's branch, with Hatayama cutting in"
+  }
+ ],
+ "invariants": [
+  "0090/0173: Nirasaki left yesterday saying to wait two or three days; neither man knows where he went.",
+  "0099: Iwatani is the man who used to meet Nirasaki at Function (the club); Hatayama has not seen him since they went into hiding; Shima has not seen him for days.",
+  "0184: Isozaki's attack (on Masataka) failed; Shima guesses Iwatani may have fled. 0188: his 'uh oh' shows he let slip that Isozaki's attack and Iwatani are linked.",
+  "0234: Nirasaki put something into Isozaki's head over Iwatani, which led to the attack on Masataka.",
+  "0117-0118/0207: Nirasaki's aim is revenge on the Kanto Meiji-gumi, then forming their own gang.",
+  "0209-0212: Shima joined because he hates old thinking and wanted to use guns freely.",
+  "0009: police are on their way; they arrive at the end (0126), and Jinguji leaves as they enter.",
+  "Lines 0083, 0087, 0125, 0133, 0167, 0171, 0214, 0222 etc. have a speaker tag but no quotes: they are narration or thought (see notes)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama and Shima",
+   "register_level": "cold, curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The warning that they can't escape opens a bluff he can back up."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "vulgar, snarling",
+   "register_shift": null,
+   "idiom_or_pun": "ハッタリこく = to bluff",
+   "subtext": null
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama",
+   "register_level": "menacing (貴様)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He teaches the kid a lesson, to reorient him."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plaquinha error: a speaker tag on a thought with no quote marks; same at 0087, 0125, 0133, 0167, 0171, 0214, 0222. Translate as narration."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tagged Hatayama (0126, 0127) and Shima (0215, 0216), but it is Jinguji's narration: the noise outside is the arriving police."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": "吐く = spill",
+   "subtext": "A bluff of violence to make him talk."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama",
+   "register_level": "threatening",
+   "register_shift": null,
+   "idiom_or_pun": "後悔先に立たず = regret comes too late",
+   "subtext": null
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hatayama",
+   "register_level": "menacing, dark humor",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A life in a hospital bed might be fun': a threat, not a joke."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "blurting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts to say 'Meiji(-gumi)' (め...) and is cut off by Hatayama."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Hatayama",
+   "addressee": "Shima",
+   "register_level": "junior to senior, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hatayama is the younger; he addresses Shima as 'Mr. Shima' style (嶋さん), covering for him."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shima",
+   "register_level": "cold menace",
+   "register_shift": null,
+   "idiom_or_pun": "葬儀屋に知り合いはいるか = do you know an undertaker?",
+   "subtext": "A threat of death staged as a casual question; he also claims police contacts could cover it up (0243-0245)."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": "reported",
+   "register_shift": null,
+   "idiom_or_pun": "吹き込む = to plant ideas in someone's head",
+   "subtext": "It was because of Iwatani that Nirasaki egged Isozaki on to attack Masataka."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

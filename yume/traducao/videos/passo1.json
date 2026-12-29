@@ -1,0 +1,1410 @@
+{
+ "CHACE": {
+  "cena_antes": "S37_06 (#049-#052: engine will not start; Ishizuka 'Hurry up, gumshoe!'; save #053). Jinguji and Ishizuka made a truce and ride ONE bike (S37_06 #022-#026).",
+  "cena_depois": "S39_00 (Ishizuka offers Jinguji a cigarette after the chase; Oomori is already caught). S38 (Kumano) is a parallel telling of the lake arrival (S37_13 = S38_05). Position inferred, not stated in the script.",
+  "summary": "Motorbike chase after Oomori's 4WD (she fled the lodge garage, S37_04). Only two lines are audible: a man orders someone to stop, and Oomori says 'Dad' (お父さん).",
+  "tone_profile": "Short, hard, almost wordless. A command, then a stunned, child-like word. No narrator.",
+  "narrator": "none (two spoken lines inside the chase)",
+  "beats": [
+   {
+    "de": 69.7,
+    "ate": 70.56,
+    "mood": "urgent command",
+    "intencao": "someone shouts 'Stop!'"
+   },
+   {
+    "de": 98.95,
+    "ate": 100.06,
+    "mood": "shock, composure breaks",
+    "intencao": "Oomori sees or thinks of her father"
+   }
+  ],
+  "invariants": [
+   "Oomori flees by car (S37_04 #033; S40_00 #006); Jinguji chases by bike (S40_00 #006) with Ishizuka as passenger (S37_06 #026).",
+   "Oomori's father is Tetsuji Murai, ex-cop, ex-addict (S39_00 #034; S28_04). She uses her mother's surname (S28_04 #127).",
+   "Murai speaks only in S28_04; he tells Jinguji he only wanted one look at his daughter (S28_04 #106-#108). He never reappears in the script.",
+   "Oomori speaks cool, exact, complete sentences (biblia); this one word is the first time she loses that."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 69.7,
+    "resolved_subject": "NOT CONFIRMED. fonte says 村井 on the pillion, but the script puts Ishizuka on the pillion (S37_06 #026) and Murai never reappears. More likely Ishizuka (rude short imperatives) or Jinguji.",
+    "addressee": "the rider / whoever drives",
+    "idiom_or_pun": "止めろ = plain rough imperative 'Stop (it)!'; object omitted (the bike, her car, an action).",
+    "subtext": "If Ishizuka: he wants her caught, so 'stop' = 'stop her / pull her over'. Do not give it Murai's voice unless the frame shows Murai.",
+    "eco": "S37_06 #018 “You're in the way. I'm taking that bike.” (Ishizuka); #052 “Hurry up, gumshoe!”"
+   },
+   {
+    "inicio": 98.95,
+    "resolved_subject": "Oomori (speaker 大森)",
+    "addressee": "her father, seen on the road or remembered",
+    "idiom_or_pun": "お父さん = 'Dad/Father', the child's word, not 父 or 親父.",
+    "subtext": "She has hated him for ten years yet says it like a child. In S28_04 Murai says he still hears his daughter's voice calling him 'Dad'. Keep it bare, with the pause.",
+    "eco": "S28_04 #154 “…And that voice, calling me… ‘Dad’…”; S39_00 #034 “Kyouko Oomori's father, Tetsuji Murai, was a cop.”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "Speaker of 止めろ (69.7): 村井 in fonte contradicts S37_06. Check the frame; the words stay either way.",
+   "お父さん……: confirm Oomori, not a flashback voice."
+  ]
+ },
+ "PS_02": {
+  "cena_antes": "none: plays before S02_00 (start of the story after the opening).",
+  "cena_depois": "S02_00 (#000-#001 he wakes on the office sofa: 'That dream again…'; #053-#054 'A dream, huh…').",
+  "summary": "Jinguji wakes. Childhood dreams were unreal and gone in three days; this one has come back and does not go. He does not say what it is.",
+  "tone_profile": "Dry, tired, understated. Short sentences; the last two trail off. First-person noir, no explanation.",
+  "narrator": "Jinguji (俺)",
+  "beats": [
+   {
+    "de": 1.08,
+    "ate": 2.06,
+    "mood": "weary",
+    "intencao": "a sigh, the dream still on him"
+   },
+   {
+    "de": 3.58,
+    "ate": 10.98,
+    "mood": "reflective, dry",
+    "intencao": "childhood dreams were harmless and forgotten in days"
+   },
+   {
+    "de": 15.0,
+    "ate": 21.4,
+    "mood": "uneasy, restrained",
+    "intencao": "this one stays; why now, why again"
+   }
+  ],
+  "invariants": [
+   "The dream is the New York shooting: he shot a drug-crazed man holding his girlfriend, who was Youko (S32_00 #077-#114). The viewer must NOT learn it here.",
+   "It is a recurring dream (また).",
+   "He never names what he dreams.",
+   "It returns in PS_18 (last video)."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.08,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "やれやれ: tired sigh, 'good grief'. Not a laugh.",
+    "subtext": "He already knows what he dreamt.",
+    "eco": null
+   },
+   {
+    "inicio": 3.58,
+    "resolved_subject": "dreams seen in childhood (general)",
+    "addressee": null,
+    "idiom_or_pun": "夢ってのは = colloquial 'dreams, you know'; 現実離れ = far from reality; 三日もあれば忘れられたもんだ = 'three days and they were gone' (habitual past).",
+    "subtext": "Sets the contrast: those were forgettable, this one is not.",
+    "eco": "PS_18 #72.8 returns to it: why were childhood dreams forgotten so fast?"
+   },
+   {
+    "inicio": 15.0,
+    "resolved_subject": null,
+    "addressee": null,
+    "idiom_or_pun": "なのに、今は…… is cut off before the verb.",
+    "subtext": "Unsaid: 'now I can't forget'.",
+    "eco": null
+   },
+   {
+    "inicio": 19.86,
+    "resolved_subject": "Jinguji, about the dream",
+    "addressee": null,
+    "idiom_or_pun": "なぜ今頃、また…: 今頃 = 'at this late date'; また = 'again'.",
+    "subtext": "An intrusion, not a memory. Leave the object unnamed.",
+    "eco": "S02_00 #001 “That dream again…”; S02_00 #053 “A dream, huh…”; S32_00 #164 “I'd been having that dream a lot lately…”; S32_00 #078 “That's the dream.” (after #077 “I shoot… somebody…”)"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "15.0-16.2 なのに、今は…… may have lost a word; keep it unfinished."
+  ]
+ },
+ "PS_03": {
+  "cena_antes": "S13_16 (Miyoshi, 4/19: PCD is not a known substance; #300 / #309 the thread of the investigation is cut).",
+  "cena_depois": "S13_17 (4/19, 9:30 pm: Jinguji settles in at Bar Kasumi). The sheet shows a bar, hand over mouth, cigarette.",
+  "summary": "Every clue he had has snapped. With nowhere left to go, what he needs is to stay calm and not hurry. He knew that, knew it all too well.",
+  "tone_profile": "Controlled, flat, bitter; the last two lines are the weary admission. A thread metaphor, then plain statement.",
+  "narrator": "Jinguji (俺)",
+  "beats": [
+   {
+    "de": 3.24,
+    "ate": 7.68,
+    "mood": "defeated",
+    "intencao": "the leads are gone"
+   },
+   {
+    "de": 10.1,
+    "ate": 20.06,
+    "mood": "quiet bitterness",
+    "intencao": "a faint lead broke before his eyes"
+   },
+   {
+    "de": 22.7,
+    "ate": 34.16,
+    "mood": "forced calm",
+    "intencao": "patience, not haste; he knew"
+   }
+  ],
+  "invariants": [
+   "Date 4/19, third day of the search for Yuka. The lead is the 'PCD' memo and Kawashima; Miyoshi has never heard of PCD (S13_16).",
+   "He does not yet know PCD is a real new drug (radio news, S14_14, S16_00) or who is behind it.",
+   "The video does not say 'PCD'; only 'clue / thread'."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 3.24,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "手がかり = clue; 潰える = to collapse, come to nothing; 捜査 = the investigation.",
+    "subtext": null,
+    "eco": "S13_15 #003 “With the “PCD” lead cut off, I'd wandered in here like a man with nowhere else to go.”; S08_13 #031 (Kumano) “That man had nothing to do with it. The thread was cut.”"
+   },
+   {
+    "inicio": 10.1,
+    "resolved_subject": null,
+    "addressee": null,
+    "idiom_or_pun": "糸口 = end of a thread / first lead; プスリと音を立て切れてしまった: プスリ is a small soft snap. 本当にかすかな = 'truly faint'.",
+    "subtext": "He admits the lead was always thin.",
+    "eco": "S13_16 #300 “I'd put on a cheerful face for Miyoshi, but I felt it keenly now: the thread of the investigation had been cut clean through.”"
+   },
+   {
+    "inicio": 22.7,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "行き先を失った = lost his destination (no lead and no place to go).",
+    "subtext": "He tells himself to be patient; repeated 分かっていた says he is not managing it.",
+    "eco": "S19_00 #006 “Without a fix on the dealer, our way into the Serial Disappearances, time simply went by…” (Kumano, same mood)"
+   }
+  ],
+  "duvidas_de_transcricao": []
+ },
+ "PS_04": {
+  "cena_antes": "S16_21 (#000-#006 he walks to the hospital room, 4/20; “it felt like a terribly long way”).",
+  "cena_depois": "S16_22 (dim room: Yuka on the bed, Miki weeping, Youko holding back). Inferred: the video sits between the two.",
+  "summary": "He pulls the door open and his spine goes cold: Yuka on the bed, her eyes frightened. He felt the horror of the drug called PCD on his skin.",
+  "tone_profile": "Short, physical; shock held back by noir restraint.",
+  "narrator": "Jinguji (俺)",
+  "beats": [
+   {
+    "de": 4.86,
+    "ate": 9.32,
+    "mood": "dread",
+    "intencao": "door opens, body reacts"
+   },
+   {
+    "de": 11.34,
+    "ate": 16.54,
+    "mood": "shock",
+    "intencao": "Yuka on the bed, eyes full of fear"
+   },
+   {
+    "de": 19.2,
+    "ate": 25.16,
+    "mood": "cold horror",
+    "intencao": "he feels what PCD does"
+   }
+  ],
+  "invariants": [
+   "4/20: Yuka was found drugged beside the dead Kawashima (staged suicide) and taken to hospital (Nishiyama General, S17_00 #104).",
+   "PCD is public as a new drug by now (S14_14; S16_00).",
+   "In S16_22 she lies unconscious; 'frightened eyes' is his impression; do not say she speaks or sees him."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 4.86,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "背筋が凍りつく = spine freezes (fixed phrase for shock); ドアを引き開けた = pulled the door open.",
+    "subtext": "He had been dreading this for days.",
+    "eco": "S16_22 #001 “Yuka lay on the bed, buried in the covers.”; #019 “Lying there on the bed, Yuka seemed drained of life…”"
+   },
+   {
+    "inicio": 11.34,
+    "resolved_subject": "Yuka Nagata",
+    "addressee": null,
+    "idiom_or_pun": "怯えるような = 'looking as if frightened'; his impression, not stated fact.",
+    "subtext": null,
+    "eco": "S16_22 #023 “She'd wasted away so badly, she could have been a different person…”; #024 “How could she end up like this…?”"
+   },
+   {
+    "inicio": 19.2,
+    "resolved_subject": null,
+    "addressee": null,
+    "idiom_or_pun": "PCDという麻薬 = 'a drug called PCD'; 肌で感じていた = felt it on his skin, not just knew it.",
+    "subtext": "PCD becomes a body to him for the first time; it fuels his drive to save her. Do not spell out the chemical name.",
+    "eco": null
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "The door could be Kawashima's flat; the sheet (Yuka in bed, blue light) fits the hospital."
+  ]
+ },
+ "PS_05": {
+  "cena_antes": "S16_30 (alley: Jinguji floors Murooka; #130 'Now Yuka will be saved…'; Kumano and Youko run up #131-#132; save #085).",
+  "cena_depois": "S17_00 (Youko, 'four days since Yuka disappeared'). Alt: S20_00 recap (Jinguji, 4/21 9:10 am).",
+  "summary": "For the first time in a long while he feels relief. At least now they can get information about PCD, and Yuka can be saved.",
+  "tone_profile": "Quiet, grateful, brief; a man who rarely lets himself relax. Hope, not triumph.",
+  "narrator": "Jinguji (俺)",
+  "beats": [
+   {
+    "de": 1.1,
+    "ate": 4.22,
+    "mood": "relief",
+    "intencao": "long-awaited easing"
+   },
+   {
+    "de": 5.72,
+    "ate": 10.06,
+    "mood": "hopeful, practical",
+    "intencao": "information about PCD can be had"
+   },
+   {
+    "de": 11.36,
+    "ate": 15.58,
+    "mood": "determined warmth",
+    "intencao": "Yuka can be saved"
+   }
+  ],
+  "invariants": [
+   "Murooka (PCD broker) is under arrest; they expect to learn the source and get the drug to treat Yuka (S20_00 #010-#011).",
+   "The hope is wrong: Murooka only sold; a woman gave orders and had the PCD destroyed (S25_00 #003-#004). Keep 'at least', not 'solved'.",
+   "The video does not say 'drug', 'Murooka' or 'arrest'."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.1,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "久々の安堵感 = 'a relief I had not felt in a long time'.",
+    "subtext": null,
+    "eco": "S05_18 #065 “This one had ended before anyone came to harm, and I'll admit I felt some relief.”; S20_00 #015 “One case was behind me, and I felt the satisfaction of it.”"
+   },
+   {
+    "inicio": 5.72,
+    "resolved_subject": "the speaker",
+    "addressee": null,
+    "idiom_or_pun": "少なくとも = 'at least'; に関する情報 = information concerning PCD.",
+    "subtext": "Cautious: he does not claim the case is closed.",
+    "eco": null
+   },
+   {
+    "inicio": 11.36,
+    "resolved_subject": "Yuka Nagata",
+    "addressee": null,
+    "idiom_or_pun": "救えるはずだ = 'I ought to be able to save her' (はず = expectation, not certainty).",
+    "subtext": null,
+    "eco": "S16_30 #130 “Now Yuka will be saved…”; #134 “I hoped that would be enough to save Yuka…”"
+   }
+  ],
+  "duvidas_de_transcricao": []
+ },
+ "PS_06": {
+  "cena_antes": "S20_19 (Oomori's flat, 8th floor: #115-#125 he asks about a middle-aged man with a mole under his nose; #120 'Oomori's expression changed…'; #125 'Please be good enough to leave'). Inferred from content; medium-low confidence.",
+  "cena_depois": "S20_20, then S20_21 (office; photo of Oomori with Kawashima). Alt: S37_04 (#016-#033 he sees Oomori in the 4WD; her car drives off).",
+  "summary": "Time stopped in that instant, then moved again. He kept staring at her figure left in the window.",
+  "tone_profile": "Spare, cinematic, almost still. Three beats, no commentary.",
+  "narrator": "Jinguji (俺)",
+  "beats": [
+   {
+    "de": 2.42,
+    "ate": 5.28,
+    "mood": "frozen",
+    "intencao": "the moment of recognition"
+   },
+   {
+    "de": 7.93,
+    "ate": 9.62,
+    "mood": "release",
+    "intencao": "time runs again"
+   },
+   {
+    "de": 12.24,
+    "ate": 17.72,
+    "mood": "lingering",
+    "intencao": "he cannot look away from her image"
+   }
+  ],
+  "invariants": [
+   "彼女 = Kyouko Oomori (the sheet shows his eyes against her glasses).",
+   "He suspects her but has no proof; do not say 'culprit' or name the PCD woman.",
+   "The mole-under-the-nose man is Tetsuji Murai (S28_04), her father; Jinguji does not know yet."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 2.42,
+    "resolved_subject": "the moment (その瞬間) when his eyes meet hers",
+    "addressee": null,
+    "idiom_or_pun": "時は止まった = 'time stopped'; 再び = 'once again'. Romantic-noir image.",
+    "subtext": "Not romance: a hunter's recognition.",
+    "eco": "S20_19 #119 “…!” / #120 “Oomori's expression changed…”; #129 “Oomori had gone silent. I gave her a nod and started for the door.”"
+   },
+   {
+    "inicio": 12.24,
+    "resolved_subject": "Jinguji; 彼女 = Oomori",
+    "addressee": null,
+    "idiom_or_pun": "窓に残る彼女の姿 = her figure that stays in the window (the glass or reflection).",
+    "subtext": "He has seen something he cannot unsee.",
+    "eco": "S20_19 #020 “You could tell this was the eighth floor. The view was magnificent.”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "Placement is the weakest of the set. The sheet shows a train and a woman beside tracks: not matched to any scene. If S37_04, 窓 = car window."
+  ]
+ },
+ "PS_07": {
+  "cena_antes": "S28_04 (Murai tells his story; save #252) and S28_06 (#080 Jinguji tells Kuma what Murai said). Alt: S39_00 after Ishizuka's account (#049).",
+  "cena_depois": "S28_09 (Ishizuka). Alt: S39_01.",
+  "summary": "Jinguji speaks to Oomori in his head. He can't believe all he saw of her was false. Why did she not ask anyone for help? If it hurt, why not try to meet more people?",
+  "tone_profile": "Quiet, grave, tender and tired. 'You' to an absent woman. No anger.",
+  "narrator": "Jinguji (俺)",
+  "beats": [
+   {
+    "de": 3.14,
+    "ate": 4.2,
+    "mood": "sombre",
+    "intencao": "he says her name"
+   },
+   {
+    "de": 5.5,
+    "ate": 9.5,
+    "mood": "conviction",
+    "intencao": "not everything about her was a lie"
+   },
+   {
+    "de": 11.08,
+    "ate": 19.12,
+    "mood": "aching reproach",
+    "intencao": "why alone, why shut in"
+   }
+  ],
+  "invariants": [
+   "He has learned of her violent father and of Noda (S28_04; S39_00); he is not excusing the crime (S42_06 #286-#291).",
+   "He has no proof; no arrest yet if S28.",
+   "Same shape as S42_06 #023 spoken to Noda: keep the phrasing for the same idea."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 3.14,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "Full name used as an address to someone absent.",
+    "subtext": "Distance and respect together.",
+    "eco": null
+   },
+   {
+    "inicio": 5.5,
+    "resolved_subject": "Oomori",
+    "addressee": "Oomori (あんた, inner)",
+    "idiom_or_pun": "あんた = blunt, intimate 'you'; 偽り = falseness; 思えない = 'I can't think'.",
+    "subtext": "The teacher, the maker of PCD and the woman who wept were all real.",
+    "eco": "S42_06 #023 “You stayed a detective, all that time. I can't believe it was nothing but a lie…” (to Noda)"
+   },
+   {
+    "inicio": 11.08,
+    "resolved_subject": "Oomori",
+    "addressee": null,
+    "idiom_or_pun": "誰かに助けを求めなかった = 'why did you not ask anyone'; もっと多くに出会おうとしなかった = 'why did you not try to meet more people' (多く = many people).",
+    "subtext": "He sees her solitude: her father's shadow, Noda her only company.",
+    "eco": "S39_00 #037-#038 (Ishizuka) “…And after that, years of nursing Kyouko Oomori…” / “Nobody could come through that with a sound mind…”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "Placement S28 vs S39: S39 fits the sheet (Oomori in custody beside a tall man in a coat); S28 fits the content (just heard Murai)."
+  ]
+ },
+ "PS_08": {
+  "cena_antes": "S37_06 (#049-#052, bike will not start; save #053). The sheet shows the bike chase.",
+  "cena_depois": "CHACE (the chase), then S39_00. Alt: S42_02 #057 / S42_06 (to Noda).",
+  "summary": "If someone cannot end it, cannot end it by herself, he will bring it to an end. He will end all of it.",
+  "tone_profile": "Hard, low, resolved. Two short decisive lines.",
+  "narrator": "Jinguji (俺)",
+  "beats": [
+   {
+    "de": 1.06,
+    "ate": 7.3,
+    "mood": "grim resolve",
+    "intencao": "if she cannot end it herself, he will"
+   },
+   {
+    "de": 9.32,
+    "ate": 11.04,
+    "mood": "final",
+    "intencao": "he will end it all"
+   }
+  ],
+  "invariants": [
+   "The one who 'cannot end it' is Oomori (and Noda): revenge keeps her going (S42_06 #250).",
+   "引導を渡す stays an idiom of ending: he has not said he will kill. Do not translate as 'execute' or 'kill'.",
+   "Same resolve: S42_02 #057, S32_25 #008."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.06,
+    "resolved_subject": "Oomori (unstated)",
+    "addressee": null,
+    "idiom_or_pun": "引導を渡す = originally a monk reading the last rites to send the dead on; here 'deliver the final word / bring it to its end for her'. 終われない / 自ら終わることができない = cannot stop / cannot end it of her own will.",
+    "subtext": "Ambiguity is intended: arrest, or worse. Keep it.",
+    "eco": "S42_02 #057 “I was going to end it all here.”; S32_25 #008 “All I could do was believe that what I did next would bring this case to an end.”"
+   },
+   {
+    "inicio": 9.32,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "全て = 'everything'.",
+    "subtext": null,
+    "eco": "S42_06 #327 “It's time to end this…”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "The two sentences (終われない / 自ら終わる) are one thought split by recognition."
+  ]
+ },
+ "PS_09": {
+  "cena_antes": "S35_04 (Jinguji, save #060), then the start of S36 (Kumano alone in Criminal Investigations, Noda gone).",
+  "cena_depois": "S36_00 (#000 'There was no sign of Noda in Criminal Investigations today…'). Alt: S04_00 (#000 'The serial disappearances had cast a dark shadow over the station.').",
+  "summary": "Kumano wonders whether crime will ever leave this city. The more people gather and want, the more crime grows. Some say it can't be helped; is that true? Even if it is, it will take him a long time to accept.",
+  "tone_profile": "Old-cop musing, grave, a little stately but sincere; ワシ voice. Questions with no answers.",
+  "narrator": "Kumano (ワシ)",
+  "beats": [
+   {
+    "de": 1.18,
+    "ate": 5.32,
+    "mood": "troubled",
+    "intencao": "will crime ever end here?"
+   },
+   {
+    "de": 7.7,
+    "ate": 13.72,
+    "mood": "resigned",
+    "intencao": "more people, more wants, more crime"
+   },
+   {
+    "de": 15.72,
+    "ate": 22.92,
+    "mood": "doubt",
+    "intencao": "'it can't be helped' some say; is it?"
+   },
+   {
+    "de": 25.96,
+    "ate": 32.68,
+    "mood": "private grief",
+    "intencao": "he cannot shrug it off soon"
+   }
+  ],
+  "invariants": [
+   "Kumano is the old inspector (警部), 55, 30 years at Yodobashi (S81_00 #011-#012); voice: stately sentences, then a short one.",
+   "The city is Shinjuku/Kabukicho.",
+   "If at S36 the pain is Noda's betrayal; if at S04 it is the disappearances: both fit."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.18,
+    "resolved_subject": "Kumano",
+    "addressee": null,
+    "idiom_or_pun": "この街 = this city (Shinjuku), not 'the world'.",
+    "subtext": null,
+    "eco": "S36_00 #016 “Kabukicho by day was so quiet it gave you the creeps…”"
+   },
+   {
+    "inicio": 15.72,
+    "resolved_subject": "'some people' (奴) = pragmatic cops",
+    "addressee": null,
+    "idiom_or_pun": "仕方のない = 'it can't be helped'; 割り切る = to draw a line and accept.",
+    "subtext": "After Noda's turn it is personal.",
+    "eco": "S36_00 #015 / #021 “Is that simply the way of things…?”"
+   },
+   {
+    "inicio": 25.96,
+    "resolved_subject": "Kumano",
+    "addressee": null,
+    "idiom_or_pun": "わしがそう割り切るには、だいぶ時間がかかりそうだ = 'it will take me quite a while to come to terms'. Wry, no self-pity.",
+    "subtext": null,
+    "eco": "S40_00 #027 “Finally at ease, are you, Jinguji…”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "Placement S36 vs S04 uncertain; the echo 仕方のない事なんだろうか (S36_00 #015) favours S36."
+  ]
+ },
+ "PS_10": {
+  "cena_antes": "S19_19 (#000-#004 Kumano and Noda split up; 'This time, I wasn't letting him get away!'). Alt: S16_30 (Kumano runs up, #131).",
+  "cena_depois": "S20_00 recap (Jinguji), then S21_00 (Kumano: #009 'I went straight to the interrogation room.').",
+  "summary": "Kumano takes Murooka in as a person of interest in the disappearances. At last he has got this far; now he just has to make him talk.",
+  "tone_profile": "Official, then a private breath of satisfaction. Cop procedure with a flash of triumph.",
+  "narrator": "Kumano (ワシ); the first line is spoken aloud to Murooka",
+  "beats": [
+   {
+    "de": 0.52,
+    "ate": 6.0,
+    "mood": "firm, formal",
+    "intencao": "arrest line"
+   },
+   {
+    "de": 8.5,
+    "ate": 14.72,
+    "mood": "grim satisfaction",
+    "intencao": "a long chase ends; interrogation next"
+   }
+  ],
+  "invariants": [
+   "Murooka (Takeshi, 31, PCD dealer) is wanted as a person of interest (参考人) in the disappearances (S12_16 #052; S16_24 #155).",
+   "Next, he stays silent about the woman (S21_00 #017; S25_00 #003).",
+   "ご同行願おう = a request in form: 'I must ask you to come to the station'."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 0.52,
+    "resolved_subject": "Kumano",
+    "addressee": "Takeshi Murooka",
+    "idiom_or_pun": "参考人 = person of interest / witness, not 'suspect'; ご同行願おう = polite-official, old-cop voice.",
+    "subtext": "Politeness as a weapon.",
+    "eco": "S16_24 #155 “This fellow is Takeshi Murooka. He's wanted as a person of interest in the Serial Disappearances.”; S12_16 #052 “And the one who ran is Takeshi Murooka, thirty-one.”"
+   },
+   {
+    "inicio": 8.5,
+    "resolved_subject": "Kumano",
+    "addressee": null,
+    "idiom_or_pun": "ようやくここまで来た = 'I've finally got this far'; 洗いざらい = 'every last bit'.",
+    "subtext": "He hopes Murooka will name the maker; he will not.",
+    "eco": "S12_16 #080 “I'll get every last word out of him.”; S19_19 #004 “This time, I wasn't letting him get away!”; S21_00 #010 “Murooka's interrogation…”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "Placement inferred (arrest is shown in S16_30 from Jinguji's side)."
+  ]
+ },
+ "PS_11": {
+  "cena_antes": "S42_06 (#329 'It's now.'; save #330): Jinguji's last words to Noda. Inferred.",
+  "cena_depois": "S42_08 (#000 'Another stretch of time had flowed by…'). Alt: inside S42_06 after #329.",
+  "summary": "Noda cries 'stop', 'no more': fine words he can't accept now. Revenge is the proof that he and Kyouko have lived. Kyouko is worn out; he is too. 'That's enough, Kyouko.' Kumano shouts at him: 'You fool!'",
+  "tone_profile": "Raw, broken, half-sobbing then flat; the last line is Kumano's roar, fatherly rage.",
+  "narrator": "Noda (speaking, 俺), then Kumano's shout. No narrator voice.",
+  "beats": [
+   {
+    "de": 0.0,
+    "ate": 5.06,
+    "mood": "panic, pleading",
+    "intencao": "stop, no more"
+   },
+   {
+    "de": 7.4,
+    "ate": 21.78,
+    "mood": "bitter, defeated",
+    "intencao": "he rejects the fine words; revenge is their proof of life"
+   },
+   {
+    "de": 24.5,
+    "ate": 39.0,
+    "mood": "exhausted tenderness",
+    "intencao": "Kyouko is spent; so is he; enough"
+   },
+   {
+    "de": 41.62,
+    "ate": 42.9,
+    "mood": "explosive",
+    "intencao": "Kumano: 'You fool!'"
+   }
+  ],
+  "invariants": [
+   "Noda (Masahiro, sergeant) is Oomori's childhood friend; revenge as reason to live (S42_06 #250-#264).",
+   "Oomori is already in custody: he speaks to her as if she were there.",
+   "'Fine words' = what Jinguji and Kumano offer (S42_06 #319-#329).",
+   "バカモン = Kumano's own word (S37_00 #007)."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 0.0,
+    "resolved_subject": "Noda",
+    "addressee": "Jinguji and Kumano",
+    "idiom_or_pun": "やめろ then もうやめてくれ: command, then plea; the second is weaker.",
+    "subtext": "From shield to plea in four seconds.",
+    "eco": null
+   },
+   {
+    "inicio": 7.4,
+    "resolved_subject": "Noda",
+    "addressee": "Jinguji",
+    "idiom_or_pun": "きれいごと = 'fine-sounding talk, empty ideals'; 受け入れられない = 'I cannot accept it'; 今さら = 'now of all times'.",
+    "subtext": "He has been refusing the good-person talk.",
+    "eco": "S42_06 #143 “It's because hypocrites like you strut around so high and mighty that the world's turned out like this!”"
+   },
+   {
+    "inicio": 17.85,
+    "resolved_subject": "'it' = their revenge / what they have done (omitted)",
+    "addressee": null,
+    "idiom_or_pun": "生きてきた証 = 'proof that we have lived'; 俺たちにとっては = 'for us, at least'.",
+    "subtext": "He is not defending murder but the only meaning they had.",
+    "eco": "S42_06 #261 “A reason to live! He's the one who gave it to us!”"
+   },
+   {
+    "inicio": 24.5,
+    "resolved_subject": "Kyouko Oomori",
+    "addressee": "himself, then Kyouko (もういいだろ、京子)",
+    "idiom_or_pun": "疲れ切ってる = worn out to the bone; もういいだろ = 'that's enough, isn't it'. Given name = intimacy.",
+    "subtext": "A farewell. Do not make it a threat.",
+    "eco": "S42_06 #282 “Kyouko's scars will never go away.”; #283 “I'm going to protect her for the rest of my life…”"
+   },
+   {
+    "inicio": 41.62,
+    "resolved_subject": "Kumano",
+    "addressee": "Noda",
+    "idiom_or_pun": "バカモン = old-fashioned 'you fool', paternal.",
+    "subtext": "What a father shouts at a son. Keep it short.",
+    "eco": "S37_00 #007 “You damn fool!” (Kumano to Jinguji); S42_06 #149 “Noda!”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "0.0-0.6 やめろ and 3.7-5.06 もうやめてくれ: could be Jinguji (the sheet shows only Jinguji's face); the content (きれいごと, 京子) fits Noda.",
+   "Placement inferred."
+  ]
+ },
+ "PS_12": {
+  "cena_antes": "none (opening of Youko's first chapter).",
+  "cena_depois": "S03_00 (#016 'Such lovely weather…'; #024 'It's spring…'). Alt: S06_09 #077 (the reunion with Yuka).",
+  "summary": "Youko: a fine day. A smell of the season. It brings back many things. It's spring already.",
+  "tone_profile": "Soft, observant, slow. Four short lines with a smile in them.",
+  "narrator": "Youko (私)",
+  "beats": [
+   {
+    "de": 1.7,
+    "ate": 6.22,
+    "mood": "calm pleasure",
+    "intencao": "weather, the season's smell"
+   },
+   {
+    "de": 8.44,
+    "ate": 12.08,
+    "mood": "nostalgic",
+    "intencao": "the smell calls up memories"
+   },
+   {
+    "de": 15.06,
+    "ate": 15.96,
+    "mood": "settled",
+    "intencao": "it is spring"
+   }
+  ],
+  "invariants": [
+   "April 14, 1998 (Tuesday); Yuka's first phone call; Youko has not seen Yuka in four years (S06_02, S31_00).",
+   "In narration Youko says 'the boss' (先生); to him, 'Boss'.",
+   "Her voice: warm, complete sentences that trail off (biblia)."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.7,
+    "resolved_subject": "Youko",
+    "addressee": null,
+    "idiom_or_pun": "いいお天気 (polite-feminine お).",
+    "subtext": null,
+    "eco": "S03_00 #016 “Such lovely weather…”"
+   },
+   {
+    "inicio": 8.44,
+    "resolved_subject": "Youko",
+    "addressee": null,
+    "idiom_or_pun": "季節の匂い = scent of the season (green, earth, warm air); いろいろなことを思い出させる = 'reminds me of many things'.",
+    "subtext": "Her student years abroad and Yuka; it prepares the reunion.",
+    "eco": "S06_09 #077 “Spring had really arrived…”; S06_02 #008 “Fine weather on the day I was meeting a friend after four years. What luck.”"
+   },
+   {
+    "inicio": 15.06,
+    "resolved_subject": null,
+    "addressee": null,
+    "idiom_or_pun": "もう春ね = 'spring already, isn't it'; ね = soft self-address.",
+    "subtext": null,
+    "eco": "S03_00 #024 “It's spring…”"
+   }
+  ],
+  "duvidas_de_transcricao": []
+ },
+ "PS_13": {
+  "cena_antes": "S31_14 (Youko at Yumenoshima marina at night sees Noda and Oomori loading the cruiser; then she is seized).",
+  "cena_depois": "S31_15 (Oomori speaks to her) up to S31_27 (the captive girls). S41_00 #005 retells it. Alt: S17_01 to S17_02 (Youko goes to the hospital).",
+  "summary": "Only a few days since she met Yuka. Why is she here? How long has she been here? Why is Yuka there? She could not tell. It was like a bad dream.",
+  "tone_profile": "Disoriented, whispering, short stunned questions; the last line a quiet admission.",
+  "narrator": "Youko (私)",
+  "beats": [
+   {
+    "de": 8.4,
+    "ate": 12.26,
+    "mood": "stunned",
+    "intencao": "only days since she met Yuka"
+   },
+   {
+    "de": 16.08,
+    "ate": 30.14,
+    "mood": "confused questions",
+    "intencao": "where, how long, why Yuka"
+   },
+   {
+    "de": 31.6,
+    "ate": 42.65,
+    "mood": "numb",
+    "intencao": "she understood nothing; a bad dream"
+   }
+  ],
+  "invariants": [
+   "Youko met Yuka on April 14 after four years; she is now held in the lodge at Lake Kawanaka (S31_21 #011-#012).",
+   "The sheet shows Yuka drugged (blue) and a bedside: she pictures Yuka, she does not see her.",
+   "Do not name Oomori in the lines: 'someone'.",
+   "The captive girls look like Yuka to her (S31_27 #105)."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 8.4,
+    "resolved_subject": "Youko",
+    "addressee": null,
+    "idiom_or_pun": "由香と会ってから = 'since I met Yuka'; まだ何日も経っていない = 'not many days have passed'.",
+    "subtext": null,
+    "eco": "S31_00 #121 Miki: “You met her after four years, didn't you?” (check wording in S31_00)"
+   },
+   {
+    "inicio": 16.08,
+    "resolved_subject": "Youko",
+    "addressee": null,
+    "idiom_or_pun": "私がなぜこんなところにいるのか: indirect questions, no 'I wonder'; こんなところ = 'a place like this'.",
+    "subtext": "She is held; she does not name it.",
+    "eco": "S41_00 #005 “…I had no time to think. I was shoved into a car and locked away in some lodge.”"
+   },
+   {
+    "inicio": 28.06,
+    "resolved_subject": "Yuka, or the captive who looks like Yuka",
+    "addressee": null,
+    "idiom_or_pun": "そこにいる = 'is there', unspecified: hospital bed or lodge.",
+    "subtext": null,
+    "eco": "S31_27 #105 “I couldn't help seeing Yuka's face over hers.”"
+   },
+   {
+    "inicio": 38.7,
+    "resolved_subject": null,
+    "addressee": null,
+    "idiom_or_pun": "悪い夢を見ているようだった = 'it was like dreaming a bad dream'. Oomori's last words in PS_20 are the same.",
+    "subtext": null,
+    "eco": "S31_22 #014 “It was like being in a movie. The situation I was in felt like a dream.”; S31_27 #122 “If there was such a thing as a nightmare you could see, this was it.”; S22_04 #025 “If only this bad dream would end…” (Miki)"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "Placement S31 vs S17: the lodge fits 来てから and 悪い夢; the hospital fits Yuka's bed."
+  ]
+ },
+ "PS_14": {
+  "cena_antes": "S17_13 (Youko finds Murooka down in the alley; #068-#072 'Yuka and all the other PCD addicts would be saved.'; save #052).",
+  "cena_depois": "S18_00 (Miki). Alt: S23_00 recap (#005 '…Yuka would be saved.').",
+  "summary": "The tension that had gripped her lets go and she almost sinks to the floor. It took a while to take in: this means Yuka will be saved. She will be saved.",
+  "tone_profile": "A breath let out, shaky, then slow and firm repetition.",
+  "narrator": "Youko (私)",
+  "beats": [
+   {
+    "de": 1.6,
+    "ate": 8.52,
+    "mood": "release, weak knees",
+    "intencao": "tension gone"
+   },
+   {
+    "de": 11.85,
+    "ate": 17.22,
+    "mood": "slow understanding",
+    "intencao": "Yuka will be saved; it takes time to sink in"
+   },
+   {
+    "de": 19.78,
+    "ate": 26.34,
+    "mood": "quiet joy",
+    "intencao": "she repeats it to believe it"
+   }
+  ],
+  "invariants": [
+   "Youko, not Jinguji, is the narrator; she is in or just after the alley (S16_30 #131-#132).",
+   "Same hope, same error as PS_05: Murooka is only a broker (S25_00).",
+   "Do not use 'hospital' or 'Murooka'."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.6,
+    "resolved_subject": "Youko",
+    "addressee": null,
+    "idiom_or_pun": "張り詰めていた緊張 = taut tension; その場に座り込みそうになる = 'almost sank to the floor on the spot'; 必死にこらえた = 'held it in with all she had'.",
+    "subtext": null,
+    "eco": "S17_13 #072 “Yuka and all the other PCD addicts would be saved.”"
+   },
+   {
+    "inicio": 11.85,
+    "resolved_subject": "Youko; 由香 = Yuka Nagata",
+    "addressee": null,
+    "idiom_or_pun": "これで由香が助かる = 'now Yuka will be saved'.",
+    "subtext": null,
+    "eco": "S16_30 #130 “Now Yuka will be saved…”"
+   },
+   {
+    "inicio": 19.78,
+    "resolved_subject": null,
+    "addressee": null,
+    "idiom_or_pun": "これで…… cut off, then repeated; 助かるんだ = 'she will be saved, really' (んだ = convincing herself).",
+    "subtext": "Relief plus fear, not exultation.",
+    "eco": null
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "Placement inferred."
+  ]
+ },
+ "PS_15": {
+  "cena_antes": "S41_06 (#189 save: Youko and Kumano done at the lodge); Jinguji and Youko leave on the bike (S39_01 #200).",
+  "cena_depois": "S42_00 (#000 'It was getting on for dusk by the time we made it back to Tokyo.'). Youko rides on the pillion (green jacket on the sheet).",
+  "summary": "Jinguji: hold on, I'm going fast. Youko: yes. She has had enough of people getting hurt; she asks that the same thing not be repeated.",
+  "tone_profile": "Two clipped words, then a heartfelt plea; wind and engine in the cut.",
+  "narrator": "Jinguji speaks 1.07-1.83; Youko answers and then speaks or thinks (私).",
+  "beats": [
+   {
+    "de": 1.07,
+    "ate": 2.74,
+    "mood": "urgent",
+    "intencao": "on the bike: speeding up"
+   },
+   {
+    "de": 4.96,
+    "ate": 12.4,
+    "mood": "fervent plea",
+    "intencao": "no more hurt; no more of the same"
+   }
+  ],
+  "invariants": [
+   "First line Jinguji's, 'はい' Youko's, the rest Youko's.",
+   "'The same thing' = what happened in New York (S32_00 #098-#114) and the harm Oomori and Noda do. Subject left open.",
+   "Same bike image as CHACE (reused)."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.07,
+    "resolved_subject": "Jinguji",
+    "addressee": "Youko on the pillion",
+    "idiom_or_pun": "飛ばすぞ = 'I'm going to put the speed on (hold tight)'.",
+    "subtext": "He no longer tells her to stay behind.",
+    "eco": "S39_01 #164 “Please take me with you!” (Youko)"
+   },
+   {
+    "inicio": 4.96,
+    "resolved_subject": "Youko",
+    "addressee": null,
+    "idiom_or_pun": "もう誰かが傷つくのはたくさん = 'I've had enough of anyone getting hurt'; 同じことを繰り返さないで = 'don't repeat the same thing'.",
+    "subtext": "She means Jinguji's past as well as Oomori's: 'not you, either'.",
+    "eco": "S42_06 #098 “This isn't like that time…”; #099 “Trust yourself more…”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "4.96: spoken to Jinguji or to herself? Check with the audio."
+  ]
+ },
+ "PS_16": {
+  "cena_antes": "none (start of Miki's first chapter). Primary S11_00 (4/18 morning). Alts: S15_00, S18_00.",
+  "cena_depois": "S11_00 (#000 '…'). Echoes: S11_10 #024, #047; S18_01 #015.",
+  "summary": "Miki in her sister's room: a book left lying, yesterday, the day before. 'Sis… why did you leave without a word?'",
+  "tone_profile": "Quiet, young, near tears; short breaths between lines. Not funny yet.",
+  "narrator": "Miki (私, casual)",
+  "beats": [
+   {
+    "de": 5.52,
+    "ate": 12.9,
+    "mood": "aching",
+    "intencao": "nothing changed since she went"
+   },
+   {
+    "de": 16.4,
+    "ate": 21.1,
+    "mood": "pleading",
+    "intencao": "calls her sister twice"
+   },
+   {
+    "de": 23.4,
+    "ate": 28.7,
+    "mood": "hurt, small",
+    "intencao": "'why did you vanish without a word?'"
+   }
+  ],
+  "invariants": [
+   "Yuka Nagata, 24 (S02_01, S08_00; 25 in S10_02: leave as written). Miki is 19, a ronin.",
+   "Yuka vanished 4/16; Miki called the police and the agency on the night of 4/17 (S11_00 #003).",
+   "お姉ちゃん to an absent sister: 'Sis'."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 5.52,
+    "resolved_subject": "a book Yuka left (本)",
+    "addressee": null,
+    "idiom_or_pun": "放り出されたまま = left lying where it was dropped.",
+    "subtext": "Yuka is tidy; the mess is wrong.",
+    "eco": "S11_10 #024 “It's a dreary room with hardly anything in it to begin with, and without Yuka it's practically an empty house…”; S18_01 #015 “The room was so bare. It was as if it meant to wipe out every sign that Yuka had ever lived here…”"
+   },
+   {
+    "inicio": 16.4,
+    "resolved_subject": "Miki",
+    "addressee": "Yuka (absent)",
+    "idiom_or_pun": "お姉ちゃん x2 = the pet form she uses only for Yuka.",
+    "subtext": null,
+    "eco": null
+   },
+   {
+    "inicio": 23.4,
+    "resolved_subject": "Yuka",
+    "addressee": "Yuka (absent)",
+    "idiom_or_pun": "黙っていなくなっちゃった = 'went off without telling anyone'; ちゃった = hurt.",
+    "subtext": "Yuka always called when she was away (S11_00 #002).",
+    "eco": null
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "Placement S11 vs S15 vs S18 uncertain; the bare room is common to all."
+  ]
+ },
+ "PS_17": {
+  "cena_antes": "S34_09 (Miki in Noda's flat, #012 'I figured a young guy would at least have a swimsuit poster up…').",
+  "cena_depois": "S34_10 (#003-#032: walls and door covered with photos of Oomori and Noda).",
+  "summary": "'What is this room?' Bare, no sign of life, wrapped in a strange hush. Countless photos on the wall seem to watch her. A forlorn feeling.",
+  "tone_profile": "Hushed and frightened; a girl swallowing a scream. A short question, then literary descriptive lines, then a small sad one.",
+  "narrator": "Miki (私)",
+  "beats": [
+   {
+    "de": 0.5,
+    "ate": 2.96,
+    "mood": "startled",
+    "intencao": "'What is this room?'"
+   },
+   {
+    "de": 5.32,
+    "ate": 23.02,
+    "mood": "creeping unease",
+    "intencao": "no life, silence, photos watching"
+   },
+   {
+    "de": 26.42,
+    "ate": 30.14,
+    "mood": "sad, uncanny",
+    "intencao": "a loneliness she cannot place"
+   }
+  ],
+  "invariants": [
+   "Noda's flat, which she got into by fooling the landlord (S39_01 #151).",
+   "The photos show only Oomori, or Noda and Oomori, happy (S34_10 #017). She does not yet know what it means.",
+   "Keep the shift from spoken 'What is this room?' to the more literary narration."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 0.5,
+    "resolved_subject": "Miki",
+    "addressee": "herself",
+    "idiom_or_pun": "何？この部屋。 = a startled aloud question.",
+    "subtext": null,
+    "eco": null
+   },
+   {
+    "inicio": 15.88,
+    "resolved_subject": "the photos (写真)",
+    "addressee": null,
+    "idiom_or_pun": "じっと私の姿をうかがっている = 'watching me intently' (窺う is vigilance, not just looking); ようでもあった = 'it even seemed so'.",
+    "subtext": "Noda's obsession already looks back at her.",
+    "eco": "S34_10 #006 “Why would anyone plaster up this many photos, like they're possessed…?”; #009 “In the dim room, the colors of the photos covering the wall look strangely vivid.”; #028 “In every one of them they look so happy… so delighted… smiling right at me.”"
+   },
+   {
+    "inicio": 26.42,
+    "resolved_subject": "Miki",
+    "addressee": null,
+    "idiom_or_pun": "寂しい感じ = a lonely feeling.",
+    "subtext": "The loneliness is Noda's and Oomori's; she feels it first.",
+    "eco": null
+   }
+  ],
+  "duvidas_de_transcricao": []
+ },
+ "PS_18": {
+  "cena_antes": "S42_08 (#000-#007 'Another stretch of time had flowed by…'; same in S43_09). Epilogue 1 of 4 (J, Y, K, M), then the credits; order inferred from numbering.",
+  "cena_depois": "PS_19 (Youko), PS_20 (Kumano), PS_21 (Miki), then ZENDING.STR (credits).",
+  "summary": "Empty days. The PCD case kept rippling and the media covered it daily. Ironically Oomori's act made people face the madness inside ordinary life. Jinguji hates how people only change once burned. He wonders what she thinks now, whether she can be filled, whether people can change. Why were childhood dreams so quickly forgotten? At the end of a dream, morning comes.",
+  "tone_profile": "Dry noir narration, bleak and honest; long statements, short questions; a quiet final answer.",
+  "narrator": "Jinguji (俺)",
+  "beats": [
+   {
+    "de": 1.95,
+    "ate": 12.08,
+    "mood": "empty, tired",
+    "intencao": "hollow days; media storm"
+   },
+   {
+    "de": 13.27,
+    "ate": 37.3,
+    "mood": "ironic, bitter",
+    "intencao": "a warning for society; people learn only from pain"
+   },
+   {
+    "de": 39.36,
+    "ate": 70.16,
+    "mood": "tender doubt",
+    "intencao": "what Oomori feels; can people change; how"
+   },
+   {
+    "de": 72.8,
+    "ate": 89.08,
+    "mood": "soft resolve",
+    "intencao": "a dream ends because morning comes"
+   }
+  ],
+  "invariants": [
+   "The last line echoes the title 夢の終わりに = At Dream's End (aprovacao.md, her decision 2026-12-16).",
+   "Oomori's reason to exist, revenge, is gone (S42_06 #250).",
+   "There were dead and wounded, so he cannot simply be glad.",
+   "Same dream as PS_02 and S32_00: the New York shooting."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.95,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "虚ろな日々 = hollow days.",
+    "subtext": null,
+    "eco": "S02_00 #001 “That dream again…”"
+   },
+   {
+    "inicio": 5.28,
+    "resolved_subject": null,
+    "addressee": null,
+    "idiom_or_pun": "巷を騒がせた = 'stirred up the town'; 波紋を呼ぶ = 'sent ripples'.",
+    "subtext": "A media frenzy about PCD.",
+    "eco": null
+   },
+   {
+    "inicio": 13.27,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "死傷者が出た以上 = 'since there were dead and wounded'; 一概に喜ぶことはできない = 'cannot simply be glad'; 皮肉なことに = 'ironically'; 平穏な日常に潜む狂気 = 'madness lurking in peaceful daily life'; 警告を促す = 'prompted a warning'.",
+    "subtext": "He credits Oomori with an effect she did not intend: bitter irony, not praise.",
+    "eco": "S42_06 #264 “A society that turns out men like Murai and lets them run loose!”"
+   },
+   {
+    "inicio": 27.76,
+    "resolved_subject": "people (現代人)",
+    "addressee": null,
+    "idiom_or_pun": "何かに懲りなければ = 'unless they are burned by something'; 甘さ = softness, complacency.",
+    "subtext": "Contempt for passivity, and for himself.",
+    "eco": null
+   },
+   {
+    "inicio": 39.36,
+    "resolved_subject": "Oomori",
+    "addressee": null,
+    "idiom_or_pun": "復讐という彼女自身の存在理由 = 'revenge, her own reason for existing'.",
+    "subtext": null,
+    "eco": "S42_06 #250 “…Revenge was the only thing that kept her going…”"
+   },
+   {
+    "inicio": 62.69,
+    "resolved_subject": "unspecified (people, Oomori, he himself)",
+    "addressee": null,
+    "idiom_or_pun": "時の記憶も癒えぬまま: probably (あの)時の記憶 = 'the memory of that time'. Subject left open.",
+    "subtext": "Also his New York memory.",
+    "eco": "S32_00 #107 “Yeah… / And he died because of it…”"
+   },
+   {
+    "inicio": 72.8,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "子供の頃に見る夢 returns PS_02; 夢の終わりに朝が来る = 'at the end of a dream, morning comes'; ただそれだけのことかもしれない = 'perhaps it is only that simple'.",
+    "subtext": "The title line; a gentle answer: a dream ends because morning arrives.",
+    "eco": "PS_02 3.58; S02_00 #001 “That dream again…”; S42_06 #111 “…It's time I stopped letting a dream rule me…”; title: At Dream's End"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "62.69-67.12 時の記憶: probably a lost あの; keep it as a vague 'memory of that time'."
+  ]
+ },
+ "PS_19": {
+  "cena_antes": "PS_18 (Jinguji's epilogue). Echoes: S32_00 (America), S42_06 (the gun).",
+  "cena_depois": "PS_20 (Kumano), PS_21 (Miki), then the credits.",
+  "summary": "Many scars left, and the usual days are back. Yuka is on the mend, but needs half a year in hospital. Youko still cannot grasp what Oomori thought; she wonders if revenge was never the point and Oomori only wanted a reason to live. Noda watched over her because she leaned on something. The boss looks the same but to her, a little lonely. When he held the gun, she understood: Saburo Jinguji has not changed since America, and she can go on trusting him.",
+  "tone_profile": "Gentle, thoughtful, complete sentences that trail off into questions; warm last lines.",
+  "narrator": "Youko (私)",
+  "beats": [
+   {
+    "de": 2.04,
+    "ate": 14.18,
+    "mood": "quiet",
+    "intencao": "aftermath; Yuka's recovery"
+   },
+   {
+    "de": 17.14,
+    "ate": 51.06,
+    "mood": "empathic, probing",
+    "intencao": "what drove Oomori; Noda's care"
+   },
+   {
+    "de": 55.2,
+    "ate": 71.64,
+    "mood": "tender worry",
+    "intencao": "the boss looks lonely; the moment at gunpoint"
+   },
+   {
+    "de": 74.07,
+    "ate": 93.92,
+    "mood": "clear trust",
+    "intencao": "Saburo Jinguji has not changed"
+   }
+  ],
+  "invariants": [
+   "Yuka needs about six more months in hospital; Miki says the same (PS_21 9.86).",
+   "'America': Jinguji was a New York detective and shot an armed addict to save his girlfriend, who was Youko (S32_00 #092-#111). Youko came to his office years later as assistant (S32_00 #133-#134).",
+   "At the marina he picked up the gun; she told him to trust himself (S42_06 #099), he laid it down (#179). 'Unchanged' is a compliment: the same decent man.",
+   "Youko says 'Boss' to him, 'the boss' (先生) in narration; here she says his full name once for weight."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 2.04,
+    "resolved_subject": "Youko",
+    "addressee": null,
+    "idiom_or_pun": "多くの傷跡 = many scars, physical and mental; またいつもの日々 = 'the usual days again'.",
+    "subtext": null,
+    "eco": null
+   },
+   {
+    "inicio": 9.1,
+    "resolved_subject": "Yuka Nagata",
+    "addressee": null,
+    "idiom_or_pun": "回復に向かってはいるが = 'though she is on the way to recovery'; あと半年は入院 = 'another six months in hospital at least'.",
+    "subtext": null,
+    "eco": "PS_21 9.86 (Miki) 退院まであと半年ほど"
+   },
+   {
+    "inicio": 17.14,
+    "resolved_subject": "Youko",
+    "addressee": null,
+    "idiom_or_pun": "今となっては = 'now, after the fact'; 大森京子という女性 = 'a woman called Kyouko Oomori': distance with curiosity.",
+    "subtext": "She saw Oomori up close as a captive (S31_15 to S31_26).",
+    "eco": null
+   },
+   {
+    "inicio": 30.7,
+    "resolved_subject": "Oomori",
+    "addressee": null,
+    "idiom_or_pun": "社会への復讐なんてどうでもよかった = 'revenge on society didn't matter'; 生きる理由のようなもの = 'something like a reason to live'; questions, not statements.",
+    "subtext": null,
+    "eco": "S42_06 #261 “A reason to live! He's the one who gave it to us!”"
+   },
+   {
+    "inicio": 44.76,
+    "resolved_subject": "Noda",
+    "addressee": null,
+    "idiom_or_pun": "頼ろうとしていた = 'was trying to lean on something'; 見守ろうとした = 'tried to watch over her'. Youko reads Noda's love as care.",
+    "subtext": null,
+    "eco": "S42_06 #283 “I'm going to protect her for the rest of my life…”"
+   },
+   {
+    "inicio": 64.76,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "銃を構えた時 = 'when he took aim' with the gun he had picked up; 私には分かった = 'I understood' (quiet insight).",
+    "subtext": "She does not say what she understood until 74.07.",
+    "eco": "S42_06 #098 “This isn't like that time…”; #099 “Trust yourself more…”; #179 “I laid the gun down in front of me and stepped back.”"
+   },
+   {
+    "inicio": 74.07,
+    "resolved_subject": "Saburo Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "先生は、神宮寺三郎は、 = the full name after 先生: she sees the man, not the boss.",
+    "subtext": "Emotional peak, slow.",
+    "eco": null
+   },
+   {
+    "inicio": 80.2,
+    "resolved_subject": "Jinguji",
+    "addressee": null,
+    "idiom_or_pun": "アメリカでのあの出来事 = 'that incident in America'; 何も変わっていない = 'hasn't changed at all' (reassuring); 信じてゆける = 'I can go on trusting him'.",
+    "subtext": "He is still the man who agonised and acted for her; his choice at the marina was the same choice.",
+    "eco": "S32_00 #092 “I used to work as a detective in New York.”; #141 “The way she did, I decided to trust my own actions.”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "80.2-84.74 何も変わっていない must read positive."
+  ]
+ },
+ "PS_20": {
+  "cena_antes": "PS_19 (Youko's epilogue). Kumano's chapters S36, S38, S40; Noda: S39_00, S42_06.",
+  "cena_depois": "PS_21 (Miki), then the credits.",
+  "summary": "After her arrest Oomori kept nothing back: the orders for the disappearances and for Kawashima's murder, the making of PCD. Every abducted woman but Youko had been used in PCD experiments. 'I was dreaming a bad dream', she said at the end. Her crime is unforgivable, yet she is also a victim of modern society, and so is that fellow (Noda). Could he have changed anything if they had met sooner? He will keep wondering as long as he is a cop in this city that forgot time.",
+  "tone_profile": "Old-cop report voice turning to confession; stately sentences, a few short ones that cut.",
+  "narrator": "Kumano (ワシ)",
+  "beats": [
+   {
+    "de": 1.96,
+    "ate": 24.2,
+    "mood": "official, grave",
+    "intencao": "the findings after arrest"
+   },
+   {
+    "de": 26.2,
+    "ate": 46.05,
+    "mood": "sombre, fair",
+    "intencao": "her last words; a victim too"
+   },
+   {
+    "de": 48.4,
+    "ate": 58.78,
+    "mood": "private pain",
+    "intencao": "Noda, and 'if only sooner'"
+   },
+   {
+    "de": 60.3,
+    "ate": 74.38,
+    "mood": "resolved weariness",
+    "intencao": "he will keep thinking, while he is a cop"
+   }
+  ],
+  "invariants": [
+   "Oomori is cooperative in custody; the 'bad dream' is her own quoted words.",
+   "Kawashima (Goro) was killed on her orders; Murooka was her tool (S25_00 #003-#004; S40_00 #216).",
+   "Kumano says 洋子君 = 'Youko' in game English.",
+   "あいつ = Noda; Murai is not named.",
+   "'The city that forgot time' is Shinjuku."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 1.96,
+    "resolved_subject": "Oomori",
+    "addressee": null,
+    "idiom_or_pun": "黙秘もせず = 'not even using her right to silence'; 聞かれたことには何でも素直に応じた = 'answered whatever she was asked, docilely'.",
+    "subtext": null,
+    "eco": null
+   },
+   {
+    "inicio": 9.45,
+    "resolved_subject": "Oomori",
+    "addressee": null,
+    "idiom_or_pun": "連続失踪事件の指示、川島吾郎殺害の指示、PCD製造 = a list of three counts (ordering, ordering, manufacturing).",
+    "subtext": null,
+    "eco": "S25_00 #003 “But his statement told us that someone else had ordered him to stage that murder-suicide, and that this someone was a woman.”; S40_00 #216 “Oomori, who had given Murooka his orders, was at that moment being chased down by Jinguji.”"
+   },
+   {
+    "inicio": 16.82,
+    "resolved_subject": "the abducted women",
+    "addressee": null,
+    "idiom_or_pun": "洋子君を除き = 'except Youko'; 人体実験 = human experimentation.",
+    "subtext": "Kumano's horror and relief at Youko's escape.",
+    "eco": "S31_27 #122 “If there was such a thing as a nightmare you could see, this was it.”"
+   },
+   {
+    "inicio": 26.2,
+    "resolved_subject": "Oomori",
+    "addressee": "Kumano / the interrogators",
+    "idiom_or_pun": "「悪い夢を見ていた」 quoted; 最後にそう漏らした = 'let it slip at the very end'.",
+    "subtext": "Same words as Youko's PS_13 and Miki's S22_04: the dream motif.",
+    "eco": "S22_04 #025 “If only this bad dream would end…”"
+   },
+   {
+    "inicio": 40.85,
+    "resolved_subject": "Oomori; later (48.4) Noda",
+    "addressee": null,
+    "idiom_or_pun": "彼女もまた = 'she too' (a victim); 現代社会が作り出した被害者 = 'a victim made by modern society'.",
+    "subtext": "Not an excuse: 決して許されるものではない at 32.87.",
+    "eco": "S42_06 #264 “A society that turns out men like Murai and lets them run loose!” (Noda)"
+   },
+   {
+    "inicio": 48.4,
+    "resolved_subject": "Noda",
+    "addressee": null,
+    "idiom_or_pun": "あいつもまた = 'that boy too'; あいつ = intimate, rueful.",
+    "subtext": "Noda was his partner, almost his pupil.",
+    "eco": null
+   },
+   {
+    "inicio": 53.64,
+    "resolved_subject": "Kumano and Noda (or Oomori): subject left open",
+    "addressee": null,
+    "idiom_or_pun": "もっと早くに出会っていたとしても = 'even if we had met sooner'; 何かを変えてやることはできただろうか = 'could I have changed something for him'.",
+    "subtext": "Guilt: he knew Noda only a short time (S04_00 #006).",
+    "eco": "S42_06 #311 “that in the end, you never did understand the way I live…”; #314 “…got all the chances in the world to find out, haven't you?”"
+   },
+   {
+    "inicio": 68.94,
+    "resolved_subject": "Kumano",
+    "addressee": null,
+    "idiom_or_pun": "時間を忘れたこの街 = 'this city that has forgotten time' (Shinjuku never sleeps).",
+    "subtext": "Closing image of the series theme (時).",
+    "eco": null
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "53.64-58.78: the one he failed to meet earlier may be Noda or Oomori; Noda is stronger (48.4 あいつ)."
+  ]
+ },
+ "PS_21": {
+  "cena_antes": "PS_20 (Kumano's epilogue). Last of the four.",
+  "cena_depois": "ZENDING.STR (credits).",
+  "summary": "Sis is slowly recovering, about six more months in hospital, but the doctor says not to worry. Miki owes Jinguji and Youko a lot and does not want to think what would have happened without them. This has shown her her immaturity, her weakness and what matters. She had always lived thinking only of herself; the comfort of having someone there let her lean. She may be able to change. She doesn't know how to settle Noda in her mind. Maybe he too was a poor, sad man.",
+  "tone_profile": "Young, honest, simple, a little halting; feelings first, then the shy admission. No jokes; warmer at the end.",
+  "narrator": "Miki (私, casual)",
+  "beats": [
+   {
+    "de": 4.68,
+    "ate": 16.72,
+    "mood": "relieved",
+    "intencao": "Yuka is on the mend"
+   },
+   {
+    "de": 20.0,
+    "ate": 34.24,
+    "mood": "grateful",
+    "intencao": "thanks to Jinguji and Youko"
+   },
+   {
+    "de": 37.98,
+    "ate": 76.99,
+    "mood": "growing up",
+    "intencao": "her weakness and her chance to change"
+   },
+   {
+    "de": 81.0,
+    "ate": 98.06,
+    "mood": "troubled compassion",
+    "intencao": "what to feel about Noda"
+   }
+  ],
+  "invariants": [
+   "Yuka: 'another half year' = PS_19.",
+   "Noda took her hostage (S42_06); she still says 野田さん.",
+   "洋子さん / 神宮寺さん in her speech.",
+   "'Where would I be' is a feeling, not a count."
+  ],
+  "cjk_notes": [
+   {
+    "inicio": 4.68,
+    "resolved_subject": "Yuka (お姉ちゃん)",
+    "addressee": null,
+    "idiom_or_pun": "少しずつ回復に向かっている = 'gradually recovering'; お医者さん = 'the doctor', child-friendly.",
+    "subtext": null,
+    "eco": "PS_19 9.1 (Youko)"
+   },
+   {
+    "inicio": 25.4,
+    "resolved_subject": "Miki",
+    "addressee": null,
+    "idiom_or_pun": "もう考えたくないけど = 'I don't want to think about it, but'; 二人がいなかったら今頃どうなっていたか = 'where would I be by now without them'.",
+    "subtext": "She was close to being killed by Noda.",
+    "eco": "S42_06 #125 “She was terrified. She'd been hurt enough. I didn't want to add to it…”"
+   },
+   {
+    "inicio": 55.66,
+    "resolved_subject": "Miki",
+    "addressee": null,
+    "idiom_or_pun": "甘えさせてきた = 'let me act spoiled / lean'; 安心感 = 'sense of security'.",
+    "subtext": "Her dependence on Yuka; with Yuka gone she had to act.",
+    "eco": null
+   },
+   {
+    "inicio": 81.0,
+    "resolved_subject": "Noda",
+    "addressee": "herself",
+    "idiom_or_pun": "野田さんのこと = 'the matter of Noda'; 整理 = to sort out feelings; あの人も = 'that man too'.",
+    "subtext": "Not forgiveness; accepting complexity.",
+    "eco": "S34_10 #017 “Looking closer, every photo shows either Oomori alone or Noda and Oomori together.”; #028 “In every one of them they look so happy… so delighted… smiling right at me.”"
+   }
+  ],
+  "duvidas_de_transcricao": [
+   "91.68-92.04 でも、 stands alone as a one-word beat."
+  ]
+ }
+}

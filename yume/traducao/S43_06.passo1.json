@@ -1,0 +1,132 @@
+{
+ "summary": "Youko arrives in the middle of the standoff in the park: Noda holds Miki at gunpoint, Jinguji faces him, Youko is unseen. Noda's bitter outburst; Kumano arrives and shouts that Oomori is arrested; Noda breaks, Miki shoves free and runs, Youko knocks Noda's gun away toward Jinguji and Noda seizes her.",
+ "tone_profile": "Youko: shaking but clear. Jinguji: low, firm, pleading. Noda: from stiff to a bitter, mocking rant, then raw. Kumano: a roar.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "frozen tension",
+   "pacing_hint": "Youko's thoughts between glances"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "036",
+   "mood": "confrontation",
+   "pacing_hint": "short exchanges; Noda mocking, Jinguji steady; ends on Kumano's shout"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "072",
+   "mood": "anxious, reactive",
+   "pacing_hint": "Youko's reactions per menu branch; Kumano arrives and announces the arrest"
+  },
+  {
+   "start_line_id": "073",
+   "end_line_id": "092",
+   "mood": "explosive",
+   "pacing_hint": "fast; Noda cracks, Miki runs, Youko acts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Noda holds Miki with a gun; Jinguji aims no weapon and pleads; Youko is unseen (039). Kumano arrives (036, 068).",
+  "Noda to Jinguji: お前 (rude), sarcastic 神宮寺さん (029) = 'Mr. Jinguji' with an edge. Jinguji to Noda: bare 'Noda'; to Miki: bare 'Miki'.",
+  "Kumano's 070: 大森京子は捕まった = Oomori is under arrest. It is the news that shakes Noda. Noda then says 京子 (given name): his intimacy with her, shown only here; no hint beyond the text.",
+  "Youko (inner): she believes Noda does not truly want this (013-014, 054-056). Keep it a belief, not a fact.",
+  "084-088: あの拳銃 = Noda's gun; Youko knocks it away and calls 'Boss! Take it!' (087) to Jinguji; 089-090 Noda grabs her.",
+  "Youko calls Noda plain 'Noda' (decision S17), Kumano 'Inspector Kumano', the boss 'Boss' in speech and 'the boss' in narration.",
+  "Noda's 'こんな世の中' rant (030) is about society/hypocrites: keep it as general bitterness, no backstory yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "reg": "plain, bare name",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "reg": null,
+   "register_shift": "mask slips: sarcastic mock-politeness (神宮寺さん) over お前",
+   "idiom_or_pun": "正義の味方気取り = playing the hero",
+   "subtext": "contempt for 'hypocrites'"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "reg": null,
+   "register_shift": "laughing, unhinged",
+   "idiom_or_pun": "面白ぇじゃねえか = manic 'fine, this is fun'",
+   "subtext": null
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "first appearance of Kumano in the scene; the shout is arrival, not accusation yet"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the name Oomori Kyouko is said in full; Noda reacts to this"
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "reg": null,
+   "register_shift": "given name 京子 = intimacy",
+   "idiom_or_pun": null,
+   "subtext": "he cares about her personally"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Miki shoves Noda and runs",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Noda's gun",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko cannot let Noda keep it"
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she throws/kicks the gun toward him"
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Noda",
+   "addressee": "Youko",
+   "reg": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "この女ぁ = 'you…!' at a woman",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "Final Vienna orders incl. Alfred: ask about Iwatani's party.",
+ "tone_profile": "Jinguji's dry first-person menu voice: each order is a short label plus his one-line private comment.",
+ "beats": [
+  {
+   "start_line_id": "SC16_43/0000",
+   "end_line_id": "SC16_43/0024",
+   "mood": "practical, wry",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "Alfred is a professional: fine to leave everything to him.",
+  "'Anyway, all we can do is gather information on where they are'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC16_43/0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "とにかく = the only thing left to do; trailing off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

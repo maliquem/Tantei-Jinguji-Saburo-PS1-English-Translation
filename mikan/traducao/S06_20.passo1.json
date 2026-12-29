@@ -1,0 +1,147 @@
+{
+ "summary": "Jinguji (narrator) corners the bespectacled man from the alley outside the Okayasu-gumi office. The man is wary, thinks Jinguji may be Okayasu-gumi, then says he is on assignment: Kyousuke Yono, a freelance journalist currently with Soubunsha. Jinguji asks about Yasuaki Ikegami of Soubunsha, his drinking buddy 'Gami', and Yono tells him Ikegami has died. Jinguji is stunned and shaken. Many boxes are menus, descriptions of Yono (tan, literary look) and cigarette branches.",
+ "tone_profile": "Dry noir; first person, past tense; starts tense and investigative, ends in shock and grief with the dry voice cracking. Yono is polite, guarded, earnest. Jinguji is blunt then gentler.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "tense, watchful",
+   "pacing_hint": "approach and observations; menus and inventory"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "033",
+   "mood": "cautious, probing",
+   "pacing_hint": "short back-and-forth until introductions"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "044",
+   "mood": "hushed, then stunned",
+   "pacing_hint": "small talk about Gami; long pause; the news lands hard"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "061",
+   "mood": "shaken",
+   "pacing_hint": "cigarette branches and shaken-hand details"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "079",
+   "mood": "observant, grieving",
+   "pacing_hint": "descriptions of Yono; thoughts circling Gami's death"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Past tense in narration.",
+  "Yono is Kyousuke Yono, freelance journalist, currently with Soubunsha, the same company as Ikegami.",
+  "Yono thinks Jinguji might be Okayasu-gumi; Jinguji thinks the same of him at first.",
+  "Jinguji knows Ikegami (Gami) as a close drinking buddy from bars; he does not yet know Gami is dead.",
+  "Ikegami is dead (Yono says it softly: 'passed away'); Jinguji takes it as true.",
+  "Yono is tanned, as though recently abroad (equator or southern hemisphere), not from a tanning salon.",
+  "Box 002 uses Yono's name before the man gives it: narration written from afterwards."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The name 'Yono' appears before the man is named; it is the narrator speaking with hindsight, and it is also the menu label. Keep the name here."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": "unnamed man",
+   "register_level": "casual, curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls out to stop him from backing away."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "man (Yono)",
+   "addressee": "Jinguji",
+   "register_level": "polite, clipped",
+   "register_shift": null,
+   "idiom_or_pun": "取材 = reporting for a story",
+   "subtext": "Guarded: will not say more."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "フリーのジャーナリスト = freelance journalist",
+   "subtext": "'Actually': a small correction. 032 then says he is currently attached to Soubunsha."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts to ask why a journalist is here, then catches himself and introduces himself."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not say 'Gami' yet; he gives the full name Yasuaki Ikegami as a test and mentions drinking with him."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite, surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono's address of Ikegami as 'Ikegami-san' shows respect: Yono looked up to him."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "ガミさん = nickname 'Gami' for Ikegami",
+   "subtext": "Now using the nickname; Yono's silence in 039 is the cue that something is wrong."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite, honorific ('nakunararemashita')",
+   "register_shift": null,
+   "idiom_or_pun": "亡くなられました = polite euphemism for died",
+   "subtext": "Soft, respectful wording for a hard fact. 044: he only shakes his head when Jinguji says it must be a joke."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Equator or southern hemisphere' is a deduction from the tan, not a fact; the narrator is reasoning."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He realises Yono seems to take him for Okayasu-gumi."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

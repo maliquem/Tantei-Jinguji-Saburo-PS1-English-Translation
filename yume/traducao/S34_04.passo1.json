@@ -1,0 +1,55 @@
+{
+ "summary": "Miki narrates in Kabukicho by day. Menu looks at the crowd, sky and shops (neon district asleep), musings on a necktie that bothers her, notebook and card, and a travel menu.",
+ "tone_profile": "Miki: curious, a bit scared of the district's night side, imaginative; the necktie thought is a quiet unease, not a joke.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "curious, slightly uneasy",
+   "pacing_hint": "people-watching musings; contrast of day and night"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "037",
+   "mood": "uneasy, resolved",
+   "pacing_hint": "short self-talk; the necktie nags at her"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "060",
+   "mood": "practical",
+   "pacing_hint": "repeats"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "069",
+   "mood": "neutral",
+   "pacing_hint": "travel menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The necktie (あのネクタイ) refers to a clue she noticed earlier; it makes her want to hear Noda out. Do not say whose tie or what it means.",
+  "Daytime Kabukicho is quiet; at night it becomes the neon district."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That necktie' = a specific earlier clue she has not named; keep it a definite 'that tie', unexplained."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If I just hear him out I'll be convinced' = she hopes Noda will clear himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,114 @@
+{
+ "summary": "Narrator: Jinguji. Inside Yan's room, with two Mursonese friends (one sick). Jinguji reviews the case, learns the Mursonese came by the same boat at different times, work through Maehara for two-week shifts at a big factory, a pre-departure 'health check', and pays Yan 5,000 yen as an information fee. Menu/inventory boxes are fixed.",
+ "tone_profile": "Jinguji: dry, humane, quietly suspicious. Yan: polite, short, dignified. Never comic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "reflective, grim recap",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "060",
+   "mood": "careful questioning",
+   "pacing_hint": "Q&A, short turns"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "075",
+   "mood": "compassionate, uneasy",
+   "pacing_hint": "slows toward the 5,000 yen"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "099",
+   "mood": "tense photo identification",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Victim list: Sorada (May 20), Anderson (Aug 13), unidentified man (Oct 25, killed by Ueda of the Doukokukai); at least two of the three are Southeast Asian, and the unidentified man was beaten in front of the Kima Theater.",
+  "Yan and the two friends are Mursonese, came by the same boat as Sorada but at different times; Yan and Sorada came together via a yakuza broker.",
+  "Maehara (the broker) is trusted by the workers; he arranged a medical 'health check' before they left, and job placement at a big factory in two-week shifts. They do not know the company's name.",
+  "The sick man has been going to the site; the other friend goes next, in his place.",
+  "Jinguji gives Yan 5,000 yen as an information fee and fair pay, not sympathy.",
+  "Jinguji does not yet know why the health check matters; he must not state the organ-theft theory."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner, ironic",
+   "register_shift": null,
+   "idiom_or_pun": "これが事件のカギをにぎる…… then 訳はない: setup and punchline split across boxes: 'This holds the key to the case. …Like hell it does.'",
+   "subtext": "Self-mockery about the pull tabs."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Yan",
+   "addressee": "Jinguji",
+   "register_level": "polite, broken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Both are Mursonese. They live here with me.'"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Yan",
+   "addressee": "Jinguji",
+   "register_level": "polite, broken",
+   "register_shift": null,
+   "idiom_or_pun": "デモ = 'but'",
+   "subtext": "Same boat, different time."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Yan",
+   "addressee": "Jinguji",
+   "register_level": "polite, broken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Until now he (the sick man) went. This time the other goes in his place.' Confirmed by 060."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yan",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "粋な事 = a classy/thoughtful thing",
+   "subtext": "Sarcasm: he finds the 'health check' by a broker suspicious; Yan takes it at face value."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yan",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He frames the money as payment so Yan keeps his pride."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yan",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asked while showing the photo of the unidentified man; Yan's 085 answers a question about the photo ('came on the same boat')."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Of the three victims, two are now confirmed Mursonese (Sorada and the unidentified man)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

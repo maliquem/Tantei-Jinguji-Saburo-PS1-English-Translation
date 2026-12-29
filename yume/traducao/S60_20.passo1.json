@@ -1,0 +1,40 @@
+{
+ "summary": "A drawer of photos, the photos themselves, and magazines: no pink slip.",
+ "tone_profile": "Dry noir narration, short sentences; Jinguji's plain observation of objects, mild self-mockery. Each search ends on a fixed beat of three ellipses ('…', '……', '………') used as the search animation, then the result. Cases (caso n/m) are variants shown on repeat visits; later cases grow impatient or terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "patient; a first start",
+   "pacing_hint": "search beats"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "025",
+   "mood": "patient; mild curiosity",
+   "pacing_hint": "search beats"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "035",
+   "mood": "patient",
+   "pacing_hint": "search beats"
+  }
+ ],
+ "invariants": [
+  "Jinguji is in Yuka's room (first visit) looking for the pink scrap of paper Miki mentioned (ピンク色の紙切れ, the one with PCD on it). Do not name PCD or its content in these boxes.",
+  "The photos are ordinary snapshots; the places range from the lab to trips. Magazines are fashion; the messiness of the tossed books makes him unable to tell if she is tidy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A short start before he sees the photos."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,58 @@
+{
+ "summary": "Outside Yodobashi Police Station: Jinguji has not yet gone in. Smoke thoughts, a note that the station feels tense, detectives bustling, and the choice to go in.",
+ "tone_profile": "Dry, observant; a tense backdrop.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "wry, anticipating",
+   "pacing_hint": "smoke lines, each a thought about Kuma's news"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0038",
+   "mood": "menu text",
+   "pacing_hint": "labels"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0051",
+   "mood": "tense, observant",
+   "pacing_hint": "the station buzzing; choice to go in"
+  }
+ ],
+ "invariants": [
+  "He is waiting to hear Kuma's information (0001) or the forensics result (0015) depending on the branch; Kuma is waiting inside (0016).",
+  "He knows many people here after many visits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A flash of insight when ash falls from the cigarette."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "枚挙に暇がない: too many to count",
+   "subtext": null
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "殺気づいている: charged, almost bloodthirsty; keep tense, not violent",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

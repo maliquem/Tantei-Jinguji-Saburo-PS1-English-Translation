@@ -1,0 +1,189 @@
+{
+ "summary": "Inside the port office, Jinguji meets Miyake, a rude clerk who hides behind the rule that outsiders are not allowed. First visit: Jinguji has to give a name; options are real name, newspaper reporter, detective, or fisheries man. Later visits: Miyake grumbles but lets him ask (short). Menus, a picture of a ship he is told not to touch, and the exit.",
+ "tone_profile": "Comic, dry. Miyake is a drawling, lazy bureaucrat who says 'it's the rule' constantly; Jinguji is stiffly polite and wary.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "wry",
+   "pacing_hint": "entering; Miyake's reaction; smoking lines about winning him over"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0030",
+   "mood": "wry",
+   "pacing_hint": "no-smoking lines"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0063",
+   "mood": "neutral",
+   "pacing_hint": "notebook, deduction, save menus; Miyake tells him to go home"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0083",
+   "mood": "dry",
+   "pacing_hint": "room, picture, front door"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0105",
+   "mood": "tense, comic",
+   "pacing_hint": "the man and the first conversation; choosing a cover story"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0129",
+   "mood": "brisk",
+   "pacing_hint": "talking to Miyake: grumbling, then 'make it quick'"
+  }
+ ],
+ "invariants": [
+  "The 男 (man) and 三宅 are the same person, Miyake (the speaker tags change after 0105: he gives his name: 'I'm Miyake, for what it's worth'). He is a man.",
+  "Miyake's tic: '一応、規則だから' (it's the rule, after all). Keep this as a repeating phrase every time.",
+  "The aggressive tone (0002) vs. the plain 'What are you here for?' (0003): different attitudes depending on how Jinguji got in.",
+  "Cover stories: real name (private detective Jinguji); local-paper reporter in Shinjuku; Yodobashi detective (Criminal Investigations) (a lie, impersonating police); fisheries company man who uses the port.",
+  "0094: he decides to give a name, even a false one; the reporter, detective and fisheries options are all false.",
+  "0118-0119: Miyake says complaints must be written on the designated form; 0123: 'if it's an incident, we're not involved'.",
+  "The office is spotless, bare, with oil paintings and a character clock on the wall (0069-0070); touching the ship picture is forbidden (0073-0074)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": "aggressive, shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyake barks 'What are you here for? Outsiders aren't allowed! It's the rule, I said!', angrier than in 0003"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": "rude, lazy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'まだなんか用あんの?' = 'You again? What do you want?'"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the 'earlier failure' is being thrown out the first time"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やめておこう: 'better skip it'; no 'For now'",
+   "subtext": null
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'How long are you going to hang around?'; Jinguji had been sitting thinking"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mild irony: 'Excuse me' / 'My apologies'"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "一応、規則だから: his tic; 'it's the rule' (with 一応 = 'strictly speaking')",
+   "subtext": null
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'嘘でもいいから' = a lie is fine: Jinguji is about to lie"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "posing as a Yodobashi Criminal Investigations detective is impersonating a police officer; Jinguji knows it's a bluff"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": "rude, dismissive",
+   "register_shift": null,
+   "idiom_or_pun": "あそ: 'あっそ' = a bored 'oh, is that so'",
+   "subtext": "he gives his name flatly; the 私 is ironic"
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": "complaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm doing you a favor by dealing with you at all'"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "図太い: thick-skinned, pushy",
+   "subtext": "a grudging concession"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "complaints must go on a form, not in person"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he assumes Jinguji means trouble: 'if it's an incident or anything, it has nothing to do with us'"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "silence: he just stares, he doesn't reply"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

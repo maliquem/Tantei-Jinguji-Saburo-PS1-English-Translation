@@ -1,0 +1,67 @@
+{
+ "summary": "Youko at Shinjuku Station, east/west side. Look boxes (sky, buildings, station), thoughts, shared item boxes, move menu.",
+ "tone_profile": "Youko narration: reflective, slightly lonely observation of the city; anticipation of the reunion mixed with nerves.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "028",
+   "mood": "reflective",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "045",
+   "mood": "excited, nervous",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "082",
+   "mood": "neutral",
+   "pacing_hint": "menu and repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, at Shinjuku Station; she has not yet met Yuka.",
+  "She is about to meet her best friend after four years: excitement and nerves.",
+  "'Shinjuku Station' ties the chaotic east exit and the functional west-exit skyscrapers.",
+  "Choice 075 means going toward Bun'ei University (area around it), not onto the campus.",
+  "Item and gift boxes repeat S06_09 exactly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "って、... = 'wait, why did I...'",
+   "subtext": "self-mocking aside: she had been close to the university already (variant 003/004: had gone all the way there)."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she can't tell Yuka she was late because she was looking at the sky."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "the name 'Shinjuku Station'",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "east exit chaotic, west exit functional office buildings; only the name joins them."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

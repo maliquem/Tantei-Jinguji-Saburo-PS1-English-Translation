@@ -1,0 +1,76 @@
+{
+ "summary": "Character files of the sisters Kasumi Amanuma (owner of Bar Kasumi) and Manami Amanuma (helps at the bar).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0016",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0017",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0019",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Kasumi Amanuma: 24, birthday Mar 28, blood type A, owner of Bar Kasumi. Manami Amanuma: 21, birthday Oct 11, blood type O, Bar Kasumi staff.",
+  "The bar was their father's; both parents died in a traffic accident. Kasumi was a university student then and took over. Manami was in high school.",
+  "Kasumi gave up college and worked, and her money let Manami finish high school and attend junior college; Manami is grateful but cannot thank her plainly.",
+  "Kasumi: gentle manner, popular with customers, weak with drink. Manami: bright, active, strong with drink; graduated junior college last year."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kasumi and Manami (the two sisters)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "切り盛り = run the place day to day"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was a university student when she took over; 0014 says she quit college to work"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kasumi paid; Manami benefited",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi's wages paid Manami's school fees; Manami finished high school and went to junior college"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "素直に礼を言えない: grateful and feels indebted but is too shy or proud to say thanks; affection, not coldness"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

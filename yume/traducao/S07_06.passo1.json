@@ -1,0 +1,85 @@
+{
+ "summary": "Jinguji reaches the edge of the residential area south of the park (Izumicho 2-10), close to Saitou's home. Hunger, reluctance to suspect Saitou, anxiety turning to prayer, and the convenience store down the road.",
+ "tone_profile": "Reluctant, tired, a touch of dry humour about hunger and cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "oriented",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "022",
+   "mood": "uneasy, reluctant",
+   "pacing_hint": "menu one-liners"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "035",
+   "mood": "grim",
+   "pacing_hint": "cigarette lines"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "058",
+   "mood": "practical",
+   "pacing_hint": "menu and movement prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, night, Izumicho 2-10, south of the children's park; Saitou's home (2-20) is a short walk.",
+  "Saitou lives in the same neighbourhood as Yuka (007).",
+  "A convenience store is visible down the road (Saitou works nights at a convenience store).",
+  "He does not want to suspect Saitou but must question him.",
+  "Movement labels: Children's Park, Saitou's House (斎藤宅), Convenience Store (コンビニ), Stay Here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Saitou (the one who lives nearby)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'永田由香とは近所の住人' = Saitou and Yuka are neighbours; the line starts mid-thought."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hungry, but will 'substitute' a cigarette for a meal; dry."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'それ' = his anxiety, which is becoming a prayer that Saitou is innocent."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone may be watching this unfold from the sidelines: keep it as vague as 'someone'."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original has a typo (コンビニヘ for コンビニへ): 'toward the convenience store'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

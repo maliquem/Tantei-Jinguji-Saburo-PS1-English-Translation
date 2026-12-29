@@ -1,0 +1,56 @@
+{
+ "summary": "Youko hurries by taxi to Nishiyama General Hospital, uneasy about why Yuka vanished and what condition she is in.",
+ "tone_profile": "Youko: soft, worried, self-questioning.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "043",
+   "mood": "uneasy",
+   "pacing_hint": "short, interior; menu texts"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; she takes a taxi to the hospital.",
+  "She does not know Yuka's symptoms or condition.",
+  "Same hospital/taxi lines as S17_00/002 where marked ="
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hopes Yuka can come home smiling."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General truth: returning alone to the empty office at night."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She will be back around evening, when the shops open."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aside: if Yuka is safe... she never heard her symptoms."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,36 @@
+{
+ "summary": "Narrator: Yono. He arranged a visit with Tokita Industries' PR officer; the president, Ryuuzou Tokita, is unavailable (ill). Nothing links the firm to illegal entry, and Yono cannot see why Tokita's name was in Ikegami's report. Line 017 is filler.",
+ "tone_profile": "Yono: factual, puzzled.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "report-like, dead end",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "016",
+   "mood": "brief",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Tokita Industries builds all types of buildings, recently mostly public facilities; no trace of any link to illegal entry.",
+  "He met the PR officer, not the president, who was off sick; Tokita's name is in Ikegami's report for unknown reasons.",
+  "Branch caso 1/70 is a repeat visit where he feels no need to go again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looked at both facilities and jobs; found no sign of involvement."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

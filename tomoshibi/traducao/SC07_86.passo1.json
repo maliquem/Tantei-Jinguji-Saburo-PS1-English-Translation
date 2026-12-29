@@ -1,0 +1,70 @@
+{
+ "summary": "Jinguji browses the travel goods section of a store (orange lighting, clerk greeting). Non-linear: he looks around, touches goods, may leave. No plot content; smoking lines: out of cigarettes, store is non-smoking except a smoking area.",
+ "tone_profile": "Dry, idle first-person narration; small wry asides (a sour-faced detective among happy travelers). Past tense, short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "calm, idle",
+   "pacing_hint": "short store-ambience and smoking asides, each a separate branch"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0062",
+   "mood": "observational, dry",
+   "pacing_hint": "menu items, then short descriptions of goods; wry joke about unused knife functions"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0078",
+   "mood": "polite, neutral",
+   "pacing_hint": "clerk's service lines"
+  }
+ ],
+ "invariants": [
+  "Smoking lines vary by how many cigarettes remain and by visit count; each is a separate branch (case 0/1/2): do not link branches or write 'again'. Out of cigarettes from the start of this chapter until a shop sells them (SC08_00).",
+  "Setting is a store's travel goods corner; the whole store is non-smoking except designated smoking areas (0006, 0012). In case 1 of 0012 he asks the clerk where it is, dashes there, smokes, and comes back.",
+  "0046: the only person hunting the shelves with a sour face is 'a detective nobody hires' (self-mockery, not a real remark by anyone else).",
+  "0049-0050: the knife is a multi-tool pocket knife with ten functions (十特 is a typo for 十徳); the joke is whether anyone has used all ten.",
+  "0052-0055: the rope is a travel clothesline (洗濯ロープ), a mundane item."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'これは今は我慢しろって事だな' = he tells himself fate says hold off; wry, not an order from anyone"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The store is no smoking except in the smoking area; he recalls this, not reading a sign"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何必要何だろうか is a typo for 必要なんだろうか",
+   "subtext": "Skeptical aside: does a trip really need all this gear?"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "売れない探偵 = a detective who gets no clients",
+   "subtext": "Self-mocking; he is the one with the sour face"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,144 @@
+{
+ "summary": "Daytime at the Kabukicho arch. Jinguji sees Soejima, the Meiji-gumi thug who came to his office, and either asks him about the guns (through Mizuno's introduction) or learns he must see Mizuno first. Soejima states his dislike of guns. Menus and street views.",
+ "tone_profile": "Dry noir narration; Soejima respectful, earnest, speaks in 'su' style; Jinguji casual.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "calm daytime, watchful",
+   "pacing_hint": "short narration and menu text"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0085",
+   "mood": "observant, then a plain, polite talk with Soejima",
+   "pacing_hint": "short lines"
+  }
+ ],
+ "invariants": [
+  "Soejima is a young man in the Kanto Meiji-gumi under Mizuno, one of the Three of the Meiji-gumi; he will not talk about the organization without Mizuno's say (0048-0049).",
+  "Mizuno should be at Mitsukoshi today (0051): keep 三越 in the {c1} color marks as 'Mitsukoshi'.",
+  "Soejima dislikes guns and says the policy is not to trouble civilians (0074-0078); he has little to do with them.",
+  "Soejima calls Jinguji 'Mr. Jinguji' and Mizuno 'Mr. Mizuno'; Jinguji calls Mizuno plain Mizuno."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "チンピラ = small-time punk",
+   "subtext": "He recalls the young thug who visited the office; Soejima's name comes back to him (0002)."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'At this stage there's nothing more to ask him'; not 'for now'."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "話を通す = go through the proper person",
+   "subtext": "He must speak to Mizuno before Soejima will talk."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hm? Is something wrong?': a reaction to Jinguji not leaving or hesitating. Keep it neutral."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "the arch",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "personification",
+   "subtext": "The arch (the entrance to the entertainment district) is 'asleep' after last night's work; keep the image light."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "組をしょって立つ = carry the organization on his back",
+   "subtext": "Soejima could someday lead; 'perhaps' only."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Many serious men like this in the Meiji-gumi since long ago.'"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "polite 'su' style",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴分 = senior who is like a big brother",
+   "subtext": "Mizuno is Soejima's senior in the gang; use 'my senior Mr. Mizuno', not 'aniki'."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "三越 = Mitsukoshi (department store)",
+   "subtext": "He is honestly asking, 'You know him?'; this is where to find Mizuno today. Keep the color marks around Mitsukoshi."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Soejima",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "三人衆の水野の下の若いもん = a young man under Mizuno of the Three",
+   "subtext": "He confirms Soejima's place; then 0053 says Mizuno sent him."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If Mr. Mizuno knows about it, I think it's fine to talk.'"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ハジキの噂 = gun rumors",
+   "subtext": "He will keep an ear out from now on."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "下っ端 = low-ranking",
+   "subtext": "He says he is too junior to have anything to do with guns, but wants to follow the policy."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

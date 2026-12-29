@@ -1,0 +1,51 @@
+{
+ "summary": "Deduction recap at Maruoki Trading: same material as SC14_52 in a shorter form (the first lines paraphrase it). Iwatani's girlfriend Kaoru died in a fall in the Austrian mountains four or five years ago; this probably explains why he killed women in Austria. Her companion was her friend Mucchan, a tall woman of Iwatani and Kaoru's age; a total beginner who slipped and was the first to fall; Kaoru, going for help, fell too. The slashed album photo shows his misdirected hatred. Jinguji wants to find out who Mucchan is and whether she is safe. Seven candidates: unknown, Yuna Akitsuki, Yoshino Kusama, Mutsumi Ichikawa, Shouka Matsuzawa, Chinatsu Negishi, Masae Yuzawa. Mutsumi fits.",
+ "tone_profile": "Same as SC14_52: careful, melancholy, then recognition.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "methodical, sad",
+   "pacing_hint": "recap of Kaoru's death and the photo"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0048",
+   "mood": "searching, then recognition",
+   "pacing_hint": "candidate names; shared lines"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0056",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Mutsumi Ichikawa. Everything else is wrong.",
+  "Kaoru died four or five years ago in a fall during a trip in the Austrian mountains.",
+  "0003 is prepared English in the past perfect ('had heard'): keep.",
+  "Most lines are '=' to SC14_52: filled in automatically."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The reason Iwatani killed women in Austria seems to lie in Kaoru's death; stated as a likelihood (と思われる), not a fact."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Iwatani",
+   "addressee": "Mucchan",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逆恨み",
+   "subtext": "The cut and marker marks are the expression of a misdirected grudge against Mucchan, whom Kaoru died helping."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

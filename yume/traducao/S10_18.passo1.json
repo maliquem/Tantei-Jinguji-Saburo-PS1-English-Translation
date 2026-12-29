@@ -1,0 +1,59 @@
+{
+ "summary": "Youko narrates a quiet stop at the campus fountain where she met Yuka days ago. Miki is tired but holding up; Youko worries about her and about Yuka, and finds the campus oddly lifeless. Nothing is found; they decide where to go next.",
+ "tone_profile": "Youko narrating: soft, observant, self-questioning, protective of Miki, wistful about Yuka.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "gentle, wistful",
+   "pacing_hint": "slow looking-around boxes"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "064",
+   "mood": "quiet, tired",
+   "pacing_hint": "short chat; thoughts of leaving"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "085",
+   "mood": "neutral",
+   "pacing_hint": "items and where-to-go choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; 先生 = Jinguji (Boss), who is not here. Miki is 'Miki', Yuka is 'Yuka'.",
+  "The fountain is where Youko met Yuka last time (about four days ago, 034); Yuka liked this spot, and Miki heard so from her sister (039-040). Day counts across scenes vary: keep as written (004 'two days of worry', 034 'four days').",
+  "Nothing about PCD can be learned here; no one is around."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka, in her head",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki must have always worried Yuka; now Yuka has worried Miki this much. A gentle scold of the absent friend, not anger."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She only wonders whether Yuka has a boyfriend; no answer is implied."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すさんでる = coarsened, joyless",
+   "subtext": "Mild wistful disapproval of today's students going straight home."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

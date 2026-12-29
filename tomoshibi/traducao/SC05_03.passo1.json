@@ -1,0 +1,18 @@
+{
+ "summary": "Jinguji steps into his private room (私室) in the agency. Hub boxes: smoking lines (no cigarettes, takes a spare pack), room and desk descriptions, notebook and key chain items, and the Shinjuku wind through the window (opened or already open). Quiet, nearly all of it already translated.",
+ "tone_profile": "Quiet, fond, dry first-person; the private room is his refuge.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0052",
+   "mood": "calm, reflective",
+   "pacing_hint": "short descriptive boxes; unhurried"
+  }
+ ],
+ "invariants": [
+  "私室 is always 'private room'. The window looks over Shinjuku; the air smells of exhaust and asphalt.",
+  "The room is steeped in his tobacco smoke; the desk is a large ebony desk he is fond of."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

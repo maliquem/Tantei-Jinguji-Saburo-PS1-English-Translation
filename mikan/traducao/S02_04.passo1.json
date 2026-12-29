@@ -1,0 +1,88 @@
+{
+ "summary": "At the chief's house Yono asks about Somchai's sick son; the chief answers curtly, then says the illness is the work of a demon and withdraws.",
+ "tone_profile": "Quiet, formal and heavy; Yono polite and careful, the chief grave and clipped; mounting suspicion in Yono's narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "solemn, observant",
+   "pacing_hint": "slow description, menu"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "026",
+   "mood": "grateful, then suspicious",
+   "pacing_hint": "look-at boxes"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "036",
+   "mood": "tense, restrained",
+   "pacing_hint": "short exchanges; the chief's ominous last line"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first person.",
+  "The chief speaks fluent, formal English; he calls Yono 'Yono'; Yono is respectful.",
+  "The chief confirms Somchai has a son (031 'Yes'), refuses to say what the illness is (033 silence), and finally says it is the work of a demon (魔物 = demon).",
+  "Yono notes the chief's old face shows the same anguish as Somchai's; the chief personally looked after him as host, and Yono wonders what he is hiding and what lies beyond the mountain path.",
+  "The tone of the chief's last line (036) is flat and final; he walks into the inner house after saying it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "022",
+   "resolved_subject": "the chief",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono wonders why the chief himself took charge of him; a first suspicion"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": "dignified, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "normal courtesy before the tense exchange"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Yono",
+   "addressee": "the chief",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ソムチャイさん / 息子さん = honorific; in English 'Somchai' bare",
+   "subtext": "asks to confirm what Somchai said; the chief's 'Yes' (031) is curt"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "silence that refuses to answer; 034 Yono repeats the question; the chief frowns"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he says only one line and goes to the back of the house"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "the chief",
+   "addressee": "Yono",
+   "register_level": "grave",
+   "register_shift": null,
+   "idiom_or_pun": "魔物の仕業だ = 'the work of the demon'",
+   "subtext": "a locked phrase (see voice example); keep the weight and the pause before it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

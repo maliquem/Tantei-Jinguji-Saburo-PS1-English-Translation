@@ -1,0 +1,55 @@
+{
+ "summary": "Night, the residential area. Jinguji continues tailing Yuka, reflects that today is Tuesday (a possible day), wonders if she knows it is him behind her, and considers walking her home then coming back to search.",
+ "tone_profile": "Jinguji: watchful, a touch wry, sympathetic to Yuka.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "tense, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "076",
+   "mood": "procedural",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. Today is Tuesday: the stalker could appear (Mon and Thu are safe days).",
+  "Dark, many hiding places, hardly anyone about.",
+  "Yuka may find being followed unpleasant even if it is him.",
+  "No cigarettes / he lights one: both cases exist.",
+  "The stalker has not shown himself yet; Jinguji wonders if he has already been somewhere watching (070). Do not give gender or identity beyond what the original says."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "024",
+   "resolved_subject": "the stalker",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Today is Tuesday: not one of the days he stays away, so he may appear."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Is it better for her that he shows up? Mixed feelings."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders whether she knows it is him behind her; 013 jokes that she might take him for the suspect."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,73 @@
+{
+ "summary": "Kumano drifts into the Forensics room while waiting for Noda. Miyoshi cheers him on; he looks around the lab (smell of chemicals, oddballs, a desk used as storage), asks her to analyze PCD, and gets low about whether the police are doing right. He reminds himself to hurry to the hospital.",
+ "tone_profile": "Kumano narrating: gruff, rueful, a little comic about Miyoshi's strangeness; real doubt in 055-063. Miyoshi bright and abrupt.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "aimless, then pulled up short",
+   "pacing_hint": "Miyoshi's 'Hang in there!' (005) is out of nowhere"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "034",
+   "mood": "wry",
+   "pacing_hint": "look boxes in an odd place"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "044",
+   "mood": "brisk",
+   "pacing_hint": "short exchanges with Miyoshi"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "065",
+   "mood": "tired, doubting, then resolved",
+   "pacing_hint": "054-063 quiet self-doubt"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "111",
+   "mood": "restless",
+   "pacing_hint": "menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miyoshi (Forensics, female) calls him Inspector Kumano and addresses Noda as Noda; Kumano calls her 三好君 and in thought 'this girl'.",
+  "Kumano tells Miyoshi one of the missing persons was found (003-004) and asks her to analyze PCD (040). He says the broker's trail is still cold (038).",
+  "Miyoshi: odd researcher, rumored recently engaged (010); Kumano finds her hard to read.",
+  "Forensics room: autopsies in the back; cluttered 'desk' used as storage; chemical smell.",
+  "'Broker' in 038 = the drug broker (ブローカー)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "bright, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "しっかり！ (hang in there)",
+   "subtext": "Cheers him on with energy before he explains; her enthusiasm pushes him back out (007)."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I see…' a sympathetic murmur."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration, introspective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "055-057 is one sentence broken into pauses: 'Am I… are we… in the wrong?' Not about Miyoshi."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

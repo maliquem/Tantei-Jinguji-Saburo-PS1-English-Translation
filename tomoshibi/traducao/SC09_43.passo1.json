@@ -1,0 +1,17 @@
+{
+ "summary": "Night market scene: only smoking lines, an arrival line and a look around are new; the rest are already translated.",
+ "tone_profile": "Short, quiet night observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "quiet",
+   "pacing_hint": "very short"
+  }
+ ],
+ "invariants": [
+  "Evening market has a different bustle from the day."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "Bridge: Kumano restarts the search from scratch; park and Cabaret K are exhausted, so the last hope is the station's lost property. Line 003 is filler.",
+ "tone_profile": "Kumano voice, grim determination.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "grim",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Line 003 (０１２３４) is filler, not text.",
+  "Last resort: lost property at the station."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最後の頼みの綱 = last lifeline",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

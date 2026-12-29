@@ -1,0 +1,270 @@
+{
+ "summary": "Miki's diary (narrator Miki): April 13 to April 23. Study-break jokes and her short poems, her sister's disappearance, the search with Youko, Ishizuka's nastiness, the break-in and the MO, the marina, Noda's suit in the cruiser, and her decision to sneak into Noda's house.",
+ "tone_profile": "Miki's diary: casual, quick, funny, blunt, a nineteen-year-old's slang (コワイ, ケーサツ, ドロボー, ＴＥＬ); self-cheering ('Go me!'); sudden worry then humor. Her poems are comic 5-7-5 verses.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "menu",
+   "pacing_hint": "prompt"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "013",
+   "mood": "carefree, jokey",
+   "pacing_hint": "Apr 13-16: poems and manga"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "030",
+   "mood": "worried, plucky",
+   "pacing_hint": "Apr 17-19: searching with Youko, small joys"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "040",
+   "mood": "scared, fierce",
+   "pacing_hint": "Apr 20-21: Yuka found, the hospital, Ishizuka's rudeness"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "053",
+   "mood": "frightened, then busy",
+   "pacing_hint": "Apr 21-22: the thief, the MO, the cruiser photo"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "066",
+   "mood": "anxious, sarcastic",
+   "pacing_hint": "Apr 22: Ishizuka and the marina"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "073",
+   "mood": "reckless, excited",
+   "pacing_hint": "Apr 23: suspecting Noda and sneaking into his house"
+  }
+ ],
+ "invariants": [
+  "Miki's diary. 姉 = 'my sister' (decision: 'Sis' only when she addresses her). 027 お姉ちゃん is a wonder about her sister, not a call: use 'my sister'.",
+  "Poems (『…』): 004, 006-007, 009, 012, 023, 025, 060, 062, 064. They are comic 5-7-5 verses with a short punchline after (010 来る来る。, 013, 023 朝だった。, 025 ナイショ。). 006-007 are one poem split across two boxes: the quote opens in 006 and closes in 007. 004 plays on the proverb 天災は忘れた頃にやってくる ('disasters strike when you've forgotten them') with 天才 (genius).",
+  "003: コワイ顔 = 'a terrible look' (decision S55).",
+  "015 and 044: the finder of the slip of paper and of the MO disk is not stated; others have Jinguji finding both. Do not write 'I found'.",
+  "036: ブローカー = broker (Murooka).",
+  "041: Miki states that the fleeing figure was Ishizuka. Keep it as her belief at the time (cleared later: S53_00/111).",
+  "046: Miki names 大森京子 as the owner of the MO; this precedes S26_04/087 in the notebook order, an original inconsistency: keep each as is.",
+  "055: 二人共 = Jinguji and Youko (both absent).",
+  "059: マリーナヘ misprint for へ. 065: Noda's suit jacket and tie are found in the cruiser.",
+  "Miki → Noda: 'Detective Noda'; → Jinguji: 'Mr. Jinguji'; → Youko: 'Youko'; → Kumano: 'Inspector Kumano'; Ishizuka: bare 'Ishizuka' (she is angry)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka stared at the paper scrap with a terrible look"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "天才/天災 pun on the proverb 天災は忘れた頃にやってくる",
+   "subtext": "comic poem"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Miki, about her poem",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It'll come, it'll come.'"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "姉帰らず。男？ = 'Sis didn't come home. A guy?'"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "the slip of paper turned up in Yuka's room; finder unstated",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "案外話せる人 = a surprisingly easygoing man to talk to",
+   "subtext": null
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "モテモテ = so popular",
+   "subtext": "sarcasm: Yuka attracts weirdos"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "昼下がり (afternoon) vs 朝だった (it was morning)",
+   "subtext": "joke on a poem that doesn't match the hour"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Secret.'"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "タフさ = stamina",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "reg": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "バーカ = 'idiot', childish insult",
+   "subtext": null
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブローカー = broker",
+   "subtext": null
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Ishizuka (Miki's belief)",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the finder of the MO is not stated"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "製法した張本人 = the very person who devised the recipe"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki told Youko that her sister once cruised with Oomori",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko asks for the photo"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji and Youko",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "二人共",
+   "subtext": null
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "手間賃よこせ = 'pay me for my trouble'",
+   "subtext": "she is guiding Ishizuka"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a joke: a man her father's age walks beside her; 'this man is not my father'"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ishizuka vanishing as if by magic",
+   "subtext": null
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she decides to investigate Noda"
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "excited, tongue in cheek"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "潜入 = getting inside (sneaking in)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

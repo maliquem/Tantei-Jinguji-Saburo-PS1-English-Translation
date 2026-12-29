@@ -1,0 +1,216 @@
+{
+ "summary": "Daytime, back alley of Kabukicho. Jinguji questions Washizawa, one of the Three of the Meiji-gumi, sent by Imaizumi, about the Kanto Meiji-gumi, Imaizumi, the gun smuggling rumor and his own underling Ikeda. Washizawa has heard the rumor of a new-model piece and would report it to the organization; Jinguji asks him to wait and says Imaizumi will be told.",
+ "tone_profile": "Dry noir narration; Washizawa terse, polite and low; Jinguji casual, measured.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "idle, wry",
+   "pacing_hint": "short smoking beats, one per branch"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0027",
+   "mood": "routine",
+   "pacing_hint": "goodbye exchange when leaving"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0047",
+   "mood": "wary, courteous",
+   "pacing_hint": "short polite exchange"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0059",
+   "mood": "reflective",
+   "pacing_hint": "Washizawa answers in few words; narration notes his seriousness"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0079",
+   "mood": "tense, then relieved",
+   "pacing_hint": "the smuggling talk: Washizawa knows the rumor; Jinguji persuades him to hold off reporting"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0092",
+   "mood": "informative",
+   "pacing_hint": "underling Ikeda described; new-model rumor has no more detail"
+  }
+ ],
+ "invariants": [
+  "Branches are not read in sequence (smoking beats, goodbye lines, each question branch).",
+  "Washizawa belongs to the Kanto Meiji-gumi and is one of the Three; Imaizumi sent Jinguji (0043).",
+  "Washizawa has heard once, from someone who also knew only a rumor, of a new type of piece from a new route, few in number but finely made (0064-0065, 0091-0092).",
+  "The Meiji-gumi forbids pieces (ハジキは御法度); Washizawa would normally report to the executives, but waits because Jinguji says Imaizumi will be told (0067-0077).",
+  "Jinguji's real reason for asking him to wait: Kuma (熊さん) wants to uncover the whole route and root it out, and a Meiji-gumi move could spoil that (0071-0073). Jinguji says Imaizumi will hear his findings.",
+  "Ikeda is Washizawa's man: calm, honest, trusted; hangs around Ichibangai in Kabukicho; dark-skinned, mustache, punch perm (0082-0088).",
+  "Washizawa wants nothing in the answer to 'what kind of outfit' but jingi, a code of honor (0051)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Washizawa was met at the Kanto Meiji-gumi earlier."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Daytime alley feels out of place: the place does not belong in daylight (understatement)."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ご苦労様です = courteous 'thanks for your trouble'; not 'good work'",
+   "subtext": null
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if Jinguji has forgotten something: Jinguji returned to talk again."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "pauses at ………",
+   "idiom_or_pun": "………",
+   "subtext": ".Short silence; he registers Imaizumi's name and accepts."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, slightly rough",
+   "register_shift": null,
+   "idiom_or_pun": "世紀末って奴で = 'the fin de siecle for you', end-of-century unrest",
+   "subtext": "Gun finally reaching their turf; says times are dangerous everywhere."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "plain-polite",
+   "register_shift": null,
+   "idiom_or_pun": "仁義 = code of honor, duty and loyalty of yakuza",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "plain-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うち = our outfit; why he stays loyal to it."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = Gouzou, 'the old man'; 現代のヤクザ = a modern yakuza who holds the old man's thinking",
+   "subtext": null
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, guarded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks where Jinguji got the story: wary."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A friend who knows police information; he does not say who (Kuma)."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, slightly rough",
+   "register_shift": null,
+   "idiom_or_pun": "聞き捨てならねえ = cannot let it pass unheard",
+   "subtext": null
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If even Jinguji knows, the rumor seems credible."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tone: asking a favor, not giving an order."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirms that Imaizumi has been told, and accepts that as enough."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "子飼い = underlings personally raised and kept by each of the Three",
+   "subtext": null
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ひょうひょうとした = easygoing, hard to read, unbothered",
+   "subtext": "He can't always tell what Ikeda is thinking, but trusts him."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "{c1}一番街{c0} = Ichibangai, a place name in Kabukicho; パンチ = tight punch perm",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

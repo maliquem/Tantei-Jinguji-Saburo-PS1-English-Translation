@@ -1,0 +1,215 @@
+{
+ "summary": "Same scene as SC15_32 (G091), repeated for another route; the text is identical box for box. Jinguji questions the head waiter of the Sky Lounge (Nishi-Shinjuku Prince Hotel) about the man who came with Shouka about two weeks ago. Non-linear verb menu (Observe, Ask, Show photos, Ask a Favor, Praise, Smoke, End Questioning). Key finds: the companion is a neat Japanese man of about thirty, a regular for a year who books the lounge and always brings a different woman; the waiter finally gives his name as Nirasaki; he is NOT the yakuza in the Nirasaki photo and NOT David; a single overheard word from his phone call was 'Yuuwa Shouji', which the waiter guesses is Yuuwa Trading, Masataka's company.",
+ "tone_profile": "Dry noir narration. The waiter is immaculate, discreet, over-polite (~でございます), protective of guests; Jinguji is clipped, a little self-mocking when distrusted. Praise lines are deliberately smooth flattery; the waiter answers in stock formulas.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "businesslike, probing",
+   "pacing_hint": "short setup, then the player's menu"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0103",
+   "mood": "tense, careful",
+   "pacing_hint": "question and answer; the waiter yields slowly; the Yuuwa Shouji reveal (0094-0101) lands with a stunned beat"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0143",
+   "mood": "investigative",
+   "pacing_hint": "photo checks, brisk"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0163",
+   "mood": "flat, comic",
+   "pacing_hint": "orders; no questioning possible while the waiter fetches them"
+  },
+  {
+   "start_line_id": "0164",
+   "end_line_id": "0194",
+   "mood": "wry, polite",
+   "pacing_hint": "flattery, stock replies, a small crack of warmth at the end"
+  },
+  {
+   "start_line_id": "0195",
+   "end_line_id": "0229",
+   "mood": "light, menu",
+   "pacing_hint": "smoking and end-of-questioning prompts"
+  }
+ ],
+ "invariants": [
+  "The companion of Shouka is a Japanese man of about 30, neat and ordinary; the waiter knows his name; he has booked the lounge several times in the last year, usually with different women; he came with the woman in the photo about half a month ago.",
+  "The man's name given by the waiter is Nirasaki. Do not say whether he is the yakuza Nirasaki: Jinguji only wonders ('Is that man really Nirasaki...?'). The yakuza photo of Nirasaki is NOT the companion ('quite different'; the waiter would know, he comes often). David's photo: the waiter does not recognize him and says the companion is Japanese.",
+  "One word overheard on the man's cell phone call: 'Yuuwa Shouji' (spoken in katakana by the waiter). The waiter infers Yuuwa Trading (雄和商事), the firm near the hotel, and remembered it because he wondered if the man worked there. Yuuwa Trading is Masataka's company: Jinguji is stunned.",
+  "Since the call the man always switches his phone off in the lounge.",
+  "The waiter refuses to show reservation records and first refuses the name (hotel's credibility); he gives the name only after the second try (flow depends on the player's earlier choices, 'se/senão').",
+  "The waiter stays politely guarded: no real conversation is possible while he is away fetching an order, and after Jinguji lights up he leaves."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji, narrating",
+   "addressee": "the waiter (spoken to himself, then on-screen)",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The opening line is a spoken request to the waiter: 'Sorry to take you from your work, but I need you to bear with some questions.'"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "the man who accompanied Shouka",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": "slips into gossip, then apologizes (0020)",
+   "idiom_or_pun": "お盛ん = lively, successful with women",
+   "subtext": "The waiter offers a discreet joke: the man brings a different woman each time, so he wonders if that is where his energy goes. He catches himself and apologizes."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "the waiter ('we', hotel staff)",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Staff avoid looking at guests on purpose, so he cannot give features; with a photo he could say yes or no."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waiter",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザ風 = yakuza type",
+   "subtext": "Jinguji asks if the Nirasaki he means is the yakuza type he knows; the waiter says no. Keep it as a test question, no conclusion."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "the waiter",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "ご勘弁願えますか = please let me off that one",
+   "subtext": "He declines to give the name for the hotel's credibility."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry self-mockery: 'Apparently I'm not trusted.'"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "やはり = as suspected",
+   "subtext": "Question, not a conclusion: 'So that man is Nirasaki after all...?' Do not settle if he is the yakuza."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "menu label",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0075 and 0076 form ONE two-line menu title: 'Conversation Between / Nirasaki and Shouka'."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "the waiter",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "『ユウワショウジ』 in katakana",
+   "subtext": "He only heard a sound; he does not know what it means. The kanji (雄和商事) come next as his own guess (0096). Keep the sound/guess order."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "the waiter",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wondered if the man worked at that firm; this is why he remembered. 韮崎様 is written in kanji here: render as plain 'Mr. Nirasaki'."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "右から左へ流れる = in one ear, out the other",
+   "subtext": "Jinguji is too shocked to take in what follows."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "the waiter",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence echo of Kasumi's 'Certainly'; fixed reply."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent beat while the waiter is away; ready-made '…'."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No questioning for the moment': the waiter is out fetching the order."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ほめちぎる = praise to the skies",
+   "subtext": "Deliberate heavy flattery to soften him up."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "the waiter",
+   "addressee": "Jinguji",
+   "register_level": "stock formula",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Standard hotel thanks; no reaction beyond the manual."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "the waiter",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He drops the mask a little; Jinguji reads it as a small loosening of trust."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "the waiter",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle hint to be left alone: 'if you are done, I will excuse myself'. Jinguji concedes it is rude to call someone over and smoke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

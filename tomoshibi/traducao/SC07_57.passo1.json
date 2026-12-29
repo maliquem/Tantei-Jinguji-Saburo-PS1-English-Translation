@@ -1,0 +1,198 @@
+{
+ "summary": "Jinguji meets Kazuomi Serizawa, section chief of International Planning at Yuuwa Trading, in Reception Room 1 and probes about Iwatani (on leave, unreachable) under a pretext. Serizawa gets impatient if pressed. Jinguji learns Iwatani's habits and skills, and leaves with his mind racing over a surprising name Serizawa let slip.",
+ "tone_profile": "Corporate politeness over thin ice: Serizawa smooth, busy, evasive, easily annoyed; Jinguji courteous, patient, privately calculating. Narration dry and short; smoke lines are small beats.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0047",
+   "mood": "guarded, businesslike",
+   "pacing_hint": "short narration; smoke asides, he reminds himself what he wants from this man"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0072",
+   "mood": "jolted, thoughtful",
+   "pacing_hint": "brief; he is pulled out of his thoughts by Serizawa's stare"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0106",
+   "mood": "polite surface, racing mind",
+   "pacing_hint": "stiff goodbye lines, then narration speeds up"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0187",
+   "mood": "courteous probing against growing impatience",
+   "pacing_hint": "even, measured; Serizawa's answers run in small groups of lines"
+  }
+ ],
+ "invariants": [
+  "Jinguji is at Yuuwa Trading, in Reception Room 1, talking to Kazuomi Serizawa of International Planning about Iwatani.",
+  "Jinguji never tells Serizawa about the gun smuggling or Shouka's accident (0139-0140). His cover story (0141-0142): Yagi contacted him and asked him to pass a message to Iwatani, so he is looking for Iwatani. It is a pretext; the narration says so.",
+  "In private Jinguji is almost sure Iwatani is involved in gun smuggling, though he has no proof (0029). He doubts Serizawa would believe it (0030-0031).",
+  "0033: the man Jinguji hopes to identify is a Yuuwa Trading employee who used the name Nirasaki (kanji 韮崎) when meeting Shouka in the lounge of the Nishi-Shinjuku Prince hotel. Do not say or hint whether he is the Meiji-gumi Nirasaki.",
+  "Facts from Serizawa about Iwatani: on leave, longer than usual, planned suddenly, work finished beforehand as always (0166-0169); Serizawa does not know where he went and the company does not pry (0146-0147); the habit began about a year ago, a break every few months, and this is the first time he took leave back to back (0180-0182); he is quick, fluent in English and German, and the department often works with German-speaking firms (0174-0175); the star of the department (0177).",
+  "Iwatani and Yagi (Masataka) are both absent from the company (0089, 0155). Serizawa wants Yagi to call in.",
+  "Serizawa's mood varies by branch (cooperative, annoyed, cold). 0013 / 0022 / 0039 mean Jinguji must win back his goodwill before anything else.",
+  "0066 and 0096 / 0102: Serizawa has just said an unexpected name. The name is not in this text. Do not supply or guess it.",
+  "The two entrance branches: 0000-0001 first visit (greeting 初めまして); 0002-0004 return visit; 0145 'the other day' refers to an earlier talk. Do not merge them.",
+  "Fixed series lines in this block: 俺は煙草に火をつけた。 = I lit a cigarette."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration); he assumes the seated man is Serizawa",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "と思しき = 'who seemed to be'; he has not been introduced yet",
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Serizawa, introducing himself (the plaque 男 is generic until he gives his name)",
+   "addressee": "Jinguji",
+   "register_level": "formal first meeting (初めまして, と申します)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Serizawa is irritated at this point; Jinguji must smooth things over before he can think about cigarettes."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cigarettes and Serizawa is in a sour mood: both argue against lighting up. Keep it short and wry."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji; 'この男' = Serizawa; その事 = Iwatani's involvement in gun smuggling",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Belief without proof: 'almost certainly' but unconfirmed."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Serizawa",
+   "addressee": "Jinguji",
+   "register_level": "curt polite",
+   "register_shift": null,
+   "idiom_or_pun": "どうも as a parting acknowledgment (not a greeting, not warm thanks)",
+   "subtext": "Dismissive, busy man closing the talk."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Serizawa",
+   "addressee": "Jinguji",
+   "register_level": "curt polite",
+   "register_shift": null,
+   "idiom_or_pun": "はい、どうも = 'Right, thanks, goodbye'",
+   "subtext": "Cold sendoff; narration 0100 says it did not bother Jinguji."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Serizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite but firm",
+   "register_shift": null,
+   "idiom_or_pun": "厳しく言っといて = 'tell him off properly'",
+   "subtext": "He is annoyed at Yagi's silence; speaks about him in surname only (八木, no honorific)."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Serizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite but blunt",
+   "register_shift": "turns cold from the helpful tone before",
+   "idiom_or_pun": null,
+   "subtext": "Politely calls the talk a waste of time and tries to throw him out."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Serizawa",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "見せた = he put on an apology",
+   "subtext": "A sincere-looking apology used as a tactic."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Serizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, softening; uses 僕",
+   "register_shift": "from cold to grudging",
+   "idiom_or_pun": "鬼じゃない = 'I'm no ogre / not heartless'",
+   "subtext": "He gives in because the apology flattered him."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Serizawa",
+   "addressee": "Jinguji (idle remark)",
+   "register_level": "polite, uses 私",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A dry grumble: with people around him taking time off, he feels like taking some too."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "Serizawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "八木 = Masataka, called by surname to an outsider; 岩谷さん = Mr. Iwatani",
+   "subtext": "The whole speech is the cover story."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": "Serizawa",
+   "register_level": "polite request",
+   "register_shift": null,
+   "idiom_or_pun": "他愛ない話 = small, idle talk",
+   "subtext": "He disguises the questions as casual chat."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Serizawa, about Iwatani",
+   "addressee": "Jinguji",
+   "register_level": "polite, boss to outsider",
+   "register_shift": null,
+   "idiom_or_pun": "一騎当千 = worth a thousand men",
+   "subtext": "Praise; he apologizes for praising his own subordinate."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Serizawa, about Iwatani",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "花形 = the star of the department",
+   "subtext": null
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Serizawa",
+   "addressee": "Jinguji (musing)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "入れ込む趣味 = a hobby he is pouring himself into",
+   "subtext": "Serizawa only guesses; the reader may know Iwatani hikes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

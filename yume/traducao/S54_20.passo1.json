@@ -1,0 +1,194 @@
+{
+ "summary": "Youko narrates optional phone calls late that night (April 20), after she has left the office and Miki is minding it. Jinguji and Kumano have gone to arrest the culprit and no word has come. Branches: calling the office (answering machine or Miki), Jinguji's phone (off during stakeouts), Yodobashi (nothing from Kumano), the Nagata house (empty; Yuka and her parents at the hospital), then idle night dials of stored numbers.",
+ "tone_profile": "Youko, tired, worried, quietly self-correcting at night; Miki is casual and supportive; stored-number gags are drowsy and wry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "wry, hesitant",
+   "pacing_hint": "short self-question"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "071",
+   "mood": "worried, tender",
+   "pacing_hint": "calls to the office; Miki minds the phone; short exchanges"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "079",
+   "mood": "uneasy",
+   "pacing_hint": "phone off; she waits"
+  },
+  {
+   "start_line_id": "080",
+   "end_line_id": "100",
+   "mood": "polite, uneasy",
+   "pacing_hint": "Yodobashi has heard nothing from Kumano either"
+  },
+  {
+   "start_line_id": "101",
+   "end_line_id": "190",
+   "mood": "pensive",
+   "pacing_hint": "she weighs calling an empty house; short"
+  },
+  {
+   "start_line_id": "191",
+   "end_line_id": "529",
+   "mood": "comic, weary",
+   "pacing_hint": "night dials of stored numbers"
+  },
+  {
+   "start_line_id": "530",
+   "end_line_id": "540",
+   "mood": "functional",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. It is deep night (深夜); Yuka and her parents are at the hospital; Miki is at the agency taking phone duty; the Nagata house is empty and was recently burgled (159).",
+  "Jinguji and Kumano went to make an arrest; the station says Kumano called to say they had a lead on the culprit and were going on stakeout (088-090); nothing since. The culprit stays neutral (no he/she).",
+  "Jinguji turns his phone off on stakeouts (075).",
+  "Miki says 'Youko' and speaks casually; Youko says 'Miki' (Miki-chan in Japanese = 'Miki').",
+  "Pub Azami: Youko visited it that evening (225); the mama jokes about hiring her (218). Keep the name 'Pub Azami' (sounds like Snack Asami later).",
+  "Repeated stored-number gags (201-203, 216-225, 232-236, 247-249, 259-265) must read the same in every branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has just left the office, so only the machine will answer."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki answers the agency phone with the formal 'Jinguji Detective Agency' and drops into casual speech once she knows it is Youko."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle, hopeful",
+   "register_shift": null,
+   "idiom_or_pun": "逮捕に手間取っている = 'the arrest is taking time'",
+   "subtext": "She hopes it is nothing worse than a delay."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He switches his phone off during stakeouts; no cause for alarm yet."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Yodobashi desk officer",
+   "addressee": "Youko",
+   "register_level": "polite, relieved",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Delighted that someone from the agency called; he has heard nothing from Kumano and asks what happened to the culprit. 犯人 neutral."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Yodobashi desk officer",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人の目星がついて張り込みに行く = 'they had a lead on the culprit and were going on a stakeout'."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka and her parents are at the hospital; Miki is at the agency; the house should be empty."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Courtesy: one does not phone a family at this hour even if the parents are home."
+  },
+  {
+   "line_id": "159",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'After the burglary, I would be uneasy if anyone answered': keep it a dry aside."
+  },
+  {
+   "line_id": "201",
+   "resolved_subject": "Man at a school",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "カワハマ高校 = Kawahama High School (fictional); Youko apologizes for the late call."
+  },
+  {
+   "line_id": "216",
+   "resolved_subject": "Pub Azami mama (ママ)",
+   "addressee": "Youko",
+   "register_level": "chatty, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "夕方来たお姉ちゃん = 'the young lady who came by this evening'; うちで働く決心付いた？ = 'Made up your mind to work for us?'",
+   "subtext": "A joke job offer to Youko, who visited earlier in the day."
+  },
+  {
+   "line_id": "232",
+   "resolved_subject": "Man at a phone",
+   "addressee": "Youko",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "海上保安庁 = Japan Coast Guard (fixed term)",
+   "subtext": "He answers 'Japan Coast Guard' as a joke, takes it back at once (234), thinking it was a friend."
+  },
+  {
+   "line_id": "247",
+   "resolved_subject": "Man (answering machine)",
+   "addressee": "callers",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Watanabe is on a business trip from April 20 to 23."
+  },
+  {
+   "line_id": "261",
+   "resolved_subject": "Woman half asleep",
+   "addressee": "Youko",
+   "register_level": "dreamy, mumbling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takes Youko for 'the famous master thief' and talks of her society debut; she is sleep-talking (264)."
+  },
+  {
+   "line_id": "274",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "話し中 = busy signal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,110 @@
+{
+ "summary": "Kumano and Noda reach Kabukicho on the way to Shibuya but keep dawdling in Shinjuku; Noda is irritated, Kumano rationalizes and keeps reminding himself to go to the station. Menu looks, inventory (police notebook, photo of the third missing girl) and the travel menu.",
+ "tone_profile": "Kumano: jovial, pompous self-lecturing, then sheepish; Noda: curt, formal, resentful. Kumano narrates (first person, old-fashioned 'washi'); Noda is the young sergeant with him.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "restless",
+   "pacing_hint": "short, wry"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "033",
+   "mood": "self-reproaching",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "052",
+   "mood": "tense banter",
+   "pacing_hint": "dialogue-driven"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "072",
+   "mood": "somber",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "073",
+   "end_line_id": "086",
+   "mood": "mundane",
+   "pacing_hint": "menu lines, quick"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano; Noda is addressed as 'Noda', speaks to Kumano as アナタ (formal, resentful).",
+  "Their assigned area is Shibuya (interviews/canvassing); Shinjuku is not their beat.",
+  "Missing girls: this photo is the THIRD missing person; girls are party-type (遊び人風), no links between them, few friends; last seen playing around Shibuya.",
+  "Kumano provoked Noda into joining (挑発) with 'the basis of investigation is legwork' (捜査の基本は足).",
+  "Noda's 'やめた' reply line 083 quotes that phrase back at Kumano.",
+  "Travel menu: Alta, Yasukuni Street, Koma Theater; destination Shinjuku Station West Exit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "036",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff formal",
+   "register_shift": "anger shows through polite form",
+   "idiom_or_pun": "乗った = took the bait",
+   "subtext": "Kumano goaded him into coming; Noda resents the wasted time"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano admits mid-line he too does not know why he came; laughs it off"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano narrating Noda",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda goes quiet when angry; Kumano suspects that is now"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "街が病んでいる = the city is sick",
+   "subtext": "Kumano being busy is proof the city is sick, said with weary pride"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "遊び人風 = flashy, party-going type",
+   "subtext": "paternal 娘さん = 'young lady'; sympathy not judgment"
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda sarcastically asks if this is the answer to Kumano's own legwork slogan; 'なる程' is cold"
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Koma Theater menu text says heading to West Exit though going via Koma; keep as written"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

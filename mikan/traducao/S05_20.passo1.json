@@ -1,0 +1,97 @@
+{
+ "summary": "Narrator Kumano. Nakai, delighted, takes back his attache case and rushes off to a meeting, promising thanks later. Kumano, pleased with himself, thinks he owes Maeda a favor, then drops by Jinguji's office to say goodbye to Youko. Optional looks at the door and Youko, and chat in which Youko is evasive about her own search for a missing person.",
+ "tone_profile": "Kumano voice: self-satisfied, grumbling at Nakai's lack of gratitude, genuine warmth toward Youko. Light comic tone.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "frantic joy, comic",
+   "pacing_hint": "Nakai's rushed lines run on across three boxes"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "016",
+   "mood": "relieved, smug",
+   "pacing_hint": "short thoughts then a brisk goodbye"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "039",
+   "mood": "light, gently teasing; a hint of worry about Youko",
+   "pacing_hint": "short looks; Youko's replies slightly stiff"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi), past tense. He is at Jinguji's office; Jinguji is not there (he is not present in this scene).",
+  "Nakai got back the attache case with the documents; its own lock kept the contents safe; he leaves at once for a company meeting and promises thanks 'another day'.",
+  "Kumano credits his own insight and Maeda's help; he plans to thank Maeda.",
+  "Youko calls Kumano 'Kumano-san' (Inspector Kumano in the glossary rule), calls Jinguji sensei (Boss).",
+  "Youko's own missing-person search is not going well; she answers vaguely."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Nakai",
+   "addressee": "Kumano",
+   "register_level": "polite, frantic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Overjoyed, half-apologetic about rushing."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Nakai",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "弾丸のように = like a bullet",
+   "subtext": "He bolts out the door from the office entrance."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wounded vanity: he wanted more thanks after all his effort."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sensei = Jinguji. She says the Boss will think better of him now; Jinguji is not there, she speaks of him in the third person."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, hesitant",
+   "register_shift": "stiffens",
+   "idiom_or_pun": null,
+   "subtext": "Her search for a missing person did not end well (she found the dead husband of Mrs. Sakai, S06_01); she dodges the question."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "グラス = grass (marijuana)",
+   "subtext": "He asks about Jinguji's marijuana investigation."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "大船に乗った気で = rest easy, as if aboard a big ship",
+   "subtext": "Reassuring; she is confident in the Boss."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

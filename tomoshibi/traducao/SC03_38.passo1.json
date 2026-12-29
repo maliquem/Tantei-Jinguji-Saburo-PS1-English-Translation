@@ -1,0 +1,53 @@
+{
+ "summary": "Night on Yasukuni Street. Taillights and headlights, neon; Jinguji buys cigarettes and watches the cars.",
+ "tone_profile": "Neon-lit, city-weary, with a little self-irony.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "restless",
+   "pacing_hint": "short boxes, light and sound imagery"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0102",
+   "mood": "reflective, wry",
+   "pacing_hint": "one idea per box; end on a darker thought"
+  }
+ ],
+ "invariants": [
+  "The road is Yasukuni Street.",
+  "Jinguji buys his usual brand from a machine under the neon.",
+  "The last line suggests the day the neon goes out may be the day Shinjuku dies."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Neon reflecting on windshields."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二重奏 = duet (of light and sound)",
+   "subtext": "Light and noise deny that it is night."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The cars are lit all over; 0095 continues about cars running everywhere."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,316 @@
+{
+ "summary": "Jinguji, alone with his cell phone, phones round to find Youko and Miki after the answering-machine tape: the office line (always the machine), Youko's cell (out of service), Kumano's station (Kuma is still at the hospital), Miki's house, then random address-book numbers that reach strangers. One of them is his elder brother, and he hangs up on him.",
+ "tone_profile": "Jinguji, dry first-person noir, short sentences, dread rising under self-control. The wrong-number calls are brief comic relief and stay light; he is curt and polite with strangers.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "077",
+   "mood": "anxious, building",
+   "pacing_hint": "short, repeated dial-and-wait pauses"
+  },
+  {
+   "start_line_id": "078",
+   "end_line_id": "146",
+   "mood": "dread",
+   "pacing_hint": "clipped; each failed call shorter than the last"
+  },
+  {
+   "start_line_id": "147",
+   "end_line_id": "191",
+   "mood": "wary, calculating",
+   "pacing_hint": "medium; his reasoning for keeping Kumano out"
+  },
+  {
+   "start_line_id": "192",
+   "end_line_id": "288",
+   "mood": "uneasy",
+   "pacing_hint": "short, repetitive"
+  },
+  {
+   "start_line_id": "289",
+   "end_line_id": "439",
+   "mood": "dry, comic with one shock (brother)",
+   "pacing_hint": "quick wrong-number exchanges; the brother call is a sudden stop"
+  },
+  {
+   "start_line_id": "440",
+   "end_line_id": "451",
+   "mood": "flat",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Youko and Miki cannot be reached; by 143 he fears Oomori has them, as a doubt, not a fact.",
+  "Kumano is still at the hospital for tests (150, 162) and is NOT with Jinguji here. In S54_10 and S54_11 he is with Jinguji; do not harmonize.",
+  "Jinguji chooses not to tell Kumano yet (188-191): police action would tie his hands, and going alone could take Oomori by surprise.",
+  "The 'answering-machine tape' (093, 251) is the tape of the main story; do not say who left it.",
+  "The recorded office greeting is Youko's voice and has the same words every time; the carrier announcements likewise.",
+  "Address-book strangers (Fujimoto, Matsuda, Izakaya Kabura, the Edo-style man) mean nothing for the case.",
+  "315 兄貴 is Jinguji's elder brother: no name, no detail; the surprise is that he recognizes the voice and hangs up.",
+  "Phone-menu text: 'ringer' settings 1-5 and vibrate, then back-to-investigation prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He means telling Youko and Miki about Kuma's situation (he is in hospital); say no more than the later boxes do."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "二人共 = Youko and Miki",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is standing in his own office, so calling it makes no sense."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "留守番電話に入っていたメッセージ = the message left on the answering machine",
+   "subtext": null
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Now he is sure something happened to Youko."
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": "sentence breaks off",
+   "idiom_or_pun": "大森に…… = (have fallen into) Oomori's hands?",
+   "subtext": "Suspicion, not proof; keep it a broken-off question. Oomori named by surname only."
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "検査 = medical tests",
+   "subtext": "Kuma is still at the hospital, so he won't be back at the station yet."
+  },
+  {
+   "line_id": "157",
+   "resolved_subject": "a junior officer",
+   "addressee": "Jinguji (on the phone)",
+   "register_level": "stiff, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "159",
+   "resolved_subject": "the officer",
+   "addressee": "Jinguji",
+   "register_level": "stiff, awed",
+   "register_shift": null,
+   "idiom_or_pun": "いつもお話は伺ってます = 'I've always heard about you'",
+   "subtext": "Jinguji is known at the station."
+  },
+  {
+   "line_id": "160",
+   "resolved_subject": "the officer",
+   "addressee": "Jinguji",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": "え……と = 'Er…, you'll be wanting Inspector Kumano?'",
+   "subtext": null
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "the officer",
+   "addressee": "Jinguji",
+   "register_level": "clipped, military",
+   "register_shift": null,
+   "idiom_or_pun": "はっ！ = crisp 'Sir!'",
+   "subtext": null
+  },
+  {
+   "line_id": "181",
+   "resolved_subject": "Jinguji",
+   "addressee": "the officer",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asking for confirmation, not for Kumano: 'He's not back yet… right?'"
+  },
+  {
+   "line_id": "188",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He deliberately keeps Kuma out of it for now."
+  },
+  {
+   "line_id": "190",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "奇襲 = surprise attack",
+   "subtext": "Acting alone would catch Oomori off guard."
+  },
+  {
+   "line_id": "251",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "あの留守電テープ = the tape",
+   "subtext": "Links the silence of both women to the tape; does not name its sender."
+  },
+  {
+   "line_id": "297",
+   "resolved_subject": "a recorded man (Fujimoto)",
+   "addressee": "caller",
+   "register_level": "polite recording",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answering machine, not a person."
+  },
+  {
+   "line_id": "309",
+   "resolved_subject": "a man",
+   "addressee": "caller",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He speaks as if he knows the caller."
+  },
+  {
+   "line_id": "311",
+   "resolved_subject": "a man (Jinguji's elder brother)",
+   "addressee": "Jinguji",
+   "register_level": "casual, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "お前か / ずいぶんと久しぶり = 'Oh, it's you. Long time no hear.'",
+   "subtext": "Brother is never named or described; 312-314 are Jinguji slowly recognizing the voice."
+  },
+  {
+   "line_id": "315",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "blurted",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = (older) brother, said as a cry",
+   "subtext": "He blurts it, then hangs up (316)."
+  },
+  {
+   "line_id": "323",
+   "resolved_subject": "a recorded woman (izakaya Kabura)",
+   "addressee": "caller",
+   "register_level": "polite recording",
+   "register_shift": null,
+   "idiom_or_pun": "定休日 = regular closing day",
+   "subtext": null
+  },
+  {
+   "line_id": "324",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders why he ever saved the number."
+  },
+  {
+   "line_id": "329",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "So many dead numbers means a long time has passed since he saved them."
+  },
+  {
+   "line_id": "338",
+   "resolved_subject": "Jinguji",
+   "addressee": "the woman",
+   "register_level": "urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hopes it is Youko and blurts her name to a stranger."
+  },
+  {
+   "line_id": "339",
+   "resolved_subject": "the woman (Matsuda household)",
+   "addressee": "Jinguji",
+   "register_level": "curt, annoyed",
+   "register_shift": null,
+   "idiom_or_pun": "人違い = wrong person; うちはマツダ = 'this is the Matsuda house'",
+   "subtext": null
+  },
+  {
+   "line_id": "348",
+   "resolved_subject": "an old-style man",
+   "addressee": "Jinguji",
+   "register_level": "gruff, rapid, Edo-style slang",
+   "register_shift": null,
+   "idiom_or_pun": "誰でえ誰でえ ; タケか、ヤスか、かっつぁんか = a string of friends' nicknames",
+   "subtext": "Comic bluster; no dialect marker needed beyond rough, quick talk."
+  },
+  {
+   "line_id": "350",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "長えね = 'that's a long name'; the joke is that じんぐうじ is too long to wait for",
+   "subtext": null
+  },
+  {
+   "line_id": "352",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "おととい来やがれ = 'come back the day before yesterday' (get lost, not on your life)",
+   "subtext": "Impatient insult, not a literal time."
+  },
+  {
+   "line_id": "353",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "江戸っ子 = a true old-Tokyo type",
+   "subtext": "He can't tell if the man is a born Tokyoite or just wound up."
+  },
+  {
+   "line_id": "362",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No answer: out, or the line is unplugged."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

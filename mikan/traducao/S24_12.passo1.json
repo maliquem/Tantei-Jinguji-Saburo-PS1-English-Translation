@@ -1,0 +1,166 @@
+{
+ "summary": "Narrator: Jinguji (ore). In Tanigawa's private room, with Kumano silent beside him, Jinguji traps the deputy director into lying (he denies seeing Gotou or taking the electric-shock equipment, then Jinguji says a witness saw him at night). Kumano asks him to accompany them as a person of interest in Gotou's murder; Tanigawa gives in. Itagaki is absent.",
+ "tone_profile": "Tense interrogation; Jinguji polite and cutting; Tanigawa arrogant then brittle; Kumano formal and quiet.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "tense",
+   "pacing_hint": "slow, short beats"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "021",
+   "mood": "trap closing",
+   "pacing_hint": "quick, Q and A, escalating"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "026",
+   "mood": "defeat",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "043",
+   "mood": "quiet observation (look branches)",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Tanigawa is the deputy director (副院長); Itagaki (director) is not present.",
+  "Jinguji first gets Tanigawa to say no hospital staff would mistake him for someone else (008-009), then says a witness saw him at night and asks if they might have mistaken him (019-020): this turns his claim against him.",
+  "Tanigawa denies meeting Gotou and denies taking the electric-shock equipment, saying he has not touched it for some time.",
+  "Kumano speaks for the first time at 024: 'person of interest' in Gotou's murder, accompany voluntarily; Tanigawa nods.",
+  "Jinguji addresses Tanigawa as Mr. Tanigawa (谷川さん), refers to Gotou as 'Mr. Shouichirou Gotou' (五島正一郎氏) once, formally."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "見間違う = mistake someone for another",
+   "subtext": "Setup question for the trap: nobody in the hospital would mistake Tanigawa for someone else."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Jinguji",
+   "register_level": "arrogant",
+   "register_shift": null,
+   "idiom_or_pun": "ふとどきな = outrageous, disrespectful",
+   "subtext": "Tanigawa indignant, falls into the trap."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Jinguji",
+   "register_level": "stiff",
+   "register_shift": "dismissive 'Excuse me…' (失礼), then hurries on",
+   "idiom_or_pun": null,
+   "subtext": "Recovering composure."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "氏 = formal Mr.",
+   "subtext": "Formal mention of Gotou."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Jinguji",
+   "register_level": "agitated",
+   "register_shift": "stammering '知らん'",
+   "idiom_or_pun": null,
+   "subtext": "'I don't know. I went nowhere.' His panic shows."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Electric shock equipment, used to wipe Yono's memory."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite, ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Someone saw you at night.'"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite, ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Surely you said no one could mistake you': turning Tanigawa's own answer against him."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tanigawa",
+   "register_level": "polite, sharp",
+   "register_shift": null,
+   "idiom_or_pun": "後ろめたい = guilty conscience",
+   "subtext": "Why lie? Something to hide?"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": "narration",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma had stayed silent so far."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "Tanigawa",
+   "register_level": "formal, police",
+   "register_shift": null,
+   "idiom_or_pun": "ご同行願えますかな = would you accompany us (voluntary-sounding request)",
+   "subtext": "Soft-voiced but not optional in effect."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Tanigawa",
+   "addressee": "narration",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tanigawa knows he lacks the skill to get out of this corner."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Tanigawa",
+   "addressee": "narration",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "形容しがたい = indescribable",
+   "subtext": "His expression as he nods is hard to describe: defeat, relief?"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They had met before; Tanigawa cannot hide agitation."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

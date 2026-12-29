@@ -1,0 +1,227 @@
+{
+ "summary": "Youko goes to the paper recycling center where Kawashima worked. A blunt, friendly man (40s, tanned, strong) answers her questions: he never knew about the drugs but found Kawashima jumpy; he wrongly takes Yuka for Kawashima's girlfriend; a woman phoned Kawashima often and he hid it. Kawashima once dropped a memo reading '9 o'clock, Shinjuku' with a bar name that the man finally recalls as Pub Azami.",
+ "tone_profile": "Youko's gentle narration and polite questions against an easygoing, slangy workman who talks fast, jokes a little and is tactless about the dead. Plain clues delivered casually.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "032",
+   "mood": "curious, calm",
+   "pacing_hint": "short observational boxes"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "413",
+   "mood": "chatty interview, clue-building",
+   "pacing_hint": "his lines run in short chunks; Youko answers in careful polite sentences"
+  },
+  {
+   "start_line_id": "414",
+   "end_line_id": "494",
+   "mood": "resolved, hopeful",
+   "pacing_hint": "short self-talk and menus"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko, past tense. The employee is a man in his 40s, unnamed ('Employee'); casual speech (俺, あんた).",
+  "He first assumes Yuka was Kawashima's lover and says she is dying now (043); Youko says her friend is that woman and Yuka is not his girlfriend. Keep both statements as written; do not add Yuka's real condition.",
+  "無理心中 = murder-suicide; the employee's 心中 in 047 is his assumption that the two were lovers who tried to die together.",
+  "Kawashima got calls at work and on his cell phone; the first call was to the office from a woman; later calls to his cell phone. The caller's identity is unknown; the employee only guesses 'the same woman'. Do not give her any trait.",
+  "Youko doubts that the caller was always the same person or a woman (198-199); he insists on the same woman because of Kawashima's secretive manner (200-205).",
+  "Timeline: the memo was seen early this month (April); at the end of March two part-timers quit at once, leaving him and Kawashima on every shift. The memo said 9 o'clock, Shinjuku, and a drinking place: first 'snack', then 'pub'; he cycles through 'Pub Ibara' and ends on 'Pub Azami'.",
+  "Pub Azami keeps its glossary spelling; 'Pub Ibara' is a similar-sounding guess (both are names of thorny plants).",
+  "'The woman in a position to know about Kawashima and Yuka' (436, 449) is the same label as 488 and S23_08/559; use identical wording.",
+  "手帳 in Youko's narration = organizer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "022",
+   "resolved_subject": "the employee",
+   "addressee": "Youko",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Greets her again with an easy 'still here?'"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "the employee",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'恋人' = the woman found with Kawashima; he thinks she is Kawashima's girlfriend"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the employee (about Yuka)",
+   "addressee": "Youko",
+   "register_level": "casual, tactless",
+   "register_shift": null,
+   "idiom_or_pun": "死にかけてる = is near death right now",
+   "subtext": "Dark joke said without thinking"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Youko",
+   "addressee": "the employee",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'こう言ってはなんですが' = apologetic correction"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "the employee",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "心中 = lovers' joint suicide attempt (his assumption)",
+   "subtext": null
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "the employee",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He concludes she is investigating Kawashima because the story does not add up"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kawashima",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "挙動不審 = acted shifty and jumpy",
+   "subtext": null
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "the company (うち)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Company policy: no prying into employees' private lives"
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "the employee and coworkers",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "例の電話の女 = 'that woman who kept calling'",
+   "subtext": "Keep the caller as vague as the original"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "the employee",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He corrects himself: she may not have given a name at all"
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "the employee",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": "なんのさ = なるのさ, relaxed speech",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "198",
+   "resolved_subject": "Youko",
+   "addressee": "the employee",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Logical objection: frequent calls prove nothing about who or what sex the caller was"
+  },
+  {
+   "line_id": "203",
+   "resolved_subject": "Kawashima",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いやらしい = sneaky, shifty (not sexual)",
+   "subtext": null
+  },
+  {
+   "line_id": "212",
+   "resolved_subject": "Kawashima",
+   "addressee": "himself / Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "大人げねえ = childish",
+   "subtext": "Affectionate mockery: no need to hide it"
+  },
+  {
+   "line_id": "218",
+   "resolved_subject": "the employee and Kawashima",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ベタで入ってた = both on every shift, back to back",
+   "subtext": "Date: early April, after two part-timers quit at the end of March"
+  },
+  {
+   "line_id": "222",
+   "resolved_subject": "the memo",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'9 o'clock, Shinjuku' plus a bar name; the hour is not said to be a.m. or p.m."
+  },
+  {
+   "line_id": "225",
+   "resolved_subject": "the employee",
+   "addressee": "Youko / himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "スナック vs パブ; パブいばら, パブあざみ (both thorny plants, near-miss names)",
+   "subtext": "He is searching his memory aloud; keep the stumbling"
+  },
+  {
+   "line_id": "226",
+   "resolved_subject": "Kawashima",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprise that he picked a pub for meeting a girl"
+  },
+  {
+   "line_id": "436",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "『由香と川島を知る女』 = the fixed label 'the woman in a position to know about Kawashima and Yuka'",
+   "subtext": "'由香のはずはない' = it cannot be Yuka"
+  },
+  {
+   "line_id": "439",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい年をした男性 = a grown man",
+   "subtext": "Hiding a lover this hard is odd; a shady acquaintance would explain it"
+  },
+  {
+   "line_id": "494",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'川島アパート前' is the menu name for going back to the apartment; she retraces her steps"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

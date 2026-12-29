@@ -1,0 +1,133 @@
+{
+ "summary": "Night outside Yodobashi Police Station. Jinguji lingers in front, smoking or not, and can go in. In one branch he sees Kobayashi inside, spitting venom at the receptionist and laughing. Look-at texts: the eerily quiet night, the entrance. Go In / Don't Go In.",
+ "tone_profile": "Dry, quiet night narration; a self-mocking note about smoking alone; fond of Kuma, Miyoshi and Kobayashi.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "restless, wry",
+   "pacing_hint": "waiting outside; cigarette lines"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0074",
+   "mood": "quiet, watchful",
+   "pacing_hint": "the night street, the entrance, and the choice to go in"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. It is night in front of Yodobashi Police Station. Inside the station is non-smoking.",
+  "Kobayashi appears in narration as 'Kobayashi' (小林さん is Jinguji's respectful narration). He is seen through the entrance talking to the receptionist, then he goes inside, laughing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "甘える = 'lean on, presume on'",
+   "subtext": "Kuma, Miyoshi and Kobayashi are why he keeps coming back"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the officers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has been standing there so long that they look at him suspiciously"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "他を当たる = try elsewhere",
+   "subtext": "he has no cigarettes: he will buy some on the way"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "inside the station is non-smoking anyway"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he went in and came out without doing anything"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wry: probably the only man in Japan smoking here at this hour"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ジジッ = a sizzle",
+   "subtext": "the glowing cigarette tip in the dark"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a still night sharpens his nerves"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小林さん = Kobayashi with polite さん in narration",
+   "subtext": "he recognizes him by sight, from afar"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "聞くに絶えない = 'unbearable to hear' (typo for 堪えない)",
+   "subtext": "he imagines the insults"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刑事課 = Criminal Investigations upstairs",
+   "subtext": null
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the look refers to what he saw once he had gone in"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

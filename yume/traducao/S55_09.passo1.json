@@ -1,0 +1,179 @@
+{
+ "summary": "Jinguji, on the deduction screen, recalls the odd man seen at the university (peering in, ran off when Jinguji spoke, mole under the nose), then decides whom to question first: Masuda, and what to check with her (alibi). Wrong picks get a short 'no, think again' box.",
+ "tone_profile": "Dry, self-correcting interior monologue; short sentences; direct thought. Quiz prompts end with an open '……' that the option list completes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "wary, thinking",
+   "pacing_hint": "slow; question hangs on the last box"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "016",
+   "mood": "doubtful",
+   "pacing_hint": "short corrections"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "027",
+   "mood": "recalling",
+   "pacing_hint": "steady; question hangs on 027"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "035",
+   "mood": "doubtful",
+   "pacing_hint": "short corrections"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "047",
+   "mood": "firm, then a new question",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "057",
+   "mood": "doubtful",
+   "pacing_hint": "short corrections"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "066",
+   "mood": "firm",
+   "pacing_hint": "steady; question on 066"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "073",
+   "mood": "doubtful",
+   "pacing_hint": "short corrections"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "078",
+   "mood": "resolved",
+   "pacing_hint": "brisk, ends on resolve"
+  }
+ ],
+ "invariants": [
+  "The man is middle-aged, nameless, anonymous. What he did: peered into the university grounds as if looking for someone (not shouting, crouching or sleeping); the decisive act came a second time: he ran away just as Jinguji spoke to him and Jinguji's cell phone rang and distracted him.",
+  "His one feature: a big mole under the nose (not a burn, bandage, sunglasses or eye patch).",
+  "Jinguji has no idea why the man ran (guilty, or chased); only that he has some reason. Jinguji will not search for him now but will ask about him in later questioning.",
+  "Right answer for whom to see first: Masuda (she told him about Yuka and Kawashima). Not the Librarian (knew Yuka, not well), not Oomori (she said she did not know Kawashima; later), not the university staffer.",
+  "Check with Masuda: her alibi (not hometown, research or belongings). Kuma said the woman who gave Murooka orders also kidnapped Yuka. Yuka vanished April 16, after 8 p.m.",
+  "Do not make Masuda sound guilty, only checked."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji; the man seen at the university",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tone is of puzzling over something half forgotten."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the middle-aged man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大学の中を覗き込んでいた: peering into the university grounds",
+   "subtext": null
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "the man (008 first sentence: the whole impression); university staff (second)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He looked out of place on campus and staff would not have let it pass, so even if he had business inside he must have been unable to get in."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji (called out); the man (fled); Jinguji's phone rang",
+   "addressee": "the man",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気を取られて: Jinguji's attention was caught by the phone",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "the man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Either he was doing something wrong or being chased; Jinguji cannot tell."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "the Librarian (she)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch for the wrong pick 司書."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Oomori (she)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch for the wrong pick 大森: she is one of those who know Yuka well."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji (earlier question)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "知らないといっていた: she said she did not know (him)",
+   "subtext": "Her earlier denial about Kawashima: keep as 'said she did not know', no more."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "the noisy university staffer",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji waves the thought away."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masuda is the one who told him about Yuka and Kawashima."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Kuma (Kumano)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'その女' is the woman who gave Murooka orders; Kumano said she also kidnapped Yuka. Not named."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Without an alibi near that time, Masuda would be suspect enough."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

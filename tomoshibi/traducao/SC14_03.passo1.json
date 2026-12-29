@@ -1,0 +1,83 @@
+{
+ "summary": "Jinguji recaps the Sachiko Suda case before reporting: Mutsumi (Kaede) named Sachiko's old boyfriend Katsuyuki Matsuoka, who works at an East Exit karaoke place. He regrets having no time to question Matsuoka or finish with Mutsumi.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "reflective",
+   "pacing_hint": "set-up, slow"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0026",
+   "mood": "testing his memory",
+   "pacing_hint": "quick check boxes; wrong answers get short self-correction"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0031",
+   "mood": "regretful",
+   "pacing_hint": "slower, dwelling on unfinished work"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0040",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Case: finding Sachiko Suda (missing). Shouka's information led to Mutsumi Ichikawa, called Kaede (hostess work name), Sachiko's close friend at Lily; Jinguji went to question her at once.",
+  "Mutsumi told him about Sachiko's boyfriend from the Lily days: Katsuyuki Matsuoka. Right name: Matsuoka. Wrong: Matsuzawa (that is Shouka's surname, 0009) and Yamaoka (a name he does not recognize, 0012).",
+  "Per Mutsumi, Matsuoka now works at a karaoke place at the East Exit (0017). Wrong: lives in an apartment in Okubo (that is Sachiko's place, 0020); lives in a condo in Nishi-Shinjuku (that is Mutsumi's place, 0023); works at a pub at the West Exit (he never heard of this, 0026).",
+  "As Sachiko's ex, Matsuoka may well know her latest news; Jinguji meant to question him and also cut the Mutsumi talk short, but there is no time left; he must report to the client what he has (0028-0031).",
+  "Wrong-answer boxes end with a stock self-reminder that this is what he must report to the client and must recall properly.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「かえで」こと市川睦美 = Mutsumi Ichikawa, known as 'Kaede' (her hostess work name)",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "松沢 / 山岡 / 松岡 are near-identical on the page; the wrong options are meant to look like the right one",
+   "subtext": "Keep the English trio visibly similar (Matsuzawa / Yamaoka / Matsuoka)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji, talking to himself",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Matsuzawa is Shouka's family name, so he has mixed two people up; he is annoyed at himself."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Time permitting' = the deadline for the case is up; he feels the case is left unfinished."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

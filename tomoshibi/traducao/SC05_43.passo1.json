@@ -1,0 +1,59 @@
+{
+ "summary": "Daytime at the entrance of Shinjuku Central Park. Jinguji enjoys the spring air, families and pigeons, and almost forgets the case. Smoking lines are idle; he leaves for cigarettes or other leads. Atmosphere and menu text.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Calm, a little tender.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "calm, warm",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0034",
+   "mood": "plain",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0046",
+   "mood": "tender, peaceful",
+   "pacing_hint": "simple observations"
+  }
+ ],
+ "invariants": [
+  "No case clue here; this is a rest beat.",
+  "A girl of three or four plays with pigeons; pigeons here are not afraid of people.",
+  "There is no cigarette machine inside the park."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "木漏れ日輝く = sunlight dappled through the leaves, shining",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "children this age are at their cutest"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ハト = pigeon; symbol of peace",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

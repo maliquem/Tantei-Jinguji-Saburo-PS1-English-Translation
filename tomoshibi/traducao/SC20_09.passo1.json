@@ -1,0 +1,93 @@
+{
+ "summary": "Character files of Jun Washizawa (one of the Three) and Ryuuji Shima (Mizuno's man).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Jun Washizawa: 29, Apr 3, type A. Ryuuji Shima: 25, Jul 19, type B. Both Kanto Meiji-gumi members.",
+  "Washizawa: from Nagano; ex-biker reformed by a teacher; punched his boss after covering for a colleague's mistake and was effectively fired; met Imaizumi while he was stopping a drunken fight in Shinjuku; father died young; his sick mother is secretly dying of cancer, known only to him; he hides being yakuza and says he still works at the trading firm; visits Nagano monthly.",
+  "Shima: Mizuno's subordinate, from Chiba; quit high school without telling his parents; fickle, follows the strong; held 15 jobs before the gang; catchphrase 'I want to do something big'; complexes about schooling and height cause fights; Mizuno is at his wits' end."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Washizawa, with Mizuno and Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明治組三人衆: the Three of the Meiji-gumi",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Washizawa's mother",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "余命幾ばくもない: she has little time left; only Washizawa knows"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He keeps lying that he still works at his old trading firm"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Shima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "尻軽: fickle, easily swayed; not sexual here"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Shima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quoted catchphrase; keep as a quote"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "兄貴分: Shima's senior, Mizuno",
+   "subtext": "手を焼く: at his wits' end with him"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,158 @@
+{
+ "summary": "Imaizumi's room in the Meiji-gumi office. Imaizumi looked through his old appointment book and found a Fulkian gun broker he met about two and a half to three years ago; Jinguji asks details, and Imaizumi suggests Mizuno remembers better. Smoke lines; Jinguji offers a cigarette (declined: the old man is quitting), a crystal ashtray, an ornament he doesn't touch, and the door.",
+ "tone_profile": "Dry, courteous. Imaizumi loose, respectful and a little boyish when proud. A quiet comic note about smoking in a yakuza's room.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "Imaizumi reports he found it",
+   "pacing_hint": "expectant"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0042",
+   "mood": "smoke lines and the offered cigarette",
+   "pacing_hint": "wry, short"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0155",
+   "mood": "questions about the broker and old records",
+   "pacing_hint": "clear, procedural"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0164",
+   "mood": "ashtray exchange",
+   "pacing_hint": "light"
+  }
+ ],
+ "invariants": [
+  "The broker is Fulkian (フルキア人). Fulkia is a small country surrounded by Italy, Austria and Slovenia (0120-0122). He met Imaizumi once about two and a half to nearly three years ago (0125), was very eager, contacted him several times, and was flatly refused; afterward he reportedly went to Shibuya (0128-0130).",
+  "The Meiji-gumi bans guns; first-time brokers get a polite explanation, repeat visitors a rough send-off (0133-0136).",
+  "Imaizumi did not remember the broker at first; his old appointment book showed it (0090, 0145-0149, 0154). He suggests Mizuno (one of the Three) remembers better since he is sensitive to this topic and the broker pushed guns persistently (0091-0094).",
+  "Jinguji says it is not yet established that the new-model handgun comes from this broker's route; Imaizumi asks to be told if there is a link (0098-0101).",
+  "Gouzou is quitting smoking, so Imaizumi has quit too (0031); Jinguji realizes it was wise not to smoke at Gouzou's (0036-0037).",
+  "Gouzou promised that all his men would cooperate (0113)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "ありました = 'I found it' (the record)."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": "Mr. Jinguji (implied); おやっさん = the old man",
+   "idiom_or_pun": null,
+   "subtext": "He quits in solidarity with Gouzou; keep it as a loyal gesture."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "右腕 = right-hand man (Gouzou's)."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is Gouzou's right hand, so a private room is natural."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A childlike side of Imaizumi he had not seen."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "アタシ = Imaizumi's first person, a speech trait",
+   "subtext": "He had forgotten; he does remember meeting."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "面目ありません = 'I'm ashamed/sorry'",
+   "subtext": null
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "'the Fulkian broker' = the same man described above."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "持ちなれねえスケジュール帳 = a planner he isn't used to carrying",
+   "subtext": "He was too busy in recent years and obeyed a planner."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reminds Jinguji that the old man ordered cooperation."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "二年半……三年近く前",
+   "subtext": "'two and a half... nearly three years ago': keep the hedge."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers the ashtray as a gift; polite generosity."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mockery: had he looked like he wanted it?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

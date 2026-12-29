@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji is inside Nirasaki's room, a dim, cold living room, with the private room beyond it. He can search the private room, think over what he found, or leave. The text keeps pressing the clock: Nirasaki may come back.",
+ "tone_profile": "Taut, quick, clipped; matter-of-fact with a gambler's edge.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "tense, careful about leaving traces",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0045",
+   "mood": "neutral menus and summing up",
+   "pacing_hint": "terse"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0069",
+   "mood": "foreboding, gamble on time",
+   "pacing_hint": "short; tension in each choice"
+  }
+ ],
+ "invariants": [
+  "He must not drop ash or leave evidence; smoking is better skipped.",
+  "The living room by the entrance is dim, cold and impersonal; whatever matters is more likely in Nirasaki's private room at the back.",
+  "Leaving early means giving up; staying means risking Nirasaki's return; both branches treat it as a gamble.",
+  "Items the player carries out of this room (photos) are described in the menu: photo of a younger Nirasaki; a woman's photo that looks like his lover; later identified as Chinatsu Negishi, his late former lover.",
+  "'Deduction' text: Jinguji sums up what the search turned up; the gun found here is referred to in later scenes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nothing accomplished yet, so leaving is not an option."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勝負 = the gamble / showdown against time",
+   "subtext": null
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勝負に負ける = lose the gamble",
+   "subtext": "Walking out now would be giving up the whole bet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

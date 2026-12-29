@@ -1,0 +1,89 @@
+{
+ "summary": "In the Institute's meeting room Imakura briefs Jinguji on organ transplants: types, compatibility, Japan's weak donor system and ethical debates (brain death). Tsukasa University Hospital has recently withdrawn from transplants. Jinguji smokes (Imakura gives him a pack if he is out), then reflects that Ikegami's three sites fit a transplant report, wondering if his two themes connect.",
+ "tone_profile": "Jinguji first person: dry; Imakura's lecture plain, earnest, slightly pedantic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "relaxed, friendly",
+   "pacing_hint": "short description"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "042",
+   "mood": "explanatory, grave about ethics",
+   "pacing_hint": "Imakura speaks in full, orderly sentences"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "070",
+   "mood": "reflective, closing",
+   "pacing_hint": "short; Jinguji's inferences end the scene"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Imakura addresses him politely (Mr. Jinguji).",
+  "Seven kinds of organ transplant are currently performed in Japan; kidney and liver are most common.",
+  "Transplant needs matching physical conditions; in Japan, with no developed donor registry, surgery effectively requires donation from close relatives.",
+  "Brain death and the freshness of the organ are linked to ethics; Tsukasa University Hospital recently pulled out of transplant work for ethical reasons.",
+  "About an hour passes in the meeting.",
+  "Imakura offers cigarettes if Jinguji has none (it is a smoking-friendly moment in this room); Imakura says 僕 here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "Imakura",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Now friendly in contrast to the earlier chill."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Imakura",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His eyes shine with admiration for a detective."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Tsukasa University Hospital",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "手を引く = withdrew from",
+   "subtext": "先日 = recently; ties to Kumano's S16_01 where it stopped half a year ago (original inconsistency, keep as written)."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あなたの資料 = the material (Ikegami's report) Jinguji has."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": "僕 instead of 私",
+   "idiom_or_pun": null,
+   "subtext": "More relaxed with Jinguji now."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders whether Ikegami handled the two themes at once."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

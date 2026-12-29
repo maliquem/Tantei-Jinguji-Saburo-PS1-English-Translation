@@ -1,0 +1,111 @@
+{
+ "summary": "At the entrance and door of room 105 of Corpo Midori. Jinguji looks at the door, finds the landlady's notice, and learns Yuzawa's address; the room is locked, so he must ask the landlady to open it. Cigarette asides and menu lines.",
+ "tone_profile": "Quiet, dry, slightly lonely; empty-building atmosphere.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "still",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0026",
+   "mood": "quiet",
+   "pacing_hint": "short wry smoking asides"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0070",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0080",
+   "mood": "focused",
+   "pacing_hint": "notice read aloud, then deduction"
+  }
+ ],
+ "invariants": [
+  "Room 105 is Sachiko Suda's; the door is locked and only the landlady Yuzawa can open it (0054-0055).",
+  "The notice is addressed to Mr./Ms. Suda in 105 and signed by landlady Yuzawa: tenant or family must contact her on return or after a long absence. It carries Yuzawa's address and phone, near the apartment.",
+  "The notice is written text: its opening quote mark is repeated in each box (0073-0074, 0077-0078), closed only by the signature.",
+  "In the other branch the room is already unlocked (0056) and he has nothing more to see (0057)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The address matches a green door, but no sign of anyone inside."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "To buy cigarettes he must leave the building; no vending machine nearby."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not how long she has been gone but how long the door has stayed shut and unopened; wistful."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He keeps working on the belief that Sachiko will one day open the door again."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Notice (landlady)",
+   "addressee": "Sachiko / her family",
+   "register_level": "formal written notice",
+   "register_shift": null,
+   "idiom_or_pun": "『 』 marks quoted notice text.",
+   "subtext": "Number 105 and 'Suda-sama': the notice is formal but plain. Do not add a name for the tenant."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Notice (landlady)",
+   "addressee": null,
+   "register_level": "formal written notice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Signature '大家 湯沢' = Landlady Yuzawa."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (inference)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "苦肉の策 = a last-resort measure.",
+   "subtext": "The landlady could not reach her and put up the notice as a last resort."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Going in person is better than phoning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

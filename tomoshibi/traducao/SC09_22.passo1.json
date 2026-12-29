@@ -1,0 +1,144 @@
+{
+ "summary": "Jinguji reaches the square of St. Stephen's Cathedral and may talk to a well-bred old woman (老人, Old Woman) who is there to worship. She has not seen the man and woman he describes and praises his German. He looks around, remarks on the cathedral and tourists, and decides whether to move on.",
+ "tone_profile": "Quiet, awed; courteous, slightly stiff Jinguji with an elegant old woman; gentle humor in her chatter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "reverent, wry",
+   "pacing_hint": "arrival, smoking, menu"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0056",
+   "mood": "observant",
+   "pacing_hint": "tourists, the cathedral, the old woman"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0080",
+   "mood": "polite, gentle",
+   "pacing_hint": "short exchange with the old woman"
+  }
+ ],
+ "invariants": [
+  "The old woman (老人) is a different person from the Old Lady (老婦人) at the Belvedere (SC09_23): different label, different manner. Do not link them.",
+  "She is late seventies (0054), refined, here to worship out of habit (0070, 0071). She has no information: she says Jinguji is the first foreigner she has spoken with (0065).",
+  "Jinguji describes his target only as two Asians, a man and a woman (0061). He does not say 'Japanese' until she asks.",
+  "She praises his German; he says it is only crammed learning (0067, 0068). Give her no accent and keep the compliment.",
+  "She guesses he is on business from his suit (0074, 0075).",
+  "Cathedral height guess: 120 to 130 m ('１２０〜３０ｍ' is shorthand for 120 to 130 m). Emperors are said to lie there (0047).",
+  "Branch 0030/0031: leaving; 0032/0033: coming back to her ('Oh, you came back' / 'Well, yes…')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "老女 = old woman",
+   "subtext": "A woman appears just as he is about to leave."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワラにもすがる = 'clutch at straws'",
+   "subtext": "Idiom: he is desperate enough to ask anyone."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Old Woman",
+   "addressee": "Jinguji",
+   "register_level": "refined, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle farewell, hopes to meet again."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "…………………………… = silence",
+   "subtext": "He scans the tourists for a while; silence, not an omission."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "１２０〜３０ｍ",
+   "subtext": "A range of 120 to 130 m."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Woman",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "私 (with a stranger)",
+   "subtext": "He is courteous to a stranger."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "東洋人 = East Asian",
+   "subtext": "Avoid 'Oriental'; avoid saying 'Japanese' here."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Old Woman",
+   "addressee": "Jinguji",
+   "register_level": "refined",
+   "register_shift": null,
+   "idiom_or_pun": "はぐれてしまった",
+   "subtext": "She assumes he lost his friends."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "……いえ、まあそういう訳ではないのですが",
+   "subtext": "He lets her assumption stand without lying outright."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Woman",
+   "register_level": "polite, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "付け焼刃 = 'hastily sharpened blade'",
+   "subtext": "Idiom: knowledge crammed in a hurry."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Old Woman",
+   "addressee": "Jinguji",
+   "register_level": "refined",
+   "register_shift": null,
+   "idiom_or_pun": "古臭い",
+   "subtext": "She worries that worship out of habit sounds old-fashioned."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Old Woman",
+   "addressee": "Jinguji",
+   "register_level": "refined",
+   "register_shift": null,
+   "idiom_or_pun": "お祈りしてますね / ごきげんよう",
+   "subtext": "A kind parting: she prays that his friend turns up; elegant farewell."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

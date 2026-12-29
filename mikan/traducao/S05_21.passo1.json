@@ -1,0 +1,29 @@
+{
+ "summary": "Narrator Kumano. Short epilogue: he visits the underpass and gives Maeda a bag with two cartons of cigarettes as a small thank-you for his help. The last box is only filler.",
+ "tone_profile": "Kumano voice: plain, dry, brief.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "quiet, understated gratitude",
+   "pacing_hint": "two short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi), past tense.",
+  "The gift is two cartons of cigarettes in a bag, given to Maeda in the underpass, as thanks for helping the investigation.",
+  "Box 002 is filler (0123 4 in full-width digits), not game text."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ささやか = modest; no ceremony."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

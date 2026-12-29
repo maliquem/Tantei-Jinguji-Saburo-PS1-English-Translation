@@ -1,0 +1,79 @@
+{
+ "summary": "Inside the temple, Yono finds old people and children in agony, their bodies twisted, and deformed animals; the chief and Somchai catch him, and he is struck on the head mid-apology.",
+ "tone_profile": "Horror and shock, restrained: Yono is stunned, then caught; ends on a sudden blow.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "dread",
+   "pacing_hint": "slow, sensory, in the dark"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "020",
+   "mood": "horror, disbelief",
+   "pacing_hint": "slow reveal, then stunned fragments"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "027",
+   "mood": "confrontation, shock",
+   "pacing_hint": "quick, ending abruptly on the blow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first person.",
+  "The temple is filled with the voices of the sick: elderly and children, limbs unnaturally twisted, lying on simple floor beds; the animals are deformed (three-legged chicken, pig with a twisted spine).",
+  "The chief and Somchai appear behind him holding a candle; Somchai says Yono promised not to come here (this implies a promise made earlier off-screen; do not invent where).",
+  "Yono apologizes ('I didn't mean to break my promise… I saw you two on a walk and followed') and is struck on the head before finishing.",
+  "Yono is stunned to speechlessness (017); the last box is narration of the blow, not dialogue."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": "the voices",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "as his eyes adjust, he can see who is making the sounds (the sick people on the floor)"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "！？ = shocked question",
+   "subtext": "disbelief at the deformed animals; one '!?' in English"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono",
+   "register_level": "blunt, stern",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You promised you wouldn't come here': a rebuke, not a threat; the promise is the warning about the forbidden path"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "I (Yono)",
+   "addressee": "the chief and Somchai",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "約束を破るつもりはなかった = I didn't mean to break my promise",
+   "subtext": "his story (taking a walk and seeing them) is a half-truth; 026 trails off"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "すべて言い終わらないうちに = before I had finished",
+   "subtext": "the blow is not attributed to anyone; do not name who struck him"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

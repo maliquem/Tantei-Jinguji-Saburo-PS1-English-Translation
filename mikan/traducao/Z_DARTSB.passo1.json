@@ -1,0 +1,69 @@
+{
+ "summary": "Bar-side reactions to Jinguji's darts: praise for high scores, then increasingly alarmed pleas as his throws hit a doll; final menu lines.",
+ "tone_profile": "Kasumi's gentle politeness sliding into alarm; Jinguji's dry end lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "praise",
+   "pacing_hint": "gentle"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "008",
+   "mood": "rising alarm",
+   "pacing_hint": "comic escalation"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "012",
+   "mood": "menu",
+   "pacing_hint": "1 line"
+  }
+ ],
+ "invariants": [
+  "The bystander speaking in 「 」 is probably Kasumi (polite ですます); the source gives no speaker, so Kasumi vs Manami is not certain.",
+  "The doll is a gift from a customer (007): Jinguji's darts keep hitting it.",
+  "009 and 012 are Jinguji's own words/thoughts (fixed ⇒).",
+  "{num} = score, filled in by the game; keep it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kasumi (probable)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あんな小さなもの = something so small (the bullseye)",
+   "subtext": null
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kasumi (probable)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "{num}点 follows a poor throw: consoling"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kasumi (probable)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "なるべくなら = if you possibly can",
+   "subtext": "dry understatement: he keeps missing the board"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kasumi (probable)",
+   "addressee": "Jinguji",
+   "register_level": "polite to shrill",
+   "register_shift": null,
+   "idiom_or_pun": "いい加減にして = enough already",
+   "subtext": "comic breaking point"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

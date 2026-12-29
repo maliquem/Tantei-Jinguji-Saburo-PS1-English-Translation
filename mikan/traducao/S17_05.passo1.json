@@ -1,0 +1,29 @@
+{
+ "summary": "Narrator: Yono. Leaving the hospital in cold rain, he feels Ikegami's death anew. Ironically the two unfinished reports Ikegami left behind are becoming his main support in getting past the loss. The rain keeps falling.",
+ "tone_profile": "Quiet, grieving, resolute; short reflective sentences",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "grief with growing resolve",
+   "pacing_hint": "slow, closing image of the rain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono; it is raining when he leaves the hospital.",
+  "Ikegami is dead; the 'two reports' are his unfinished works (遺稿).",
+  "Box 005 is filler (all digits) and is ignored."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the two posthumous reports",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "002 to 003 is one sentence: ironically the reports have become a great support to overcome Ikegami's death; Yono is only now noticing it himself (自分自身)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

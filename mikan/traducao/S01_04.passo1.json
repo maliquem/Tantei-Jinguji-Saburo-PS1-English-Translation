@@ -1,0 +1,331 @@
+{
+ "summary": "Jinguji comes into the office, where Youko is already in; he browses objects, chats with her, and handles an odd airmail from Ikegami containing a locker-type key and a note asking him to keep it for a while.",
+ "tone_profile": "Jinguji's dry, self-mocking first-person narration: short sentences, smoking jokes, idle boredom. Youko is warm and gently teasing, polite. A faint unease about the letter, kept low-key.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "idle, routine",
+   "pacing_hint": "short, scene-setting; menu labels"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "019",
+   "mood": "wry, self-mocking",
+   "pacing_hint": "quick one-liners (empty pack, pull tab, notebook)"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "027",
+   "mood": "dry, mildly curious",
+   "pacing_hint": "item descriptions, brief"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "063",
+   "mood": "bored, fond of Youko, self-mocking",
+   "pacing_hint": "independent look-at boxes, 1 to 4 lines each; 043-044 is Youko's entrance"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "077",
+   "mood": "puzzled, then uneasy",
+   "pacing_hint": "dialogue with Youko to identify Ikegami, then decision to keep the letter"
+  },
+  {
+   "start_line_id": "078",
+   "end_line_id": "092",
+   "mood": "puzzled, slightly suspicious",
+   "pacing_hint": "slow, detail by detail"
+  },
+  {
+   "start_line_id": "093",
+   "end_line_id": "108",
+   "mood": "light, teasing, domestic",
+   "pacing_hint": "banter with Youko, each branch separate"
+  },
+  {
+   "start_line_id": "109",
+   "end_line_id": "122",
+   "mood": "idle, self-mocking",
+   "pacing_hint": "cigarette variants; 117-119 is a comic interrupt"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺): first person, past or present as the voice dictates, never 'we'. Youko is 洋子君 in his narration: 'Youko'.",
+  "Youko calls him 先生 = 'Boss' in every line; he calls her 'Youko' to her face.",
+  "Youko is the office's only employee; she was already in when he arrived (door unlocked); she cleans every morning but has not yet today.",
+  "Jinguji came back from the bar overnight (朝帰り): Youko is used to it, and he pretends not to notice her disapproving look.",
+  "The airmail has his office address, the name on it is the English text 'MR / Saburo.Jinguji' (envelope spelling, reproduce as written), unfamiliar stamps, no return address, a key wrapped in paper (probably a coin locker key), and one scribbled note. Weight about a 500-yen coin.",
+  "The note: 'Hold this for me for a while.' signed 池上. Jinguji does NOT recognize the surname Ikegami until Youko mentions the oden vendor at Central Park; then he realizes it is Gami. Order matters: 088 (puzzled) comes before 071 (recognition) only on the branch where he has not talked to Youko.",
+  "He decides to keep the letter and locks it in his desk drawer; he cannot do anything about it and Ikegami may come himself to collect the key.",
+  "Money: office is broke, no work; 洋子 wants a new file cabinet and a new fridge but they cannot afford them.",
+  "Pull tab is 'pull tab' (old-style detachable one); inventory shows a count {num}: keep {num} once in box 017.",
+  "Item inventory format 'Name: description' with a colon; menu verbs/targets already fixed (⇒): Ashtray, Desk, Coffee Maker, Phone, Youko, Pull Tab; do not change.",
+  "Boxes 109 and 114 are already ⇒ 'I lit a cigarette.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "I (Jinguji) noticed the entrance was unlocked",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the unlocked door is how he deduces Youko is already in"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "燃えるゴミ = 'burnable trash' (Japanese refuse sorting); 分別 = sorting waste",
+   "subtext": "mock-serious justification for pocketing the pull tab instead of throwing it out"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "the pull tab",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "{num}個 = count of tabs, game fills the number",
+   "subtext": "just rubbish, wry"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "women in general",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry aside; line 024 shows Youko peeking over his shoulder at the mailer, so it is a joke at her expense, taken in stride"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she is leaning over his shoulder; he is holding the direct mail"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "the coffee maker",
+   "addressee": null,
+   "register_level": "casual narration",
+   "register_shift": null,
+   "idiom_or_pun": "コイツ = 'this guy', personifying the machine",
+   "subtext": "it is the only thing in the office that is always busy"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お帰りでしたか = 'you're back?' (she did not hear him come in)",
+   "subtext": "mild, gentle: she knows he was out all night"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さん = Kuma (Inspector Kumano); he is thinking of ringing him just to kill time"
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Youko's face",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "朝帰り = coming home in the morning after a night out",
+   "subtext": "she disapproves quietly; he pretends not to see it"
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "Youko",
+   "register_level": "casual, with 君",
+   "register_shift": null,
+   "idiom_or_pun": "心当たり = any idea who",
+   "subtext": "君 is the boss to a subordinate, warm: no honorific in English"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she gives Ikegami as 'a friend of yours' using 池上さん: 'Mr. Ikegami'; she is trying to jog his memory and trails off at the end"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ガミさん = nickname 'Gami'",
+   "subtext": "he only ever called him Gami, so the surname meant nothing: 'Right, Gami. Come to think of it, that was his name.'"
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "指示通りに = as the note asked",
+   "subtext": "the instruction is the note's request to hold the key"
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "…それに、 is a trailing 'and besides,' that continues in 075",
+   "subtext": "075 本人 = Ikegami himself; he may turn up to collect the key"
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "心に引っかかる何か = a vague unease he forces himself to suppress; he locks the letter away"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "the envelope",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＭＲ / Ｓａｂｕｒｏ．Ｊｉｎｇｕｊｉ = the envelope's own romanization, with a single u and a period",
+   "subtext": "copy as printed; do not 'correct' it to the locked spelling"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "the envelope",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "500円玉 = 500-yen coin",
+   "subtext": "stamps he has never seen: foreign, unnamed; do not name a country"
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "the key",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "コインロッカー = coin locker",
+   "subtext": "he only guesses ('probably') it is a coin locker key"
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Ikegami (writer of the note)",
+   "addressee": "Jinguji",
+   "register_level": "blunt imperative, between friends",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "signed with the surname, so Jinguji does not connect it to Gami at first"
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he notices something in the ashtray: a pull tab (the object that can be taken)"
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ごゆっくりですね = 'taking your time, aren't you'",
+   "subtext": "gentle sarcasm about how late/slowly he is starting the day"
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "explains his unhurried start: no jobs; 096 is a rueful question with an obvious answer"
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "体を起こして = sitting up from slouching",
+   "subtext": "five postcards and two sealed letters; the postcards are all direct mail"
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gentle dry joke: ads are useless when there is no income to buy anything; 104 he concedes"
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks knowing the answer is no; trails off"
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "silence, no reply: he cannot afford any of it"
+  },
+  {
+   "line_id": "117",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the line breaks off mid-gesture (…) because Youko cuts in with 118; keep it unfinished"
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "kind scolding, never shrill; 'Boss'"
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "うまい = 'tastes good'",
+   "subtext": "enjoys it out of spite; 122 he cannot quit"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

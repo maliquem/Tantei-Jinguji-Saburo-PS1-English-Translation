@@ -1,0 +1,126 @@
+{
+ "summary": "Bar Cecilia, inside. First visit: the hostess who greets him turns out to be the madam, Miyuki. Second visit (he was thrown out before): he apologises with flattery, she relents and fetches Marlboros. He then gathers what he needs, mulls it over, and the madam flirts with him. Leaving, he thinks everything is connected and only Austria remains.",
+ "tone_profile": "Dry narration; the madam is breezy, flirtatious and bossy; Jinguji is smooth with her, curt when alone.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "wary, then relieved",
+   "pacing_hint": "arrival (two states) and making up"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0062",
+   "mood": "practical",
+   "pacing_hint": "cigarettes, smoking lines, menu boxes, deduction trigger"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0083",
+   "mood": "observational, then closing",
+   "pacing_hint": "interior, lamp, leaving"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0098",
+   "mood": "comic",
+   "pacing_hint": "talking to the madam"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "The hostess labelled 'hostess' in 0001 and 0003 is Miyuki, the madam (labelled 'Mama' later); the same person.",
+  "Second state 0006-0013: she is annoyed he is back, then softens and admits she was a bit childish to get angry. What he did earlier is not stated here; do not add it.",
+  "0009: his apology flatters her ('a beautiful woman like you made me float'); 0010 asks for one more chance to talk.",
+  "0016-0022: his pack is empty; she fetches Marlboros.",
+  "0026-0027: he cannot come back tomorrow; time is short.",
+  "0059: the deduction trigger is about what the madam told him; her story is not in this group, do not invent it.",
+  "0064-0065: this club is by far the largest he has visited; Mutsumi's ability to live in such a building may come from working at a big club.",
+  "0080-0081: 'everything is connected now; only the showdown in Austria remains.'",
+  "0087-0095: she flirts, asks if he is single, says to ask about her too, and becomes his fan; he deflects with short answers."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とうが立った = past her prime",
+   "subtext": "unkind but dry"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Miyuki",
+   "addressee": "Jinguji",
+   "register_level": "breezy hostess-speak",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "the madam",
+   "register_level": "smooth, polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "舞い上がる = float, get carried away",
+   "subtext": "flattery as a lie to smooth things over"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "the madam",
+   "addressee": "Jinguji",
+   "register_level": "casual, softening",
+   "register_shift": null,
+   "idiom_or_pun": "大人げない = childish",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "the madam",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そうそうに = hurried, cut short",
+   "subtext": null
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "implies her imposing presence; he lacks the nerve to say it"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "the madam",
+   "addressee": "Jinguji",
+   "register_level": "flirty",
+   "register_shift": null,
+   "idiom_or_pun": "渋い = suave, mature-cool",
+   "subtext": null
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "the madam",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she feels he only asks about Mutsumi"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,469 @@
+{
+ "summary": "Evening at the office after Shouka's news and the Nirasaki shock. Branch-heavy scene: Youko's greeting, smoking lines, a 'think it over' menu whose text depends on which leads Jinguji has already followed (Karasuhama's club tip, the Function club, the search of Nirasaki's room, the taxi, Asami Wharf), a room look, and a long menu where Jinguji asks Youko for her day's report (street canvassing, Miyoshi on the new handgun, Joutou Taxi, tailing Nirasaki, Asami Wharf, the port office). Key reasoning at 0067-0081: the 'Nirasaki' in Austria versus the Nirasaki he knows.",
+ "tone_profile": "Dry first-person narration, tired and focused; warm, plain office banter with Youko (polite on her side, gentle thanks on his); the thinking menu is clipped, deductive prose.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0050",
+   "mood": "quiet, tired",
+   "pacing_hint": "Youko's greeting by branch, smoking lines, notebook, items"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0081",
+   "mood": "tense, restless",
+   "pacing_hint": "review of the case; he goes out for air; the Austria/Nirasaki puzzle"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0319",
+   "mood": "deductive, plodding",
+   "pacing_hint": "thinking menu: the next lead by branch; text is the same facts repeated"
+  },
+  {
+   "start_line_id": "0320",
+   "end_line_id": "0366",
+   "mood": "quiet, sentimental",
+   "pacing_hint": "save menu, quiet night in the office, Youko look and talk"
+  },
+  {
+   "start_line_id": "0367",
+   "end_line_id": "0458",
+   "mood": "dutiful, mildly comic",
+   "pacing_hint": "reports from Youko, one per task; each ends 'Good work'"
+  },
+  {
+   "start_line_id": "0459",
+   "end_line_id": "0609",
+   "mood": "warm",
+   "pacing_hint": "Youko look/talk lines and repeats of earlier reports"
+  }
+ ],
+ "invariants": [
+  "Each branch stands alone: do not assume he has already searched Nirasaki's room, met Karasuhama or been to Function unless that box says so.",
+  "Katakana ニラサキ = the name Shouka gave (Nirasaki, from Austria); kanji 韮崎 = the yakuza. In English both are Nirasaki. 0067-0081 is Jinguji's open guess that there may be two men; it must stay a question (0072 '…?'), never a fact.",
+  "0068: Nirasaki once called Shouka 'his woman'; 0070: Imaizumi introduced Nirasaki to Jinguji on the very day Shouka left; 0071: while Shouka was being pushed in Austria, Nirasaki stood facing Jinguji in Tokyo over the attack on Masataka.",
+  "Karasuhama gave a vague tip (‘Fashion’ or ‘Passion’?) about a Shinjuku club for Europeans: the club is Function (0097, 0107). Keep the shaky 'Fashion/Passion' wording; the real name is Function.",
+  "At Function a regular girl told Jinguji of a Fulkian called 'the Postman' (David), friendly with a Japanese; she promised to show his photo next time (0120-0124). Nirasaki's room memo has 'Function' and 'David' (0131-0132).",
+  "Youko's reports, by task: street canvass near the Great Guard (nothing); Miyoshi: new handgun has a titanium grip, a baked-on finish with a special gloss, titanium for a lower center of gravity and better accuracy, partly like a Tokarev (0396-0404); Joutou Taxi refused to give Nirasaki's destination, she gave a made-up reason (0408-0414); she tailed Nirasaki from the Meiji-gumi office to Hanazono Shrine and lost him (0420-0425); fishermen at Asami Wharf saw a man like Nirasaki and a European man, probably David; one saw Nirasaki meeting a Japanese man in a suit, not David (0441-0445); the port office gave her a hard time and only confirmed Fulkians come (0451-0455).",
+  "0494-0497: he will tell Imaizumi before Kuma (the police), out of respect for the Meiji-gumi and Imaizumi's face, and leave Nirasaki to Imaizumi for now.",
+  "Youko calls Jinguji 'Boss', Jinguji calls her Youko; she calls Shouka 'Shouka' (no -chan)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka and Shouka are far away, leaning on each other."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The pieces connect, but what Nirasaki is after is still unknown."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "廻っている = everything revolves around him",
+   "subtext": "Includes Masataka's earlier attack (Isozaki, ordered by Nirasaki)."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "風に当たって来る = going out for some air",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勘を取り戻す = get his feel for the work back",
+   "subtext": "After the break caused by Shouka's affair, he and Youko are back on the new handgun case."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Nirasaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自分の女 = my woman",
+   "subtext": "Nirasaki's own possessive claim over Shouka; keep the edge."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "普通なら…… = in the normal case (it would be settled)",
+   "subtext": "Trailing off sets up the objection in 0070-0071."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "対峙 = faced off",
+   "subtext": "Nirasaki was in front of Jinguji, in Tokyo, over Masataka's attack."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A real question: the Nirasaki in Austria and the one in Shinjuku may be different men. Do not answer it."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一枚噛んでいる = has a hand in it",
+   "subtext": "The Shinjuku Nirasaki's attitude suggests he is involved somehow."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腹に何かを持っている = is hiding something",
+   "subtext": "Not hostile talk; a hunch."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「オーストリアのニラサキ」とやら = this so-called 'Nirasaki of Austria'",
+   "subtext": "とやら = dismissive; the name in katakana, the sound only."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A working hypothesis: another 'Nirasaki', not 'that' Nirasaki but closely tied to him."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Karasuhama",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "だか…だか = or something (can't remember which)",
+   "subtext": "The tip is shaky; 心もとない = unreliable."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "girl at Function (reported)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "日本人と懇意な = on good terms with a Japanese",
+   "subtext": "'Postman' is the name he uses; the Japanese is not identified."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "臭い = fishy, suspicious",
+   "subtext": null
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "偶然で片付けるにはよくできすぎている = too neat to write off as chance",
+   "subtext": null
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Push this one line as far as it will go."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nirasaki took a taxi on the night he was tailed; the company and plate are known."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不審に思われこそすれ = would only draw suspicion",
+   "subtext": null
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Kuma",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": "Kuma the police detective is checking the taxi's destination from Jinguji's notes."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一丁 = one gun (counter)",
+   "subtext": "Nirasaki may have bought more than one, and may be selling."
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "くんだり = all the way out to (slightly dismissive)",
+   "subtext": "Why would Nirasaki go all the way to Asami Wharf?"
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "柄にもなく = out of character",
+   "subtext": "Wry about turning sentimental."
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お疲れさん = good work / thanks for your trouble",
+   "subtext": "Stock thanks to a colleague; also at 0379, 0391 etc."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "安月給 = low pay",
+   "subtext": "Guilt: Youko works hard for little."
+  },
+  {
+   "line_id": "0349",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "空の上 = still up in the sky",
+   "subtext": "Masataka is on the flight to Austria; Youko says 'Masataka'."
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん = Shouka-chan",
+   "subtext": "Write 'Shouka', no -chan."
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Glad Shouka woke up, but the name Nirasaki Yuuichi worries her."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "韮崎祐一 in kanji = the name as Jinguji knows it",
+   "subtext": null
+  },
+  {
+   "line_id": "0361",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "要領を得なかった = was evasive, got nowhere",
+   "subtext": "Nirasaki answered vaguely; only his hostility was clear."
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "悪い予感 = a bad feeling",
+   "subtext": null
+  },
+  {
+   "line_id": "0373",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "汚名を着せた = branded him a dealer / slandered",
+   "subtext": "The angry person felt falsely accused of being a gun dealer."
+  },
+  {
+   "line_id": "0376",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He regrets not giving her safer, more concrete orders."
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "大ガード = the Great Guard (rail underpass)",
+   "subtext": "First mention in the scene: the Great Guard underpass."
+  },
+  {
+   "line_id": "0399",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "焼き付け = baked-on (heat-set) finish",
+   "subtext": "Gives a distinctive gloss."
+  },
+  {
+   "line_id": "0404",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "トカレフ = Tokarev",
+   "subtext": "The new handgun resembles an older Tokarev in other parts."
+  },
+  {
+   "line_id": "0410",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "適当な理由 = an invented excuse",
+   "subtext": "She said she wanted the contact details of someone who had helped her in passing."
+  },
+  {
+   "line_id": "0421",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "わざと顔を合わせました = I ran into him on purpose",
+   "subtext": "A deliberate 'chance' meeting to size him up; ordinary greetings only."
+  },
+  {
+   "line_id": "0427",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shrine has more than one exit, so watching it surely is riskier."
+  },
+  {
+   "line_id": "0441",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A fisherman saw Nirasaki with someone who was not David."
+  },
+  {
+   "line_id": "0443",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "スーツ姿の日本人男性 = a Japanese man in a suit",
+   "subtext": "Unidentified; the oddness of a suit at a port is the memorable part. Do not guess who."
+  },
+  {
+   "line_id": "0457",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの男 = that man (the port office clerk)",
+   "subtext": "He means the official she dealt with; anyone would have got the same treatment."
+  },
+  {
+   "line_id": "0495",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察に通報 = report to the police (Kuma)",
+   "subtext": "Telling the police first would shame the Meiji-gumi."
+  },
+  {
+   "line_id": "0496",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "メンツ = face, honor",
+   "subtext": "Imaizumi's standing among his own."
+  },
+  {
+   "line_id": "0501",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "怒られる = get scolded",
+   "subtext": "A joke; 0503 'Hee hee, I'm only joking.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

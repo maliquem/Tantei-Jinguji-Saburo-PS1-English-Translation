@@ -1,0 +1,62 @@
+{
+ "summary": "A long climb. They have walked for hours without seeing Iwatani. Anxiety grows. Youko notes the sun is high and light filters through the trees; Alfred curses that nobody is in sight; Jinguji says the worst must be avoided; Masataka complains it is hard going but promises to keep up. The last box is an empty target label.",
+ "tone_profile": "Tight, repetitive, tired; the path itself is a character. Short lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "weary, anxious",
+   "pacing_hint": "long walking narration"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0010",
+   "mood": "tense, short",
+   "pacing_hint": "brief exchanges; encouragement"
+  }
+ ],
+ "invariants": [
+  "The worst case must be avoided at all costs; Jinguji does not spell it out (Mutsumi's death): keep vague.",
+  "They are still climbing without a break; no sight of Iwatani yet.",
+  "Box 0011 is an empty target label: nothing to translate; leave it empty."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "折れても折れても = the path keeps bending/turning (折れる of a road), not breaking",
+   "subtext": "The road turns again and again and always shows more ahead"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The worst case' is left unnamed: Mutsumi killed (or Iwatani's suicide); keep it unnamed"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Masataka",
+   "addressee": "the group",
+   "register_level": "casual-polite, sloppy (さっきっから)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Complaint, not refusal"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "Masataka",
+   "register_level": "firm, kind, わ",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She encourages him"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

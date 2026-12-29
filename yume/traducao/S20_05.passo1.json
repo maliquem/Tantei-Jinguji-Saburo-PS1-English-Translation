@@ -1,0 +1,63 @@
+{
+ "summary": "In Front of Alta, at the big screen plaza in Shinjuku. Jinguji's head swirls with fragments: the PCD maker, the staged murder-suicide, Yuka's disappearance. He watches the morning crowd and chooses a destination; Shinjuku West Exit leads toward Bun'ei University.",
+ "tone_profile": "Jinguji observing the crowd with weary irony; the plaza is a quiet, indifferent backdrop.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "distracted, observant",
+   "pacing_hint": "slow looks"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "094",
+   "mood": "impatient",
+   "pacing_hint": "cigarette routine, then choices"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense.",
+  "Morning, early; many salarymen (022).",
+  "'the person who made PCD' (000, 人間) stays gender-neutral.",
+  "West Exit: 'from the West Exit you can go to Bun'ei University' (078): do not say by train or by car; in S20_09 he arrives by his Mini."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "three fragments listed as a staccato triad; the maker is just 'the person who made PCD'"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the groups of salarymen and students",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "羨ましそうに: they look enviously at the people waiting to meet friends while hurrying to work or class"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "これでも = 'even so'",
+   "subtext": "mild irony: from this slice alone the country looks happy, whatever else is going on"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "the crowd",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ＢＧＭ = background music",
+   "subtext": "the crowd noise as strange background music"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

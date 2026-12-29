@@ -1,0 +1,36 @@
+{
+ "summary": "After a successful deduction, Jinguji praises the player's reasoning, insight and observation and says he looks forward to meeting again.",
+ "tone_profile": "Warm, wry, proud.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "warm, proud",
+   "pacing_hint": "closing praise"
+  }
+ ],
+ "invariants": [
+  "Pure sign-off praise to the player; no new facts."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ほれぼれするような芸術的な推理' = admiring, work-of-art deduction."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブイブイ言わせる",
+   "subtext": "1990s slang: strut your stuff, make a splash. Friendly, not aggressive."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,56 @@
+{
+ "summary": "Jinguji arrives at Namamugi Police Hospital at night to see Kumano. He looks over the lit windows, the ambulances and the dark entrance, smokes (or buys a pack) to steady himself, and steps inside, wanting to clear his worries quickly.",
+ "tone_profile": "Jinguji narrating: dry, tired, anxious under control; plain observations of a hospital at night.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "tense, observant",
+   "pacing_hint": "still description of the hospital at night"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "023",
+   "mood": "steadying himself",
+   "pacing_hint": "vending machine, cigarette, rough focus"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "057",
+   "mood": "routine item text",
+   "pacing_hint": "menu descriptions; no phones in a hospital"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "062",
+   "mood": "resolute",
+   "pacing_hint": "decision to go in"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He has come because Kumano phoned from the hospital; he does not know yet who is hurt.",
+  "Hospital is the Namamugi Police Hospital; the entrance sign says so.",
+  "Phone use is forbidden in a hospital; the phone was off for the stakeout anyway."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits his head isn't ready to switch over to the new situation."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "だが、その張り込み中熊さんは……",
+   "subtext": "'But during that stakeout, Kuma…' unfinished: do not say what happened."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

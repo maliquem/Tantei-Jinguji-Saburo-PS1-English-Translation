@@ -1,0 +1,73 @@
+{
+ "summary": "Saburo Jinguji Edition: Jinguji tests the player, then tells the case. The novelist Reiji Nashimoto was shot dead in his workroom at a holiday villa, from the lodge opposite. Three magazine editors are suspects.",
+ "tone_profile": "Casebook host, confident and a little challenging; the case narration is flat and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "confident, teasing",
+   "pacing_hint": "title and challenge to the player"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "015",
+   "mood": "flat",
+   "pacing_hint": "the facts of the case in short sentences"
+  }
+ ],
+ "invariants": [
+  "000: Mystery Casebook, Saburo Jinguji Edition. 001-005 are Jinguji speaking to the player (quoted); 006-015 are narration (no quotes).",
+  "Victim: Reiji Nashimoto (007 梨元; 009 梨本 is a typo, same man), a novelist, writing in his own workroom. Found dead with a bullet wound in the head, instantly.",
+  "Time of the crime: between 6 and 9 pm. Shot from the lodge across from the villa; the gun was found in the ceiling space of the lodge's second floor.",
+  "The lodge was a waiting room for people who work with Nashimoto. Three suspects, all from magazine companies, there to collect his manuscript.",
+  "Quotes: many boxes lack the closing mark in the original; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "実力を試す = test your skill",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mild challenge"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "梨本 = typo for 梨元; 即死状態 = died on the spot",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "天井裏 = the space above the ceiling (attic space)",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "待合所 = waiting room for his business contacts",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

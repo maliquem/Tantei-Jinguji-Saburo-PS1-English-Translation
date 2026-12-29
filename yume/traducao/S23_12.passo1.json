@@ -1,0 +1,245 @@
+{
+ "summary": "At the agency, Jinguji comes back and they compare findings. He saw Masuda, whose alibi holds, and Oomori, who denied knowing Kawashima yet asked 'What about that man?' without being told he was a man. Youko reports the Pub Azami photo; when she shows it he recognises Oomori next to Kawashima. The phone rings: Miki says their home has been burgled and something terrible happened; Jinguji rushes there while Youko waits at the office.",
+ "tone_profile": "Dry, clipped deduction from Jinguji; Youko attentive and a little stunned. A shock, then urgency when Miki calls, then Youko's worry for Miki.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "quiet anticipation",
+   "pacing_hint": "short observations while the phone rings"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "126",
+   "mood": "analytical, suspicious",
+   "pacing_hint": "measured exchange; Jinguji lays out his reasoning"
+  },
+  {
+   "start_line_id": "127",
+   "end_line_id": "228",
+   "mood": "alarm, worry",
+   "pacing_hint": "photo shock, then a fast, breathless phone call"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko, past tense. 先生 = Jinguji ('the boss' in narration, 'Boss' in her speech). Jinguji calls her Youko; Youko calls Miki 'Miki' (美貴ちゃん, no -chan).",
+  "Masuda (Yuka's friend; Youko met her in the library) has an alibi Jinguji confirmed; she told him Yuka said she would consult Oomori about Kawashima. Oomori told him she does not know Kawashima.",
+  "Oomori's slip: she asked 'What about that man?' (その男が何か) although Jinguji never said Kawashima was a man. Jinguji admits it could be chance (1 in 2). The word 'man' must appear in her quote and in his remark.",
+  "Oomori is the associate professor of Yuka's lab (助教授). Youko has never met her.",
+  "Jinguji's conditions for the culprit: knows the Yuka-Kawashima link, has chemistry knowledge, and is a woman. Oomori matches. He does not say she is the culprit with certainty.",
+  "The woman in the photo is Kyouko Oomori and the man beside her is Kawashima (207-208). Youko learns the woman's identity from Jinguji.",
+  "Miki's call: she came home and someone was in her sister's room; the person fled; she has called the police; she says something terrible happened (not explained). Sets up S24_00.",
+  "Date: evening of April 21 (Youko greets Miki with 'good evening').",
+  "Phone greeting must read the same as other phone greetings of the agency: 'Hello, Jinguji Detective Agency.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'由香の研究所の助教授' = the associate professor in Yuka's lab"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "でしたっけ = unsure of the name",
+   "subtext": "She has never met Oomori and is not sure of the name"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She bothers me' = suspicion, not attraction"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Masuda",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "裏を取る = verify (he checked her alibi)",
+   "subtext": null
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Yuka said it; Masuda reported it",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka said she would consult Oomori about Kawashima, so Oomori should know him"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Masuda or Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One of the two is lying"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Masuda (would have no gain)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If she were lying, she would not have told us about Kawashima in the first place"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "cool, polite (in her original line)",
+   "register_shift": null,
+   "idiom_or_pun": "その男が何か？ = 'What about that man?' The noun 男 is the clue",
+   "subtext": "Keep 'that man' (not 'him'): it reveals she knew the sex; see 064"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I never said he was a man'"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "２分の１の確率 = 50 percent: man or woman",
+   "subtext": "He allows chance, but is not convinced"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "真犯人 = the real culprit",
+   "subtext": "'I'm not saying Oomori is the culprit, but she knows something'"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "藪の中 = idiom: the truth is hidden/unclear",
+   "subtext": null
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "怪しい女性 = a suspicious woman she found (the woman in the photo, not yet shown)"
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "the real culprit (hypothesis)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two options: a girlfriend, or the culprit watching Kawashima"
+  },
+  {
+   "line_id": "117",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lied about not knowing Kawashima; the photo proves she knew him"
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Miki's home",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "泥棒 = burglar; she is shocked"
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "気が動転する = be flustered",
+   "subtext": "Youko senses something worse than a burglary"
+  },
+  {
+   "line_id": "206",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What's wrong?' (not 'Can I help you?')"
+  },
+  {
+   "line_id": "207",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognises the woman as Kyouko Oomori and the man next to her as Kawashima"
+  },
+  {
+   "line_id": "212",
+   "resolved_subject": "Miki (on the phone)",
+   "addressee": "Youko",
+   "register_level": "polite, breathless",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "電話の声 until she names herself"
+  },
+  {
+   "line_id": "214",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, panicked",
+   "register_shift": "stammers",
+   "idiom_or_pun": "うち = our home",
+   "subtext": null
+  },
+  {
+   "line_id": "219",
+   "resolved_subject": "someone (unknown)",
+   "addressee": "Youko",
+   "register_level": "casual with Youko",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん = my sister (not 'Sis' here)",
+   "subtext": "'Someone was in my sister's room'; no sex given"
+  },
+  {
+   "line_id": "225",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual, shaken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Something terrible happened' is not explained; Youko wonders in 228"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

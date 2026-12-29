@@ -1,0 +1,63 @@
+{
+ "summary": "Jinguji (narrator) goes into his private room; he knows time is running out for Yuka but lingers. The player can look at the room, window, desk; get cigarettes (Marlboro spare pack); then leave to the office.",
+ "tone_profile": "Jinguji dry and self-reproaching; a man who knows he should be moving; comfort versus urgency.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "uneasy comfort, self-reproach",
+   "pacing_hint": "short, reflective looks"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "083",
+   "mood": "restless",
+   "pacing_hint": "cigarette beats are routine; the exit is brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense; Yuka's time limit pushes everything.",
+  "Last night he drank brandy alone to celebrate Murooka's arrest (022); the glass is still on the desk.",
+  "Yodobashi Police Station is visible far off among the buildings (013).",
+  "036-037 'the conjecture I worked out earlier' = his reasoning after Kumano's report: someone who knew Yuka and Kawashima."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "……などと言って = 'not that I can afford to be calm'",
+   "subtext": "self-correction in the same breath"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Yodobashi Police Station",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "seen from the window, among the entertainment district below the distant towers"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "nothing crosses his mind: empty, not calm"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he celebrated Murooka's arrest alone the night before, a celebration that now looks premature"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

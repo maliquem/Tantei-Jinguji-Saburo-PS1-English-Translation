@@ -1,0 +1,37 @@
+{
+ "summary": "Placeholder test text (the resumo marks SC14_55 as provisional): a 'Who is the culprit?' menu with options Extroverted and Introverted, filler lines (どうたら / こうたら), 'question text', 'option' x2 and 'Well… comment'. No story content.",
+ "tone_profile": "None; development filler.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "neutral",
+   "pacing_hint": "test strings only"
+  }
+ ],
+ "invariants": [
+  "This block is test text, not part of the story: translate by sense only, as filler (どうたら / こうたら = 'this and that'; 問題 = 'Question'; 選択肢 = Option; コメント = Comment).",
+  "Dedução 0009 and 0010 are both ⇒ Option (prepared). Do not invent story."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Developer placeholder",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どうたら こうたら",
+   "subtext": "Colloquial 'this and that / blah blah': dummy text."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Let's see… (comment)': the word コメント is a literal placeholder for a comment."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,113 @@
+{
+ "summary": "Jinguji narrates. Ishizuka offers Jinguji a cigarette and lights it. Jinguji asks how he found the place. Ishizuka explains: Murooka's testimony about money showed the maker was not after profit. Investigating Oomori he found her past: years in a mental hospital, an abnormal attitude to drugs, tied to her father Murai, an ex-cop who used drugs; Noda, who admired Murai as a boy, is also his victim and spent years looking after Oomori. Ishizuka will not excuse it, tells Jinguji to go.",
+ "tone_profile": "Ishizuka: low, contemptuous, short, then unexpectedly human. Jinguji quiet.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "tense calm",
+   "pacing_hint": "a cigarette, a question"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "031",
+   "mood": "analytic, cold",
+   "pacing_hint": "the reasoning about the maker; Oomori's past; the father"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "043",
+   "mood": "bitter, sympathetic",
+   "pacing_hint": "Noda; Ishizuka breaks off"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "049",
+   "mood": "quiet",
+   "pacing_hint": "dismissal; Jinguji's reflection"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Ishizuka explains why the maker's aim was not money.",
+  "Murooka is the PCD broker; no direct dealing with the maker, so the maker could not check his books (010-012).",
+  "007-020: say 'the maker'/'whoever made it', no pronoun; from 021 it is Oomori (a woman, now known).",
+  "Oomori's past: a mental breakdown and years in a hospital; after discharge an abnormal feeling about drugs (023-024). Her father Tetsuji Murai (ex-policeman) started it; her anger turned on drugs themselves (028-030).",
+  "Noda was a child who admired Murai; years nursing Oomori followed (037): the subject of 037 is Noda, but keep it light.",
+  "Ishizuka does not forgive the act (039); 040 'Detective… you…' breaks off."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": "the maker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'To protect their position they might overlook such petty cheating': the idea he rejects (015)"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴の父親がすべての元凶 = 'her father is the root of it all'; 奴 = Oomori"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda is called a victim of Murai, not named as a culprit here"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'seeing Murai he longed to be a cop': Murai was Noda's idol; do not say how Noda knew him"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm not so decent a man that I can look away from what he did'; the 'act' is Noda's"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": "rough, tender",
+   "register_shift": "starts to say something personal then cuts off: ふっ…何でもねえ",
+   "idiom_or_pun": null,
+   "subtext": "'Detective… you…' / 'Never mind'"
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここはいい = 'I'll handle this (Oomori); go'"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ishizuka's smile carried an old sadness; hint of Ishizuka's own past, unexplained"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

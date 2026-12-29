@@ -1,0 +1,95 @@
+{
+ "summary": "Miki narrates. Turning around she finds the opposite wall and the door plastered with photos of Noda and Oomori as a couple. Shocked, she calls Jinguji's cell phone; he is relieved and frightened for her; she is cut off mid-sentence and turns toward a voice.",
+ "tone_profile": "Miki: stunned, shaken, hurt; short broken lines and long ellipses; fear for herself and anger at Noda for letting her trust him. Jinguji (phone): clipped, sudden, protective.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "030",
+   "mood": "stunned, horrified",
+   "pacing_hint": "long silences; the discovery builds line by line"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "067",
+   "mood": "panicked, betrayed",
+   "pacing_hint": "short thoughts; the card is thrown to the floor"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "091",
+   "mood": "urgent, fearful",
+   "pacing_hint": "phone call; trembling fingers, ellipses; Jinguji's short commands"
+  },
+  {
+   "start_line_id": "092",
+   "end_line_id": "092",
+   "mood": "dread",
+   "pacing_hint": "one line"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The photos show Noda and Oomori as lovers; some date from years ago, some from very recently; Oomori alone also appears.",
+  "Miki knows Oomori as the woman the case is about; she calls her bare 'Oomori', hostile and shaken. Noda is a police officer who was apparently pursuing Oomori: that is why the photos shock her.",
+  "Oomori and Noda: she says it is a relationship deeper than acquaintance; no talk of crime or complicity beyond her own confusion.",
+  "Jinguji's cell phone number is in her notebook.",
+  "On the phone Jinguji fears Noda (he) has caught her; she says she broke in by deceiving the landlord; he orders her out at once; she begins 'Noda and that Oomori woman...' and is cut off.",
+  "Line 092: she turns toward the voice, still holding the receiver."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "015",
+   "resolved_subject": "the couple in the photo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "bare surname 大森 with no honorific, a hostile register compared with 野田さん",
+   "idiom_or_pun": null,
+   "subtext": "She still honours Noda with さん but not Oomori: contempt for Oomori, bewilderment about Noda."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He was chasing Oomori' = as a policeman he appeared to be pursuing her; this is why the photos shatter her trust."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He cared about my sister' refers to his apparent concern for Yuka's disappearance."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual, tense",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answers the phone warily, not knowing the caller."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Noda",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼 = Noda: Jinguji hears 'at Noda's home' and fears he has her; keep 'he' unexplained."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの大森って人 = 'that Oomori person'",
+   "subtext": "Cut off mid-sentence; end on the ellipsis, do not complete it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

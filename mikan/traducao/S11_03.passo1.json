@@ -1,0 +1,85 @@
+{
+ "summary": "They tail the bus half a day up the Tohoku Expressway into mountains; at a fork the bus vanishes. They choose the left mountain road on Yono's reasoning.",
+ "tone_profile": "Jinguji, first person (ore): weary, wry, practical.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "tailing, losing it",
+   "pacing_hint": "narrative"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "016",
+   "mood": "tired banter, decision",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "025",
+   "mood": "routine",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "037",
+   "mood": "uncertainty",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Route: Metropolitan Expressway then Tohoku Expressway north; night.",
+  "Fork: left unpaved narrow mountain road uphill, right paved road downhill to town.",
+  "They chose left based on Yono's logic; Jinguji says even 1% better odds is worth taking.",
+  "Keeping distance to avoid detection cost them the bus."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "トワイライト・ゾーン = The Twilight Zone",
+   "subtext": "Joking about vanishing bus."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Presents the two options; next box asks Yono's pick."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "道なりに = following the main road",
+   "subtext": "Main road leads to the neighboring town."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why climb this road unless to turn onto the side path."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "1%",
+   "subtext": "Not certain Yono is right; chooses higher odds."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

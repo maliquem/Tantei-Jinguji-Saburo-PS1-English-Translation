@@ -1,0 +1,57 @@
+{
+ "summary": "A shorter version of the Asami Wharf deduction (same choices as SC14_33, mostly shared lines). Here the chain ends sooner: gun matches the new-model handgun, which is believed made in Eastern Europe; a Fulkian David as dealer easily explains how Nirasaki got his gun; harbor plus guns means smuggling, imported guns coming into Asami Wharf. He decides to think it over again at the office.",
+ "tone_profile": "Jinguji reasoning aloud, dry and logical; slightly more conclusive than in SC14_33.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "methodical",
+   "pacing_hint": "gun origin choice with the usual wrong-branch lines"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0034",
+   "mood": "methodical",
+   "pacing_hint": "Function, David, Fulkian dealer"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0039",
+   "mood": "conclusive, uneasy",
+   "pacing_hint": "smuggling and a closing resolve"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0052",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Same correct answers as SC14_33 for the shared choices (Acquired on His Own, Kabukicho Club, Smuggling).",
+  "0023 says 'a Kabukicho club where Europeans gather' (ヨーロッパ人), unlike SC14_33 'Fulkians'; keep the original difference.",
+  "New-model handgun is thought to be made in Eastern Europe.",
+  "Many boxes are '=' to SC14_33: they are filled in automatically."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヨーロッパ人 here (not Fulkian): the club where Europeans gather."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寄港",
+   "subtext": "Smuggled-in guns are being landed at Asami Wharf; 寄港 (call at port) used loosely, a ship putting in."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

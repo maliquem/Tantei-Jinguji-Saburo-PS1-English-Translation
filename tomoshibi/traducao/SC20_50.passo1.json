@@ -1,0 +1,105 @@
+{
+ "summary": "Making-of trivia for Jinguji 7: staff appear in the game in different ways; Shiho Miyoshi, who has appeared since the fifth game, draws the Mystery Casebook pictures; two cut characters (a woman meant to be the manager of Iwatani's apartment building and an old man meant to be the manager of Nirasaki's apartment building); their names were tweaked from staff names; players who find every such name earn the title 'Jinguji cult'.",
+ "tone_profile": "Chatty developer commentary in a casual-polite voice: amused, a little wistful about cut characters, teasing the player at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "neutral, informative",
+   "pacing_hint": "title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0005",
+   "mood": "chatty",
+   "pacing_hint": "staff appear in the game; Miyoshi"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0013",
+   "mood": "wistful, amused",
+   "pacing_hint": "cut characters: Kamiishi and Fumimatsu"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0018",
+   "mood": "teasing",
+   "pacing_hint": "name origins and a closing quip"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0019",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title (note: differs from 0000)"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Shiho Miyoshi has appeared since the fifth game; she draws the Mystery Casebook pictures (謎の事件簿).",
+  "Cut characters: the woman 上石知佳子 (planned as manager of Iwatani's condo/apartment building) and the old man 文松智宏 (planned as manager of Nirasaki's building, even given facial expressions); both named by tweaking staff names; no readings given, so romanize cautiously in pass 2.",
+  "0000 title says 制作裏話 (behind-the-scenes story); 0019 title says 制作秘話 (secret story): different words, same sense; may be rendered alike.",
+  "0018: those who find them all may be called a 'Jinguji cult' fan; keep it lightly teasing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女は五作目から登場してますが: she has appeared since the series' fifth game; 描いてる = she is the one who draws the casebook pictures"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the cut character (a woman)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "上石知佳子 has no kana reading in the file; Kamiishi Chikako is a guess"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the cut character",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マンション: Iwatani's home building; session rule: Apartment Building for the building, apartment for a person's home"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "the cut character (an old man)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "文松智宏 has no kana reading in the file; reading is a guess"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "the developers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "表情までついていたんですよねぇ: even a face sprite had been drawn; wistful"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "the developers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺カルト: 'Jinguji cult', a quiz-style fan title, as in 'cult trivia'",
+   "subtext": "A teasing compliment for the thorough player"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

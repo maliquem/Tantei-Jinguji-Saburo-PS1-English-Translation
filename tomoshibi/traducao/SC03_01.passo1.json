@@ -1,0 +1,114 @@
+{
+ "summary": "Hub scene outside the agency during Case 2: Jinguji steps out in front of the office or out of Bar Kasumi, looks around (the new Coffee Shop, Bar Kasumi, the office) and decides where to go; smoking lines and short descriptions; Youko already hoped a cake shop would replace the Coffee Shop. (75 boxes in the middle are already finished.)",
+ "tone_profile": "Dry, wry first-person Jinguji; short descriptive boxes; unhurried.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, restless",
+   "pacing_hint": "arriving outside; smoking lines"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0090",
+   "mood": "neutral, practical",
+   "pacing_hint": "menu choices and short options (already translated)"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0112",
+   "mood": "neutral, light",
+   "pacing_hint": "looking at the Coffee Shop, Bar Kasumi, the office"
+  }
+ ],
+ "invariants": [
+  "Daytime on the street: Bar Kasumi is assumed to be closed or empty ('こんな時間に行っても誰もいないだろう').",
+  "A Coffee Shop opened here a few weeks ago; whatever shops open in this space never last two years (0110 already fixed).",
+  "Youko had already said she hoped the next tenant would be a cake shop (0112); she is predicting the Coffee Shop will fail.",
+  "Bar Kasumi: his regular bar for years (0094-0095 fixed)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "戻ってきた = came back",
+   "subtext": "Returning; compare 0001 'stepped out'."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "馬鹿らしい = 'not worth the bother'",
+   "subtext": "He won't go back for cigarettes."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何も変わらない = 'nothing will change'",
+   "subtext": "Self-reproach about smoking."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "動きが鈍る = slow down",
+   "subtext": "Rusty after a break from casework."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "第一歩は常に大胆な行動から = 'the first step is always a bold move'",
+   "subtext": "Maxim; dry, not preachy."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新鮮な空気を送りこむ = to blow fresh air into",
+   "subtext": "The new Coffee Shop brightens the familiar view."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こんな時間 = 'at this hour'",
+   "subtext": "Daytime or an off-hour; bar closed."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "迷惑なだけ = 'only a bother'",
+   "subtext": "A bother to whoever is inside."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Youko (reported)",
+   "addressee": "Jinguji (narrator)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いたっては = 'as for Youko, she even...'; 次は = 'next (tenant)'",
+   "subtext": "A joke: she already hopes for a cake shop to replace the new Coffee Shop."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

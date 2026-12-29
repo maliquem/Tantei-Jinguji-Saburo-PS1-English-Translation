@@ -1,0 +1,61 @@
+{
+ "summary": "Daytime Kabukicho main strip. Jinguji looks for the club Karasuhama described, whose name sounds like fashion/passion: Function, which opens at 9 p.m. He finds a 500 yen coin and a note with a password; Mission turns out to be a seedy shop.",
+ "tone_profile": "Dry, mildly comic; mock-dramatic when he finds the coin.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense",
+   "pacing_hint": "same call as SC06_21"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0093",
+   "mood": "idle",
+   "pacing_hint": "smoking, items; clipped narration"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0146",
+   "mood": "searching, wry",
+   "pacing_hint": "short beats; dots and exclamations are comic"
+  }
+ ],
+ "invariants": [
+  "The club is Function (ファンクション); it opens after 9 p.m.; Karasuhama said a club Europeans visit is around here and the name resembles 'Fashion' or 'Passion'.",
+  "The sign moved at 0105-0118 hides a 500 yen coin (first time) or a slip of paper with the password {c2}SSMY{c0} (copy letter by letter; leave it unexplained).",
+  "Mission is not a club but a seedy shop.",
+  "Same call content as SC06_21 in the first 36 boxes.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "Karasuhama misheard/misremembered: ファンクション vs ファッション / パッション",
+   "subtext": "The joke is that the clue is a garbled name"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Mock-heroic buildup (ん？ 何か落ちている！ これは！) ending on a mere 500 yen coin",
+   "subtext": "Comic anticlimax"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『ミッション』: shop name",
+   "subtext": "He thinks it's the club, then realizes it's a seedy shop (いかがわしい店)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

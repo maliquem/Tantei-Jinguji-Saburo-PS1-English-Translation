@@ -1,0 +1,124 @@
+{
+ "summary": "Miki, with Youko, leaves or re-enters the Nagata flat on day 4 of Yuka's absence. Look texts on Youko, the door, the doorbell and the surroundings; small talk about going out; ear-touch thoughts; menu choices Go Inside / Go Out.",
+ "tone_profile": "Miki's inner voice: warm, quick, self-teasing; fear and loneliness just under the surface. Casual with Youko, polite when playing hostess.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "restless, hopeful",
+   "pacing_hint": "short, plain"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "032",
+   "mood": "grateful, calm",
+   "pacing_hint": "reflective"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "059",
+   "mood": "lonely, wry",
+   "pacing_hint": "slow, observational"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "093",
+   "mood": "light, warm",
+   "pacing_hint": "quick back-and-forth"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "122",
+   "mood": "worried, drifting",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "123",
+   "end_line_id": "165",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Youko = 洋子さん, Jinguji = 神宮寺さん (Mr. Jinguji), Yuka = お姉ちゃん. Youko says 先生 = Boss for Jinguji.",
+  "It is Yuka's flat; Miki lives there with her (003: the room behind this door is theirs). Miki is new to Tokyo and has no friends of her own (009, 058).",
+  "The flat allows pianos, so the door is soundproof (036-037 = 042-043: same words).",
+  "Miki secretly hopes Yuka could walk in any time (040-041, 095-097).",
+  "Youko proposes going back to the office to wait for Jinguji's results (088-093); Miki agrees."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Locking this solid door feels like shutting Yuka out if she comes back; yet she cannot leave it open."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "天岩戸 = the Heavenly Rock Cave where the sun goddess Amaterasu was shut in by a stone door. Miki wishes the heavy door had sealed Yuka in like that.",
+   "subtext": "Bitter joke: if only the door had kept Yuka from leaving. Keep the myth image light, no lecture."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She liked the chime so much she wanted visitors, both to hear it and to show it off to whoever rang."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あんなこと = the disappearance, left vague. She now keeps glancing behind her out of fear."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual with polite verb endings",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お邪魔します / なんのお構いもできませんが / お構いなく are the stock guest-and-host phrases. Miki is playing hostess and is proud she can say it (080); Youko answers kindly (081).",
+   "subtext": "Gentle tease between them; keep the formulaic feel in English."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここ = this door / the flat, not her ear. 096: 持ってるはず, subject is Yuka (her key)."
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここにも = a note here too (she has left notes for Yuka elsewhere)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

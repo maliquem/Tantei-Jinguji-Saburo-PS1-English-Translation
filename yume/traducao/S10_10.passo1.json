@@ -1,0 +1,70 @@
+{
+ "summary": "Youko narrates. She and Miki search Yuka's room again. Nothing new: Miki says Yuka kept her work at the lab; Youko's thoughts circle her worry that Yuka has not even called.",
+ "tone_profile": "Quiet, sad, affectionate. Short observations about Miki and Yuka's belongings.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "melancholy",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "041",
+   "mood": "practical, gentle",
+   "pacing_hint": "steady dialogue"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "074",
+   "mood": "worried, menu text",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; Jinguji has already searched this room earlier (026, 039). Miki only looked and took nothing (027-031).",
+  "Yuka kept almost all of her research material at the lab and brought home only some papers (034-036); the university is the better place for chemistry (041).",
+  "Yuka has been gone three days in this box (049); keep as written.",
+  "There is a computer on the desk, owner unclear (021-023). Nothing about PCD is discovered here.",
+  "Yuka is the sort of person who always makes contact, which is why her silence worries Youko (051)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko about Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "物を探す目つき = the look of someone hunting for something",
+   "subtext": "Sad that such an innocent girl has learned the searcher's look."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle, polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = Jinguji; asks if she looked more after the boss had searched."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'After all, the boss went through it so thoroughly.' 先生 = Boss in speech."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Youko about Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "引っかかっている = caught up/held up somewhere",
+   "subtext": "She tries to reassure herself; 051 undercuts it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

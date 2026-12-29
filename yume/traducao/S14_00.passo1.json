@@ -1,0 +1,191 @@
+{
+ "summary": "Youko narrates the next day at the office. Jinguji is out canvassing at Bun'ei University. Youko has nothing to do and Miki comes by (or is expected). Youko, worried that Miki is brooding, decides they should go out for a change of air. Optional recap of the previous day; many looks and item checks; shuttling between office and street.",
+ "tone_profile": "Youko narration: warm, gentle, observant, self-questioning; polite worry; small domestic details. Miki: young, subdued, polite with a slip into casual speech.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "waiting, fretful",
+   "pacing_hint": "short recap"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "056",
+   "mood": "tender worry about Miki, small domestic jokes",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "093",
+   "mood": "quiet understanding between two women",
+   "pacing_hint": "dialogue, gentle"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "146",
+   "mood": "self-talk, resolve to get out",
+   "pacing_hint": "short inner boxes"
+  },
+  {
+   "start_line_id": "147",
+   "end_line_id": "187",
+   "mood": "decision to leave",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; she calls Jinguji 'Boss' in speech and 'the boss' in narration, and Miki 'Miki' (美貴ちゃん, no -chan). She refers to Yuka as 'Yuka'. Her organizer is the システム手帳 (organizer), not a notebook.",
+  "Recap (002-010): Miki asked to join the search for Yuka; Boss approved and Youko is acting with Miki; yesterday's investigation left PCD unexplained but gave one new item: Kawashima, who liked Yuka and seems abnormal enough to indulge in drugs in broad daylight on campus; nothing more is known. Today Boss has gone to Bun'ei University to canvass and Youko stays at the office. Do not add the radio news to this recap.",
+  "Branch markers: before Miki arrives (099-102 'Hello' knock) she is not in the office; she is expected today (172-173). After that the same box set describes Youko worrying about Miki being at the office with nothing to do.",
+  "058-064 and 073-083: the echo 'being alone makes me think of silly/pointless things' is said by Miki (073) and then by Youko (080) with the same wording; keep it the same in English.",
+  "Miki 067: she wants to stay at the office even with nothing to do; being with someone beats being alone.",
+  "Youko goes out only because it will help Miki and herself; she frets that going out and coming back looks odd (085-091)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日 = yesterday: the previous day's inquiries. The recap does not mention the news.",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "好意を持っていた = was fond of / had feelings for Yuka (not necessarily love).",
+   "subtext": "Second-hand knowledge; he is only a lead."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "麻薬に耽る = indulging in drugs; ようだ = seems to be.",
+   "subtext": "Youko knows this only by report."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "留守番 = minding the office.",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Miki and Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仲立ち = go-between; Yuka links them.",
+   "subtext": null
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "034 'since I tidied the other day' and 035 'tidied up yesterday' do not quite agree; keep as written, no harmonizing."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Boss",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "外回りの仕事 = legwork outside the office.",
+   "subtext": "A tidy desk means Jinguji is working in the field."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking joke in the same dry-gentle voice; keep it brief."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes that she brought Miki here for nothing."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual-polite",
+   "register_shift": "Miki uses 'ん', 'もん', 'かなあ' with Youko",
+   "idiom_or_pun": null,
+   "subtext": "Needs company, not a task."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "つまんない事 = trivial / pointless things; she means dark thoughts about Yuka without saying so.",
+   "subtext": "Youko 080 echoes it for the same reason."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "精神衛生上 = good for one's mental health.",
+   "subtext": null
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She came back for no real reason; 089 'I was just thinking about the office'."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気負い = overeager, wound up.",
+   "subtext": null
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Youko (narrator), including Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "追いつめられて視野が狭くなっている = cornered, so tunnel vision. Subject is Youko herself and Miki, not Yuka.",
+   "subtext": "Her own state, confirmed by 125."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭に血がのぼる = lose one's head.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

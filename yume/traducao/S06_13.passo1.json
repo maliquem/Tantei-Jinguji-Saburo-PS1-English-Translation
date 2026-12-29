@@ -1,0 +1,57 @@
+{
+ "summary": "Youko on Yasukuni Street. Look boxes (road, shops, crowd); at the shops she may buy a gift for Yuka (Western sweets shop: cookies; Japanese sweets shop: kintsuba; fruit shop: cherries; or nothing). Thoughts, item boxes, move menu.",
+ "tone_profile": "Youko narration: gently wry, practical; shopping is a small happy decision.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "wry, tired of exhaust and noise",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "058",
+   "mood": "light, decision",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "067",
+   "mood": "detached, wondering",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "113",
+   "mood": "neutral",
+   "pacing_hint": "menu and repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, on Yasukuni Street (Yasukuni-dori), a big road with busy daytime shops; she has not yet met Yuka.",
+  "The purchase choice sets the gift: cookie assortment (Western sweets shop), kintsuba (Japanese sweets shop; Yuka loves Japanese sweets), cherries (fruit shop); 'don't buy' means she fears a gift would make Yuka feel obliged. These names must match S06_09 items.",
+  "Shop choices: Western Sweets Shop, Japanese Sweets Shop, Fruit Shop, Don't Buy.",
+  "Item and gift boxes repeat S06_09 exactly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "昼担当 = 'the day shift'",
+   "subtext": "mild joke: Shinjuku has areas busy by day and others by night; this one works days."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ギャラリー = audience",
+   "subtext": "the crowd seems to be performing for her; cannot feel others as real."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

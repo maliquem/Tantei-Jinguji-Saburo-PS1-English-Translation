@@ -1,0 +1,19 @@
+{
+ "summary": "Jinguji stops in a hospital consulting room. Only the smoking asides and a short look around exist here.",
+ "tone_profile": "Dry, brief, routine.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "brisk, routine",
+   "pacing_hint": "very short lines"
+  }
+ ],
+ "invariants": [
+  "Place: a consulting/examination room inside the hospital in Austria, not Shouka's room.",
+  "No smoking in the hospital; spare cigarettes are at the Bauer house.",
+  "0024 is the plain 'I looked around.'"
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

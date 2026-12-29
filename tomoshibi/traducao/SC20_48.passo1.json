@@ -1,0 +1,86 @@
+{
+ "summary": "Austria travel guide, part 5: Innsbruck, capital of Tyrol, a medieval-looking city on the Inn ('bridge over the Inn'); the night view returning from a village; the 1964 and 1975 Winter Olympics (as written; real years 1964 and 1976); the Old Town at Christmas, with the Helblinghaus (in the game) and the Golden Roof built in 1494.",
+ "tone_profile": "Friendly tourist-brochure voice (です/ます): polite, plain, welcoming, concrete facts; a short cheerful host, no irony.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "neutral, informative",
+   "pacing_hint": "title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0008",
+   "mood": "welcoming",
+   "pacing_hint": "welcome to Innsbruck"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0014",
+   "mood": "neutral, informative",
+   "pacing_hint": "night view and the Olympics"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "Old Town at Christmas, Helblinghaus, Golden Roof"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Innsbruck means 'bridge over the Inn' and has been a transport hub since Roman times; the old walled city is now the Old Town, small enough to tour on foot.",
+  "The original says the winter Olympics were held in 1964 and 75; the real second Games were 1976. Keep the text as written unless she decides otherwise.",
+  "0018: the {c1}Helblinghaus{c0} on the left of the photo; 0019: on the right the Golden Roof, built in 1494 to watch jousting in the square, now a museum with reliefs and frescoes in Gothic style."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The night view is from a village outside Innsbruck on the road back, matching the game's route"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "１９６４年と７５年: 1964 and 1975 as written; the real year is 1976"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヘルブリングハウス = Helblinghaus (glossary), colored in the original"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "黄金の小屋根 = Golden Roof (glossary)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

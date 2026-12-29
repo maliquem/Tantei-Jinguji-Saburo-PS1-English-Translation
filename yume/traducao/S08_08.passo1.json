@@ -1,0 +1,175 @@
+{
+ "summary": "Night, Kumano narrating. He and Noda walk the residential streets of Izumicho toward 2-20, where Jinguji said a lead lives. Noda asks what Kumano started to say before they left: that Noda resembles someone. Kumano: a man who was his subordinate two years ago. Menus: look-around remarks, tired-cop musings, notebook and missing-person photo, choice of where to walk next.",
+ "tone_profile": "Kumano's voice: jovial old cop, old-fashioned, a little pompous, then deflated. Quiet evening, mild chill, dry comedy in the forgetting, with an undertone of old pain that is only touched on here.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "calm, walking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "019",
+   "mood": "awkward, then quietly heavy",
+   "pacing_hint": "let the forgetful gag land, then slow down on 'two years ago'"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "047",
+   "mood": "idle musing",
+   "pacing_hint": "short observations, no plot"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "072",
+   "mood": "routine menu text",
+   "pacing_hint": "plain; box 055 means Kumano never imagined Jinguji would be mixed up in this case"
+  },
+  {
+   "start_line_id": "073",
+   "end_line_id": "081",
+   "mood": "neutral",
+   "pacing_hint": "one line per destination"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ). Noda is addressed by bare name; Noda calls him 'Inspector Kumano' and speaks stiffly, a bit rudely.",
+  "Place is the fictional Izumicho. Current address is 1-10; the goal is 2-20. Keep the numbers exactly.",
+  "Kumano and Noda are walking to the place Jinguji named; Jinguji went ahead and is talking to someone there. Kumano does not yet know who or why (the suspect is the man who tailed Yuka).",
+  "Noda is Kumano's new partner. He looks like a man who was Kumano's subordinate two years ago, and that man is dead (told in S08_11). Do not reveal the death here, and keep Noda's side neutral: no hints beyond the original.",
+  "Yuka Nagata is reported missing today and Kumano wonders whether she will be the fourth missing person; she is older than the other three. This is a suspicion, not a fact.",
+  "Notebook here is the police notebook (警察手帳), 'proof I'm a detective', not Jinguji's notebook. The photo shows the third missing person.",
+  "Kumano fiddles with his proud mustache (自慢のヒゲ).",
+  "Menu branches (caso n/m) are alternates, not a sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda (and himself)",
+   "register_level": "old-man colloquial (のう)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda reopens something Kumano said earlier (before they left the station); Kumano has forgotten it."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": "muttering",
+   "register_shift": null,
+   "idiom_or_pun": "Rising 'む？' as he comes back from daydreaming.",
+   "subtext": "Comic: he drifted off and lost the thread."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "blunt, borderline insolent",
+   "register_shift": "Polite verb (下さい) but scolding tone",
+   "idiom_or_pun": null,
+   "subtext": "Noda tells his senior to remember his own words: dry reproach."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "plain",
+   "register_shift": "Uses 僕 here, not his usual 自分",
+   "idiom_or_pun": null,
+   "subtext": "Brief slip into a softer self-reference; do not make it meaningful, just keep his tone flat and a bit young."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You look a lot like a man who was my subordinate two years ago.' 'Subordinate' = 部下, a man who worked under him."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeating '2 years' to himself: weight, not information. No more detail yet."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot tell what Noda thinks of him."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Contrasts old iron bicycles with today's endless variety: a comment on his age.",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'The sky here seems to be breathing properly': figurative, about a livelier, cleaner sky than downtown Shinjuku.",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The person Jinguji mentioned' is the only thread; this is the stalker lead, not a named suspect yet."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Means: it never crossed my mind that Jinguji would turn out to be involved in this case (i.e. working on it). NOT that Jinguji is suspected or guilty."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Police ID notebook: 'proof that I'm a detective'."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Will Yuka become the fourth missing person?': a worry, not a finding."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,104 @@
+{
+ "summary": "On Yasukuni Street, Youko watches traffic and drifts into memory of visiting Yuka at Bun'ei University; she questions strangers and finds nothing. She wishes the last days had been a dream.",
+ "tone_profile": "Youko: dreamy, slightly sad, soft self-questions; comic street answers.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "dazed by sun and traffic",
+   "pacing_hint": "reflective"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "044",
+   "mood": "light",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "124",
+   "mood": "comic",
+   "pacing_hint": "stranger replies"
+  },
+  {
+   "start_line_id": "125",
+   "end_line_id": "150",
+   "mood": "wistful",
+   "pacing_hint": "slow, trailing off"
+  },
+  {
+   "start_line_id": "151",
+   "end_line_id": "173",
+   "mood": "neutral menu",
+   "pacing_hint": "one line each"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; the weather is very bright (127, 136).",
+  "Before this, Youko bought a gift on this street on her way to see Yuka at Bun'ei University (025, 138-140); Yuka was happy with it.",
+  "Miki doesn't drive and can't remember street names (036).",
+  "Youko feels meeting Yuka and now searching with Miki together is surreal (129-130).",
+  "Yasukuni Street leads straight to Yasukuni Shrine (113).",
+  "Passers-by (辺りの人) are anonymous strangers; each answer is a separate case, never a sequence. They never know Yuka or PCD.",
+  "Youko tells strangers Yuka is 25 (original says 25 here; elsewhere 24). Keep 25 as written.",
+  "PCD stays three bare letters; nobody in these scenes knows what it means; Youko does not know either.",
+  "Menu/target/choice names must match the same English in every scene (Miki, Shops, Notebook item, Cell Phone, Stay Here, Go Out)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "030",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Pied Piper of Hamelin: the cars all drift the same way like children following the flute.",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki asks if anything here could help the investigation; Youko will answer by redirecting."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Same gag as S10_03/118: Youko wasn't asking for directions.",
+   "subtext": null
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dream feeling: the last few days seem to have been a dream; do not make it literal."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "146-147 repeat with 照り返し (glare reflected) as a variant wording; same sentiment.",
+   "idiom_or_pun": "ハレーション (halation) = glare off the road; 'close my eyes in the glare and open them to find everything back as before'.",
+   "subtext": null
+  },
+  {
+   "line_id": "144",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She feels as if she were still on the way to meet Yuka, an illusion."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

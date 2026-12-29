@@ -1,0 +1,94 @@
+{
+ "summary": "Kumano shows photos 3 and 4 of the stakeout: Sawada posting mail at 1 p.m. (with the postbox contents) and buying a drink at the vending machine after 3 p.m.",
+ "tone_profile": "Quizmaster Kumano again; clues given fairly, with side gossip about a TV coffee commercial.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "methodical, wry",
+   "pacing_hint": "photo 3: postbox, envelope, postal worker, Sawada"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0049",
+   "mood": "methodical, chatty",
+   "pacing_hint": "photo 4: vending machine, juice, litter, bin"
+  }
+ ],
+ "invariants": [
+  "Photo 3, about 1 p.m.: Sawada posts mail in the nearby postbox. It rained heavily the day before, so the ground has puddles. (Key clue for SC19_14.)",
+  "After Sawada left, Kumano was allowed to check the postbox: 15 postcards and 7 envelopes. The only item with Sawada's name was an envelope, apparently a sweepstakes entry. Also one postcard with the addressee's address forgotten and one oddly angular envelope. The postcard text was typed on a word processor. Nothing else struck him.",
+  "He explained the situation and checked the sweepstakes envelope: only entry forms.",
+  "The postal worker arrived soon after Sawada posted, about 1:15 p.m., and the contents were checked with him present. He was a genuine postal worker.",
+  "Sawada wore a coat over his pajamas; Kumano scoffs that he is nearly thirty.",
+  "Photo 4, after 3 p.m. (after the post, Sawada went home first): he buys a drink at a machine less than thirty seconds' walk from his apartment; he likely uses it a lot. All coffee lamps show sold out; the coffee likely sold out after he bought, and he seems to have bought coffee, the brand in a current TV commercial with a young actor whose name Kumano cannot recall (he likes him). Keep it unbranded.",
+  "Sawada drank it on the spot and tossed the can on the ground. Kumano put it in the bin afterwards, and the bin is nothing special.",
+  "Menu (pre-filled): Surroundings, Postbox, Envelope, Postal Worker, Sawada, Vending Machine, Juice, Trash Can, Nothing in Particular."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'前日、大雨が降ったため' = because of heavy rain the previous day. Keep 'puddles'; the puddle is the answer to SC19_14."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'どうやら懸賞に応募したものらしい' = apparently an entry for some sweepstakes (Kumano's hedge)."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'宛先の書き忘れた' = the addressee's address was left off (no address written). 'やけに角張った中身' = the contents were oddly angular/stiff."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'確か……一時十五分頃だったかの' = about 1:15, if I remember rightly."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'羽織っているようだ' = he looks to be wearing a coat over his pajamas."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gossip about a TV coffee commercial; do not name an actor or brand."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ワシが責任を持って' = I took responsibility for it (picked up his litter)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

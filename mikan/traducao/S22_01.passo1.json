@@ -1,0 +1,81 @@
+{
+ "summary": "Narrator: Jinguji (ore). Just before 2 a.m. he reaches the Okayasu-gumi building, recalls Gami's murder in Murson and the string of blows, and looks for a way in. The player examines the entrance, the building, the neighbouring multi-tenant building and the notebook and pull tab items. He cannot smoke (pack empty, then not to be seen).",
+ "tone_profile": "Dry noir, cold and focused; short sentences; self-mocking about cigarettes; quiet certainty that Okayasu is behind it.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "cold, resolved",
+   "pacing_hint": "slow opening recap, wind line to close"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "046",
+   "mood": "calculating",
+   "pacing_hint": "short observations"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "057",
+   "mood": "cautious",
+   "pacing_hint": "terse, glove-on action"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; time is a little before 2 a.m.; the street is empty.",
+  "Gami (Ikegami) was killed in Murson; the culprit unknown but 'Okayasu-gumi' was left as a name; Jinguji's investigation began from that.",
+  "Gouzou told them Okayasu-gumi was targeting them; right after came Imakura's death, the attack on the office, and Yono's family tragedy.",
+  "No proof Okayasu did it, but Jinguji is convinced.",
+  "Pack is empty (016); he decides not to smoke; he puts on thin gloves (018); no trace left (butt put in a portable ashtray, 050-051).",
+  "The Okayasu building has an auto-lock entrance, a camera over the door, blinds, likely security; the multi-tenant building is on the left, same height, much less grand.",
+  "Items: notebook (item 14), pull tab (item 3, 'I've got {num}')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the killer(s)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Okayasu-gumi' was left as a name/trail: Ikegami's dying words (S02_42)."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Yono's family",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "全く関係の無い = entirely unrelated",
+   "subtext": "Means: unconnected with the case in appearance (innocent victims); Jinguji still suspects Okayasu (008). Do not claim certainty it is unrelated."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He won't be able to smoke for a while' because smoke and light could give him away, not just because the pack is empty."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the multi-tenant building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "肩を並べて寄り添うように = standing shoulder to shoulder, huddled close",
+   "subtext": "'Left side' as seen from the front entrance."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He smokes only once, quickly, and pockets the butt in a portable ashtray (no trace)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

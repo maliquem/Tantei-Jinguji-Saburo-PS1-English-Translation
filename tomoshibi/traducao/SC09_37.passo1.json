@@ -1,0 +1,44 @@
+{
+ "summary": "Night outside Vienna West Station. Jinguji smokes or doesn't, notes the cold, taxis, and may enter. Menu: surroundings, taxi stand, station.",
+ "tone_profile": "Quiet, cold-night observation; tired but driven.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "restless",
+   "pacing_hint": "short smoking asides"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0044",
+   "mood": "observational",
+   "pacing_hint": "taxi and station descriptions, enter choice"
+  }
+ ],
+ "invariants": [
+  "Vienna is at a higher latitude than Shinjuku, so nights are cold.",
+  "Taxis in Vienna are used from stands, not hailed on the street.",
+  "Cigarettes are spare at the Bauers' house."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reaches for a cigarette and finds none; the line breaks off."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He imagines Iwatani under the same sky."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

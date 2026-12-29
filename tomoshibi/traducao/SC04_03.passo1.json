@@ -1,0 +1,57 @@
+{
+ "summary": "Outside Yodobashi Police Station at night. Smoking branches (no cigarettes, lit one, skip), notebook and save prompts, targets Surroundings and Entrance, and the choice to go in.",
+ "tone_profile": "Dry, quiet, restless; short past-tense sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "wry",
+   "pacing_hint": "arrival; smoking branches"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0034",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes; the lit town as night begins"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0039",
+   "mood": "brisk",
+   "pacing_hint": "choice to go in"
+  }
+ ],
+ "invariants": [
+  "Jinguji will not smoke in front of the police station; 'Go In' means entering the station."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even with a pack he would not relax here."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The night is the real show for Shinjuku, for better or worse.'"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Double doors: the airlock between them where signboards are stored at night."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

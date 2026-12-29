@@ -1,0 +1,159 @@
+{
+ "summary": "Okubo shopping street. Jinguji meets Assistant Inspector Kobayashi, who is canvassing and has quit smoking, so he cannot smoke or buy a pack; he looks at a greengrocer, then teases Kobayashi about having referred the Sachiko Suda search to him. Kobayashi bolts.",
+ "tone_profile": "Dry narration with comic friction: Kobayashi loud, gruff and flustered; Jinguji needling him gently.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0053",
+   "mood": "wry, comic frustration about smoking",
+   "pacing_hint": "short narration, Kobayashi barks"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0083",
+   "mood": "idle observation, menu text",
+   "pacing_hint": "short lines"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0103",
+   "mood": "teasing, then Kobayashi's embarrassed flight",
+   "pacing_hint": "quick, abrupt end at 0098-0099"
+  }
+ ],
+ "invariants": [
+  "Kobayashi is quitting smoking (0024: 'I'm the one quitting'); if Jinguji lights up, Kobayashi snatches the pack and throws it in the trash.",
+  "Kobayashi referred the Sachiko Suda search to Jinguji (0091-0092), then pretends to have forgotten (0094) and runs off (0098-0099). Kobayashi's interest in the case is the reason he offered to help (0096). Do not state more than the text.",
+  "A pack of Marlboro from the machine costs 280 yen (0011, 0018): keep the yen figure.",
+  "Jinguji calls him 'Kobayashi' (speech: Inspector Kobayashi in the address table; the text has 小林さん); Kobayashi calls him plain Jinguji."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "何してやがる = what the hell are you doing",
+   "subtext": "Gruff but friendly."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "無言の圧力 = silent pressure",
+   "subtext": "Kobayashi's glare forbids buying; Jinguji gives up."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "pompous, rough",
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = swaggering 'I'",
+   "subtext": "'I'm the one quitting!': he forbids smoking near him."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "手を合わせる = press palms together",
+   "subtext": "A mock apology gesture before he lights up anyway."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "かせっ = 貸せ, give it here",
+   "subtext": "Orders him to hand over the pack."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "どうしょうもないだろ = now there's nothing you can do",
+   "subtext": "'Suffer with me.' Jinguji's 'Good grief' follows."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "捜査の基本は足 = detective work is done on foot",
+   "subtext": "Kuma's saying; he decides to follow it."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: giving up smoking is bad for the health."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "てめえ / おめえ / チョロチョロ",
+   "subtext": "Kobayashi complains that Jinguji leaves in the middle of a talk; 'always fidgeting around'."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "聞き込み = canvassing; プール掃除でもしてるように見えるか = do I look like I'm cleaning a pool",
+   "subtext": "Sarcastic: obviously he is working. Do not translate 'pool' literally if a better American sarcastic turn is used, but keep the absurd chore."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "行方調査 = search for a missing person",
+   "subtext": "A request came in to find a woman named Sachiko Suda; he does not say who asked."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Forgot about that!': embarrassed denial, as the narration at 0087 hints (looks away, plays dumb)."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You could have told me you were sending that job my way.'"
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shuts the topic down: 'Shut up, I'm busy.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

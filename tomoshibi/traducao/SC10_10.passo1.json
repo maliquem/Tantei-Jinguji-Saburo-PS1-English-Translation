@@ -1,0 +1,335 @@
+{
+ "summary": "Second morning in Innsbruck, Hotel Maximilian lobby. Iwatani and Mutsumi have vanished from the city and Jinguji has no lead. He hands out the day's search jobs (the wording changes with who is on the team and who is not) while Masataka looks after Shouka with Fritz and Tess in some branches. Doris mentions the market in the New Town square, which ends today. Hub scene: smoke lines, inventory, Look/Talk with every person. Non-linear.",
+ "tone_profile": "Dry first-person Jinguji, clipped and tense under the routine. Look lines come in two moods: energetic (caso 1) and anxious, hurried (caso 2). Team speech is brisk and friendly. Fritz and Masataka bicker like boys; Doris stays warm and formal; Tess only barks.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "brisk, tense",
+   "pacing_hint": "greetings in the lobby, no pause"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0033",
+   "mood": "wry, restless",
+   "pacing_hint": "short smoke lines, each different; hint at the market and the question of where Iwatani went"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0045",
+   "mood": "neutral",
+   "pacing_hint": "menu items and descriptions"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0140",
+   "mood": "purposeful, urgent",
+   "pacing_hint": "orders to each helper; one sentence of thanks or acceptance each; the lobby empties"
+  },
+  {
+   "start_line_id": "0141",
+   "end_line_id": "0192",
+   "mood": "neutral, practical",
+   "pacing_hint": "save, room, exit menus; departure chatter with Fritz, Masataka, Tess"
+  },
+  {
+   "start_line_id": "0193",
+   "end_line_id": "0315",
+   "mood": "observational, warm",
+   "pacing_hint": "Look and Talk with each person; anxious variants are shorter and edgier; Doris gives the market tip"
+  }
+ ],
+ "invariants": [
+  "Jinguji is back at the Hotel Maximilian in Innsbruck, morning of the day after arrival. Iwatani and Mutsumi have checked out of the hotel; where they went is unknown.",
+  "Doris (hotel owner) says the market in the New Town square, where people from many villages sell handmade goods, ends TODAY. Jinguji already thinks of 'the stall keeper at that market' in the smoke lines.",
+  "Jinguji gives Youko orders in every team branch ('Youko, ...'); in the one branch with nobody else he says he has no special orders for her. Each branch names exactly the people sent out; do not add or drop anyone.",
+  "Masataka is sent to stay with Shouka and relax her because she is worn out by the long trip to Innsbruck (caso 1). In the other branch he is sent out on the search; Jinguji notes Masataka knows Iwatani best and that it may be hard on him.",
+  "In the escort branch Masataka claims the escort job for himself ('Shouka's escort is me'), and Fritz is left with Tess. Where Masataka is sent out, he asks Fritz to look after Shouka.",
+  "Alfred is to be called Fred by Jinguji (once, 0119, the sheet has the full name Alfred). Charlotte is shortened to 'Shal' once by Jinguji (0055); render as Charlotte.",
+  "Youko's coffee tip (0290): she says the coffee here is good and offers it later; Jinguji agrees.",
+  "Doris on the borders: Innsbruck is close to Fulkia, Italy, Switzerland and Germany; Fulkia and Italy are just over one mountain, so traffic with them is especially heavy, and at Christmas shoppers from those two fill the town.",
+  "The people who stayed at the hotel and are being sought are the 'guests' Doris knows about (0314); she knows a life is at stake."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "child, friendly, given name",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fritz says Saburo (given name), as Charlotte and Alfred do; no title"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "軌跡 = Iwatani's trail or track, used loosely for 足取り",
+   "subtext": "Not a figure of speech about his life; he means the trail of where Iwatani went"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "市の店番 = the stall keeper at the market (the man at the wagon he already met), not a shop in town",
+   "subtext": "'He can still be asked more' means the market man may know more"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いろいろな村から人々が集まって開いている市 = the market where people from various villages gather",
+   "subtext": "Keep the conditional: if they have checked out, they are likely heading to another town or village; this is his inference"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "boss to trusted assistant, polite-casual (洋子君)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He gives her no fixed task: he trusts her to improvise; the apology is sincere"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "the team",
+   "register_level": "orders, courteous",
+   "register_shift": null,
+   "idiom_or_pun": "シャル = short form of Charlotte used only here; render Charlotte",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Shouka is the tired one",
+   "addressee": "Masataka",
+   "register_level": "older man to junior, お前, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is really giving Masataka a task of caring for her, as well as letting her rest; not a punishment"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "お前, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwatani was Masataka's own colleague and friend: that is why it may hurt him to search"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "equal, man to man, 君",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji says the full name Alfred here but Fred elsewhere; both are the same man"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふっ = a short wry breath-laugh, not a word",
+   "subtext": "Both admit they have no leads; self-mocking agreement"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Shouka",
+   "addressee": "Fritz",
+   "register_level": "friendly, gently teasing a child; casual with him",
+   "register_shift": null,
+   "idiom_or_pun": "エスコート = escort (loan word); here a game of Fritz being her gentleman",
+   "subtext": "Light humor; Fritz takes it very seriously"
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Masataka",
+   "addressee": "Fritz",
+   "register_level": "casual, teasing a younger friend, 〜の, 〜な",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Playful rivalry: both boys want to be Shouka's escort; Masataka pulls rank, Fritz sulks"
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Fritz",
+   "addressee": "Tess (the dog)",
+   "register_level": "childish, 〜もん / 〜な",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sulks and turns to the dog; 'fine, I'll keep Tess'"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Masataka",
+   "addressee": "Fritz",
+   "register_level": "casual, man to boy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He trusts Fritz with Shouka; sincere, not teasing"
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He walks the opposite way to the others (toward the rooms) while they go out; he is the one left alone"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "負けてられない = can't afford to fall behind",
+   "subtext": "No one in particular to lose to: he is spurred on by the others leaving and by the clock"
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "処世術 = his way of getting through life/coping",
+   "subtext": "The question ending is rhetorical: his cheerfulness may be how he copes with pressure"
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "brisk, rescue-trainer talk",
+   "register_shift": null,
+   "idiom_or_pun": "生存救助 = rescuing someone alive; 初動 = first response",
+   "subtext": "She means Iwatani and Mutsumi: Mutsumi's life may be at stake, speed matters"
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Fritz",
+   "addressee": "Masataka",
+   "register_level": "precocious, showing off",
+   "register_shift": null,
+   "idiom_or_pun": "ビミョー in katakana = Fritz trying out a grown-up Japanese word ('subtle')",
+   "subtext": "He lords the word over Masataka; Masataka rises to the bait"
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "同レベル = on the same level; here, equally childish",
+   "subtext": "Dry affection: the two boys are alike"
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "proud, boyish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Grudging pride: he says he would have been enough alone but lets Masataka tag along"
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fritz",
+   "register_level": "kind, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You know what I mean' = keep out of danger; he is asking Fritz to be safe, not to do nothing"
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tess",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怒られようだ = he reads the growl as being scolded",
+   "subtext": "'Again' = Tess has growled at him before; self-mocking joke"
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いっぱしの = fully-fledged, a proper pair",
+   "subtext": "Masataka and Shouka are a couple; he is mildly amused"
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": "casual with him, gentle teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is touched by his worry; 'Hee hee' laugh"
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "eager-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwatani is called Iwatani, not Mr. Iwatani, in English"
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この子 = Shouka, said with protective fondness",
+   "subtext": "In effect he is asking her to look after Fritz and Tess; he trusts her not to overdo it"
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, concerned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks if HE is all right; the answer 'I'd forgotten' likely refers to his shoulder wound, so keep it vague, do not name the injury"
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ready English '…Yeah. You are.' on 0291 does not fit this reply to a coffee offer; he just agrees to have coffee later"
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "死へ向かっている = heading toward death",
+   "subtext": "Whether she means Mutsumi alone or both Iwatani and Mutsumi is left open in the original"
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Doris",
+   "addressee": "Jinguji",
+   "register_level": "hospitable, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Market ends today: this is the reason Jinguji will go there in the smoke lines"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

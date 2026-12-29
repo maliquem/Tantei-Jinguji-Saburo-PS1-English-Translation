@@ -1,0 +1,93 @@
+{
+ "summary": "Profile cards 04/12: Michiko Masuda, Junko Kamiya, Kyouko Oomori, Gorou Kawashima.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "neutral",
+   "pacing_hint": "Masuda card"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "012",
+   "mood": "neutral, light comic touch",
+   "pacing_hint": "Kamiya card; the pen-name secret is the joke"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "017",
+   "mood": "neutral",
+   "pacing_hint": "Oomori card"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "029",
+   "mood": "neutral, a little sad",
+   "pacing_hint": "Kawashima card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Masuda: 25, same lab as Yuka, one of the people who know Yuka's recent doings best; Fukushima high school; met Yuka at Bun'ei; father a local high school math teacher; came to Tokyo against her parents' wishes, scholarship; still tutors to send money home; lives alone near campus; troubled that she cannot afford new clothes.",
+  "Kamiya: 32, university librarian; ten years since bookworm turned librarian; feels peaceful among books; hates noisy students and book-eating pests; secretly keeps submitting romance novels under the pen name Jun Nakatsugawa; none ever accepted; worry: she writes romance but has never had a real one.",
+  "Oomori: 29, associate professor, Faculty of Science; reached associate professor at only 29; logical mind, leadership that matches men; paired with Yuka; the lab has two groups, Oomori's and Fujisawa's; seems cold but warm to those who argue with reason; popular with male students; lives alone in a luxury apartment near campus; Bun'ei apparently pays very well. No hint of her role in the case.",
+  "Kawashima: 24, unemployed, former Bun'ei student; Fukuoka high school; Faculty of Education; dreamed of design and studied it on the side; met Yuka and Masuda in a general education class; in his fourth year a bad friend from Shibuya got him onto marijuana; life fell apart, mental problems, stopped attending, then a violent incident and expulsion; when lucid he works part-time at a waste-paper company; otherwise keeps coming to campus, spending days in a daze; once an attempt to throw him off campus left injured people; the university, irritated and fearing for its reputation, now feigns indifference."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Masuda",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "最もよく知る人物の一人 = one of the people who know best"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kamiya",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本の虫 = bookworm",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kamiya",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "だだ is a typo for ただ; 'sadly' tone, the joke is at her expense"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "才女 = gifted woman; 理路整然 = logically ordered",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "退学処分 = formal expulsion as punishment (here the original says 処分; 'expelled' fits)",
+   "subtext": null
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "the university",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "業を煮やし = loses patience",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

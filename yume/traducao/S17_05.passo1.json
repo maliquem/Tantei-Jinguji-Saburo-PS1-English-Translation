@@ -1,0 +1,93 @@
+{
+ "summary": "In Yuka's hospital room Youko, frozen at the sight of a weeping Miki and a drained Yuka, steels herself, pulls Miki back from despair, then drifts in a daze until Jinguji comes and leaves; she decides to go back to the office to prepare.",
+ "tone_profile": "Youko: shaken, soft, trailing; firm only when she speaks to Miki.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "046",
+   "mood": "frozen, grieving",
+   "pacing_hint": "slow, trailing"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "067",
+   "mood": "firm, tender",
+   "pacing_hint": "Youko's pep talk to Miki"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "093",
+   "mood": "dazed",
+   "pacing_hint": "time blurs; Jinguji's voice"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "123",
+   "mood": "resolved",
+   "pacing_hint": "exit"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; the room is Yuka's hospital room; Yuka is in bed, looking like another person; Miki sobs at the bed.",
+  "Youko says she despaired too, since hearing about Yuka and ever since she entered the room; but Yuka herself is surely, absolutely trying to live; Youko and Miki must support her.",
+  "The man's voice calling 'Youko' is Jinguji; he leaves; Youko stays on, then plans to return to the office to prepare and come back.",
+  "Same fixed lines marked = are identical wherever reused."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka is exhausted and looks like a different person."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle, big-sisterly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Despair began when she heard about Yuka, and lasted even in the room."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Giving up would disregard Yuka's will to live."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brooding and crying alone is her own problem, not a help to Yuka."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Jinguji (voice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed 'man's voice' until Youko answers 'Boss'."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Go back to the office, get ready, and return."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

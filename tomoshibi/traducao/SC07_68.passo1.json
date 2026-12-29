@@ -1,0 +1,151 @@
+{
+ "summary": "In the hotel lounge Jinguji shows the waiter the photo of Iwatani. The waiter, who has served the customer calling himself Nirasaki many times, confirms it is the same man. Jinguji is shaken: the Nirasaki who pushed Shouka in Austria may be Iwatani.",
+ "tone_profile": "Hotel courtesy against a blunt detective; calm lounge, then quiet shock.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0050",
+   "mood": "out of place, then focused",
+   "pacing_hint": "short asides, a small smoke-buying exchange"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0077",
+   "mood": "shock, quiet",
+   "pacing_hint": "confirmation lines are clipped; 0057-0059 build to the reveal"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0142",
+   "mood": "courteous, routine",
+   "pacing_hint": "set polite exchanges that repeat in branches"
+  }
+ ],
+ "invariants": [
+  "The waiter (Ryou Kawaguchi) identifies Iwatani from the photo as the customer who called himself Nirasaki; he has served him several times and cannot be mistaken (0056, 0061).",
+  "Jinguji did not know the waiter's verdict beforehand; 0038-0039 shows he is almost sure Iwatani was the man but wants testimony.",
+  "0059: shock, not triumph. The Nirasaki of the Austria incident (ニラサキ) is the one meant; do not link him to the kanji Nirasaki of the Meiji-gumi.",
+  "The waiter is professional and never gossips; he speaks in humble hotel language. Jinguji speaks to him in casual, slightly authoritative male speech (すまない, 君).",
+  "Branches are alternates: do not link caso 0 (first talk) with caso 1 (return visit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waiter",
+   "register_level": "casual-courteous male, asking a service worker",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the waiter (speaker plaque missing)",
+   "addressee": "Jinguji",
+   "register_level": "formal hotel service",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ready line."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoking alone as a non-customer in a posh lounge is awkward."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "確信めいたもの = a conviction that is not yet proof",
+   "subtext": "He wants hard testimony to back his gut feeling."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waiter",
+   "register_level": "plain male speech",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この間言っていた = the customer the waiter mentioned the other time; the waiter's account is not in this text."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "突き落とした = pushed (her) off / down",
+   "subtext": "He treats the push in Austria as fact; keep the trailing disbelief."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waiter",
+   "register_level": "casual, uses 君",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A double-check, not an accusation."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waiter",
+   "register_level": "stiff, approving",
+   "register_shift": null,
+   "idiom_or_pun": "うむ = a small formal 'Mm'",
+   "subtext": "He compliments him like a senior man; keep it a little formal."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "営業スマイル = 'business smile'",
+   "subtext": "He knows it is professional but is not displeased."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "the waiter",
+   "addressee": "Jinguji",
+   "register_level": "formal service",
+   "register_shift": null,
+   "idiom_or_pun": "一名様 = 'party of one'",
+   "subtext": "He assumes Jinguji is a customer."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waiter",
+   "register_level": "apologetic casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Think of this as the last time' = a polite pressure, not a promise."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "the waiter",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The hotel motto, recited."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "the waiter",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He goes to the back, presumably to check something Jinguji asked; the request is not in this text."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

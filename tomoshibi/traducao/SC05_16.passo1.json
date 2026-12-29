@@ -1,0 +1,175 @@
+{
+ "summary": "Daytime at the Ichibangai arch in Kabukicho. Jinguji spots Isozaki's back (in other versions, Soejima) and follows or talks. Smoke lines; menus for the surroundings, the arch, Soejima (look, talk, ask) and the man being followed. Soejima saw a man run past around 10 pm on May 1; the chase continues toward Alta, the Great Guard or behind Mitsukoshi.",
+ "tone_profile": "Dry noir, alert; pressed by the risk of losing the man in the crowd. Soejima earnest, junior-polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "spotting a target in a crowd",
+   "pacing_hint": "tense, short"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0073",
+   "mood": "smoke lines and urban atmosphere",
+   "pacing_hint": "wry, reflective"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0141",
+   "mood": "questioning Soejima",
+   "pacing_hint": "clear, procedural"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0161",
+   "mood": "tailing the man, choosing a direction",
+   "pacing_hint": "tense"
+  }
+ ],
+ "invariants": [
+  "The man being tailed is Isozaki (0000-0001); the menu calls him 'Man' (男). The aim is to talk, not to tail (0146).",
+  "Soejima (Mizuno's junior) was one of the men who chased Masataka to the agency on the first day (0118).",
+  "May 1st around 10 pm: Soejima saw a man dashing near here toward the back alley, a thin young man in a brownish jacket: Masataka (0134-0139). Soejima saw no pursuer, so the culprit had already lost Masataka here (0141).",
+  "{c1}back alley{c0} (裏路地) carries a color mark; keep it once.",
+  "Menu names: Surroundings, Arch, Soejima, Man, Around Here, Office Building."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shock at finding Isozaki so easily."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "確か = half-remembers the name",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The smoke swirls in the crowd's wake; a small image."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "シマ = turf",
+   "subtext": "He infers from Soejima's presence that he looks after this turf."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The crowd is so dense that even smoking is a chore."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "俺の目は節穴ではない = 'my eyes aren't knotholes' (I'm not blind)",
+   "subtext": "Wry self-confidence."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "The arch is personified: resting after a night's work",
+   "subtext": null
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The arch swallows people, even a punk like Isozaki."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "家 = the agency (事務所) loosely",
+   "subtext": "Soejima was among the men who followed Masataka the first day."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "舎弟 = junior member of Mizuno's group",
+   "subtext": "Soejima puts Meiji-gumi pride above all."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful junior",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "He apologizes for not noticing; Jinguji reassures him (0128)."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "respectful junior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The description matches Masataka; Jinguji realizes it in 0140."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The aim is a talk, not a stealth tail."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A vow not to lose him again."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: 'if you don't chase him, of course you lose him'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

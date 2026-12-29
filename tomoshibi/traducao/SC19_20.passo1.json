@@ -1,0 +1,122 @@
+{
+ "summary": "Kumano describes the Shibata crime scene; Jinguji inspects the victim's cell phone (menu); Kumano offers recorded witness statements and a replay menu; Jinguji declares he can break the alibi and asks for Yuuki to be called in.",
+ "tone_profile": "Jinguji dry and brisk; Kumano gruff, genial, a little proud of his preparation. Puzzle-host clarity: scene facts stated plainly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "procedural, factual",
+   "pacing_hint": "scene description, then the phone question"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0030",
+   "mood": "investigative",
+   "pacing_hint": "menu of phone details"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0063",
+   "mood": "easy, businesslike",
+   "pacing_hint": "witness statements and replay menu"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0074",
+   "mood": "confident, teasing",
+   "pacing_hint": "Jinguji says the alibi will fall"
+  }
+ ],
+ "invariants": [
+  "Scene: Shibata's body lies surrounded by broken beer-bottle pieces (the weapon). The killer apparently needed several bottles. The room was not ransacked, so not a robbery.",
+  "Shibata's cell phone lies beside the body. The message to his home was left from this phone. A bellboy says the hotel has excellent reception and never loses signal; when police arrived the phone showed three bars. The police found nothing unusual in the phone.",
+  "Phone details (menu): Address Book: Yuuki is first, nothing else notable. Outgoing Calls: 10 entries; entries 1 to 9 are to Yuuki's cell phone, only the last (the 10th) went to his home; this is the call that left the message, at 3:10, and the phone clock is accurate. Incoming Calls: mostly business contacts, no record of calls from Yuuki. Message Memo: a few, all work. Antenna: three solid bars, so the bellboy can be trusted.",
+  "Kumano brought video-recorded statements. Order in the menu: Keiko Shibata (the victim's mother), Uchiko Yukimura, Shunsuke Kajita, Eiji Kitayama.",
+  "Replay menu: From the Start / Explain the Suspects / Yuuki's Alibi / Scene Investigation / Witness Statements / That's Enough.",
+  "At the end Jinguji says he can break Yuuki's alibi and asks to have Izumi Yuuki called; Kumano agrees to question her at once."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "the unnamed killer",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano infers one bottle was not enough; keep the killer's gender unstated (not yet revealed)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ボーイ' = a bellboy/hotel attendant; later 'hotelman' (0072) is hotel staff (Kajita)."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'アンテナが三本' = three bars of signal."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "narration (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Entries 1 to 9 to Yuuki; the 'last one' is the home call. Do not swap to 'first'."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "narration (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'取り引き先' = business contacts/clients."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'そう言うだろうと思って' = I thought you'd say that."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'結城泉さ' = Izumi Yuuki, obviously."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'どうやら崩せそうだよ' = it looks like I can break it; confident but cautious."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふっ、よく言うよ",
+   "subtext": "Teasing reply to Kumano's boast: 'you're one to talk'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

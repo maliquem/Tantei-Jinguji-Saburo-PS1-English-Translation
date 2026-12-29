@@ -1,0 +1,29 @@
+{
+ "summary": "Phone with answering machine: playing old tape is optional; two messages (Yoshiko, Yamada).",
+ "tone_profile": "Jinguji's search narration: dry, short, observant, alone in the room.",
+ "beats": [
+  {
+   "start_line_id": "SC17_06/0000",
+   "end_line_id": "SC17_06/0037",
+   "mood": "quiet, curious",
+   "pacing_hint": "short caption boxes; each target examined separately"
+  }
+ ],
+ "invariants": [
+  "Choice: listen (privacy vs information) or not.",
+  "Messages: Yoshiko says she'll call again; Yamada thanks for her letter and teases about her new boyfriend.",
+  "Nothing meaningful; houseplant droopy as she's been away."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_06/0009",
+   "resolved_subject": "Yamada (woman's voice)",
+   "addressee": "Shouka",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "素敵な彼ができた",
+   "subtext": "Shouka has a new boyfriend (Masataka); light teasing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,62 @@
+{
+ "summary": "Miki and Youko stand by the campus fountain and bench in the late afternoon, with no one to question. Miki recalls childhood stories of her sister; the light begins to fade and they think of heading back or to the bike lot.",
+ "tone_profile": "Gentle, wistful, still Miki's voice; faint worry for her sister beneath small talk.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "calm, nostalgic",
+   "pacing_hint": "short observational boxes"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "063",
+   "mood": "tired, restless",
+   "pacing_hint": "short talk, then inner worry about time"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The fountain is Yuka's favorite spot, according to what Yuka told Miki (024-025).",
+  "Time: afternoon turning to evening ('the light is starting to go').",
+  "Move menu: Bulletin Board, Bike Parking."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Miki, as a small child",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She tried to get into fountains and her mother scolded her; she knows it because her sister told her, not from memory."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "姉 = 'my sister' (formal, to Youko)",
+   "subtext": "She says Yuka had told her the school has a fountain; 025: Yuka seems to like it here."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無事なものも無事じゃなくなる",
+   "subtext": "Fear that with every hour her sister's safety gets worse; she means her sister without saying it."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Today's plan was to look up PCD in chemistry."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

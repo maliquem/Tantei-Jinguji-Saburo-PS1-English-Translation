@@ -1,0 +1,75 @@
+{
+ "summary": "Jinguji narrates at the scene by the lake. Kumano arrives; a uniformed officer hands over the victim's belongings (a pass holder). Menu looks at Kumano, the scene and the men working; Jinguji lights a cigarette to steady himself; he confirms the pass holder is Youko's and then chooses to go to where the body lies.",
+ "tone_profile": "Jinguji: dry grief held in check; quiet, short lines. Kumano: sombre, subdued, a gentle bluster dropped; formal address from the officer ('Inspector Kumano').",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "grave",
+   "pacing_hint": "Kumano arrives; lines are slow"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "040",
+   "mood": "grave, dull",
+   "pacing_hint": "belongings handed over; menu looks; ellipses"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "064",
+   "mood": "numb",
+   "pacing_hint": "items: all irrelevant now"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "080",
+   "mood": "tense, resigned",
+   "pacing_hint": "he confirms the pass holder; then facing the body"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kumano greets him as 神宮寺君; Jinguji calls him 熊さん (Kuma).",
+  "What Jinguji confirms is the pass holder (Youko's), not a body: 'It's Youko's, no mistake.'",
+  "A uniformed officer calls Kumano 熊野警部 (Inspector Kumano) and says these are the victim's belongings.",
+  "The item 'Where the Body Is' = the spot where the body was found."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time Jinguji has seen Kumano's face this sad."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": "officer",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うむ…ご苦労 = a senior's curt thanks."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なんてこった",
+   "subtext": "Dismay as at 098 of the previous block."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "認める = accepting: he is about to accept the reality of her death."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

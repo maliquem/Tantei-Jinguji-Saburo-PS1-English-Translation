@@ -1,0 +1,59 @@
+{
+ "summary": "Same street scene as SC05_01 on a bright day: Jinguji outside the agency (or just out of Bar Kasumi), smoking lines, notebook, look at the surroundings, Bar Kasumi, the office, the coffee shop below and the same visit from Shima, who gives the same tip about the tall, thin man with glasses chasing a young man in Kabukicho.",
+ "tone_profile": "Same as SC05_01, a touch brighter: sunlit, easy narration; Shima as before.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "sunny, idle",
+   "pacing_hint": "arrival and smoking lines"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0056",
+   "mood": "calm observation",
+   "pacing_hint": "short descriptive boxes"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0087",
+   "mood": "wary, businesslike",
+   "pacing_hint": "same Q and A with Shima as SC05_01"
+  }
+ ],
+ "invariants": [
+  "Same facts as SC05_01: Shima works under Mizuno; the chaser was tall, thin, wore glasses and was very fast; the place was Kabukicho.",
+  "In this version Jinguji recalls Soejima saying he saw only Masataka (the arch is not mentioned).",
+  "The coffee shop owner quit his salaryman job to open it (脱サラ). In another branch no shop in that spot has ever lasted two years."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "the weather",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First springlike day in a while."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "the shop owner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "依然 is a typo for 以前: 'back when it opened, the owner came to greet the office and said so'."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Soejima's account (only Masataka seen) does not match Shima's; leave the doubt open."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

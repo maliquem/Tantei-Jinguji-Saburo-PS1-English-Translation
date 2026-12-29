@@ -1,0 +1,58 @@
+{
+ "summary": "Evening rush version of the South Exit chase (SC05_67): Jinguji loses or tracks the man in the evening crowd. Smoking asides, the crowd as a tsunami, the station, the man in camouflage, and the choices of where to chase (West Exit, behind Mitsukoshi, the karaoke box).",
+ "tone_profile": "Tense chase with rueful self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "tense",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0037",
+   "mood": "wry, anxious",
+   "pacing_hint": "smoking asides, a sharp 'Damn!'"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0084",
+   "mood": "tense",
+   "pacing_hint": "crowd imagery then choices"
+  }
+ ],
+ "invariants": [
+  "Same facts as SC05_67 but at night; it is the homeward rush hour, the crowd is likened to a tsunami.",
+  "The choices: West Exit, behind Mitsukoshi, karaoke box; or give up."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "スプライト",
+   "subtext": "Probably the Sprite sign/ad in front of the station; I am not sure what exactly is painted over, so a translator may stay vague about its form."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: he is just an obstacle to the crowd."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "the station",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The station swallows and spits out people like a bottomless sea."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

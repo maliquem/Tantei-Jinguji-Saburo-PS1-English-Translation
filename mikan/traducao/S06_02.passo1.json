@@ -1,0 +1,116 @@
+{
+ "summary": "Narrator Jinguji. In the Criminal Investigations room at Yodobashi Police Station, nearly empty. Jinguji is out of cigarettes; Kumano gives him one from a drawer. Kumano hands over the document envelope on the serial murders, tells him to read it and ask questions; the files show three victims, and one photo is the foreigner Jinguji saw beaten in front of the Kima Theater. Kumano leaves for the investigation meeting. Optional looks and pull-tab branch: Kumano mentions Miyoshi in Forensics collects pull tabs.",
+ "tone_profile": "Jinguji voice: dry noir, with warmth toward Kuma. Kumano: jovial, grandfatherly, brisk with business.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "quiet room, small comic moment over cigarettes",
+   "pacing_hint": "short and dry"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "035",
+   "mood": "light, then rising unease about the case",
+   "pacing_hint": "look boxes are brief; keep Kuma's expressive face"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "057",
+   "mood": "serious, recognition",
+   "pacing_hint": "documents, then Jinguji realizes he saw a victim; end flat"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; 熊さん = Kuma in narration.",
+  "Kumano gives him the document envelope: a report of everything the police have learned; the data is confidential, handle with care.",
+  "The files show three victims (two Southeast Asian, one white, going by the photos).",
+  "One victim's photo is the man Jinguji saw beaten in front of the Kima Theater; Kumano says he is the most recent victim.",
+  "Miyoshi (Forensics) is known for collecting pull tabs; Kumano suggests Jinguji give her his.",
+  "Kumano has to attend the investigation meeting; leaves the rest to Jinguji."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He notices Jinguji patting for cigarettes."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His face shows the case is complicated."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch box: Kuma finishes noting down the assault Jinguji saw, then asks when he can start. Follows the Kima Theater confession, a different branch from 040+."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprised Jinguji collects pull tabs too."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi is in Forensics; the old-style pull tab (ブルリング in the original is a typo) is what she collects."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "うわさ通り = as the rumor says",
+   "subtext": "He had already heard she is odd."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes a face from the assault outside the Kima Theater."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He picks up that Jinguji recognizes the victim."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual evasion",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brief answer first, then he tells Kuma everything."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,75 @@
+{
+ "summary": "Evening of 4/18, 7:30 pm. Jinguji stands at the Shinjuku Station West Exit, taking in the crowd and sky, and chooses where to wander next; he plans to walk back to the agency to cool his head.",
+ "tone_profile": "Jinguji, melancholic and calm; Shinjuku as a familiar, unkind home; dry cigarette beats.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "weary, nostalgic",
+   "pacing_hint": "slow scene-setting"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "029",
+   "mood": "contemplative",
+   "pacing_hint": "look-around boxes"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "046",
+   "mood": "settled, quiet",
+   "pacing_hint": "cigarette beats"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "082",
+   "mood": "decisive",
+   "pacing_hint": "menus and travel lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Date and time on the caption: April 18, 7:30 pm.",
+  "His Mini is parked in a lot near the office; he walks.",
+  "Yuka is still missing; early investigation matters most for a disappearance (033-034).",
+  "Whether Youko is back at the office depends on branch (075 'may be back by now', 077 'seems to be back')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the cold, unfriendly scene feels oddly like home"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "今の状況に陥っている自分 = himself, stuck in this situation",
+   "subtext": "cars circling the rotary like him going in circles"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "散々な目に会った = had a terrible time",
+   "subtext": "got lost in the station's underground maze"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君 in his own narration; he has no confirmation she is back, only infers (e.g. lights)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

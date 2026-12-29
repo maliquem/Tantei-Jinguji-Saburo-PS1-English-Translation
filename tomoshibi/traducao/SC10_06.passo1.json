@@ -1,0 +1,42 @@
+{
+ "summary": "A narrow alley in Innsbruck's Old Town at night, with a cafe, a lit street, the City Tower in the distance and an apartment building. Smoke thoughts: cities differ but people everywhere cry, laugh and live. Nothing to find here.",
+ "tone_profile": "Quiet, observant, a touch reflective.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0030",
+   "mood": "reflective",
+   "pacing_hint": "arrival and smoke lines"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0043",
+   "mood": "neutral",
+   "pacing_hint": "short look boxes"
+  }
+ ],
+ "invariants": [
+  "The alley is near Helblinghaus (0033); 0000 has a typo (インブルック) meaning Innsbruck."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People in Shinjuku and here alike live with everything they have: crying, laughing, going on."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "市の塔 = City Tower",
+   "subtext": "Here 市 means city; the tower."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

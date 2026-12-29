@@ -1,0 +1,204 @@
+{
+ "summary": "Kumano narrates, earlier that night. He and Jinguji are in front of Oomori's building waiting for her; a radio call keeps interrupting. Jinguji asks to talk to Oomori alone, arguing that the culprit staged the Kawashima scene and gave Yuka PCD out of a twisted conscience, and Kumano agrees to bet on that. Jinguji tries her door (not home) or leaves for the university. Kumano toys with his mustache and goes over the case. Noda radios that he is tailing Oomori to a chemical factory twenty minutes from the university; Kumano tells him to wait and rushes off.",
+ "tone_profile": "Kumano narrating: warm, a little pompous, self-aware; real concern about Jinguji and about Oomori being involved; mustache-twirling as a tic. Short, hopeful, then urgent.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "043",
+   "mood": "waiting, trusting",
+   "pacing_hint": "looking around the quiet street; the radio call is about to come"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "110",
+   "mood": "earnest, persuasive",
+   "pacing_hint": "Jinguji's plea; Kumano agrees; waiting"
+  },
+  {
+   "start_line_id": "111",
+   "end_line_id": "155",
+   "mood": "routine item text",
+   "pacing_hint": "menu descriptions: police notebook, photos, MO"
+  },
+  {
+   "start_line_id": "156",
+   "end_line_id": "183",
+   "mood": "urgent",
+   "pacing_hint": "radio from Noda, the drive to the factory"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi). In his narration he calls Jinguji 'Jinguji' (神宮寺君), the others by bare surname: Oomori, Noda.",
+  "Place: outside Oomori's apartment building at night. Kumano's prized mustache is a tic. Kumano is an Inspector; a police radio is in the car.",
+  "Jinguji's argument (050-060): the culprit hesitated to kill Yuka; giving her PCD at the staged Kawashima scene was a wrong-headed act of conscience: PCD's pleasure is paid for with death, so the culprit let her die with pleasure; not killing her at once is a big cost to the culprit; Murooka had said the culprit seemed conflicted. The culprit stays 'the culprit' (no he/she).",
+  "Kumano, as of this scene, treats Noda as a loyal junior. Radio call: 'Noda here. Currently tailing Oomori'; the chemical factory is about twenty minutes from Bun'ei University; Oomori went inside and has not come out; Kumano: 'Don't make a move until I arrive!' Do not hint at Noda's loyalties.",
+  "MO disk: found by Jinguji at Yuka's; locked with a password; contains the recipe for PCD. The MO is what the attacker will target later.",
+  "Murooka is under arrest; his statement: a mystery woman gave him orders. Missing-persons photo: the third missing person (a young woman).",
+  "The branches show different orders of the conversation; the radio call (003, 118-119, 154-156) may interrupt any of them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "無線 = the police radio; the call is Noda's."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe I should go along with Jinguji.'"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "comic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: Kumano would not raise suspicion, Jinguji would."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What is it? So formal all of a sudden.'"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "As you once said: if the culprit were someone who hesitated to kill Yuka… culprit gender neutral."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "川島殺しの偽装",
+   "subtext": "The staging of the Kawashima killing (the fake murder-suicide) in which Yuka was given PCD."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "快楽は死が代償",
+   "subtext": "PCD's pleasure is paid for with death."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gave Yuka pleasure in place of a quicker, harder death."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not killing Yuka at once is a big disadvantage for the culprit."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Murooka (quoted)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As Murooka said': Murooka had spoken of the culprit's inner conflict earlier."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "良心に賭ける",
+   "subtext": "'Bet on a conscience.'"
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: he is stubborn once he says something."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has met Oomori several times and half-wants to believe in her."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He and I may be alike': both are men who want to trust someone; no more than that."
+  },
+  {
+   "line_id": "147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji found the MO at Yuka Nagata's place."
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano's assumption about what the locked disk holds."
+  },
+  {
+   "line_id": "167",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "尻尾を掴む",
+   "subtext": "'Sorry, Jinguji, but we may catch her in the act.'"
+  },
+  {
+   "line_id": "178",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hesitates for no stated reason."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "Narrated by Kumano. Kabukicho around 1 p.m., quiet before the night trade. He wanders, muses that his thoughts have become 'stylish' like Jinguji's, feels a little guilty about having time to himself while Jinguji works the drug case, and decides to drop by Jinguji's office. The look-at-shops branches describe daytime shops (not yet open, sex parlors).",
+ "tone_profile": "Gruff, wry, self-teasing elderly cop; slow, idle thoughts in washi-speech. Plain English, light contractions, no cartoonishness. Past-tense narration, present-tense asides.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "musing, wry",
+   "pacing_hint": "slow; 003-004 pause beat"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "015",
+   "mood": "idle, slightly guilty",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "020",
+   "mood": "neutral",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "030",
+   "mood": "dry observation, comic denial",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Kabukicho is his home ground and workplace.",
+  "Time is about 1 p.m. ('Still one o'clock'): shops are not yet open (021).",
+  "Kumano is the one who gave Jinguji the drug investigation; he feels bad about resting while Jinguji works.",
+  "He ends up heading to Jinguji's office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "キザ = affectedly stylish, a bit pretentious",
+   "subtext": "He just waxed poetic (000-002) and wonders if he has picked up Jinguji's cool-detective manner (006)."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nobody will be home': he lives alone or the house is empty; keep it vague and slightly lonely, no details about a wife."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ironic: sex parlors are 'no place for me', a gentle denial that sets up the S05_04 jokes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

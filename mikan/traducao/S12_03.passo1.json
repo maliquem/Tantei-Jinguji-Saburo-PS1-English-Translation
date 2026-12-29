@@ -1,0 +1,53 @@
+{
+ "summary": "Yono, nervous, opens the locker, pays coins for expired rental, finds a large light-brown oilpaper envelope of Ikegami's papers, suppresses a shout of joy, decides not to read it there since someone may be after it, and leaves the airport.",
+ "tone_profile": "Yono first person. Earnest, tense, controlled excitement.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "tense anticipation",
+   "pacing_hint": "slow, breath held"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "036",
+   "mood": "elation held back, wary",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "044",
+   "mood": "document text",
+   "pacing_hint": "formal"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Rental time had long expired so coins had to be inserted (029).",
+  "The papers are in a light-brown oilpaper envelope (030).",
+  "Yono will not look at the contents there because someone may be targeting them (012, 027-028).",
+  "Inventory printout text 039-044 repeats S12_02/044-049.",
+  "Box with only filler digits does not occur here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So much that Ikegami hid its location' implies others may want it."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will examine it carefully back at the office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

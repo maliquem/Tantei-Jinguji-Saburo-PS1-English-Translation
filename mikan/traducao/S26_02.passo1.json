@@ -1,0 +1,55 @@
+{
+ "summary": "Youko lays out the locked-room murder: a lodge guest is found stabbed with the door locked and the only key by the body; the caretaker's alibi is covered by cameras.",
+ "tone_profile": "Host voice, clinical but friendly; building to the puzzle.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "grim, factual",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "005",
+   "mood": "procedural",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, host of the quiz, addressing the player.",
+  "Victim: one of last night's guests, found by the caretaker on the morning-call round, stabbed in the belly with a kitchen knife (包丁); door locked; the room key by the victim's side.",
+  "'Only one key' (002) conflicts with the spare/master key of S26_03: original inconsistency, keep as written.",
+  "The caretaker has an airtight alibi (3 cameras with no blind spot): treat it as proven.",
+  "Box 006 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the room key",
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "にも関わらず = even though (the locked door)",
+   "subtext": "the key's location is what makes it a locked-room case"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": "player",
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "密室殺人 = locked-room murder",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "証明されているものとして = 'taking it as proven'",
+   "subtext": "tells the player not to suspect the caretaker"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,100 @@
+{
+ "summary": "In Imaizumi's room. Jinguji either asks for Nirasaki's address without saying why (Sunny Palace, East Exit, room 204) or reports that a gun was found at Nirasaki's place and that Nirasaki dealt personally with a Fulkian broker. Imaizumi asks for time and for the police not to be told yet; Jinguji agrees on condition of hearing the result. Many smoking lines.",
+ "tone_profile": "Tense, low, courteous; Imaizumi is controlled, then shaken; Jinguji is steady and respectful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0068",
+   "mood": "tense",
+   "pacing_hint": "silences; Imaizumi's thinking time"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0090",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes and short looks at the room"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0159",
+   "mood": "grave",
+   "pacing_hint": "pauses (……); few words; the shock lands slowly"
+  }
+ ],
+ "invariants": [
+  "Nirasaki's address: a small apartment building called {c1}Sunny Palace{c0} at the East Exit, room 204 (Imaizumi says 'I think').",
+  "Jinguji asks Imaizumi not to tell Nirasaki that he asked; Imaizumi trusts him without asking why.",
+  "Years ago a Fulkian broker offered a gun deal; Imaizumi refused (the Meiji-gumi does not handle guns); a man who heard of it dealt privately: Nirasaki.",
+  "Jinguji found the decisive evidence, a gun, in Nirasaki's apartment; Imaizumi is shaken and asks to keep it in the organization and not tell the cops yet.",
+  "Jinguji thinks of Kuma but agrees, on condition of being told the result.",
+  "Imaizumi says the matter is a favor owed to Jinguji.",
+  "Nirasaki here is the Meiji-gumi's 韮崎 (kanji): do not hint he is the man who called himself Nirasaki in Austria.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0116",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'acquaintance' attacked by punks is Masataka; Imaizumi knows Nirasaki had it done"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "plain, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その男 = a man in the organization who heard of the broker (Nirasaki)"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He now realizes why Jinguji asked for the address earlier"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": "drops to アタシ, quieter",
+   "idiom_or_pun": "預からせて = let me hold this matter",
+   "subtext": "He asks Jinguji to give him the matter and stay off the police route"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "ケジメ = the organization's way of settling accounts / atonement",
+   "subtext": "Nirasaki will be dealt with inside the Meiji-gumi; do not specify how"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma (the police) will not like the delay"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "貸しにしといて = count it as a favor you owe me",
+   "subtext": "Jinguji owes the debt; he accepts with a single 'Yeah.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

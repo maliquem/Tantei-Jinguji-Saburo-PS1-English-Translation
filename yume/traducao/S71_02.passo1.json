@@ -1,0 +1,82 @@
+{
+ "summary": "Examination of Ueyama's photo (rainbow, station, Ueyama, clock, plants, motorcycle) and his profile.",
+ "tone_profile": "Host voice: plain, fair clues, short. Each clue stated exactly; nothing hinted.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "plain",
+   "pacing_hint": "one or two short sentences per object"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "029",
+   "mood": "plain, file-like",
+   "pacing_hint": "profile summary; then who to ask about next"
+  }
+ ],
+ "invariants": [
+  "Facts, word for word (G108 uses them): the rainbow was really there at that time and that direction (local inquiry); the station is Kiyosato Station on the JR Koumi Line, Jinguji has been there; Ueyama poses in front of the motorcycle, wet leather riding suit, ordinary touring look; the street clock points at 2 and Ueyama could not have changed its time; hydrangeas in bloom, normal for June; touring luggage on the bike, about 400cc class.",
+  "010: パイク is a typo for バイク; translate as the intended word (use 'motorcycle' / 'bike' like 019).",
+  "Profile 023-025: Ueyama is a graphic designer; on the day he went touring; at the time of the crime he was having a keepsake photo taken in front of Kiyosato Station; he says a passer-by took it, but there is no lead on that person.",
+  "Descriptions of what the photo shows: present tense (the photo is in front of the player); reports of the inquiry and of what he said: past or reported speech.",
+  "Do not hint at reflections or mirror images anywhere in this block."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji, who asked locally",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現地に問い合わせた = inquiry made on the spot; そうだ = reported",
+   "subtext": null
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "確かに = it is without doubt Kiyosato Station",
+   "subtext": null
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パイク = typo for バイク",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "皮のツナギ = leather one-piece riding suit",
+   "subtext": null
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ずらす = move the hands; the clock cannot have been tampered with",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Ueyama says",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そちら = the passer-by: no leads on that person",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

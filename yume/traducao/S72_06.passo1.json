@@ -1,0 +1,56 @@
+{
+ "summary": "Intro of the Nashimoto case in Mystery Casebook (Jinguji edition). The host announces he will test the player, then lays out the case: novelist Reiji Nashimoto shot dead at his villa workroom between 6 and 9 p.m., sniped from the lodge opposite; the gun was found in the lodge attic; three magazine staff are suspects.",
+ "tone_profile": "Casebook host voice (Jinguji): casual, confident, speaks to the player as 'you' (君). Short lines, quiz-show swagger, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "confident, teasing",
+   "pacing_hint": "title card, then the host's challenge"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "015",
+   "mood": "neutral, expository",
+   "pacing_hint": "case facts delivered one clue per box"
+  }
+ ],
+ "invariants": [
+  "Title card: Mystery Casebook, Saburo Jinguji edition (謎の事件簿 〜神宮寺三郎編〜).",
+  "Victim: Reiji Nashimoto, novelist, killed instantly by a gunshot to the head while writing in his private workroom at a villa area.",
+  "Time of the crime: between 6 p.m. and 9 p.m.",
+  "Shot from the lodge across from the villa; the gun was found in the ceiling space of the lodge's second floor.",
+  "The lodge served as a waiting room for people working with Nashimoto.",
+  "Three suspects, all magazine-company staff who came to collect his manuscript."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "casual, confident",
+   "register_shift": null,
+   "idiom_or_pun": "君の実力を試させてもらう = 'I'll put you to the test'",
+   "subtext": null
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "梨本 is the original's typo for 梨元; read as Nashimoto"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "狙撃された = the victim was sniped, shooter unidentified"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

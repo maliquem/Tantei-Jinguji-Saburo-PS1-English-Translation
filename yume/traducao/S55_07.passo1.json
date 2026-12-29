@@ -1,0 +1,78 @@
+{
+ "summary": "Deduction recap of Yuka's disappearance: at the time of her disappearance there were other cases (serial disappearances), which Kuma's team is working; Jinguji instead searches her room and finds a notebook scrap with PCD on it. The news just heard says PCD is a new kind of drug. Yuka wrote a name that did not yet exist; she is tied to PCD as someone who noticed, a victim, a maker or a dealer. Tomorrow he will see Miyoshi at Yodobashi.",
+ "tone_profile": "Jinguji alone, reasoning aloud: dry, short sentences. Wrong-answer boxes are self-mocking one-liners ('Something's off', 'I'm losing it'); correct-answer boxes are the real argument, plain and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "reflective",
+   "pacing_hint": "which other case, then what he found in Yuka's room"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "032",
+   "mood": "analytical",
+   "pacing_hint": "what PCD turned out to be according to the news"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "039",
+   "mood": "grim",
+   "pacing_hint": "Yuka's link to PCD and tomorrow's plan"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The other case at the time Yuka vanished: the serial disappearances (Kuma's team). The find in her room: the scrap of notebook paper with 'PCD' (menu term 'Notebook Scrap').",
+  "The news just heard says PCD is a new kind of drug (026); Yuka had written a name that did not exist until then (033). Yuka's possible roles (036): someone who noticed the case, a victim, a maker, a dealer: keep all four open.",
+  "Tomorrow: Shiho Miyoshi at Yodobashi (039).",
+  "Question stems that end in '……' lead straight into the option text shown below them; the English stem must read naturally with every option."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その時起こっていた他の事件 = other cases of that time, which suggest a link."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Set aside the link and take another angle on Yuka's trail.'"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さっき聞いたニュース = the news he heard a moment ago."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The name that did not exist until now' = it was a brand-new thing when she wrote it down before vanishing."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "製造 = making, 密売 = dealing",
+   "subtext": "Trailing ellipses mark increasingly bad possibilities; keep them open."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

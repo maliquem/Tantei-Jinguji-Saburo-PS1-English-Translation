@@ -1,0 +1,39 @@
+{
+ "summary": "A short introduction to Jinguji's visit to the Kanto Meiji-gumi office in Kabukicho, run by Gouzou Fuurin, with whom Jinguji has had a long, uneasy history. Jinguji (narrator) reasons that the yakuza would know best about a yakuza broker, and arranges to see Gouzou through a young member he knows.",
+ "tone_profile": "Dry noir narration, first person, past tense; wry, familiar; includes a proverb.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "wry, familiar",
+   "pacing_hint": "quick set-up, proverb as punchline"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Past tense.",
+  "The office is in Kabukicho and belongs to the Kanto Meiji-gumi; its boss is Gouzou Fuurin.",
+  "Jinguji and Gouzou have been involved across several cases, sometimes as allies, sometimes as obstacles.",
+  "Box 006 is filler (0 1 2 3 4) and is not translated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": "蛇の道はへび = it takes a snake to know a snake's path; the expert in a trade knows its ways",
+   "subtext": "A proverb; the point is that only a yakuza knows how yakuza work. Keep it proverb-like and brief."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": "young members",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "若い衆 = junior gang members he knows by sight."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

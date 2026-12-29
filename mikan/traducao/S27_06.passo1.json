@@ -1,0 +1,37 @@
+{
+ "summary": "Jinguji's sign-off after the quiz: it was hard, don't give up, he struggled when he was young too.",
+ "tone_profile": "Warm, lightly self-mocking farewell.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "friendly sign-off",
+   "pacing_hint": "relaxed"
+  }
+ ],
+ "invariants": [
+  "Narrator/host is Jinguji (俺), addressing the player.",
+  "Box 005 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "商売あがったり = it'd ruin my business",
+   "subtext": "joking: if the player solves it too fast, he's out of business"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "それなりに苦労 = had my share of troubles",
+   "subtext": "self-deprecating"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

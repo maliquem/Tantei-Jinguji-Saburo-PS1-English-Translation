@@ -1,0 +1,158 @@
+{
+ "summary": "Kumano and Noda find Jinguji in a residential street at the end of a talk with a young man. Kumano overhears the end: Jinguji promises to handle things; the young man thanks him for believing him and leaves. Kumano asks whether Jinguji is dropping the lead so easily; Jinguji says the man is clear and he will prove it by checking his alibi, then leaves; Noda urges them to follow. Menus: look at Jinguji, Noda, car, house; choose to follow.",
+ "tone_profile": "Kumano: curious, a little doubtful, trusting Jinguji's judgment. Jinguji: dry, short, sure of himself. Noda: eager and clipped.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "quick, overheard",
+   "pacing_hint": "let the dialogue come in from a distance"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "034",
+   "mood": "idle",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "052",
+   "mood": "brisk exchange",
+   "pacing_hint": "Kumano's doubt, Jinguji's flat confidence, Noda's push"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "078",
+   "mood": "routine menu text",
+   "pacing_hint": "same wording as S08_08"
+  },
+  {
+   "start_line_id": "079",
+   "end_line_id": "089",
+   "mood": "reluctant",
+   "pacing_hint": "'not yet our turn'"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The young man is the man who had been following Yuka (Toshio Saitou); he is not named in this scene, only called 'the young man'.",
+  "Jinguji tells the young man: leave the rest to me, I won't do you any harm. The young man thanks him for believing him.",
+  "Jinguji says the man is clear (シロ). Reason: he has some personality problems, but at least he is not a type who lies. He will prove it by confirming the alibi, 'probably'.",
+  "Jinguji apologizes to Kumano for dragging him here (すまない).",
+  "Kumano believes Jinguji's eye for people, but would like to have the alibi checked first.",
+  "A white car is parked: maybe the young man's parents'.",
+  "The 'person Jinguji had in mind' that Kumano wonders about (054, 056) is this stalker; Jinguji wasn't really suspecting him, only checking something that bothered him.",
+  "Menu choice 'Follow Jinguji': the lead has been ruled out by Jinguji's own checking; it's not yet the police's turn.",
+  "Menu branches are alternates."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": "young man",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts with 'I understand'; 005 'leave the rest to me, I'll make sure nothing bad happens'."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Young man",
+   "addressee": "Jinguji",
+   "register_level": "polite, stiff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thanks him for believing him."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": "young man",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes for taking his time."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": "Double meaning in 引き下がって: backing down / dropping the lead",
+   "idiom_or_pun": null,
+   "subtext": "He wonders why Jinguji gives up so easily."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シロ = clear / innocent (police slang: white).",
+   "subtext": "Apology: 'sorry, it was a wasted trip'."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Some problems remain with his personality, but he is not the type who can lie': he is somewhat creepy, not dishonest."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll prove it myself.'"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably...?' Kumano's weak echo."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "urgent, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Let's follow him, or we'll lose him.'"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "睨んだ = had a hunch / suspected.",
+   "subtext": "Kumano works out why Jinguji came: he suspected the man who had been tailing Yuka might be involved."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji wasn't really suspicious; he only came to settle something that nagged him."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The lead that was ruled out': the stalker lead, checked by Jinguji himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

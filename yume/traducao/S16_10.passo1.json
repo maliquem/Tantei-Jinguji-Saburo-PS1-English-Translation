@@ -1,0 +1,67 @@
+{
+ "summary": "Jinguji, narrator, parks his Mini Cooper near Bun'ei University, decides to track down Kawashima (the only person who links drugs and Yuka), buys cigarettes, rehearses the PCD puzzle, and heads for the main gate. It is Yuka's fifth day missing.",
+ "tone_profile": "Jinguji: dry, determined, a little tired; short sentences; the outskirts feel calm and green.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "029",
+   "mood": "quiet observation with undercurrent of worry",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "068",
+   "mood": "restless thought, cigarette beats",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "077",
+   "mood": "decisive",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kawashima is the only person who connects drugs and Yuka (001); Jinguji is sure he knows the answer (034).",
+  "008: he must save Yuka for Miki and Youko, and for his own peace of mind.",
+  "040: it is Yuka's fifth day missing (the day count varies across scenes; keep as written).",
+  "063-064 (ready): the name PCD was discovered only yesterday; how did Yuka know it?",
+  "060: the match of the two PCDs must have some backstory ('裏'), not coincidence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he thinks of Youko as 洋子君 (his assistant, Youko); a plain 'Youko'"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I can't believe Yuka is on the perpetrator's side'; hope, not knowledge"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reason for rejecting Go to Shinjuku West Exit: he came for Kawashima and has nothing more to gain from the station"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

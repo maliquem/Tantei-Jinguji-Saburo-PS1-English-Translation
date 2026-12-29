@@ -1,0 +1,98 @@
+{
+ "summary": "Night, Jinguji outside the office building (or just out of Bar Kasumi), brooding on Nirasaki, the handgun and the Fulkians. Menu text: look at the surroundings, the bar, the road; the 'smoke' lines vary by how many cigarettes he has.",
+ "tone_profile": "Dry, quiet night narration, tired and self-mocking about smoking; a little jealous about the bar.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "quiet, brooding",
+   "pacing_hint": "opening lines by branch, then smoking lines"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0083",
+   "mood": "calm, wry",
+   "pacing_hint": "menu: surroundings, the bar, the road; short observations"
+  }
+ ],
+ "invariants": [
+  "Jinguji has no firm proof yet: Nirasaki, handguns and Fulkians only 'are about to take shape' as one picture (0003-0004).",
+  "0017: this is the last cigarette outside the bar; the rest of his smoking waits for the office.",
+  "Only the 'bar' lines name Bar Kasumi; the other opening branches do not say where he stands."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "電灯の薄明かり = dim light of the street lamps, personified (gently wraps the building)",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それら = Nirasaki, handgun, Fulkian",
+   "subtext": "Ellipsis list; the 'one shape' is a hunch, not a conclusion."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "釈然としない = not convinced, unsettled",
+   "subtext": "Branch where he comes back to the office; do not say where he came from."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "困ったもんだな = wry self-reproach about his own love of smoking",
+   "subtext": null
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最後の砦 = last stronghold: only the bar and the lamps are still awake in a sleeping town",
+   "subtext": "Metaphor, keep it light."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "独占欲 = possessiveness",
+   "subtext": "He half-jokes: he feels a pang when someone else goes into 'his' bar."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "影の部分 = the dark side hidden in the human heart",
+   "subtext": "Shadows are black in many ways; same for hearts."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "愛煙家として心苦しい = as one who loves tobacco, he feels bad about the butts",
+   "subtext": "Wry guilt, not a lecture."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

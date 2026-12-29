@@ -1,0 +1,292 @@
+{
+ "summary": "Youko narrates a day out in Shinjuku West Exit, trying to ease Miki's mind while Yuka is missing and Jinguji is out canvassing. A high school girl returns Miki's lost notebook, which sets off Miki's panic and embarrassment. Youko's menu thoughts and small talk (Miki's two months in Tokyo, ronin year, wish to study languages) fill the rest.",
+ "tone_profile": "Youko: warm, observant, gently worried; soft thoughts that trail off. Miki: quick, flustered, then sheepish. The schoolgirl: casual teen speech. Light comic beat at the notebook, sadness underneath.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "calm, scene-setting",
+   "pacing_hint": "short, plain"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "022",
+   "mood": "surprise, comic panic, then relief and embarrassment",
+   "pacing_hint": "quick back-and-forth, short lines"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "068",
+   "mood": "tender worry; Youko studying Miki",
+   "pacing_hint": "slow, reflective"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "100",
+   "mood": "wistful city observation",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "101",
+   "end_line_id": "188",
+   "mood": "light, affectionate chat to cheer Miki up",
+   "pacing_hint": "relaxed dialogue"
+  },
+  {
+   "start_line_id": "189",
+   "end_line_id": "285",
+   "mood": "private thoughts, menus",
+   "pacing_hint": "short thought boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (I). The boss = Jinguji; he is out canvassing (聞き込み) and nobody knows when he returns.",
+  "Yuka is missing; Youko and Miki are walking to give Miki a break. Yesterday Miki searched for clues; today there is no goal.",
+  "The thing the schoolgirl hands over is never named in the handover boxes (コレ); Youko does not see what it is until Miki says it is her notebook. Do not name it in 007-012.",
+  "Miki's 手帳 = Miki's notebook (a diary-like one). It is not Youko's organizer (システム手帳, item).",
+  "Miki has been in Tokyo about two months. She came on the pretext of entrance exams to stay with Yuka. She failed and is now at cram school (予備校). She is not in college.",
+  "Miki: bad at math and science, loves English, wants to study languages (English, Spanish).",
+  "お姉ちゃん in Miki's mouth = Yuka. お姉さん in Youko's mouth to Miki = Miki's sister Yuka ('your sister').",
+  "Youko and Yuka have been friends since high school.",
+  "Miki is the youngest child (末っ子).",
+  "Schoolgirl is anonymous and a stranger; Youko checks she has nothing suspicious about her (stalker case still fresh).",
+  "Target and choice names stay the same as the menus (Miki's Home, In Front of Alta, Koma Theater, Office, Stay Here)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "schoolgirl",
+   "addressee": "someone ahead of her, not yet specified",
+   "register_level": "casual teen",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko thinks it is her (004); the girl corrects her in 005, so 'you' stays open in 003."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "schoolgirl",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お姉さん = polite 'miss/ma'am' for a young woman she does not know",
+   "subtext": "Says it is not Youko, it is the other one (Miki)."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "うひー = a squeal of shock and joy, not disgust",
+   "subtext": "She is relieved and horrified at once."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Miki",
+   "addressee": "schoolgirl",
+   "register_level": "casual then polite",
+   "register_shift": "ありがとう (013) to ありがとうございます (014): she catches herself and goes polite",
+   "idiom_or_pun": null,
+   "subtext": "Flustered gratitude toward a younger stranger."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "schoolgirl",
+   "addressee": "Miki",
+   "register_level": "teen slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle teasing, not a scolding."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her clothes make her look even younger than the high school girl. Youko only observes it."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Miki (reaction to the schoolgirl)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "取って食おうというんじゃあるまいし = it is not as if she is going to eat you",
+   "subtext": "Miki is wary of strangers; Youko finds it a bit much."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dropping the notebook without noticing shows how worn out she is."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "髪の毛が白くなる = her hair might turn white from worry",
+   "subtext": "Half joke, half real worry."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The thought breaks off at 'In this city…' when the woman's voice (074) cuts in. The voice is the schoolgirl. Keep the trailing off."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "people in the city",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ゼロに等しい = close to zero",
+   "subtext": "Nobody looks at the sky in this city."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual with her sister's friend",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if Youko knows the girl. Both are unsure why the girl hangs about."
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "からまれる = to get hassled by a stranger",
+   "subtext": "She suspects the girl wants trouble. Youko reassures her."
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "気を失うくらい = so important I would pass out",
+   "subtext": "Exaggeration, Miki-style."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お姉ちゃん = Yuka."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "浪人 = failed the exams and is studying a year for another try; ズルズル = dragging on",
+   "subtext": "Embarrassed, wry."
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual-gentle",
+   "register_shift": null,
+   "idiom_or_pun": "新宿の匂い = the smell (feel) of Shinjuku, like the smell of rain or sunshine",
+   "subtext": "Youko teasing; Miki really sniffs (157-158 are Youko's amused thoughts)."
+  },
+  {
+   "line_id": "163",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いや、今はいいです = not now, thanks. Youko answers: next time."
+  },
+  {
+   "line_id": "167",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ガリバー = Gulliver, who is a giant in one land and tiny in another",
+   "subtext": "East exit small and cramped, west exit huge."
+  },
+  {
+   "line_id": "169",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃんの調査 = the investigation (Yuka's case)",
+   "subtext": "Ambiguous between the first stalker job and the present search; keep it as vague as the original. Youko answers she is used to being pulled around by Yuka."
+  },
+  {
+   "line_id": "179",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = Jinguji; to Miki, 'the boss'",
+   "subtext": "Wait for him at the office."
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "聞き込みの成果 = what his canvassing turns up",
+   "subtext": null
+  },
+  {
+   "line_id": "196",
+   "resolved_subject": "Youko (general truth)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "開き直る = stop agonizing and face things, shake it off",
+   "subtext": "In a good sense (also 066 of S14_07)."
+  },
+  {
+   "line_id": "217",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Checking the girl is nothing suspicious, because of the stalker case."
+  },
+  {
+   "line_id": "242",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "由香の妹ねえ = so Yuka's sister is the type, huh",
+   "subtext": "Surprised Miki is meticulous enough to keep a notebook."
+  },
+  {
+   "line_id": "285",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "System-style reminder when the player tries to leave while the girl is still talking: the girl is talking to us, ignoring her would be rude."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

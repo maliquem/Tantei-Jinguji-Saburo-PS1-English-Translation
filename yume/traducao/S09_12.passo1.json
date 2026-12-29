@@ -1,0 +1,60 @@
+{
+ "summary": "In front of the Koma Theater, Jinguji looks at the square, the boxed-in sky, the theater and film signs, thinks again of Kawashima, and finds the cigarettes give him no inspiration tonight.",
+ "tone_profile": "Jinguji, quiet and sardonic; slight disappointment; movie-buff touches.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "thoughtful, dark",
+   "pacing_hint": "observational"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "042",
+   "mood": "flat, resigned",
+   "pacing_hint": "cigarette beats"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "072",
+   "mood": "restless",
+   "pacing_hint": "menus and travel"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, at night.",
+  "003-006: Kawashima, drugged in broad daylight on campus; Jinguji expects to have to see him again.",
+  "026: the vending machine is out of Marlboro; he decides to buy elsewhere.",
+  "023-024: he has been here for all-night film showings; an old Italian film once."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ビルというなの石の塊 = lumps of stone called buildings",
+   "subtext": "city as a stone cover over the sky"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "コマ = a spinning top (Koma Theater's name)",
+   "subtext": "he only now wonders what it means; do not explain"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "宣伝で躍らされた連中 = people dancing to the ad hype",
+   "subtext": "snobbish dislike of crowds at roadshows"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

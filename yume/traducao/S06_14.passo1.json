@@ -1,0 +1,66 @@
+{
+ "summary": "Youko in front of Koma Theater. Look boxes (sky, theater, signboard), thoughts, item boxes, move menu.",
+ "tone_profile": "Youko narration: gentle, wistful; a touch of loneliness under the sky; eager to see Yuka.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "030",
+   "mood": "wistful",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "051",
+   "mood": "eager, urging herself on",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "088",
+   "mood": "neutral",
+   "pacing_hint": "menu and repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, at the plaza in front of Koma Theater (a real theater with a small theater underground); she has not yet met Yuka.",
+  "Youko invited Yuka (she called her); last met at the coming-of-age ceremony, about four years ago.",
+  "The square plaza under a square sky makes her feel alone in the world.",
+  "Item and gift boxes repeat S06_09 exactly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ロードショー = a first-run showing in the cinema",
+   "subtext": null
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "scolding herself for putting a movie before a promise to a friend."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "成人式 = coming-of-age ceremony (age 20)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

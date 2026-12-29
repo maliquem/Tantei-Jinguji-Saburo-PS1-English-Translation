@@ -1,0 +1,76 @@
+{
+ "summary": "Deduction. The man who used the alias Nirasaki Yuuichi (katakana), approached Shouka and pushed her off a mountain in Austria, is finally identified: Masataka's admired senior at work, Satoshi Iwatani. Iwatani's plan was deliberate (visiting Shouka's club, taking her to the Nishi-Shinjuku Prince Hotel lounge, then Austria). The alias must tie him to the yakuza Nirasaki, who vanished after Jinguji pressed him at a shrine. What do the two have in common? Europe: Iwatani went to Austria; Nirasaki's gun route comes from Eastern Europe. Iwatani may be in the gun smuggling too. He wants to search Iwatani's home but the Okubo building has security; he will go by the book with his good friend: report Iwatani, get a search warrant, and go along. A warrant is a gamble.",
+ "tone_profile": "Methodical, dry, tense: pieces of the case click together. Wrong branches: short corrective lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "grave, methodical",
+   "pacing_hint": "recap of the revealed identity and what he knows of each man"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0022",
+   "mood": "methodical",
+   "pacing_hint": "four options with brief reactions"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0031",
+   "mood": "resolute, wry",
+   "pacing_hint": "Austria on the gun route; plan for a legal search"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0036",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Europe. Wrong: Yakuza, Trading Company, Mountains.",
+  "Iwatani's alias is ニラサキユウイチ (katakana); the yakuza is 韮崎祐一 (kanji). Both read Nirasaki / Yuuichi Nirasaki in English; the text itself says Iwatani's alias 'must be related to' the yakuza.",
+  "Iwatani is an elite employee of a big trading company (商社); Nirasaki is a candidate for the Meiji-gumi's top ranks (三人衆 level): 'a yakuza officer candidate'.",
+  "Iwatani lives in the Sky Court building in Okubo (Apartment Building).",
+  "The plan: report to the police, get a warrant, go along; the warrant rests only on testimony that he pushed Shouka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Iwatani",
+   "addressee": "Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sequence shows premeditation: visited her club, took her to the hotel lounge, then the trip and the push."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Nirasaki (yakuza)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At the shrine, before vanishing, he acted as though he knew something."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "幹部候補",
+   "subtext": "Yakuza officer candidate vs. elite company man: nothing in common on the surface."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "善良な一市民",
+   "subtext": "He will play a law-abiding citizen filing a tip, to get the warrant. The friend is Kuma."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,114 @@
+{
+ "summary": "On Mutsumi's landing: ringing the intercom, no answer. A neighbour, Kirishima (the Times Square clerk he met before), appears and talks about Mutsumi: not seen lately, works at Bar Cecilia as Kaede, a brisk big-sisterly type.",
+ "tone_profile": "Dry narration; polite, light conversation with Kirishima, who is friendly and a little wistful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0047",
+   "mood": "quiet",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0070",
+   "mood": "building, then surprised",
+   "pacing_hint": "landing, intercom, Kirishima steps out"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0082",
+   "mood": "neutral",
+   "pacing_hint": "exit choices"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0121",
+   "mood": "polite, curious",
+   "pacing_hint": "conversation with Kirishima"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "The woman in 0061 who first speaks is Kirishima (named in 0063); she is the same Times Square clerk of an earlier meeting.",
+  "Kirishima has not seen Mutsumi lately and guesses she is away on a trip; she does not know where.",
+  "Mutsumi works at Bar Cecilia, West Exit, under the work name Kaede; Kirishima has not been there herself.",
+  "Kirishima describes Mutsumi as brisk and big-sisterly, popular with women.",
+  "0092-0095: Jinguji says he knows Mutsumi through the woman customer from the shop and says they were former workplace colleagues; this is what he tells Kirishima. Do not name that woman.",
+  "0084-0085: her impression is different from when he spoke to her at her job (makeup)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0061",
+   "resolved_subject": "Kirishima",
+   "addressee": "Jinguji (a stranger at the door)",
+   "register_level": "polite neighbour",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirishima",
+   "register_level": "casual surprise",
+   "register_shift": "later he switches to formal 私",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirishima",
+   "register_level": "formal, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "つかぬ事をうかがいますが = 'excuse an abrupt question'",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Kirishima",
+   "addressee": "Jinguji",
+   "register_level": "friendly, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'did she dump you?' is a joke, not an accusation"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirishima",
+   "register_level": "polite, deflecting",
+   "register_shift": null,
+   "idiom_or_pun": "ちょっとした知り合い = a mere acquaintance",
+   "subtext": null
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Kirishima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出会い = chance encounters, with a romantic hint",
+   "subtext": "she wishes she had one too"
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Kirishima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she envies Mutsumi's confident manner"
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'did I miss anything I should have asked?' (he asks himself)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

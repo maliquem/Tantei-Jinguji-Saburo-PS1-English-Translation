@@ -1,0 +1,58 @@
+{
+ "summary": "Jinguji closes the testimonies, gives the alibi situation (only Kinoshita's is confirmed via a 2 a.m. tsunami-warning call), identifies the first finder, gives two hints, and asks for the player's deduction.",
+ "tone_profile": "Dry, teacherly host.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "summing up",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "019",
+   "mood": "hints and prompting",
+   "pacing_hint": "playful"
+  }
+ ],
+ "invariants": [
+  "Narrator/host is Jinguji, speaking to the player ('you').",
+  "Last night, all suspects were in their own rooms with no alibi except Kinoshita.",
+  "Kinoshita received a call around 2 a.m. from the local police warning of a tsunami threat (checked with local police: true); she shared a room with Iwakami, hence still a suspect.",
+  "First finder: Yuuki, who told everyone at the villa and phoned the police.",
+  "Time of death: about 2 a.m. last night.",
+  "Hints: Segawa really doesn't know jewels (only that they're expensive); the culprit is among the four suspects.",
+  "Box 012 uses 私 (probably a glyph error for 俺): keep Jinguji's voice.",
+  "Box 019 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ああ、そうそう = oh, right, and…",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "casual-dry",
+   "register_shift": "私 instead of 俺 (likely font glitch)",
+   "idiom_or_pun": null,
+   "subtext": "offers two hints because the puzzle is hard"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "念のため = just to be sure",
+   "subtext": "a wink at doubters"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

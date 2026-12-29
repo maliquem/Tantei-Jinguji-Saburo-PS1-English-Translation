@@ -1,0 +1,29 @@
+{
+ "summary": "Narrator: Jinguji (ore). Itagaki is taken away in a patrol car; Kumano says it is all over and they leave for Shinjuku, where friends wait.",
+ "tone_profile": "Quiet, tired relief.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "quiet end",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Kumano: 'Now it's all over.' 'Let's go, Jinguji. Everyone's waiting.'",
+  "Box 006 is filler."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無性に恋しかった = ached for it",
+   "subtext": "Longing for Shinjuku and his friends."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

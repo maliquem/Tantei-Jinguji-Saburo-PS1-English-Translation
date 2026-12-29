@@ -1,0 +1,126 @@
+{
+ "summary": "Austria travel guide, part 1: a welcome and overview of Austria between Eastern and Western Europe, then Vienna photo pages: the Vienna Woods and Heiligenstadt, then the New Imperial Palace at night with its park, ending with a note that the game's Michaelerplatz is at the palace's front gate.",
+ "tone_profile": "Friendly tourist-brochure voice (です/ます): polite, plain, welcoming, concrete facts; a short cheerful host, no irony.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "neutral, informative",
+   "pacing_hint": "title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0007",
+   "mood": "welcoming",
+   "pacing_hint": "welcome and introduction to Austria"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0008",
+   "mood": "neutral, informative",
+   "pacing_hint": "section heading"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0014",
+   "mood": "neutral, informative",
+   "pacing_hint": "Vienna Woods, Heiligenstadt, Heurigen"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0015",
+   "mood": "neutral, informative",
+   "pacing_hint": "section heading"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "New Imperial Palace, People's Garden, Michaelerplatz note"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0026",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Austria lies between Eastern and Western Europe (東欧と西欧の中間; use 'Eastern Europe'), a country with a complicated history.",
+  "Vienna Woods: three times the area of the city proper; Heiligenstadt at its entrance has many Beethoven sites; Beethoven House, where he wrote his will, is a museum; Heurigen wine taverns dot the woods.",
+  "The New Imperial Palace (新王宮) in the middle of the People's Garden (国民公園) was completed in 1913, shaped as a gentle symmetrical arc; the statue in front is Prince Eugene, hero of the Turkish wars; inside: ethnology museum and Ephesus Museum (Greek and Roman ruins); horse-carriage stop for tourists.",
+  "0023: {c1}Michaelerplatz{c0} (in the game) is the palace's front gate; keep the color mark once around the name."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Title rows: 0000 has two rows (a heading and the part title with leading full-width spaces)"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "東欧と西欧の中間: use 'Eastern Europe' per the session rule, never 'Eastern European'"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ウィーン編 その１: section heading 'Vienna, Part 1', leading spaces for centering"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ハイリゲンシュタット = Heiligenstadt; ベートーベン = Beethoven"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ホイリゲ: Heuriger, a wine tavern serving new wine",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "オイゲン公 = Prince Eugene of Savoy; トルコ戦争 = the Turkish wars"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ミヒャエル広場 is {c1}colored: the game location; keep the mark"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

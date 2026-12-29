@@ -1,0 +1,67 @@
+{
+ "summary": "Replay of the early recap, then Jinguji, with no idea who or where the homeless witness is, picks Maeda as the man to consult (Yasuda is a name he does not know) and resolves to see him or use the decoy.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0026",
+   "mood": "reflective",
+   "pacing_hint": "recap of Masataka's account"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0047",
+   "mood": "probing",
+   "pacing_hint": "who to consult, tomorrow's plan"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0058",
+   "mood": "concluding",
+   "pacing_hint": "target and handling"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0091",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Masataka's account: on the night of May 1 a stranger with a blade suddenly attacked him; he escaped by a hair, the attacker kept chasing him, and he finally lost him by running wildly. Route: In front of Alta, station underpass, the Great Guard (underpass), Ichibangai arch, Kabukicho back alley, Jinguji Detective Agency.",
+  "Where Masataka was attacked: station underpass / Alta Plaza / Shinjuku Station restroom. No confirming line here; later scenes (SC14_23 and SC14_29) place it in the Shinjuku Station restroom near the East Exit gate. Keep the three labels distinct.",
+  "Two people could count as witnesses along that route: one who came to see the commotion when Masataka fled the scene (police officer / station worker / yakuza), and one who passed close to Masataka and his pursuer during the chase (hostess / student / homeless person), with the place of that near miss (station underpass / Kabukicho back alley / Yasukuni Street). The text confirms none of these answers here; keep every label.",
+  "Jinguji does not know who the homeless witness is or where to find him (0027). Options for the man to consult: Yasuda / Maeda / Fuurin / Imaizumi; Maeda is the dependable, right choice (0034). Yasuda is a name he cannot place (0035); the other wrong option is dependable but doubtful on the homeless (0036).",
+  "Tomorrow: meet Maeda / look for the homeless man (0045-0046) or the decoy.",
+  "Conclusion: whatever the attacker intended (kill or just wound), the attack was aimed at Masataka and he may still be hunted. Wrong: random street attack, answered by a mistaken 'bad luck, he wasn't the target' line.",
+  "Handling Masataka: hide him at the office (few people know his link to Jinguji) vs send him home (the attacker won't go to his house, but nothing guarantees he would stay put alone).",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0027",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "皆目見当がついていない = no idea at all",
+   "subtext": null
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yasuda is a phantom option he cannot place."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

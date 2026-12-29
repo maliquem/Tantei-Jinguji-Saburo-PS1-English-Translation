@@ -1,0 +1,104 @@
+{
+ "summary": "Jinguji (narrator) stakes out the Okayasu-gumi office near Ueno Station, a modern building that looks like a trading company (sign: OWI, Okayasu World Import). He watches a black Mercedes limousine arrive and an elderly man in a three-piece suit, whom he takes to be boss Hitoshi Okayasu, enter. He also notices a long-haired man with hard eyes among about thirty coming and going. Then he hears a noise in the next alley and finds a man with thick glasses glaring at the office, who backs away on seeing him.",
+ "tone_profile": "Dry noir, first person, past tense; watchful, patient, tense; stakeout monotony then a spike of alertness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "observant, wary",
+   "pacing_hint": "establishing the building"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "026",
+   "mood": "watchful",
+   "pacing_hint": "slow descriptions of the building, the sign, and the boss"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "035",
+   "mood": "sudden tension",
+   "pacing_hint": "a shout and a noise in the alley, then the car"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "059",
+   "mood": "patient, dry",
+   "pacing_hint": "stakeout branches, cigarette variants"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Past tense in narration.",
+  "The Okayasu-gumi office is a fairly new building a short way from Ueno Station, looking like a trading company; its sign reads OWI (Okayasu World Import).",
+  "A black Mercedes limousine arrives; an elderly man in a good three-piece suit steps out and is taken to be boss Hitoshi Okayasu.",
+  "Jinguji does not yet know who the bespectacled man in the alley is (revealed as Yono in S06_20).",
+  "Jinguji does not yet know which man is Maehara.",
+  "About 30 people go in and out; one long-haired man with a sharp gaze gives off a dangerous air."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "the building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザの臭い = the smell/air of yakuza",
+   "subtext": "Nothing about it suggests a gang."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "チンピラ = low-ranking thugs",
+   "subtext": "Thugs dressed like salarymen lined up at the entrance to receive the boss."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": "現代の要塞 = a modern fortress",
+   "subtext": "Yakuza-owned buildings often have security systems, hidden passages, even arms rooms: general knowledge, speculative."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": "経済ヤクザ = a business-minded 'economic yakuza'",
+   "subtext": "A gang with a legitimate front."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The '！！' is a startled beat before 028: he hears a noise."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "unnamed man with thick glasses",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as Yono in S06_20; here he is unnamed. He is glaring at the office as Jinguji is."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He still does not know which man is Maehara."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

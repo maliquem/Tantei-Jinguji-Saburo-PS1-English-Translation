@@ -1,0 +1,173 @@
+{
+ "summary": "On Asami Wharf, an angler is fishing. Jinguji can show him photos: the broker David (he can't tell, all foreigners look alike to him) and Nirasaki (seen here several times, once with a Japanese man in a suit). Items: photos of David, Shouka, Nirasaki, an unnamed woman, Chinatsu; salted kelp. Menus, then looking around, port office, warehouse district, cargo ship, and talking to the angler; then returning to Shinjuku.",
+ "tone_profile": "Quiet, sunlit, a little leisurely; the angler is mild and chatty. Jinguji gets a new puzzle: the man in a suit.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "wry",
+   "pacing_hint": "smoking lines on the wharf; the angler seen; the suited man nags at him"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0065",
+   "mood": "neutral",
+   "pacing_hint": "notebook and item menus with photo questions to the angler"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0081",
+   "mood": "brisk",
+   "pacing_hint": "go back to Shinjuku or not; save"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0102",
+   "mood": "calm",
+   "pacing_hint": "looking around the wharf; port office, warehouses, cargo ship"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0122",
+   "mood": "friendly",
+   "pacing_hint": "the angler: small talk and questions about the photos"
+  }
+ ],
+ "invariants": [
+  "The angler is a weekend regular, here mornings to evenings; he fishes for ishidai (rock-porgy type) and says getting skunked is rare.",
+  "David (Fulkian, believed to be a gun broker from Eastern Europe, comes to Function): the angler can't say whether he saw him because foreigners all look alike to him. Keep that blunt remark as the character said it.",
+  "Nirasaki: the angler has seen him several times and recently; once with a man in a business suit, which stood out at a port; the suited man was Japanese, not foreign (0053). The identity of that man is unknown: do not hint.",
+  "0006 and 0013: 'the angler's testimony confirms Nirasaki came here'; the suited man is a loose end for Jinguji (0007, 0014, 0054-0055).",
+  "Photo items: Photo of David (A Fulkian who comes to Function); Photo of Shouka (borrowed from Masataka, he treasures it; to be returned); Photo of Nirasaki and Photo of a Woman and Photo of Chinatsu (all taken from Nirasaki's room). The unnamed woman is probably his girlfriend (0059); the Chinatsu photo says it is his former girlfriend, the late Chinatsu Negishi (0062): the same photo before and after identification.",
+  "Targets: Port Office is on the right, warehouse district on the left, both close (0084-0085)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has just finished the last cigarette; 'looked like' is about the pack"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "香ばしい匂い: a savory, toasted smell on the wind from nearby (food or grilling), not a perfume",
+   "subtext": null
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "angler",
+   "addressee": "Jinguji",
+   "register_level": "polite, frank",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a casual prejudice, voiced as an honest excuse for not recognizing David; keep it blunt, don't soften"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "angler",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has seen Nirasaki several times, so Nirasaki came here; recognition, not suspicion"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "angler",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'一回、人といるのを見ましたね': once he saw Nirasaki with somebody; 'こんなとこで背広着てる人' = a man in a suit, out of place at a port"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "angler",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the man was Japanese, not a foreigner; this breaks Jinguji's assumption that the partner was a Fulkian"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the question: another Japanese man is involved in the smuggling?"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "愛車 = his own car, the Mini Cooper"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地球を覆う大海の前では小さな米粒: a grain of rice before the ocean covering the earth",
+   "subtext": "a contemplative aside about scale"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "angler",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "イシダイ: rock porgy / striped beakfish; keep as a fish name the angler 'goes for'",
+   "subtext": null
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "angler",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボウズ: getting skunked (catching nothing)",
+   "subtext": "'意外にボウズは少ない' = you'd be surprised how seldom you come home empty-handed"
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "angler",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'結構最近も見たんじゃないかな' = he thinks he saw him fairly recently, not sure"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "polite small talk",
+   "register_shift": null,
+   "idiom_or_pun": "釣れますか: the usual greeting to an angler",
+   "subtext": null
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "angler",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なかなかですな: 'Not much luck' (it's slow), not 'excellent'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

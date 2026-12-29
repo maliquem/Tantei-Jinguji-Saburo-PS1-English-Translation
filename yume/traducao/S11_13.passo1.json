@@ -1,0 +1,70 @@
+{
+ "summary": "Bun'ei University main gate (entering or leaving). Miki watches Youko, the gate, the buildings, and a middle-aged man standing outside the gate. After the library day they talk about what they learned (a little basic chemistry, no clues). Youko will report to the boss.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. Quiet end-of-day tone; small jokes, a light dig at the stranger.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "062",
+   "mood": "observant, a little restless",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "093",
+   "mood": "dialogue, practical",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "157",
+   "mood": "self-doubt, menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "The middle-aged man at the gate stays anonymous: no name, no clue who he is.",
+  "Miki and Youko got in and out of the university without being challenged; they learned only basic chemistry from books.",
+  "Youko will tell the boss everything they found (087).",
+  "Yuka works at this university (139)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "080",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "授業もぐったり looks like a typo for 授業にもぐり ('sneaking into lectures'); sense: 'we weren't doing anything wrong, so being found out would have been fine'. Do not invent more."
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice, joking",
+   "register_shift": null,
+   "idiom_or_pun": "往年のディスコ = a nod to old discos refusing entry for shabby clothes: the guard might turn him away for how he is dressed.",
+   "subtext": null
+  },
+  {
+   "line_id": "123",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A joke; she then drops it (124)."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Neither of us says anything about him': they both noticed the man, nobody mentions it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

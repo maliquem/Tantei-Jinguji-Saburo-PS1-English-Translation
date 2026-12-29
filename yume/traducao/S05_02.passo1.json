@@ -1,0 +1,88 @@
+{
+ "summary": "Jinguji arrives at the Chemistry Lab door and meets a woman who turns out to be client Yuka Nagata; she invites him in. Menu lines on the door, shelves, smell of chemicals, cigarettes withheld, and the choice to enter or go elsewhere.",
+ "tone_profile": "Jinguji: dry narration, polite with Yuka (he uses 私 style politeness); Yuka: warm, polite, neat.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "039",
+   "mood": "expectant",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "051",
+   "mood": "courteous",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "107",
+   "mood": "mundane",
+   "pacing_hint": "menu, repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji.",
+  "Room: Chemistry Lab, Building A, Room 205 (memo).",
+  "The woman at the door is Yuka Nagata herself; Jinguji calls her Ms. Nagata, she calls him Mr. Jinguji.",
+  "He is reluctant to contact university personnel but must (006).",
+  "He decides not to smoke and switches off his phone to focus on the client (080-081)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Before identification he guesses she may be a research student (研究員生) or student"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yes?' answers his knock; she is Yuka, not yet named"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Yuka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka guesses he is Jinguji"
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Yuka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "無理言って = imposing on someone",
+   "subtext": "She apologizes for asking him to come on short notice"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuka",
+   "register_level": "polite casual",
+   "register_shift": "friendly",
+   "idiom_or_pun": "どうせひまですから = I'm free anyway",
+   "subtext": "Self-deprecating joke to put her at ease"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Yuka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if something is wrong when he hesitates at the door"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

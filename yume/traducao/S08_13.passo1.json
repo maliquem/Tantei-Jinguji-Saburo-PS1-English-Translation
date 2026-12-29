@@ -1,0 +1,191 @@
+{
+ "summary": "Outside the convenience store near 2-20, Kumano watches Jinguji check the young man's alibi with the store manager, using a clever lie that spares the young man embarrassment. The manager confirms the young man worked the night shift with him from last night to this morning. Afterwards Kumano asks what Jinguji will do, Jinguji says Youko's friend can't be left alone, Kumano offers police help, and he and Noda go back to the station, asking Jinguji to cheer up Miki and greet Youko. Menus: look at Jinguji, Noda, store, the surrounding area, notebook, photo, moves.",
+ "tone_profile": "Kumano: admiring, affectionate, a little embarrassed by sentiment. Jinguji: courteous with the manager, short with Kumano. Noda: a quiet note of disappointment.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "000",
+   "mood": "brisk",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "001",
+   "end_line_id": "021",
+   "mood": "quiet competence",
+   "pacing_hint": "Kumano summarizes; the manager chatters and is helpful"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "038",
+   "mood": "idle",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "053",
+   "mood": "warm banter, then dry",
+   "pacing_hint": "'Kuma' / 'Don't, it's creepy'; Noda's aside"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "081",
+   "mood": "routine menu text",
+   "pacing_hint": "same as S08_08"
+  },
+  {
+   "start_line_id": "082",
+   "end_line_id": "088",
+   "mood": "farewell",
+   "pacing_hint": "brief"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The manager (店長) of the convenience store is a polite, talkative man who calls the young man 'that guy' (アイツ).",
+  "Jinguji introduces himself as a private detective; the manager is surprised. Kumano says Jinguji told a clever lie to get the alibi and did it to spare the young man's face. Keep the lie unspecified; the original does not say what it was.",
+  "Manager's alibi: the young man worked the night shift with him from last night through this morning.",
+  "Jinguji has no client for this; he acts because Yuka is Youko's friend. Kumano: 'give and take'.",
+  "Jinguji calls Kumano 'Kuma' (熊さん); Kumano says it is creepy when Jinguji is polite.",
+  "Noda was quietly hoping for a lead; no more.",
+  "Kumano asks Jinguji to encourage Miki (美貴ちゃん) and to say hello to Youko.",
+  "Same save prompt wording as elsewhere ('Save your progress up to here?').",
+  "Menu branches are alternates."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": "manager",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Politely thanks him for coming out (the manager came to meet him)."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": "manager",
+   "register_level": "formal",
+   "register_shift": "Uses 私 with a stranger",
+   "idiom_or_pun": null,
+   "subtext": "First time he gives his job and name."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "巧みな嘘 = a skilful lie.",
+   "subtext": "Do not specify the lie."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "体裁 = appearances / the man's standing.",
+   "subtext": " Jinguji protects the young man's reputation."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Manager",
+   "addressee": "Jinguji",
+   "register_level": "friendly, chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So if I testify, he won't be suspected?': the lie was that testimony would clear him."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Manager",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both worked last night's shift into this morning. Keep it as stated."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If police turn up, it would become a bigger matter for the young man and the shop."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You haven't taken on a job (from anyone), have you?'"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She's Youko's friend, I can't just leave it.' 'Friend' = Yuka."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "gruff, fond",
+   "register_shift": null,
+   "idiom_or_pun": "薄気味悪い = creepy / uncanny, said of Jinguji being sincere and polite.",
+   "subtext": "He is embarrassed by thanks: warm comic."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "持ちつ持たれつ = give and take / we help each other.",
+   "subtext": null
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Noda",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I was secretly hoping.' Plain disappointment; do not add more."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Noda",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So that's how it is.' Flat; no extra meaning."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We're going back to the station.' 美貴ちゃん is affectionate for Miki (young girl he knows); no honorific in English."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Give Youko my regards.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

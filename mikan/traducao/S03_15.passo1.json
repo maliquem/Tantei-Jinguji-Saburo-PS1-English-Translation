@@ -1,0 +1,68 @@
+{
+ "summary": "Youko, narrating, alone in the office; Jinguji is out on the grass (marijuana) investigation. Hub with Look boxes on the phone and his messy desk; she feels she cannot rest given Mrs. Sakai's feelings.",
+ "tone_profile": "Youko: gentle, dry affection toward the Boss's habits.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "restless",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "013",
+   "mood": "worried",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "022",
+   "mood": "fond, exasperated",
+   "pacing_hint": "Look boxes stand alone"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; 先生 = Boss.",
+  "グラス here = grass (marijuana), Jinguji's case with the police, not a drinking glass.",
+  "013: she asks why Kouichi disappeared leaving Mrs. Sakai behind."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "グラス = grass (marijuana)",
+   "subtext": "Per glossary: marijuana, not 'glass'."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kouichi Sakai",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sakai-san' who was left behind is the wife; the one who vanished is the husband."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko (about Jinguji)",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even the Boss doesn't use the phone; his not keeping in touch is a nuisance."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: he remembers everything so leaves no papers, so why is the desk messy?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

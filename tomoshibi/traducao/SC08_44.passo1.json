@@ -1,0 +1,64 @@
+{
+ "summary": "Outside Mutsumi's luxury apartment building in Nishi-Shinjuku, a second visit. Smoking lines carry his thoughts on whether she is home and the club she works at. He may go in or not.",
+ "tone_profile": "Dry, restless; short thoughts; mild self-reproach.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "restless",
+   "pacing_hint": "opening, smoking lines that track progress on Mutsumi"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0056",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0071",
+   "mood": "calm",
+   "pacing_hint": "surroundings, building, flowerpot"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000: he never expected to come here again. 0001: he has come back outside.",
+  "0010-0012: he went to Mutsumi's door last time and came back without checking if she was home; he cannot afford pointless repeats.",
+  "0014-0016: he should have searched her room more carefully; no other lead, so back to her door.",
+  "0018-0019: he would like to go to her club, but it is probably not open until night.",
+  "0021-0022: 'the woman from yesterday' said Mutsumi hasn't been home lately; he goes anyway. Do not name that woman here.",
+  "0058: little changed since his last visit; still a luxurious building.",
+  "0064-0065: Mutsumi was not in, so he goes to her workplace club instead."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "'the woman of yesterday' (not named in this block)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "who she is is not given here; keep it vague"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "going just to check, little hope"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "narration, Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'she was not in the room' is the fact, not a guess about her"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

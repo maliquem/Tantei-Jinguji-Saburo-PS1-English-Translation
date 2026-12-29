@@ -1,0 +1,75 @@
+{
+ "summary": "Profile cards 10/12: Makiko Kumagai (alias Maki Hayasaka, stage name Marie), Mikako Urata, Shunsuke Tsuchida, Takahiro Nagaoka (Chou).",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "neutral, rueful",
+   "pacing_hint": "Kumagai card"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "012",
+   "mood": "neutral, tough",
+   "pacing_hint": "Urata card"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "018",
+   "mood": "neutral, cool",
+   "pacing_hint": "Tsuchida card"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "027",
+   "mood": "neutral, sad",
+   "pacing_hint": "Nagaoka card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Kumagai: 22, hostess at the club Crow; from Saitama; left home almost as a runaway after prefectural high school; drifted through snack bars and cabarets; dislikes her real name so goes by the alias Maki Hayasaka; her hostess name is Marie; falls in love easily with customers, never lasts, mocks herself as unlucky with men.",
+  "Urata: 47, manager of Pub Azami; ex-hostess in Ginza, Roppongi and Akasaka; opened Pub Azami in Shibuya six years ago with her savings; trouble after poaching hostesses from her old employer, settled through a yakuza executive acquaintance; start-up money and thanks to the yakuza leave her deep in debt after six years; undaunted; lives with a common-law husband who is practically a kept man.",
+  "Tsuchida: 23, staff at the cabaret Ran; Tokyo high school, moved out; band dreamed of a record debut but part-time work ate their time and it dissolved; worked at Ran then the manager urged him to join staff; plays bass at home when idle; cynical, blunt; has an 18-year-old girlfriend he picked up.",
+  "Nagaoka: 60, unemployed; construction company went bankrupt 14 years ago; jobs never lasted; wife gave up on his drinking and left with the children to her family home in Gunma; homeless in a Shinjuku underpass; gentle but a crying drunk who troubles people nearby; nickname Chou; has not used his real name in years."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumagai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "偽名 (alias, used day to day) vs 源氏名 (stage name Marie): two different names",
+   "subtext": "glossary: 早坂真紀 Maki Hayasaka"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Urata",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "引き抜く = poach",
+   "subtext": "知り合いの暴力団幹部 = a yakuza executive she knew"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Urata's partner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヒモ = a man who lives off a woman",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Nagaoka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あだ名は長さん = nickname Chou; no -san per the guide",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

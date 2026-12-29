@@ -1,0 +1,99 @@
+{
+ "summary": "Yono leaves the hospital where his wife and son lie injured, enters Jinguji's office, and, without waiting for Jinguji, decides to go after the culprits alone; he lies to Youko that he is visiting the hospital and heads for Diet member Gotou's office.",
+ "tone_profile": "Cold, controlled rage; earnest reporter's reflective voice, clipped when angry; Youko is warm and a little worried; strained, awkward politeness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "seething, determined",
+   "pacing_hint": "slow, heavy"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "025",
+   "mood": "controlled, tense",
+   "pacing_hint": "examine variants, short"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "037",
+   "mood": "awkward, strained; ends with a lie and resolve",
+   "pacing_hint": "stilted exchange, then decisive final line"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), NOT Jinguji; Yono calls Jinguji 神宮寺さん ('Mr. Jinguji') and Youko 洋子さん ('Youko'), and refers to Ikegami as 池上さん.",
+  "Yono's wife survived and is fine; his son has not regained consciousness (028). Yono blames the gang (the attackers who also hit the office).",
+  "Jinguji has not been back since yesterday and has left no message (033-034); Youko expects him soon.",
+  "Yono has decided to act alone and does not wait for Jinguji; he expects Youko to object (008).",
+  "Final lie (036): he tells Youko he is going to the hospital; in fact he is going to Shouichirou Gotou's Diet member office (037).",
+  "Youko (洋子) speaks politely and warmly, with soft trailing lines; she is shaken but does her job.",
+  "Quotes: 028 and 029 open and stay open into the next box (028 has no closing bracket, 029 also open, 030 closes); 033 stays open into 034 (closes there)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "後ろ髪を引かれる思い = reluctant to go, pulled back",
+   "subtext": "leaving his wife and son behind"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "the gang that attacked his wife and son",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono has not named them; he means those who did this to his family"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "angry, clipped",
+   "register_shift": null,
+   "idiom_or_pun": "償いをさせる = make them pay/atone",
+   "subtext": "cold vengeance"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "the attackers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "they struck even at the office (Youko was frightened)"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko",
+   "addressee": "Yono",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "奥さん = his wife (honorific address)",
+   "subtext": "she asks gently after his wife and son"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Yono",
+   "addressee": "Youko",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "awkward change of subject because he cannot talk about his son"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Yono",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "explicit lie, narrated as such in 037 (そう嘘をついて)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

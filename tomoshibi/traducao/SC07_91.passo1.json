@@ -1,0 +1,37 @@
+{
+ "summary": "Jinguji stops in the warehouse district beside Asami Wharf; nothing useful; he may look around or go back.",
+ "tone_profile": "Flat, idle, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "idle, dull",
+   "pacing_hint": "smoking asides, descriptions of identical concrete warehouses, option to return"
+  }
+ ],
+ "invariants": [
+  "Smoking lines vary by how many cigarettes remain and by visit count; each is a separate branch (case 0/1/2): do not link branches or write 'again'. Out of cigarettes from the start of this chapter until a shop sells them (SC08_00).",
+  "Nothing relevant to the case is here (0010); he only wonders whether Nirasaki and his people also came here (0008)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Image: smoke rising gray from the cigarette tip glowing golden"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warehouses temporarily store goods for ships; contents unknown from outside"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,53 @@
+{
+ "summary": "Recorded statements of Shunsuke Kajita (K Hotel employee) and Eiji Kitayama (Shibata's business contact).",
+ "tone_profile": "Kajita: formal hotel-staff politeness. Kitayama: polite, bewildered, no idea the man was dead.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "formal, precise",
+   "pacing_hint": "Kajita"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0014",
+   "mood": "bewildered",
+   "pacing_hint": "Kitayama"
+  }
+ ],
+ "invariants": [
+  "Kajita: the room was booked under Mr. Shibata's name; he arrived about 1 p.m. with Ms. Yuuki; she left around 2:30; she returned about 6:20; Shibata seems never to have left the hotel after going to his room.",
+  "Kitayama: he had promised to call Shibata after 5 for business; he called many times and never got through; just after 6 it connected and the police answered; he never dreamed Shibata was dead.",
+  "Kitayama's 'never got through' during 5 to 6, with the hotel's strong signal, is the proof used in SC19_21."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kajita",
+   "addressee": "the police",
+   "register_level": "formal, hotel",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'様' = Mr./Ms. Shibata, Ms. Yuuki."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kajita",
+   "addressee": "the police",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'出られていないようです' = it seems he did not leave; keep the hedge."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kitayama",
+   "addressee": "the police",
+   "register_level": "polite, startled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'六時過ぎにやっとつながった' = finally connected a little after six."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,129 @@
+{
+ "summary": "Jinguji on campus at the central square, searching for a lead to Yuka and PCD. Caso 1/2 is a second visit after meeting Kawashima, whose attitude makes him worth investigating. Look-around lines: buildings, sky, bulletin board, campus map. Smoking gags (empty pack, forgetting it was empty). Item texts repeat the PCD scrap. Moves: stay, fountain, bicycle parking (to meet Kawashima, a lead from Masuda), classrooms, library, front gate.",
+ "tone_profile": "Jinguji: dry, observing, restless; mild irony, self-mockery about his memory and cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "expectant",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "038",
+   "mood": "idle",
+   "pacing_hint": "short observations"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "054",
+   "mood": "self-mocking",
+   "pacing_hint": "smoking"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "075",
+   "mood": "routine item text",
+   "pacing_hint": "PCD stays bare"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "098",
+   "mood": "decisive",
+   "pacing_hint": "one line per destination"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Place is Bun'ei University, the central square.",
+  "Caso 1/2: he already met Kawashima and found his attitude and expression suspicious; nothing certain.",
+  "Yuka is still missing and the PCD memo is the only clue; PCD stays three bare letters and its meaning is unknown. Yuka majored in chemistry.",
+  "Masuda (益田) is the source of what he knows about Kawashima, who can be found at the bicycle parking area.",
+  "Library visit is to find PCD information; in caso 1/2 he already heard useful things at the library.",
+  "Smoking lines: 'I lit a cigarette.' is a fixed phrase; 042 jokes that he forgot he had just checked an empty pack.",
+  "Menu branches are alternates; '=' boxes read the same as in S09_00."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "以前として is a typo for 依然として = still.",
+   "subtext": "'Yuka is still missing.'"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今だ is a typo for 未だ = still / yet.",
+   "subtext": "The cloudless day clashes with his mood: irritation at having no leads."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry irony: classes go on fine without a missing research student; bitter, not cheerful."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The campus map is posted on the bulletin board."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: he just checked the pack and forgot."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chain-smoking gave him a prickly throat."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as S09_00 item note: Yuka's major was chemistry."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He heads to the bicycle parking to meet Kawashima, based on what Masuda said."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His feet carry him to the library even though he already got useful help there."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

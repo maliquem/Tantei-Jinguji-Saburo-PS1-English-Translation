@@ -1,0 +1,76 @@
+{
+ "summary": "Jinguji arrives at the Times Square department store terrace. If the phone call from Masataka (in Austria) has come in the 'se' branch, the call plays and ends with him finding Nirasaki at Hanazono Shrine at dusk; otherwise he is on the terrace: smoking monologues, menus, looking at the surroundings, showcases and entrance, then going inside or not.",
+ "tone_profile": "Dry, idle noir. Light worldly humor about women's clothes and shoppers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense then driven",
+   "pacing_hint": "phone call from Masataka (mostly pre-translated), then wandering until Nirasaki is found at dusk"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0054",
+   "mood": "wry",
+   "pacing_hint": "terrace and smoking lines; Shouka bought things here before her trip (0047)"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0085",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save menus"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0106",
+   "mood": "idle",
+   "pacing_hint": "looking at the shoppers, showcases and entrance"
+  }
+ ],
+ "invariants": [
+  "The call comes as he steps into Times Square: caller ID withheld; Masataka's voice; Masataka is calling from Austria.",
+  "He then wanders Shinjuku, and at dusk finds Nirasaki at Hanazono Shrine (0036).",
+  "Smoking: a vending-machine pack costs ¥280 (0040).",
+  "0047-0049: Masataka said Shouka shopped here before her trip; the staff who served her may remember. 0051: the travel-goods clerk seemed to remember something.",
+  "0092-0094: Jinguji jokes that women have to dress up while he rotates a few suits; the imagined retort ('don't lump me in with you') is his own imagining."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the phone rings as he sets foot in the store"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "warm day: attention drifts; he tells himself to stay sharp"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず: avoid 'For now'; he just means 'at least go and ask'",
+   "subtext": null
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "imagined women",
+   "addressee": "Jinguji",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あんた' is the imagined shoppers saying 'don't put us in the same box as you'; he smiles at his own joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

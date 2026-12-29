@@ -1,0 +1,66 @@
+{
+ "summary": "Kabukicho, daytime. Miki walks with Ishizuka, looks at the quiet entertainment district, and thinks about the neon at night, the cheerful crowd, her failed university entrance, and Youko. Ishizuka keeps barking questions about whether she really knows the way to the marina.",
+ "tone_profile": "Miki: light, wry, teasing in her head; Ishizuka: short barks.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "028",
+   "mood": "wry, quiet",
+   "pacing_hint": "look boxes, night versus day"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "037",
+   "mood": "bickering",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "051",
+   "mood": "anxious",
+   "pacing_hint": "thought boxes about the detour"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "076",
+   "mood": "neutral menu",
+   "pacing_hint": "notebook and destination menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; place is Kabukicho by day.",
+  "Miki failed her university exams (011).",
+  "Ishizuka suspects she is leading him away from the marina (036).",
+  "I vs we in the menu depends on whether Ishizuka is with her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "あと魔法使い (and a wizard)",
+   "subtext": "Joke: with that hair and eyes, Ishizuka looks more like a villain (and a sorcerer) than a detective; 005-006 she may tease him about his hairstyle."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He accuses her of steering him away from the marina."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Miki",
+   "addressee": "Ishizuka",
+   "register_level": "dismissive",
+   "register_shift": null,
+   "idiom_or_pun": "はいはい",
+   "subtext": "'Yes, yes' as a brush-off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

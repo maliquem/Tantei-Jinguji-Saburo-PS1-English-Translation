@@ -1,0 +1,97 @@
+{
+ "summary": "Kumano narrates at the right-hand building. Ishizuka appears and asks for Jinguji; Kumano says he is at the garage. Youko appears, safe; she says two girls are still held inside, suffering PCD withdrawal. Kumano says Oomori's car rammed Jinguji's, and Jinguji has just gone after her. Inventory remarks, then they hear someone at the back and rush there.",
+ "tone_profile": "Kumano narrating: urgent, bluff, relieved.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "uneasy",
+   "pacing_hint": "feeling of being watched"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "037",
+   "mood": "urgent then relieved",
+   "pacing_hint": "Ishizuka, then Youko; news exchanged"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "138",
+   "mood": "tense",
+   "pacing_hint": "shutters, doors, footprints; the decision to go in; someone heard at the back"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Ishizuka (Superintendent, 警視) calls Kumano 警部 'Inspector'.",
+  "Oomori's car rammed Jinguji's car; the car is wrecked, Jinguji is unhurt and has gone after Oomori (021-026).",
+  "Youko says two girls are still confined inside, with PCD withdrawal symptoms (030-031).",
+  "Youko's earlier note said three other women: do not reconcile.",
+  "Kumano's inventory remarks about the missing girls are sympathy with a scold (119)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "rude, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker labels 007-009 say Kumano but they are Ishizuka: 'Never mind that! Where's that guy… is the detective here?'; 010 is Kumano ('He's in the garage now')"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Did he trace this place on his own?' = Ishizuka"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "突っ込みおった = 'smashed into'; Oomori's car hit Jinguji's car"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the car cannot be moved, the man is fine; he apologizes for the scare"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she apologizes for the trouble her kidnapping caused"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Jinguji…n?' = he cuts himself off as Jinguji starts to speak"
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he moves to the side of the door to back Jinguji up"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

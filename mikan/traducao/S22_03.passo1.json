@@ -1,0 +1,70 @@
+{
+ "summary": "Narrator: Jinguji. He enters the unlocked multi-tenant building, climbs to the rooftop, finds a bundle of planks tied with wire to the pipes, takes two, pockets the wire, and lays them as a bridge across the roughly 2 m gap to the Okayasu rooftop. He crosses carefully, like a circus acrobat, in a strong wind.",
+ "tone_profile": "Dry, physical; short sentences; slight self-mockery about being out of shape; tension in the wind and the narrow bridge.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "cautious",
+   "pacing_hint": "climb, quiet"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "028",
+   "mood": "resourceful",
+   "pacing_hint": "short action steps"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "044",
+   "mood": "tense",
+   "pacing_hint": "look/inspect lines, bridge crossing"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; the multi-tenant building's door was unlocked as expected; stairs steep; iron door to the rooftop; cold wind.",
+  "Plank length about 3 m (two planks used as a bridge); the gap to the Okayasu building is about 2 m; no space for a running jump.",
+  "Wire about 1 m long, from the bundle on the pipes; he pockets it.",
+  "The bridge is not fixed, so he must walk slowly and not hurry; the tenant building (where he stands) is slightly shorter than the Okayasu building (038).",
+  "Same no-smoking line as S22_02 004 (009 = S22_02/004)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "the plank",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence runs on into 013: 'if laid across the gap...it might get me onto the roof'."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji lays a second plank after the first (two planks side by side); order of lines depends on menu path, not strict sequence."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'その内の２枚' = two of the planks from a bundle; the bundle had been tied with wire; he unties it and carries two planks."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "the plank bundle",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Explains where the planks and wire came from: tied to the pipes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

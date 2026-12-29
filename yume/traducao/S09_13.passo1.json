@@ -1,0 +1,88 @@
+{
+ "summary": "Jinguji stops in front of the agency, building and night street below, and tries to tell from the lit window who is inside. Depending on the branch he spots one or two silhouettes and must pick who they are. He then goes in, or wanders off again.",
+ "tone_profile": "Jinguji, tired but hopeful; dry humor about the bars; mild worry about Youko's findings.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "weary",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "033",
+   "mood": "anticipatory",
+   "pacing_hint": "window silhouettes; short"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "059",
+   "mood": "calm",
+   "pacing_hint": "shops and cigarettes"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "110",
+   "mood": "decisive",
+   "pacing_hint": "menus and travel"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, night of 4/18, outside the agency (second-floor or higher; stairs up). Below it is an antique shop; the rest are cheap bars (036).",
+  "001: in one branch he comes back from Bar Kasumi.",
+  "Youko and the others (Miki, Kuma) were working elsewhere; he hopes they found something.",
+  "Two silhouettes: Youko plus one. Choices: Miki, Kuma, or Yuka. Miki is the natural guess (022: Youko brought her along); Kuma is ruled out because of his distinctive build (026); Yuka is ruled out because there would be three silhouettes (031: Youko, Yuka, and Miki).",
+  "031 is the key logic: finding Yuka would bring Miki along too, making three. Keep the arithmetic exactly.",
+  "Window states: nobody (015-016, lights off), one silhouette (017-018), two silhouettes (019-020), Youko's shadow crossing again (032).",
+  "043: there should be a spare stock of cigarettes at the office.",
+  "Bar Kasumi was visited earlier today (109-110): too soon to go again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "胸の奥で大きな異物がゆっくりとうごめいていた = a large foreign body stirring slowly in my chest",
+   "subtext": "unease about the case"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gentle joke on Kumano's stout build; affectionate, not cruel"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "momentary hope that Youko found Yuka; he knows it is unlikely"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "かこつける = use as an excuse",
+   "subtext": "self-mocking: he drinks whatever the occasion"
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "意志とは裏腹に = against my will",
+   "subtext": "his feet carry him toward the station even though he knows he had enough walking"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

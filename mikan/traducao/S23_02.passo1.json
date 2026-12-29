@@ -1,0 +1,109 @@
+{
+ "summary": "Narrator Yono (boku). Driving to Gotou's Diet office after the attack on his wife and son, Yono decides there is no time left for slow research: he will go after Gotou, the easiest man to pressure, to get decisive proof against the Okayasu-gumi. Inventory/notes/printout boxes and look-around thoughts follow.",
+ "tone_profile": "Yono's cold, controlled rage; clipped, resolute inner monologue. Printout is dry report-speak.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "tense, watchful",
+   "pacing_hint": "steady, driving"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "014",
+   "mood": "resolute, cold anger",
+   "pacing_hint": "reasoning step by step, hardening at the end"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "028",
+   "mood": "neutral item/menu text",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "026",
+   "mood": "vengeful",
+   "pacing_hint": "short bursts"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "034",
+   "mood": "clinical",
+   "pacing_hint": "one sentence runs across boxes 031-033"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku), not Jinguji; he is alone because he cannot reach Jinguji.",
+  "The attackers are Okayasu-gumi men (his inference, stated as certain: 'no doubt'); the two reports are illegal entry and illegal organ transplants, both Ikegami's.",
+  "Gotou is chosen as the 'easiest to attack' target among those involved; attack = pressure/exposure, not violence.",
+  "On the printout, D: and R: stay as bare letters (explained only in S18_13); R: Shouichirou Gotou.",
+  "The printout sentence runs across boxes 031-033; 'only the single point above' refers to the one profit source listed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the Okayasu-gumi (the enemy)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'らしい' = Yono's inference: they apparently did not expect a man whose wife and son they nearly killed to act so soon, which is why nobody tailed him."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji not being beside him is a heavy pressure: he is working without his partner/mentor figure."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "the Okayasu-gumi",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Two reports' = the illegal-entry report and the organ-transplant report Ikegami was writing; the gang is tied to both."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "攻めやすい / 徹底的に攻撃",
+   "subtext": "'攻める/攻撃' here = go after hard, press, expose (journalistic), not physical assault; 'the easiest to get at' of those involved."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Gotou's poster",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "触発する",
+   "subtext": "The grinning poster seems to provoke/stir Yono up."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "荷担する",
+   "subtext": "'Those who side with them' = accomplices of the gang, Gotou included."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "the note-writer (Ikegami's file)",
+   "addressee": null,
+   "register_level": "report-style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "D: and R: must stay bare; Gotou is flagged as R, to be investigated later."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

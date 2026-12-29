@@ -1,0 +1,24 @@
+{
+ "summary": "A short stub at a plaza among old buildings in Innsbruck. Smoke lines, inventory, the choice to wait for night or move on, save, and a Look around. Almost all of it is already translated.",
+ "tone_profile": "Dry, brief, observational Jinguji.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "quiet",
+   "pacing_hint": "arrival and smoke lines"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0030",
+   "mood": "neutral",
+   "pacing_hint": "menus, wait, save, look around"
+  }
+ ],
+ "invariants": [
+  "Only 0000 (the arrival line) is untranslated: he stops at a corner of a plaza surrounded by old buildings.",
+  "All other boxes in this block are ready lines from the other scenes of this group; do not retranslate them."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

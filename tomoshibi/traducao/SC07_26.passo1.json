@@ -1,0 +1,27 @@
+{
+ "summary": "Daytime in a Kabukicho back alley, dangerous after dark. Marlboro vending machine sold out; signs with garish claims; look texts.",
+ "tone_profile": "Dry, wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0054",
+   "mood": "observational, wry",
+   "pacing_hint": "short boxes, branches independent"
+  }
+ ],
+ "invariants": [
+  "Marlboro is sold out at the machine (0004); he gives up smoking for now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'this is a ridiculous place by day', said with some apology"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

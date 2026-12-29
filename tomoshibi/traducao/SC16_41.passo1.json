@@ -1,0 +1,39 @@
+{
+ "summary": "Vienna orders for Youko, Masataka, Charlotte: hotels, sightings, Shouka care.",
+ "tone_profile": "Jinguji's dry first-person menu voice: each order is a short label plus his one-line private comment.",
+ "beats": [
+  {
+   "start_line_id": "SC16_41/0000",
+   "end_line_id": "SC16_41/0035",
+   "mood": "practical, wry",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "Setting: Vienna; Iwatani and Mutsumi are the targets ('Iwatani's party'); order 0012 is after they checked out.",
+  "Youko is fluent in languages; leaving her alone in a foreign land worries him.",
+  "Masataka studied music in Vienna; Charlotte has a car, can cover wide area and is an amateur.",
+  "Masataka can keep Shouka company after the others leave."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC16_41/0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka: best to keep Shouka company."
+  },
+  {
+   "line_id": "SC16_41/0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Charlotte has a car: wide coverage."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

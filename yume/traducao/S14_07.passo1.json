@@ -1,0 +1,105 @@
+{
+ "summary": "Youko and Miki in front of the apartment building where Yuka and Miki live. Look boxes on Miki, the building. Choosing to go in again or leave. Youko's tender, envious thoughts about the sisters' bond, and her worry as Miki hopes Yuka may have come home.",
+ "tone_profile": "Youko: tender, a little wistful, protective. Miki: tense, hopeful, easily startled. Quiet and domestic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "tender, wistful",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "046",
+   "mood": "quiet decision to stay or go",
+   "pacing_hint": "short dialogue"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "098",
+   "mood": "worry, protective thoughts, menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Youko is an only child (012); she envies the sisters' bond.",
+  "Yuka and Miki share the apartment (共同生活). Miki might hope Yuka is back home (049).",
+  "Youko and Miki have been here before (037, 'again').",
+  "Target and menu names fixed (Apartment Building, Go Inside, Shinjuku West Exit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "心ここにあらず = absent-minded, mind elsewhere",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka (a friend) showed an only child like Youko what a little sister is."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "吹けば飛びそう = looks like a breeze would blow her away",
+   "subtext": null
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "the building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ダブる = overlaps with",
+   "subtext": "A neat, modest building matches Yuka's image."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "お言葉に甘えて = taking you up on your offer",
+   "subtext": "Polite formula accepting an invitation."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "うち = my place",
+   "subtext": null
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "森羅万象 = all creation, everything under the sun",
+   "subtext": "Exaggeration: she is frightened of everything."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "開き直る = stop agonizing and face things",
+   "subtext": "In a good sense, not defiance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

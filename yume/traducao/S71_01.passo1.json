@@ -1,0 +1,125 @@
+{
+ "summary": "Kumano thinks one of the two photos is a composite; Forensics (Miyoshi) found no trace. Jinguji looks at them, says the culprit made a stupid mistake, then turns to the player: name the culprit and the mistake. Choice of whom to ask about.",
+ "tone_profile": "Dry Jinguji, flustered pleading Kumano; Jinguji as game host with clear instructions.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "puzzled",
+   "pacing_hint": "Kumano explains his theory"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "015",
+   "mood": "amused",
+   "pacing_hint": "Jinguji sees it; Kumano begs"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "024",
+   "mood": "host",
+   "pacing_hint": "scene break; Jinguji challenges the player"
+  }
+ ],
+ "invariants": [
+  "Between S71_00/034 and this block comes S71_05 (Kumano finds the photos, describes both). Order by sense, not by number.",
+  "003: one of the two is the culprit and the photo is a composite; keep it neutral ('the culprit').",
+  "004-008: Miyoshi of Forensics found no sign of compositing; both suspects are professionals (a designer and a photographer).",
+  "013: the culprit made a silly mistake. 019: the player must name the culprit and the mistake they made; 'they' and 'the culprit', no he/she.",
+  "015 is a scene break: ellipses only, no quotes.",
+  "Quotes: in this casebook many boxes lack the closing mark; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Jinguji deduces Kumano's doubt",
+   "subtext": "so you don't think they're genuine"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ホンボシ = the real culprit; 合成写真 = composite photo",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": null,
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三好 = Miyoshi (bare name, Jinguji to Miyoshi); 'did Miyoshi in Forensics see them?'",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "合成の後 = traces of compositing",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その道のプロ = pros in that line (graphic design, photography)",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "casual, pleased",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has solved it"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "the culprit, one of the two suspects",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "neutral: 犯人",
+   "subtext": null
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "皆さん = everyone / you all",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そいつ = that one, no gender",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "誰について聞く？ = 'whom do you want to hear about?'; prompt before the choices",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

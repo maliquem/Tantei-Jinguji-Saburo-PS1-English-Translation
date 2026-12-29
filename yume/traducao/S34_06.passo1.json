@@ -1,0 +1,71 @@
+{
+ "summary": "Miki narrates in front of the Koma Theater. Menu looks at the sky (she misses looking at far views with her sister), the theater, and a movie billboard; the usual self-talk, notebook, card and travel lines.",
+ "tone_profile": "Miki: more subdued here; the sky makes her think of Yuka and nearly cry. Wry humour about touts and being picked up, then back to stubborn resolve.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "subdued, aching",
+   "pacing_hint": "short lines about the sky and her sister"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "021",
+   "mood": "wry, restless",
+   "pacing_hint": "theater, touts, billboard; a sigh at 020"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "037",
+   "mood": "anxious, determined",
+   "pacing_hint": "repeats of self-talk"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "060",
+   "mood": "practical",
+   "pacing_hint": "repeats"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "071",
+   "mood": "neutral",
+   "pacing_hint": "travel menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. お姉ちゃん = 'my sister' (Yuka) in narration; she plans to see a movie with her sister once the case is solved.",
+  "Yuka is missing; Miki cannot think of anything but her.",
+  "The theater is the Koma Theater (Shinjuku Koma), known for shows starring enka singers."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鼻の奥がムズムズする = nose prickles, the feeling before tears",
+   "subtext": "Looking at a clear sky makes her want to cry; do not translate as a cold or sneeze."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "touts/barkers of the surrounding shops",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "呼び込み = street touts calling people in."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナンパ = being picked up by strangers",
+   "subtext": "Half-joking nervousness."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

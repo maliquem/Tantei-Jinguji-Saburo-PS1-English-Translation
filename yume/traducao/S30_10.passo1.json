@@ -1,0 +1,164 @@
+{
+ "summary": "In Yuka's ransacked room Miki and Youko search for the cruiser photo. Miki finds it, learns the cruiser belongs to Associate Professor Oomori, and cannot recall the marina's name; Youko thinks she has seen the scene before and wants to research it at the office.",
+ "tone_profile": "Miki narrating: scared of the mess, then absorbed in the search; self-blame about forgetting; comic asides. Youko calm and intent.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "uneasy, observant",
+   "pacing_hint": "short thoughts, Youko quiet"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "072",
+   "mood": "fear, then absorbed search",
+   "pacing_hint": "searching steps in sequence"
+  },
+  {
+   "start_line_id": "073",
+   "end_line_id": "104",
+   "mood": "earnest, a little guilty",
+   "pacing_hint": "dialogue; Youko trails into thought"
+  },
+  {
+   "start_line_id": "105",
+   "end_line_id": "143",
+   "mood": "scattered thoughts",
+   "pacing_hint": "one hint per line"
+  },
+  {
+   "start_line_id": "144",
+   "end_line_id": "183",
+   "mood": "photo, recognition, menu",
+   "pacing_hint": "photo text then choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; the photo is of Yuka's lab group on Oomori's cruiser; a pen caption reads 'In front of Professor Oomori's cruiser' (use the exact same words in 155 and in the fixed echo).",
+  "Miki cannot remember where the photo was taken; she guesses Hayama Marina or Zushi and gives up.",
+  "Youko thinks the scenery looks familiar; she wants to research at the office.",
+  "The MO disk left behind is how Oomori was identified as the culprit (044); the burglar ransacked the room looking for it (077).",
+  "Miki calls her sister 'my sister'; in 168 Miki finds Oomori in the photo (second from the right) and recognizes Masuda from the library; Keiko and Mitsuko are Yuka's friends.",
+  "Youko drops the title and says 'Oomori' bare in 157 (certain now)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko checks the room is no longer a crime scene"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki understands why Youko asked; the room looks that bad"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she sees Youko come alive during a physical search"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki wonders whether Youko suspected the owner already"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "MO = MO disk, 'that MO disk'",
+   "subtext": null
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the disk left behind proved Oomori was the culprit"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "the burglar",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko wonders if the burglar tore the room apart over the MO disk"
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "葉山マリーナ / 逗子 = real places (Hayama Marina, Zushi); Miki guesses wrong",
+   "subtext": null
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she has seen this scenery somewhere"
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki admits she took her sister for granted and found her annoying; regret"
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": "Youko reads the pen caption aloud",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大森先生のクルーザー前にて = caption, 'In front of Professor Oomori's cruiser'",
+   "subtext": null
+  },
+  {
+   "line_id": "157",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "drops 'Professor'; urgent, certain",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "166",
+   "resolved_subject": null,
+   "addressee": "self",
+   "register_level": "Masuda: Miki saw her at the library; 'Ms. Masuda' is natural for a 19-year-old",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

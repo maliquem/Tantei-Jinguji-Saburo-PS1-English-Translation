@@ -1,0 +1,68 @@
+{
+ "summary": "Profile cards 05/12: Keiichi Miura, Takeshi Murooka, Toshio Saitou.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "neutral, grim",
+   "pacing_hint": "Miura card"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "009",
+   "mood": "neutral",
+   "pacing_hint": "Murooka card"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "018",
+   "mood": "neutral",
+   "pacing_hint": "Saitou card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Miura: 27, unemployed; high school dropout, lives hand to mouth in Shibuya; known for harassing passers-by, robbery, violence; arrested several times but never served time because victims feared revenge and did not press charges; recently in a severe addiction from accumulated drug use (drug unspecified).",
+  "Murooka: 31, unemployed; former yakuza; the gang broke up after a police raid; drifts among women who kept him; served a sentence for an assault in Shinjuku; on the police list; quiet after release, but recently known to be up to suspicious things again. Do not add dealer or PCD.",
+  "Saitou: 17, third-year at private Gassan High School; lives in Izumicho, Shibuya; studies hard every night for next year's university exams; introverted; father a deputy editor at a magazine publisher; only child; mother dreams he will become a lawyer; works at a convenience store as 'social education' despite his parents' objections; there he sometimes saw Yuka Nagata coming home; heavily stressed, on the edge of a nervous breakdown."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "victims",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お礼参り = revenge visit by the offender after a case",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "息のかかった女 = women under his influence/who he lived off",
+   "subtext": "keep neutral about the nature of the relationship"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Saitou",
+   "addressee": "his parents",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "社会勉強という名目 = on the pretext of learning about society",
+   "subtext": null
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Saitou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "永田由香の帰宅を見かける = he saw her walking home; add nothing about following her"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

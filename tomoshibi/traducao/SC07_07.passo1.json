@@ -1,0 +1,49 @@
+{
+ "summary": "Jinguji explains to Masataka why Isozaki attacked him: Masataka once saw Iwatani with Nirasaki, Iwatani thought Masataka had worked out his tie to Nirasaki, and Nirasaki acted on it to silence him.",
+ "tone_profile": "Quiet, step-by-step explaining; Jinguji sober and exact, Masataka short and stunned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "grave, clarifying",
+   "pacing_hint": "one deduction per line; Masataka cuts in once"
+  }
+ ],
+ "invariants": [
+  "The man Masataka saw on that day was really Iwatani, walking with Nirasaki, the man at the centre of the case.",
+  "Masataka did not realize it was Iwatani and passed by; he certainly did not notice Nirasaki.",
+  "Iwatani noticed Masataka and feared he had caught the link to Nirasaki, which would be fatal for Iwatani.",
+  "Nirasaki himself judged and gave the order; Isozaki was the man who went after Masataka, to remove someone who knew Iwatani.",
+  "0010: 'that much should be certain' is a firm conclusion, not a guess; 0004 'should not have seen' is an inference."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Masataka",
+   "addressee": "Masataka",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "紛れもない = unmistakably",
+   "subtext": "'その時' refers to the time of the sighting Masataka reported (see SC07_05/0378)"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Masataka",
+   "addressee": "Masataka",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he did not take the man for Iwatani at the time, which is why he walked on"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "消す = to eliminate",
+   "subtext": "he was meant to be silenced, not merely scared"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

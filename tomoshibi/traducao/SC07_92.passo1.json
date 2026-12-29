@@ -1,0 +1,44 @@
+{
+ "summary": "Jinguji is in the Asami Wharf port office with Miyake, the lone clerk. Nothing plot-relevant here: a tidy, empty room with some oil paintings and a clock; Miyake says not to touch the ship painting, rules are rules.",
+ "tone_profile": "Lazy, dry, mildly comic; Miyake drawling and petty.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "flat",
+   "pacing_hint": "entry, smoking asides, menu"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0046",
+   "mood": "dry comic",
+   "pacing_hint": "description of office; Miyake's petty rule"
+  }
+ ],
+ "invariants": [
+  "Smoking lines vary by how many cigarettes remain and by visit count.",
+  "Miyake is a man (Yoshio Miyake, 57) despite あたし in other boxes; the unnamed 男 in 0030 and 0038 is Miyake before Jinguji uses his name.",
+  "The 'picture' is a painting of a ship (0037); Miyake's rule: do not touch it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "きれいに片づけられているというか何もないというか",
+   "subtext": "Joke: tidy or simply empty; a deadpan jab"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": "lazy, informal",
+   "register_shift": "くれる = soft request, almost a complaint",
+   "idiom_or_pun": "一応、規則だから = 'It's a rule, technically'",
+   "subtext": "Petty bureaucrat, not threatening"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

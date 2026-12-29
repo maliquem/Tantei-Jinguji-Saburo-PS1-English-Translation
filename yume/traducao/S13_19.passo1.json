@@ -1,0 +1,258 @@
+{
+ "summary": "April 19, night. Jinguji returns to the office; Youko and Miki are tense. He confirms they heard the PCD news, says he phoned Kuma afterwards and that the drug is probably tied to Yuka's disappearance. He recaps his reasoning, refuses to let Miki come with him tomorrow (she promises to stay safe), and asks Youko to see Miki home. Kawashima is raised as a suspect. Optional looks and item checks.",
+ "tone_profile": "Jinguji narration: dry, tired, protective. Youko: warm, careful, worried. Miki: young, scared, trying to be brave, pulls back when told no. Quiet, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "tense homecoming",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "050",
+   "mood": "worried observation",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "102",
+   "mood": "recap and deduction, then firm refusal",
+   "pacing_hint": "dialogue, measured"
+  },
+  {
+   "start_line_id": "103",
+   "end_line_id": "132",
+   "mood": "worry, promises, sending Miki home",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "133",
+   "end_line_id": "222",
+   "mood": "same scenes with Miki as the first listener",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "223",
+   "end_line_id": "287",
+   "mood": "thinking alone, settling in",
+   "pacing_hint": "short, inner"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Youko calls him 'Boss' in speech. He calls her 'Youko', Miki 'Miki'. Miki calls Yuka 'Yuka' (o-nee-chan) in these boxes and calls him 'Mr. Jinguji'; Youko is 'Youko' to her (洋子さん).",
+  "Everyone already heard the PCD news (044; Youko and Miki also heard it, 052-054). He had phoned Youko briefly earlier but could not explain (042, 061).",
+  "After the news Jinguji phoned Kuma to confirm (056, 062). 057/063: その話 = what KUMA told him. From it he judges the drug is probably connected to the PCD they are investigating. The ready ⇒ for 057, 063 and 141 reads 'From what you've told me', which is wrong: it should be Kuma's account.",
+  "091/172: Kuma says Miyoshi will be able to give him information tomorrow; Jinguji will go to Yodobashi first thing. (In S14_00 Youko says he is out canvassing at Bun'ei University; do not reconcile.)",
+  "Recap (074-085): the PCD memo found in Yuka's room; he thought it tied to her disappearance because Miki said Yuka stared at it with a scary look (怖い顔); he guessed PCD was chemical because Yuka works in the chemistry lab; but his research at the library and the opinions of Oomori and Miyoshi went against that guess. The news shows PCD is a brand-new drug, so Oomori and Miyoshi could not have known it. The library research was HIS (図書館での調査); the ready ⇒ at 081, 162 'What you found at the library' looks wrong.",
+  "Youko 086: how could Yuka know the drug's name? Jinguji 087-088: cannot say for sure yet, but the drug is quite possibly involved.",
+  "Miki is NOT allowed to come (095-102): drugs are involved, so it is dangerous; she is Yuka's sister and must stay safe; she promised never to do anything dangerous. She agrees. 193: she repeats the promise. She will be with Youko tomorrow (195).",
+  "Kawashima (103-105, 184-187): Youko and Miki bring him up; he matches both 'Yuka' and 'drugs'. Jinguji cannot assert it, but will keep investigating him; he did not meet him today.",
+  "Culprit (106-107): the person who made the drug; police searching desperately, no leads. Keep gender neutral and vague.",
+  "Youko will wait at the office tomorrow (111). Jinguji asks her to walk Miki home even though it is a detour (119, 206). Miki says she can go alone; he says no.",
+  "190: he told Miki not to think the worst, but he had no assurance Yuka was alive or dead.",
+  "Phone item (263-264): he has just phoned Kuma; Youko and Miki are in front of him, so no need to call anyone.",
+  "The pack is empty; he takes a new pack from his desk drawer (239). 'Private Room' is a place choice; he cannot leave Youko and Miki (287)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko and Miki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 and 美貴 in narration: 君 is his casual-affectionate for Youko; for Miki no suffix (the guide uses bare names).",
+   "subtext": null
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji and Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They only spoke briefly by phone earlier; now they can talk properly."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, brisk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where Youko says nothing; he moves on to the Kuma call."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "その話からすると = judging from that conversation (the call with Kuma).",
+   "subtext": "He did the confirming himself."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "冴えていない = not sharp today.",
+   "subtext": "Self-mocking, dry."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん = 'sis' (Yuka). 怖い顔 = scary/frightening look; keep it with Miki's phrase, no explanation of why.",
+   "subtext": "Miki quotes what she told him earlier."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "化学科の研究室 = the chemistry lab where Yuka works.",
+   "subtext": null
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The listing of sources is his own work over two days."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka wrote the name PCD before it was announced; Youko puts the question; no answer is given."
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Miki",
+   "addressee": "herself / the room",
+   "register_level": "polite, shaken",
+   "register_shift": null,
+   "idiom_or_pun": "そんな…… = 'No...' (disbelief).",
+   "subtext": "She is frightened for her sister."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "firm, casual",
+   "register_shift": "to a gentler 'you promised' in 099-100",
+   "idiom_or_pun": "犯人の目的 = what the culprit wants; 犯人 stays vague and neutral.",
+   "subtext": "Protective, not harsh."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "麻薬といえば = 'speaking of drugs...'",
+   "subtext": "She brings Kawashima up from what she knows of him."
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "血眼になって = frantically, bloodshot-eyed.",
+   "subtext": null
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Walking Miki home is a detour for Youko."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "用心しておくに越したことはない = better safe than sorry.",
+   "subtext": "Reason for sending Miki home with an escort."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He expects the news at Yodobashi tomorrow to be bad."
+  },
+  {
+   "line_id": "184",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, anxious",
+   "register_shift": null,
+   "idiom_or_pun": "さらった = kidnapped.",
+   "subtext": "A guess, not a claim."
+  },
+  {
+   "line_id": "188",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, distressed",
+   "register_shift": null,
+   "idiom_or_pun": "殺され…… = 'killed...' cut off.",
+   "subtext": "She cannot finish; 189 cuts her off."
+  },
+  {
+   "line_id": "199",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": "casual, thinking aloud",
+   "register_shift": null,
+   "idiom_or_pun": "ちゃんとごはん食べてんのかなあ = 'I wonder if she's getting proper meals...'",
+   "subtext": "A small, childlike worry; keep it plain."
+  },
+  {
+   "line_id": "239",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The earlier box says the pack was empty; here he takes a spare from the desk drawer."
+  },
+  {
+   "line_id": "250",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お開き = call it a night.",
+   "subtext": null
+  },
+  {
+   "line_id": "278",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This branch is before the news-based guess in 279."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

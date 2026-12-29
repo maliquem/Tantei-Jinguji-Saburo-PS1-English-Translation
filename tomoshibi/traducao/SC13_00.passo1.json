@@ -1,0 +1,211 @@
+{
+ "summary": "Jinguji's casebook notebook (the case log), 26 April to 20 June. Boxes are menu prompts, one date label per day, and clipped notes that the player unlocks as clues in any order. Together they record the Sachiko Suda search, Masataka's attack, the gun-smuggling lead, Nirasaki and Iwatani, Onomichi and the chase through Austria, up to Iwatani's arrest.",
+ "tone_profile": "Notebook voice: clipped telegraphic notes, no narrator subject, no jokes, no drama. Facts as the detective would jot them; questions and doubts marked with ? exactly where the original has them.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "functional",
+   "pacing_hint": "menu prompts, plain"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0059",
+   "mood": "neutral",
+   "pacing_hint": "date labels only, one per box"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0119",
+   "mood": "clipped, investigative",
+   "pacing_hint": "opening search for Sachiko, Masataka's attack and witnesses"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0177",
+   "mood": "tense, building",
+   "pacing_hint": "Isozaki, Nirasaki, guns, Fulkian broker, Shouka's trip"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0215",
+   "mood": "turning",
+   "pacing_hint": "Iwatani unmasked, Nirasaki's motive, Onomichi"
+  },
+  {
+   "start_line_id": "0216",
+   "end_line_id": "0248",
+   "mood": "urgent",
+   "pacing_hint": "Vienna, Innsbruck, Beirtas, Iwatani caught"
+  }
+ ],
+ "invariants": [
+  "Boxes 0004-0059 are only date labels (26 April to 20 June); keep the format identical (month/day), the original pads single digits with a full-width space.",
+  "Notes are the notebook, not scenes: reuse the same names and words as the scenes (Heaven's Door, Corpo Midori, Lily, Carrozza, Maeda, Chou, Kuma).",
+  "Katakana ニラサキ / ニラサキユウイチ (0171, 0178, 0179, 0180, 0182, 0186, 0201) is the name heard by witnesses; kanji 韮崎 is the yakuza. Both read 'Nirasaki' in English. Never say they are the same or different man; 0171 'Nirasaki should have been in Japan' only states the yakuza was in Japan.",
+  "0129 and 0130: Nirasaki claims Shouka is his woman and that he scared Masataka; Jinguji doubts the motive and senses hostility.",
+  "0208: Nirasaki hints Iwatani is in Austria; Jinguji wonders if Iwatani is also a target.",
+  "Kaoru Yoshioka was Iwatani's girlfriend and died in a climbing fall 4 to 5 years ago; the friend with her was 'Mucchan' (Mutsumi, only guessed in 0220). Do not name Mutsumi before 0220.",
+  "0248: Sachiko died about a year ago and it was murder, not an accident; Sachiko's body was found at Asami Wharf (0189).",
+  "0237: Jinguji is shot at in Vienna, a graze on the shoulder; 0238: the sniper was the man who handed Iwatani the gun at the bar, on David's orders.",
+  "0097 and 0143: the shop clerk says Shouka's trip is over ten hours by plane, to a place still chilly at this time of year.",
+  "0196 repeats the original client request (Taeko Suda, her daughter Sachiko, 24, left home six years ago, no contact for a year and a half, three days).",
+  "0000: marks limit is ten (only ten marks can be used)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Marks are the bookmarks the player places; ten maximum."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "client",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Closing the client report; plan for tomorrow is the written report, dated 27 April."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Masataka (told to Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Route Masataka ran: in front of Alta, underpass, the Great Guard, Ichibangai arch, Kabukicho back alley."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Kushiharu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Time given as two and a half to three years ago; the note does not say if it is the loitering or the man's first appearance. Keep it as vague as written."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "man seen loitering",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Camouflage clothes, chain at the waist: matches the attacker's description, may come up in two ramifications."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Gouzou (the boss)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deal: Jinguji passes gun information to the Meiji-gumi and in return gets their men's help; 取り引き成立 = the deal is made."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Isozaki is not one of the Meiji-gumi, only seen around, Nirasaki's errand boy; name has a question mark."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自分の女 = 'his woman': his claim, may be a cover story."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubts the motive; keep the question mark."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Masataka (phone), then Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Katakana name heard by Shouka; Jinguji notes the yakuza Nirasaki should have been in Japan during her trip. Do not let English settle if they are the same man."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nirasaki does not deny it and provokes: stronger hostility again."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nirasaki vanished with several young men; Imaizumi asks for help finding him."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is given the job of tracking the yakuza Nirasaki; Jinguji pursues the katakana Nirasaki in Austria."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Kaoru's friend",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Mucchan is a nickname",
+   "subtext": "Do not explain the nickname; Mutsumi is only guessed at in 0220."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Box begins and ends with blank lines; the note is the sniper attack: shot at, graze on the shoulder."
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwatani secured (caught); box has trailing blank lines."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Iwatani (confessed)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sachiko died about a year ago; killed, not an accident."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

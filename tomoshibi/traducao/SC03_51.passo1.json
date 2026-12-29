@@ -1,0 +1,62 @@
+{
+ "summary": "Jinguji meets Kumano at the door of their regular izakaya (Japanese pub) at dusk. Short setup: smoking boxes, the noren curtain, surroundings, and the choice to go in or stay outside for a while. Kumano stands waiting; if he is tired it shows beneath his smile.",
+ "tone_profile": "Warm, relaxed, nostalgic; dry first person, past tense; fond of the neighborhood and of Kuma.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "warm",
+   "pacing_hint": "greeting at the door and smoking monologues"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0041",
+   "mood": "calm",
+   "pacing_hint": "notebook, surroundings, curtain and the choice to go in"
+  }
+ ],
+ "invariants": [
+  "Kumano is already waiting at the izakaya entrance; they are regulars here.",
+  "Kuma calls him Jinguji; Jinguji calls him Kuma. Smoking is allowed inside the shop.",
+  "Fixed series phrases: 'I lit a cigarette' and 'Out of cigarettes' (no-cigarette boxes). Smoking lines are short, wry and different from each other."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見慣れた顔に見慣れたひげ = familiar face, familiar mustache; fond joke about Kumano's mustache."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "動/静 = motion/stillness, the way neon is motion and paper lanterns are stillness",
+   "subtext": "Reflective contrast between neon (Kabukicho) and lanterns (this pub)."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will not chain-smoke in front of Kuma; politeness, and he can smoke inside."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "暖簾 = noren, the short split curtain hung over a shop entrance",
+   "subtext": "Target name: keep recognizable as the shop curtain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,112 @@
+{
+ "summary": "In front of the door to Miki's flat, branches where Miki hesitates to go in or has the photo and leaves. Miki is shaken, asks Youko to unlock, and keeps thinking of the burglar and of Yuka and Oomori's friendship.",
+ "tone_profile": "Miki narrating: shaky, honest about her fear, slightly comic at herself. Youko is quiet and kind.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "038",
+   "mood": "shaken, avoidant",
+   "pacing_hint": "short repeated fears"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "065",
+   "mood": "gentle, quietly sad",
+   "pacing_hint": "Youko calm; Miki mixes anger and doubt about Oomori"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "096",
+   "mood": "anxious",
+   "pacing_hint": "thoughts that circle the same fear"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "110",
+   "mood": "neutral menu text",
+   "pacing_hint": "item and move choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; she already knows Oomori is the culprit and that the cruiser was Oomori's.",
+  "Miki saw a man run out of her sister's room (079): a man, no name, do not identify him.",
+  "She asks Youko to unlock because her hands shake.",
+  "Youko is anxious to get to the office to research; she hints at it without saying it outright.",
+  "Miki calls Oomori 'Associate Professor Oomori' in speech and narration; Youko calls her 'Professor Oomori' (here Miki speaks)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "040",
+   "resolved_subject": "お姉ちゃんと大森助教授 = Yuka and Associate Professor Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki sees the cruising photo as proof they were close and cannot reconcile it"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trails off: why did she do this"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大森って人 = 'that Oomori woman', cold but curious; Oomori is known to be a woman by now"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": null,
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "her hands tremble; she cannot unlock the door"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's silence is a beat of realization/sympathy"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Youko about to say she needs to go",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "apologetic, uncertain",
+   "idiom_or_pun": null,
+   "subtext": "trails off; Miki finishes the thought in 064"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki rushes to say what Youko hasn't"
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki wonders whether Youko knew the cruiser was Oomori's"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

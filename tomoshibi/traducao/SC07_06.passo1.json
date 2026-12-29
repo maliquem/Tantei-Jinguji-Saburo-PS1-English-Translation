@@ -1,0 +1,45 @@
+{
+ "summary": "Over the phone Masataka reacts in disbelief when Jinguji tells him Iwatani is behind the gun smuggling and the attack on Shouka. Jinguji confirms almost all of it was verified yesterday. Masataka sobs, and Jinguji can only stay on the line.",
+ "tone_profile": "Raw, shaking shock from Masataka; Jinguji restrained, sorrowful, nothing added; silences carry the scene.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "disbelief, rising panic",
+   "pacing_hint": "broken sentences, ellipses and repeats"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0009",
+   "mood": "heavy silence",
+   "pacing_hint": "slow narration; time passing on the line"
+  }
+ ],
+ "invariants": [
+  "Masataka calls Iwatani 岩谷さん (Iwatani) and says he is his senior (先輩).",
+  "0003: Masataka names two crimes: gun smuggling, and Shouka ('you don't mean Shouka...').",
+  "0004-0005: nearly everything was confirmed yesterday; Iwatani was involved in two cases and is probably the main culprit in both.",
+  "0007-0009: Masataka is close to tears; Jinguji says nothing and only takes it in."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Iwatani",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, panicked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he cannot finish the thought about Shouka; leave it unfinished"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": "plain, grave",
+   "register_shift": null,
+   "idiom_or_pun": "主犯格 = ringleader or principal",
+   "subtext": "'probably': he does not claim certainty on Iwatani's exact role"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

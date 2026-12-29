@@ -1,0 +1,66 @@
+{
+ "summary": "Jinguji narrates. At Point C, a quiet area with houses, the surroundings show no lake and no chimney, so it cannot be the sketch's place. He reflects on Kumano's trust, the spring woods, and the lack of any 4WD tracks. Cigarettes, map menu, move-on choice 'Farmhouse'.",
+ "tone_profile": "Jinguji narrating: dry, patient, worry showing through. Short lines, pauses.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "calm",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "035",
+   "mood": "reflective, tired",
+   "pacing_hint": "looking around; nothing fits"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "058",
+   "mood": "tense",
+   "pacing_hint": "Kumano asks, Jinguji says little; sketch logic"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "137",
+   "mood": "methodical",
+   "pacing_hint": "inventory and map menu; heading to the farmhouse"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; Kumano is with him.",
+  "The sketch needs a lake in front and a chimney on the far shore; neither is visible here (039-041, 057-058).",
+  "No track of a 4WD in the grass; nothing builds here: Oomori is unlikely to be here (032-034).",
+  "Menu boxes (map points A-D, notebook, pass holder, memo, cigarettes) repeat from the other search scenes: same English each time. Point B appears twice in the map menu (once 'some factory', once 'wine factory')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'There's that way of reading it': he reads Kumano's silence as unspoken pressure, half joking"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Oomori's reason for choosing such a remote place; a puzzle, not a statement"
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "民家 = the menu target Farmhouse (the area is open farmland); keep the same word in Point C map lines"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

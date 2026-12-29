@@ -1,0 +1,71 @@
+{
+ "summary": "Resolution. Miisuke took the marbles out of the planter on the shelf unit, wrapped them in the handkerchief, and used that as the weapon. One marble fell when he transferred them; he afterward put them in the aquarium to look as if they had always been there. Leaving the plant and the glass and hiding the handkerchief in a handy place did him in. He had planned this long ago, thinking no weapon, no arrest. Wrong answers get a scolding; near misses get a gentler one.",
+ "tone_profile": "Youko as radio host: bright, polite desu/masu, playful corner-host patter, a little mock-formal; warm teasing when the player errs. Triumphant, then mock-stern for failures.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "triumphant, cheerful",
+   "pacing_hint": "full solution and sign-off"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "013",
+   "mood": "mock-stern, encouraging",
+   "pacing_hint": "failure message: look at the room again"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "016",
+   "mood": "close but not quite",
+   "pacing_hint": "near miss: reason from what you found"
+  }
+ ],
+ "invariants": [
+  "Weapon: marbles taken from the glass planter on the shelf unit (with the plant), wrapped in the handkerchief.",
+  "A marble that rolled to the floor under the shelf unit fell during the transfer.",
+  "After the killing he put the marbles in the fish tank to pass them off as always there.",
+  "Mistakes: left the plant and glass as they were; hid the handkerchief in an easy place.",
+  "Police came and arrested him at once; Youko jokes 'don't underestimate the Japanese police'.",
+  "Sign-off: Youko Misono."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Miisuke",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ビー玉に目をつけた = he set his eye on the marbles",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "日本の警察をなめちゃいけません = 'never underestimate the Japanese police'",
+   "subtext": "tongue in cheek"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なぜ…… = 'why…?', then the scold",
+   "subtext": null
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "惜しい！！ = 'so close!!'",
+   "subtext": "you got so far and still missed"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

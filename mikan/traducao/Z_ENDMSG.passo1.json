@@ -1,0 +1,55 @@
+{
+ "summary": "Ending text card, one clause per box: a year later a book titled The Unfinished Report, authored by Ikegami and Yono, arrives at the agency; a closing reflection that a moment of believing in something may be called 'the truth'.",
+ "tone_profile": "Quiet, reflective, hardboiled; spare.",
+ "beats": [
+  {
+   "start_line_id": "004",
+   "end_line_id": "014",
+   "mood": "narrative: the book",
+   "pacing_hint": "slow, one clause per card"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "034",
+   "mood": "narrator's reflection",
+   "pacing_hint": "slow, elliptical"
+  }
+ ],
+ "invariants": [
+  "Box ids are 004, 006, ..., 034 (even numbers only, no gaps in meaning); each box is a fragment of one running sentence.",
+  "Narrator is Jinguji (first person; 自分の信じた物 = the thing I believed in).",
+  "The book is titled 'The Unfinished Report' (『未完のルポ』), with Yasuaki Ikegami and Kyousuke Yono named as the two authors; it arrives at the Jinguji Detective Agency one year later.",
+  "The last clause: 'if that can be called the truth' (『真実』 in 『 』 marks).",
+  "Fragments 016-034 flow as one thought and must read as a single sentence across cards."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "記されていた = were written/named",
+   "subtext": null
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "訳ではない… = it isn't the case that",
+   "subtext": "the investigation's ending is not a clean closure"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それが = 'that [thing I believed in]', leading to the final clause"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

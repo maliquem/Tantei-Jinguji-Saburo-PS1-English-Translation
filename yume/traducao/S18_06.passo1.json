@@ -1,0 +1,131 @@
+{
+ "summary": "At the hospital Miki recognizes Kumano, who once visited her home; Noda stands by. Kumano tells her Yuka tried a forced murder-suicide, is alive but poisoned by a new drug, PCD, which kills whether used or stopped; only gradually smaller doses can save her, and no one can make more, so the maker must be found. Noda gives Miki his card. Kumano sends her in to see Yuka.",
+ "tone_profile": "Miki narrating, shaken: short, broken thought lines. Kumano is gentle and heavy, sentences halting; Noda says little and stiffly. Serious, no jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "dread, silence",
+   "pacing_hint": "menu looks; Kumano and Noda do not speak; she reads their faces"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "054",
+   "mood": "shock, small relief, then collapse",
+   "pacing_hint": "041 murder-suicide, 044-047 relief, 049-054 drug"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "082",
+   "mood": "denial, then desperate demand",
+   "pacing_hint": "070-079 Kumano explains slowly; 080-082 Miki shouts"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "116",
+   "mood": "numb",
+   "pacing_hint": "business card, 092 Kumano sends her to Yuka; menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The man in 000 is Kumano: she half-recognizes him (a detective who came to the house before); 000 is a plain 'man' plate, not a name; 003 calls him 刑事さん (detective).",
+  "Kumano's key facts: Yuka was found, alive (生きとる), is in hospital; police are still investigating; it looks like 無理心中 (a forced murder-suicide: someone else tried to make her die with them); she shows poisoning symptoms from a drug (麻薬).",
+  "The drug is PCD (ＰＣＤ), new on the street: three bare letters, no expansion. Stopping the dose or continuing it both end in death; the only way to live is to cut the dose down little by little. There is not enough of the drug to keep dosing, and no one can yet make the same stuff, so the only way is to find the maker directly (079).",
+  "Miki already knows PCD: it was written on the scrap of paper Jinguji found (067), and she heard of a new drug on the radio the day before (068). Do not make the radio mention PCD by name.",
+  "Noda gives his card with his home address; she tucks it carelessly in her notebook (手帳, her own notebook).",
+  "Kumano calls her Miki; Miki calls him 刑事さん, the detective, and Noda 野田さん ('Detective Noda')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "gently formal (君)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker plate says only 'a man'; she places him as Kumano in 003. Full name Miki Nagata is stated to confirm identity."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "fatherly, plain (君)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'All right… but it will be hard to hear.' He is bracing her, not reluctant to tell."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Yuka (victim), someone else (the one who tried it)",
+   "addressee": "Miki",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "無理心中 (forced double suicide)",
+   "subtext": "'Murder-suicide' (ready term). Original says 'looks like a forced suicide pact'; the other person is not named or sexed."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Yuka",
+   "addressee": "Miki",
+   "register_level": "plain, old man's speech (生きとる)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She's alive.' Answering Miki's unfinished 'Then Sis…'."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "the drug",
+   "addressee": "Miki",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "犯されている (typo for 侵されている)",
+   "subtext": "Read as 'the drug she has been poisoned by' (afflicted), not 'raped'. A new, special drug that has just begun to circulate."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "the drug's dosing",
+   "addressee": "Miki",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both stopping midway and continuing end in certain death; 073-074 cutting the dose gradually is the only way out."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "the police/doctors",
+   "addressee": "Miki",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "There is not enough of the drug to keep the tapering going, and no one can reproduce it now; only the maker can help."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano nods without a word: he does not promise."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Noda",
+   "addressee": "Miki",
+   "register_level": "polite but casual (no desu/masu on the second half)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A cop's 'contact us any time'; short and a little stiff."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She puts the card in her notebook without looking: it is a gesture of numbness, not rudeness."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

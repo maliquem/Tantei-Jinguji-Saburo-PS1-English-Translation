@@ -1,0 +1,39 @@
+{
+ "summary": "Jinguji, drained after the previous case, wants only somewhere to lie down. Examines phone and desk, has no strength even to smoke, and goes to sleep in the back room of his office.",
+ "tone_profile": "Jinguji first person (ore). Dry, exhausted, flat. Short sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "spent, flat",
+   "pacing_hint": "slow, minimal"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (first person).",
+  "He is too tired even to smoke (003).",
+  "Choice 'Outside the Office': he cannot go anywhere before sleeping (008). Choice 'Office Back Room': he decides to sleep (009).",
+  "No messages on the answering machine (011)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reply to the 'Outside the Office' choice: he refuses to go out before sleeping."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Praying the phone will not ring (he wants no calls)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

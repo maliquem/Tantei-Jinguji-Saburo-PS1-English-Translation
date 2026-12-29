@@ -1,0 +1,96 @@
+{
+ "summary": "Youko's casebook edition opens. She does a mock microphone check, introduces the corner, and tells the case: in midsummer, a woman, Eiko, was killed by a blow to the head in a one-room flat. An acquaintance who dropped by found the body and a man, Miisuke, trying to flee. He was the only visitor in the past few hours, but he carried no weapon and taunts that without one he could not have killed her. Youko dares the player to find out how, using only what is in the room.",
+ "tone_profile": "Youko as radio host: bright, polite desu/masu, playful corner-host patter, a little mock-formal; warm teasing when the player errs.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "playful, mock-formal",
+   "pacing_hint": "mic test, cough, corner intro"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "010",
+   "mood": "clear, expository",
+   "pacing_hint": "case setup"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "017",
+   "mood": "smug, then bright",
+   "pacing_hint": "Miisuke's taunt as a quote, then Youko's challenge"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "021",
+   "mood": "cheerful",
+   "pacing_hint": "continue or replay"
+  }
+ ],
+ "invariants": [
+  "Title card: Mystery Casebook, Youko Misono edition.",
+  "Victim: Eiko, a woman, hit on the head and killed in a one-room flat, in midsummer.",
+  "An acquaintance who happened to visit found Eiko's body and a man trying to escape the room.",
+  "Her body was still warm, so she had not been dead long.",
+  "Only Miisuke had been in her room for the past few hours; he is certainly the culprit but had no weapon on him.",
+  "Miisuke's claim: he brought nothing, and there is no weapon in the room either.",
+  "Youko says he must have used something in the room; the police lab would find it at once, but the player must work it out first."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "あー、あー、テス、テス = mic check; 本日は晴天ナリ is the stock mic-test line, 'it is fine weather today'",
+   "subtext": "she is hamming up a radio host"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "エヘン = clearing her throat",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": "the player(s)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "コーナー = a radio-style segment",
+   "subtext": "皆さん, plural audience"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Miisuke",
+   "addressee": "Youko/the police",
+   "register_level": "rude, male, smug",
+   "register_shift": null,
+   "idiom_or_pun": "ほしいね = 'I'd like to hear it'",
+   "subtext": "voiced as Youko quotes him; 俺-register"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Miisuke",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うそぶいて = brazenly claims",
+   "subtext": "Youko is certain he used something in the room"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ready? prompt before choices"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,48 @@
+{
+ "summary": "In front of the Koma Theater by day. Jinguji looks at the sky, the theater, the movie sign, smokes, forces himself to think, trusts Miyoshi to find something, and worries about Youko.",
+ "tone_profile": "Dry noir, reflective; daytime Koma calm, nighttime rough.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "reflective city description",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "043",
+   "mood": "smoking, waiting on analysis, worry",
+   "pacing_hint": "normal"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "105",
+   "mood": "items and destination choices",
+   "pacing_hint": "normal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. He trusts Miyoshi to find something in the tape (038); waits for the analysis results; Youko is in trouble."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "the night crowd at the Koma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A list of types seen here at night."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "オールナイト = all-night double-bill showings, of an old Italian film."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

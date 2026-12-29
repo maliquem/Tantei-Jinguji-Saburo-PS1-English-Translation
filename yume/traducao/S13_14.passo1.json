@@ -1,0 +1,88 @@
+{
+ "summary": "Inside the Yodobashi reception area. Jinguji sees the reception and meeting-room door, and chooses where to go: Criminal Investigations (Kuma), Forensics (Miyoshi), or out. After the Miyoshi visit he returns, head full of what she told him, and wonders whether he should have left the bottle with her.",
+ "tone_profile": "Jinguji, dry and familiar; affection for the people at the desk; anticipation before, flat dejection after.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "familiar, observational",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "056",
+   "mood": "no smoking; item checks; before: eager, after: flat",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "074",
+   "mood": "choosing; hope or weariness",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kuma has told reception staff that Jinguji may go to Forensics without asking leave; the receptionists are people he knows through Kuma.",
+  "Before the Miyoshi meeting: high hopes. After it (003-005, 042-043, 051-052, 069, 073-074): even Miyoshi did not know the word PCD (042); he still has the bottle and wonders if he should have left it with her. Do not say what else she told him.",
+  "067: the reason for Yuka's grim look (the look Miki described when Yuka stared at the memo) may become clear if PCD is understood.",
+  "Smoking is not allowed in the station.",
+  "Menu names: 受付 = Reception, ドア = Door, 刑事課 = Criminal Investigations, 鑑識課 = Forensics, 外に出る = Go Outside."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After the visit: the scenery gives him no feeling at all."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "熊さん",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "015: mild guilt at being treated specially, but he uses it freely."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大変な事だ = it must be hard on Kuma; understated sympathy."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "三好",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even Miyoshi could not make out the word: that is all the box says."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最後の頼みの綱 = the last lifeline.",
+   "subtext": null
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "険しい表情 = Yuka's grim/stern look (from Miki's account of Yuka staring at the memo). Keep it a look, not 'scared' or 'angry'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

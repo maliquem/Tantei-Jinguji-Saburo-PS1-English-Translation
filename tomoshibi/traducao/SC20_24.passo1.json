@@ -1,0 +1,75 @@
+{
+ "summary": "Character files of Rei Komaki (securities office lady moonlighting at Snack La Mer) and Tougo Ichinose (Nikoniko Bento owner).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Rei Komaki: 29, Jun 3, type A, hostess at Snack La Mer. Tougo Ichinose: 45, Mar 4, type O, manager of Nikoniko Bento.",
+  "Komaki: actually an office lady at the head office of a major securities firm near Tokyo Station; began hostessing secretly at 24 to fund brand-name shopping; nobody at her firm knows; leaves on time and takes the Chuo Line straight to the bar; everyone at La Mer knows her day job and covers for her; over a dozen brands, over 200 items; her boyfriend is a coworker who does not know she is a hostess; marriage is being discussed but she is undecided.",
+  "Ichinose: lives with his wife; three married children; was a butcher until a new supermarket drove customers away, switched to bento five years ago; cheerful, always joking, catchphrase 'Nantsutte naa'; soft-hearted, weak for hardship stories, memories and animal stories; holds a cook's license and loves developing original bento; recent hits: miso curry fried rice bento, super-spicy fruit salad bowl."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Komaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大手証券会社本社勤務のＯＬ: office lady at a major securities firm's head office"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "La Mer's staff",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "逆に: by contrast, at La Mer everybody knows her office job"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Ichinose",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「なんつってなぁ」: a joke tag, like 'just kidding, y'know', tacked on after his jokes",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Ichinose",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two bento names in quotes, deliberately silly"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

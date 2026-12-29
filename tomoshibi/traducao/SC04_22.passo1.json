@@ -1,0 +1,64 @@
+{
+ "summary": "Jinguji steps into his private room on a later visit. Masataka tidied it and stacked Marlboros on the shelf; the unfamiliar neatness bothers him. He wants to get back to the case.",
+ "tone_profile": "Dry, quiet, a little fond; smoke lines with a restless undertone.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0044",
+   "mood": "off-balance, restless",
+   "pacing_hint": "short narration lines"
+  }
+ ],
+ "invariants": [
+  "Masataka cleaned the private room before leaving; things he did not know where to put back were left alone (0036).",
+  "Masataka put the Marlboros on the shelf (0006). He is not named in the opening lines."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "正隆に悪いか",
+   "subtext": "Complaining about the tidiness would be ungrateful to Masataka."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "うまくとも何ともない = neither tastes good nor like anything",
+   "subtext": "The cigarette is flat because his mind is on the case."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分の城 = my own castle (my own place)",
+   "subtext": "Smoking at home is one of his pleasures, but he cannot relax now."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "及び腰 = hesitant, timid",
+   "subtext": "'When did I get so skittish?'"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "まずは行動ありき = action comes first",
+   "subtext": "Resolves to start moving."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

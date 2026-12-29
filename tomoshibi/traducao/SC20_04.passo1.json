@@ -1,0 +1,53 @@
+{
+ "summary": "Character files for Yuusuke Kobayashi and Shiho Miyoshi.",
+ "tone_profile": "Neutral, compact profile-card prose with light humor in the quirks.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "informational",
+   "pacing_hint": "Kobayashi card"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0022",
+   "mood": "informational",
+   "pacing_hint": "Miyoshi card"
+  }
+ ],
+ "invariants": [
+  "'Character File' header lines are pre-filled (Character File). Labels (Name/Occupation/Age/Birthday/Blood Type) sit in {c2}…{c0}. The kana reading line under each name has no Japanese-script equivalent: drop it. '/' in the source marks a line break inside one box.",
+  "Yuusuke Kobayashi, Assistant Inspector, Yodobashi Police Station; 49; birthday 3/10; blood type A. Criminal Investigations. Same year as Inspector Kumano (同期; the card says so despite the age gap 55 vs 49; keep as written). Physical education university, then police academy. Baseball, judo, rugby in college: jock to the core. Manager and captain of the station baseball team; hauls every new recruit onto the team. Reputed rough but well liked for his easygoing nature and sense of duty. Catchphrases: 'the great me' (俺様) and 'next time, you're buying'. When a case nears its climax his hair turns white and returns to normal once solved: one of Yodobashi's Seven Wonders.",
+  "Shiho Miyoshi, forensics officer, Yodobashi Police Station; 23; birthday 12/24; blood type A. National university, science faculty; joined a pharmaceutical company; then the civil-service exam; now at Yodobashi. Somewhat out-of-the-ordinary sensibility but first-rate forensics; specialty chemistry; also forensic pathology, abnormal psychology, materials engineering, acoustic engineering, information processing. Hobbies: collecting odd things, forensics. Recently married and changed her name, but uses Miyoshi at work; partly through her husband's hobby she is getting interested in computers."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kobayashi card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'俺様' per the session decision: 'yours truly'/'the great me'; '今度おごれ' = you're buying next time."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kobayashi card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'七不思議' = Yodobashi Station's seven wonders (local legend list)."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Miyoshi card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi is the maiden name she keeps at work."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,98 @@
+{
+ "summary": "At the Shinjuku Station ticket gate Youko leans on the message board and watches commuters. An older woman from the country, who has just arrived, chats to her, offers a large rice ball, and asks where she can eat it. Youko decides to take her to the plaza in front of the Metropolitan Government Building.",
+ "tone_profile": "Light, observant, warm; the woman's country frankness gives gentle comedy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "observant, then amused",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "016",
+   "mood": "calm",
+   "pacing_hint": "slow; separate cases"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "023",
+   "mood": "musing",
+   "pacing_hint": "slow; separate branches"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "028",
+   "mood": "warm surprise",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "032",
+   "mood": "introspective",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "037",
+   "mood": "friendly",
+   "pacing_hint": "medium"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi).",
+  "The older woman is unnamed here: 'Older Woman'; she is a country woman in her late forties, with a plain-speaking rural manner.",
+  "The fence-mounted message board (a station fixture, period detail, no cell phones) is what Youko leans on.",
+  "The woman holds a large onigiri wrapped in foil and wants a place to eat it; Youko offers a park, then the plaza by the Metropolitan Government Building.",
+  "Youko is polite; the woman calls her 'miss' (ojousan) and is warmly rough.",
+  "Hair-touch phrase and notebook boxes are shared."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Accelerated flow of time' = the station's fast pace taken for granted.",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Older Woman",
+   "addressee": "herself / Youko",
+   "register_level": "rural, plain",
+   "register_shift": null,
+   "idiom_or_pun": "'seseko-mashii' = petty, cramped, hurried.",
+   "subtext": "Mild criticism of Tokyo people."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Older Woman",
+   "addressee": "Youko",
+   "register_level": "rural, friendly, direct",
+   "register_shift": "ojousan = 'miss'",
+   "idiom_or_pun": null,
+   "subtext": "Asks whether there is a place to eat the rice ball."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Youko",
+   "addressee": "Older Woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers to take her to a park."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Older Woman",
+   "addressee": "Youko",
+   "register_level": "rural",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sorry to trouble you' while laughing, not seriously apologetic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

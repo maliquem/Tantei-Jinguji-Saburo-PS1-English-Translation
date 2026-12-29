@@ -1,0 +1,150 @@
+{
+ "summary": "Yono enters the dark room, smells iron, turns on the light and finds Ikegami curled up bleeding heavily from the abdomen. Branch boxes (examine and talk, same text twice) replay the moment: Ikegami grips Yono's arm, gasps 'O-Oka… yasu… gu… mi…', then 'Kyousuke', and dies in his arms. The main track covers the aftermath: hours holding the cold body, footsteps in the corridor, laying Ikegami on the bed, going to the front desk, and swearing revenge.",
+ "tone_profile": "Shock, grief, controlled horror; short broken lines when Yono panics, heavy quiet in the aftermath. No melodrama; keep the physical detail plain.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "dread, discovery",
+   "pacing_hint": "slow, hold after the light comes on"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "014",
+   "mood": "numb grief then resolve",
+   "pacing_hint": "slow, long pauses; vow at 014 is quiet and cold"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "027",
+   "mood": "panic, helplessness",
+   "pacing_hint": "clipped; last words 020 and 023 are broken, with long pauses"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "040",
+   "mood": "same as 015-027 (replay)",
+   "pacing_hint": "identical to 015-027; keep identical English"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku).",
+  "Ikegami's last words (020/033): fragments, readable only in hindsight, rendered as 'O-Oka… yasu… gu… mi…' (stammer, then four chunks with pauses); do not complete, gloss or fix them here.",
+  "Ikegami's final word (023/036) is '…Kyousuke', Yono's given name; Ikegami is calling Yono, not naming anyone else.",
+  "Ikegami is alive at 015-020 and dies by 021-025; at 009 the body is already ice-cold (aftermath, hours later). The two tracks are not one continuous sequence.",
+  "Ikegami was stabbed (seen as bleeding from the abdomen); no killer is named; Yono knows it is homicide and must contact police (013).",
+  "Boxes 028-040 repeat 015-027; identical text must get identical English.",
+  "Yono vows revenge on whoever killed Ikegami (014)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Sentence runs across 001 and 002: 'what my eyes saw was ... Ikegami crouching'.",
+   "subtext": null
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Ikegami (crouching/doubled over, bleeding from the abdomen)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Do not say he is dead yet; at this point Yono finds him alive in the branch track."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Yono",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The footsteps in the corridor are only what snapped Yono out of his stupor; do not identify who made them."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Yono",
+   "addressee": "self (Ikegami's body)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono moves the body to the bed and goes to the front desk."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Yono",
+   "addressee": "Ikegami",
+   "register_level": "polite, shaken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stammered first syllable at 'I-Ikegami'; keep the stutter."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Yono",
+   "addressee": "Ikegami",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Call the ambulance' is what Yono says; he does not yet know it is hopeless."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Ikegami (grabs Yono's arm)",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ikegami stops Yono from leaving; the grip is the last act."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Ikegami",
+   "addressee": "Yono",
+   "register_level": "firm, fatherly voice breaking",
+   "register_shift": "speech breaks up into gasps",
+   "idiom_or_pun": null,
+   "subtext": "Dying words that later turn out to be Okayasu-gumi (S02_44); must stay unresolved here."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Ikegami",
+   "addressee": "Yono (given name)",
+   "register_level": "fatherly, intimate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ikegami uses Yono's given name, as he does when close; this is his last word."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Yono",
+   "addressee": "Ikegami",
+   "register_level": "polite, panicked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Ikegami",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as 020."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Ikegami",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as 023."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

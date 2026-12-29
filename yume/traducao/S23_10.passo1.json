@@ -1,0 +1,181 @@
+{
+ "summary": "Youko waits more than an hour outside Pub Azami until the mama arrives. The mama does not remember Kawashima at first, but a birthday-party photo on the wall (April 2) shows him with a woman; she recalls him and the woman saying his name, and gives Youko the photo. Youko leaves with the picture, planning to show it to the boss. Comic beat: the mama tries to hire her.",
+ "tone_profile": "Youko's gentle narration, slightly intimidated by the mama; the mama is bold, warm, brash, with a kimono and a big laugh; light comedy over a real clue.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "waiting, curious",
+   "pacing_hint": "slow opening, short boxes"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "099",
+   "mood": "lively, comic, then a sudden discovery",
+   "pacing_hint": "mama's lines are quick and exclamatory; the recognition at 068-081 speeds up"
+  },
+  {
+   "start_line_id": "100",
+   "end_line_id": "151",
+   "mood": "pleased, hopeful",
+   "pacing_hint": "brief reflections and menus"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko, past tense. The pub is in a basement: cell phones get no signal (133).",
+  "Mama (Owner): older, heavy makeup, kimono, commanding; calls Youko あんた; says アタシ for herself; talks about regulars and first-time customers (一見さん).",
+  "Her birthday party was on April 2, 'two or three weeks ago'; Youko is asking about early April.",
+  "She recognises Kawashima only from the photo: the skinny man on her left; she remembers she teased him while drunk, and that his companion said 'Let's go, Kawashima.' This proves the woman knew his name. The woman stays unnamed and undescribed beyond 'a young woman'.",
+  "The photo shows rowdy regulars in front and a young man and woman drinking quietly behind them.",
+  "Youko infers that the woman beside him is probably the one who phoned him (113); keep it an inference, not a fact.",
+  "Youko asks for the photo and the mama gives it freely. Youko plans to show it to the boss first.",
+  "Pub Azami (not Snack Asami); keep the spelling."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko (asking)",
+   "addressee": "the mama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'a tall man' = Kawashima, not yet named; woman companion unnamed"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual, bar-mama",
+   "register_shift": null,
+   "idiom_or_pun": "常連 = regular customer",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "商売だから = it's my business",
+   "subtext": "She remembers faces but not names"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Youko (about Kawashima)",
+   "addressee": "the mama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'dangerous-looking' = jumpy addict look, not a threat"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her own birthday party with regulars"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking about her age"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一見さん = a first-time customer, opposite of a regular",
+   "subtext": null
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "the mama",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts to remember; the next line builds the recognition"
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual, excited",
+   "register_shift": null,
+   "idiom_or_pun": "ヒョロっとした = lanky, skinny",
+   "subtext": "'on my left' (私の左側)"
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "絡む = pestered him while drunk",
+   "subtext": "She teased Kawashima that night"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "the woman with Kawashima",
+   "addressee": "Kawashima",
+   "register_level": "polite, firm",
+   "register_shift": "uses 川島君",
+   "idiom_or_pun": null,
+   "subtext": "Key clue: she knew his name; the quote must stay exact and the woman unidentified"
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ワケアリ = there's a story behind this",
+   "subtext": null
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic job offer; 給料はずむ = I'll pay well"
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Youko",
+   "addressee": "the mama",
+   "register_level": "polite",
+   "register_shift": "stammers",
+   "idiom_or_pun": "せっかくですけれど = polite refusal",
+   "subtext": null
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He phoned' woman: a reasonable guess, not a certainty"
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "the mama",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一杯ぐらい飲んできなさい = come back and have at least one drink",
+   "subtext": "Teasing farewell: Youko came only to ask questions"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

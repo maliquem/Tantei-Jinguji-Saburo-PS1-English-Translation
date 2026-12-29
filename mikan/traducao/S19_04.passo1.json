@@ -1,0 +1,54 @@
+{
+ "summary": "Yono, having been told by Jinguji to evacuate his family, races home and finds the house burned. He grabs a firefighter, learns where Yukie and Mamoru were taken and runs for the hospital.",
+ "tone_profile": "First person, Yono: panicked, clipped, self-blaming.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "dread",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "007",
+   "mood": "panic",
+   "pacing_hint": "clipped exclamations"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Jinguji had told him to evacuate Yukie and Mamoru.",
+  "The house is on fire/burned; wife and son taken to hospital.",
+  "Box 008 is filler (０１２３４): ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "僕 (Yono)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "避難させる = evacuate; sentence ends at 002 'as Jinguji-san had said'",
+   "subtext": "He did not move fast enough."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He blames himself."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He shouts the questions at the firefighter, grabbing him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

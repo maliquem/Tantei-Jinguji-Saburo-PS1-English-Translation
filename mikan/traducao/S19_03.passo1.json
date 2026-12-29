@@ -1,0 +1,167 @@
+{
+ "summary": "Yono's second interview with Gotou. He fishes with the transplant topic, praising Gotou's views, then drops the illegal-transplant rumor with yakuza backing and watches Gotou panic. Convinced Gotou is a source, he hurries home to Yukie and Mamoru.",
+ "tone_profile": "First person, Yono: controlled, cold, probing; Gotou pompous, then stammering.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "focused",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "012",
+   "mood": "scheming",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "021",
+   "mood": "neutral",
+   "pacing_hint": "menu items"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "028",
+   "mood": "disgusted, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "043",
+   "mood": "polite, probing",
+   "pacing_hint": "dialogue then narration"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "069",
+   "mood": "tense then satisfied",
+   "pacing_hint": "bait, reaction, conclusion"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "077",
+   "mood": "flat",
+   "pacing_hint": "printout texts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku).",
+  "Gotou knows Tanigawa (谷川副院長) and consults him since his own transplant at Toua.",
+  "The first question is a bluff (かまかけ); the rumor of illegal transplants with yakuza behind it is a second bait.",
+  "Gotou's reaction (stammering, 'transplants should be equal') gives him away.",
+  "Yono believes decisive proof can be got from Gotou.",
+  "He goes home to Yukie and Mamoru (see S19_04)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "031",
+   "resolved_subject": "与野 (Yono)",
+   "addressee": "Gotou",
+   "register_level": "polite, desu/masu, honorific 先生",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opens with thanks, then states the purpose; line continues across boxes (no closing quote)."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "与野",
+   "addressee": "Gotou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "以前お話にあった",
+   "subtext": "Refers to the earlier interview (S11-S12 area); the transplant was done at Toua."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "与野",
+   "addressee": "Gotou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite hint that he knows Gotou has met Tanigawa; deliberate bait."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かまかけ = a bluffing question to provoke a reaction",
+   "subtext": "Fishing, not asking in earnest."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "五島",
+   "addressee": "Yono",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boasting about Tanigawa; 'he now leans on me'."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "五島",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Open panic; two exclamation marks in the text."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "与野",
+   "addressee": "Gotou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hospitals that demand large sums' is Yono's scripted bait; yakuza link is the hook."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "五島",
+   "addressee": null,
+   "register_level": "stammering",
+   "register_shift": null,
+   "idiom_or_pun": "五万といる = a great many, not literally 50,000",
+   "subtext": "Gotou's moral outrage is a cover for guilt."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "与野",
+   "addressee": "Gotou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flattery: 'someone like you, who rightly waited for a matching donor'. Implicitly contrasts with those who buy a place."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Describes Gotou: a rattled man over-reacts to a face-saving line."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two possibilities: Gotou heard of it somewhere, or took part himself."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dramatic irony: the home he rushes to is the one that burns in S19_04."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,44 @@
+{
+ "summary": "Standing in front of the abandoned Sachisou, eerily quiet. Smoke lines: no time to look for cigarettes, hope to end the case here, wonder what linked Nirasaki and Iwatani. Menu: Surroundings (long unused, ideal for hiding), Door (taped shut vertically; Nirasaki's lot must have forced it), go in (yes: 'Right, let's go!'), exit (going out makes him catch himself in a flash of hesitation, then he charges in; not going out because retreating now would be pointless).",
+ "tone_profile": "Tense, short, determined; a little self-chastising when he wavers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "tense, ominous",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0053",
+   "mood": "resolute",
+   "pacing_hint": "description, then choice outcomes"
+  }
+ ],
+ "invariants": [
+  "0039: the door tape was torn or forced by Nirasaki's men to get in (inference, not certainty).",
+  "0049-0050: choosing to go out makes Jinguji ask himself what he was thinking: a momentary lapse, then back to resolve.",
+  "0007: he hopes to find the link between Nirasaki and Iwatani here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner shock",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He just had the thought of leaving; the flicker of cowardice shocks him."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Going back now would make the trip pointless."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

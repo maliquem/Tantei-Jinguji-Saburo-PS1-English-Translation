@@ -1,0 +1,143 @@
+{
+ "summary": "Narrated by Jinguji (ore). Yan has been deported, which weighs on him. Next morning Yono returns from Narita with the locker contents: Ikegami's unfinished organ-trafficking report, listing three hospitals/institutes. Everyone sees it as unrelated to the smuggling case; Jinguji alone senses it matters. Youko is in the office too.",
+ "tone_profile": "Dry, weary, quietly bitter about Yan; then brisk office scene with Yono's excitement and Youko's soft worry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "heavy, sleepless guilt",
+   "pacing_hint": "slow, reflective; short sentences"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "031",
+   "mood": "neutral look-around descriptions (menu/inspect text)",
+   "pacing_hint": "short, independent boxes by branch"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "053",
+   "mood": "excited reveal, then curiosity",
+   "pacing_hint": "dialogue-driven; Yono eager, Jinguji probing"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "081",
+   "mood": "unease, suspicion that the two cases connect",
+   "pacing_hint": "reflective, trailing questions"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (first person, ore).",
+  "Yan was deported as an illegal resident; Jinguji met him only a few times.",
+  "Yono went to Narita airport with Ikegami's key; the locker held Ikegami's unfinished report, not smuggling material.",
+  "The report title is 'The Hidden Reality of Organ Trafficking' and covers three places: National Organ Transplant Institute, Tsukasa University Hospital, Toua General Hospital.",
+  "Jinguji does not know the hospitals' details but knows they are well known.",
+  "Youko has been told the basics (waste plant, Yan's deportation, the key belonged to an airport locker).",
+  "Yono says Ikegami usually concentrated on one report at a time.",
+  "Jinguji still does not know why Ikegami entrusted him with the key.",
+  "Boxes of different branches are not read in sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yan, who gave information on smuggling and the Okayasu-gumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "deported as an illegal resident, not as a smuggler; Jinguji feels responsible"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Yono (with Ikegami's key, back from Narita)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the office atmosphere",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cheerful mood restored by Yono's news"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分の部屋 = his own room (the inner room of the office)",
+   "subtext": "leaves Yono and Youko excited while he thinks"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite, excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ルポ = reportage manuscript"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Ikegami (busy with the smuggling report)",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks how Ikegami managed two reports at once; Yono answers he wasn't the multitasking type, so it must have been urgent"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "遺稿 = posthumous manuscript",
+   "subtext": "to Yono it is irreplaceable regardless of the case"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mild disappointment, he had hoped for smuggling evidence"
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Ikegami",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "解せん = old/masculine 'I can't make sense of it'",
+   "subtext": "why entrust the key to someone else"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "someone tied to organ trafficking",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "チョッカイを出す = meddle with",
+   "subtext": "speculation: someone wants this manuscript, which explains Ikegami's extreme protectiveness"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "someone (unnamed)",
+   "addressee": "Jinguji",
+   "register_level": "polite, tentative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trailing speculation; line 078 says Jinguji could not leap that far yet"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

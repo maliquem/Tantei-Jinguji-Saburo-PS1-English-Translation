@@ -1,0 +1,69 @@
+{
+ "summary": "Outside the new Italian restaurant Carrozza. Jinguji buys cigarettes, looks at the opening wreaths, and may go in (Masataka and Shouka are inside on a date).",
+ "tone_profile": "Calm street scene with a light, wry touch about the lovers' date.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "relaxed",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0046",
+   "mood": "observant",
+   "pacing_hint": "one image per box"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0043",
+   "mood": "hesitant, considerate",
+   "pacing_hint": "the choice to enter or not, with the date as motive"
+  }
+ ],
+ "invariants": [
+  "Carrozza is newly opened, shows a wreath for the opening; the sign says Italian eatery 'Carrozza' in a cute script.",
+  "Masataka and Shouka are inside on a date (when Jinguji knows).",
+  "Shouka has agreed to come to the office later.",
+  "Jinguji chooses not to disturb the date unless he must."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shinjuku never sleeps, so this spot is precious: it is unusually quiet."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "—",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "噛み付かれかねん = he might bite my head off",
+   "subtext": "Masataka would be furious if he spoils the date."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "野暮な真似 = tactless, unromantic move",
+   "subtext": null
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "イタリアン食堂 = Italian restaurant/eatery",
+   "subtext": "The sign says 'Carrozza'; keep the name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

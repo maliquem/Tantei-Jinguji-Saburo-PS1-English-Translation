@@ -1,0 +1,76 @@
+{
+ "summary": "Kumano narrates, at the lodge area. Jinguji tells Kumano he reads the sketch as Youko's message and that the drawn view is what she saw. Kumano thinks Oomori may be near. Kumano reflects on Jinguji, the lodges with shutters closed, the sky. Item remarks on the dead third missing person.",
+ "tone_profile": "Kumano narrating: old-fashioned, fatherly, a little pompous, with an undertone of gratitude and loneliness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "focused",
+   "pacing_hint": "Kumano asks, Jinguji explains the sketch"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "027",
+   "mood": "reflective",
+   "pacing_hint": "looking at Jinguji and the surroundings; thoughts about Shinjuku"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "050",
+   "mood": "tense",
+   "pacing_hint": "conversation; mustache habit"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "084",
+   "mood": "somber",
+   "pacing_hint": "police notebook and missing-person photo remarks; go outside the lodge"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. 'The sketch' is the landscape from Youko's pass holder; Jinguji reads it as her message from captivity.",
+  "Kumano does not say how many people Oomori holds here.",
+  "Only Jinguji's Mini Cooper is in sight, no other car (021).",
+  "The dead girl is the third missing person, killed by PCD (059-063).",
+  "Lines 031-037 repeat S37_01/032-038 (Jinguji's version): same English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji (the one searching all night)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano knows Jinguji searched alone all night"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I wonder what I am to Jinguji': self-conscious, comic and moved"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "借りばかり = 'always in his debt'; the sentence breaks off: 'for once I would like to…'"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Jinguji's Mini Cooper' is the only car seen, so no 4WD"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

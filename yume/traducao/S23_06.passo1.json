@@ -1,0 +1,28 @@
+{
+ "summary": "Youko in front of the Koma Theater: the small patch of sky between buildings, the theater, a movie billboard. She lets the thought of lonely city and the case weigh on her briefly, then goes back to the hunt.",
+ "tone_profile": "Youko, wistful, slightly lonely, then purposeful.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "090",
+   "mood": "wistful",
+   "pacing_hint": "short observation boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko.",
+  "The Koma Theater has a small theater in the basement too (013)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "映画館 = a place to kill time",
+   "subtext": "She has no time for movies while busy."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

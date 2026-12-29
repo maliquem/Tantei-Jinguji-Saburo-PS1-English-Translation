@@ -1,0 +1,97 @@
+{
+ "summary": "Variant evening scene: Kasumi keeps Jinguji company for two or three drinks and shows no sign of being drunk; she drops the bottle cap while pouring, finds it and apologizes, he finishes the bottle, and he leaves.",
+ "tone_profile": "Warm, light, a touch flirtatious in Kasumi's politeness; Jinguji dry and relaxed.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "easy, amused",
+   "pacing_hint": "short exchanges over drinks"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "015",
+   "mood": "light comedy",
+   "pacing_hint": "small accident with the cap"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "021",
+   "mood": "mellow, quiet",
+   "pacing_hint": "calm exit"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Kasumi is not as weak with alcohol as she claimed; she shows no change of expression.",
+  "The bottle is the one the sisters kept for him, and he empties it.",
+  "Kasumi's joke 'one bottle is not enough for you' and his reply that he does not come for the freebies.",
+  "Line 019-021 are shared with S09_18."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not as weak as she said': this contradicts her earlier refusals in S09_16; keep it plain"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is impressed that his face never changes while drinking"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe I'm the one who's drunk': she dropped the bottle cap, joking at herself"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She opened the cap to pour into his glass and dropped it on the floor"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll finish it anyway, no cap needed'"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bottle the sisters had kept for him"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had almost settled in for good; 'rose from the stool'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

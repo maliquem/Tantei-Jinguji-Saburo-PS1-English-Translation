@@ -1,0 +1,89 @@
+{
+ "summary": "At the Times Square travel goods counter, a clerk remembered Shouka's talk and gave two hints to her destination: the flight takes ten hours or more, and the climate there is still chilly in late April to early May. Jinguji cannot yet name the country.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "reflective",
+   "pacing_hint": "set-up"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0021",
+   "mood": "testing his memory",
+   "pacing_hint": "hint one: flight time"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0029",
+   "mood": "testing his memory",
+   "pacing_hint": "hint two: climate"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0031",
+   "mood": "summing up",
+   "pacing_hint": "what the hints give"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0045",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Masataka mentioned that Shouka bought travel supplies at Times Square (a Shinjuku shop). The clerk remembered her and the conversation; two hints about her destination came from what Shouka told the clerk (0004).",
+  "Hint one: the flight time to the destination (right; wrong: flag colors, official language, travel cost). Jinguji had not known Shouka herself knew it (0010). The time: ten hours or more (right; wrong: three hours or less, eighteen hours or more). This rules out nearby countries (0018); she had been told only the flight time (0020).",
+  "Hint two: the climate of the destination (right; wrong: currency, time difference, legends). Shouka said (the clerk reports): 'In that country it's said it can still be chilly at this time of year' (0027). In the original, a time difference hint is mentioned elsewhere; do not reconcile the two.",
+  "Summary of what the clerk's account tells him: the country is 'more than ten hours by plane from Japan and still chilly from late April to early May' (0030). Not enough to fix the country yet; keep it in mind.",
+  "Do not name any country; the destination stays open.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji, on what Masataka said",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タイムズスクエア = the Times Square store in Shinjuku",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had not known Shouka herself knew the flight time; 所用時間 = the time required."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Shouka, as reported by the clerk",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "…そうだ = hearsay, 'she is said to have said'",
+   "subtext": "Quoted twice: Shouka's words relayed by the clerk; keep the quotation layering."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "the clerk's information",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nested quote: the two hints combined into one description of the destination."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

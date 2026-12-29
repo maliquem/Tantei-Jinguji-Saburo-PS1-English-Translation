@@ -1,0 +1,54 @@
+{
+ "summary": "The bike parking area beside a school building, where Jinguji used to look for Kawashima. Now Kawashima is dead; he sees no one he knows, thinks about Kawashima's parents, wonders where else to look, and repeats the same reasoning about Masuda, Fujisawa, Oomori and the gate man.",
+ "tone_profile": "Jinguji dry, a touch of pity for Kawashima; the usual restlessness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "032",
+   "mood": "hollow, restless",
+   "pacing_hint": "short looks"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "135",
+   "mood": "methodical",
+   "pacing_hint": "repeating thoughts; keep them tight"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense.",
+  "Kawashima is dead (023, 031); this was where Jinguji met him; bad memories (004).",
+  "Fujisawa and Masuda, Oomori, the gate man: same as S20_11/S20_12.",
+  "'She' in 'she said Professor Fujisawa' is Masuda."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he came here many times looking for Kawashima"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "親不孝 = undutiful to one's parents",
+   "subtext": "'he too had parents who raised him'; blunt pity, not blame"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "猫の子一匹 = not even a stray cat",
+   "subtext": "no known face nor anyone at all"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

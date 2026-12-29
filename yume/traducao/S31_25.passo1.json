@@ -1,0 +1,86 @@
+{
+ "summary": "Youko has slipped out of the locked room and is in the living room of the house. She finds a phone, hears Oomori coming back, and must hide while thinking whether to search for her bag with the cell phone. Footsteps close in; she chooses between the kitchen and the bedroom.",
+ "tone_profile": "Youko narrating: panicked, quick, whispered inner thoughts; short exclamations, self-steadying.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "tense, hopeful then alarmed",
+   "pacing_hint": "short; a phone found, a sound heard"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "029",
+   "mood": "urgent",
+   "pacing_hint": "each hair-brushing beat is a quick thought"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "065",
+   "mood": "fear, forced calm",
+   "pacing_hint": "footsteps approach; slow dread, then a decision"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; Oomori is the pursuer, the police are expected but not here, no one else is in the room.",
+  "Her bag with the cell phone was taken (S31_24); she wonders if the house phone can reach the police or Jinguji.",
+  "Do not say who the girls are or how many she freed; this block does not say."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "隔離室 = the isolation room, the room where she and the girls were kept",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = Jinguji (the boss); 警察や先生 = police or the Boss"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やり過ごす = let her pass without being found",
+   "subtext": null
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "申し訳が立たない",
+   "subtext": "先生 = Jinguji; she would be ashamed before him if she were caught and injected"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "slow walk as if enjoying the hunt"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キッチンヘ: katakana ヘ typo for へ",
+   "subtext": "translate as 'toward the kitchen'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

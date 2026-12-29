@@ -1,0 +1,92 @@
+{
+ "summary": "Inside Maruoki Trading's reception: nobody at the desk; he phones for someone from sales and speaks to Makioka, a tired salesman. Makioka's talk about Iwatani gives Jinguji the beginnings of an idea, tied to a photographed woman and 'Mucchan'.",
+ "tone_profile": "Dry; Makioka is polite, tired, self-pitying and ironic when annoyed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0051",
+   "mood": "quiet",
+   "pacing_hint": "empty reception, smoking lines, menu boxes, deduction trigger"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0072",
+   "mood": "neutral",
+   "pacing_hint": "inside, reception, exit, phone"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0119",
+   "mood": "tired, polite",
+   "pacing_hint": "Makioka appears and talks"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000/0001-0002: reception is empty; he must phone upstairs; Makioka is probably upstairs.",
+  "0009-0011 and 0019-0021: after learning from Makioka, he wants to look into Mutsumi next and goes to her building in Nishi-Shinjuku.",
+  "0047-0048: what Makioka said sets his brain going; he sorts his thoughts on the spot. The story's content is not here; do not invent it.",
+  "0074-0078: first call, he asks for anyone from sales; a slightly plump man hurries over and later introduces himself as Makioka (0100).",
+  "0092-0095: second state, Makioka is annoyed at being called again; 'since I'm such a slacker anyway, I have time' is irony, not literal.",
+  "0113-0115, 0117-0118: Jinguji's thoughts; these lines carry the speaker plate '神宮寺' but no quotation marks; render them as thought, without quotes.",
+  "0114: 'the woman in the photograph' and 'Mucchan' are two distinct items he is linking; do not merge or explain.",
+  "0116 and 0119: Makioka has left; the earlier talk mattered more (0116); there was more he wanted to ask (0119)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0077",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the plump man is the employee who is Makioka"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Makioka",
+   "addressee": "Jinguji",
+   "register_level": "polite, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "どうせ私は不真面目に仕事してますから = 'I'm a slacker anyway'",
+   "subtext": "he is still angry from the earlier talk"
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the contrast with Iwatani: Makioka looks life-weary, Iwatani looks sharp"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Makioka",
+   "addressee": "Jinguji",
+   "register_level": "polite business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Makioka",
+   "addressee": "Jinguji",
+   "register_level": "self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "私なんかでよろしければね = 'if someone like me will do'",
+   "subtext": null
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plate says Jinguji but it is narration"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

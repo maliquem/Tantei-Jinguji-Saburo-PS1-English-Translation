@@ -1,0 +1,69 @@
+{
+ "summary": "Youko and Miki walk through a classroom building. Classes are in session behind heavy doors; the corridor is empty and clean. Miki, who failed her entrance exams this year, listens to the lecture sounds with mixed feelings. Miki wonders aloud if her sister will come back; Youko says that if she does not they will find her. Youko thinks back to her own college days and wonders about Yuka's.",
+ "tone_profile": "Youko narrating: gentle, nostalgic, protective of Miki. Miki is subdued, then brave.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "quiet, curious",
+   "pacing_hint": "empty corridor, muffled lecture"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "066",
+   "mood": "soft, worried",
+   "pacing_hint": "short exchanges; nostalgia"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "098",
+   "mood": "neutral",
+   "pacing_hint": "items and where-to-go choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Miki failed the university entrance exams this year and is a cram-school student; she says she will pass next year.",
+  "先生 in 021 and 062 means a lecturer or teacher, NOT Jinguji: the muffled voice behind the door is the person teaching, and 'the next class's teacher' comes in apologetically. Elsewhere in the block 先生 is not used.",
+  "The bulletin board, the library and the lab are choices; the classrooms are where they are now.",
+  "Yuka's college years: Youko only wonders whether Yuka spent them in this building. Do not state it as fact."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = the lecturer teaching the class (muffled voice), not Jinguji."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "worried, polite",
+   "register_shift": "姉 = 'my sister'",
+   "idiom_or_pun": null,
+   "subtext": "Her worry breaks through. Youko answers: if she does not come back, we will find her."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = the teacher of the next class, who would come in 'apologetically' while the girls chatted. Not Jinguji."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko wonders if Yuka spent her student days in this building; it is a guess about Yuka's popularity and brightness."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,79 @@
+{
+ "summary": "Miki and Youko walk out of the office at night in Kabukicho's edge toward Miki's home to find the cruiser photo. Miki watches Youko, checks the office window, looks at the lit antique shop, and wonders at being scared of her own residential street. Back-and-forth dialogue is brief; Youko is kind. Choices: Shinjuku West Exit, In Front of Alta, back to the office.",
+ "tone_profile": "Miki's youthful, chatty narration, lightly funny; Youko quiet and tender.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "night street, watchful and fond",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "051",
+   "mood": "small talk and worry",
+   "pacing_hint": "easy"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "096",
+   "mood": "determination and choices",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. They are going to Miki's house (Yuka's room) to look for the cruiser photo; Miki has been walking this route for days (053).",
+  "Miki fears Yuka's room is still ransacked; she tells Youko not to be shocked.",
+  "Same address forms as S30_00: Youko / Miki; 'my sister'.",
+  "046: Miki came back to the office because of the locks; 'the office is fine' (Youko 048).",
+  "Item notebook and choices are already translated; do not alter."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "With Youko beside her any weirdo is handled: her glare is formidable."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "疫病神 = bringer of bad luck / jinx",
+   "subtext": "If a burglar hit the office she would feel like a jinx."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her neighborhood is residential and just as scary at 8 p.m. as at 3 a.m."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "the antique shop",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "持ち味を生かす",
+   "subtext": "'Shows off its charm best at night.' Antique clocks and music boxes (オルゴール) in the window."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Excuse for coming back: worried about locking up. Youko answers with silence, then kind reassurance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,102 @@
+{
+ "summary": "Character files of Alfred Bauer (federal police smuggling investigator) and the rescue dog Tess.",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0026",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Alfred Bauer: 49, Nov 18, type O, Federal Police smuggling investigator. Tess: 3, Aug 31, blood type unknown (？型).",
+  "Alfred: born and raised in Vienna; met his wife Anna there; devoted when she fell ill and cried only at the grave after the funeral; cheerful father who loves his children for two parents; took time off when Fritz refused school; his catchphrase is that his kids are growing up and often help him; until three years ago in the Federal Police crime division on murder cases, then requested a transfer in anger at rising gun and drug smuggling; relentless on the job, already shut down several smuggling routes and been commended several times, and means to keep going until smuggling is wiped out.",
+  "Tess: born at a private rescue-dog center, both parents pedigree German shepherds; met Charlotte, then a trainee, in the puppy yard three months after birth; always an excellent trainee; three official call-outs, each with a notable result; once located ten people given up for dead inside a building buried by a landslide, all rescued; made the news and she and Charlotte received a state commendation; at home a good family member and Fritz's playmate; a baby who craves family when not training."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "連邦警察密輸取締官: the glossary gives 'customs investigator'; the voice file says federal police smuggling officer"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熱々カップル: a passionate couple admired by everyone"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "涙を見せなかった: he did not cry in front of the children, only later at the grave"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "口癖: a verbal habit; keep it as a set remark"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自ら配置転換を願い出た: he asked for the transfer himself"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "鬼といわれるほどの強い執着心: called a demon for his tenacity on a case"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Tess",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "？型: blood type unknown, a joke; keep the question mark"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

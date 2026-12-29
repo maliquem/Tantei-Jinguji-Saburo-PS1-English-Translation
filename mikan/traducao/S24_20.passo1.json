@@ -1,0 +1,48 @@
+{
+ "summary": "Narrator: Jinguji (ore), 'we' collected the soil samples. The Murson workers at the industrial waste plant get deportation orders, the plant is shut down and searched. The soil sample test sheet from Yodobashi Police Station is damning: dozens of carcinogens, organophosphates, PCBs; cancer rate over 200 times normal. Okayasu and his men stopped treating workers as human.",
+ "tone_profile": "Cold, angry; report language in the quoted comment.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "cold anger",
+   "pacing_hint": "steady; lab quote is slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; the samples were taken by Jinguji and company ('we').",
+  "Lab comment (005-006) is the written test report quoted in 『 』: substances in the soil can seriously harm the human body; long-term cancer rate over 200 times normal.",
+  "Murson workers are deported; plant halted and searched.",
+  "Box 008 is filler."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "toxic substances detected",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Dozens of carcinogens, plus organophosphates and PCBs.'"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "written test comment",
+   "addressee": null,
+   "register_level": "formal written",
+   "register_shift": null,
+   "idiom_or_pun": "『』 = quoted text of the report",
+   "subtext": "Not speech; box continues in 006 (quote over two boxes)."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Okayasu and his men",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "食い物にする = prey on, exploit",
+   "subtext": "Beyond exploiting, they stopped treating workers as human."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

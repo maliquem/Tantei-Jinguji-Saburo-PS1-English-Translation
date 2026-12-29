@@ -1,0 +1,121 @@
+{
+ "summary": "Jinguji in his private room behind the office, in several versions: just entering, waking up, and (late in the game) waking after Masataka has left. Smoke lines, an out-of-cigarettes branch, then look/talk menus for the room, desk, bookshelf, window and the way to the office.",
+ "tone_profile": "Dry, solitary, comfortable; self-mocking about his habits. Quiet interior narration; only Youko's voice from the next room.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "drowsy, homely",
+   "pacing_hint": "slow, short lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0034",
+   "mood": "lazy morning; Youko's voice breaks in",
+   "pacing_hint": "slow, then a quick phone beat"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0071",
+   "mood": "smoke habit, routine",
+   "pacing_hint": "short, repeated formula"
+  },
+  {
+   "start_line_id": "0085",
+   "end_line_id": "0116",
+   "mood": "reflective object descriptions",
+   "pacing_hint": "unhurried"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; past tense for narration.",
+  "In the late-game versions Masataka has already left (0018, 0026); Youko answers the phone and says Masataka is calling Jinguji (0030-0032).",
+  "0010/0016/0024: the coffee smell is unusual; do not say who made it.",
+  "His cigarette stock in the private room is also out in that branch; the office still has some (0036-0039).",
+  "Menu names fixed: Private Room, Office, Desk, Bookshelf, Window, Room."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fell asleep without noticing; Youko will scold him (not happening yet)."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "unclear: whoever brewed it",
+   "addressee": "himself",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "いつもと違う = different from the usual",
+   "subtext": "Hints at someone other than Youko or a different brew; keep it open."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The quiet is felt as an absence after Masataka's stay; wistful, not sad."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "ゴロゴロ = lazing in bed, neither up nor asleep",
+   "subtext": "Playful, self-indulgent."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone bell is called 'rude' and the sentence breaks off; Youko's voice answers."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Youko (voice from the office)",
+   "addressee": "caller",
+   "register_level": "polite business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fixed agency greeting; she is out of sight."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Youko (voice)",
+   "addressee": "Jinguji",
+   "register_level": "polite, gently scolding",
+   "register_shift": "Boss (先生)",
+   "idiom_or_pun": null,
+   "subtext": "She rouses him because Masataka wants him."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず戻る: avoid 'for now'",
+   "subtext": "He goes back to the office because there is no reason to stay."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "モグラかコウモリ = a mole or a bat",
+   "subtext": "Self-mockery: lives like a creature of the dark."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

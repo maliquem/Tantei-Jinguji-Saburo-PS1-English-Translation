@@ -1,0 +1,1094 @@
+{
+ "summary": "Final morning of the Sachiko search (day 3), a non-linear hub scene in the office. Jinguji decides what Youko does today (many conditional versions depending on leads found: Sachiko's flat in Okubo, Lily/Carrozza, Matsuoka, Kaede/Mutsumi, landlady Yuzawa, hostess bars, Mrs. Suda). Kuma (Inspector Kumano) phones: a friendly call, a drink tonight at their usual place after Jinguji's client visit. Iwatani, Masataka's supervisor at Yuuwa Trading, phones, then visits the office out of concern for Masataka; Masataka is overjoyed, reveals his girlfriend Shouka Matsuzawa, and Iwatani reacts to the name. Shouka arrives with the stray kitten found yesterday; she and Masataka are taking it to Kaede (Mutsumi Ichikawa) and Jinguji will come along to interview Mutsumi. Branches cover looking at people, petting the kitten, notebook, save, leaving.",
+ "tone_profile": "Dry first-person Jinguji, wry and fond; Masataka loud, sloppy-polite, comic; Youko warm, gently teasing; Iwatani courteous, composed, kind and reliable on the surface; Kuma fatherly and chuckling; Shouka soft and bright. Light domestic comedy with an undercurrent of the case; no menace stated anywhere.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "hurried, comic",
+   "pacing_hint": "Masataka's shout, a phone ringing unanswered; quick"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0046",
+   "mood": "wry, musing",
+   "pacing_hint": "short smoking monologues, each its own branch; trail off"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0060",
+   "mood": "neutral",
+   "pacing_hint": "menu items and one-line descriptions"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0239",
+   "mood": "businesslike, trusting",
+   "pacing_hint": "Jinguji's orders to Youko; many near-identical variants; short sentences, easy tone"
+  },
+  {
+   "start_line_id": "0240",
+   "end_line_id": "0250",
+   "mood": "neutral, quiet",
+   "pacing_hint": "save prompt and room description; branch lines about the phone"
+  },
+  {
+   "start_line_id": "0251",
+   "end_line_id": "0264",
+   "mood": "warm, relaxed",
+   "pacing_hint": "Kuma's call: old friends, banter, chuckle"
+  },
+  {
+   "start_line_id": "0265",
+   "end_line_id": "0304",
+   "mood": "polite, slightly puzzled",
+   "pacing_hint": "Iwatani's call: formal telephone manners, Jinguji surprised and curious"
+  },
+  {
+   "start_line_id": "0305",
+   "end_line_id": "0354",
+   "mood": "comic, affectionate",
+   "pacing_hint": "Masataka's reaction to the call; his wheedling to have Iwatani invited; Youko arrives"
+  },
+  {
+   "start_line_id": "0355",
+   "end_line_id": "0394",
+   "mood": "observational, teasing",
+   "pacing_hint": "Jinguji watching Masataka and Iwatani; Masataka announces his girlfriend"
+  },
+  {
+   "start_line_id": "0395",
+   "end_line_id": "0482",
+   "mood": "cheerful, domestic",
+   "pacing_hint": "cat, Shouka's arrival, plans to see Kaede, leaving together"
+  },
+  {
+   "start_line_id": "0483",
+   "end_line_id": "0530",
+   "mood": "warm, brisk",
+   "pacing_hint": "Youko and the Kuma call; Iwatani knocks"
+  },
+  {
+   "start_line_id": "0531",
+   "end_line_id": "0601",
+   "mood": "polite, brisk, lightly comic",
+   "pacing_hint": "Iwatani's short visit; formal on the surface with Jinguji, rough-friendly with Masataka; leaves for a meeting"
+  },
+  {
+   "start_line_id": "0602",
+   "end_line_id": "0654",
+   "mood": "gentle, reflective",
+   "pacing_hint": "Shouka looked at and questioned; invitation to Mutsumi's"
+  },
+  {
+   "start_line_id": "0655",
+   "end_line_id": "0682",
+   "mood": "tender, light",
+   "pacing_hint": "kitten looking and petting"
+  },
+  {
+   "start_line_id": "0683",
+   "end_line_id": "0701",
+   "mood": "neutral",
+   "pacing_hint": "door and private room choices"
+  }
+ ],
+ "invariants": [
+  "Setting: the office, the morning of the last day of the three-day search for Sachiko Suda (per 0012). Narration is Jinguji, past tense; the 'Masataka is staying' arc is ongoing.",
+  "Original contradiction to keep: 0012 calls today the last day of the search while 0245 says Masataka's stay ends tomorrow. Different branches; do not harmonize.",
+  "The kitten was picked up by Masataka and Shouka yesterday and left overnight at the office; they are taking it to Kaede today so she can find an owner.",
+  "Kaede is the work name of Mutsumi Ichikawa (市川睦美), a hostess and Sachiko's friend; Shouka (not Jinguji) knows her. Jinguji has asked Shouka to arrange an introduction; he will go with Shouka and Masataka.",
+  "Iwatani is Masataka's supervisor (主任) in International Planning at Yuuwa Trading; he phoned Masataka's cell yesterday at this hour and Jinguji overheard his name. Masataka's other boss is Section Chief Serizawa.",
+  "Iwatani claims he learned the office location from Masataka yesterday; Masataka then says he wonders how the company knew where he was, and Jinguji says 'you told him yourself'. Leave this unresolved and keep Iwatani's slight stumble at 0290.",
+  "Iwatani reacts to the name Shouka Matsuzawa (0378) and says only that it is an unusual name. Do not state or hint that he knows her or that anything is wrong. Likewise 0560-0561 ('another face') stay as vague as the Japanese.",
+  "Jinguji tells Iwatani nothing about the case. Masataka's remark about classical music breaks off at 0423 ('Actually, I...'); do not complete it.",
+  "Kuma phones for a drink tonight at their usual place; Jinguji has a client coming tonight, so they will meet after. Youko asks about it at 0529-0530.",
+  "Names: Jinguji says 'Mrs. Suda' elsewhere; Masataka calls him Mr. Jinguji; Masataka and Shouka call Youko 'Youko'; Youko calls Masataka 'Masataka' and Shouka 'Shouka' (ちゃん, 祥香ちゃん); Iwatani calls Masataka by name and Jinguji's office staff politely.",
+  "The two-box 'Of course.' / 'Understood?' etc. Youko replies are the same sentence in every branch; keep them identical.",
+  "Shouka lost her family at sea; nothing in this scene mentions it. Do not add."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Masataka (shouting from the office)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His voice is what wakes Jinguji: 0001 narrates being woken by it."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, tumbling",
+   "register_shift": null,
+   "idiom_or_pun": "出なかったら切れちゃった = it hung up when nobody answered",
+   "subtext": "Masataka reports a missed call from earlier."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "取っちゃマズイ = should not pick it up (he is a guest, not staff)",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煙草はないだろう = 'smoking is not on the cards'",
+   "subtext": "Kuma's call is ringing; smoking now would be rude."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最終日",
+   "subtext": "Last of the three days promised to Mrs. Suda; see invariant about the contradiction with 0245."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無駄かもしれないが",
+   "subtext": "He is aware of the poor odds but will check her flat again."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka and Shouka are also going to Mutsumi's; Jinguji wants to avoid arriving at the same time, so mind the timing."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject is Iwatani (teasing out his phone manner vs. in person); Jinguji praises the man's soft manners and sense."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "顔から笑みが消える事がない",
+   "subtext": "The man Masataka adores is Iwatani; 0044 also: even Masataka has someone who cares this much, so Jinguji needn't worry."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "分担 = dividing the work",
+   "subtext": null
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, authoritative",
+   "register_shift": null,
+   "idiom_or_pun": "君 = familiar 'you' to a subordinate; 好きなように = however you see fit",
+   "subtext": null
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "危険がある場合だけは = only when there is danger; 連絡 = call me",
+   "subtext": null
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちょうど半分 = fifty-fifty",
+   "subtext": "The address is a year old, so about even odds she still lives there."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "女性の方が警戒されずに済む",
+   "subtext": "A woman is less likely to put a resident on guard than he is."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リリー = the bar Lily; Sachiko worked there before",
+   "subtext": "Only known fact is that it was by the East Exit."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かえで = Kaede (Mutsumi's work name)",
+   "subtext": "Shouka mentioned Kaede; real name Mutsumi Ichikawa."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リリーの後にできた = opened where Lily used to be",
+   "subtext": "Carrozza replaced Lily in the same place."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Matsuoka's character is unknown to Jinguji; he warns her to leave at once if it feels risky."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明日で最後",
+   "subtext": "Masataka's three days end tomorrow; contradicts the 'last day' of the search, keep as written."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar, old-fashioned, fatherly",
+   "register_shift": "Kuma says 君 and ワシ",
+   "idiom_or_pun": "ホッホッホ = his chuckle (Santa-like)",
+   "subtext": null
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "時間が空きそう = a gap in his schedule",
+   "subtext": "He wants to meet after a long time."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "祈っとってくれよ = 'keep your fingers crossed that no sudden case comes in'",
+   "subtext": null
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Iwatani (on the phone)",
+   "addressee": "Jinguji",
+   "register_level": "formal business",
+   "register_shift": null,
+   "idiom_or_pun": "主任 = supervisor / section leader; 国際企画部 = International Planning",
+   "subtext": "He gives his full title and company as a formal introduction."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Iwatani",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": "talks to Jinguji with 八木 (surname)",
+   "idiom_or_pun": "お世話になっている = 'the one you are looking after'",
+   "subtext": "Calls Masataka by surname with an outsider, by given name later in private."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yesterday's call to Masataka's cell is the one in which the name Iwatani was overheard."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Iwatani",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "保護者という訳でもないんですが = 'I'm not his guardian exactly, but...'",
+   "subtext": "He explains why he wants to call in person."
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Jinguji",
+   "addressee": "Iwatani",
+   "register_level": "polite, reserved",
+   "register_shift": null,
+   "idiom_or_pun": "大した扱いをしている訳じゃない = 'we're not giving him any special treatment'",
+   "subtext": null
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Jinguji",
+   "addressee": "Iwatani",
+   "register_level": "polite",
+   "register_shift": "sharper than usual",
+   "idiom_or_pun": null,
+   "subtext": "A quick check: how does he know the office location? Iwatani answers with a small hesitation (0290)."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "几帳面 = meticulous, punctilious",
+   "subtext": "Mildly amused and exasperated that a senior comes to greet for a junior."
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "—",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Target menu 'Masataka'; the verb branches below are conversations the player can reach in any order."
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "sloppy-polite",
+   "register_shift": "panics",
+   "idiom_or_pun": "げっ = 'Yikes'",
+   "subtext": "Realizes the company called the detective's office and wonders how it knew where he was."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "お前が言ったんだろう = 'you must have told them yourself'",
+   "subtext": "Jinguji assumes Masataka mentioned the office; he does not know."
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "sloppy-polite",
+   "register_shift": null,
+   "idiom_or_pun": "なーんでオレに替わってくれないんすか = 'why didn't you put me on?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "少しは恥ずかしく思えよ = 'show some shame'",
+   "subtext": null
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一堂に会す = all of us in one room",
+   "subtext": "Excited about Jinguji and Iwatani meeting."
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "貧乏揺すり = jiggling his leg",
+   "subtext": null
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "先輩に挨拶の電話を入れさせる = making his senior call to apologize on his behalf",
+   "subtext": null
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "元気かなー = 'wonder how he's doing', as if long separated though only a day or two",
+   "subtext": "Comic exaggeration of missing him."
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Narration (labeled 正隆)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Label is a script slip: this is narration, not Masataka speaking."
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Masataka",
+   "addressee": "Youko",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "待ってましたよ〜 = 'I've been waiting for you!'",
+   "subtext": "Greeting meant for the person at the door; Youko arrives."
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Since Iwatani came, Masataka's face has relaxed; Jinguji reads this as relief from earlier tension."
+  },
+  {
+   "line_id": "0373",
+   "resolved_subject": "Masataka",
+   "addressee": "Iwatani",
+   "register_level": "casual with a senior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Announcing he has a girlfriend."
+  },
+  {
+   "line_id": "0374",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": "friendly, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "やる事やってる = 'getting things done' (said with a wink)",
+   "subtext": "Good-natured tease; not a sexual claim."
+  },
+  {
+   "line_id": "0375",
+   "resolved_subject": "Masataka",
+   "addressee": "Iwatani",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そんな訳じゃない = 'it's not like that'",
+   "subtext": null
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Iwatani",
+   "addressee": "(thinking aloud)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A pause on the name Matsuzawa Shouka; Jinguji asks if he knows her and Iwatani says no. Keep the pause, add nothing."
+  },
+  {
+   "line_id": "0380",
+   "resolved_subject": "Iwatani",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "変わった名前だな = 'unusual name'",
+   "subtext": null
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "春が来たな = 'spring has come for you'",
+   "subtext": "Idiom for a first love; it is late April."
+  },
+  {
+   "line_id": "0391",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目配せ = exchanging glances",
+   "subtext": null
+  },
+  {
+   "line_id": "0410",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "猫 = the kitten; 祥香といえば = 'speaking of Shouka'",
+   "subtext": "Reminding them to take the kitten along."
+  },
+  {
+   "line_id": "0412",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "のろける = gush about one's sweetheart",
+   "subtext": null
+  },
+  {
+   "line_id": "0421",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "文化センター = the cultural center",
+   "subtext": "He plans a date at a classical concert."
+  },
+  {
+   "line_id": "0423",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Breaks off ('Actually I, even I...'): leave it hanging; do not mention the flute."
+  },
+  {
+   "line_id": "0428",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "お前の家か = 'is this your house?'",
+   "subtext": "Joke that Masataka invites Shouka in as if he lived there."
+  },
+  {
+   "line_id": "0430",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was told the office would be fine for the kitten."
+  },
+  {
+   "line_id": "0432",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "一晩隠し通せば大丈夫",
+   "subtext": "Jinguji suggests Masataka thought the kitten would be okay if it went unnoticed overnight; the comedy is that he didn't ask."
+  },
+  {
+   "line_id": "0437",
+   "resolved_subject": "Shouka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "変なのお = 'you're being weird'",
+   "subtext": null
+  },
+  {
+   "line_id": "0448",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Permission for the kitten to be let out."
+  },
+  {
+   "line_id": "0455",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "やきもち = jealousy",
+   "subtext": "Masataka is impatient because Jinguji will talk privately with Shouka."
+  },
+  {
+   "line_id": "0458",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "かえで姉さん = 'big sister Kaede' (affectionate)",
+   "subtext": "The person they will visit is Kaede. Use 'Kaede'; no -san."
+  },
+  {
+   "line_id": "0462",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka and Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "君達 / お前達 = the two of you",
+   "subtext": null
+  },
+  {
+   "line_id": "0465",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "用意 = preparation to go",
+   "subtext": "Will Jinguji be ready to go along?"
+  },
+  {
+   "line_id": "0466",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka and Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今日の指示 = today's assignments",
+   "subtext": "He still must give Youko her orders."
+  },
+  {
+   "line_id": "0482",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かえでこと市川睦美 = Mutsumi Ichikawa, known as Kaede",
+   "subtext": null
+  },
+  {
+   "line_id": "0487",
+   "resolved_subject": "Masataka",
+   "addressee": "Youko",
+   "register_level": "sloppy-polite",
+   "register_shift": null,
+   "idiom_or_pun": "ナイス・ガイ = 'a really nice guy' (katakana English)",
+   "subtext": null
+  },
+  {
+   "line_id": "0491",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "面倒見のいい = looks after people",
+   "subtext": null
+  },
+  {
+   "line_id": "0493",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ほっとけない気持ち = can't leave him alone",
+   "subtext": null
+  },
+  {
+   "line_id": "0499",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wondering whether Masataka answers the phone the same way at work."
+  },
+  {
+   "line_id": "0503",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "uses 先生 = Boss",
+   "idiom_or_pun": null,
+   "subtext": "Youko addresses him as Boss, calls Kuma 'Mr./Inspector Kumano'."
+  },
+  {
+   "line_id": "0505",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma = 熊野参造, veteran inspector (警部) in Criminal Investigations at Yodobashi Police Station; a drinking buddy."
+  },
+  {
+   "line_id": "0520",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お留守だと言いましょうか = 'shall I say you're out?'",
+   "subtext": "She thinks he is avoiding the call."
+  },
+  {
+   "line_id": "0527",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "年がいった = 'older, sounded elderly'",
+   "subtext": null
+  },
+  {
+   "line_id": "0528",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A joke at Kuma's expense."
+  },
+  {
+   "line_id": "0533",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The visitor is Iwatani: suit, serious, young man."
+  },
+  {
+   "line_id": "0535",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": "rough-friendly senior",
+   "register_shift": null,
+   "idiom_or_pun": "何がいらっしゃいだ = 'what's with the welcome'",
+   "subtext": "Then switches to polite speech for Jinguji (0536)."
+  },
+  {
+   "line_id": "0540",
+   "resolved_subject": "Iwatani",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お構いなく = please don't trouble yourself; 通勤の途中",
+   "subtext": "On his way to work."
+  },
+  {
+   "line_id": "0541",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん = Shouka",
+   "subtext": null
+  },
+  {
+   "line_id": "0545",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko stays silent during interviews."
+  },
+  {
+   "line_id": "0549",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飼いましょうよ = 'let's keep one'",
+   "subtext": null
+  },
+  {
+   "line_id": "0560",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "切れ者 = sharp, capable",
+   "subtext": "Impression only; do not make it ominous."
+  },
+  {
+   "line_id": "0561",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "別の顔を持っている = has another face",
+   "subtext": "Said of any capable businessman; keep exactly as vague."
+  },
+  {
+   "line_id": "0564",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders whether Iwatani had heard the name Shouka before."
+  },
+  {
+   "line_id": "0567",
+   "resolved_subject": "Iwatani",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "ご挨拶と言いつつ = 'under the pretext of a greeting'",
+   "subtext": null
+  },
+  {
+   "line_id": "0569",
+   "resolved_subject": "Masataka",
+   "addressee": "Iwatani",
+   "register_level": "cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "さみしいんでしょう = 'you miss me'",
+   "subtext": null
+  },
+  {
+   "line_id": "0570",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "うるさいのがいないと = 'when the noisy one is missing'",
+   "subtext": "Rough-affectionate."
+  },
+  {
+   "line_id": "0572",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつもの調子 = 'your usual act'",
+   "subtext": null
+  },
+  {
+   "line_id": "0575",
+   "resolved_subject": "Jinguji",
+   "addressee": "Iwatani",
+   "register_level": "polite, modest",
+   "register_shift": null,
+   "idiom_or_pun": "ただ寝る所を提供しているだけ",
+   "subtext": "I only give him a place to sleep."
+  },
+  {
+   "line_id": "0576",
+   "resolved_subject": "Jinguji",
+   "addressee": "Iwatani",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "突っ込んだ話で恐縮ですが = 'forgive me for prying'",
+   "subtext": null
+  },
+  {
+   "line_id": "0577",
+   "resolved_subject": "Masataka",
+   "addressee": "Iwatani",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "課長 = section chief (Serizawa)",
+   "subtext": "Chief Serizawa is the boss over both of them."
+  },
+  {
+   "line_id": "0579",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": "rough-friendly",
+   "register_shift": null,
+   "idiom_or_pun": "俺は知らないぞ = 'don't ask me'",
+   "subtext": "Drops formal 私 for 俺 with Masataka."
+  },
+  {
+   "line_id": "0582",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The chief let Iwatani come in an hour later than usual."
+  },
+  {
+   "line_id": "0585",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "主任 = section supervisor",
+   "subtext": "Iwatani is trusted by the chief."
+  },
+  {
+   "line_id": "0586",
+   "resolved_subject": "Jinguji",
+   "addressee": "Iwatani",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お守り = babysitting",
+   "subtext": null
+  },
+  {
+   "line_id": "0589",
+   "resolved_subject": "Masataka",
+   "addressee": "Iwatani",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遊んでくれる人 = someone to hang out/clown around with",
+   "subtext": null
+  },
+  {
+   "line_id": "0590",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": "rough-friendly",
+   "register_shift": null,
+   "idiom_or_pun": "遊びに行ってる訳じゃない = 'you're not at work to play'",
+   "subtext": null
+  },
+  {
+   "line_id": "0591",
+   "resolved_subject": "Iwatani",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A flat office life; Masataka is a stimulus."
+  },
+  {
+   "line_id": "0594",
+   "resolved_subject": "Youko (offstage)",
+   "addressee": "Iwatani",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Coffee is ready; he declines."
+  },
+  {
+   "line_id": "0597",
+   "resolved_subject": "Iwatani",
+   "addressee": "Masataka",
+   "register_level": "rough-friendly",
+   "register_shift": null,
+   "idiom_or_pun": "早く自分の家に帰れよ = 'go home soon'",
+   "subtext": null
+  },
+  {
+   "line_id": "0603",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouka quiet on the surface, strong when she talks."
+  },
+  {
+   "line_id": "0604",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fragile air; hard to believe she is a hostess."
+  },
+  {
+   "line_id": "0606",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She leads Masataka; he hasn't grown up much."
+  },
+  {
+   "line_id": "0608",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants to question her about Sachiko and Mutsumi."
+  },
+  {
+   "line_id": "0617",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "かえで姉さん",
+   "subtext": "Invites him to come to Kaede; she can introduce him."
+  },
+  {
+   "line_id": "0621",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紹介 = introduction",
+   "subtext": null
+  },
+  {
+   "line_id": "0625",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka and Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "君達 = you two",
+   "subtext": null
+  },
+  {
+   "line_id": "0640",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "先輩 = Shouka's senior Kaede, not Iwatani",
+   "subtext": "Masataka's 先輩 at 0642 means Kaede."
+  },
+  {
+   "line_id": "0642",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "先輩待たせてるんだろ",
+   "subtext": "Refers to Kaede who is waiting."
+  },
+  {
+   "line_id": "0658",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kitten dozing."
+  },
+  {
+   "line_id": "0679",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is about to pick up the kitten; Youko laughs that he loves animals."
+  },
+  {
+   "line_id": "0698",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The two waiting are Masataka and Shouka."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

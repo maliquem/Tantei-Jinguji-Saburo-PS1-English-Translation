@@ -1,0 +1,78 @@
+{
+ "summary": "Kumano and Noda at Yasukuni Street, daytime traffic. Kumano again resolves to hurry to Shibuya, Noda throws his own slogan back at him and suggests going back to the station to work from data. Menu lines mostly shared with S04_11.",
+ "tone_profile": "Kumano self-lecturing, Noda sarcastic; Kumano narrates (first person, old-fashioned 'washi'); Noda is the young sergeant with him.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "restless",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "048",
+   "mood": "tense",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "082",
+   "mood": "mundane",
+   "pacing_hint": "menu, repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano.",
+  "Noda quotes Kumano's slogan: 捜査の基本は足 (legwork is the basis of investigation); Kumano answers it.",
+  "Noda argues for going back to the station and working from data (データに基づ… cut off).",
+  "Shibuya remains the goal; Kumano worries Noda's regard for him is fading (line 014)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "033",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mocks the slogan: is it just walking around pointlessly?"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence is interrupted by Kumano; leave unfinished"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not yet proven wrong; asks Noda to stay with him a bit longer"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda's gaze at him has lessened, which Kumano reads as lost respect"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tokyo has too many people; dry remark"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

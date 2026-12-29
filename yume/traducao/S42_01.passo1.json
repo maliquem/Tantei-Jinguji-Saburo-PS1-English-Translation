@@ -1,0 +1,52 @@
+{
+ "summary": "Jinguji searches the north side of the park at dusk: bushes, sky, path, trash can. Cigarette cases show him pushing smoking aside. Then he chooses where to go next.",
+ "tone_profile": "Jinguji: clipped, tense, a little self-mocking about the trash can; urgency under dry words.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "026",
+   "mood": "tense, searching",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "062",
+   "mood": "urgent",
+   "pacing_hint": "quick menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; about an hour to sunset (013); Miki's life is in danger.",
+  "The 'he' in 006 is Noda; cigarettes can wait until after the search."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Noda ('he')",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Noda has noticed the police he might hide there."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "the target is a path in the park",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Target is a path in a park, not a street (see ready English 'Street')."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji (to himself)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "'smoke as much as I like later'",
+   "subtext": "He reaches for a cigarette, then refuses himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

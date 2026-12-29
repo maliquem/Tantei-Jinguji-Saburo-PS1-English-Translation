@@ -1,0 +1,89 @@
+{
+ "summary": "Profile cards 03/12: Yuka Nagata, Masahiro Noda, Keigo Ishizuka.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "neutral",
+   "pacing_hint": "Yuka card"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "012",
+   "mood": "neutral",
+   "pacing_hint": "Noda card"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "020",
+   "mood": "neutral",
+   "pacing_hint": "Ishizuka card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Yuka: 24; member of the Qualitative Chemistry Lab, Bun'ei University; Youko's high school classmate; earnest, easygoing, a worrier; Yokohama girls' school, then Bun'ei Faculty of Science, Department of Chemistry, then graduate school and the lab.",
+  "Yuka is paired with Associate Professor Oomori; the lab has two groups, Oomori's and Fujisawa's.",
+  "Yuka lived alone in a Shibuya apartment; this spring Miki, who failed the university exams, moved in. Yuka worries about her; the sisters clash in words but get along very well.",
+  "Noda: 25, Sergeant, Yodobashi, new to Criminal Investigations this year; dreamed of being a cop since boyhood, proud of the job, hot-blooded, apt to over-focus; first assignment a disappearance case alone, it grew and he was paired with Inspector Kumano; at first he resented the pairing.",
+  "Ishizuka: 42, Superintendent, Metropolitan Police Department Criminal Investigation Division One (捜査一課); sent to Yodobashi from Headquarters when the PCD case widened; lone-wolf outlaw, never partners, abnormally high arrest rate; sullen, hates detectives, apparently because of an old case; currently separated from wife and two daughters, living alone in a Tokyo apartment.",
+  "Do not add any hint about Noda beyond what is written."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "文永大学定性化学研究室員 = member of the Qualitative Chemistry Lab (not 'research student')",
+   "subtext": null
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "高校時代の同級生 = classmate in high school"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新人の刑事 = rookie detective; rank is Sergeant"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コンビを組む = to be paired as partners",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捜査一課 = Criminal Investigation Division One at Headquarters; not in glossary, 刑事課 is the station-level one",
+   "subtext": null
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "陰湿 = gloomy, sullen, mean-spirited",
+   "subtext": "探偵 here = private detectives"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

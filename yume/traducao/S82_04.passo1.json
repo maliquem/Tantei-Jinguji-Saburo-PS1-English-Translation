@@ -1,0 +1,93 @@
+{
+ "summary": "Ten-question quiz about Youko Misono, then a score message by band and, for a perfect score, a new password, ISNC.",
+ "tone_profile": "Friendly, plain quizmaster voice (same as the other S82 quizzes); short question stems; options are names, places, items with decoys that sound plausible.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "cheerful",
+   "pacing_hint": "intro and rules"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "064",
+   "mood": "light, plain",
+   "pacing_hint": "ten questions, four options each"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "090",
+   "mood": "teasing, then congratulatory",
+   "pacing_hint": "score bands 0-10, then password on 10"
+  },
+  {
+   "start_line_id": "091",
+   "end_line_id": "093",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Quiz is 10 questions; header says the Youko Misono quiz; she is Jinguji's assistant.",
+  "Facts and decoys: Q1 (005): how is her surname 御苑 read: Mien, Misogai, Misono, Gyoen (the stem cannot print the kanji; the font has no Japanese). | Q2 (011): where Youko spent her high school years: Ikebukuro, Shinjuku, Yokohama, Kichijoji (Yokohama matches S81_00/007). | Q3 (017): Youko's habit: scratching her head, touching her hair, pulling out hair, cracking knuckles. | Q4 (023): her favorite cosmetics: four anagrams of the same kana, サイプ イプサ サプイ プイサ; the real brand is IPSA (イプサ); the English options must also be anagrams of one set of letters: Saip, Ipsa, Sapi, Pisa. | Q5 (029): favorite drink: green tea, hojicha, coffee, black tea. | Q6 (035): how many siblings (counting herself): one of two, three, four, only child. | Q7 (041): her star sign: Pisces, Capricorn, Leo, Gemini. | Q8 (047): her favorite cocktail is the shandy gaff (シャンディーガフ); what is ginger ale mixed with: beer (correct), vodka, gin, brandy. | Q9 (053): what she wore to her coming-of-age ceremony: suit, kimono, dress, everyday clothes. | Q10 (059): where she studied abroad: France, Spain, China, America (S81_00 says a U.S. university).",
+  "Score messages: 0-3: sorry, you still don't know Youko; 4-6: 'hmm, N points', get to know Youko better; 7-8: so close to all correct, keep at it; 9: one away, try again; 10: congratulations and a new password as a reward.",
+  "Password for a perfect score: ISNC (four bare letters)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "the quizmaster",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "姓 = family name; 御苑 read みその; the other options are real readings of other words",
+   "subtext": "must not print the kanji; ask 'How is her surname pronounced?' or similar"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "サイプ/イプサ/サプイ/プイサ = anagrams, one of them the real brand IPSA",
+   "subtext": "keep the anagram joke with Latin letters"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "the quizmaster",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シャンディーガフ = shandy gaff (ginger ale mixed with beer)",
+   "subtext": "the stem gives the cocktail and asks for the other ingredient"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "the quizmaster",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まだまだ = 'not yet by a long way'; ねぇ = soft teasing tail",
+   "subtext": null
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "the quizmaster",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うーん = 'hmm'",
+   "subtext": "the number is spelled in the line"
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "password alone in 『』: ISNC"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

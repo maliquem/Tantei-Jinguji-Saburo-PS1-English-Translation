@@ -1,0 +1,273 @@
+{
+ "summary": "Youko waits at the small campus fountain at Bun'ei University, then meets Yuka after four years apart. Warm banter (Jinguji, America, Yuka's lab, Miki), Yuka quietly refuses to explain the stalker worry, and Youko hands over a gift (cookies, kintsuba or cherries, whichever she bought). Many look/wait/menu boxes; Youko cannot leave once the meeting starts.",
+ "tone_profile": "Youko narration: warm, observant, a little wistful about the four lost years; dialogue between old high-school friends is casual, teasing, affectionate; the one hint of worry is Yuka's evasiveness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "079",
+   "mood": "calm, nostalgic, waiting",
+   "pacing_hint": "slow, short idle observations"
+  },
+  {
+   "start_line_id": "080",
+   "end_line_id": "125",
+   "mood": "playful teasing, then relief",
+   "pacing_hint": "quick banter"
+  },
+  {
+   "start_line_id": "126",
+   "end_line_id": "143",
+   "mood": "light, sisterly",
+   "pacing_hint": "chatty"
+  },
+  {
+   "start_line_id": "144",
+   "end_line_id": "175",
+   "mood": "tender, uneasy; Yuka withholds something",
+   "pacing_hint": "slows down, trailing lines"
+  },
+  {
+   "start_line_id": "187",
+   "end_line_id": "233",
+   "mood": "private reflection",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "234",
+   "end_line_id": "295",
+   "mood": "warm, funny memories",
+   "pacing_hint": "chatty"
+  },
+  {
+   "start_line_id": "296",
+   "end_line_id": "299",
+   "mood": "mild",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). Past tense in narration; present only for thought and general truth.",
+  "Setting: small fountain plaza on the Bun'ei University campus, Shibuya. Yuka has not arrived yet in the waiting boxes; she then comes running from the trees and says she watched from the lab window.",
+  "Youko and Yuka have not seen each other for four years (last met at the coming-of-age ceremony). They were friends since high school.",
+  "Yuka is a research student (研究員生) in the university's chemistry lab, age 24 (written 24 here). Youko is a detective's assistant.",
+  "Yuka does NOT explain the stalker trouble: she asks Youko not to ask yet, says she wants to tell her but does not know what to do, and promises to tell. Do not hint at what she is hiding.",
+  "Yuka calls Jinguji 'Mr. Jinguji'; he came to the lab himself and promised to start at once; she found him a little scary at first but easy to talk to.",
+  "Yuka lives in Shibuya; her younger sister Miki, 19, left home and has lived with her about two months until she finds a room; she is retaking entrance exams after high school. Youko knows Miki from when she was a child.",
+  "The cruiser trip: the lab went cruising and a professor owns the cruiser. No name, no more detail.",
+  "The gift (差し入れ) is for Yuka and the lab: cookie assortment, kintsuba, or cherries, depending on the player's earlier purchase; the item box, the thoughts and the handover scene must match. Kintsuba: Yuka loves it; old joke that Youko was suspected of eating hers; Youko denies it (285). Cookies: Yuka used to bake cookies for school. Cherries: first of the season; childhood story of Yuka swallowing a pit.",
+  "Item 'システム手帳' is Youko's organizer, a different object from Jinguji's 手帳 'Notebook'; give it a different English name. 差し入れ is the item name.",
+  "Youko met Jinguji in America; 'it began in America, but also some things ended there' is deliberately vague: add nothing about what ended.",
+  "Branch boxes are not read in sequence across menu branches; 'caso' variants of the same thought are alternatives.",
+  "Save prompt box 175 asks about saving up to this point; choices 176/177 are Yes/No."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko (thought)",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi of Yodobashi Police Station is the young forensic chemist Youko knows; she thought Miyoshi was the only such young person devoted to chemistry, and now a friend is one too."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Yuka (is the big sister)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "あねご肌 = big-sister type: generous, dependable, a bit bossy",
+   "subtext": "the 'wayward younger sister' is Miki; Youko is imagining Yuka with her."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko, then Yuka",
+   "addressee": "Yuka",
+   "register_level": "casual, old friends",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "構内 = on campus."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Yuka in the memory",
+   "addressee": "Yuka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "洋子〜! = Yuka calling out to Youko, mistaking a stranger from behind",
+   "subtext": "Same uniform, same hairstyle: the stranger looked like Youko from behind."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "探偵らしい発言 = 'now that sounds like a detective'",
+   "subtext": "teasing; Youko's reply 087 corrects it: assistant, not detective."
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Yuka; 先生 = Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "あんな先生なら納得 = 'with a boss like that I get it'",
+   "subtext": "Yuka hints Youko is fond of him; 101 'I'd like to be his assistant' is a joke; 102 Youko is flustered because of the hint."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "実のある留学 = a 'fruitful' study abroad (pun on 実 = fruit/substance)",
+   "subtext": "implies Youko came back from America with a man; 106 'dirty snicker' confirms the innuendo."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "私にも = 'me too?' (as Youko got 'something good' there)",
+   "subtext": "113 'No ulterior meaning' is mock-innocent."
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "a professor (先生) in Yuka's lab",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 here and in 119 (先生方) = lab professors, not Jinguji. Keep the owner unnamed and unmarked."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "trailing '…だったんだけど' (used to live alone)",
+   "subtext": "the tense change is what Youko catches in 128."
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "浪人中 = a ronin: out of high school and studying to retake university entrance exams",
+   "subtext": null
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": "Miki (then)",
+   "addressee": "Yuka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'back then' = when Youko and Yuka were in high school."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ひとごとだと思って = 'easy for you to say'",
+   "subtext": null
+  },
+  {
+   "line_id": "148",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "comic slip: she is the one who must go back (to the lab); 149 Youko teases her."
+  },
+  {
+   "line_id": "154",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual, subdued",
+   "register_shift": "playful to strained",
+   "idiom_or_pun": null,
+   "subtext": "she wants to tell Youko but cannot yet; do not say why."
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'absolutely' will tell; 166 Youko's mock threat shows she will wait but not forget."
+  },
+  {
+   "line_id": "199",
+   "resolved_subject": "Youko (thought)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'some things also ended in America': ambiguous on purpose, no explanation."
+  },
+  {
+   "line_id": "255",
+   "resolved_subject": "Youko (thought)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "きんつば = kintsuba, square sweet-bean cake",
+   "subtext": "Japanese sweet Yuka has always loved."
+  },
+  {
+   "line_id": "264",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いいのにぃ = 'you shouldn't have'; 気遣って = 'being so thoughtful'",
+   "subtext": null
+  },
+  {
+   "line_id": "279",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I was going to eat them all myself' is a joke."
+  },
+  {
+   "line_id": "281",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "'The Youko-ate-my-kintsuba suspicion' in mock-headline style",
+   "subtext": "282-285: Yuka once accused Youko of eating her kintsuba; Youko did not."
+  },
+  {
+   "line_id": "291",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "初物 = first fruit of the season",
+   "subtext": null
+  },
+  {
+   "line_id": "293",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "swallowed cherry pit gives you appendicitis (盲腸) is a folk belief; 'try a handstand' is Youko's helpless advice",
+   "subtext": "295 Youko jokes that she had no idea what to say."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

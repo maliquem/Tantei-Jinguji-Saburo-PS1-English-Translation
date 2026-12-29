@@ -1,0 +1,87 @@
+{
+ "summary": "Kumano narrates. Kumano asks why Jinguji is at Lake Kawanaka. Jinguji explains: Oomori took Youko and demanded the MO in exchange yesterday; he gave her the MO on his own judgment. Kumano guesses he found a lead: a 4WD and the rough area. Kumano scolds him for not consulting him, then decides to follow his lead.",
+ "tone_profile": "Kumano narrating: fatherly bluster, then gruff acceptance. Jinguji short and guilty.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "tense, quiet",
+   "pacing_hint": "question and confession"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "024",
+   "mood": "probing",
+   "pacing_hint": "Kumano reads him"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "039",
+   "mood": "scolding, then trust",
+   "pacing_hint": "the same scolding as S37_00; the decision to follow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Oomori demanded the MO in exchange for Youko yesterday; Jinguji handed it over alone (011).",
+  "Jinguji's lead: the vehicle that took Youko seems to be a 4WD, and the place is roughly this area (022-024); not yet decisive.",
+  "Lines 025-039 repeat S37_00/003-009 and 042-044 (Jinguji's version): same English words.",
+  "Kumano says 'if what Oomori said is true' (004): Jinguji is not certain she holds Youko."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大森の言った事が本当なら = 'if what Oomori told me is true'; the kidnapping is only her claim at this point"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she demanded the MO as the price for Youko; MO disk with the PCD recipe (010)"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual to Kuma",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'on my own call' (独断): he decided alone"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'knowing you' = Jinguji would not come here without something"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バカモン = fatherly 'you fool', not an insult",
+   "subtext": null
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "まあいい = 'Never mind, what's done is done'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,134 @@
+{
+ "summary": "Miki narrates outside Noda's apartment door. A friendly old landlord (Kansai speech) appears; she lies and claims to be Noda's sister (or he mistakes her for it and she lets him), and he fetches the key. She wavers about whether to enter, then either declines or has him unlock Noda's room; the block ends with her inside. Much of the block is her guilty monologue.",
+ "tone_profile": "Miki: funny, guilt-stricken, improvising lies; comic panic and bravado ('I'm surprisingly good at lying'). Landlord: warm, chatty old man in western (Kansai) Japanese, homely, polite, easily pleased; render as homey and gently folksy without any US dialect.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "wary, guilty",
+   "pacing_hint": "menu looks at landlord and door; short lines of guilt"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "054",
+   "mood": "tense, comic",
+   "pacing_hint": "doorbell attempts; ellipses are silence"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "094",
+   "mood": "startled, improvising",
+   "pacing_hint": "dialogue beats: landlord appears, she lies or goes along"
+  },
+  {
+   "start_line_id": "095",
+   "end_line_id": "126",
+   "mood": "comic, tempted",
+   "pacing_hint": "landlord offers key; her inner debate"
+  },
+  {
+   "start_line_id": "127",
+   "end_line_id": "156",
+   "mood": "decisive, anxious",
+   "pacing_hint": "choice and entering the room"
+  },
+  {
+   "start_line_id": "157",
+   "end_line_id": "219",
+   "mood": "anxious, rueful",
+   "pacing_hint": "self-talk branches"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The old man is Noda's landlord; his label alternates between おじいさん and 大家 (same man). He speaks Kansai-style Japanese; nothing in his speech is a US dialect.",
+  "In every route Miki ends up letting him believe she is Noda's younger sister. The only hard lie is her own in the Lie route (she says 'I'm Noda's sister'); in the Don't Lie route the landlord mistakes her and she lets it stand.",
+  "Noda is out working (he left early this morning). Miki rings the bell, gets no answer, then the neighbour door opens.",
+  "The key opens Noda's room for her; she goes in 'with the landlord's help'; she feels guilty about deceiving a kindly old man.",
+  "'Entering a home while the owner is out' = she compares herself to the burglar who broke into her own home.",
+  "Menu label 大家 = Landlord. 'Have Him Open It' vs 'Call It Off' are the two key choices."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "062",
+   "resolved_subject": "landlord",
+   "addressee": "Miki",
+   "register_level": "homey, polite",
+   "register_shift": null,
+   "idiom_or_pun": "いてはりませんよ / やろ = Kansai honorific",
+   "subtext": "He is not rude; the 'はる' ending is gentle respect toward Noda, not toward Miki."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "landlord",
+   "addressee": "Miki",
+   "register_level": "homey",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You have the same eyes' is flattery he invents; Miki later says 'We are strangers' (175)."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The world is sloppy' = people see what they expect to see."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "landlord",
+   "addressee": "Miki",
+   "register_level": "homey",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He believes he met her at Noda's move-in years ago (he means Noda's real sister, or invents it); Miki bluffs 'oh, right'."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She cannot tell whether Noda has a sister her age or the landlord is confusing siblings."
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The same as the burglar who broke into our house': the burglar at her and Yuka's home; keep 'burglar' gender-neutral."
+  },
+  {
+   "line_id": "148",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ええい、ままよ！ = 'oh, whatever happens happens!'",
+   "subtext": "Reckless resignation, short and punchy."
+  },
+  {
+   "line_id": "177",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She quotes her own lie ('I haven't been in ages'); wry pride and shame at lying well."
+  },
+  {
+   "line_id": "191",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あとは野となれ山となれ = 'what comes after, comes after'",
+   "subtext": "Same reckless resignation as 148."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,76 @@
+{
+ "summary": "Deduction: Kaoru's friend 'Mucchan' is Mutsumi Ichikawa, 'Mutchan' from her name. Iwatani visited Mutsumi, spoke of a trip; days later she took time off: the same pattern as with Shouka. They said they were going to tour memorial places of a dead old friend. Who is the old friend? Kaoru (not Mutsumi, Shouka or Iwatani: Shouka survived and was never a friend of Iwatani; he first met her as a customer at her club). The memory place is Austria (not Spain or Brazil), where Kaoru died, the country the three never managed to visit together. The rest repeats SC14_51: Iwatani's purpose is killing Mutsumi.",
+ "tone_profile": "Grave, quick certainty after the earlier puzzle; dry corrections on wrong choices.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "certain, grave",
+   "pacing_hint": "Mucchan = Mutsumi; same pattern as Shouka"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0028",
+   "mood": "methodical",
+   "pacing_hint": "the old friend and the place"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0044",
+   "mood": "urgent",
+   "pacing_hint": "shared lines from SC14_51"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0058",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Kaoru; Austria; Killing Mutsumi. Wrong: Mutsumi, Shouka, Iwatani; Spain, Brazil; the other three purposes.",
+  "Mutsumi is Shouka's friend from before (Shouka's earlier club); Iwatani first met Shouka as a customer, before the trip.",
+  "Kaoru is the only person who is both dead and an old friend of both.",
+  "The three had once planned to go to Austria together and never did.",
+  "The nickname: Mucchan is from 睦 (Mutsumi): do not explain beyond what the line says; keep the in-text reading 'Mucchan'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "睦っちゃん",
+   "subtext": "Mutsumi's nickname form from her given name (Mutsumi -> Mucchan). Keep English as 'Mucchan' in the same spelling as the choice labels."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Iwatani",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He came to her, talked about the trip, and she took leave some days later, as Shouka had."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong-branch reaction: the answer is the person herself; he's confused."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The three (Iwatani, Kaoru, Mutsumi) had meant to go to Austria together and never made it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

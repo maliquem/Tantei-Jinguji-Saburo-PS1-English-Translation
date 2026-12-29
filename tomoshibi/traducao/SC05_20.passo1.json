@@ -1,0 +1,95 @@
+{
+ "summary": "Outside the Kanto Meiji-gumi office. Many smoke lines carry the player's context: the new-model handgun with Eastern European parts, the culprit's rough appearance, Washizawa's absence, reporting on Nirasaki to Imaizumi, waiting for Imaizumi until night, going to Mizuno. Menu: look around, the door.",
+ "tone_profile": "Dry, businesslike, cautious; yakuza turf by day, silent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "arrival",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0105",
+   "mood": "context lines",
+   "pacing_hint": "wry, repetitive"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0132",
+   "mood": "entrance",
+   "pacing_hint": "brief"
+  }
+ ],
+ "invariants": [
+  "Facts in smoke lines: the Kabukicho hostess says the culprit used to go in and out of the Meiji-gumi (0010, 0061); Washizawa may be back (0013); report Nirasaki to Imaizumi so Masataka's safety is certain (0019, 0075); Imaizumi returns at night (0022); go ask Mizuno (0047); Isozaki's link to Nirasaki is the first thing to check (0069).",
+  "Entering the office is a choice (Go In / Don't Go In).",
+  "Narrator Jinguji; past tense."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "東欧系の部品 = parts of Eastern European origin",
+   "subtext": "The gun uses Eastern European components."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "ほとぼりが冷める = wait for things to cool down; avoid 'for now'",
+   "subtext": "Lie low until tempers settle."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A long acquaintance with the Meiji-gumi; younger faces he doesn't know."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Standing around smoking at a yakuza office could be misread."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "依然 is a typo for 以前 = earlier",
+   "subtext": "The place where he met Nirasaki before."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Once Imaizumi hears about Nirasaki, Masataka should be safe."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eerie daytime silence."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

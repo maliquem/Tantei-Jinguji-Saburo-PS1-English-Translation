@@ -1,0 +1,29 @@
+{
+ "summary": "Tanigawa leads Yono through the Toua hospital facilities. Even without medical knowledge Yono sees the equipment is extraordinary. They enter one of the rooms along the corridor. Line 004 is filler.",
+ "tone_profile": "Yono first person: observant, reflective, uneasy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "wary, impressed",
+   "pacing_hint": "plain, one image per box"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕).",
+  "Dr. Tanigawa leads; Yono follows.",
+  "Line 004 (０１２３４) is filler, not text."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ただ事ではない = no ordinary thing",
+   "subtext": "The facility is out of the ordinary, unsettlingly lavish."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

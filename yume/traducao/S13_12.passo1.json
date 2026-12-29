@@ -1,0 +1,61 @@
+{
+ "summary": "In front of the Koma Theater, Jinguji looks at the narrow sky, the queue of older fans, the movie billboards, and again asks himself why he is dawdling when Forensics is his clear goal.",
+ "tone_profile": "Jinguji, dry, a little oppressed by the square-cut sky; the theater crowd's happiness contrasts with the case behind it.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "oppressed sky; ordinary happy crowd",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "064",
+   "mood": "smoking, self-reproach",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "073",
+   "mood": "choosing",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The queue is for an enka singer's recital (older audience).",
+  "013: 連続失踪 = a series of disappearances (not only Yuka) is going on 'behind the scenes' in the district: the original calls it a menacing case. Keep 'serial/string of disappearances'.",
+  "His clear goal is the Forensics Section at Yodobashi; he reproaches himself for loitering.",
+  "He thinks the bottle, if it held a drug, might have its contents identified by Forensics (058).",
+  "Menu names: 空 = Sky, コマ劇場 = Koma Theater, 看板 = Sign, アルタ前 = In Front of Alta, 歌舞伎町 = Kabukicho, 靖国通り = Yasukuni Street."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The squeezed sky feels ready to fall onto his shoulders."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "裏の方 = in the back streets/behind the scenes.",
+   "subtext": "The happy queue vs. the 'dangerous' serial-disappearance case; keep it understated."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko invited Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot remember when he last went to a movie with her. 洋子君 = Youko, no honorific in English."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

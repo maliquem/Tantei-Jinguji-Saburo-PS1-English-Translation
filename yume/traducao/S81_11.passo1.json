@@ -1,0 +1,61 @@
+{
+ "summary": "Profile cards 12/12: Sato Takeda and Ryousuke Fukuoka.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "neutral, warm",
+   "pacing_hint": "Takeda card"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "014",
+   "mood": "neutral, light, a little self-referential joke at the end",
+   "pacing_hint": "Fukuoka card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Takeda: 68, grape farmer; family vineyard worked with her husband, son and son's wife; son studied agriculture and has pushed pesticide-free organic farming, shifting policy over the last three years; Sato doesn't interfere, puts the home first; grandchildren aged six and four, whom she spoils and is scolded for; very content.",
+  "Fukuoka: 26, sales chief at Sagano Shouji, a trading firm dealing mainly in corrugated packing cartons; from Tochigi; always goes home at New Year and Obon and leaves pocket money; single, no girlfriend; calls on regular clients, work relatively easy, little overtime; lives alone near the office and walks home across a park; hobby is console games; recently bought an adventure game and is losing sleep over it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ぶどう栽培 = grape growing",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Takeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "可愛がり過ぎて = spoils them",
+   "subtext": null
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "佐賀野商事 = Sagano Shouji (not in glossary; a trading company)",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Fukuoka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アドベンチャーゲーム = adventure game",
+   "subtext": "in-joke: this is an adventure game"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

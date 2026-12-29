@@ -1,0 +1,82 @@
+{
+ "summary": "The Masataka matter is wrapped up: Isozaki caught, Nirasaki questioned, Imaizumi will deal with him, and Masataka is safe at home. Jinguji returns to the gun-smuggling case and recalls what Kuma told him: new handguns were seized (in Ikebukuro).",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "relieved",
+   "pacing_hint": "wrap-up of the Masataka business, slightly unsettled by Nirasaki"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0009",
+   "mood": "resuming",
+   "pacing_hint": "back to the gun case"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0021",
+   "mood": "testing his memory",
+   "pacing_hint": "what Kuma said and where"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0030",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Masataka's business is done: the man who carried it out (Isozaki) was caught, and the ringleader (Nirasaki) questioned. Something about Nirasaki's attitude still bothers him (0005). Imaizumi will take responsibility, so Masataka's safety is secured for now.",
+  "Masataka is home and exhausted from the trouble since they met; he should rest (0006).",
+  "Jinguji goes back to the gun-smuggling investigation. Starting point: what Kuma told him after calling him by phone (0008): new handguns were seized (right; wrong: smuggling route found, which would leave him nothing to investigate, 0018; dealer arrested). Place: Ikebukuro (per SC14_27); other options: Shinjuku / Akihabara / Machida.",
+  "The forensics result is due in about a day; he will ask tomorrow, even though he is investigating the smuggling ring rather than the guns themselves (0019).",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "the Masataka case",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration uses past tense here (⇒ already translated)."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "実行犯 = the man who carried it out; 主犯 = the ringleader",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Imaizumi will deal with Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "釈然としない = not fully convinced, unresolved feeling",
+   "subtext": "He keeps the doubt about Nirasaki."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kuma phoned Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

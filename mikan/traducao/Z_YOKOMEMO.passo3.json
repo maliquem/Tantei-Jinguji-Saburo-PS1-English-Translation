@@ -1,0 +1,22 @@
+{
+ "approved": true,
+ "has_real_conflict": false,
+ "issues": [
+  {
+   "line_id": "011",
+   "kind": "naturalness",
+   "detail": "'the Mrs. Sakai case' is clumsy for 坂井さんの事をふっ切る.",
+   "fix": "The boss is helping with the serial murder investigation at Inspector Kumano's request. To get past what happened with Mrs. Sakai, I'm helping too. On a hunch, I visited Naoya Tsuzaki, the first person to find the body. I hope I can find a lead on the serial murders.",
+   "blocks_approval": false
+  },
+  {
+   "line_id": "015",
+   "kind": "voice",
+   "detail": "'behind my back' sounds like betrayal; 私に内緒で is gentle and she is grateful. 'arranged a bodyguard' is stiff.",
+   "fix": "The case is moving along smoothly, but the boss, wary of the Okayasu-gumi, quietly arranged a bodyguard for me without telling me. His name is Imaizumi, and he's with the Kanto Meiji-gumi, but he's so friendly and kind. I'd never take him for a yakuza…",
+   "blocks_approval": false
+  }
+ ],
+ "summary": "Warm, organized diary voice; facts match Jinguji/Kumano notes (Sakai, Maeda, necklace, Imaizumi). Only small naturalness fixes at 011 and 015.",
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,68 @@
+{
+ "summary": "Miki and Jinguji arrive at the agency's street in Shinjuku at night. The lit window comforts her; they exchange a light remark about being late, then go up the stairs. Looks, thoughts and menus.",
+ "tone_profile": "Miki's first-person thoughts: warmer and calmer, with relief and a touch of gentle humor; Jinguji is dry and kind.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "026",
+   "mood": "relieved, nostalgic",
+   "pacing_hint": "short thoughts on the street, shop windows"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "039",
+   "mood": "light, a small joke",
+   "pacing_hint": "short spoken exchange"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "060",
+   "mood": "steadying, menus",
+   "pacing_hint": "ear thoughts; going upstairs"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; Youko, Kumano and others are already at the office (window lit). Miki has been coming to the agency only a few days (042).",
+  "Miki calls the staff 洋子さん (Youko) and 熊野さん (Kumano).",
+  "The street has a few bars and antique-style shops whose window lights stay on at night (015-026)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こわもて = intimidating look; 人徳 = natural charm",
+   "subtext": "First impression of a scary big guy became a reassuring man."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Miki, recalling the agency",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The window is her first memory of the agency."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ゴネた = made a fuss, dragged her feet",
+   "subtext": "Refers to her hesitation before leaving the flat."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "セオリー = the rule of making an entrance last",
+   "subtext": "A playful reassurance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,78 @@
+{
+ "summary": "Night at Ichibangai. Some punks scuffle; Jinguji steps in. They take him for a real yakuza and beg for mercy. He mutters that he is not one.",
+ "tone_profile": "Comic noir; the kids are loud and panicking, Jinguji is dry and tired.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0050",
+   "mood": "atmospheric",
+   "pacing_hint": "smoking asides and one setup: a scuffle starts"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0078",
+   "mood": "comic",
+   "pacing_hint": "fast, overlapping youth talk; deadpan finish"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0081",
+   "mood": "neutral",
+   "pacing_hint": "arch description"
+  }
+ ],
+ "invariants": [
+  "Jinguji is not a yakuza; the punks mistake him for one (本職 = a real pro) and apologize wildly.",
+  "The punks swear they were only friends fighting; they do not run.",
+  "The arch marks the border of Kabukicho, Japan's biggest entertainment district.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0053",
+   "resolved_subject": "Punk 1",
+   "addressee": "Jinguji",
+   "register_level": "rough youth slang",
+   "register_shift": null,
+   "idiom_or_pun": "おっさん = old man; 正義の味方気取り = playing the hero",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Punk 3",
+   "addressee": "Punks 1 and 2",
+   "register_level": "whisper",
+   "register_shift": null,
+   "idiom_or_pun": "本職の人 = a real yakuza",
+   "subtext": "His look gives it away"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Punk 3",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コクッ = sound of a nod, said aloud as a gag",
+   "subtext": null
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Punk 1",
+   "addressee": "Punk 2",
+   "register_level": "scared slang",
+   "register_shift": null,
+   "idiom_or_pun": "ケンカするほど仲がいい = proverb: those who fight are close",
+   "subtext": null
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: the face he wears is the problem"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

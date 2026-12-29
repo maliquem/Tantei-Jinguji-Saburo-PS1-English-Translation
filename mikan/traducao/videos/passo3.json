@@ -1,0 +1,177 @@
+{
+ "MOV_02": {
+  "approved": true,
+  "issues": [],
+  "summary": "Lido so em ingles: curto, seco, a piada 'old man' / 'young man' funciona e bate com S11_06 (お兄さん = young man). 'gumshoe' nao aparece e nao deve entrar. Sem correcao."
+ },
+ "MOV_03": {
+  "approved": true,
+  "issues": [],
+  "summary": "Yan simples e inteiro, sem ingles quebrado; Kumano com cadencia de velho policial, frase longa repartida em quebra natural. Fiel ao japones, sem correcao."
+ },
+ "MOV_04": {
+  "approved": true,
+  "issues": [],
+  "summary": "Fala da fita bate com S20_09.047 ('A patient was offered surgery' / 'At Toua'): 'Another' vem de また一人 e e fiel; sujeito de 'offered' segue vago. Sem correcao."
+ },
+ "MOV_05": {
+  "approved": true,
+  "issues": [],
+  "summary": "Dialogo de hospital limpo, medico claro, Yono contido. Sem correcao."
+ },
+ "MOV_06": {
+  "approved": true,
+  "issues": [],
+  "summary": "Radio e perseguicao naturais; 'Car Three' (PC3) e 'Bayshore Route' coerentes. Sem correcao."
+ },
+ "MOV_07": {
+  "approved": true,
+  "issues": [
+   {
+    "inicio": 5.34,
+    "kind": "naturalness",
+    "detail": "'caught in violation of ... you are hereby placed under arrest' e participio solto e rebuscado; 現行犯 e 'on the spot / in the act'. 'Immigration Control Act' e o nome real da lei (o jogo so usa 'Immigration Bureau'), pode ficar.",
+    "fix": [
+     [
+      5.34,
+      8.95,
+      "熊野",
+      "丘安仁、出入国管理法違反、",
+      "Hitoshi Okayasu, I'm arresting you on the spot"
+     ],
+     [
+      8.95,
+      12.7,
+      "熊野",
+      "及び道路交通法違反の現行犯として逮捕する。",
+      "for violating the Immigration Control Act and the Road Traffic Act."
+     ]
+    ],
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Falas curtas e frias, ameaca final de Okayasu boa. Unico ajuste: a formula de prisao."
+ },
+ "MOV_08": {
+  "approved": true,
+  "issues": [
+   {
+    "inicio": 31.02,
+    "kind": "meaning",
+    "detail": "'its president' logo apos 'Toua General Hospital' le-se como presidente do hospital; no jogo Tsurumaki e presidente da Mitsubeni e Itagaki e o diretor do hospital.",
+    "fix": [
+     [
+      31.02,
+      36.9,
+      "神宮寺",
+      "そして、あなたと三紅社長の鶴巻氏は大学での同期だった。",
+      "And you and Mr. Tsurumaki, Mitsubeni's\npresident, were classmates at university."
+     ]
+    ],
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Itagaki digno e sem contracoes demais, bate com a voz do jogo; 'illegal transplants' igual a S20_09 e S24_14. Um ajuste de referente."
+ },
+ "MOV_09": {
+  "approved": true,
+  "issues": [
+   {
+    "inicio": 73.76,
+    "kind": "meaning",
+    "detail": "'are linked' afirma o fato como se Yono o declarasse; o japones (関わりは、ご存知のはず) cita a ligacao como algo que Tsurumaki tem de saber, o que da o peso ao 'Is that a threat?' e a confissao seguinte.",
+    "fix": [
+     [
+      73.76,
+      78.0,
+      "与野",
+      "ところで、外国人労働者殺人事件と臓器不正移植の関わりは、",
+      "Now, the link between the foreign worker\nmurders and the illegal transplants…"
+     ],
+     [
+      78.0,
+      81.28,
+      "与野",
+      "あなたもご存知のはずですね。",
+      "Surely you know all about that."
+     ]
+    ],
+    "blocks_approval": false
+   },
+   {
+    "inicio": 101.5,
+    "kind": "meaning",
+    "detail": "'running into obstacles' (coisa sem sujeito) enfraquece 妨害 (interferencia deliberada) e a reacao 'Is that a threat?' fica sem motivo.",
+    "fix": [
+     [
+      101.5,
+      106.2,
+      "鶴巻",
+      "こういったことには得てして妨害がつきものだしな。",
+      "Matters like this tend to attract interference, after all."
+     ]
+    ],
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Duelo bem conduzido, Tsurumaki arrogante e Yono educado. 'smuggling' = 密入国 como em S20_09.064; 'Hitoshi Okayasu' e 'Mitsubeni Group' como na decisao dela. Dois ajustes."
+ },
+ "MOV_10": {
+  "approved": true,
+  "issues": [
+   {
+    "inicio": 38.44,
+    "kind": "meaning",
+    "detail": "'Say the Okayasu-gumi used...' soa a hipotese solta; o japones (ことにすれば) e arranjo deliberado, o mesmo mecanismo de Tsurumaki em MOV_09 ('on their own').",
+    "fix": [
+     [
+      38.44,
+      41.78,
+      "神宮寺",
+      "丘安組が勝手に外国人を使ったことにすれば、",
+      "Make it look like the Okayasu-gumi used them on their own,"
+     ]
+    ],
+    "blocks_approval": false
+   },
+   {
+    "inicio": 49.4,
+    "kind": "naturalness",
+    "detail": "'Look,' e acrescimo (あ、) e faz o menino falar de Youko para alguem; ele a cumprimenta. 姉ちゃん some em ingles (crianca diria so o nome).",
+    "fix": [
+     [
+      49.4,
+      51.8,
+      "守",
+      "あ、洋子姉ちゃん！",
+      "Hi, Youko!"
+     ]
+    ],
+    "blocks_approval": false
+   },
+   {
+    "inicio": 91.12,
+    "kind": "flow",
+    "detail": "'A company is the reason they left home for Japan' e tradutorio; o japones e uma sequencia: saiu do pais por causa de uma empresa, veio, e e sacrificado por ela.",
+    "fix": [
+     [
+      91.12,
+      94.0,
+      "与野",
+      "企業のせいで国を出て日本に来た彼らが、",
+      "They left home because of a company, came to Japan,"
+     ],
+     [
+      94.0,
+      97.18,
+      "与野",
+      "その企業のために犠牲になる。",
+      "and are sacrificed for that same company."
+     ]
+    ],
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Monologo com a voz seca de Jinguji, festa leve. Mantidos: 'Hideki' sem sobrenome (o pai 'Toshinari Tsurumaki' vem na mesma frase), 'You reporters' (君たち, natural), 'lizard's tail', 'smuggling', 'illegal transplants'. Tres ajustes."
+ }
+}

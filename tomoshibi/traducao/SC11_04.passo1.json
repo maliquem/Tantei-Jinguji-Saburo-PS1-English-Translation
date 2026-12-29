@@ -1,0 +1,45 @@
+{
+ "summary": "The first stretch of the mountain path: a steep, merciless slope. The four climbers talk briefly. Alfred warns that the summit is still snowy this season and that the higher they go the muddier it gets and the more people fall. Jinguji is unsure they will catch up and says they can only go and see. The last box is an empty target label.",
+ "tone_profile": "Plain, tense, physical. Breathing and birdsong in the narration; short, clipped speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "grim, steady",
+   "pacing_hint": "steep path and breathing"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0011",
+   "mood": "tense, practical",
+   "pacing_hint": "talk while climbing; warnings from Alfred"
+  }
+ ],
+ "invariants": [
+  "The summit is still snow-covered at this time of year.",
+  "Alfred warns: the higher they go the more mud, hence more falls: be careful.",
+  "Jinguji hopes to catch Iwatani before the summit; they do not know if they can.",
+  "Box 0012 is an empty target label: nothing to translate; leave it empty."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The object of 'do something' (出来れば) is catching up with Iwatani: leave the object implicit"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Alfred",
+   "addressee": "the climbers",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "滑落 = a fall down the slope (mountaineering)",
+   "subtext": "Mud makes slips more likely"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

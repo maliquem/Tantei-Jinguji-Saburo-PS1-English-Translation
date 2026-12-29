@@ -1,0 +1,105 @@
+{
+ "summary": "Yono (boku) enters Gotou's office to pump him for evidence of illegal transplants, aware he should be protecting his family. Look-at texts: poster, notebook, Ikegami's printout (smuggling income, D/R note).",
+ "tone_profile": "First person, Yono: earnest reporter, reflective, with a quiet edge; scornful of Gotou.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "anxious, determined",
+   "pacing_hint": "two long sentences"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "009",
+   "mood": "wary",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "018",
+   "mood": "neutral",
+   "pacing_hint": "menu items"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "022",
+   "mood": "sardonic",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "024",
+   "mood": "flat",
+   "pacing_hint": "single"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "030",
+   "mood": "clinical",
+   "pacing_hint": "report style, run-on continuation"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku).",
+  "He wants proof of illegal transplants from Gotou.",
+  "The printout is Ikegami's floppy content; D and R stay as bare letters.",
+  "Gotou's poster slogan is A Bright Future for Our Children!"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "僕 (Yono)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かくまう = shelter/hide; he knew he had to put his family out of harm's way",
+   "subtext": "He has been told to shelter them, yet came here first. Foreshadows the fire."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "僕 (Yono)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continues 000; the whole is one sentence."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sardonic: the poster is remarkable in a different way (cheesy)."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "僕",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "だまされる有権者",
+   "subtext": "Rhetorical: would any voter fall for this smile?"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "the printout",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leading ：is a bullet mark, not a quote; continues into 027-029 as one run-on sentence across boxes."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "the printout",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ｄ：is blank on purpose; Ｒ：is Gotou. Do not gloss D/R."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

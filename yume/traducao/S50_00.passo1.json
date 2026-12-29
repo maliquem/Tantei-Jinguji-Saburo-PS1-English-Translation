@@ -1,0 +1,40 @@
+{
+ "summary": "Memory card system messages: checking, saving, loading, deleting, copying and formatting prompts with slot numbers.",
+ "tone_profile": "Plain UI text, polite, short; PS1 memory card vocabulary.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "052",
+   "mood": "neutral system",
+   "pacing_hint": "one message per box"
+  }
+ ],
+ "invariants": [
+  "System messages, no speaker. Use standard memory card terms: memory card, slot, format, save, load, delete, copy.",
+  "{v} is the number/slot the game inserts. 046, 049, 051 have two {v}, each on its own line: first = source, second = destination.",
+  "019, 030, 037, 044: the number at the right edge: the lower the number, the newer the data.",
+  "014: Slot 1's card has been swapped (差し替えられています): the operation must restart (015).",
+  "036: the load failed because the data in {v} is corrupted (壊れています)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "初期化 = format (a memory card)",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "右端の数字が若いほど新しい = smaller number at the right = newer data",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

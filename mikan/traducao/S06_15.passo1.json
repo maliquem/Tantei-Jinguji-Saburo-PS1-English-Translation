@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji (narrator) arrives at Asahi Industries, a small wood-and-corrugated-iron factory in Ueno, looking for Yan. He passes through a workshop full of foreign workers on his way to the office. He finds a detached pull tab on the ground near the workshop. Most boxes are descriptive or branch variants; he is out of cigarettes and thinks of the spares at his office.",
+ "tone_profile": "Dry, melancholic noir; first person, past tense; nostalgic about the old shitamachi factory smell; faintly bitter note about Japan's growth being built by foreign hands.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "plain, atmospheric",
+   "pacing_hint": "arrival and inventory/menu text"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "027",
+   "mood": "nostalgic, then bitter",
+   "pacing_hint": "short descriptive lines about the workshop"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "042",
+   "mood": "wry, curious",
+   "pacing_hint": "cigarette branches and the pull tab discovery"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Past tense in narration.",
+  "Asahi Industries is a small two-storey wooden factory clad in corrugated iron; workshop below, owner's home above.",
+  "Most workers in the workshop are foreigners.",
+  "Per Nakamura, Sorada's friend Yan works here.",
+  "The old-style detachable pull tab is a recurring collectible (ブルリング in 015-016 is a typo for pull tab)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "下町 = the old working-class low town",
+   "subtext": "Guess about the building layout; 'must be'."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "item text",
+   "register_shift": null,
+   "idiom_or_pun": "ブルリング = typo for プルリング (pull tab)",
+   "subtext": "{num} stays in the same box."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders whether pull tabs like this were once made in factories like this one."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The smell reminds him of his childhood: a rare hint of backstory."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Social comment, not a joke: Japan's postwar growth leaned on small factories, now run by foreign workers; the thanks has long been forgotten."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

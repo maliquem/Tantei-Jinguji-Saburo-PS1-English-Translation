@@ -1,0 +1,92 @@
+{
+ "summary": "Jinguji walks the night corridor of the hospital looking for Ishizuka's room, turning over Ishizuka's line about 'sweet talk', wondering how to comfort Kumano and whether Ishizuka has someone in mind for the attack on the MO. The branches either lead him to the door or send him back to the lobby.",
+ "tone_profile": "Jinguji narrating: quiet, tired, thoughtful; dry humour about Ishizuka only in passing.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "brooding",
+   "pacing_hint": "short musings"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "025",
+   "mood": "hushed, observational",
+   "pacing_hint": "night hospital corridor"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "061",
+   "mood": "routine item text",
+   "pacing_hint": "menu descriptions; no smoking here"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "083",
+   "mood": "deciding",
+   "pacing_hint": "where to next"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). It is after lights-out in a hospital: no smoking, no phone, no noise.",
+  "Ishizuka's line 『甘い戯れ言など必要ない』 repeats S28_06/018 and S28_09/133: identical English.",
+  "Ishizuka seems to know who went after the MO (000); Jinguji does not."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目星がついている",
+   "subtext": "'Has a lead on / a likely suspect' for the person after the MO."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot yet say whether Ishizuka's blunt line is right."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After the talk: the man's last words struck him as oddly sad."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We… no, am I the one who's wrong?' He doubts his own gentleness."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry joke",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: Ishizuka would drive the neighbouring patients crazy."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Did Oomori notice the stakeout? Open question."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,53 @@
+{
+ "summary": "In front of the Koma Theater: the early morning is quiet, queues absent, the sky between buildings squared off. Jinguji tells himself to stop dawdling.",
+ "tone_profile": "Jinguji reflective about Shinjuku's boxed-in sky, then brisk.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "wistful",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "081",
+   "mood": "restless, impatient",
+   "pacing_hint": "cigarettes and choices"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense; 'Koma Theater' is the real name.",
+  "There is a second small theater in the basement (016).",
+  "If he forgets where he's headed, the notebook will tell him (029)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "コマ = Koma (the theater), not 'spinning top'",
+   "subtext": "the blue sky above Koma seeps into him"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the boxed-in sky",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "it stirs the will to act that he had half forgotten"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "the sky above the Koma square",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "四角に切ったような = cut out as a square",
+   "subtext": "symbol of Shinjuku: a city that covers the wide sky with 'stones called buildings'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

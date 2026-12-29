@@ -1,0 +1,117 @@
+{
+ "summary": "Miki and Youko stand outside a lab corridor with chemistry smells and rusty shelves; no one is around. They cannot tell whether this is Yuka's lab or what she researches. Miki muses about her sister's working life that she knows nothing about, and they decide to leave.",
+ "tone_profile": "Miki's light, tired inner voice; admiration for Youko; a little wistful about her sister's grown-up life. Short sentences, humor about chemical smells.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "057",
+   "mood": "idle looking, fatigue",
+   "pacing_hint": "short observational boxes"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "107",
+   "mood": "uncertain, then wistful",
+   "pacing_hint": "brief talk with Youko, then inner thoughts about Yuka"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; she is a 'rounin' (cram-school student), not a university student; 008 jokes that the one who should be studying hardest isn't.",
+  "They do not know whether this lab is Yuka's or what she studies: Miki remembers only 'chemistry' (066). Keep that uncertainty.",
+  "No one else is in the corridor; no information is gained here.",
+  "Move menu: Library, Outside Classroom (the same names as in the other scenes)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko, if found by school people",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "講師の先生 = lecturer",
+   "subtext": "She would pass as a young lecturer, not as an outsider."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "浪人生 = a student who failed the university entrance exams and is studying for a retake",
+   "subtext": "Self-mockery: she is the one who should be studying hardest."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She would open the lab door but has no good excuse for being inside a lab."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shelf is left outside the lab, so what is on it can't be important; it is rusty."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hearing voices (through doors) but seeing no one is what unsettles her."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "薬の臭い = the smell of medicine/chemicals",
+   "subtext": "She dislikes the smell and does not want to stay long."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether this is the lab Yuka belongs to; neither knows."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She only remembers that her sister studied chemistry."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "研究生 = research student (Yuka's status)",
+   "subtext": "Her sister has a side Miki has never seen."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Miki and Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice 'Library' while at the late hour: the box means there is nothing more to learn there; she decides not to go."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,74 @@
+{
+ "summary": "Kumano narrates. On the street below Jinguji's office, deciding whether to go up and report in person. Flavor text on the office window, shops, sky; thoughts on the unknown woman, on PCD (kills whether you keep taking it or stop), and on having to report to the others.",
+ "tone_profile": "Weary, introspective Kumano; fond of Jinguji and Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "heavy",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "033",
+   "mood": "melancholy",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "054",
+   "mood": "resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "119",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The 'two' he dreads disappointing in 012 are Jinguji and Youko.",
+  "PCD kills whether the user keeps taking it or stops (only tapering doses save).",
+  "The woman Murooka mentioned must be found."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He could have phoned but did not want to."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ガッカリする二人 = Jinguji and Youko."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "PCD rule: fatal if you keep using it or if you stop."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The quoted 女 is Murooka's word for the maker."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

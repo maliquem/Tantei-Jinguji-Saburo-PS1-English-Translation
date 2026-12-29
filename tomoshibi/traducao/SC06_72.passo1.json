@@ -1,0 +1,87 @@
+{
+ "summary": "Outside the Asami Wharf port office (marine-blue building). Jinguji may have been thrown out by the clerk; smoking lines depend on whether he has already spoken to Miyake. Menus, then going into the office or back to the wharf.",
+ "tone_profile": "Dry and mildly rueful; sunny seaside setting.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "wry",
+   "pacing_hint": "outside the office; thrown-out lines and smoking lines"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0053",
+   "mood": "neutral",
+   "pacing_hint": "notebook, item, deduction and save menus"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0069",
+   "mood": "calm",
+   "pacing_hint": "looking at the building; go in or go back to the wharf"
+  }
+ ],
+ "invariants": [
+  "Jinguji has been thrown out of the port office by Miyake (0001, 0004) in some branches; he can go back in later.",
+  "'湾岸事務所' (0003) and 港湾管理事務所 (0012, 0057) are the same port office; the office handles ship arrivals and departures at Asami Wharf (0057).",
+  "The building is painted marine blue under a clear sky.",
+  "The 推理 (0049-0050) lines: even after being thrown out he has heard enough; he wants to sort out Miyake's information."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he got himself thrown out, and recognizes that his approach was a mistake"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thrown out a second time: he gives up on this approach; no 'For now'"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない: avoid 'It can't be helped'",
+   "subtext": "he shrugs and puts up with no cigarettes"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he left in a hurry without questioning Miyake enough"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの男 = Miyake, who may still know something"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今はまだいいな: 'Not yet'; no 'For now'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

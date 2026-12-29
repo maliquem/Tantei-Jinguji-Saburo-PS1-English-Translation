@@ -1,0 +1,445 @@
+{
+ "summary": "Evening at the office. Branching hub scene: Masataka (drunk, happy) has brought Shouka and Inspector Kumano back after a concert; Jinguji meets Kuma and Shouka through small talk, Masataka falls asleep at the desk, Jinguji carries him to the private room and walks Shouka home. In the other timeline Masataka is gone and Jinguji and Youko miss him, until he bursts in saying he was attacked in the Shinjuku Station restroom. Also holds Jinguji's decision to protect Masataka and look into the attack, and the Meiji-gumi cooperation report.",
+ "tone_profile": "Warm, comic, domestic in the party branch (drunken slurring, teasing, Kuma's chuckling cop talk); dry and fond narration. A sudden tense turn in the attack branch (pale, trembling Masataka, Youko in assistant mode).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "cheerful homecoming",
+   "pacing_hint": "quick overlapping greetings, drink order jokes"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0064",
+   "mood": "dry, tired, fond; then serious in the attack branch",
+   "pacing_hint": "short narration lines between smokes"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0138",
+   "mood": "menu text, then quiet and nostalgic with Youko; abrupt shock at 0134-0138",
+   "pacing_hint": "slow chat that is cut off by Masataka's shout"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0294",
+   "mood": "party talk: boastful, tipsy, affectionate",
+   "pacing_hint": "Masataka's speech drifts and slurs as the drink takes hold; Kuma's laugh and proverbs"
+  },
+  {
+   "start_line_id": "0295",
+   "end_line_id": "0350",
+   "mood": "gentle, funny: Masataka asleep, Jinguji carries him off",
+   "pacing_hint": "short exchanges, then silence"
+  },
+  {
+   "start_line_id": "0351",
+   "end_line_id": "0369",
+   "mood": "tense in the attack branch; wrap-up at the door",
+   "pacing_hint": "halting speech cut off at 0356"
+  }
+ ],
+ "invariants": [
+  "Several routes share this block. Party route: Masataka's last night in the office, with Kumano and Shouka present; Masataka sleeps at the desk and takes Jinguji's bed. Later route (attack): Masataka is no longer living there; he bursts in saying he was attacked. Never mix facts across routes.",
+  "Masataka's stay is limited to three days counting today, and tonight is the last (0044: 今日で最後). Shouka leaves on a trip tomorrow; he promised to see her off at the airport (0251).",
+  "Kumano is Jinguji's friend Inspector Kumano of the Yodobashi Police Station, Criminal Investigations; this is the first time he meets Masataka and Shouka. Masataka did not know Jinguji's friend was a police inspector (0147).",
+  "Masataka plays or played the flute: 'genius flutist' (0172), now 'a thing of the past', 'a total dropout' (0181), failed 'because I got scared and ran, not because I was bad' (0182). Do not say what he ran from. Shouka did not know he played (0238).",
+  "The flutist at the concert is blind and has played for twenty-plus years (0163); Shouka does not remember the name (0162).",
+  "Shouka's cat: she and Masataka found a kitten yesterday; a friend of Kaede (Mutsumi) who likes cats has taken it. Kumano loves cats; his own cat ignores him.",
+  "Shouka drank little; she is a hostess but weak with alcohol (0241).",
+  "Jinguji went to the Kanto Meiji-gumi: did not see Boss Fuurin, talked to Imaizumi. Imaizumi had not heard of the handgun matter. They agreed to cooperate, on condition that Jinguji also feeds Imaizumi information; Jinguji will choose what to pass on (0116-0123). Kumano's request is the background; do not say more.",
+  "Kuma is the 'phone call this morning' guest (0146, 0271). Jinguji calls him Kuma; Masataka and Youko say Inspector Kumano; Kumano calls Jinguji plain Jinguji (and Shouka by given name, familiar).",
+  "Smoking lines: Jinguji drinks Camus with his Marlboros and keeps this from Youko (0061-0062).",
+  "Pack and menu lines marked ⇒ are fixed; do not change them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrator) told Kuma the story",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma, Jinguji's nickname for Kumano",
+   "subtext": "Kuma was greatly amused by the odd story of how they met Masataka; it raised his curiosity, so he hurried (almost trotting)."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "'正隆達' = Masataka and Shouka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They had already got back to the office before Jinguji and Kuma."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko; '正隆くん達' = Masataka and Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was about to go home, then met them outside the office door."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Masataka",
+   "addressee": "Youko, Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "日本酒 (0011, 0013 drawn out)",
+   "subtext": "Asks for sake, not coffee; the drawn-out 0013 is a drunk's whine. Shouka says he is already drunk; Jinguji's 出来上がってる = he is already well gone."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "'幸せ者' = Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "幸せ者 = lucky/happy fellow, ironic",
+   "subtext": "Jinguji is back in the office (after seeing Shouka home) and Masataka is still asleep in the same posture as when they left."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "通り魔事件 = random street-attack case; 裏に秘められたもの = something hidden behind it",
+   "subtext": "He feels it is too early to write the attack off as a random assault, and decides to protect Masataka and look into it (attack branch)."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "Masataka called the meeting but does not know how to start, so Jinguji will make the introductions himself. Not 'it can't be helped'."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji about Masataka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "招集かけて = called everybody together",
+   "subtext": "Masataka summoned them and then fell asleep; Jinguji lets it go because today is his last day."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "He will lend his private room to Masataka again tonight. Dry resignation, not 'it can't be helped'."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マルボロとカミュ",
+   "subtext": "Marlboro and Camus; 'of course not to Youko' = he is hiding the drinking from her."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She suddenly brought up the cat, so she had been worrying about it all along (Jinguji's reading)."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko has seen him fall asleep and not wake on his first night, so she hesitates to rouse him."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji wonders whether Youko, as a woman, is putting herself in Shouka's place; her look at Masataka is exasperated."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ふふ = Hee hee",
+   "subtext": "'Small children have more flexible sensibilities': she gently calls Masataka childlike. Jinguji's 'Masataka's a small child? You're the one saying cruel things' is a joke, not a rebuke."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answer to 'was he like this from the moment he came back?': no, he was fine until suddenly (急に)."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Youko",
+   "addressee": "Shouka",
+   "register_level": "casual, kind",
+   "register_shift": "Youko drops to casual speech with Shouka",
+   "idiom_or_pun": "気が張ってた = on his guard",
+   "subtext": "Masataka stayed steady while he was escorting Shouka, and relaxed once he was among friends."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "the cat Shouka and Masataka picked up",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko asks if its owner was found; this is the cat Jinguji did not yet know about (0107 '猫？')."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "関東明治組",
+   "subtext": "Reports a visit to the Kanto Meiji-gumi office: saw Imaizumi, not Boss Fuurin."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "流す = pass along/feed information",
+   "subtext": "She worries the Meiji-gumi might act alone on the information and start a gang war (抗争). 'Kumano's request' is the reason she is cautious."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Masataka (he always brought someone to the office)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "誰かしら = somebody or other",
+   "subtext": "Wry fondness: 'he always dragged somebody into the office'. The sentence ends 'な' as if trailing off."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka's voice outside breaks into the talk: the attack branch."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Kumano",
+   "addressee": "Masataka",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "淀橋署刑事課",
+   "subtext": "Introduces himself: Criminal Investigations, Yodobashi Police Station."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Kumano",
+   "addressee": "Masataka",
+   "register_level": "old-fashioned, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "～わい; ワシ-style",
+   "subtext": "Modest brush-off: 'It's nothing as dashing as on TV.'"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "the flutist (blind)",
+   "addressee": "Jinguji, Kumano",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The blind man has played flute for more than twenty years; the sound is pure and moves the heart."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji, Shouka",
+   "register_level": "casual-polite, tipsy",
+   "register_shift": null,
+   "idiom_or_pun": "天才フルーティスト; ドギモ抜かれる = be astonished",
+   "subtext": "Boasting while drunk: 'I'm a genius flutist; you'd all be blown away.' Jinguji, 'Seems to be true', has noticed it is real."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Masataka",
+   "addressee": "everyone",
+   "register_level": "casual, mock-heroic",
+   "register_shift": "from boasting to flat self-dismissal at 0178",
+   "idiom_or_pun": "この美しい音楽青年 = this beautiful young musician (self-praise)",
+   "subtext": "He boasts, then drops to a sad aside: 'but that's all in the past'. Jinguji's puzzled 0179 follows."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual, slurred",
+   "register_shift": null,
+   "idiom_or_pun": "落ちこぼれ = dropout/washout; ビビッて逃げた = got scared and ran",
+   "subtext": "He did not fail from lack of skill but because he lost his nerve. Do not say what he ran from."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual, slurred",
+   "register_shift": null,
+   "idiom_or_pun": "らなー / らって = drunk slurring",
+   "subtext": "'But knowing I'm no good, I think that was a little good.' Render the slur lightly, not phonetically all through."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual, slurred",
+   "register_shift": null,
+   "idiom_or_pun": "れも / しゅる / しょーかちゃーん = slurred 'but' / 'will do' / 'Shouka'",
+   "subtext": "Drunken promise: 'I'll do better from now on, okay, Shouka?'"
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Shouka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouka is not shy with strangers; she is already chatting with Kuma."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Shouka",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ステキですね",
+   "subtext": "'So you're a detective. How wonderful.' Sincere, gentle."
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "かえで姉さん = Kaede (Mutsumi's work name)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "姉さん = senior hostess, big sister",
+   "subtext": "Shouka calls the older hostess Kaede with a respectful 'big sister'. Keep Kaede; do not say that Kaede is Mutsumi."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "俺じゃあこいつの代わりにはならんだろうが",
+   "subtext": "Self-deprecating: 'I'm no substitute for him.' Shouka blushes (0257-0258 flustered, then accepts)."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Kumano",
+   "addressee": "everyone",
+   "register_level": "old-fashioned, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "浪曲 = naniwabushi, sung storytelling ballads",
+   "subtext": "He knows some old-time ballads but nothing about classical music; the contrast is the joke."
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "酔っとる時には本性が出る = a drunk shows his true nature (proverb)",
+   "subtext": "Kuma teases: he got to see Masataka's true self right away."
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Kumano's cat",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His cat has forgotten his face because he has been busy; 'a little sad' is comic."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺君、祥香君 (-kun)",
+   "subtext": "Kumano uses -kun for both; natural English is bare names. He asks Jinguji to see Shouka home safely because the area is rough."
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "デジャヴュ = déjà vu",
+   "subtext": "Masataka asleep face-down on the desk is the same sight as the day he arrived; this time his face is smiling."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was about to leave for her trip tomorrow. Two variants follow: 0313 (Jinguji already knew of the trip) and 0315 (he did not). Do not carry one into the other."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "らちがあかん = this is getting nowhere",
+   "subtext": "After trying to wake Masataka."
+  },
+  {
+   "line_id": "0349",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "占領 = occupied",
+   "subtext": "Masataka has taken over the bed again; Jinguji will sleep on the office sofa with a drink."
+  },
+  {
+   "line_id": "0355",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, shaken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He went to the restroom in the underground of Shinjuku Station; the story is cut off at 0356 'And then there…'."
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "切りもいい = a good stopping point; お開き = break up the party",
+   "subtext": "Kumano and Youko leave together while Jinguji walks Shouka home; Masataka is left asleep (0367 '俺達' = everyone who goes out)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

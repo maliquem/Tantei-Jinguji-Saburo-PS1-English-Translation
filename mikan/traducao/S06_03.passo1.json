@@ -1,0 +1,122 @@
+{
+ "summary": "Narrator Jinguji. Back at the office, Youko greets him. They read the envelope together: three victims, two identified (Thomas Anderson, American student, who worked at Bar Venice; Suvichan Sorada, illegal worker from Murson), one unnamed man found at Harumi Pier, likely killed by a Japanese sword. Youko asks to visit the first discoverer, Naoya Tsuzaki, because the weapon differs; Jinguji agrees and decides to start with Anderson at Venice. Many optional looks and smokes.",
+ "tone_profile": "Jinguji voice: dry, tired, protective of Youko. Youko: warm, observant, earnest when she has a lead.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "warm homecoming, smoke and doubt",
+   "pacing_hint": "short and light"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "052",
+   "mood": "case file, sober",
+   "pacing_hint": "factual summaries; facts exact"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "070",
+   "mood": "gentle, quietly proud of Youko",
+   "pacing_hint": "short looks; keep it understated"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "089",
+   "mood": "brisk, purposeful",
+   "pacing_hint": "Youko's reasoning in three boxes; decisive closing"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; Youko calls him sensei (Boss).",
+  "Three victims; all foreigners; sharp blade and cut up; the nameless victim is the man beaten in front of the Kima Theater, found at Harumi Pier, probably killed by a Japanese sword (only one with a different weapon).",
+  "Thomas Anderson, 26, American, student visa, enrolled at M University, part-time at Bar Venice; Suvichan Sorada, illegal worker from Murson.",
+  "First discoverer of the body is Naoya Tsuzaki, who lives near Harumi Pier.",
+  "Youko will start with the nameless victim and meet Tsuzaki; Jinguji will start with Anderson at Venice (not far from the office).",
+  "The envelope holds only a map of body locations, victims' photos and an ID list; the police have no leads."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can't throw the pull tab away; mild self-mockery."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the killer",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sharp blade; the bodies are always cut up."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "the autopsy report",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only this one may have been killed with a Japanese sword; the others were not."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "幸か不幸か = for better or worse",
+   "subtext": "He has never met a murder with an ashtray; dry joke."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decides to give her a real share of the work."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, distracted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Absorbed in reading; asks him to wait."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, earnest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her reasoning: why a different weapon? Maybe the scene holds a hint; the discoverer saw it first. The speech runs across 076-078."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Approves, tells her to be careful."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The office is small: no spare hands, so the split of work follows."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

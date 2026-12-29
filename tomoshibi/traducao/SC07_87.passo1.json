@@ -1,0 +1,90 @@
+{
+ "summary": "Jinguji stands outside the Ogino Inn (old-fashioned inn district, Tokyo) where Mrs. Suda has been staying. He thinks about Sachiko Suda, who was already dead a year before the case started, and whether to visit her mother. Branches: look around, enter the inn, or not; if Suda has gone home to Akita, he regrets arriving late.",
+ "tone_profile": "Quiet, heavy, self-reproaching noir narration; guilt about the client; Shinjuku as an indifferent city. Past tense, short sentences; present only for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0030",
+   "mood": "heavy, reflective",
+   "pacing_hint": "smoking monologues, each a separate branch; slow, trailing off"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0063",
+   "mood": "neutral",
+   "pacing_hint": "notebook menu"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0078",
+   "mood": "quiet, melancholic",
+   "pacing_hint": "short descriptions of the inn district; last two lines regret"
+  }
+ ],
+ "invariants": [
+  "Smoking lines vary by how many cigarettes remain and by visit count; each is a separate branch (case 0/1/2): do not link branches or write 'again'. Out of cigarettes from the start of this chapter until a shop sells them (SC08_00).",
+  "Sachiko Suda was already dead for a year before Jinguji was hired; the client's mother (Taeko Suda) hired him to find a daughter who was already dead. He feels he could do nothing for the client from the start (0011-0012).",
+  "須田 alone in narration = the mother, Taeko Suda (Mrs. Suda); Sachiko is always named with her given name.",
+  "0017: it is Mrs. Suda's WORDS (what she said to him) that stay in his ears, not the cigarette.",
+  "0019-0020: Shinjuku swallows human feelings without feeling; but the city isn't to blame, people who live there are.",
+  "0027: four names linked by the case: Sachiko Suda, Shouka, Iwatani, Nirasaki. Their link is not yet known to him.",
+  "0075-0078: two branches: Suda still in the inn (nothing more he can tell her) or already gone back home (he arrived too late)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "須田 = Mrs. Suda, the mother; 'meet her once' = visit her at the inn"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can say nothing comforting, but she may need someone to vent her grief to; this is why he goes"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Mrs. Suda's words (subject of 離れる)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her words (from the inn scene) stay with him"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if deserted, an inn like this is a good place for a Tokyo sightseer to stay: quiet, calm; no negative judgment"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "味を醸し出す = the age gives it character",
+   "subtext": "Age as flavor, not as decay"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "実家に帰る = Mrs. Suda went back to her family home in Akita"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

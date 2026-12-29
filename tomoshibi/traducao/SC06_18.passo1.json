@@ -1,0 +1,169 @@
+{
+ "summary": "Morning at the office after Jinguji and Youko come back from the airport (Masataka has flown to Austria with Shouka's family case). Youko takes daily orders; Masataka phones each morning from Austria about Shouka (unconscious, then recovering) and about a witness who says her fall was no accident. Many variants by day.",
+ "tone_profile": "Dry first-person noir; light warmth with Youko and Masataka; worry under the jokes about Shouka.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0087",
+   "mood": "tired, routine",
+   "pacing_hint": "short wry narration; smoking asides"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0185",
+   "mood": "businesslike",
+   "pacing_hint": "plain orders to Youko; items and menu boxes are neutral"
+  },
+  {
+   "start_line_id": "0186",
+   "end_line_id": "0302",
+   "mood": "anxious-warm",
+   "pacing_hint": "phone dialogue brisk; Masataka tumbles, Jinguji answers short"
+  },
+  {
+   "start_line_id": "0303",
+   "end_line_id": "0387",
+   "mood": "gentle, teasing",
+   "pacing_hint": "Youko and Jinguji banter; end on worry for Shouka"
+  }
+ ],
+ "invariants": [
+  "Masataka is in Austria at Shouka's hospital; Shouka is alive but unconscious at first, later wakes up gradually (doctors say her life is not in danger).",
+  "Masataka's daily call comes at about the hour when it is morning in Japan; Youko notes it is the middle of the night in Austria.",
+  "Someone (Charlotte, per Masataka) says Shouka's fall was not an accident; Jinguji tells Masataka not to poke into it himself and to do nothing beyond hearing them out.",
+  "Charlotte and Fritz are Austrian siblings who found Shouka; Tess is the dog Charlotte happened to have with her.",
+  "Jinguji orders Youko never to act alone when something may be dangerous and to call him at once; she is to thank Miyoshi for the voicemail.",
+  "Miyoshi (Yodobashi forensics) left a voicemail: new-model handgun, she analyzed it, some findings, come by the station; she wants a beer for calling.",
+  "Jinguji's orders: new-model handgun information; people involved in gun dealing; Miyoshi; Imaizumi (ask whether European-looking dealers ever approached him).",
+  "Jinguji has delayed the handgun investigation several times and owes Kuma for it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji (asleep on the sofa)",
+   "register_level": "polite",
+   "register_shift": "cut-off 'Boss' as she wakes him",
+   "idiom_or_pun": "先生 = Boss (cut off: '…ss, Boss')",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, scolding gently",
+   "register_shift": null,
+   "idiom_or_pun": "また = 'again': he fell asleep on the sofa before",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka is waiting on the phone; she is already smiling about it"
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She points out it is the middle of the night in Austria, so the call is odd"
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん: affectionate; English drops the suffix: Shouka",
+   "subtext": null
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Miyoshi (voicemail)",
+   "addressee": "Jinguji",
+   "register_level": "polite but odd",
+   "register_shift": null,
+   "idiom_or_pun": "ビール一杯おごり = her fee for phoning is one beer",
+   "subtext": "Playful: she lets the favor be paid with a drink"
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "コレクトコール: collect call; joke about making Jinguji pay",
+   "subtext": "Jinguji's silent '…' is his deadpan reply; Masataka takes it back at once"
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The person who says it was not an accident is a woman (Charlotte); Masataka does not name her yet"
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Charlotte; Masataka wants to act if it is true"
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "firm, short",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warning: doing something rash would be more dangerous, not less"
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, relieved",
+   "register_shift": null,
+   "idiom_or_pun": "パワーをくれる = gives me energy",
+   "subtext": null
+  },
+  {
+   "line_id": "0375",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": "いいコンビ = a good pair/duo (comic)",
+   "subtext": "She teases Jinguji and Masataka are alike"
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ブルーになって = got blue (low), then bounced back",
+   "subtext": null
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone has been ringing; she tells Boss not to leave Masataka waiting"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,281 @@
+{
+ "summary": "Jinguji drops in at Bar Kasumi, where sisters Kasumi and Manami run the place. Long, non-linear hub: smoking lines (Manami asking about his Marlboros, quitting, dreams), looks and talks with each sister, cards, the Camus bottle, a quiz about his ideal woman, and Manami trying to tell him a dream and sometimes forgetting it. Kasumi is gentle and gives off quiet signs of affection; Manami is chatty and teasing. Several branches end the visit (leaving, or staying longer).",
+ "tone_profile": "Warm, light, dry-humored. Kasumi calm and refined; Manami bouncy, teasing, informal with Jinguji. Jinguji deadpan, fond, never gushing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "warm homecoming",
+   "pacing_hint": "easy greetings, settling in"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0129",
+   "mood": "cozy, playful, a little tender",
+   "pacing_hint": "smoking talk and Kasumi's conversation; leave room for her quiet lines and Manami's interruptions"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0274",
+   "mood": "teasing, comic",
+   "pacing_hint": "Manami's dream: build-up, escalating choice prompts, pay-off or fizzle"
+  },
+  {
+   "start_line_id": "0275",
+   "end_line_id": "0752",
+   "mood": "relaxed, chatty",
+   "pacing_hint": "cards, the bottle, Kasumi and Manami topics, the ideal-woman quiz; mostly already done elsewhere"
+  },
+  {
+   "start_line_id": "0753",
+   "end_line_id": "0806",
+   "mood": "fond farewell or lingering",
+   "pacing_hint": "short goodbyes; Manami pouts"
+  }
+ ],
+ "invariants": [
+  "Kasumi Amanuma and her younger sister Manami run the bar. Manami addresses Kasumi as 'Sis' (お姉ちゃん).",
+  "Jinguji drinks Camus, nearly all of the bar's supply; Kasumi keeps a separate Camus stock for him and for other customers, so it never runs short.",
+  "Jinguji smokes only Marlboro and has never tried to quit (0051).",
+  "Manami says she dreamed about Jinguji yesterday but whether she tells it depends on the branch. In the telling (0240-0258): she was captured by an evil organization, the famous singer Hikaru Koshikawa came to rescue her but was quickly beaten by the enemy boss, the boss turned out to be Jinguji himself, she was happy to be captured by him, joined his gang, and the two conquered the world and lived happily. In other branches she forgets the dream or refuses to tell it.",
+  "Kasumi says Jinguji is special to the sisters; in 0103 she says so again, low, and he does not catch it.",
+  "Kasumi worries he looks unwell; she says she finds his face attractive (0119) and gets flustered when Manami teases her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いつもの席 = his usual seat; shows he is a regular."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly, informal with 神宮寺さん",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks whether he really never smokes anything but Marlboro."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is racking her brain over something she half remembers; the object is not stated here, keep 'it' vague."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: he does not care what she remembers, he wants a cigarette."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I forgot' is an evasion; Manami reads it that way (0045) and he denies it (0046)."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怒涛の質問攻撃 = relentless barrage of questions",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fears he is drinking the bar dry of Camus."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Camus is stocked separately for him and for other customers; reassure, do not overstate."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お愛想 = polite flattery, social courtesy",
+   "subtext": "He is modestly saying it would please him even as mere courtesy."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hushed",
+   "register_shift": "drops to a murmur",
+   "idiom_or_pun": null,
+   "subtext": "Quiet sincerity, verging on romantic; he half-hears it (0104, 'Did you say something?') and she covers (0105). Keep it understated."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating: he was born with that pale look."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A slip of real affection; Manami pounces on it in 0120-0124."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi (about her)",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん = Sis",
+   "subtext": "Teasing her sister for a bold remark."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ムキになる = getting defensive/worked up",
+   "subtext": "Getting so worked up is suspicious."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He expects the dream to be nonsense; teasing banter."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prompt before a choice; the same box repeats before each reply."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないな = a resigned 'oh, all right'",
+   "subtext": "He is humoring her, not complaining; do not render as 'can't be helped'."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She forgot the dream after all; comic let-down."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She decides not to tell today; whether she truly forgot or is teasing stays open."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Advice: stop forcing it and the memory comes back."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual storytelling",
+   "register_shift": null,
+   "idiom_or_pun": "悪の組織 = an evil organization/syndicate (cartoon-style)",
+   "subtext": null
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "越川光 (Hikaru Koshikawa) is a currently hugely popular (fictional) singer."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "mock-narrator ('...だったのです！')",
+   "register_shift": "storyteller flourish",
+   "idiom_or_pun": null,
+   "subtext": "Dramatic reveal told with a fairy-tale flourish; she uses his full name."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "fairy-tale register",
+   "register_shift": null,
+   "idiom_or_pun": "...暮らしましたとさ / めでたしめでたし = traditional storybook ending",
+   "subtext": null
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sleeps too little to even dream."
+  },
+  {
+   "line_id": "0764",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふくれっつら = pouting face",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

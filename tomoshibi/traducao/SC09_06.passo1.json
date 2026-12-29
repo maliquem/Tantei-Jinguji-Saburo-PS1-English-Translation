@@ -1,0 +1,54 @@
+{
+ "summary": "Inside the police station, Stefan fixes Jinguji with a hard stare and asks if there is any progress. Jinguji looks at the room, the computer and Stefan's neat desk; he remembers Kuma's rule that a desk shows its owner.",
+ "tone_profile": "Dry, observant; Stefan clipped and cool.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "tense, wry",
+   "pacing_hint": "stare, then no-smoking asides"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0044",
+   "mood": "observational",
+   "pacing_hint": "room, computer, desk; Kuma memory"
+  }
+ ],
+ "invariants": [
+  "Place: Vienna police station, Stefan's workplace. Speech is German; Jinguji understands about half.",
+  "Stefan's desk is orderly as if every item were calculated; Jinguji guesses he works by data.",
+  "The advice 'a desk shows its owner' came from Kuma (Kumano).",
+  "Yodobashi Police Station's Criminal Investigations section is Jinguji's comparison point from home."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Stefan",
+   "addressee": "Jinguji",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold question, not small talk."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoking is not formally banned but he expects to be nagged."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma' taught him that; see term list (熊さん = Kuma)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

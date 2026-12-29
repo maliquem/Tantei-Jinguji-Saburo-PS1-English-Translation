@@ -1,0 +1,105 @@
+{
+ "summary": "Night at St. Stephen's Cathedral: Jinguji looks around and talks with an elegant old woman who cannot help. Menu: surroundings, cathedral, old woman, move on.",
+ "tone_profile": "Quiet, gentle; the old woman is gracious and chatty.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "calm",
+   "pacing_hint": "arrival, smoking asides, moving on"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0048",
+   "mood": "observational",
+   "pacing_hint": "surroundings and cathedral"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0076",
+   "mood": "gentle",
+   "pacing_hint": "conversation with the old woman"
+  }
+ ],
+ "invariants": [
+  "The old woman is in her late seventies, refined, and has come to worship out of habit; she has never spoken to a foreigner before.",
+  "She cannot help find the Asian man and woman; she compliments Jinguji's German.",
+  "Jinguji is dressed in a suit and says he is working.",
+  "The cathedral is about 120 to 130 meters high; built centuries ago."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワラにもすがる: clutching at straws.",
+   "subtext": null
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "痛み: wear and tear (of the paving).",
+   "subtext": "Not pain."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シュテファン: cathedral's name vs the detective Stefan.",
+   "subtext": "Make the shared name visible: 'St. Stephen's' and 'Stefan'."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'１２０〜３０ｍ' = 120 to 130 meters."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "old woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asians like himself: a man and a woman."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "old woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She assumes he lost friends."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "old woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The conversation is in German per the story; write ordinary English."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Crammed, shallow study'; modest."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,107 @@
+{
+ "summary": "Imaizumi tells Jinguji what went wrong: he confronted Nirasaki about the gun deal overnight, Nirasaki admitted it and asked for a night to explain, then vanished with several young men. Jinguji briefly tells him about yesterday, grows coldly calm, and reads Nirasaki's flight as a challenge. Imaizumi asks for help, the Meiji-gumi will search; Jinguji has his own reasons and vows not to let Nirasaki have his way.",
+ "tone_profile": "Imaizumi: courteous but furious, yakuza idiom. Jinguji: terse, then a cold inner resolve; narration is clipped and analytic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "furious, humiliated",
+   "pacing_hint": "Imaizumi's account in clipped sentences"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0017",
+   "mood": "cold, analytic",
+   "pacing_hint": "Jinguji reads Nirasaki's intent"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0022",
+   "mood": "resolute",
+   "pacing_hint": "agreement and vow"
+  }
+ ],
+ "invariants": [
+  "Imaizumi confronted Nirasaki at night over the gun deal; Nirasaki admitted it, bowed his head and said there was a reason he wanted to explain to Imaizumi alone; Imaizumi gave him a night.",
+  "Nirasaki then vanished with several young men he had arranged beforehand: it was planned.",
+  "Jinguji tells Imaizumi what happened yesterday in brief; Imaizumi is more furious.",
+  "Jinguji's reading: Nirasaki knew his name would surface once Shouka survived, expected the gun deal to be traced, and deliberately challenges him. The two cases are not yet linked.",
+  "0020: Nirasaki is said to have pushed Shouka: Jinguji's belief at this point; keep the 'という' (reported) tone.",
+  "The Meiji-gumi will hunt for Nirasaki and wants Jinguji's help; he accepted in the flow of talk but has his own reasons."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": "yakuza, courteous",
+   "register_shift": null,
+   "idiom_or_pun": "バックレる = slang for slipping away/skipping out",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Nirasaki (quoted by Imaizumi)",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今泉さんだけには = to you alone, Imaizumi",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "情にほだされて = softened by sympathy",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やっこさん = that fellow; アタシを踊らせて = made me dance to his tune",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日の出来事 = what happened yesterday; not specified here",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he foresaw his name coming out once Shouka was saved"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Nirasaki (imagined)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お前 = Nirasaki's imagined challenge to Jinguji",
+   "subtext": null
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "祥香を突き落としたという韮崎 = Nirasaki, who is said to have pushed Shouka",
+   "subtext": "Jinguji's inference at this stage"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

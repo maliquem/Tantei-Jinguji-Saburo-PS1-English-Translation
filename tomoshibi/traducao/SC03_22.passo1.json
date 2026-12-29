@@ -1,0 +1,193 @@
+{
+ "summary": "Daytime at the Kabukicho Ichibangai arch. Jinguji meets his friend Inspector Kumano (Kuma), who suggests asking Karasuhama at the Alta police box, then rushes off. Cigarette asides, menu lines about the arch, Kuma, and the building.",
+ "tone_profile": "Warm, relaxed, wry; light friendship banter; a sliver of loneliness in the cold wind.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "pleased surprise",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0028",
+   "mood": "quiet, wry",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0113",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0143",
+   "mood": "warm then rushed",
+   "pacing_hint": "Kuma talks, hurries off"
+  }
+ ],
+ "invariants": [
+  "Kuma is Sanzou Kumano, veteran Inspector in Criminal Investigations at Yodobashi Police Station, Metropolitan Police Department; drinking buddy of Jinguji.",
+  "Kuma tells him to ask Karasuhama, the officer at the Alta police box by the East Exit; Jinguji knows him.",
+  "Kuma is in a hurry: 'ふもっ！' means he suddenly remembers something and runs.",
+  "Kuma still calls Jinguji 'Jinguji'; Jinguji calls him 'Kuma'.",
+  "Smoking: out of cigarettes, vending machine nearby, or lit in front of Kuma."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano (man's voice)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A man's voice before Jinguji recognises him; the label is 'Man's Voice' and then 0002 names him."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cigarettes do not matter now that he has met an old friend."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing about his unquitting Marlboro habit."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I knew you'd say that': affection."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The cold wind tries to get into his heart: lonely mood."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A street tout with a sign; per project rules 客引き = tout, not 'barker' (that is for the nightclub man)."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Narrator",
+   "addressee": "—",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼 = the tout: hardly anyone looks at him."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pre-written English says 'those mustache': the translator should keep 'that mustache'. Flag to the reviewer."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The three of us = Jinguji, Youko and Kuma."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ぼちぼち = 'so-so, getting by'."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether there is a case in Kabukicho."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating: they work even an old man hard."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint only: Karasuhama may know the area."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "friendly",
+   "register_shift": "sincere",
+   "idiom_or_pun": null,
+   "subtext": "He had completely forgotten Karasuhama; sincere thanks."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふもっ！ = a start of surprise.",
+   "subtext": "He remembers urgent business and leaves abruptly."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma is still there if he looks at the building; casual question."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The building 'swallows people and spits them out': a mild personification, not literal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,185 @@
+{
+ "summary": "Third and last day. Jinguji reports the result of the search for Sachiko Suda to her mother in the office reception area. Branches differ by what he learned (apartment, workplace, close friend Mutsumi, ex-boyfriend Matsuoka) and by whether he returns the photo, hands over the landlady's letter, or tells her he has asked a police friend to look into it. The client reads one of Sachiko's old letters aloud and breaks down. Jinguji cannot say the worst and ends the case with regret. Smoking, notebook, save and room boxes surround it.",
+ "tone_profile": "Dry first-person Jinguji, subdued and weighed down by failure. In speech to the client he is formal, careful and gentle; Mrs. Suda is timid, trailing off, apologetic. No melodrama; the letter is plain and homely.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "heavy, wry",
+   "pacing_hint": "arrival at the sofa; short smoking boxes with Jinguji's thoughts on the job"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0055",
+   "mood": "quiet",
+   "pacing_hint": "item descriptions and the letter scene: Suda reads, falters, cannot go on; save prompt"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0113",
+   "mood": "grave, careful",
+   "pacing_hint": "the formal report in several versions; short sentences, pauses after the hard news, Suda's one-word reactions"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0151",
+   "mood": "sad, gentle",
+   "pacing_hint": "photo returned, police friend mentioned or not, the client leaves; Jinguji has no comforting words"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0166",
+   "mood": "neutral, wry",
+   "pacing_hint": "sofa and table descriptions; the choice to go back to the office"
+  }
+ ],
+ "invariants": [
+  "Mrs. Suda commissioned a three-day search; Jinguji is formal with her ('Mrs. Suda') and she calls him 'Mr. Jinguji'. She is the client; Sachiko is her daughter, the 'target'.",
+  "The result: Sachiko has vanished, about a year ago, from her apartment and from her workplace; her friend and ex-boyfriend have had no contact since. In branches 0075 to 0113 he is less certain ('it seems', 'possibility').",
+  "Branches differ on what he could not do: talk enough to the ex-boyfriend (he, 0078 to 0088) or to the close friend (she, 0097 to 0112); do not swap them. He calls it his own shortcoming.",
+  "Mrs. Suda says three days was too short a request (0084) in the branches where Jinguji tells her he could not reach the person.",
+  "He does not say aloud that Sachiko may have been caught up in a crime (0051 to 0052); in 0120 to 0124 he does say a police friend will look into it on his own, and names Detective Kobayashi of Yodobashi Police Station.",
+  "Sachiko's letter is addressed to her mother, written before she vanished, and mentions her home town Tazawa and the thought of returning home once spring had passed that year. Mrs. Suda reads it aloud and cannot finish.",
+  "The landlady Yuzawa gave Jinguji the letters in a paper bag; he hands it to Mrs. Suda. Photo of Sachiko is returned in one branch.",
+  "The 'Thank You' envelope (御礼) with brand-new notes: accepted in one branch (0145), refused in another (0147 to 0149) because he felt the work did not deserve payment.",
+  "'Two days ago' (おととい) the same scene took place on the first morning: the first time Suda sat on this sofa."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "おととい = the day before yesterday",
+   "subtext": "It is the third day, counting today, so the first meeting was two days earlier."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "very polite, humble",
+   "register_shift": null,
+   "idiom_or_pun": "やはり = 'as we feared', expected",
+   "subtext": "He says the hard thing as softly as possible; 失踪 = disappearance."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The reason for the contact lapse could not be checked for lack of time; he does not blame her request."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "very polite, humble",
+   "register_shift": null,
+   "idiom_or_pun": "私ども = we (humble)",
+   "subtext": "'We' = he and the agency; 彼 in 0080 is the ex-boyfriend (branch 0078 to 0092)."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 here is the close friend, not Sachiko; make the referent clear in English without naming her."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A clearer answer' = he could have been surer whether Sachiko is in danger."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "very polite, humble",
+   "register_shift": null,
+   "idiom_or_pun": "出過ぎた事 = going beyond my place",
+   "subtext": "He acted unasked; police cannot move unless it is clearly a crime, so a friendly detective will look into last year's events alone."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": "polite, shaken",
+   "register_shift": null,
+   "idiom_or_pun": "何が何やら = not knowing which way is up",
+   "subtext": "She is overwhelmed, not rude."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "刑事 = detective (police)",
+   "subtext": "Kobayashi is the Yodobashi detective friend; use 'Detective Kobayashi'."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He urges her to keep searching, even elsewhere, since this case is ending."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "When Sachiko returns, her mother must be strong; he speaks as if return is still possible."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "御礼 = thank-you gift money",
+   "subtext": "The brushed ink inscription on the envelope; render as a sign."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Mrs. Suda reading Sachiko's letter",
+   "addressee": "Mrs. Suda (as Sachiko to her mother)",
+   "register_level": "casual daughter-to-mother",
+   "register_shift": "Suda's polite voice to Sachiko's casual written voice",
+   "idiom_or_pun": "母さん = Mom",
+   "subtext": "The voice is Sachiko's, spoken by her mother, so put it in quotes. 田沢 is a place name in Akita (Tazawa); keep as the real place, no gloss."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Mrs. Suda reading",
+   "addressee": "Mrs. Suda (as Sachiko)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Once spring has passed this year' she thought she might go home: the visit never happened. The dots mark Mrs. Suda choking up; keep the broken rhythm."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "大きな顔で = with a clear conscience, holding one's head up",
+   "subtext": "He wants to deserve a fee next time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

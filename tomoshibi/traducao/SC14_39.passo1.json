@@ -1,0 +1,47 @@
+{
+ "summary": "Recap deduction after Miyake of the Asami Wharf office said he saw Nirasaki and David meet several times. Same chain as SC14_33: Nirasaki got his gun on his own; Function is the Kabukicho club; gun trade plus harbor means smuggling, with smuggled guns put ashore at Asami Wharf; the person who analyzed the guns is Miyoshi, who left a message; Jinguji will visit her soon.",
+ "tone_profile": "Methodical, dry; same wrong-branch self-mockery as SC14_33.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "methodical",
+   "pacing_hint": "recap, gun origin"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0039",
+   "mood": "methodical",
+   "pacing_hint": "Function, David, port, smuggling"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0056",
+   "mood": "methodical, wry",
+   "pacing_hint": "who analyzed the gun; decision to visit Miyoshi"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0075",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Acquired on His Own; Kabukicho Club; Smuggling; Miyoshi.",
+  "Miyake is the port office clerk at Asami Wharf; he saw the two men meet 'several times' (何度か).",
+  "Most lines are '=' to SC14_33: they are filled in automatically."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "港湾管理事務員 = port office clerk; keep his role as Asami Wharf port clerk."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

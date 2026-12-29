@@ -1,0 +1,147 @@
+{
+ "summary": "Spooked by the man in the brown suit, Yono runs into a back alley; the man follows and calls out. He turns out to be Saburo Jinguji, a private detective investigating Okayasu-gumi, and a drinking friend of Ikegami ('Gami'). When Yono tells him Ikegami is dead, Jinguji is stunned; Yono relaxes, realising he is not Okayasu-gumi, and agrees to go to his office.",
+ "tone_profile": "Frightened and guarded, loosening to wary trust; Jinguji brusque and rough, then shaken.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "fear, flight, then decision",
+   "pacing_hint": "fast, then settles"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "016",
+   "mood": "suspicion",
+   "pacing_hint": "slow; menu boxes"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "030",
+   "mood": "tense standoff, brusque banter",
+   "pacing_hint": "medium; box 028 runs into 029"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "043",
+   "mood": "shock, grief",
+   "pacing_hint": "slow; 038 is silence"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "049",
+   "mood": "relief",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku); he does not know the man's name until 029.",
+  "Before 029 the man is 'Man' (menu term); after it he is Jinguji.",
+  "Jinguji says he is a private detective investigating a case; he points at the Okayasu-gumi office.",
+  "Yono first says 'freelance journalist' (027), then gives his card and says he is now with Soubunsha (031).",
+  "Jinguji knows Ikegami Yasuaki as a drinking buddy at bars ('Gami'); he thinks he works at Soubunsha.",
+  "Yono tells him bluntly that Ikegami has died; Jinguji does not believe it at first.",
+  "Yono stops retreating once the man says he means no harm; he concludes the man is not Okayasu-gumi (048)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "the man (Jinguji)",
+   "addressee": "Yono",
+   "register_level": "rough, brusque, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "the man (Jinguji)",
+   "addressee": "Yono",
+   "register_level": "rough; uses anta (blunt 'you')",
+   "register_shift": "brusque address, softens at 033 to kun",
+   "idiom_or_pun": null,
+   "subtext": "Reassuring him: not out to do anything to him."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Yono",
+   "addressee": "the man",
+   "register_level": "polite, guarded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refuses to say more: protects his story."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Yono",
+   "addressee": "the man",
+   "register_level": "polite, guarded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Freelance' is a cautious self-description; he is now at Soubunsha (031)."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "the man (Jinguji)",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The quote continues across 028 and 029; keep the quotation marks open then close."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if Ikegami Yasuaki is at his company; the quote continues into 034."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Though only a drinking buddy' is a modest qualification of the friendship."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Gami = Ikegami's nickname, Jinguji's pet name for him.",
+   "subtext": null
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite, respectful toward the dead (honorific passive)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Softens the news with the honorific 'passed away'."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "blunt, disbelieving",
+   "register_shift": null,
+   "idiom_or_pun": "'You're joking, right?'",
+   "subtext": "Denial in grief."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Yono (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'worst scenario' = the man being Okayasu-gumi."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

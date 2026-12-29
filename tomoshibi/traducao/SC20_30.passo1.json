@@ -1,0 +1,111 @@
+{
+ "summary": "Memorial character files of Kaoru Yoshioka (Iwatani's late girlfriend) and Chinatsu Negishi (Nirasaki's late childhood friend).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0026",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0027",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0029",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Kaoru Yoshioka: died aged 24 (享年), birthday May 27, type A, formerly in Maruoki Trading sales. Chinatsu Negishi: died aged 25, birthday Nov 30, type A, formerly Nikoniko Bento clerk. Ages are ages at death.",
+  "Kaoru: from Nagano; loved trekking; joined Maruoki Trading, same year as Iwatani, assigned to sales; popular; taught the indoorsy Iwatani to enjoy hill walking; they began dating a year after joining, an open couple expected to marry; one year later she fell to her death on a trip to Austria with a friend; Iwatani changed jobs three months afterwards.",
+  "Chinatsu: born in Onomichi; her mother died giving birth; raised by her father; Nirasaki's classmate from primary school who protected her from bullies; they separated after junior high and Nirasaki promised to come for her; the promise was made on the grounds of Jourenji; her father died of cancer when she was 18; Nirasaki came at 20 as a Kanto Meiji-gumi member and she chose to trust him and moved to Tokyo; lived together in a corner of Shinjuku and she worked at a bento shop and became its sign girl; after two years she was killed instantly by a stray bullet from a rival gang while delivering bento during a Meiji-gumi turf war; Nirasaki insisted her ashes go to Onomichi, buried at Jourenji where they used to go."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kaoru",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "享年: age at death; she is a dead woman, the file is in past tense"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Iwatani and Kaoru",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "同期: joined the same year; keep Iwatani's name as is"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kaoru",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "友人と二人で: with a friend (unnamed here); 滑落事故 = a fall while climbing"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "岩谷はその三ヶ月後に転職している: states a fact with no commentary; do not add motives"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Nirasaki and Chinatsu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "必ず迎えに来る: he swore to come back for her"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "関東明治組組員となっていた: she found him already a yakuza"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "a rival gang's gunman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "流れ弾: a stray bullet; she died instantly while delivering bento"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "強い要望: his strong insistence; 浄蓮寺 = Jourenji in Onomichi"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

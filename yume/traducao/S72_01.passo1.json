@@ -1,0 +1,49 @@
+{
+ "summary": "The three suspects from left to right: Hajime Ichinomiya (Company X), Jirou Nitani (Company Y), Yuuzou Mishima (Company Z). Each visited the workroom once in the morning, then waited at the lodge; each has a gap of a few minutes with no alibi. A table of their movements, from the maid's testimony, is shown as an image.",
+ "tone_profile": "Host, plain.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "plain",
+   "pacing_hint": "three names, then how to read the table"
+  }
+ ],
+ "invariants": [
+  "Suspects left to right: Company X, Hajime Ichinomiya; Company Y, Jirou Nitani; Company Z, Yuuzou Mishima.",
+  "003: each visited Nashimoto's workroom once in the morning. 004: afterwards all three waited for the manuscript in the lodge across from the workroom.",
+  "005: each has a gap of only a few minutes after entering the lodge with no alibi. The table itself is an image the translator cannot see; times in this block are none, do not invent any.",
+  "007: reliable because it comes from the maid, whose alibi is firm (the maid's gender is not given: avoid pronouns). 008: typo, read 'better to keep it in mind'.",
+  "No pronouns for the suspects: names or 'the suspects'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ｘ社 = Company X (a magazine company; keep X, Y, Z)",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the maid (gender unstated)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明確なアリバイを持つメイド = a maid with a firm alibi",
+   "subtext": "the table can be trusted"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "把握しておいて方がいい = typo for おいた方が: 'better to keep in mind'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

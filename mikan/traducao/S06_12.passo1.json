@@ -1,0 +1,166 @@
+{
+ "summary": "Forensics at the station. Miyoshi, the eccentric forensics officer, greets Jinguji with 'Anything you'd like analyzed?', bans smoking, and delivers deadpan jokes. If he shows her the old-style pull tab she asks for it and, when he gives it, hints that he should think about where to get cigarettes in Kabukicho (Bar Kasumi) and promises more secrets for more tabs.",
+ "tone_profile": "Comic. Jinguji deadpan and exasperated; Miyoshi bright, sudden, literal-minded, lab-obsessed; the humor must stay funny and not cartoonish.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "quirky",
+   "pacing_hint": "short menu and inventory"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "036",
+   "mood": "wry, teasing",
+   "pacing_hint": "short descriptions of Miyoshi and her doll"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "063",
+   "mood": "comic exchanges",
+   "pacing_hint": "snappy dialogue and smoking refusals"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "092",
+   "mood": "deadpan comedy",
+   "pacing_hint": "quick back-and-forth, punchline at 067"
+  },
+  {
+   "start_line_id": "093",
+   "end_line_id": "099",
+   "mood": "bright, then a hint",
+   "pacing_hint": "enthusiastic; hint in 096-097 must stay cryptic"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person.",
+  "Miyoshi's greeting 'Anything you'd like analyzed?' is her usual hello; 'Ms. Miyoshi' in narration of 000.",
+  "Smoking is forbidden in the lab (smoke harms the instruments and chemicals).",
+  "Miyoshi made the Kumano doll herself and takes it home every day; she will not give it away.",
+  "Showing the notebook gets only 'a black leather notebook, nothing more'.",
+  "The photos were taken by a colleague at Metropolitan Police forensics; she only knew that because of the colleague.",
+  "Miyoshi collects old-style pull tabs and asks for his one; if he gives it she gives a hint and asks for more.",
+  "The hint (096-097): when he wants cigarettes in Kabukicho, think carefully and he may remember something good; the place is Kabukicho; this points to Bar Kasumi but must not name it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "女史 = Ms.",
+   "subtext": "Respectful for a woman professional."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "化粧っ気 = hint of makeup",
+   "subtext": "He thinks she would be prettier with a little makeup."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Miyoshi hugs the Kumano doll she made",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Friendly talker, but few can follow her topics."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite but brusque",
+   "register_shift": null,
+   "idiom_or_pun": "あげませんよ = I won't give it to you",
+   "subtext": "She thinks he covets the Kumano doll; he says nothing."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "鑑識します？ = offering to run forensics as a greeting",
+   "subtext": "Her odd greeting (see 038)."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fingerprinting, gunpowder and blood tests are simple routine to her."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As I said before' refers to the earlier smoking refusal (053)."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "それ以外の何物でもありません = it is nothing other than that",
+   "subtext": "Literal, useless answer; the joke is that she states the obvious as if it were a finding."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "警視庁の鑑識課 = Metropolitan Police Department forensics division",
+   "subtext": "She recognized the photo's origin."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I only knew a colleague took it'; punchline that she deduced nothing."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, cryptic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint toward Bar Kasumi (Marlboro supply in Kabukicho); do not name it."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "取って置きの情報 = her very best saved-up information",
+   "subtext": "Bring more pull tabs and she will give more hints."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

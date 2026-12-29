@@ -1,0 +1,78 @@
+{
+ "summary": "Marina at night. Youko has come to the marina, found with a guidebook, to see if Oomori is there. Quiet, cold and dark; she wavers between fear and resolve; a gust blows a scrap of paper with KERA into her hair; she throws it away; prompts to go inside, wait, or return to Shinjuku.",
+ "tone_profile": "Youko narrating: hushed, tense, self-chiding; no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "hushed",
+   "pacing_hint": "arrival at the marina"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "039",
+   "mood": "wavering",
+   "pacing_hint": "thoughts and the scrap of paper"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "067",
+   "mood": "tense",
+   "pacing_hint": "save and movement prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Late night, spring night wind, cold (008). She came by the guidebook's directions (000): a guidebook showing the marina.",
+  "She is alone; Miki is not mentioned here. Her aim: see Oomori's cruiser, and call the boss and others if Oomori is there (025).",
+  "Scrap of paper 'KERA' (030-033) means nothing to the case: copy letters as they are.",
+  "If Youko stays in town it will be dawn (067)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ガイドブックにあるとおり = following the guidebook's directions; she had found the marina there."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two fears: no one here, and meeting someone here."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "臆病風",
+   "subtext": "臆病風をふかす = to be seized by cowardice; self-chiding."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A scrap of paper blown into her hair; irritation, not alarm."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『ＫＥＲＡ』: letters only, irrelevant to the case; keep as KERA."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

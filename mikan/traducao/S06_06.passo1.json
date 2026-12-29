@@ -1,0 +1,90 @@
+{
+ "summary": "Jinguji finds the office locked and empty, Youko out on her own investigation. He restocks cigarettes from the desk drawer, glances over the room (ashtray, desk, coffee maker) and recalls Youko's complaints about smoke and coffee. Same case reasoning as before leads to Gouzou Fuurin.",
+ "tone_profile": "Jinguji at home in the office: dry, a bit affectionate about Youko; small domestic details; self-mocking about paperwork and smoking.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "quiet, routine",
+   "pacing_hint": "short; menu and inventory"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "042",
+   "mood": "idle, fond",
+   "pacing_hint": "small furniture observations"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "057",
+   "mood": "resolute",
+   "pacing_hint": "smoke breaks ending in the case reasoning"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person.",
+  "Youko is out; the office is locked and nobody is in it. She is doing her own investigation.",
+  "The desk computer is used mostly by Youko (reports, accounts).",
+  "Jinguji's private-room desk is nicer, but he uses this office desk far more.",
+  "Youko complains that cigarette smoke ruins the coffee smell.",
+  "His favorite is cappuccino but he drinks anything and has never complained about Youko's coffee.",
+  "He takes two spare packs of cigarettes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko, with the affectionate -kun used by her boss",
+   "subtext": "Natural English: Youko, no honorific."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takes two packs so he won't run out partway."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悲しい探偵のサガ = a sad detective's habit",
+   "subtext": "Wry self-description: he can't stop looking for something suspicious."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "りっぱなもの = a finer piece",
+   "subtext": null
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Youko says the smoke ruins the good smell",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子君いわく = according to Youko",
+   "subtext": "Reported complaint, not a direct quote."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Youko is carrying out her own investigation",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji wonders if it is going well."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

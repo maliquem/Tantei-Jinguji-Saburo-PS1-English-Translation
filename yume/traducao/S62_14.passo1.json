@@ -1,0 +1,24 @@
+{
+ "summary": "Front door prompt and the gas stove: not used, not connected to the main valve.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "resolute",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "012",
+   "mood": "noting",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "The gas stove is unused and not connected to the main gas valve."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

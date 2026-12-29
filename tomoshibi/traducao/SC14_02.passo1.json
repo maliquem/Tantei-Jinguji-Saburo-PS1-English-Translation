@@ -1,0 +1,163 @@
+{
+ "summary": "Jinguji's closing review of the Sachiko Suda search on the last of the three days, as a recap quiz. He recalls three facts for the client report: when Sachiko stopped coming to Heaven's Door (a year ago), when she vanished from her apartment (also about a year ago) and where the apartment is (Okubo). The player picks the right time from three choices at each step; wrong picks get a short correction, then the recap goes on. Closing lines admit he could not confirm whether she vanished by choice.",
+ "tone_profile": "Dry first-person Jinguji, tired and self-correcting; short sentences; a hint of regret at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "functional",
+   "pacing_hint": "menu prompts"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "weary, businesslike",
+   "pacing_hint": "opening of the review"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0015",
+   "mood": "probing",
+   "pacing_hint": "first quiz: Heaven's Door"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0031",
+   "mood": "probing, regretful",
+   "pacing_hint": "second quiz: the apartment, closing regret"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0046",
+   "mood": "probing, regretful",
+   "pacing_hint": "repeat of the same review on the other routes"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0066",
+   "mood": "functional",
+   "pacing_hint": "answer boards"
+  }
+ ],
+ "invariants": [
+  "Deduction answers, correct in bold: Heaven's Door, she stopped coming one year ago (not three days, not three years). Apartment: not seen and no rent for about one year (not three months, not six years). Location: Okubo (not Kabukicho, not Nakano). Keep each wrong option the same grammatical form as the right one (the ⇒ boxes already fix the choices).",
+  "Wrong-answer rebuttals (0011-0012, 0014-0015, 0022-0023, 0025-0026, 0037-0038, 0040-0041): each ends with the same line, 'this is what I report to the client, remember it properly'. Keep that refrain identical in each.",
+  "0011 and 0037 'three days ago': Jinguji refuses to bend the facts to his hope that she was safe.",
+  "0015: the Corpo Midori landlady said Sachiko worked at another shop more than two years ago; so three years ago at Heaven's Door is impossible. 0041 gives only the vaguer version: it did not sound that long ago, memory is hazy.",
+  "0023: if she had been seen three months ago, the landlady would have chased the rent; 0026: Heaven's Door said she lived there a year ago, so six years (five unseen) is impossible.",
+  "0004: Shouka's information leads to Mutsumi Ichikawa, 'Kaede', Sachiko's close friend at Lily; he went to see her and the day ended without enough talk. Use 'Kaede' as a quote of the work name.",
+  "0027-0031: the two facts show she vanished about a year ago, but he cannot tell whether she left on her own, got caught in something, or just changed jobs and moved; he never confirmed she is actually missing. Do not say what happened to her.",
+  "0028 has no final full stop in the original (ends in a clause): the sentence just stops."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "かえで is Mutsumi's work name at Lily; she is introduced as 'known as Kaede'."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The day (the last of three) ended without enough being learned; 'no use regretting it now'."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong choice: 三日前 'three days ago'; the follow-up says if she had been at the shop three days ago she would surely be safe, but he won't bend facts to hope."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refrain: 'This is what I report to the client; remember it properly.'"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夜逃げのように = as if she had skipped out at night (a midnight flit)",
+   "subtext": "Said of the landlady's account: she vanished with no warning."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Logic: a landlady who saw her three months ago would have demanded the rent."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Arithmetic: six years ago minus one year = five years unseen; impossible."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No final period; he trails off in thought."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Memory is vague here: not as long ago as that."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answer-board question: when did Sachiko stop coming to the shop (Heaven's Door)?"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answer-board question: when did Sachiko stop being in her room (the apartment)?"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answer-board question: where is Sachiko's apartment (Okubo is the answer)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

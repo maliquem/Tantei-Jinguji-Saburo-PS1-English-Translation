@@ -1,0 +1,71 @@
+{
+ "summary": "Late at night in Lemcha, Yono decides to follow the village chief and Somchai up a lone mountain path, keeping his distance so they will not notice him while wondering where they are going at this hour.",
+ "tone_profile": "Quiet, tense, earnest Yono narration ('boku'), hushed nighttime curiosity mixed with unease.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "curious, decisive",
+   "pacing_hint": "two short lines deciding to tail them"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "005",
+   "mood": "wary, suspenseful",
+   "pacing_hint": "steady stealth along the dark path"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first-person, past tense for actions; present/reflective for immediate questions (000, 001, 003, 004).",
+  "Called from S02_07 (Lemcha at night). Locked terms: ソムチャイ = Somchai; 村長 = village chief.",
+  "The path is a single road (１本道) leading up/out at night; Yono keeps enough distance not to be spotted."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "I (Yono) am bothered/curious about what the chief and Somchai are doing",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "行動が気になる = their behavior bothers me / makes me curious",
+   "subtext": null
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "I (Yono)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "１本道 = single/unbranched road",
+   "subtext": "since there's only one road, he can still catch up or follow"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "I (Yono)",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "やってきてしまった = ended up coming quite far",
+   "subtext": "realizes how far he's walked"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "the village chief and Somchai",
+   "addressee": "himself",
+   "register_level": "plain, uneasy",
+   "register_shift": null,
+   "idiom_or_pun": "こんな夜更けだというのに = at this late hour of the night",
+   "subtext": "suspicion/unease at their secrecy"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "I (Yono); the two of them (village chief and Somchai)",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "gemini-helium-high"
+}

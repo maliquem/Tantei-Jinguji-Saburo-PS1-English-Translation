@@ -1,0 +1,105 @@
+{
+ "summary": "Jinguji stakes out Nirasaki's concrete building, Sunny Palace, in Shinjuku. Nothing happens. Menus cover waiting, moving on, the notebook and items, and looking at the bike and the building. Going inside is rejected for now because Nirasaki may be in.",
+ "tone_profile": "Dry noir interior monologue; patient, tense, self-mocking about smoking; short sentences; plain words.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wary arrival",
+   "pacing_hint": "short, quiet"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0038",
+   "mood": "restless waiting, craving cigarettes but unable to smoke on watch",
+   "pacing_hint": "very short reflective lines; each variant stands alone"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0092",
+   "mood": "neutral menu text",
+   "pacing_hint": "terse"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0122",
+   "mood": "cold, watchful, bored but alert",
+   "pacing_hint": "slow, observational"
+  }
+ ],
+ "invariants": [
+  "The building is Nirasaki's apartment building, named Sunny Palace on its sign; Imaizumi told Jinguji this.",
+  "Jinguji is on a stakeout and does not know whether Nirasaki is inside or out.",
+  "He cannot smoke while watching: smoke or the glow of a lighter could give him away. He also will not leave to buy cigarettes, in case Nirasaki moves meanwhile.",
+  "The building is bare concrete with a single entrance, so he would see Nirasaki leave.",
+  "If the motorcycle is Nirasaki's he is probably inside; if he leaves on it Jinguji cannot follow.",
+  "He will not go in while Nirasaki may be inside (rash action avoided).",
+  "Keep Nirasaki, Imaizumi, Mitsukoshi and tsukudani exactly as the locked terms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji, to himself",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is confirming the address Imaizumi gave him; Nirasaki's name is the only person named."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subjects are dropped: from this spot he would notice Nirasaki coming out, and Nirasaki would find it hard to spot him."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warm season, yet the air here feels cold; he asks himself if he is overthinking. A hint of foreboding, not weather."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シャレにもならん = it would not even be funny / would be a bad joke",
+   "subtext": null
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The cigarette becomes a reward he saves for after he gets results."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Two-step joke: the bike looks out of place between flowerbed and plants, then he corrects himself that in this bare-concrete building the flowers are what look out of place.",
+   "subtext": null
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アメリカンタイプ = a cruiser-style bike (American type), made in Japan, not an American brand",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,37 @@
+{
+ "summary": "In front of Alta, Youko watches the crowd and the big screen, thinks of the unknown woman behind Murooka, and resolves to help the boss and save Yuka. She finds Pub Azami and asks passers-by the way.",
+ "tone_profile": "Youko, reflective, a little wistful, then resolute.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "130",
+   "mood": "reflective, purposeful",
+   "pacing_hint": "short observation boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko.",
+  "'The woman who gives instructions' that Kumano mentioned is the unknown woman behind Murooka; Youko hopes to understand her mind 'as a woman' (061-062). Do not describe the woman further."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The plaza is one of few places that still makes people remember the sky."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "同じ女として = being a woman myself",
+   "subtext": "犯人 = the woman behind Murooka"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

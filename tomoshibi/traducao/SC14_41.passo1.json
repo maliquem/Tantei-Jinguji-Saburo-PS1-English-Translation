@@ -1,0 +1,67 @@
+{
+ "summary": "Deduction after the man who called himself Nirasaki Yuuichi (in katakana) and pushed Shouka off a mountain in Austria is identified as Masataka's senior Satoshi Iwatani. When Jinguji pressed yakuza Nirasaki at the shrine before he vanished, he hinted that he knew something, so Iwatani, who used the name, has some link to him. The trip destination was Austria; the smuggling route Nirasaki is tied to is Eastern Europe. Jinguji wants to search Iwatani's home but the Okubo apartment building, Sky Court, has security. He will go the proper way: join a warrant search with his friend (Kuma), though a warrant based only on testimony that Iwatani pushed Shouka is a gamble.",
+ "tone_profile": "Methodical, tense; the case is closing in. Dry humor in the 'good friend' line.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "grave",
+   "pacing_hint": "recap of the revealed identity"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0024",
+   "mood": "methodical",
+   "pacing_hint": "two destination and route choices, with brief wrong-branch lines"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0032",
+   "mood": "resolute, wry",
+   "pacing_hint": "plan: a legal search of Iwatani's home"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0042",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Austria; Eastern Europe. Wrong options (Britain, Mexico, Gunma Prefecture; Southern France, North America, Nishiogi) are never right.",
+  "The katakana alias ニラサキユウイチ belongs to Iwatani; the yakuza is 韮崎 (kanji). By this scene the player knows they are two men; the text may state it.",
+  "Iwatani lives in a luxury high-rise (マンション) called Sky Court in Okubo: the building = Apartment Building.",
+  "A search with a warrant is the only legal way to enter; the warrant is a gamble.",
+  "0023 and 0024 are alternative lines (first time / already known): 'is regarded as' vs 'is thought to be'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Nirasaki (yakuza)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At the shrine, before vanishing, Nirasaki gave the impression he knew something about the Austria case."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "正攻法",
+   "subtext": "The 'good friend' is Kuma (police). 'By the book' = through a legal warrant search."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The only way to investigate inside someone's home: accompany a warrant search."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,37 @@
+{
+ "summary": "TV, computer, VCR, lamp, phone, window and tissues: details of Kawashima's life; the pachinko-parlor tissues.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "reflective",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "A 14-inch TV; a very old computer; Kawashima had once been a university student; two VCR decks for dubbing tapes; dust on the lamp; wonders whether Kawashima had contacted anyone since his mental state became unstable; pocket tissues are a freebie from a pachinko parlor with its name printed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "精神状態が不安定になってから: since his mental state turned unstable",
+   "subtext": "Cause of unstable state is PCD, not said here."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "粗品: a small promotional giveaway",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

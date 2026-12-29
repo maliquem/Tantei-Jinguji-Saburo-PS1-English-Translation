@@ -1,0 +1,204 @@
+{
+ "summary": "In the hospital waiting room Jinguji meets Alfred after his treatment. They talk about the wound, the doctor, the gunman hired by David (a Fulkian), why Jinguji was the target, and the arrest of the man who shot him, who had brought guns from Eastern Europe to Iwatani. They plan to go back to the Bauer house.",
+ "tone_profile": "Relieved, warm, a little dark-humored banter between old friends; then serious police business.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "tired, wry",
+   "pacing_hint": "arrival, smoking asides"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0046",
+   "mood": "neutral",
+   "pacing_hint": "inventory, looking around, leaving the hospital"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0094",
+   "mood": "friendly, then serious",
+   "pacing_hint": "talk with Alfred in stages"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0102",
+   "mood": "dismissive",
+   "pacing_hint": "the chair"
+  }
+ ],
+ "invariants": [
+  "The gunman was hired by David, a Fulkian broker ('seems to be' 0065); he was told to kill any Japanese who came to the pub asking about gun deals, and was hiding in the pub before Alfred and Jinguji entered (bartender's testimony) (0066, 0067).",
+  "Jinguji was the target (0068). He explains the Japan side (gun investigation, Nirasaki, David) briefly (0073). Alfred infers that Nirasaki's arrest made David desperate (0075). Jinguji admits he neglected David while focusing on Iwatani (0077).",
+  "David has come to this country; where he is remains unknown; the gunman was not told (0086, 0087). The gunman has been arrested; he is the man who brought guns from Eastern Europe and handed them to Iwatani (0094). Use 'Eastern Europe'.",
+  "Alfred learned of the injury from the doctor right after surgery (0052). The doctor let Jinguji go only after being begged (0059).",
+  "Alfred is a smuggling investigator ('customs investigator' per glossary) with a sense of duty (0051).",
+  "They agree to go back to the Bauer house; everyone must be worrying.",
+  "Jinguji's wound is a graze; he has to rest but insists on continuing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual, relieved",
+   "register_shift": null,
+   "idiom_or_pun": "どうやら…みたいだな",
+   "subtext": "'Looks like you made it'."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こんな状態でも",
+   "subtext": "Even after being shot he longs for a cigarette."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "病み上がりもいいとこ",
+   "subtext": "He is barely out of treatment; mock self-reproach."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "手術室 = operating room",
+   "subtext": "He was told the injury's nature when the doctor came out."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "三郎の事だから = 'knowing you'",
+   "subtext": "Joke: he was not worried because Jinguji is tough."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "冗談だよ",
+   "subtext": "He was kidding."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "拝み倒して = begged and pleaded",
+   "subtext": "Idiom: he talked the doctor into it."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "目標を目の前にして",
+   "subtext": "With the target in sight; it is not in Jinguji to rest."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "ダビッドというフルキア人らしい",
+   "subtext": "Hearsay: 'a Fulkian named David, it seems'."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "殺せと言われてた = 'was told to kill'",
+   "subtext": "A standing order to shoot any Japanese asking about gun deals at the pub."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かいつまんで",
+   "subtext": "A summary; no detail needed."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "強攻策に出た",
+   "subtext": "David took drastic action after Nirasaki's arrest."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "self-critical",
+   "register_shift": null,
+   "idiom_or_pun": "気を取られ過ぎて",
+   "subtext": "He was too absorbed in Iwatani."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "self-critical",
+   "register_shift": null,
+   "idiom_or_pun": "ハナから",
+   "subtext": "From the very beginning."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "こっちには来てるらしい",
+   "subtext": "'Seems to have come to this country'; location unknown."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "逮捕したさ",
+   "subtext": "Of course arrested."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "東欧から拳銃を持ってきて岩谷に渡した奴",
+   "subtext": "The gunman is the guns courier for Iwatani; do not call him David's man outright elsewhere."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "腰を据える",
+   "subtext": "He did not come to Austria to settle in at a hospital."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

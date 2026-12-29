@@ -1,0 +1,67 @@
+{
+ "summary": "Chapter titles in the story list (32 entries): numbered chapters with repeated stems, ending with the title of the game itself.",
+ "tone_profile": "Short, poetic titles.",
+ "beats": [
+  {
+   "start_line_id": "SC18_01_0000",
+   "end_line_id": "SC18_01_0031",
+   "mood": "title list",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Repeated stems with numbers keep the same words each time (e.g. Messenger from the Dark 1-8, Dying Alone 1-4, The Hand Not Offered 1-3, The Severed Right Arm 1-2, Fall of the Giant 1-2, Neighbor of Murder 1-3, The Plot Gone Astray 1-2).",
+  "The Devil of Distant Time and The Devil of Little Time are a pair: 遥か vs 僅か; keep them parallel.",
+  "灯火が消えぬ間に is While the Light Still Burns (locked; decision pending).",
+  "Titles must not give away more than the original does.",
+  "Fullwidth digits become plain numerals."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC18_01_0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逸れた筋書き",
+   "subtext": "'A plot that strayed': a route that left the main story."
+  },
+  {
+   "line_id": "SC18_01_0024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "巨頭崩落",
+   "subtext": "'The fall of a leading figure'; 巨頭 = a top boss or giant of an organization."
+  },
+  {
+   "line_id": "SC18_01_0027",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遥かな時の悪魔",
+   "subtext": "Pair with 0029 僅かな時の悪魔: far/distant versus slight/little."
+  },
+  {
+   "line_id": "SC18_01_0029",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "僅かな時の悪魔",
+   "subtext": "Parallel with 0027."
+  },
+  {
+   "line_id": "SC18_01_0030",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Locked title: While the Light Still Burns."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

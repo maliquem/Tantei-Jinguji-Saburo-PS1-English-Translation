@@ -1,0 +1,112 @@
+{
+ "summary": "Kumano narrates. In Yuka's ward Kumano tells Miki the bad news: the broker had sold all his PCD and knew no recipe, so treatment is postponed; the only way to dose Yuka is to catch the real culprit. Miki, who had thanked him for the arrest, falls silent. Kumano hardens his resolve to save the sisters. Flavor text on Miki, Yuka (asleep), window.",
+ "tone_profile": "Gentle, halting Kumano; Miki hopeful then crushed; much silence.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "quiet greeting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "029",
+   "mood": "pain, resolve",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "053",
+   "mood": "hope then despair",
+   "pacing_hint": "Miki's faltering sentences; long silences"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "106",
+   "mood": "resolve, sadness",
+   "pacing_hint": "short narration and a farewell"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miki knew from Youko that the PCD dealer was caught.",
+  "The broker had already sold all PCD before arrest, so none was seized; he does not know how to make it.",
+  "Yuka's treatment (PCD in tapering doses) is postponed; the only way is to catch the real culprit.",
+  "Kumano says 'real culprit' and 'someone who knows the recipe' to Miki: no mention of a woman in this ward scene.",
+  "Kumano calls Yuka 'your sister' to Miki, and Miki calls her 'my sister' (姉)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She seems to think Kumano has only come to visit."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The police's responsibility: we squandered several chances."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": "polite, grateful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子さん told her about the arrest; 'Now my sister can…' trails off."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": "halting",
+   "idiom_or_pun": null,
+   "subtext": "'The broker had already sold all his PCD before being caught.'"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": "polite, broken",
+   "register_shift": "stammering",
+   "idiom_or_pun": null,
+   "subtext": "'But surely at least how to make PCD…'"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "真犯人 = real culprit, no gender. 'Giving PCD to your sister' is the only treatment."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "PCDの製法がわかるヤツ = someone who knows how to make PCD; keep it neutral."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Your sister' (君の姉さん); 'we will save her'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,94 @@
+{
+ "summary": "Back at Yodobashi Station before leaving for Shibuya. Kumano watches Noda's impatience, bristles at being outpaced by the young, and is urged on by the lost leads; he picks where to head.",
+ "tone_profile": "Jovial, self-dramatizing old cop with a thread of urgency. Short exclamations; mustache gag.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "brisk, wry",
+   "pacing_hint": "looks at Noda and the station"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "017",
+   "mood": "impatient",
+   "pacing_hint": "exclamations, mustache between"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "037",
+   "mood": "dry",
+   "pacing_hint": "notebook items"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "045",
+   "mood": "urgent",
+   "pacing_hint": "short, ends on the move"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "Noda is silent when Kumano addresses him (010); stays stiff.",
+  "Kumano fears the leads will vanish and more victims will follow.",
+  "The case to solve is the serial disappearances; target is Shibuya (043).",
+  "Ready English for choice 044 is 'Station West Exit' (differs from the locked 'Shinjuku Station, West Exit'); box is ready, do not touch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "せかすような目 = looks at Kumano as if urging him on."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inner rally against young colleagues ('I won't lose to the young ones yet')."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Noda is stressed",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano guesses, with self-mockery, that working with him stresses Noda."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Colleagues at the station",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Many sacrifice family life (家庭を犠牲)."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No quotes: unspoken exhortation, 'no time to dawdle here'."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "渋谷へ: In Front of Alta is a Shinjuku landmark; the destination he names is Shibuya."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

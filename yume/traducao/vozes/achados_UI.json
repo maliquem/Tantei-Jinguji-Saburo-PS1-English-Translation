@@ -1,0 +1,170 @@
+[
+ {
+  "onde": "S50_00 linhas 003, 037, 038, 041, 042, 043",
+  "antes": "Delete data. / Which data do you want to delete? / Delete the data in {v}? / Deleting the data in {v}… / Could not delete the data. / The data in {v} was deleted.",
+  "fix": "Erase data. / Which data do you want to erase? / Erase the data in {v}? / Erasing the data in {v}… / Could not erase the data. / The data in {v} was erased.",
+  "motivo": "O botão de DAT/SAVELOAD (消す) diz \"Erase\" e as mensagens dizem \"Delete\": o jogador vê dois nomes para a mesma função. Manter \"delete\" na linha 017, que fala da tela do próprio console. Alternativa: redesenhar o botão para \"Delete\" (cabe na largura).",
+  "certeza": "media",
+  "grupo": "tela"
+ },
+ {
+  "onde": "DAT_TEL.DAT/000.png (visor do celular, canto superior esquerdo)",
+  "antes": "PUB",
+  "fix": "PAY",
+  "motivo": "公衆 = telefone público. \"PUB\" lê-se como bar e o jogo tem Pub Azami e Bar Kasumi. \"PAY\" cabe no mesmo espaço (3 letras). Se houver espaço, \"PUBLIC\" também serve.",
+  "certeza": "media",
+  "grupo": "imagem"
+ },
+ {
+  "onde": "DAT_COMMAND.DAT/052.png (捨てる)",
+  "antes": "Put Down",
+  "fix": "Throw Away",
+  "motivo": "捨てる = jogar fora, descartar. \"Put Down\" quer dizer pousar/largar e pode ser lido como soltar um objeto. \"Throw Away\" cabe em 112 px (menos que \"Start Engine\"). Não achei no roteiro onde o botão é usado.",
+  "certeza": "media",
+  "grupo": "imagem"
+ },
+ {
+  "onde": "DAT_BG.DAT/164.png (rótulos das linhas da tabela, necessária para o enigma)",
+  "antes": "Visited Nashimoto's workroom / No alibi",
+  "fix": "Time at Nashimoto's workroom / Time with no alibi",
+  "motivo": "O japonês é 時刻 (horário): 梨元の仕事場を訪れた時刻 e アリバイのない時刻. Sem \"time\" as linhas parecem ação e estado, e os valores abaixo são faixas de horário. Mesmo número de linhas nas células (3 e 2).",
+  "certeza": "media",
+  "grupo": "imagem"
+ },
+ {
+  "onde": "ZENDING 正富 一成 (quadros 2112-2229)",
+  "antes": "Kazunari Masatomi",
+  "fix": "Issei Masatomi",
+  "motivo": "Há um saxofonista de estúdio de Tóquio chamado 正富一成, publicado como Issei Masatomi (Discogs, divulgação de shows), com trabalho de gravação para pop. O crédito é de Tenor Sax. Mesma pessoa é provável, não confirmada. Issei é leitura comum de 一成.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 佐藤“tom”共良 (quadros 1942, 2052, 2181)",
+  "antes": "Tomoyoshi “tom” Satou",
+  "fix": "Tomoyoshi “tom” Satoh",
+  "motivo": "O mesmo sobrenome 佐藤 está como Satoh em Shimako Satoh e Taisuke Satoh. Grafia diferente para o mesmo kanji no mesmo crédito. Trocar nas 3 repetições. (Tomoshibi usa \"Sato\" para os três.)",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 金見 慎太郎 (quadros 3587-3703)",
+  "antes": "Shintarou Kanami",
+  "fix": "Shintarou Kanami  (decidir Kanami ou Kanemi e usar a mesma em Yume e Tomoshibi)",
+  "motivo": "O mesmo nome está como Kanemi em tomoshibi/docs/creditos_nomes.md (sem marca de confirmar). 金見 lê-se das duas formas e não achei fonte pública. Nenhuma é mais provável; o ganho é só ficar igual nos dois jogos.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 松本 洋史 (quadros 1773-1889)",
+  "antes": "Hiroshi Matsumoto",
+  "fix": "Hiroshi Matsumoto  (decidir Hiroshi ou Hirofumi e usar a mesma em Yume e Tomoshibi)",
+  "motivo": "Tomoshibi (creditos_nomes.md) grafa Hirofumi Matsumoto para o mesmo kanji, sem marca. 洋史 lê-se Hiroshi ou Hirofumi; sem fonte pública, nenhuma é mais provável. Ganho: grafia igual nos dois jogos.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 光岡 成一 (marcado confirmar)",
+  "antes": "Seiichi Mitsuoka",
+  "fix": "Seiichi Mitsuoka",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Seiichi é a leitura mais comum de 成一 (outras: Shigekazu, Narukazu). Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 金 明鎬 (marcado confirmar)",
+  "antes": "Myung-ho Kim",
+  "fix": "Myung-ho Kim",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Nome coreano (金 = Kim). Romanização usual Kim Myung-ho ou Kim Myeong-ho; sem fonte para a escolha. Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 斎藤 仁 (marcado confirmar)",
+  "antes": "Hitoshi Saitou",
+  "fix": "Hitoshi Saitou",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Hitoshi é a leitura mais comum de 仁 (outras: Jin, Makoto). Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 久米 利治 (marcado confirmar)",
+  "antes": "Toshiharu Kume",
+  "fix": "Toshiharu Kume",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Toshiharu e Toshiji são ambas comuns; Toshiharu é a mais frequente. Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 迫 泓文 (Power House Studio) (marcado confirmar)",
+  "antes": "Hirofumi Sako",
+  "fix": "Hirofumi Sako",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Aparece como engenheiro de gravação de Power House Studio em outros jogos Jinguji (raido.moe: Innocent Black), sem leitura em kana. Sako é a leitura usual de 迫; Hirofumi é a mais natural para 泓文. Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 奥村 益章 (marcado confirmar)",
+  "antes": "Masuaki Okumura",
+  "fix": "Masuaki Okumura",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Masuaki é válida; Masaaki também é comum. Sem fonte pública. Tomoshibi usa Masuaki: manter para ficar igual.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 川本 敏生 (marcado confirmar)",
+  "antes": "Toshio Kawamoto",
+  "fix": "Toshio Kawamoto",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Toshio é a mais comum para 敏生 (outras: Toshiki). Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 川原 祥子 (marcado confirmar)",
+  "antes": "Shouko Kawahara",
+  "fix": "Shouko Kawahara",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Shouko é a leitura mais comum de 祥子 (outras: Sachiko, Yoshiko); Kawahara mais comum que Kawara. Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 天野香鈴 (marcado confirmar)",
+  "antes": "Karin Amano",
+  "fix": "Karin Amano",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Karin é a leitura usual de 香鈴 (nome feminino). Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 椎木工 (marcado confirmar)",
+  "antes": "Takumi Shiiki",
+  "fix": "Takumi Shiiki",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Shiiki é a leitura mais provável (outras: Shiinoki, Shigi); Takumi é a mais provável de 工 (outras: Kou, Tadashi). Pouca certeza. Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 田中五大 (marcado confirmar)",
+  "antes": "Godai Tanaka",
+  "fix": "Godai Tanaka",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Godai é a leitura mais provável de 五大. Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 綿谷孝志 (marcado confirmar)",
+  "antes": "Takashi Watatani",
+  "fix": "Takashi Watatani",
+  "motivo": "SEM MUDANÇA (veredito de leitura): 綿谷 pode ser Watatani ou Wataya, as duas existem; Takashi é a mais provável de 孝志 (outra: Takayuki). Sem fonte. Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ },
+ {
+  "onde": "ZENDING 菅原和輝 (marcado confirmar)",
+  "antes": "Kazuki Sugawara",
+  "fix": "Kazuki Sugawara",
+  "motivo": "SEM MUDANÇA (veredito de leitura): Sugawara é certo; Kazuki é a leitura mais comum de 和輝 (outra: Kazuteru). Manter.",
+  "certeza": "media",
+  "grupo": "credito"
+ }
+]

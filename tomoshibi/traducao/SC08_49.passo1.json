@@ -1,0 +1,35 @@
+{
+ "summary": "A park by day under thick clouds: few visitors, benches, pigeon-feeders, a grey sky; he wonders if he will miss this view once he is in Austria.",
+ "tone_profile": "Slow, melancholic, a little wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0049",
+   "mood": "wistful",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0055",
+   "mood": "calm",
+   "pacing_hint": "surroundings, bench"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000: he is about to go to Austria; this familiar scene may feel nostalgic from there.",
+  "0054-0055: the benches here are for one person only; fitting for enjoying time alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has decided to go to Austria; the question is wistful"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

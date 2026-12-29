@@ -1,0 +1,56 @@
+{
+ "summary": "Jinguji narrates. At Point A (the road to Kawanaka Campsite) the view does not fit the sketch: no lake in front. He looks at the two chimneys of a far factory, searching for where the sketch was drawn. Cigarettes, map menu, move-on choice 'Kawanaka Campsite'.",
+ "tone_profile": "Jinguji narrating: patient, dry, calm landscape, worry beneath.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "calm",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "040",
+   "mood": "reflective",
+   "pacing_hint": "landscape; chimneys and factory"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "063",
+   "mood": "tense",
+   "pacing_hint": "Kumano asks, Jinguji says nothing; the sketch logic"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "142",
+   "mood": "methodical",
+   "pacing_hint": "menu; move to the campsite"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Point A: the lake is not in clear view from here; the sketch needs the lake in front (019, 044).",
+  "Two chimneys visible far off belong to the factory at Point B (038)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'There's that way of reading it' = he reads Kumano's silence as unspoken pressure, only half joking"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "臭う = 'smell something' = sense a lead"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,91 @@
+{
+ "summary": "After the Matsuoka recap, Jinguji pulls the testimonies together: Heaven's Door, Mutsumi and Matsuoka all point to Sachiko vanishing about a year ago, though why and who stay unknown.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0037",
+   "mood": "reflective",
+   "pacing_hint": "same recap as SC14_05"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0059",
+   "mood": "methodical",
+   "pacing_hint": "Heaven's Door and Mutsumi timelines"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0070",
+   "mood": "probing",
+   "pacing_hint": "what can be inferred"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0086",
+   "mood": "testing his memory",
+   "pacing_hint": "time of disappearance; wrong answers end in regret"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0115",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "First half repeats the SC14_05 facts: Matsuoka out of touch, last call last New Year's, knew nothing of Sachiko's whereabouts, dead end.",
+  "Heaven's Door (Sachiko's workplace): she stopped coming to work one day for no particular reason, about a year ago (一年前, 0042). Wrong: three days ago (that would prove she was safe, but he must not twist facts out of wishful thinking, 0045); three years ago (she was at the same shop as Mutsumi until a little over two years ago, 0048).",
+  "Mutsumi: contact ended about a year ago (0055). Wrong: three weeks (nobody calls that a break in contact); five years (Sachiko worked at the same shop as Mutsumi until a little over two years ago).",
+  "Matsuoka also testified there had been no call from Sachiko for the past year (0059). From all this Sachiko's disappearance is certain (0060), and one more thing can be inferred: the time of the disappearance (right), not the reason or the people involved, which he cannot yet report (0067).",
+  "Time of disappearance: a year ago (一年前, 0076). Wrong: twelve years ago (she would still have been a schoolchild, 0081); five months ago (no testimony mentions five months, 0084). Every account has her vanishing about a year ago (0079).",
+  "He had no time to investigate why she had to vanish (0080); the three-day deadline is implied.",
+  "Wrong-answer boxes end with a stock self-reminder that this is what he must report to the client and must recall properly.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would like her to be safe but refuses to bend the facts to his hopes."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Twelve years ago Sachiko would have been in elementary school; he mocks the wrong answer."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits he is too tired to work out the disappearance date; sets up the failure ending."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あまつさえ = on top of that, what is more",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

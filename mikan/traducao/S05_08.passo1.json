@@ -1,0 +1,74 @@
+{
+ "summary": "Kumano checks the station reception for a handed-in attaché case; the receptionist searches the lost-property list and finds nothing.",
+ "tone_profile": "Kumano voice, warm in the station, then deflated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "warm, at ease",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "014",
+   "mood": "hopeful, then deflated",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "030",
+   "mood": "routine",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "039",
+   "mood": "polite, mild disappointment",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Receptionist (受付) is a male officer (彼 in S05_17) who treats Kumano as a superior: 熊野警部.",
+  "The case has not been handed in; nothing is found.",
+  "Kumano offers to buy the receptionist a meal later (030)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": "receptionist",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "receptionist",
+   "register_level": "friendly superior",
+   "register_shift": null,
+   "idiom_or_pun": "〜とりゃせんかね = dialect 'hasn't any been brought in?'",
+   "subtext": null
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤボ用 = a trifling errand",
+   "subtext": "ヤボ用 = errand of a private, not official, nature."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あまくはなかった = it wasn't going to be that easy",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

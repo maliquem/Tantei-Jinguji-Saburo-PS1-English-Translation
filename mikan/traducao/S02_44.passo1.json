@@ -1,0 +1,111 @@
+{
+ "summary": "One month after returning to Japan, Yono is a staff writer at Soubunsha and has taken over Ikegami's people-smuggling report. He has traced 'okayasu-gumi' to the Kanto yakuza group Okayasu-gumi, said to broker illegal entry, and stakes out its office near Ueno Station, fronted by a firm called OWI (Okayasu World Import). He sees Boss Hitoshi Okayasu's car arrive and a man in a brown suit approaching.",
+ "tone_profile": "Driven, wary, reflective-investigative; Yono's longer earnest sentences with a nervous edge during the stakeout.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "resolve, quiet determination",
+   "pacing_hint": "medium; boxes 002-004 build to the name reveal"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "013",
+   "mood": "watchful",
+   "pacing_hint": "slow; menu boxes standalone"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "021",
+   "mood": "tense observation",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "031",
+   "mood": "jolt of alarm",
+   "pacing_hint": "faster; 029 breaks off, 030-031 are sharp"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "037",
+   "mood": "rising pulse",
+   "pacing_hint": "medium"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku).",
+  "It is one month after the return to Japan; Yono is now on Soubunsha's staff (the S02_46 text says he gave up freelancing to join).",
+  "The report Yono took over is Ikegami's people-smuggling (illegal entry) report.",
+  "'okayasu-gumi' in boxes 002-003 is the word Yono chased from the dying words; keep it a bare phonetic echo of S02_42/020, then 004 shows the formal name: Kanto wide-area yakuza group Okayasu-gumi.",
+  "OWI = Okayasu World Import is the signboard front; 'economic yakuza' = front company plus crime.",
+  "The boss is Hitoshi Okayasu; at 020 Yono only guesses ('probably') that the man in the three-piece is him; 036 confirms he is the one from the limousine.",
+  "Yono's glasses tic recurs as the fixed phrase."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'okayasu-gumi' written in hiragana in quotes = the sound as he heard it, not yet identified as a gang.",
+   "subtext": "Must echo Ikegami's last words, so a reader recognises them."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has now pinned down that such an organisation exists."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "(label/dossier card)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Formal name with 'Kanto wide-area' (a nationwide-scale yakuza ranking), not part of spoken dialogue."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "chauffeur and the elderly man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The older man in the three-piece suit is not named at this point."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Yono (inference)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably' and 'that one' are Yono's guess about Hitoshi Okayasu."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "an unidentified man in a brown suit (Jinguji, unknown to Yono)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono does not know who this is."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "sentence cut off by alarm",
+   "idiom_or_pun": null,
+   "subtext": "Interrupted by the car pulling up."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

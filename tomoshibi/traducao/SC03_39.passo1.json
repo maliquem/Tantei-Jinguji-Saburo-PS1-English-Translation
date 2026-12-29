@@ -1,0 +1,115 @@
+{
+ "summary": "Outside Mutsumi's condo, Maison de Seagull. With Shouka and Masataka on the first visit; later alone. Jinguji compares it with Sachiko's apartment and jokes about a manhole.",
+ "tone_profile": "Airy, a little comic with Masataka's awe; Jinguji dry about wealth.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "awed, light",
+   "pacing_hint": "three speakers in quick turns"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0034",
+   "mood": "dry",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0078",
+   "mood": "observant, wry",
+   "pacing_hint": "short boxes; manhole as a deadpan gag"
+  }
+ ],
+ "invariants": [
+  "Shouka calls Mutsumi 'Kaede' (her work name) with an affectionate big-sister tone.",
+  "Mutsumi lives in the very large, luxurious building Maison de Seagull.",
+  "In the later visit Shouka and Masataka are said to have left already (0034).",
+  "Jinguji compares Mutsumi's building with Sachiko's apartment: the contrast is intended.",
+  "Opening the manhole is pointless; he decides to avoid wasted moves."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji and Masataka",
+   "register_level": "polite-soft",
+   "register_shift": null,
+   "idiom_or_pun": "かえで姉さん = big sister Kaede",
+   "subtext": "Affection: Mutsumi is Shouka's elder at work; address table says 'Kaede'."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": "exclaiming",
+   "idiom_or_pun": null,
+   "subtext": "He is awestruck by the size."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka and Jinguji",
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A small laugh; she was surprised on her first visit."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouka and Masataka are waiting inside already."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They have probably gone home, so he can speak at ease."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アパート vs マンション contrast: a modest walk-up vs a luxury building",
+   "subtext": "Per the session rule, 'Condo' is allowed here since the two are contrasted."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both are hostesses, yet Mutsumi seems far richer."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why did such an ordinary object catch his attention? Self-mockery."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pointless: this could not help the Sachiko search."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,37 @@
+{
+ "summary": "Bad-ending narration: after an hour of walking around Shinjuku without finding them, Jinguji hears a scream somewhere and feels dread; in one branch he regrets not contacting Masataka sooner.",
+ "tone_profile": "Grim, spare, regretful; short sentences, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "uneasy, then dread",
+   "pacing_hint": "slow, then a short ominous line"
+  }
+ ],
+ "invariants": [
+  "The text does not say what happened to Masataka; keep it as vague as the original (a scream, a bad feeling, regret).",
+  "The last box (0006) is an empty target."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "奴らのいない方いない方へ = kept heading where they were not",
+   "subtext": "奴ら = the attacker and Masataka; he wonders if he kept walking away from them without realizing it."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Regret (if only I had called Masataka sooner), trailing off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

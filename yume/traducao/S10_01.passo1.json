@@ -1,0 +1,184 @@
+{
+ "summary": "Youko narrates outside the agency building, with Miki. They check the street, the shop below, the office window, and Miki's mood, and discuss where to go to research PCD (the memo was found in a chemistry book in Yuka's room; Miki knows nothing of Yuka's research). Cases cover leaving the building, returning, and a destination menu (West Exit, in front of Alta, back inside).",
+ "tone_profile": "Youko's quiet observation: compassionate, a little ironic about her own situation, steady planning against anxiety. Miki: eager, earnest, a bit nervous, casual with Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "proud, light",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "073",
+   "mood": "tender worry over Miki; calm look at the neighbourhood",
+   "pacing_hint": "slow, reflective"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "128",
+   "mood": "planning the PCD research; cheerful Miki",
+   "pacing_hint": "brisk dialogue"
+  },
+  {
+   "start_line_id": "129",
+   "end_line_id": "190",
+   "mood": "worry, self-steadying",
+   "pacing_hint": "short inner thoughts"
+  },
+  {
+   "start_line_id": "191",
+   "end_line_id": "215",
+   "mood": "neutral menu",
+   "pacing_hint": "terse"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. The boss (先生) has not returned; his window is closed (036). Miki's taking part is still not approved by him.",
+  "The PCD memo was found in Yuka's room tucked in a chemistry specialist book; this is why Youko thinks PCD is a chemistry term. PCD stays three bare letters.",
+  "Miki knows nothing of Yuka's research theme: she never listened because chemistry bored her, and Yuka stopped talking about it.",
+  "Miki is newly arrived in Tokyo, with no one else to turn to except her sister (028). She and Youko know each other only through Yuka (026).",
+  "The agency has an antique shop in the ground floor below, with a small clock in the window that Youko loves (048-051). The streets are quiet by day; the boss knows the night-shop people (055).",
+  "Some cases say they have already been to Bun'ei University and found nothing (183, 188); do not contradict them.",
+  "Time marker: a 'three days' absence (136) must stay as written. Lines 076-077 have Miki guess the office has chemistry books; the boss's lack of them (S10_00) is not to be corrected here.",
+  "Boxes from different cases/branches are not read in sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "我が = jokingly proud 'our'",
+   "subtext": "Wry pride in a small agency building."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko and Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "皮肉な縁 = an ironic bond",
+   "subtext": "They became close because Yuka vanished, not because she was there."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Miki, new in Tokyo",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka, her only anchor in the city, vanished. Her helplessness is why Youko lets her help."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "青天の霹靂 = a bolt from the blue",
+   "subtext": "Cheerful ordinary life broken without warning."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "the boss",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "顔が利く = has pull",
+   "subtext": "Youko is a bit rueful that he has this standing and she does not (まだまだだ = I've got a long way to go)."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual with Youko (no desu/masu)",
+   "register_shift": "casual to Youko, polite when talking about Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "Does Youko want to go back to the office already?"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Miki guessing",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her guess, not a fact; Youko does not confirm it."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual, childlike",
+   "register_shift": null,
+   "idiom_or_pun": "～もん = pouting 'because'",
+   "subtext": "She says she is not tired because the real work is still undone."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "お許し = the boss's permission",
+   "subtext": "Reminder that the boss has not yet agreed to Miki's involvement."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "plain, explaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only clue: the memo; it was tucked in a chemistry book, so PCD may be a chemistry word."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Miki about Yuka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん = 'my sister' to a third person",
+   "subtext": "'Sis' only for calling out to her; here 'Yuka' or 'my sister'. Her regret shows."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual, to self",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wondering aloud whether PCD concerns Yuka; no answer expected."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hope that Yuka left of her own accord; the 'and without telling Miki?' undercuts it."
+  },
+  {
+   "line_id": "144",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "親友 = best friend",
+   "subtext": "A case for a best friend is not like other cases."
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "残してくれた = left behind for us",
+   "subtext": "She half-believes Yuka left the word deliberately; do not state that outright."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

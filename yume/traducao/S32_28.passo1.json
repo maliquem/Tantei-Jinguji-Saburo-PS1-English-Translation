@@ -1,0 +1,89 @@
+{
+ "summary": "By car Jinguji reaches Lake Kawanaka and starts at Point C (houses ahead); the area is rural, rough roads, no sign of the 4WD or Oomori; the day ends in darkness and he resolves to resume at first light. Items and map let him choose Points A, B or D.",
+ "tone_profile": "Jinguji narrating: lonely, tense, determined; nature contrasts with Shinjuku.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "anxious, determined",
+   "pacing_hint": "several variants as he returns to Point C"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "064",
+   "mood": "tense, bleak",
+   "pacing_hint": "views, cigarette musings"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "137",
+   "mood": "methodical",
+   "pacing_hint": "map and point choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Point A: campground; Point B: high ground with a view of the lake and a factory (何かの工場, no detail); Point C: houses (民家); Point D: vacation villa area.",
+  "The area has no streetlights; night search is impractical.",
+  "Branch contradiction: 012 says it was dark when he got to Point C, 023 says dusk is near; keep each.",
+  "Whether to call the police is a fallback only (059): if no lead in a day or two.",
+  "Oomori has PCD and the hostages, so acting alone is safer (061-064)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ｃポイントヘ is the original typo for ヘ/へ: 'to Point C'."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Forward-looking 'there should be houses'; 005 etc. 'there are'."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "三好 said large 4WD: the rough roads make that plausible."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奪い返す = take the MO back from him; she needed it."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "警察に頼るしかあるまい = police only as a last resort."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "民家 target = 'Farmhouse' (fixas)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

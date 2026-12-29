@@ -1,0 +1,52 @@
+{
+ "summary": "Okubo Avenue at night. Jinguji buys cigarettes and finds the letters KKMS written on a new pack; he looks at the roadside trees and the street.",
+ "tone_profile": "Dry, quiet, atmospheric; a small oddity at 0004-0005.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "quiet city night, a small puzzle",
+   "pacing_hint": "short narration lines"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0030",
+   "mood": "idle observation, menu text",
+   "pacing_hint": "short lines"
+  }
+ ],
+ "invariants": [
+  "0004: the letters on the pack are the bonus-menu password KKMS (full-width in the Japanese). Copy as KKMS inside {c2}…{c0}, once; never explain or translate it. The password is not a clue to the case.",
+  "Jinguji says it looks too elaborate for a prank (0005)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ＫＫＭＳ in {c2}",
+   "subtext": "Written in marker on the pack by an unknown hand."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The night's darkness exists so that a new morning can be born; he sees it as the rhythm of life. Quiet reflection, not a pun."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "情報は眠っていない = there is no information sleeping here",
+   "subtext": "He has nothing to gain here and will move on."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

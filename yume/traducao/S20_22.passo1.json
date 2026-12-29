@@ -1,0 +1,321 @@
+{
+ "summary": "Jinguji drops into Bar Kasumi against his own better judgment, anxious to hear Youko's report. He orders a light gin and lime, trades small talk with the sisters Kasumi and Manami (Manami reads his fortune with a 'greed meter' quiz), cannot relax, and leaves.",
+ "tone_profile": "Jinguji: dry, self-mocking, restless. Kasumi: gentle, calm, perceptive. Manami: quick, teasing, sing-song, flirty.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "restless, self-indulgent",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "023",
+   "mood": "fond description of the sisters",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "477",
+   "mood": "bottle and card choices (mostly ready)",
+   "pacing_hint": "light"
+  },
+  {
+   "start_line_id": "478",
+   "end_line_id": "486",
+   "mood": "the bar's interior",
+   "pacing_hint": "quiet"
+  },
+  {
+   "start_line_id": "487",
+   "end_line_id": "514",
+   "mood": "Kasumi: gentle talk, an unfinished remark",
+   "pacing_hint": "slow, tender"
+  },
+  {
+   "start_line_id": "515",
+   "end_line_id": "667",
+   "mood": "Manami: teasing, fortune quiz, chat",
+   "pacing_hint": "bouncy"
+  },
+  {
+   "start_line_id": "668",
+   "end_line_id": "713",
+   "mood": "restless smoking, item texts, leaving",
+   "pacing_hint": "wry, brisk at the end"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. The sisters Kasumi (quiet owner, polite to him) and Manami (cheerful, calls him just 'Jinguji', teases). Narration says Manami is 20 'if I remember right' (016); keep it, whatever the profile says.",
+  "His usual drink is Camus (Manami's 516 'Camus again today?'). Tonight he orders gin and lime (ジンライム) because he is still working: he says 'nothing too strong'. Kasumi calls it a mild drink and a sign he is off form (497).",
+  "In Manami's branch (521-522) he had visited unusually early that same morning; keep 'this morning', not 'earlier tonight'.",
+  "He is anxious to hear Youko's report and wants to leave (002, 658-659, 672-676, 681-691); the office is just outside the bar (691).",
+  "Fortune game: four questions (time of day, colour, pet, what you want most); the result is a 'greed level' of six kinds, 0 to maximum; 578 'it's a secret' whether the quiz works; 595 he may repeat it. 587-588 is mock-formal patter: grasping, but 'you'll be a big shot'.",
+  "Kasumi cooks everything served (502). Salted roasted cashews are the snack (500). Manami hands him a new pack of Marlboros from under the bar (669-670).",
+  "In 710 he says he will return when he has no work; 712 is the stock farewell."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His feet 'took him here' on their own: self-mockery, not a plan. 003 a small selfish indulgence."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "customers / one (general)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject is impersonal: you end up talking too much."
+  },
+  {
+   "line_id": "481",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なかかか is a typo for なかなか",
+   "subtext": null
+  },
+  {
+   "line_id": "490",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing 'nothing too strong…'."
+  },
+  {
+   "line_id": "497",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "弱いお酒 = a mild drink",
+   "subtext": null
+  },
+  {
+   "line_id": "505",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You needn't force yourself to come': she half-fishes for why he does."
+  },
+  {
+   "line_id": "507",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "my two legs carry me here on their own",
+   "subtext": "Gently flirtatious, true: he likes coming."
+  },
+  {
+   "line_id": "510",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She starts to say something and drops it; the new customers' entrance interrupts (511). Keep it unfinished."
+  },
+  {
+   "line_id": "516",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "uses his title once, otherwise teasing",
+   "idiom_or_pun": "今日もカミュ = Camus again today?",
+   "subtext": null
+  },
+  {
+   "line_id": "518",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "sing-song",
+   "idiom_or_pun": null,
+   "subtext": "軟弱 = wimp, teasing."
+  },
+  {
+   "line_id": "521",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He came early this morning."
+  },
+  {
+   "line_id": "529",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You always say that': his 'still working' excuse."
+  },
+  {
+   "line_id": "537",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "だてにこの商売やってないわよ = I haven't been in this business for nothing",
+   "subtext": null
+  },
+  {
+   "line_id": "570",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "playful announcer tone",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mock game-show voice for 欲張り度 = greed level."
+  },
+  {
+   "line_id": "578",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's a secret' sidesteps whether the quiz is real."
+  },
+  {
+   "line_id": "580",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ビッグになれない = won't get big (successful)",
+   "subtext": null
+  },
+  {
+   "line_id": "585",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふつー… = stretched 'ordinary'",
+   "subtext": null
+  },
+  {
+   "line_id": "587",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "mock-formal",
+   "register_shift": null,
+   "idiom_or_pun": "がめつい = grasping, greedy",
+   "subtext": "Teasing: you are grasping, and 'you'll be a big shot'."
+  },
+  {
+   "line_id": "593",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You were greedy after all.'"
+  },
+  {
+   "line_id": "595",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He seems to want another round; she agrees."
+  },
+  {
+   "line_id": "646",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flirtatious 'take me somewhere'."
+  },
+  {
+   "line_id": "650",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's your eyes', she reads his distance stare."
+  },
+  {
+   "line_id": "652",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fishing for reassurance."
+  },
+  {
+   "line_id": "656",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You can't relax today either, can you', trailing off. She is the speaker."
+  },
+  {
+   "line_id": "658",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bare 洋子 = Youko."
+  },
+  {
+   "line_id": "666",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "適当でいい = don't overdo it (not sloppy)",
+   "subtext": null
+  },
+  {
+   "line_id": "678",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Enough' = quit the cigarette; 683 he had just resolved to stop."
+  },
+  {
+   "line_id": "690",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Phoning inside the bar would be rude."
+  },
+  {
+   "line_id": "706",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Staying is against his own will: self-reproach."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,80 @@
+{
+ "summary": "Staff Trouble List: a joke list of the misfortunes that hit the development staff during production (deaths in the family, illness, injuries, accidents, computer crashes), ending with a relieved remark that the game was finished anyway.",
+ "tone_profile": "Self-mocking developers' joke list: deadpan short items stacked up, then a cheerful sigh of relief at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "comic",
+   "pacing_hint": "title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0010",
+   "mood": "tongue-in-cheek",
+   "pacing_hint": "three-item rows of misfortunes, then an 'etc.'"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0011",
+   "mood": "relieved, wry",
+   "pacing_hint": "comic punchline"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0012",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title (repeat)"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0014",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Each box lists three short items separated by row breaks; one fact per row; 0010 ends 'etc.' with a parenthetical '(countless small ones)'.",
+  "0011 names the game: 『灯火が消えぬ間に』 = While the Light Still Burns (title proposal pending her decision); the remark is 'we managed to finish it, whew'.",
+  "0012 repeats the title in 0000 (filled automatically)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the staff (several people)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "父親が死去 / 義父が死去 / 祖母が死去: deaths in the family; keep dark humor dry, they are items in a list"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the staff",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "バリウム検査中に電源停止: the power cut out during a barium (X-ray) exam"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "the staff",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ハードディスククラッシュ / ウィルス感染: a hard disk crash and a virus infection, work troubles"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "the developers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『灯火が消えぬ間に』はできました。あぁ、よかったよかった: relief and a joke; the title in quotes"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

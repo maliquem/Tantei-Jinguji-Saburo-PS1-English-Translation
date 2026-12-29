@@ -1,0 +1,254 @@
+{
+ "summary": "Inside Kawashima's flat Jinguji and Kumano meet the landlord, who agrees to witness. Jinguji searches the room and questions the landlord. His testimony: Kawashima is the only other tenant; at about 3 a.m. the air-conditioner's outdoor unit started and ran until about 10 a.m.; the landlord woke and met a newspaper carrier with blond hair and a leather jacket. Kumano shows a photo: it is Takeshi Murooka, wanted as person of interest in the Serial Disappearances. Jinguji builds a deduction from air conditioner, condensation, remote, heater and breaker that the murder-suicide was staged, tells Kumano, and goes back to the office with him to plan the next move.",
+ "tone_profile": "Jinguji narrating: dry, procedural, a note of hope; the deduction scene is clear, fair and exact (puzzle-game clarity). Landlord: polite, homely, chatty, 'ワタシ'. Kumano: familiar, gruff, warm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "tense, startled",
+   "pacing_hint": "short; sudden 'someone's coming'"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "075",
+   "mood": "observant, patient",
+   "pacing_hint": "looking around; Kumano's short lines"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "173",
+   "mood": "interview, then a jolt at the photo",
+   "pacing_hint": "landlord rambles; Kumano cuts in at 149"
+  },
+  {
+   "start_line_id": "174",
+   "end_line_id": "260",
+   "mood": "wry, determined",
+   "pacing_hint": "cigarette beats, then the photo"
+  },
+  {
+   "start_line_id": "261",
+   "end_line_id": "309",
+   "mood": "analytical",
+   "pacing_hint": "clear, exact, numbers matter"
+  },
+  {
+   "start_line_id": "310",
+   "end_line_id": "335",
+   "mood": "measured, weary",
+   "pacing_hint": "short; decision to go back to the office"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The landlord (大家) is Kubo, polite, uses ワタシ; he lives in the same building. Residents: the landlord and Kawashima only. He is slightly jumpy at any noise and sleeps lightly.",
+  "The landlord seems to take Jinguji for a police detective (刑事, 017); Jinguji does not tell him more (024).",
+  "Time facts: Kawashima's air-conditioner's outdoor unit ran from about 3 a.m. until about 10 a.m. (the landlord's testimony); he knocked, no answer; he thought Kawashima had fallen asleep. Kawashima's estimated time of death is 7 a.m. to 10 a.m. The breaker was down when found, which cut all electric appliances; since the aircon ran until 10, the breaker fell after 10 (その後).",
+  "Deduction clues, same words in the clue boxes and in the deduction options: AC outdoor unit (室外機), condensation on the window (結露, room much warmer than outside after a cold night), remote control (the old air conditioner cannot be timed on or off: someone had to operate it in real time), heater (a timer can switch it on but not off), breaker (down).",
+  "The landlord met a newspaper carrier (blond, leather jacket) that morning; Kumano shows a photo and the landlord confirms: 室岡武 (Takeshi Murooka), wanted as person of interest in the Serial Disappearances. Kumano gives Jinguji a copy. Jinguji concludes it is not a murder-suicide.",
+  "The Polaroid shows more than one man; the one on the right is Murooka ('the man holding the key to PCD').",
+  "The word ブローカー (broker) is used for whoever staged the scene and runs the trade: keep it a bare 'the broker', no sex, no name. 男 in 055 and 331 = the man (the carrier) to be traced.",
+  "Jinguji asks Kumano if he may smoke; Kumano allows it with a wry smile.",
+  "Item names: 手帳 = Notebook, ポラロイド写真 = Polaroid. Choices: 室外機 = AC Unit, 結露 = Condensation, リモコン = Remote Control, ヒーター = Heater, ブレーカー = Breaker."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the landlord (unnamed man)",
+   "addressee": "Jinguji and Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A man's voice from the dark: 'Who is it?'; Kumano answers 'Police.' He is named at 007."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": "landlord",
+   "register_level": "polite, official",
+   "register_shift": null,
+   "idiom_or_pun": "立ち会う",
+   "subtext": "'Would you mind being present (as a witness) with us?'"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "landlord",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reacts oddly strongly to Jinguji's words, as if Jinguji were a police detective."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't touch anything needlessly': scene preservation."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Before we get interrupted': probably Ishizuka, unnamed."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "landlord",
+   "addressee": "Jinguji",
+   "register_level": "polite, homely",
+   "register_shift": null,
+   "idiom_or_pun": "川島君",
+   "subtext": "He calls Kawashima by name with kun, a familiar landlord-to-tenant tone. The only residents are the landlord and Kawashima."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "landlord",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd like to retire (from being a landlord) soon.'"
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": "landlord",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'=' 097 but means 'Why (did you run into the carrier)?'"
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "landlord",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He went out to complain about the noise and bumped into the carrier right outside. Trailing 外に出たら丁度……."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "landlord",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "暖房",
+   "subtext": "It got cold overnight, so presumably he used the heating (the air conditioner in heating mode)."
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "landlord (about Kawashima)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He probably fell asleep with it running.' Landlord's guess, not fact."
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "landlord",
+   "addressee": "Kumano",
+   "register_level": "polite, low",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why would he…' hurt and baffled that Kawashima took drugs."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "landlord",
+   "addressee": "Jinguji",
+   "register_level": "polite, homely",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nothing odd, though to old folks like me, the get-up was odd.'"
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Kumano",
+   "addressee": "landlord",
+   "register_level": "polite, excited",
+   "register_shift": null,
+   "idiom_or_pun": "コイツ",
+   "subtext": "He shows a photo: 'Isn't this the man?' Murooka is named only at 155."
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "重要参考人 / 指名手配",
+   "subtext": "Murooka: person of interest in the Serial Disappearances, wanted. Not yet said to be a PCD dealer in this box."
+  },
+  {
+   "line_id": "203",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブローカー",
+   "subtext": "'play right into the broker's hands'; 205 'the broker's cover-up (偽装) can already be broken'. Keep 'the broker' sexless and unnamed."
+  },
+  {
+   "line_id": "257",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This man on the right': the photo has more than one man; the right one is Murooka."
+  },
+  {
+   "line_id": "260",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If I could just get my hands on this guy's PCD…': to treat Yuka. 'his' = Murooka's stock."
+  },
+  {
+   "line_id": "271",
+   "resolved_subject": "the old air conditioner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『入れる』『切る』",
+   "subtext": "The quoted pair means timer 'on' and timer 'off': this old model has no on/off timer, so someone had to operate it live. Same terms in 274-275 for the heater: timer can turn it on but not off."
+  },
+  {
+   "line_id": "279",
+   "resolved_subject": "the air conditioner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The aircon must have been running until 10 a.m.; so the breaker fell after 10, after the estimated time of death (7 to 10 a.m.). 'That smells wrong': someone cut the power later, to blur the time of death."
+  },
+  {
+   "line_id": "313",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was about to get up (from crouching/searching), then met Kuma's probing look and thought better of it."
+  },
+  {
+   "line_id": "327",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": "gives in",
+   "idiom_or_pun": "そうだな……",
+   "subtext": "'Well…', yielding. Kumano accepts: 'You may be right. I'll drop in just for a moment.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,619 @@
+{
+ "summary": "Jinguji's trips to the reception hall of Yodobashi Police Station, played as branches. He can have Kuma, Kobayashi, Miyoshi or Shirahato paged (or no one), look around, check the poster, or leave. No-smoking lines vary by how far the case has gone: whether to brief Kuma on the gun investigation, whether to hold back Nirasaki because Imaizumi asked, whether Kuma has the search warrant for Iwatani's place yet. Kuma is cheerful and proud when the warrant is coming through, and teasing about Shouka and Masataka. Kobayashi is called to talk about Nirasaki's past; Miyoshi about Sachiko Suda's autopsy.",
+ "tone_profile": "Dry first-person narration by Jinguji, light and routine in the station chatter, with a thread of guilt about keeping Nirasaki from Kuma. Kuma: fatherly, gruff-comic, proud. Receptionist: polite, service tone. Kobayashi: loud and rude. Miyoshi: bright and polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0039",
+   "mood": "restless, guilty",
+   "pacing_hint": "short no-smoking musings; Jinguji weighs what to tell Kuma"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0072",
+   "mood": "calm, wry",
+   "pacing_hint": "menu items, then reception and the station's friendly image"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0159",
+   "mood": "routine, polite",
+   "pacing_hint": "paging Kuma: out, in, or coming down; report or not"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0217",
+   "mood": "light, gruff",
+   "pacing_hint": "paging Kobayashi, Miyoshi, Shirahato, or nobody"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0259",
+   "mood": "warm, teasing",
+   "pacing_hint": "talk with Kuma: warrant news, the Suda mother, Shouka and Masataka"
+  },
+  {
+   "start_line_id": "0260",
+   "end_line_id": "0284",
+   "mood": "easy, brisk",
+   "pacing_hint": "leaving, or bumping into Kuma at the door"
+  },
+  {
+   "start_line_id": "0285",
+   "end_line_id": "0289",
+   "mood": "dry",
+   "pacing_hint": "the poster"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Setting: reception hall of Yodobashi Police Station (Criminal Investigations upstairs, Forensics elsewhere). Branches are not read in sequence: no 'again' or 'as I said' unless the Japanese says it.",
+  "Imaizumi (Meiji-gumi underboss) asked Jinguji not to tell the police about Nirasaki yet. In several branches Jinguji therefore holds Nirasaki back from Kuma. Do not make him say more about Nirasaki than the box does.",
+  "Kuma is working on a search warrant (令状) for Iwatani's home. Here he says it may be settled tonight at the earliest. Jinguji believes Iwatani is tied to the gun smuggling and to what happened to Shouka.",
+  "Sachiko Suda is dead (murdered, Kuma and Miyoshi have details; autopsy results are out). Mrs. Suda, her mother, is back in Tokyo, staying at the Ogino Inn near the South Exit (Kuma's information).",
+  "Shouka has regained consciousness in Austria and Masataka has already flown there. Kuma is surprised to hear Masataka is in Austria.",
+  "Kobayashi used to work in the juvenile section, so he may know Nirasaki's past. Jinguji wants to ask him about it.",
+  "The receptionist always speaks politely and always reports hearsay-style: 'he is out', 'he is coming down'. Kuma calls Jinguji 'Jinguji' (神宮寺君); Jinguji calls him 'Kuma' (熊さん) to his face and 'Inspector Kumano' to the receptionist.",
+  "Kuma's laugh and snort (ふふっ, ふぉっふぉっふぉっ, ふもっ, むほっ) are his comic signature: keep them as small sound beats."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一応 = just to keep him in the loop, not 'by all means'",
+   "subtext": "he is not sure briefing Kuma is wise, given Nirasaki"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji; 'Imaizumi asked' = Imaizumi asked Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the police = Kuma's side; he has not decided what to do about Nirasaki"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "後ろめたい = guilty conscience",
+   "subtext": "he feels guilty for keeping Kuma in the dark"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "so little has happened that there is nothing to report to Kuma yet"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji; report to Kuma about Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "肝心の = the very person who matters",
+   "subtext": "Kuma is out, so he cannot report"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "令状 = search warrant (for Iwatani's place)",
+   "subtext": "he is trusting Kuma to pull it off"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "須田佐知子 is Sachiko, the dead daughter; 司法解剖 = judicial autopsy"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "韮崎一味 = Nirasaki and his gang; 先決 = first order of business",
+   "subtext": null
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "確保 = catch, secure",
+   "subtext": "Nirasaki is still at large and his whereabouts unknown"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kobayashi is the one to ask about Nirasaki's past"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Kuma (the one who says it)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "口癖 = pet phrase",
+   "subtext": "Kuma wants the station loved by the neighborhood"
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trailing off: Kobayashi is the opposite of a friendly face; the next box says so gently"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いかんせん = 'but unfortunately'; ああいう人柄 = the way he is",
+   "subtext": "good man, but crude and abrasive"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "the receptionists",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "芸当 = a trick, a knack",
+   "subtext": "Jinguji could not keep smiling while tired"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊 = bear; 愛らしい = lovable, a round teddy-bear figure",
+   "subtext": "affectionate; Kuma's round shape"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "friendly, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'what brings you here today?'"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "絡み = the Nirasaki connection; 一通り = the whole picture in outline",
+   "subtext": "he can report the gun smuggling without mentioning Nirasaki"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, low voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the quote is left open: it continues in the next box"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ここじゃ何だな = 'this isn't the place for it'",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji, then Kuma",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji drops by with no real business; Kuma answers that he is busy, kindly"
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "須田 here is Sachiko Suda: yesterday's news about her; Kuma is probably in because of the warrant and Sachiko"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "the receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いらしましたね = 'he has arrived'; Kuma shows up almost at once"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "得意げにニヤリ = a smug grin",
+   "subtext": "the smugness tells Jinguji the warrant went through"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma reads progress off Jinguji's face; 応接 = the interview room"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite request",
+   "register_shift": null,
+   "idiom_or_pun": "小林刑事 = Inspector Kobayashi in the series wording",
+   "subtext": null
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "the receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "typo: お待ちさい = お待ち下さい",
+   "subtext": null
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "少年係 = the juvenile section",
+   "subtext": "Kobayashi was there, so he may have met Nirasaki as a boy"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = 'yours truly'; 呼び付ける = summon like a servant",
+   "subtext": "mock offense: 'you've gotten pretty important, summoning me'"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude imperative",
+   "register_shift": null,
+   "idiom_or_pun": "来やがれ = 'get over here'",
+   "subtext": null
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "the receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "外回り = out on his rounds",
+   "subtext": null
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is already talking with Kuma, so paging Kobayashi makes no sense"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma had said Sachiko was probably murdered"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": "例の事件 = 'that case', the Sachiko Suda murder",
+   "subtext": "she guesses why he called"
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パタパタ = the flap of slippers",
+   "subtext": "Miyoshi walks around in slippers: a sound that tells him it is her"
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "the receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "鑑識で外に出ている = out on a forensics job",
+   "subtext": null
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "白鳩さん = Officer Shirahato",
+   "subtext": null
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma is aging in body but not in zeal"
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he feels bad for paging Kuma for nothing"
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji, reading Kuma's face",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "うまくいった = it worked out",
+   "subtext": "the 'it' is the warrant"
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff, boastful",
+   "register_shift": null,
+   "idiom_or_pun": "やる時はやる = 'I deliver when it counts'",
+   "subtext": null
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "例の件 = the warrant",
+   "subtext": "possibly tonight, nothing certain"
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff-comic",
+   "register_shift": null,
+   "idiom_or_pun": "ふぉっふぉっふぉっ = his chuckle",
+   "subtext": "fishing for more praise"
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the Suda mother' = Taeko Suda, Sachiko's mother; また = she has come to Tokyo again"
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the autopsy details are better heard from Miyoshi"
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff-comic",
+   "register_shift": null,
+   "idiom_or_pun": "動きに無駄がない = 'you never waste a step'",
+   "subtext": "praise for having already talked to Miyoshi"
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "祥香君 = Shouka; 容態 = condition; ヤマ = crisis point",
+   "subtext": null
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "らしい = 'I hear'",
+   "subtext": "news from Austria, secondhand"
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he had not known Masataka already flew to Austria"
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, a bit pompous",
+   "register_shift": null,
+   "idiom_or_pun": "愛する者の力 = the power of the beloved",
+   "subtext": "Masataka loves Shouka; the line is a cliché Kuma is proud of"
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff, mock offended",
+   "register_shift": null,
+   "idiom_or_pun": "聞きずてならない = 'I won't let that pass'",
+   "subtext": "Kuma teases back with a love joke"
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'love' from Kuma's mouth is the joke"
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "typo: 得に = 特に",
+   "subtext": null
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff-comic",
+   "register_shift": null,
+   "idiom_or_pun": "余計なお世話だわい = 'mind your own business'",
+   "subtext": "touchy about the 'age' hint, but fond"
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is not lying: no real progress, but he will have something to report soon"
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma thrives on tension and hates desk work"
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sentence breaks off: his hand is on the door when Kuma speaks"
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刹那 = the very instant; ばったり = bumping into",
+   "subtext": "perfect timing"
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma has no idea why he is praised for his timing"
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma has not understood the joke; he moves on because Jinguji obviously wants to talk"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

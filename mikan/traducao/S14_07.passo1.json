@@ -1,0 +1,83 @@
+{
+ "summary": "Jinguji and Yono tour the waste plant with the friendly guard. Yono plays the innocent while pumping him for facts about the foreign workers housed in the prefab. Branches: look, smoke (not allowed here), items.",
+ "tone_profile": "Jinguji first person (ore): dry, observant noir; admiration for Yono's acting at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "watchful, procedural",
+   "pacing_hint": "brisk walk, plain description"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "053",
+   "mood": "casual chat hiding an interrogation",
+   "pacing_hint": "guard's rural talk loose; narrator's asides short and dry"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Yono speaks politely; the guard is a rural man, warm and blunt.",
+  "Guard says the prefab is lodging for the foreign workers; early workers were mostly Japanese but all fell ill; he does not know what the foreigners do.",
+  "Workers arrive in bulk by staffing-agency bus; many came yesterday; the young driver spoke standard Japanese (not a local); guard does not know where from.",
+  "Yono's story that an acquaintance needs a job is a lie made up on the spot; the guard offers to put in a word.",
+  "Smoking is forbidden here: Jinguji catches himself.",
+  "Items: the soil sample is taken from the waste plant."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the guard (彼)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The guard kindly explains what each building does."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji admires how well Yono feigns total ignorance."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji and Yono",
+   "register_level": "rural casual",
+   "register_shift": null,
+   "idiom_or_pun": "体をおかしくする = fell ill / broke down physically",
+   "subtext": "Hints the work is harmful; Japanese workers quit or got sick."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji and Yono",
+   "register_level": "rural casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "相方 = the other guard on shift; he is about to be relieved."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Yono",
+   "addressee": "the guard",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A made-up pretext to ask how foreigners get hired."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The lie was improvised and convincing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,61 @@
+{
+ "summary": "Narrator: Yono. At Jinguji's office Yono hands over the floppy; Youko prints it. The printout (D:, R: Shouichirou Gotou) leads Jinguji to go to Asahi Industries and Maehara, and Yono to investigate Gotou. Menu/inventory boxes are fixed; the printout boxes 008-013 and 059-064 are already translated.",
+ "tone_profile": "Yono: earnest and eager. Jinguji: friendly, polite with Yono. Youko: warm, polite, worried.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "winter coming, outsiders to cheer",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "014",
+   "mood": "documentary, dry",
+   "pacing_hint": "printout text"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "056",
+   "mood": "hopeful, planning",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The printout notes D: (blank) and R: Shouichirou Gotou; Yono does not understand D and R; they stay bare letters.",
+  "Floppy was found in Ikegami's desk (the existing fixed line says it was taped inside a drawer).",
+  "Plan: Jinguji goes to Asahi Industries and Maehara; Yono investigates Gotou; afterwards they work the broker Takashi Maehara together.",
+  "Jinguji says Yono's name and uses polite/friendly register with him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "045",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original says 'stuck on/attached to the drawer'; S10_02 shows it jammed behind the drawer, in a hard case. The fixed EN 'taped inside a drawer' is slightly off."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Series of speech boxes; he refers to going back to Maehara's trail via Asahi Industries."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "polite",
+   "register_shift": "slightly formal 'shimashou'",
+   "idiom_or_pun": null,
+   "subtext": "Proposal to follow the broker Maehara together once each has finished."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

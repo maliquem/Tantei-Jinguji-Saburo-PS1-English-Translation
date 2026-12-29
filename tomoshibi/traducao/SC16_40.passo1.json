@@ -1,0 +1,17 @@
+{
+ "summary": "Order menu with only the Youko target; no orders.",
+ "tone_profile": "Empty slots.",
+ "beats": [
+  {
+   "start_line_id": "SC16_40/0000",
+   "end_line_id": "SC16_40/0005",
+   "mood": "none",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "No text beyond the confirm prompt, Yes/No and target Youko."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

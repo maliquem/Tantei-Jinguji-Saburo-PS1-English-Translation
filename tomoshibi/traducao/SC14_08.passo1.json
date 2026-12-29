@@ -1,0 +1,87 @@
+{
+ "summary": "Full recap with two place timelines: Heaven's Door (stopped coming a year ago) and her apartment (a year ago), plus Mutsumi and Matsuoka; all converge on one year ago.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0037",
+   "mood": "reflective",
+   "pacing_hint": "same recap as SC14_05"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0048",
+   "mood": "methodical",
+   "pacing_hint": "Heaven's Door timeline"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0059",
+   "mood": "methodical",
+   "pacing_hint": "apartment timeline"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0073",
+   "mood": "methodical",
+   "pacing_hint": "Mutsumi and Matsuoka, what can be inferred"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0097",
+   "mood": "testing his memory",
+   "pacing_hint": "time of disappearance; wrong answers end in regret"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0130",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "First half repeats the SC14_05 facts: Matsuoka out of touch, last call last New Year's, knew nothing of her whereabouts, dead end.",
+  "Heaven's Door: Sachiko stopped coming for no reason about a year ago (一年前). Wrong: three days ago (0045: would prove she was safe, but he must not bend facts); three years ago (the landlady said she was at another shop until a little over two years ago, 0048).",
+  "Then the apartment: no sign of Sachiko; she left suddenly as if skipping out in the night (0050). The landlady has not seen her and has had no rent for about a year (0053). Wrong: three months ago (rent unpaid long before that, 0056); six years ago (Heaven's Door said she lived there a year ago; nobody goes unseen by a landlady for five years, 0059).",
+  "Mutsumi: contact ended about a year ago (wrong: three weeks, five years). Matsuoka: no call in the past year (0070). Disappearance certain; time inferable: a year ago (right), twelve years ago and five months ago (wrong). Reason and people involved unknown, cannot be reported.",
+  "Wrong-answer endings are the same as in SC14_06: 'schoolchild' remark for twelve years, 'no testimony mentions five months' for five months (0090-0097).",
+  "Wrong-answer boxes end with a stock self-reminder that this is what he must report to the client and must recall properly.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0048",
+   "resolved_subject": "the landlady, as remembered by Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Another shop = Lily; ties back to Mutsumi and Sachiko working together."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Sachiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夜逃げのように = like a night flit",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Absurd by arithmetic: from 'a year ago she lived here' to 'unseen for five years'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

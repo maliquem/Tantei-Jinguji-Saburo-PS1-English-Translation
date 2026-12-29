@@ -1,0 +1,69 @@
+{
+ "summary": "In front of Yuuwa Trading, the firm of Iwatani and Masataka. In one variant a nameless friendly young man offers Jinguji a Marlboro when he is out, they bond over the brand, and the man later hands him a whole pack and leaves; in the next 'out' variants he has no cigarettes and nowhere to buy them. Smoke lines: he can't imagine Masataka working in this faceless building; he's out for a moment as if tired. Menu: Surroundings (a huge company among Shinjuku's towers; far from Masataka's friendly image; the young man is enthusiastically talking about his love of Marlboro), Entrance (silent corporate warriors in suits; the man's voice carries and passersby stare), enter or not.",
+ "tone_profile": "Dry, with comic whimsy in the stranger's scenes; narration wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "light, funny",
+   "pacing_hint": "the cigarette-giving stranger"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0045",
+   "mood": "wry, tired",
+   "pacing_hint": "short musings"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0086",
+   "mood": "dry",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "0004-0019: the 'young man' (若い男) is an unnamed stranger; never give him a name or identity; he has no link to the case.",
+  "0031: this is the company where Iwatani and Masataka work (Yuuwa Trading).",
+  "0033-0037: Jinguji finds it comical that Masataka works in a building like this.",
+  "0029: he has business inside but found himself outside; he blames tiredness."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "young man",
+   "register_level": "casual, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warm brand-loyalty banter between two smokers."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "the young man",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He overrides Jinguji's polite refusal and pushes the pack into his hand."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He stops imagining the Masataka he doesn't know."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "企業戦士 = corporate warriors (salarymen)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

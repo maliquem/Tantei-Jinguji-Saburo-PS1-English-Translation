@@ -1,0 +1,39 @@
+{
+ "summary": "Youko returns to the agency building at dusk. The office is dark: the boss is not back. She looks at the windows and the antique shop downstairs and thinks about the Pub Azami photo and whether the woman in it is the 'mystery woman' Inspector Kumano mentioned. She decides to go in and wait.",
+ "tone_profile": "Short, quiet, restless inner narration by Youko; mild domestic humour about the building and the shop.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "045",
+   "mood": "impatient, expectant",
+   "pacing_hint": "very short boxes, nothing urgent"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko, past tense; 先生 = the boss. Jinguji is not back yet.",
+  "Youko holds the Pub Azami photo and wants to show it to the boss first.",
+  "熊野さん = Inspector Kumano in her narration; the 'mystery woman' (謎の女) is the one he had talked about. Do not name or describe her.",
+  "手帳 = organizer (Youko's)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "the building's tenant space (the shop unit)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゲンが悪い = unlucky (the unit seems jinxed)",
+   "subtext": "Shops downstairs keep changing"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the mystery woman' = what Inspector Kumano had told them about; she is only wondering"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

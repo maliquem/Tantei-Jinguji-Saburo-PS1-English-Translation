@@ -1,0 +1,96 @@
+{
+ "summary": "Leaving the university, Jinguji brooding over Yuka, the PCD scrap and Kawashima, bumps into a shabby middle-aged man who flusters and walks off toward the university gate; he is later seen lurking at the hedge, watching the gate. Jinguji decides it is probably nothing and heads back to Shinjuku.",
+ "tone_profile": "Jinguji, tired, introspective, dry; mild self-doubt about seeing suspects everywhere.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "brooding",
+   "pacing_hint": "list of questions, then a quick bump-in"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "054",
+   "mood": "restless, observant",
+   "pacing_hint": "look-around boxes; slow"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "069",
+   "mood": "self-doubting, calming",
+   "pacing_hint": "cigarette beats"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "107",
+   "mood": "inventory, decision",
+   "pacing_hint": "menus and travel choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. He left the university by Mini Cooper, parked a bit away so as not to stand out.",
+  "Youko and the others stay at the university to continue (106-107).",
+  "The middle-aged man is a stranger: shabby windbreaker, stubble, gloomy, watching the gate and students. Never identify him or hint at who he is; Jinguji even suspects himself of overreacting (062-063).",
+  "Jinguji's 'Pardon me' (007) is the only thing he says to him; man stammers and leaves (009-010).",
+  "PCD might be a chemical name because Yuka majored in chemistry (088); that is a guess only.",
+  "Cigarette: new Marlboro bought from vending machine (056) in the first-visit branch.",
+  "Branch 'Shinjuku West Exit': reason to go back is lingering curiosity about the man he bumped into (102-103)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "middle-aged man",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "stammering, evasive: hint of guilt without stating it"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "限りなく広い空 = boundless sky",
+   "subtext": "the vast sky mirrors how little he has to go on"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "もやがかかった俺の心 = fog in my head",
+   "subtext": "clear blue sky vs murky mood"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "後ろ髪を引かれる = reluctant to leave",
+   "subtext": "he has lost track of what to do next"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "頭の中と事務所のボトルを空にする = clear my head and drain the bottle at the office",
+   "subtext": "joke: both emptied by drinking"
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女達 = Youko and her group"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

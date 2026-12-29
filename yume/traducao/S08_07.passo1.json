@@ -1,0 +1,96 @@
+{
+ "summary": "Kumano narrates, night, north side of the residential area, Izumicho 1-1, the wrong direction: Izumicho 2-20 lies elsewhere and Jinguji is heading away. Kumano is embarrassed at having led Noda astray, deflects Noda's question, then admits the mistake. Look/menu filler.",
+ "tone_profile": "Comic, self-mocking Kumano (bad sense of direction, retirement daydream), Noda clipped and suspicious; light despair about public safety.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "wry, self-reproaching",
+   "pacing_hint": "short musings"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "037",
+   "mood": "comic evasion then admission",
+   "pacing_hint": "stammer at 030, deflate at 032"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "055",
+   "mood": "idle",
+   "pacing_hint": "menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. They came to the north side (Izumicho 1-1) instead of Izumicho 2-20; Jinguji went in another direction. They arrived by car and passed this crossing earlier.",
+  "Kumano is afraid of losing sight of Jinguji and losing Noda's trust.",
+  "Noda has noticed the wrong direction; Kumano first bluffs, then admits.",
+  "Fourth missing person: Yuka Nagata, reported today."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji and Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both are stubborn; light joke"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まったくの反対側 = the exact opposite side",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "方向音痴 = no sense of direction",
+   "subtext": "Self-mockery"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Noda's trust",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "がた落ち = plummets",
+   "subtext": "Callback to trust"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Retirement daydream, non-sequitur"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "flustered, overly jovial",
+   "register_shift": null,
+   "idiom_or_pun": "遠回りしてもいいじゃないか = 'a detour now and then does no harm'",
+   "subtext": "Obvious bluff"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Drops the bluff"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

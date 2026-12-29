@@ -1,0 +1,103 @@
+{
+ "summary": "Jinguji narrates. In the garage Jinguji tries to start the motorcycle and finds Ishizuka there. Ishizuka wants the bike; Jinguji proposes a truce and takes both. After several failed tries, the engine catches.",
+ "tone_profile": "Jinguji narrating: terse, hot-tempered; Ishizuka curt and abusive; a reluctant, sparring partnership.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "startled",
+   "pacing_hint": "surprise: Ishizuka is here"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "032",
+   "mood": "hostile then grudging truce",
+   "pacing_hint": "a sharp exchange, they bargain"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "049",
+   "mood": "desperate, hopeful",
+   "pacing_hint": "starting attempts; success"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "055",
+   "mood": "urgent",
+   "pacing_hint": "push to ride"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Ishizuka is a superintendent (警視) who despises private detectives; calls Jinguji 'gumshoe' (探偵 in 052).",
+  "Jinguji can start the bike (if it will start); Ishizuka cannot ride well and bluffs (020).",
+  "Ishizuka says he too had been moving on the case.",
+  "Oomori's car is already out of sight; time is short.",
+  "The truce is a one-time deal, not friendship (030-031)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ishizuka",
+   "register_level": "blunt, familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You!' = he recognizes Ishizuka"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "貴様は邪魔だ = 'you are in the way'; 貴様 is contemptuous"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ishizuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can you even ride?'; a jab"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shut up! I'll manage!' = he cannot ride"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ishizuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Same to you' = mutual dislike"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "よしっ = 'Got it!' when the engine finally starts; Ishizuka reacts first"
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "探偵 = 'detective' used as a put-down, 'gumshoe'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

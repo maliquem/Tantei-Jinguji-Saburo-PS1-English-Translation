@@ -1,0 +1,92 @@
+{
+ "summary": "Deduction after the raid on the hideout, where only Hatayama and Shima, two punks who left the gumi with Nirasaki, were caught. Neither Nirasaki nor Iwatani is there, and the two do not know where they are (answer: I Don't Know). Nirasaki's real aim: to destroy the Kanto Meiji-gumi, for revenge (not gain, not takeover); the cause is unknown to them and must lie in his past. Shima also let slip the name Isozaki, who attacked Masataka on Nirasaki's orders; the person tied to the cause of that order is Iwatani (Nirasaki's own reason, Shouka, was a lie). Shima suggested Iwatani fled because Isozaki failed, i.e. because Masataka is alive. What is inconvenient for Iwatani: his involvement being exposed. Masataka, shocked on the phone about Iwatani, probably knows something without realizing; Jinguji will ask him tomorrow morning, reluctantly.",
+ "tone_profile": "Methodical, then anxious about Masataka. Gentle toward Masataka in the last lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "disappointed, methodical",
+   "pacing_hint": "raid anticlimax; where are they"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0041",
+   "mood": "methodical",
+   "pacing_hint": "aim and reason; wrong branches use the same reminder"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0062",
+   "mood": "uneasy",
+   "pacing_hint": "Isozaki's name, who is behind the attack"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0075",
+   "mood": "worried, tender",
+   "pacing_hint": "what Iwatani fears; Masataka"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0096",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: I Don't Know; Destroying the Kanto Meiji-gumi; Revenge; Iwatani; His Involvement Exposed.",
+  "Hatayama and Shima left the gumi to follow Nirasaki; they say they do not know where he is.",
+  "Isozaki attacked Masataka on Nirasaki's orders. Nirasaki's stated reason to Jinguji (that Shouka was involved) is now known to be a lie.",
+  "According to Shima, the person tied to the real reason for the order is Iwatani, not Shouka, Nirasaki or Imaizumi.",
+  "Jinguji doubts Iwatani would ask Nirasaki to kill Masataka, given Masataka's trust, but Shima hinted Iwatani fled because Isozaki failed.",
+  "Masataka does not seem to know anything on purpose; he may know something innocently. Do not blame Masataka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拍子抜け",
+   "subtext": "Anticlimax: he had arranged with Kuma to go in first."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明治組三人衆",
+   "subtext": "First use in this scene: the Three of the Meiji-gumi."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The reason Nirasaki gave for attacking Masataka never fully convinced Jinguji."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Shima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "高飛びした",
+   "subtext": "Said Iwatani may have skipped the country because Isozaki failed."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "忍びない = he hates to put more of a shock on Masataka."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

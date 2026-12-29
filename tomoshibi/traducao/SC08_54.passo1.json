@@ -1,0 +1,57 @@
+{
+ "summary": "Outside Bar Cecilia, West Exit, evening. He is here to find a link between Iwatani and Mutsumi; in one state he has been thrown out and must smooth things over. The menu carries a password.",
+ "tone_profile": "Dry, determined; flirty cunning toward the madam implied.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0041",
+   "mood": "tense",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0061",
+   "mood": "alert",
+   "pacing_hint": "surroundings, sign, entrance, menu"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000: 'Cecilia' is the short name of Bar Cecilia; 0001: he has been thrown out of the shop.",
+  "0005-0006: he wants to confirm a link between Iwatani and Mutsumi here.",
+  "0008-0010: Kirishima's remark that she hasn't seen Mutsumi lately nags him.",
+  "0051: he will have to flatter the madam to win her back.",
+  "0055-0058: the menu lists no prices and dishes in Japanese and French; only well-off customers.",
+  "0059-0060: a four-letter code is written in a corner of the menu. Four-letter code in {c2}…{c0} is a bonus-menu password: copy letter by letter in ASCII capitals, never explain or translate it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he was sent out by someone inside; do not say who here"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いいいが = typo for いいが",
+   "subtext": null
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おべんちゃら = flattery",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

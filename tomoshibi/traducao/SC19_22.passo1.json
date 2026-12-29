@@ -1,0 +1,59 @@
+{
+ "summary": "After a failed deduction, Kumano leaves disappointed; Jinguji consoles the player and offers to restart from the beginning, from the deduction, or to rest.",
+ "tone_profile": "Wistful, kindly Jinguji; Kumano deflated.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "deflated",
+   "pacing_hint": "Kumano leaves"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0008",
+   "mood": "kind, wry",
+   "pacing_hint": "encouragement to the player"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0024",
+   "mood": "supportive",
+   "pacing_hint": "three answers"
+  }
+ ],
+ "invariants": [
+  "Kumano thinks his hopes were misplaced and leaves. 0003 is Jinguji calling after him; after that Jinguji speaks to the player.",
+  "From the Start: restart at working out how to break Yuuki's alibi. From the Deduction: restart at organizing the gathered information.",
+  "I'm Tired of This.: rest; rushing is the worst obstacle; clear your head; I'll wait."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'見込み違い' = I misjudged; he is disappointed in the player, not scolding."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts a reminiscence then cuts himself off ('俺の話はどうでもいいな'); keep the trailing ellipsis."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'根性' = guts/spirit."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

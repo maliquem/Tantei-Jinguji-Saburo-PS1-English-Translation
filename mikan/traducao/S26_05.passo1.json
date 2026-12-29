@@ -1,0 +1,29 @@
+{
+ "summary": "Youko tells the player their deduction was wrong and suggests trying on instinct.",
+ "tone_profile": "Gentle, encouraging host.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "mild disappointment",
+   "pacing_hint": "soft"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (host).",
+  "This is the wrong-answer screen.",
+  "Box 002 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "直感で選んでみる = try picking by gut feeling",
+   "subtext": "encouragement, not a hint"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,93 @@
+{
+ "summary": "Kumano visits Forensics, where Shiho Miyoshi, an odd young forensics officer, greets him as if he brings evidence; he asks about an attaché case; he also muses over the Kumano doll she made of him.",
+ "tone_profile": "Kumano voice with comic bafflement at Miyoshi; Miyoshi bright, polite, a bit eerie.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "routine",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "021",
+   "mood": "impatient, guilty about his debt to Jinguji",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "030",
+   "mood": "baffled, comic",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "045",
+   "mood": "comic awkwardness",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Miyoshi is a woman (女史); she addresses him as Inspector Kumano.",
+  "The doll was modeled on Kumano and she still keeps it.",
+  "Kumano owes Jinguji a debt and sees the case as a chance to repay him.",
+  "Nobody has brought a case for analysis."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The debts to Jinguji keep piling up."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Because of Nakai, he may get to repay Jinguji."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いたぶる = to torment playfully",
+   "subtext": "He suspects Miyoshi plays by tormenting the doll, i.e. him."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Greets him as though he always brings something to analyze."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thought: complaining about her greeting; 'What kind of hello is that'."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bored lab worker wants interesting samples."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

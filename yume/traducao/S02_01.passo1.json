@@ -1,0 +1,278 @@
+{
+ "summary": "Jinguji walks into the office. Youko greets him; he asks for coffee, she tells him the case: Yuka Nagata, 24, her friend since high school and a research student in Bun'ei University's chemistry lab, thinks she is being followed. He decides to meet the client in Shibuya. Look and item menus fill in details about Youko, the office, the memo, the cigarettes.",
+ "tone_profile": "Jinguji: dry, fond of Youko, lightly comic about his habits (cigarettes, sleeping in clothes). Youko: polite, warm, slightly scolding.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "036",
+   "mood": "drowsy, affectionate",
+   "pacing_hint": "slow, observational look menus"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "054",
+   "mood": "light banter",
+   "pacing_hint": "short exchange; the coffee request beats her scolding"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "073",
+   "mood": "brisk, businesslike",
+   "pacing_hint": "Youko briefs, Jinguji interjects briefly"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "098",
+   "mood": "wry",
+   "pacing_hint": "cigarette routine, small asides"
+  },
+  {
+   "start_line_id": "099",
+   "end_line_id": "125",
+   "mood": "neutral",
+   "pacing_hint": "menu/item boxes"
+  },
+  {
+   "start_line_id": "126",
+   "end_line_id": "136",
+   "mood": "reflective, a little uneasy",
+   "pacing_hint": "stalker case; a small social comment, then the save prompt"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Youko calls him 先生 = Boss. He calls her 洋子君 = Youko.",
+  "Yuka is 24 (Youko states it at 058): keep 24.",
+  "Client: Yuka Nagata, high school friend of Youko, research student at the chemistry lab of Bun'ei University in Shibuya; request: investigate a suspicious person; she feels someone is following her.",
+  "Memo text: Bun'ei University, Building A, Room 205, Chemistry Lab. Same wording as the S03_00 memo (line 138) and S02_00 phone call.",
+  "Nothing here may suggest who is following her or what the real case is.",
+  "Menu targets and items reused from S02_00 (desk, window, notebook, cell phone) keep the same English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Youko is unaware of her own sharp intuition; 驚かされる = 'she sometimes startles me'.",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It bothers me: as if she sees through me; but I don't actually know': keep the self-doubt."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Nobody has to read right the minute he wakes up': 何も = no need; sentence is a lazy excuse.",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "減るもんじゃあるまいし = 'it's not as if they'll run out/wear down': books won't go anywhere.",
+   "subtext": null
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Written 関心 for 感心: 'I'm always impressed/admire' her attitude."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This state wouldn't last three days without Youko': he knows she keeps the office tidy."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Strangely I never tire of it': Kabukicho by day and night; this is a leitmotif."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "くだらん事件 = petty, silly crimes that come with the warm weather.",
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shinjuku today...' trails off; he does not finish the thought."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her first words to him after he enters; warm, with 先生 = Boss."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She doesn't seem to know she has it': about Youko's intuition."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle correction: he said good morning, but it is nearly noon."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan: ignores her point, asks about lunch."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silent beat: she is speechless at the lunch question."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Slept in your clothes again?': mild scolding, caring."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As I keep telling you...': she starts to lecture, then gives in at 053."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Youko's voice' = she speaks from another room; the speaker is off screen."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same warning in person; much like 082, so the two branches should sound alike."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Mornings in Kabukicho are peaceful... I like them more than expected.'"
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It'll be a while before I'm free': ironic: the day is about to get busy."
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A friend of mine called about an investigation': she does not name Yuka yet."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Go out? I haven't heard anything about the call': he refuses to leave before hearing it."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'To meet the client, Yuka Nagata, I decided to go to Shibuya': the first time he names her."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'More people who don't know how to communicate... maybe that is the direct cause.'",
+   "subtext": "He assumes the client's complaint is typical of lonely, anxious people; subtle, do not state it is false."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "妄想と現実 = delusion and reality.",
+   "subtext": "He wonders whether a 'stalker' is real or delusional: a dry social comment, not a hint about the case."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "Replay of the early recap, then Maeda has found the homeless witness; Jinguji recalls his name (Chou), three sets of features and where he stays, picks meeting the witness over the decoy and re-concludes the attack was aimed at Masataka.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0026",
+   "mood": "reflective",
+   "pacing_hint": "recap of Masataka's account"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0050",
+   "mood": "testing his memory",
+   "pacing_hint": "the witness: name, features, places"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0070",
+   "mood": "concluding",
+   "pacing_hint": "tomorrow's plan, target, handling"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0117",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Masataka's account: on the night of May 1 a stranger with a blade suddenly attacked him; he escaped by a hair, the attacker kept chasing him, and he finally lost him by running wildly. Route: In front of Alta, station underpass, the Great Guard (underpass), Ichibangai arch, Kabukicho back alley, Jinguji Detective Agency.",
+  "Where Masataka was attacked: station underpass / Alta Plaza / Shinjuku Station restroom. No confirming line here; later scenes (SC14_23 and SC14_29) place it in the Shinjuku Station restroom near the East Exit gate. Keep the three labels distinct.",
+  "Two people could count as witnesses along that route: one who came to see the commotion when Masataka fled the scene (police officer / station worker / yakuza), and one who passed close to Masataka and his pursuer during the chase (hostess / student / homeless person), with the place of that near miss (station underpass / Kabukicho back alley / Yasukuni Street). The text confirms none of these answers here; keep every label.",
+  "To get a witness, Jinguji had Maeda look among the homeless for the man who passed close to Masataka, and he was found (0028). Name: Yocchan / Mr. Yang / Toku / Chou (Chou is right per SC14_17). Features: (1) sunglasses / beard / mole; (2) scarf / gloves / hat; (3) good-luck charm / chain / key chain. Places he stays: the underpass where he crossed Masataka's path and the Great Guard / station West Exit / Shinjuku Central Park / Hanazono Shrine. None confirmed here.",
+  "Meeting the witness is the priority (0058); alternative the decoy.",
+  "Conclusion: whatever the attacker intended (kill or just wound), the attack was aimed at Masataka and he may still be hunted. Wrong: random street attack, answered by a mistaken 'bad luck, he wasn't the target' line.",
+  "Handling Masataka: hide him at the office (few people know his link to Jinguji) vs send him home (the attacker won't go to his house, but nothing guarantees he would stay put alone).",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探してもらったのだ = had Maeda look for them for me",
+   "subtext": null
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "the witness",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His usual places: the underpass where he met Masataka and one more place chosen from the options."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

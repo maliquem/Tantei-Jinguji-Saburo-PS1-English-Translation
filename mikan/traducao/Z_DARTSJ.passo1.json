@@ -1,0 +1,48 @@
+{
+ "summary": "Jinguji's self-talk while throwing darts: scores, a sag in form, worry that Youko will scold him, and a final dry exit line.",
+ "tone_profile": "Dry, self-mocking; short.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "muttering",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Speaker is Jinguji (俺), talking to himself, never to anyone else.",
+  "{num} = score filled by the game; {c1} in 003 is a pause code: keep it once.",
+  "Boxes 001-003 lack a closing 」 in the original (open quotes); no ending quote, keep as written.",
+  "Menu ⇒ lines fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "まだまだいけるな = I've still got it",
+   "subtext": null
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "腕が落ちたものだ = my skill has slipped",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どやされる = get chewed out",
+   "subtext": "Youko's scolding is a leitmotif"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

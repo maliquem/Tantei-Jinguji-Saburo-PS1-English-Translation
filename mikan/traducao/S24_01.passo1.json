@@ -1,0 +1,141 @@
+{
+ "summary": "Narrator Jinguji (ore). At Yodobashi Police Station at 5 a.m., Kuma has just read the notebook in which Jinguji copied the Okayasu-gumi's ledger: smuggling routes from Murson, workplaces, organ-transplant records (finding a matching donor among smuggled foreigners and selling fast donors to rich Japanese), Toua Hospital and probably Tanigawa as surgeon, and Maehara, who disposed of the foreigners and killed Gami. Kuma notes the notebook alone is not evidence; Jinguji agrees and says the next deal (Nov 18, Harumi Pier) is where to catch them. Kuma tells him to stay quiet and leave it to the police.",
+ "tone_profile": "Jinguji: dry, tired, quietly satisfied; Kuma: fatherly, a bit pompous, serious.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "serious, laying out the case",
+   "pacing_hint": "list-like, building"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "031",
+   "mood": "quiet, exposition and look-around thoughts",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "048",
+   "mood": "professional exchange, shared understanding",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "064",
+   "mood": "satisfied, wry (cigarette, branches of the dialogue)",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He addresses Kumano as 'Kuma' (熊さん) and politely in speech (です/ます); Kumano calls him 神宮寺君 and speaks as an older superior (ワシ/だ).",
+  "Jinguji copied the key parts of the ledger by hand; he did NOT take the ledger so that the Okayasu-gumi would not notice and alter the schedule or destroy evidence.",
+  "Next deal: November 18, Harumi Pier.",
+  "Kumano's logic: a notebook in Jinguji's handwriting is only a hypothesis; the police need physical evidence or testimony; the goal is to catch them in the act.",
+  "Maehara killed Gami (Ikegami) and disposed of the foreigners after organs were taken; Tanigawa is 'probably' the surgeon (Jinguji's inference).",
+  "Time: 5 a.m.; Jinguji is out of cigarettes and lights one only after the talk.",
+  "Box 063 repeats 057 exactly; 058 and 064 are different lines (information to catch them in the act vs to get the police moving)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "the Okayasu-gumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rich Japanese buyers paid heavily on the guarantee that a donor would be found at once."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Tanigawa",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "おそらく",
+   "subtext": "'Probably the operating surgeon is Tanigawa': his inference, not proof."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Maehara",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "処分",
+   "subtext": "'処分' = disposed of (killed/ got rid of) the foreigners after removing the organs; the same Maehara killed Gami."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, official",
+   "register_shift": null,
+   "idiom_or_pun": "アゲる",
+   "subtext": "'アゲる' is police slang for 'to bust / take down / bring in'; 'this alone won't be proof enough to bring down the Okayasu-gumi'."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'証拠でも証言でも山のように' = proof and testimony in heaps: idiomatic exaggeration for 'plenty'."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So you aren't telling me to use this notebook as evidence'; he gets it: the notebook is a tip, not proof."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "authoritative, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "おとなしくしていたまえ",
+   "subtext": "'Stay quiet / keep out of trouble and leave the rest to us' (-たまえ = senior's order), also a worry they might strike again."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "泣きたくなるほどうまかった",
+   "subtext": "Hyperbole: so good after the dry spell he could almost cry."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite, smiling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I know, Kuma. That's why this is information for catching them in the act.' Answers 'わかる' branch."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, explaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch 'わからない': explains the notebook is in Jinguji's own handwriting, so it could be called invention."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite, smiling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I know, Kuma. That's why it's information to get the police moving.' Different from 058."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

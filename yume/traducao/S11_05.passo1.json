@@ -1,0 +1,51 @@
+{
+ "summary": "Yasukuni Street. Miki is grateful that Youko is with her, notes how tireless and elegant she is, and watches the traffic. Same Shinjuku question, same nothing. Miki decides sitting here is no better than staying home.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. Gratitude and small embarrassment; traffic musings are playful.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "grateful, admiring",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "032",
+   "mood": "routine dialogue",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "075",
+   "mood": "restless",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "The signs here are mostly consumer-finance signs (金融関係): loan-company advertising, not banks as such.",
+  "Miki is lucky that Youko, a detective's assistant, is helping because she is Yuka's friend.",
+  "Youko keeps walking without showing tiredness."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She was picked as a target by me': half-joking guilt about dragging Youko in."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "金融 here = loan shops; plain sign description, no judgement."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

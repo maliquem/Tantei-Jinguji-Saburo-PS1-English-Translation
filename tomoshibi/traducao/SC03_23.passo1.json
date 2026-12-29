@@ -1,0 +1,227 @@
+{
+ "summary": "Daytime on Kabukicho Ichibangai. Most clubs are closed until night. A tout hands him a flyer (TMYK) and pitches Heaven's Door; Jinguji may ask for the name or decline. Many cigarette asides keyed to what he has learned (Sachiko's address, Karasuhama, Mutsumi, Matsuoka).",
+ "tone_profile": "Dry daytime noir; tout comic and oily; narrator a little amused and impatient.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0124",
+   "mood": "restless, planning",
+   "pacing_hint": "smoking asides keyed to progress"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0148",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0161",
+   "mood": "flat, daytime",
+   "pacing_hint": "short descriptions"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0212",
+   "mood": "comic, pushy",
+   "pacing_hint": "tout patter, Jinguji deflects"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0220",
+   "mood": "focused",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "It is daytime: shops are closed; the tout says Heaven's Door opens later; hostess clubs only open at night.",
+  "Heaven's Door is where Sachiko worked until just before she vanished (0219). In the earlier smoking lines (0178) this is still only a possibility from Mrs. Suda's story.",
+  "TMYK on the flyer is a password for the bonus menu: copy letter by letter, in {c2}…{c0}; never explain it.",
+  "The first-customer-of-the-day gets a free bottle (0174).",
+  "Jinguji says he is looking for 'something' around the clubs, without saying what (0194).",
+  "Jinguji has asked Shouka to introduce Mutsumi; Masataka and Shouka are there too, so he must avoid bumping into them (0054-0058)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His smoke grays the colorful signs."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Karasuhama's memory is right, Sachiko most likely worked at a shop in this area."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Shouka / Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マンション = Mutsumi's place; per project rule 'Apartment Building' unless the scene contrasts with アパート."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こいつ = the person he has just questioned: dismissive."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man is a nuisance; やれやれ is given."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The arch looks comical by day but endearing."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A flyer-handing man forces a leaflet into his hand."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "TMYK in {c2}: password; keep exact letters, no gloss."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Man (tout)",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Presumes he has already taken a liking to the shop: sales patter, not a fact."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Man (tout)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今夜も = 'tonight too / again tonight'.",
+   "subtext": "Assumes a repeat visit; patter."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Man (tout)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shop is just through there: Heaven's Door."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Man (tout)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stock patter: 'a girl you'll love'."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Man (tout)",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": "あら, つれない = mock-offended 'you're so cold'.",
+   "subtext": "Camp tone is part of the patter."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Man (tout)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Name comes in {c1}ヘヴンズドア{c0}: mark the English name."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": "Man (tout)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探し物 = something I'm looking for.",
+   "subtext": "He deliberately stays vague. The tout later asks about 探し物 (0200): keep the same word."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Man (tout)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探し物 = what you're looking for.",
+   "subtext": "He is just making conversation."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Man (tout)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will talk about anything only inside the shop: a sales trick."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "商売魂 = hustle, business spirit.",
+   "subtext": "Dry admiration."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man pointed toward a row of similar shops."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Certain here: Heaven's Door is the shop where Sachiko worked just before disappearing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,206 @@
+{
+ "summary": "In the hospital Kumano tells Youko that Yuka is alive but poisoned with PCD and will die unless tapered, and that the murder-suicide with Kawashima is blamed on her. Superintendent Ishizuka questions Youko and sends a hostile message for Jinguji.",
+ "tone_profile": "Kumano: fatherly, heavy, halting. Ishizuka: rude, contemptuous, short. Youko: stunned, polite.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "tense",
+   "pacing_hint": "looks around, silence"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "099",
+   "mood": "grave",
+   "pacing_hint": "Kumano explains, long dialogue"
+  },
+  {
+   "start_line_id": "100",
+   "end_line_id": "132",
+   "mood": "hostile",
+   "pacing_hint": "Ishizuka grilling, warning"
+  },
+  {
+   "start_line_id": "133",
+   "end_line_id": "179",
+   "mood": "shaken",
+   "pacing_hint": "interior, exits"
+  }
+ ],
+ "invariants": [
+  "Youko narrates.",
+  "Yuka is alive but in drug poisoning (PCD); she will die either way unless doses are tapered.",
+  "The recipe is unknown, so only circulating PCD can be used and the police have a tiny amount, enough to prolong life only.",
+  "The police are chasing the broker; catching him would give the recipe or the source and save her.",
+  "Official story: Yuka tried a murder-suicide taking Kawashima; her note says she made PCD herself and Kawashima blackmailed her; the note is not yet confirmed as hers.",
+  "The maker and the woman behind it stay unnamed.",
+  "Kumano calls Youko by name and Miki 'your sister' (Yuka's sister); he leaves the case to the police.",
+  "The man in the 男 branch is Ishizuka, unnamed to Youko until 105; Ishizuka had already met Jinguji; his message: 'don't show that face again; this is no game'.",
+  "In the 知っています branch Kumano still explains PCD; the same facts."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "事情聴取 = taking Yuka's statement."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He meant to take Yuka's statement but cannot because of her condition."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "確実に死ぬ = she will certainly die if things go on as they are."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Since the recipe is unknown, the only option is PCD already circulating."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "手元にあるPCD = what the police hold."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴 = the broker (Murooka). Do not extend to the maker."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Treated as if Yuka tried to take Kawashima with her. 無理心中 = murder-suicide."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The note says Yuka herself made PCD and Kawashima blackmailed her."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "妹さん = Yuka's younger sister, Miki."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Youko",
+   "register_level": "curt, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Youko",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アンタ = you, said to a stranger; 失踪前 = before Yuka vanished."
+  },
+  {
+   "line_id": "117",
+   "resolved_subject": "Youko",
+   "addressee": "Ishizuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "依頼を受けた = Yuka hired the agency; a suspicious-person job."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Youko",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さっきも = he met Jinguji earlier too; 神宮寺とかいう = 'some man called Jinguji'."
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Youko",
+   "addressee": "Ishizuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls him 神宮寺 without 先生, to a stranger: 'Jinguji is our detective.'"
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Youko",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Faked request: 'do me a favor and carry a message'."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji (via Youko)",
+   "register_level": "crude",
+   "register_shift": null,
+   "idiom_or_pun": "ツラ = (crude) face",
+   "subtext": "He means: tell Jinguji to stay away."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Youko",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "お姉さん = 'miss'/'young lady', not a sister",
+   "subtext": null
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Veiled threat: they will check up on Youko and Jinguji."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

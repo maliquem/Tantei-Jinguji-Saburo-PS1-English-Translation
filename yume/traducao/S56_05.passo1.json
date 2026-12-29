@@ -1,0 +1,45 @@
+{
+ "summary": "Bar blackjack, casual hostess: greetings, quit prompts, hand quips, then the rules.",
+ "tone_profile": "Casual hostess patter, chatty; same rules as S56_02.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "044",
+   "mood": "cheerful",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "060",
+   "mood": "explanatory, relaxed",
+   "pacing_hint": "even"
+  }
+ ],
+ "invariants": [
+  "Starting 10 coins; 1000 coins earns a bottle service. 'コイン' = coins, '{v}' is the number of coins kept.",
+  "Quote note: 000 and 001 end without a closing 」: the speech continues in the next box, so open quotes in each box and close only on the final box of a speech.",
+  "Choices: 聞く Listen / 聞かない Don't Listen; 続ける Continue / やめる Call It Off; やってみる Go for It / やめておく Not Now.",
+  "Same blackjack rules and payouts as S56_02. Casual tie rule: dealer wins ties, 'あしからず' = no hard feelings."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "051",
+   "resolved_subject": "the hostess",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あしからず: please don't hold it against me",
+   "subtext": "Her ties-win rule is stated lightly."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "the hostess",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "役が付くから安心して: his hands earn special payouts, so don't worry",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

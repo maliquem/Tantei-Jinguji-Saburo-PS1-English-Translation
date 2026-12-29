@@ -1,0 +1,17 @@
+{
+ "summary": "Jinguji steps into his private room, deals with cigarettes, and can open the window to the Shinjuku air.",
+ "tone_profile": "Quiet, private, dry; short sensory lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0063",
+   "mood": "quiet, private",
+   "pacing_hint": "slow; a few small observations"
+  }
+ ],
+ "invariants": [
+  "The room is his private room (Private Room); the window can be open or closed, and the room reeks of tobacco."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

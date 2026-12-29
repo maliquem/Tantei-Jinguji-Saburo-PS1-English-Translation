@@ -1,0 +1,78 @@
+{
+ "summary": "Youko, narrating, ends the Sakai case with a bitter aftertaste. At the office door she meets Inspector Kumano leaving in a hurry. Jinguji tells her it was an unofficial job with the Metropolitan Police's backing; he's thinking of taking it. She smiles and nods, glad of new work.",
+ "tone_profile": "Youko: heavy, then lightened. Kumano: brisk, jovial. Jinguji: dry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "weary",
+   "pacing_hint": "short; Kumano's exit is brisk"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "015",
+   "mood": "sympathetic",
+   "pacing_hint": "Look boxes stand alone"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "020",
+   "mood": "cautiously lifting",
+   "pacing_hint": "short exchange"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. She calls Kumano 'Inspector Kumano'; he calls her 'Youko'.",
+  "Kumano is in a hurry and leaves at once.",
+  "Jinguji has been tired by the grass investigation; says little.",
+  "The job is unofficial but approved by the Metropolitan Police Department (警視庁お墨付き)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano is coming out of the agency; she is opening the door from outside."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're leaving already?'; お帰りですか is polite for someone leaving."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "～もんでな = 'because I'm in a hurry'",
+   "subtext": "Brisk, apologetic, fatherly."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お墨付き = official seal of approval",
+   "subtext": "Unofficial request, though sanctioned by the MPD."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: he's leaning toward accepting."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

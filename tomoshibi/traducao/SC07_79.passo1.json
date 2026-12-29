@@ -1,0 +1,446 @@
+{
+ "summary": "In the reception room Kobayashi, who already heard from Kuma, tells Jinguji what he knows about Nirasaki: as a juvenile officer he picked Nirasaki up when he was a cold, clever high-school truant; Nirasaki was drawn into the Meiji-gumi at about twenty by Yabe, a hot-headed yakuza who liked him and was stabbed to death six years ago. Kobayashi tried to talk him out of it. Jinguji can ask about Nirasaki then, the Meiji-gumi then, and Yabe and Nirasaki. Gags: the poster, and Kobayashi's 'knuckle sandwich' (グーパン).",
+ "tone_profile": "Dry first-person narration. Kobayashi: loud, vulgar, friendly; gruff concern behind insults; softer when he talks about Nirasaki and Yabe. Jinguji: casual, respectful 'Kobayashi' with a nervous edge in the poster gag.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "gruff, expectant",
+   "pacing_hint": "Kobayashi arrives; smoking lines"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0086",
+   "mood": "wry",
+   "pacing_hint": "poster gag, then leaving with the knuckle sandwich joke"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0126",
+   "mood": "serious, then sour-fond",
+   "pacing_hint": "Kobayashi's account of Nirasaki and Yabe"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0153",
+   "mood": "reflective",
+   "pacing_hint": "questions: Nirasaki then, the Meiji-gumi then, Yabe and Nirasaki"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kobayashi (俺様 = 'yours truly') used to work in the juvenile section. He met Nirasaki when Nirasaki was a high-school student who skipped school and ran with small-time punks; he took him into custody (補導) several times.",
+  "Nirasaki joined the Meiji-gumi at about twenty, invited by Yabe (a Meiji-gumi member). Yabe died about six years ago after being stabbed in the belly in a quarrel with a man of another group while drunk; he died the next day. Nirasaki seemed unmoved. Kobayashi was transferred soon after and lost track of him.",
+  "Kobayashi tried to talk Nirasaki out of the Meiji-gumi when he heard of it, without success. Nirasaki felt out of step with society and settled on the yakuza life.",
+  "Kobayashi has heard Nirasaki is the main culprit of the current case (from Kuma). His 'idiot' is grief and anger, not hatred.",
+  "Jinguji says Yabe is not in the Meiji-gumi today as far as he knows: Yabe is dead.",
+  "グーパン: Kobayashi's own slang, a contraction of 'fist' + 'punch'. Termos: 'knuckle sandwich'. Jinguji does not know it and falls silent at the explanation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = 'yours truly'",
+   "subtext": "he complains he is busy but showed up"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何だかんだと言って = 'for all his grumbling'",
+   "subtext": "Kuma has briefed Kobayashi"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he imagines young Nirasaki as Kobayashi talks"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "てめぇ = 'you', rough; 欲しくなった = you want it",
+   "subtext": "he thinks Jinguji wants the poster and offers to give it"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "やる = give",
+   "subtext": null
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "flustered, polite",
+   "register_shift": null,
+   "idiom_or_pun": "小林さん = respectful 'Inspector Kobayashi'",
+   "subtext": null
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "言い訳がましい = 'sounds like an excuse'",
+   "subtext": "he does not quite believe him"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "おごれ = treat me",
+   "subtext": "a standing demand"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "おごられた記憶はねぇ = 'I don't remember ever being treated'",
+   "subtext": null
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "グーパン = knuckle sandwich (fist + punch)",
+   "subtext": "a threat"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "グーでパンチ → グーパン: circular explanation of the slang",
+   "subtext": "the joke is that 'explaining' it explains nothing"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll pay, I don't want a knuckle sandwich'"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'don't hold your breath': he does not expect to be treated"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's Kobayashi for you.'"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual-respectful",
+   "register_shift": null,
+   "idiom_or_pun": "少年係 = the juvenile section",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "時分 = 'back when he was'",
+   "subtext": "Nirasaki was a high-school boy"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "チンピラに毛が生えた = 'punks with a bit more hair on them', barely more than small-time thugs",
+   "subtext": null
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the punks courted Nirasaki, not he them"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "補導 = taken in as a juvenile",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the quote stays open: the next box finishes it; 二十才 = twenty"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "矢部 = Yabe",
+   "subtext": null
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "らしいな = 'so I heard'",
+   "subtext": "he already knows of Yabe"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'oh, you knew'"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "風の噂 = rumor through the grapevine; 諭す = to reason with",
+   "subtext": "he went out of his way to try"
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "違和感 = a sense of not fitting in",
+   "subtext": null
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "極道 = the yakuza way",
+   "subtext": "he thinks Nirasaki had already made up his mind"
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'today's Meiji-gumi has no such man', so he assumes Yabe left"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "おっ死ぬ = croak (vulgar for die)",
+   "subtext": null
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "ズバッと = a clean slash",
+   "subtext": null
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "仏さん = the dead man, as a corpse",
+   "subtext": "he died the next day"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "冷めた = cold, detached",
+   "subtext": "Nirasaki's coldness when Yabe died"
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "配属が変わる = was reassigned",
+   "subtext": "he lost track of Nirasaki then"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "なんだってな = 'I hear'",
+   "subtext": "he learned it from Kuma"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "バカ野郎 = 'idiot'",
+   "subtext": "anger mixed with sorrow"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he would have helped if Nirasaki had come to him: gruff tenderness"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "past matters may hold a clue"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he does not know what Nirasaki is like now"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "新人類 = 'new breed' (1980s label for a young generation the old cannot grasp)",
+   "subtext": null
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "昔気質 = old-school code; 抗争 = gang wars",
+   "subtext": null
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "所詮ヤクザはヤクザ = 'a yakuza's still a yakuza'",
+   "subtext": null
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴分 / 舎弟 = big-brother figure / junior",
+   "subtext": "Yabe was brawn, Nirasaki was brains"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "しんねぇ = しれねぇ",
+   "subtext": null
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nirasaki might have lived another life if he had not met Yabe"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "聞き残す = leave unasked",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

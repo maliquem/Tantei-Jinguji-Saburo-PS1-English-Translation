@@ -1,0 +1,82 @@
+{
+ "summary": "Inside the Meiji-gumi office Mizuno greets Jinguji gravely and sends him to Imaizumi in the back room; later he can leave with a word for Mizuno.",
+ "tone_profile": "Mizuno earnest, humble yakuza politeness, a little rough; Jinguji dry and kind.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0079",
+   "mood": "grave, loyal",
+   "pacing_hint": "short exchanges; Mizuno's resolve at the end"
+  }
+ ],
+ "invariants": [
+  "Mizuno is one of the Three of the Meiji-gumi, like Nirasaki; the Three's first mention in the scene is 'the Three of the Meiji-gumi'.",
+  "Mizuno calls Imaizumi 'Mr. Imaizumi'; Imaizumi's room is the back room."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "polite yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "こいつは = a start-of-greeting exclamation",
+   "subtext": "Roughly 'Well, Mr. Jinguji', then the thanks/apology trails off: 'about this whole business…'."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三人衆",
+   "subtext": "First time in the scene: the Three of the Meiji-gumi; Nirasaki is another of the Three."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "末端の組員 = lowest-ranking members",
+   "subtext": "Getting policy down to the rank and file."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "humble yakuza polite",
+   "register_shift": null,
+   "idiom_or_pun": "おりやす",
+   "subtext": "Mizuno has an unhurried, warm, western-Japan flavor."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "チンケ = cheap, small-time",
+   "subtext": "The Meiji-gumi is no small-time outfit to be broken by this."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "骨を埋める = be buried here, stay for life",
+   "subtext": "He will stay with the gang till he dies."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ごひいき = patronage, favor",
+   "subtext": "A host's 'keep coming back'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

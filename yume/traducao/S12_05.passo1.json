@@ -1,0 +1,92 @@
+{
+ "summary": "Outside Shinjuku Station Kumano grumbles about crowds, sky and buildings while pushing to reach Shibuya; he leaves Shinjuku hoping his hunch is right.",
+ "tone_profile": "Grumpy, observant, comic complaint; urgency at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "grumbling",
+   "pacing_hint": "observations in pairs, mustache gag"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "025",
+   "mood": "impatient",
+   "pacing_hint": "exclamations"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "046",
+   "mood": "dry",
+   "pacing_hint": "notebook items"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "055",
+   "mood": "urgent, hopeful",
+   "pacing_hint": "short; ends unfinished"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "Setting: Shinjuku Station, heading for Shibuya.",
+  "055 trails off; the hunch is not confirmed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Crowd",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "皆、人の事などおかまいなし = everyone ignores everyone else."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本当の空の色 = the real color of the sky",
+   "subtext": "Tokyo life makes you forget it."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "晴れ続き / 晴れん: sunny weather vs the case that won't 'clear up'",
+   "subtext": "Keep the sky/case contrast."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "区画を整理 = straighten out the layout of the blocks",
+   "subtext": null
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "立体交差 = overpasses and grade-separated crossings",
+   "subtext": null
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence is left open: 'whether my hunch proves right…'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

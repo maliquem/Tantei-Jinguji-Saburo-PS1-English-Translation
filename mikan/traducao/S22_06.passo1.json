@@ -1,0 +1,45 @@
+{
+ "summary": "Jinguji inspects the Meeting Room, which connects to the President's Office through an unlocked door; he finds a cheap doll, a gaudy vase signed 'Noda' underneath, and a book, nothing useful.",
+ "tone_profile": "Dry, procedural examination narration; mild disdain for the gaudy decor.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "observant",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "041",
+   "mood": "dry, searching",
+   "pacing_hint": "short examine variants"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), alone.",
+  "The vase has 『野田』 (Noda) written on the bottom, guessed to be the maker's name; it is a FALSE clue for the safe code (the real code is E-D-A from the portrait). Keep Noda as a name.",
+  "The doll does not look Japanese; he wonders if it is an OWI import. The vase feels surprisingly heavy, not ceramic.",
+  "The door to the President's Office has no lock."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "036",
+   "resolved_subject": "the vase bottom",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『野田』 = family name Noda, as written",
+   "subtext": "false clue; it must read as a signature/name, not a word"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji holding the vase",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "vase is heavier than ceramic should be (hint it is some other material), no further payoff"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

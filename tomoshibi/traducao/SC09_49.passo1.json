@@ -1,0 +1,344 @@
+{
+ "summary": "Evening hub at the Bauer house in Vienna, non-linear. Jinguji, just back from hospital with a shoulder wound, collects everyone's reports in the hunt for Iwatani and Mutsumi: Hotel Astoria, the Griechenbeisl reservation, the 'ticket' talk, Vienna West Station, the Avis rental office. Which branch plays depends on who was sent where and how much has been found. Side threads: Masataka's grief over Iwatani (the bear figurine at the Naschmarkt), Shouka begging to come along, Fritz and Tess, Youko's relief. The deduction branch ends with Iwatani gone to Innsbruck to kill Mutsumi and the party leaving next morning.",
+ "tone_profile": "Dry, tired first-person Jinguji narration with urgency under the calm and real warmth for the household. Reports are plain spoken: Charlotte brisk and frank, Youko polite and gentle, Masataka loose, apologetic and eager, Alfred gruff, Fritz bright, Shouka soft. Smoking lines wry and short. No melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "tense, relieved",
+   "pacing_hint": "brief greeting at the door; everyone anxious about his wound"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0024",
+   "mood": "wry, tired",
+   "pacing_hint": "short smoking asides, each different"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0041",
+   "mood": "neutral then resolved",
+   "pacing_hint": "inventory text, then the deduction that Iwatani went to Innsbruck"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0098",
+   "mood": "restless, methodical",
+   "pacing_hint": "Jinguji's private recap of the day's findings, one step per box"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0108",
+   "mood": "neutral",
+   "pacing_hint": "save prompt and room description"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0134",
+   "mood": "professional, grim",
+   "pacing_hint": "Alfred: short, exact advice"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0585",
+   "mood": "plain, slightly apologetic",
+   "pacing_hint": "Charlotte and the day-report exchanges; many repeated formula lines"
+  },
+  {
+   "start_line_id": "0586",
+   "end_line_id": "0641",
+   "mood": "warm, light",
+   "pacing_hint": "Fritz and Tess; the child's eagerness"
+  },
+  {
+   "start_line_id": "0642",
+   "end_line_id": "1077",
+   "mood": "anxious, then tender",
+   "pacing_hint": "Masataka: hurt and brave; comic moments over the injury; report variants"
+  },
+  {
+   "start_line_id": "1078",
+   "end_line_id": "1129",
+   "mood": "gentle, determined",
+   "pacing_hint": "Shouka's plea to join the trip"
+  },
+  {
+   "start_line_id": "1130",
+   "end_line_id": "1166",
+   "mood": "tender, resolved",
+   "pacing_hint": "Youko's relief, then the trip to Innsbruck in a two-box summary"
+  },
+  {
+   "start_line_id": "1167",
+   "end_line_id": "1643",
+   "mood": "plain report",
+   "pacing_hint": "Youko's day reports and Jinguji's replies"
+  }
+ ],
+ "invariants": [
+  "Jinguji was shot (grazed through the shoulder, bullet went clean through, wound shallow). The doctor warned that gunshot wounds can bring a fever; he waves it off as a matter of willpower. After the case is settled he and Shouka are both told to come back to the hospital (box 1152).",
+  "Alfred sent everyone home after Jinguji was taken to hospital, and Jinguji is glad: he does not want to make a fuss (0112-0113).",
+  "Goal: stop Iwatani before he kills Mutsumi at the place where Kaoru died. Box 0058 says Mutsumi's death AND Iwatani's own death are drawing near; keep both, do not explain the second.",
+  "Deduction (0038-0041): Iwatani has gone to Innsbruck to kill Mutsumi; the party leaves first thing next morning. Travel (1165): Charlotte's 4WD plus a rented Mini Cooper; the drive takes 7 or 8 hours (0130) and they arrive near nightfall because of traffic.",
+  "Clue chain, in order: Hotel Astoria (they checked out YESTERDAY, per 0062) -> the front desk says they booked the Griechenbeisl restaurant the night before checkout (the day before yesterday, 0069) -> the waitress half-remembers two Japanese diners talking about a 'ticket' -> ticket may be a concert ticket or a transport ticket -> Vienna West Station -> staff suggested a plane instead of the cancelled trains; Iwatani said no planes -> staff sent them to Avis in west Vienna; they went at once and probably rented a car.",
+  "'Ticket' (チケット) stays ambiguous (concert vs transport) in every box written before the answer is known. Boxes after the player has ruled out concerts say it was a transport ticket; after airports, a train ticket (列車). Do not resolve it earlier than the original.",
+  "Original inconsistency, keep as written: Youko says the station visit was the day before yesterday at noon (1438) while Jinguji's recap says 'yesterday' (0082, 0091). The Belvedere sighting is 'yesterday or the day before' (1171).",
+  "Hotel Astoria is spoken of in the present ('are staying') in the guess/sighting branches and in the past only where the front desk has already said they checked out.",
+  "Hotel desks refuse to give out guest names; places with no connection sometimes do, which does not help.",
+  "Sighting reports: an Asian man with glasses driving, a short-haired woman in the passenger seat, near Vienna West Station. Youko: 'two Asians like that can't be common'. Charlotte asks why they would be in a car just off a plane from Japan. Another sighting: the woman who fell at Belvedere Palace was lent a handkerchief by an Iwatani-like man and asked for the hotel to return it washed.",
+  "Charlotte's own-day reports fail because she does not know Iwatani and cannot describe him; people mention other Asians (two Chinese girls, a Taiwanese film star).",
+  "Masataka (0900-0902): Iwatani gave him a small bear figurine when he joined the company; it still sits on his desk; today he saw the same figurine at a Naschmarkt stall and could not go on. Jinguji answers only 'You must be tired. Go to bed early.'",
+  "Masataka's day with Shouka: tea in the garden with Fritz and a nap (or cards). He slipped on Tess's ball and hurt his tailbone; Shouka laughed. Shouka denies she got wild playing cards. Both variants stand.",
+  "Masataka alone, lost around St. Stephen's Cathedral, took half a day to get back (0685-0686).",
+  "Shouka left the hospital early against advice because she wanted the truth (1109). Jinguji gives in on one condition: Masataka is responsible for her.",
+  "Fritz insists on coming; Alfred gives in ('I wonder who he takes after' / Charlotte: 'Dad, you.'). Tess comes too.",
+  "Forms of address: Charlotte, Alfred and Fritz say Saburo; Shouka and Masataka say Mr. Jinguji; Youko says Boss; Jinguji says Youko, Shouka, Masataka, Charlotte, Fritz, Fred. Iwatani is Iwatani in everyone's mouth here.",
+  "Reply formulas Jinguji uses to end a report (お疲れさん) are fixed lines ('Thanks, good work.'); keep them the same wherever the original repeats them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji, thinking",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "暗礁に乗り上げる = run aground on a reef (plans stall)",
+   "subtext": "urgency: reach Iwatani before the case stalls"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Iwatani and the woman with him (Mutsumi)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "岩谷達: the 達 means Iwatani plus his companion",
+   "subtext": null
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwatani's own death is also said to be close; do not spell out why"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "the waitress, reported by Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チケット in quotes is the key word: ticket, pass or admission, undecided",
+   "subtext": "keep it open: concert or transport"
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Alfred sent the group home out of tact; Jinguji wants no fuss"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "easy, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "インス = Alfred's shorthand for Innsbruck",
+   "subtext": null
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ミニ = a Mini (his own car is a Mini Cooper)",
+   "subtext": "he drives what he knows; they rent one"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "frank, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'think of the people around you': 0158 shows her glancing at Youko"
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": "Charlotte and the others",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本当の姿 = his real self / true face",
+   "subtext": "kindness to a stranger may be a real side of Iwatani, alongside the killer; stay neutral"
+  },
+  {
+   "line_id": "0351",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "東洋人: 'Asian'",
+   "subtext": "locals answered with a Taiwanese film star, so the description failed"
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Jinguji",
+   "addressee": "the others",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "暗に = by implication, indirectly",
+   "subtext": "no sightings is itself information: they did not stand out"
+  },
+  {
+   "line_id": "0476",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "モギリ = ticket takers at the door",
+   "subtext": null
+  },
+  {
+   "line_id": "0508",
+   "resolved_subject": "Masataka",
+   "addressee": "Charlotte",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "they might have been there but Masataka and Charlotte could not describe him well"
+  },
+  {
+   "line_id": "0606",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "child",
+   "register_shift": null,
+   "idiom_or_pun": "不死身 = unkillable, immortal",
+   "subtext": "child's hero worship"
+  },
+  {
+   "line_id": "0616",
+   "resolved_subject": "Charlotte",
+   "addressee": "Alfred (her father)",
+   "register_level": "teasing, familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "answers Alfred's 'who does he take after': Dad, you"
+  },
+  {
+   "line_id": "0656",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "refers to something he said when he first brought Shouka to the office; stay vague"
+  },
+  {
+   "line_id": "0670",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he did not notice the shooting at the time; Youko turned pale and ran"
+  },
+  {
+   "line_id": "0688",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, exasperated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I can't have you going missing here, of all places'; sentence trails off"
+  },
+  {
+   "line_id": "0908",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "大富豪 = Daifugo, the Japanese card game (Tycoon/President)",
+   "subtext": null
+  },
+  {
+   "line_id": "0910",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": "drops polite register; childish, playful",
+   "idiom_or_pun": "おとなしくしてたもん: childish 'I was being quiet!'",
+   "subtext": null
+  },
+  {
+   "line_id": "1093",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ひいき目 = partiality, seeing him through loving eyes",
+   "subtext": "she finds Masataka more dashing lately"
+  },
+  {
+   "line_id": "1109",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she checked out of hospital against advice"
+  },
+  {
+   "line_id": "1121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka and Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he never said no: the yes is implied"
+  },
+  {
+   "line_id": "1152",
+   "resolved_subject": "the doctors",
+   "addressee": "Jinguji and Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ケリがついた = once it is settled",
+   "subtext": "both are told to return for follow-up after the case ends"
+  },
+  {
+   "line_id": "1158",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "口を出す = speak up, have a say",
+   "subtext": "she will nag about his health, and means it"
+  },
+  {
+   "line_id": "1172",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "so far Iwatani is sightseeing with Mutsumi: she is alive, being taken around"
+  },
+  {
+   "line_id": "1441",
+   "resolved_subject": "Iwatani, quoted by Youko",
+   "addressee": "the station worker",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the reason he refused a plane is unexplained; do not invent one"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,195 @@
+{
+ "summary": "Branching Q&A: the player names the culprit (1-5), motive and reasoning; Jinguji answers with graded replies. The correct chain: Yuuki, found-at-the-body clue, body location, time-buying, insider, jewelry box; then the reveal and wrap-up.",
+ "tone_profile": "Dry, patient teacher; withholds then reveals; slightly wry at lazy guesses.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "initial pick",
+   "pacing_hint": "1 line, menu"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "093",
+   "mood": "graded wrong-path replies",
+   "pacing_hint": "dry, teasing"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "160",
+   "mood": "guided reasoning towards the real chain",
+   "pacing_hint": "explanatory"
+  },
+  {
+   "start_line_id": "161",
+   "end_line_id": "187",
+   "mood": "reveal and farewell",
+   "pacing_hint": "reflective, a bit weary"
+  }
+ ],
+ "invariants": [
+  "Narrator/host is Jinguji, addressing the player.",
+  "Boxes in different [branches] are alternatives, not read in order; the full correct path is Yuuki, 'Where the Body Was Found', 'Body's Location', 'Buy Time', 'An Insider', 'Jewelry Box' (box 162 onward).",
+  "Facts: the body sat on a rock visible from the villa; a storm made a tsunami risk; the culprit counted on the time lag between discovery and recovery; Kinoshita left her room for about 15 minutes (so jewels were still in the room until then); footprints in the room were Yuuki's only despite heavy rain, so no outsider; the culprit rummaged through the jewelry boxes, leaving jewels in the opened box = a staged theft; elimination: Kyouda needs Shiori alive, Segawa can't judge jewels, Kinoshita has the call alibi; Shiori faking her death is pointless.",
+  "Jinguji says he never said X when the player picks a statement not in his account (034, 037, 159): keep the dry reproach.",
+  "Culprit: Sachie Yuuki, motive: Shiori had cheated her out of her mother's keepsake jewels; Shiori had been like a foster mother to her.",
+  "Contradiction in the original: S27_02/03 call the attack 'second' and the theft 'third', but 123 says 'second incident, the jewel theft' (keep as written).",
+  "Menu items and option boxes are fixed (⇒); ids 187 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ずばり = straight out, flat out",
+   "subtext": "a prompt for a confident guess"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "… = he's unimpressed"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "もっと冷静に分析するべきだ = analyze more calmly",
+   "subtext": "reproach"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "客観的に犯行をなぞって = trace the crime objectively",
+   "subtext": "not accusing yet"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "おしいな = so close",
+   "subtext": "it matters later"
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "金づる = meal ticket",
+   "subtext": "he is the one who loses the most; rhetorical question to show the guess is poor"
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "問題外 = out of the running",
+   "subtext": "harsh"
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "当てつけ = spite meant for someone",
+   "subtext": "if spite were the motive, a message would be left"
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "タイムラグ = time lag between discovery and recovery of the body",
+   "subtext": "the key logic"
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "only someone who knew Kinoshita would leave knows: the culprit was the one who sent her out"
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "そう言わなかったか = 'didn't I say so?'",
+   "subtext": "mild reproach"
+  },
+  {
+   "line_id": "162",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "物色 = rummaging for something specific",
+   "subtext": "stage-managed theft"
+  },
+  {
+   "line_id": "170",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "elimination by logic"
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "死んだふり = faking death",
+   "subtext": "he is dismissing a silly option"
+  },
+  {
+   "line_id": "177",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "あくまで〜 = only/strictly",
+   "subtext": "the game's rule, not a real police verdict"
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "weary",
+   "register_shift": null,
+   "idiom_or_pun": "後味の悪い = leaves a bad aftertaste",
+   "subtext": "personal weariness"
+  },
+  {
+   "line_id": "184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "weary",
+   "register_shift": null,
+   "idiom_or_pun": "サガ = fate/nature of the trade",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

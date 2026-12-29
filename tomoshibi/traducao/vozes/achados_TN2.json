@@ -1,0 +1,49 @@
+{
+ "SC06_18/0070": {
+  "antes": "Miyoshi had gone to the trouble of calling, so I ought to stop by Yodobashi Station.",
+  "fix": "Miyoshi had gone to the trouble of calling, so I ought to stop by Yodobashi Police Station.",
+  "motivo": "淀橋署 = Yodobashi Police Station (glossário, 24 usos); 'Station' sozinho lê como estação de trem",
+  "certeza": "alta"
+ },
+ "SC07_77/0272": {
+  "antes": "With that bit of banter, I gave Kuma a small wave and left Yodobashi Station behind.",
+  "fix": "With that bit of banter, I gave Kuma a small wave and left Yodobashi Police Station behind.",
+  "motivo": "JP 淀橋署; mesma forma das outras 24 ocorrências",
+  "certeza": "alta"
+ },
+ "SC07_77/0277": {
+  "antes": "Just as I was about to step out of Yodobashi Station, I ran smack into Kuma coming back from outside.",
+  "fix": "Just as I was about to step out of Yodobashi Police Station, I ran smack into Kuma coming back from outside.",
+  "motivo": "JP 淀橋署; mesma forma das outras 24 ocorrências",
+  "certeza": "alta"
+ },
+ "SC08_07/0223": {
+  "antes": "I wondered whether Kuma was still at the Yodobashi station…",
+  "fix": "I wondered whether Kuma was still at Yodobashi Police Station…",
+  "motivo": "JP 淀橋署; minúscula e sem 'Police' diverge das outras 24 ocorrências",
+  "certeza": "alta"
+ },
+ "SC06_26/0079": {
+  "antes": "Funny how you get used to those half-width eyebrows after a while.",
+  "fix": "Funny how you get used to those half-missing eyebrows after a while.",
+  "motivo": "JP 半分しかない眉 = eyebrows with only half there; 'half-width' é ao pé da letra (半角) e não faz sentido",
+  "certeza": "media"
+ },
+ "SC09_15/0038": {
+  "antes": "All I had on Iwatani was the word ‘ticket’ he'd let slip…",
+  "fix": "All I had on Iwatani was the word “ticket” he'd let slip…",
+  "motivo": "Mesma palavra aparece como “ticket” em SC09_00/0024 e SC09_10/0053; aqui vinha com aspas simples",
+  "certeza": "alta"
+ },
+ "SC07_30/0014": {
+  "antes": "The Sachisou, at the East Exit…",
+  "fix": "Sachisou, at the East Exit…",
+  "motivo": "Glossário: Sachisou, sem artigo (SC07_15/0096 e demais usos)",
+  "certeza": "media"
+ },
+ "_duvidas": [
+  "SC06_07/0064 e SC06_65/0015 dizem 'the new handgun'; glossário 新型拳銃 = 'new-model handgun' (usado em dezenas de caixas). SC06_65/0018 e 0178 dizem 'the new model' (elíptico, aceitável). Padronizar 0015 e 0064 é decisão dela: 0064 passaria de 110 letras se só trocar a palavra.",
+  "SC09_19/0027 (três dias) x 0029 (só dois dias) e SC09_41/0002 (três dias de busca): variantes por dia, JP já diz isso; mantido.",
+  "Formato de iene varia: '280 yen', '¥280', '500-yen coin'. Não é erro; só dizer se ela quer uma forma única."
+ ]
+}

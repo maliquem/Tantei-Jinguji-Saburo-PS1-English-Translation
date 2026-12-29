@@ -1,0 +1,29 @@
+{
+ "summary": "Inside the lodge, Youko looks for somewhere to hide from Oomori in the kitchen; nothing works, and the choice menu sends her to the bathroom or the living room.",
+ "tone_profile": "Panicked, a little wry. Short, breathless thought lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "033",
+   "mood": "panicked, wry",
+   "pacing_hint": "quick, short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, inside Oomori's lodge, hunting for a hiding place while Oomori searches for her; time pressure grows (023-026).",
+  "Kitchen: fridge too small (002-003), lower cupboard easy but obvious (004-005), upper cupboard doubtful (007).",
+  "Choices: Stay Here, Bathroom, Living Room."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: she thinks of the fridge, then dismisses it as impossible."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

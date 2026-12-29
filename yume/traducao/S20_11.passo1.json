@@ -1,0 +1,89 @@
+{
+ "summary": "Inside the campus again. Jinguji drifts without a clear aim, looks at buildings, sky, bulletin board and map, thinks about Masuda's claim that Oomori also knew about Yuka and Kawashima, whether Masuda or Oomori is lying, and the man at the gate. The destination choices (fountain, bike parking, library, outside classrooms, gate) mostly show him second-guessing; at the gate he settles on visiting Oomori.",
+ "tone_profile": "Jinguji dry, self-doubting; the campus is routine; later he is clearing suspects.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "037",
+   "mood": "uncertain",
+   "pacing_hint": "short looks"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "121",
+   "mood": "methodical, edgy",
+   "pacing_hint": "cigarette beats carry the reasoning"
+  },
+  {
+   "start_line_id": "122",
+   "end_line_id": "181",
+   "mood": "indecisive then resolved",
+   "pacing_hint": "repetitive branches; keep them short"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense.",
+  "Masuda said that Associate Professor Oomori also knew about Yuka and Kawashima (047); either Masuda or Oomori is lying (049); Professor Fujisawa, named by Masuda, can settle it (050).",
+  "Kumano said the person who gave Murooka orders is a woman (058); Jinguji briefly wonders if Masuda might be that person (059) and later clears her on Fujisawa's word (065-066). Nothing points at Oomori.",
+  "The middle-aged man at the gate looking into the campus stays anonymous (069-071).",
+  "The bulletin board (掲示板) = 'bulletin board' (decision list).",
+  "179-181: Fujisawa gave him Oomori's address; he might find her out, but he has to go; otherwise his unease won't go away."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "047",
+   "resolved_subject": "Masuda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Oomori also knew' is Masuda's claim; if it conflicts with something Oomori said, one of them lies; the text doesn't say which"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "the person who gave orders to Murooka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'woman' per Kumano; Jinguji's passing suspicion of Masuda is quick, not serious"
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Masuda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "シロ = innocent ('white'); グル = in cahoots",
+   "subtext": "Fujisawa's account clears Masuda; two people conspiring is unlikely"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "the middle-aged man (彼)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "peeping into the campus from the gate; his purpose is unexplained"
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "急がば回れ = the proverb 'more haste, less speed' (the slow way is the quick one)",
+   "subtext": "he talks himself into stepping outside to plan"
+  },
+  {
+   "line_id": "180",
+   "resolved_subject": "Oomori (彼女)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "わだかまり = lingering unease",
+   "subtext": "she may not be home, but he has to go; no suspicion implied"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

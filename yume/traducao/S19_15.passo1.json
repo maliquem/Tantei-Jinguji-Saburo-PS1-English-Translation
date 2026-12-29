@@ -1,0 +1,189 @@
+{
+ "summary": "At Koma Theater a hostess greets Kumano by name and he cannot place her; she plays on that, finally says it was a joke, and tells him Jinguji went to the West Exit to question Chou, a homeless old man. Kumano is also rattled by looking at her and wants to find Youko.",
+ "tone_profile": "Comic. Kumano's narration is flustered and self-mocking, with fatherly worry about Youko underneath. The hostess is playful, teasing and warm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "puzzled",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "065",
+   "mood": "comic, sheepish",
+   "pacing_hint": "Kumano stares at the hostess; short asides"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "098",
+   "mood": "teasing, then useful",
+   "pacing_hint": "the 'fling' gag, then the tip about Chou"
+  },
+  {
+   "start_line_id": "099",
+   "end_line_id": "109",
+   "mood": "determined",
+   "pacing_hint": "short inner thoughts"
+  },
+  {
+   "start_line_id": "138",
+   "end_line_id": "199",
+   "mood": "light, then purposeful",
+   "pacing_hint": "choices, a joke reveal, then moving on"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. The hostess knows him (he once came to her shop to arrest a dangerous customer, long ago, unrelated to this case); he does not remember her. 'Fling' is her joke.",
+  "She says Jinguji came earlier (she could not recall his name: 'somebody Saburo'), and that he probably went to the West Exit to question Chou, a homeless old man with a hat and a pure white goatee.",
+  "Kumano's gestures at her look, ears, neck and lips are comic embarrassment and nothing else; do not make them sexual.",
+  "Kumano wants to stop Youko; Murooka may be hiding in a crowd to deal."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "familiar, playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She knows him, he does not know her."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "胸 = chest/bust",
+   "subtext": "A target; Kumano's glance is embarrassed, not leering; the text keeps it comic."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He blurts a compliment and clears his throat."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "べっぴんさん = a beauty",
+   "subtext": "Loud lipstick spoils a pretty face; old-fashioned word."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Kumano",
+   "addressee": "the hostess",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "物忘れがひどくて = my memory's going",
+   "subtext": "A clumsy excuse that offends her."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "offended, playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'How could you!' She is pretending."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "mock-angry",
+   "register_shift": null,
+   "idiom_or_pun": "遊びだったのね = so I was just a plaything",
+   "subtext": "A joke about a fling that never happened."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Kumano",
+   "addressee": "the hostess",
+   "register_level": "gruff, relieved",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't tease an old man.'"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ナントカ三郎 = what's-his-name Saburo",
+   "subtext": "She forgot Jinguji's surname but remembered Saburo; the gag is the blank."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She could not remember the name until now."
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "多分 = probably",
+   "subtext": "She guesses; she did not see him go."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou: 'a cute old man'."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "嗅ぎ付ける = smell out",
+   "subtext": "Jinguji got there first."
+  },
+  {
+   "line_id": "157",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The joke reveal."
+  },
+  {
+   "line_id": "159",
+   "resolved_subject": "the hostess",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "やばい客 = a shady customer",
+   "subtext": "Long ago Kumano came to her shop and arrested a bad customer; she remembers him from that."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label is Kumano but the box has no quote marks in the original: it is narration, not speech."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

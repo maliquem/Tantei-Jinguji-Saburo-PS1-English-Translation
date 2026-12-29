@@ -1,0 +1,70 @@
+{
+ "summary": "Narrator: Kumano. Irritated after the Doukokukai, he decides to go to the Jinguji Detective Agency to vent. The two choices are both about venting: with Jinguji, or back at the Doukokukai (which he talks himself out of).",
+ "tone_profile": "Kumano (washi) narrates in first person; self-dramatizing, dry, jovial, pompous with sheepish drops.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "irritated, then relieved",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "011",
+   "mood": "self-persuading",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Either choice ends with him going to the agency.",
+  "He wants to vent (ぐちる) to Jinguji."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence to be completed by the choices: how to work off the irritation."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice A: vent to Jinguji."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice B: go back to the Doukokukai to vent; he rejects it as unhealthy and overstepping (006-007)."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ぐちる = to grumble",
+   "subtext": "Only Jinguji is a safe person to complain to."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "行き過ぎた捜査 = overzealous investigation; admits he'd be overstepping."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

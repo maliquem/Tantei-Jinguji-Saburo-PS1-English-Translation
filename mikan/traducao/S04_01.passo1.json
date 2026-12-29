@@ -1,0 +1,113 @@
+{
+ "summary": "Jinguji (ore) narrates from the office. Youko goes out to buy coffee; he says take your time. He is out of cigarettes, takes a spare from the drawer. Kumano phones from Yodobashi Police Station: asks a favor; Jinguji, owing him many favors, agrees to come in ten minutes. Rest is look/smoke/item boxes while the phone rings, and musings about the quiet office, Youko's coffee, and a letter from Gami (foreign country, Gami, locker key).",
+ "tone_profile": "Jinguji: dry, short sentences, self-mocking about smoking; polite with Kumano, a younger friend.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "easy, routine",
+   "pacing_hint": "Youko-Jinguji exchange, then narration"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "024",
+   "mood": "light, cooperative",
+   "pacing_hint": "phone call; Kumano jovial, Jinguji agreeable"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "047",
+   "mood": "idle, waiting",
+   "pacing_hint": "phone-ringing variants; Look boxes alone"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "078",
+   "mood": "wry, musing",
+   "pacing_hint": "Look/smoke boxes; box 075-077 recall Gami's letter"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He calls Youko 'Youko' (君 = friendly) and Kumano 'Kuma' (熊さん).",
+  "Kumano is Inspector Kumano of Yodobashi Police Station, a veteran of about 30 years; Jinguji owes him many favors (カリ).",
+  "Jinguji says he will arrive in about ten minutes; Kumano waits at the station reception.",
+  "He is out of cigarettes in the pack and takes a spare from his desk drawer.",
+  "The Gami letter contents: abroad, Gami, locker key (cryptic; do not explain).",
+  "Pull tab items are {num}: keep {num} once."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sure, go ahead. See you.' Easy boss tone."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "ワシだ、熊野だよ = 'It's me, Kumano' (old-man idiom)",
+   "subtext": "Jovial identification on the phone."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "暇と言えなくもない = litotes",
+   "subtext": "Wry: 'you could say I'm not busy'."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "カリ = a debt/favor owed (leitmotif kari/kashi)",
+   "subtext": "He owes Kuma a lot and a favor is a chance to repay some."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "the phone",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No sign of work coming in; ⇒ English already fixed."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No time for a smoke when the phone is ringing."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A sealed letter from Gami (Ikegami) is nagging at him; continuity beat."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The three fragments are what he recalls from Gami's letter: abroad, Gami, a locker key. Keep as fragments."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

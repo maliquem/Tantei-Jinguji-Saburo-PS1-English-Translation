@@ -1,0 +1,120 @@
+{
+ "summary": "Kumano narrates, canvassing the east part of Center Gai (fast food). Menu looks (a young woman, the youths, sky, shops), a repeated opener to the young woman that irritates her, mustache lines, and a long run of photo-showing encounters: silent kids, a girl who asks if the missing girl does 'compensated dates', celebrity mix-up, a screaming passerby, and one real lead (seen toward Shibuya Downtown).",
+ "tone_profile": "Kumano out of his depth and getting flustered, comic grumbling at young people, with pain under it (no ransom calls, three victims). Young people speak very casually.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "037",
+   "mood": "grumbling, comic",
+   "pacing_hint": "menu looks, one or two lines each"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "049",
+   "mood": "comic escalation",
+   "pacing_hint": "same opener each time; her patience wears out"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "065",
+   "mood": "worried, resolute",
+   "pacing_hint": "mustache then short thoughts"
+  },
+  {
+   "start_line_id": "075",
+   "end_line_id": "112",
+   "mood": "deadpan comedy, then a spark of hope at 102",
+   "pacing_hint": "many short exchanges; 102-103 is the one lead"
+  },
+  {
+   "start_line_id": "113",
+   "end_line_id": "132",
+   "mood": "neutral",
+   "pacing_hint": "menu choices and travel narration"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano; it is the middle of the night.",
+  "Center Gai East is lined with fast-food places.",
+  "Clothes on the young resemble what was fashionable in Kumano's youth ('times repeat').",
+  "Victims' homes have received no threatening calls (no ransom or threats).",
+  "Lead: a passerby thinks he saw the girl in the Shibuya downtown (繁華街) area; Kumano thanks him. No other lead here.",
+  "Nobody here is cooperative; 'compensated dating' is a girl's assumption, Kumano denies it.",
+  "Photo remains the third missing person."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "the young woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "じいさん = 'old man/grandpa' vs おじさん used elsewhere",
+   "subtext": "Kumano's gloomy guess at how she sees him; the original steps up from おじさん to じいさん."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "young woman",
+   "addressee": "Kumano",
+   "register_level": "very casual, teasing-hostile",
+   "register_shift": null,
+   "idiom_or_pun": "おじさん = 'mister' (rude-casual)",
+   "subtext": "Complains he is staring."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Kumano",
+   "addressee": "young woman",
+   "register_level": "old-fashioned polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He keeps opening with the same line and asking nothing; her 'what?' gets sharper each time until 048-049 ('you're being annoying; if you're joking, I'm leaving'). Keep the repetition, vary only her annoyance."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "young woman",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "援助交際 = paid dates with schoolgirls, a 1990s term",
+   "subtext": "She assumes the missing girl is into it; 087 'I don't do it' means she thinks he's propositioning. Kumano flusters (086, 088). Keep period attitude, no softening."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "passerby",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Somewhere in the downtown area, I think I've seen her': hedged lead."
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "passerby",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takes the photo for a celebrity; Kumano's 107 says he never claimed that."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "passerby",
+   "addressee": "Kumano",
+   "register_level": "casual, shrieking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A shrill 'No way!' / 'Eek!' reaction with no reason given; the joke is Kumano's bewildered 'Why!?' Do not explain."
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "繁華街 here is the destination Shibuya Downtown (same as the choice label); keep consistent with S04_06."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

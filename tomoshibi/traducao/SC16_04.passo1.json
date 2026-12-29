@@ -1,0 +1,46 @@
+{
+ "summary": "Order menu: Youko can ask around Shinjuku bars, canvass for sightings, or visit Sachiko's apartment.",
+ "tone_profile": "Menu text: Jinguji's inner voice weighing risk, usefulness and his assistant's safety; short, dry, a little apologetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "functional menu, dry hesitation",
+   "pacing_hint": "short lines; descriptions are 1-2 clauses"
+  }
+ ],
+ "invariants": [
+  "Sachiko is still just a missing person; do not hint at her fate.",
+  "Ask Around = 聞き込み; Youko is the one being sent; Jinguji uses 洋子君 in narration (君 = friendly boss tone, no English honorific)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sachiko's current workplace is the target; sending Youko to bars is dubious."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An unfocused canvass has low odds of success."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "筋 = the proper way",
+   "subtext": "He should meet Sachiko himself, but sends Youko."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

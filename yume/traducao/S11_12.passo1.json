@@ -1,0 +1,77 @@
+{
+ "summary": "Outside Bun'ei University (first approach, second approach, or on the way out). Miki's thoughts on Youko, a green Mini Cooper, the hedge, the shops; Youko and Miki talk about Miki's one visit as a schoolgirl, when Yuka vanished to the toilet. A save prompt, then the choice of where next.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. Light and observant, with a catch of fear at 024-028.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "073",
+   "mood": "idle, observant",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "104",
+   "mood": "warm anecdote, then quiet",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "105",
+   "end_line_id": "129",
+   "mood": "resolve, self-doubt",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "130",
+   "end_line_id": "154",
+   "mood": "menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "Youko recently met Yuka at this university (004); Miki met Youko long ago.",
+  "Miki came here once, in middle school, for the school festival; her sister Yuka was a student then. Yuka disappeared for a moment (she was in the toilet) and Miki and her friend got lost.",
+  "Miki's parents have not been told that Yuka is missing (025).",
+  "A green Mini Cooper is parked here, spotless (030-035): Miki does not know whose it is, and imagines a small cute woman owner; keep it exactly that.",
+  "Miki failed her entrance exams this year (044 joke about the exam-study poem)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dramatic irony for the reader: the car is Jinguji's (Mini Cooper); Miki's guess about the owner is wrong and funny; do not name him."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice, joking",
+   "register_shift": null,
+   "idiom_or_pun": "春はあけぼの = opening of the Pillow Book ('In spring, dawn'), learned for exams; she jokes she has studied too much.",
+   "subtext": null
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite, gently teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maybe Yuka is just in the bathroom this time too: a kind joke that hides the worry."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": "drops polite endings, telling a funny story",
+   "idiom_or_pun": null,
+   "subtext": "Rueful: she was scolded when Yuka had been away."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

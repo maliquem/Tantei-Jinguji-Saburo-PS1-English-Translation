@@ -1,0 +1,88 @@
+{
+ "summary": "Narrator: Kumano. Inside Yodobashi Police Station he dawdles and chats with reception instead of going to the Doukokukai.",
+ "tone_profile": "Kumano (washi) narrates in first person; self-dramatizing, dry, jovial, pompous with sheepish drops.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "relaxed, stalling",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "037",
+   "mood": "small talk and file recap",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. He is putting off visiting the Doukokukai; 'もう一度' = he has already been outside once but not gone in (see S07_07).",
+  "Kumano is an Inspector (警部) to staff."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits he shouldn't be hanging around."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もう一度 = again; he came to the Doukokukai before and did not go inside."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sees people brought in."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Receptionist",
+   "addressee": "Kumano",
+   "register_level": "polite, deferential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "警部 = Inspector."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": "Receptionist",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤボ用 = a trivial errand",
+   "subtext": "Deflects; he has no real errand."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kumano",
+   "addressee": "Receptionist",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aimless chat to kill time."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Receptionist",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "う一ん = うーん (hmm)",
+   "subtext": "Typo for the long dash."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

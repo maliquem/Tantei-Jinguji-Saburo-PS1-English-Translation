@@ -1,0 +1,45 @@
+{
+ "summary": "Daytime in the university library. Jinguji, out of place among quiet students, notes the lab is reachable from here, cannot smoke or phone, and picks where to go next.",
+ "tone_profile": "Jinguji: quiet, dry, slightly awkward.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "030",
+   "mood": "hushed, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "061",
+   "mood": "neutral menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. Setting: Bun'ei University library, during lectures, few students.",
+  "He cannot smoke indoors or use his phone here (manners).",
+  "From the library the lab can be reached according to the floor plan.",
+  "Destinations: classroom building, notice board, in front of the lab, or stay."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders how he looks from outside, a man like him in a library."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Craving; 030 asks himself whether to step outside."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

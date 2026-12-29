@@ -1,0 +1,48 @@
+{
+ "summary": "Same Karasuhama interview as SC15_06, reached by another route; the content is the same: Lily (closed about two years ago, now Carrozza opening April 29), the photo of Sachiko and the Heaven's Door brawl on Ichibangai, then the praise and smoking options.",
+ "tone_profile": "Light comedy. Karasuhama booming, pompous and proud of knowing his beat; Jinguji casual and a bit sly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wry",
+   "pacing_hint": "Short observation lines about his smile."
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0059",
+   "mood": "probing, comic",
+   "pacing_hint": "Fussy recall, then a burst of local knowledge."
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0089",
+   "mood": "surprised",
+   "pacing_hint": "Photo shown; what he remembers or admits."
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0153",
+   "mood": "comic",
+   "pacing_hint": "Flattery options and pompous replies."
+  },
+  {
+   "start_line_id": "0154",
+   "end_line_id": "0179",
+   "mood": "deadpan",
+   "pacing_hint": "Smoking under Karasuhama's eye."
+  },
+  {
+   "start_line_id": "0180",
+   "end_line_id": "0191",
+   "mood": "decisive",
+   "pacing_hint": "Exit prompts."
+  }
+ ],
+ "invariants": [
+  "Every fact is identical to SC15_06: Lily closed about two years ago, basement behind the Alta building, now Carrozza opening April 29; Karasuhama recalls a feisty hostess at a brawl at Heaven's Door on Ichibangai more than a year ago.",
+  "Keep every repeated box identical in meaning to its SC15_06 counterpart. Only 0115 differs slightly (言っておるんですかな vs 言っておられるんですかな), same meaning."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,116 @@
+{
+ "summary": "Yono, narrating, waits in the Toua waiting room, asks reception for a comment on organ transplants as a Soubunsha reporter, and meets Dr. Tanigawa, a gaunt, wild-haired surgeon who looks like a mad scientist. The cold reception and atmosphere make Yono uneasy. Branches: Yes/No to having an appointment.",
+ "tone_profile": "Yono first person: earnest, uneasy, polite; observational humor in the mad-scientist image.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "oppressive, stilted",
+   "pacing_hint": "terse reception, short narration"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "042",
+   "mood": "polite probing, faintly tense",
+   "pacing_hint": "Yono formal; Tanigawa condescending"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "058",
+   "mood": "awkward, small lie exposed",
+   "pacing_hint": "short dialogue; branch lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), NOT Jinguji.",
+  "Yono introduces himself as from Soubunsha; Soubunsha is his real employer and its name often works as a free pass.",
+  "Tanigawa: doctor of surgery and internal medicine, mainly transplants; unkempt graying hair, skeletal, white coat.",
+  "Branch Yes (claims an appointment): the receptionist phones and the lie is exposed; she says interviews without appointment are refused as a rule.",
+  "Branch No: the receptionist says the person in charge is coming.",
+  "Items: Ikegami's floppy printout, same as S17_01."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "receptionist",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold-seeming woman."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "receptionist",
+   "addressee": "Yono",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "ぴしゃりと = snapped",
+   "subtext": "Answered him sharply."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Yono",
+   "register_level": "arrogant, formal",
+   "register_shift": null,
+   "idiom_or_pun": "ですかな = pompous ending",
+   "subtext": "Introduces himself with the dismissive air of a boasting doctor."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Yono",
+   "addressee": "Tanigawa",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flattery to open him up."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels out of place and seen through."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "the person in charge (Tanigawa)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "担当者 = Tanigawa arrives at last; Yono relieved."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "receptionist",
+   "addressee": "Yono",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether he has an appointment (2 lines available)."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Yono (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ウソがばれた",
+   "subtext": "Saying 'yes' to the appointment was a lie and she saw through it at once."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "receptionist",
+   "addressee": "Yono",
+   "register_level": "stern, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Firm refusal with a warning for next time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

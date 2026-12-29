@@ -1,0 +1,45 @@
+{
+ "summary": "Shinjuku Central Park under gray skies. Jinguji looks around: pigeons, trees, an information board. A graffiti chain of demonstratives leads him from the board to scraps of paper; the last one carries the colored word YMSW, which he dismisses as a silly prank.",
+ "tone_profile": "Dry and gentle; peaceful scenery, then a deadpan joke.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "gray, calm",
+   "pacing_hint": "slow, descriptive"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0079",
+   "mood": "peaceful, then puzzled, then deadpan",
+   "pacing_hint": "a three-step trail of one-line clues; the last box falls flat on purpose"
+  }
+ ],
+ "invariants": [
+  "The graffiti trail goes far, mid, near: あそこ (over there) -> そこ (there) -> ここ (here) (0060, 0068, 0073). The targets あの辺り / その辺り / この辺り (Way Over There / Around There / Around Here) match them. Keep the three-step distance gradient.",
+  "The last scrap reads YMSW in color ({c2}...{c0}). It is a password for the bonus menu: copy letter by letter, never explain it (0077).",
+  "Jinguji treats it as a pointless prank (0079).",
+  "The board's graffiti appears only in one branch (0058-0061); the other branch shows only the park map (0056-0057, 0062-0063)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji reading the graffiti",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あそこ / そこ / ここ: a chain of demonstratives from far to near",
+   "subtext": "なになに = muttering while reading; the quoted text is the graffiti."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long silent pause of disbelief after reading the scrap."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

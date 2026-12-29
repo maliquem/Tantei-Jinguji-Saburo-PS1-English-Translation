@@ -1,0 +1,46 @@
+{
+ "summary": "Yono takes a quiet walk out onto the beach in Murson, wanders far enough for the sound of the waves to grow close, and pauses to listen to the surf and insects.",
+ "tone_profile": "Calm, lyrical, reflective Yono narration ('boku'); gentle evening stillness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "calm, contemplative",
+   "pacing_hint": "four slow, atmospheric lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first-person, past tense for actions; present for immediate reflection in 000.",
+  "Called from S02_06 (Murson beach walk). Keep the sensory details: ocean waves (波の音), tide/surf (潮騒), and chorus of insects (虫の音の合唱)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "I (Yono)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "border prompt when the player tries to turn back too soon"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "I (Yono)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "I (Yono)",
+   "addressee": "himself (narration)",
+   "register_level": "reflective, lyrical",
+   "register_shift": null,
+   "idiom_or_pun": "潮騒と虫の音の合唱 = chorus of the surf and insects",
+   "subtext": "quiet sensory pause before the plot turns dark"
+  }
+ ],
+ "model_used": "gemini-helium-high"
+}

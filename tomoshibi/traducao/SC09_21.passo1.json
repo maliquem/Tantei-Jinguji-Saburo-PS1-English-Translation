@@ -1,0 +1,88 @@
+{
+ "summary": "Jinguji walks into the arrivals lobby of Vienna airport, buys or smokes Marlboros, looks around, notes the money (Austrian shilling and groschen, 100 groschen to the shilling), and may ask the exchange window, who hands him a WIEN guidebook. No clue turns up here.",
+ "tone_profile": "Dry travel-notes narration; mild comic tone about the unwanted guidebook; nothing urgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "wry",
+   "pacing_hint": "arrival, smoking asides"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0027",
+   "mood": "neutral, menu",
+   "pacing_hint": "inventory"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0047",
+   "mood": "idle, observant",
+   "pacing_hint": "airport details, exchange window, gate"
+  }
+ ],
+ "invariants": [
+  "Austrian currency: schilling and groschen; 100 groschen = 1 schilling (0035, 0036). Youko already did the money exchange; Jinguji will leave money to her (0034, 0037).",
+  "The airport is the capital's international airport but smaller than Narita (0029, 0030).",
+  "The guidebook handed over bears {c2}WIEN{c0} (the German spelling of Vienna) on its cover; keep the color marks around it.",
+  "He wanted no sightseeing guide: he spoke to the clerk for no real reason (0041).",
+  "No clue is found in this lobby (0011)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "灰皿 = ashtray",
+   "subtext": "Relief at seeing an ashtray: smoking is allowed here."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Marlboro is sold in most countries; the brand is why he can smoke abroad."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "成田 = Narita",
+   "subtext": "Compares the floor space with Narita."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "声をかける事もないだろう",
+   "subtext": "He sees no reason to speak to the exchange clerk; the next branch shows him doing it anyway."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＷＩＥＮ",
+   "subtext": "Cover text in German; keep as printed."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "……まぁいいだろう",
+   "subtext": "Resigned shrug; not a joke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

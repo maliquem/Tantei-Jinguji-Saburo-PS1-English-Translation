@@ -1,0 +1,37 @@
+{
+ "summary": "Short transitional scene. Next day the Sakais finish paperwork at Yodobashi Police Station and go home, four days earlier than planned.",
+ "tone_profile": "Youko narration: quiet, flat, brief.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "subdued",
+   "pacing_hint": "very short"
+  }
+ ],
+ "invariants": [
+  "The Sakais (couple) go home: Mrs. Sakai and the husband's remains.",
+  "Station is Yodobashi Police Station; home trip is 4 days early."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Mrs. Sakai and Kouichi Sakai (remains)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "坂井夫妻 = 'the Sakai couple'",
+   "subtext": "He is dead; the 'couple' returns home together, a quiet irony. Do not write that he walked."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'０１２３４' is a digit placeholder string in the original, not text; leave unchanged."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

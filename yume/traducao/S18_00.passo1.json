@@ -1,0 +1,61 @@
+{
+ "summary": "Miki, alone in her room on the fourth day since Yuka vanished, drifts through the apartment too anxious and drained to do anything. Everything she looks at (vanity, window, empty room) reminds her of Yuka and a recent quarrel. Pure mood scene, no news yet.",
+ "tone_profile": "Miki narrating in thought: young, raw, quiet. No jokes. Short broken lines, trailing ellipses are real pauses. Self-doubt, not melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "anxious, cornered",
+   "pacing_hint": "slow, flat"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "029",
+   "mood": "numb, lonely, a little guilty",
+   "pacing_hint": "one thought per look; ellipses are pauses"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "045",
+   "mood": "listless",
+   "pacing_hint": "menu boxes, minimal"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki (watashi, casual). 'Sis' is how she thinks of Yuka (お姉ちゃん); the ready English for a bare お姉ちゃん in thought is 'Yuka…'.",
+  "Yuka has been gone four days (四日; the original varies elsewhere, keep four here). No call, no clue yet.",
+  "Miki and Yuka quarrelled recently, about the room getting little sunlight (020). The same complaint comes back in S18_08/082 (hospital room with poor sunlight): keep the echo.",
+  "Miki touches her ear when she is thinking or upset (22/25/28 ready: 'I touched my ear lightly'); keep that habit identical wherever it recurs.",
+  "Notebook = 手帳 = 'notebook' (Miki's own; not an organizer)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The room feels huge because Yuka's absence has emptied it; she is not describing size."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Miki and Yuka",
+   "addressee": null,
+   "register_level": "casual thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They fought over the lack of sunlight, a trivial matter (021)."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks herself whether 'because Sis isn't here' is only an excuse for her own state; 024 is one question, not two thoughts."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

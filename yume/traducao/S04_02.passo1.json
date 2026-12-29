@@ -1,0 +1,229 @@
+{
+ "summary": "Kumano narrates in the Forensics Section. He visits the odd forensic officer Shiho Miyoshi while guilt-tripping himself for not heading to Shibuya, Noda grows irritable, and Miyoshi jokes about looking after Kumano. Menu choices let him leave via reception, interview room or Criminal Investigations.",
+ "tone_profile": "Kumano's gently comic voice; Miyoshi bright, odd, a bit scatterbrained; Noda curt; Kumano's 'old man' pride is the joke.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "neutral then guilty",
+   "pacing_hint": "opener, two variants"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "015",
+   "mood": "fond, nagging",
+   "pacing_hint": "looks: Miyoshi, Noda"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "040",
+   "mood": "observational, urgent",
+   "pacing_hint": "looks: room, desk, shelves; each ends on 'get moving'"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "061",
+   "mood": "comic",
+   "pacing_hint": "Noda snipes; Miyoshi teases Kumano; Kumano explodes"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "071",
+   "mood": "playful",
+   "pacing_hint": "Miyoshi's enthusiasm, cut short"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "081",
+   "mood": "restless",
+   "pacing_hint": "moustache then short push to leave"
+  },
+  {
+   "start_line_id": "082",
+   "end_line_id": "128",
+   "mood": "functional",
+   "pacing_hint": "inventory (shared), move menu, farewell to Miyoshi"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano. Place: Forensics Section, Yodobashi station. Miyoshi is Shiho Miyoshi, a young forensics officer with research as her love; Kumano treats her like a daughter, she treats him like a friend.",
+  "Noda is irritable that Kumano is idling instead of going to Shibuya.",
+  "Miyoshi addresses Kumano as 'Inspector Kumano' and Noda by surname with respect; Kumano addresses Noda by surname.",
+  "Repeated boxes (= references) keep the same English as in S04_00 and S04_01.",
+  "Miyoshi does not say what the amazing thing she saw was (064)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "研究が恋人 = married to her research",
+   "subtext": "Affectionate teasing, not a mockery"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "narration, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "寝癖 = bed head; 美人さん = pretty one",
+   "subtext": "Pity she is so careless about looks; fatherly tone"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical self-question: what am I doing here?"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If he does not show it by action (legwork), nothing convinces Noda"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker line sits among narration: first time she speaks"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "天然ボケ = airhead, naturally spacey",
+   "subtext": "But reliable when it counts"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "事件解決の四文字 = the four characters 'case solved'",
+   "subtext": "Wish to carve 'case closed' into this room; image of a sign or plaque. English cannot keep 'four characters'."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda is watching Kumano, which pushes Kumano to move"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, sarcastic",
+   "register_shift": "アナタ is cold and slightly insolent to a superior",
+   "idiom_or_pun": "証明するまでもない = no need to prove",
+   "subtext": "Sarcasm: Kumano does not need to prove his method is right by wandering around the lab"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "目くじらを立てる = get worked up over nothing",
+   "subtext": "Kumano brushes it off"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "情報網 = network of informants",
+   "subtext": "Boasts she already knows about the case"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Noda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "いたわる = go easy on, look after (as for the elderly)",
+   "subtext": "Joke: she treats Kumano as old; he explodes in 056 to 057"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "gruff, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "バッカモン = old-man 'you fool' shout",
+   "subtext": "Comic outburst, not real anger"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Blames her chatter for Noda being angry (Noda silent)"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "excited, casual",
+   "register_shift": null,
+   "idiom_or_pun": "すっごいの = something wild; 何て言うのかな = how do I put it",
+   "subtext": "Unspecified; Kumano infers (066) that it is not a refined topic. Keep it vague."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "品の良い話 = polite or refined talk",
+   "subtext": "He says if she is so happy to tell it, it must be unseemly"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "pouting",
+   "register_shift": null,
+   "idiom_or_pun": "変人呼ばわり = calling me a weirdo",
+   "subtext": "Playfully hurt"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "hurried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abruptly remembers work and runs off: a gag exit"
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "邪魔したね = 'sorry to have bothered you'",
+   "subtext": "Leave-taking; the 受付 choice here only exits the room toward canvassing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

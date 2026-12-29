@@ -1,0 +1,35 @@
+{
+ "summary": "Behind the side table and the lamp: the lamp lights up a shadow and Jinguji takes an MO disk from inside the lampshade.",
+ "tone_profile": "Dry noir narration; short thoughts on what the intruder wanted; the three-ellipsis search beat; cases grow terse. Do not say who the intruder is.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "uneasy, dawning",
+   "pacing_hint": "slow; short fragments"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "013",
+   "mood": "tense then triumphant",
+   "pacing_hint": "building to a final statement"
+  }
+ ],
+ "invariants": [
+  "Second visit to Yuka's room, now ransacked; Jinguji is looking for the MO disk the intruder was after (after Miki came home and the intruder fled).",
+  "Found: the MO disk, taken from inside the lampshade of the stand (013). He is certain it is an MO disk.",
+  "The shadow seen earlier was the disk inside the shade."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shadow: the disk inside the shade, not yet stated."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

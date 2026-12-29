@@ -1,0 +1,133 @@
+{
+ "summary": "Narrator: Jinguji. Back at the office he calls Yono and Kuma (Kumano) to compare notes. He announces R = recipient, D = donor; Yono realizes Gotou was the recipient on the floppy. Jinguji reports Imakura's tip and Tanigawa's yakuza link, so both of Ikegami's reports involve yakuza; Toua General is key. They drop the institute. Yono suggests Okayasu-gumi; Jinguji warns of doubled danger and tells Yono to hide his family; he fears losing anyone and decides to keep working as before since the Okayasu deal date is unknown. Branches: smoking, notebook, pull tab.",
+ "tone_profile": "Grave, tight team briefing; quiet worry underneath",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "excited",
+   "pacing_hint": "D and R announced, Yono connects Gotou"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "025",
+   "mood": "serious",
+   "pacing_hint": "Jinguji's report: Imakura's tip, Tanigawa, the two reports; Kumano and Yono weigh in"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "034",
+   "mood": "grim",
+   "pacing_hint": "danger doubled, family warning, guilt"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "052",
+   "mood": "idle",
+   "pacing_hint": "smoking, notebook and pull-tab branches"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he calls Yono 'Yono' (written 与野さん in 030) and Kumano 'Kuma' in narration.",
+  "R = recipient (patient waiting for an organ), D = donor; Gotou is the recipient named on the floppy.",
+  "Imakura (National Organ Transplant Institute) testified that illegal transplant solicitations took place at Toua General; Tanigawa seems tied to yakuza.",
+  "Both of Ikegami's reports involve yakuza.",
+  "Ikegami visited Toua General during his transplant research (reported earlier).",
+  "They set aside the institute and focus on Toua General; the yakuza may be Okayasu-gumi.",
+  "Jinguji tells Yono to have his family hidden somewhere; the Okayasu deal date is unknown, so they investigate as before.",
+  "Youko is not in this meeting."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さん = Kumano, Kuma"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "五島 appeared on the floppy as an organ recipient"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "やはり = as suspected, Toua General is involved"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono and Kumano",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "以前、報告があった = Yono earlier reported Ikegami's visit to Toua"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono and Kumano",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sentence continues into 017"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks if they should drop investigating the institute"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Yono",
+   "addressee": "group",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if the yakuza tied to Tanigawa is Okayasu-gumi, the truth appears"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Yono",
+   "addressee": "group",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "whether we pull out of the smuggling case or not, we can't cut ties with the yakuza"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "俺からは以上だ = that's all from me; a closing line"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "since Okayasu's deal date is unknown, going on as before is the safe option"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

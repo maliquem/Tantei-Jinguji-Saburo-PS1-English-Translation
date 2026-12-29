@@ -1,0 +1,304 @@
+{
+ "summary": "Inspector Kumano's notebook: the drug-dealer job he gives Jinguji, taking over Nakai's lost attache case (comic failures, found with Maeda's help), the serial murders of foreign workers, Ueda's arrest with Youko's necklace, off-duty days, the airport locker key, and the dull visit to Tsukasa University Hospital. Each entry usually ends with a list of the day's expenses in yen.",
+ "tone_profile": "Jovial old cop writing for himself: boasting, chuckles, sulks, deadpan lists of small meals; self-dramatizing, then deflated. Short entries; the murder case turns serious but never gloomy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "gleeful, pleased with himself",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "015",
+   "mood": "cocky then crushed then triumphant",
+   "pacing_hint": "slapstick arc: boast, miss, despair, win"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "028",
+   "mood": "businesslike, then stubborn",
+   "pacing_hint": "steady investigation"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "035",
+   "mood": "idle, then bored and a bit deflated",
+   "pacing_hint": "slow, off-duty"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ), writing a private notebook; he calls Jinguji 神宮寺君 (Jinguji, with a friendly 'kun' tone: natural English, no suffix) and Youko 洋子君 (Youko).",
+  "Expense lines (item + yen price) at the end of many entries are part of the text: keep every item and price as written; 220 = juice, 650 = tendon (tempura rice bowl), 850 = ramen, etc.",
+  "Prices such as ￥１２０００ (12,000) and ￥８４０ are written fullwidth: render as plain numbers.",
+  "Nakai's attache case: the first one found in the park is the wrong one (008); the right one is found in a garbage pile after Maeda points to it (012-014).",
+  "Ueda is arrested at 14:24 in front of the Doukokukai (026). He admits only the assault at the Kima and one murder, and says he disguised his own killing to look like the others (031).",
+  "The weapon in the murder Ueda admits is different from the others (031).",
+  "Ikegami's key is a locker key at the airport (033). Kumano visits Tsukasa University Hospital and learns little (035).",
+  "He does not know yet that Jinguji has been out of town (032): Youko says Jinguji has not been home for two days."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "I (Kumano)",
+   "addressee": "himself",
+   "register_level": "casual masculine, elderly",
+   "register_shift": null,
+   "idiom_or_pun": "ぬふふふふふ = a sly chuckle",
+   "subtext": "hiring Jinguji for the dealer job; the juice, tendon and ramen are his daily spending"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "I asked Jinguji; he accepted",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "これで一安心 = that's one worry off my mind",
+   "subtext": "Jinguji's note of the same call: Z_JINGMEMO/003-004. Jinguji says Kuma phoned and asked him in; both agree on the job"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "I; Nakai, a client at Jinguji's office",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "楽勝、楽勝 = easy, easy",
+   "subtext": "cocky; set up for the fall in 008-011. Same event as Jinguji 008-009"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Nakai",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "キャバレー『Ｋ』 = Cabaret K (the name is just the letter)",
+   "subtext": "ふむ…… = hm; thinking"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "I found an attache case",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "gloating",
+   "idiom_or_pun": "わはははははは = a roaring laugh",
+   "subtext": "it turns out wrong (008); the laugh is set up to be mocked"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "I; Nakai",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "deflated",
+   "idiom_or_pun": "これからどこに行くかの…… = where to now, I wonder (old-man 'の')",
+   "subtext": "the case is someone else's"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "worried",
+   "idiom_or_pun": "頼れるのは...だけ = it's my only hope",
+   "subtext": "the lost-property counter at Yodobashi Police Station"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "despair",
+   "idiom_or_pun": "ああああああ いかん = aaaah, no good; うー = ugh; 届けられとらんかった = nobody had handed it in (-とる dialect)",
+   "subtext": "comic despair, drawn out"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "I handed the other case to the lost-property desk",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "slump",
+   "idiom_or_pun": "ふー……… 落ち込む………… = sigh... I'm down",
+   "subtext": "keep it trailing"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Maeda, the homeless man, says he saw the case",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "hope",
+   "idiom_or_pun": "これかぁ！ = so that's where it is!",
+   "subtext": "Maeda is helping; a different Kumano encounter than later cases"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "I handed the case to Nakai",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一件落着 = case closed, all settled",
+   "subtext": "cake and juice: his small celebration"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "the investigation HQ decided to commission Jinguji again",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "実力を認める気になったらしい = seems they're ready to recognize his ability",
+   "subtext": "proud on Jinguji's behalf; the HQ used to doubt him"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji accepted, as expected",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "面倒な事件だが何とかやってくれるはず = a tough case, but he'll manage",
+   "subtext": "Jinguji's side: Z_JINGMEMO/017"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji told me",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "これは、重要だ！！ = this is important!",
+   "subtext": "Jinguji's side: Z_JINGMEMO/018"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "police records showed it was Dai Nippon Doukokukai",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "警察の届出で = from the police notification/permit records",
+   "subtext": "a political group that held a street speech in front of the Kima Theater"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Ueda",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "suspicious",
+   "idiom_or_pun": "あやしい、あやしい = suspicious, very suspicious",
+   "subtext": "no alibi for the time of death"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "frustrated",
+   "idiom_or_pun": "上田をあげる = nab Ueda / arrest him; 赤いアザ = a red mark (bruise or scar) on his neck",
+   "subtext": "the mark is the clue: it matches the necklace chain (023-024)"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko found it at the scene",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "admiring, then resolute",
+   "idiom_or_pun": "あの疑問 = that nagging question (the neck mark); 行くべき所は、ただ１つ！ = only one place to go",
+   "subtext": "jab at the police for missing it; Youko's side: Z_YOKOMEMO/013; Jinguji's: Z_JINGMEMO/031"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "triumphant",
+   "idiom_or_pun": "答は１つ！ = there is only one answer",
+   "subtext": "Jinguji's side of the visit: Z_JINGMEMO/032"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Ueda",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "表情が変わった = his face changed",
+   "subtext": "決め手 = the clincher; the necklace broke him"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "I; Ueda",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "serious",
+   "idiom_or_pun": "後悔するぐらいなら なんで、人なんて殺すんだ = if you're going to regret it, why kill anyone",
+   "subtext": "genuine anger, a rare serious note; Jinguji's side: Z_JINGMEMO/033, who writes 'took in', here 'arrested'"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Ueda",
+   "addressee": "himself",
+   "register_level": "casual, report-like",
+   "register_shift": null,
+   "idiom_or_pun": "関与を否定している = deny involvement",
+   "subtext": "the Doukokukai denies any tie; Ueda admits only the Kima assault and one murder"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Ueda keeps denying",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = good grief",
+   "subtext": "同じ手口で殺されただけに = since the others were killed the same way, his denial is hard to believe"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "I; my daughter",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "warm",
+   "idiom_or_pun": null,
+   "subtext": "the only domestic entry: a day with his daughter, shopping"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Ueda says he disguised the one murder he admits",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "他の殺人事件に見せかけるため偽装した = faked it to look like the other murders",
+   "subtext": "the weapon in his own murder differs, so his claim has some support; Kumano is starting to doubt"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "I; Youko",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "留守 = not in",
+   "subtext": "Jinguji is away on the Tohoku trip (Z_JINGMEMO/040-049); Kumano does not know"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "forensics",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君のコーヒー……… = Youko's coffee (he looks forward to it)",
+   "subtext": "Ikegami's key (the one sent to Jinguji) is for an airport locker; he delivers it because he has time"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "I help Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ヒマついでに = since I'm at loose ends anyway",
+   "subtext": "Jinguji's side: Z_JINGMEMO/056-057"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "I",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "sulky",
+   "idiom_or_pun": "せっかくのウデの見せ場がパー = my big chance to show off my skill went down the drain",
+   "subtext": "self-deprecating; ends the notebook"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

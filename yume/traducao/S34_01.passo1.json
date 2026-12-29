@@ -1,0 +1,92 @@
+{
+ "summary": "Miki narrates. Alone at the agency with Youko and Jinguji both gone, she sets out in secret to check on Sergeant Noda, whom she has begun to suspect. Menu text: she looks at the office window and the shops, 'thinks' (touches her ear), checks her notebook (Noda's business card with his home address is tucked in it), and chooses where to go.",
+ "tone_profile": "Miki: quick, young, a bit giddy and self-mocking; nervous determination under the jokes. Everyday spoken rhythm, short thought-lines, trailing ellipses. Present-tense feel in menu looks (she is musing as she stands there); narration of actions in past.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "restless, resolved",
+   "pacing_hint": "one short line each; leaving and coming back to the alley"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "016",
+   "mood": "wistful, impressed, wry",
+   "pacing_hint": "dreamy musing about the window and the neighbourhood shops; light humour"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "067",
+   "mood": "anxious, jokey, stubborn",
+   "pacing_hint": "short self-talk after the ear-touch; doubts, then a push to go anyway"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "090",
+   "mood": "practical, a little guilty",
+   "pacing_hint": "notebook and card details; brisk"
+  },
+  {
+   "start_line_id": "091",
+   "end_line_id": "099",
+   "mood": "neutral",
+   "pacing_hint": "menu prompt and destination lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. She is investigating Noda on her own, without telling Jinguji (he would tell her to stay in the office).",
+  "Youko and Jinguji are both away from the office; Miki feels left behind. Do not say why or where they are.",
+  "Noda's business card holds his police-station direct line and his home address and phone; it points to Yoyogi. Item name 名刺 = Business Card; description = Detective Noda's business card.",
+  "She does not know exactly where Noda lives until she reads the card (she half-remembers being told).",
+  "Noda must not be called a suspect in so many words by Miki yet; keep to her uneasy curiosity.",
+  "Miki's notebook (手帳) = notebook: she writes everything in it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko and Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both have gone missing from her point of view; she is alone and a little hurt."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic self-hype; 033 is a villainous giggle."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "hyperbole: 'I'd bite my tongue and die if I lost it'",
+   "subtext": "Keep the exaggeration; it is a stock Japanese idiom of attachment."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irony: he wrote his address 'for an emergency' and she is now using it to look into him."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Go Inside' means back into the office, not into a building."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

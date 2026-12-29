@@ -1,0 +1,17 @@
+{
+ "summary": "Only the ringer-setting confirmations and the back-to-investigation prompt.",
+ "tone_profile": "Flat menu text in Jinguji's voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Phone-menu text only; same English as the matching lines in S54_09 to S54_11."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

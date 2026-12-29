@@ -1,0 +1,36 @@
+{
+ "summary": "Bar Joker game, casual hostess: greetings, quit prompts, win and loss quips, then the rules.",
+ "tone_profile": "Casual hostess patter, chatty and teasing; same rules as S56_01.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "038",
+   "mood": "cheerful",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "048",
+   "mood": "explanatory, relaxed",
+   "pacing_hint": "even"
+  }
+ ],
+ "invariants": [
+  "Starting 10 coins; 1000 coins earns a bottle service. 'コイン' = coins, '{v}' is the number of coins kept.",
+  "Quote note: 000 and 001 end without a closing 」: the speech continues in the next box, so open quotes in each box and close only on the final box of a speech.",
+  "Choices: 聞く Listen / 聞かない Don't Listen; 続ける Continue / やめる Call It Off; やってみる Go for It / やめておく Not Now.",
+  "Same Joker rules as S56_01: three cards, correct pick pays double, double-up up to five times, five in a row pays 100 coins bonus."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "044",
+   "resolved_subject": "the hostess",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いわゆるダブルアップ: what is called a double-up",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

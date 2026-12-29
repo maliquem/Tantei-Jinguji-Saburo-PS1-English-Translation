@@ -1,0 +1,95 @@
+{
+ "summary": "Narrator: Jinguji. Kuma (Kumano) sits by the window, expecting him. Kuma reports that Tsukasa University Hospital gave no information; Jinguji says his own findings agree, and notes that the three hospitals share transplants but only Toua General still performs them. Asked why he came, Jinguji hints at the serial murders; Kuma admits the investigation restarts from zero: Ueda of the Dai Nippon Doukokukai confessed only to killing the man he beat up in front of the Kima Theater, and the police now suspect a thrill killer given the cruelty and mutilation. Kuma will be busy, so helping Yono has to wait. Jinguji can't shake 'back to square one'.",
+ "tone_profile": "Familiar, warm, grave; Kuma fatherly, with an old cop's phrasing",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "expectant",
+   "pacing_hint": "Kuma's look says it all"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "034",
+   "mood": "businesslike, warm",
+   "pacing_hint": "exchange of reports on the three hospitals"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "043",
+   "mood": "relaxed",
+   "pacing_hint": "smoking permission, Kuma easygoing"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "058",
+   "mood": "heavy, reluctant",
+   "pacing_hint": "Kuma's slow, one point per box confession; weighty close"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he calls him Kuma (熊さん); Kuma calls him Jinguji (神宮寺君).",
+  "Kuma checked Tsukasa University Hospital and found nothing; Jinguji's own investigation also cleared it.",
+  "The three hospitals share transplant surgery, but only Toua General Hospital performs it now.",
+  "Ueda (Doukokukai) confessed only to the killing in front of the Kima Theater, so the serial case restarts.",
+  "Police now focus on a thrill killer because of the cruelty and the corpse damage.",
+  "Kuma postpones help on Yono's matter for now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the box has no speaker tag but it is Kuma's line; it is a prompt for the 'what's wrong?' opening"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "無礼講 = no need for formalities, relax the etiquette",
+   "subtext": "he answers Jinguji's glance, which asks permission to smoke"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual among friends",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sentence trails off as a hint: anything related to the case he is working (the organ trade)"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he did not mean to say it but cannot lie to him"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": "reported",
+   "register_shift": null,
+   "idiom_or_pun": "愉快犯 = a thrill-seeking offender, not a 'prankster'",
+   "subtext": "the police shift to a lone sadistic killer theory"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『...』 quotes Kuma's phrase 'back to square one' as it echoes in his mind"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

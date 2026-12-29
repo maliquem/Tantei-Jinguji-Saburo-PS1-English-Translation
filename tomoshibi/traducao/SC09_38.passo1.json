@@ -1,0 +1,70 @@
+{
+ "summary": "Inside Vienna West Station Jinguji finds Oliver, a friendly station man, who chats about trains and the beauty of Salzburg before Jinguji can ask his questions. Menu: grounds, train, exit, station worker.",
+ "tone_profile": "Light, comic: the helpful chatty guide against Jinguji's patience; a few grave touches (train accident).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0029",
+   "mood": "patient",
+   "pacing_hint": "smoking asides; nobody to question"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0073",
+   "mood": "observational",
+   "pacing_hint": "descriptions; failure branch gives up for the day"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0106",
+   "mood": "chatty",
+   "pacing_hint": "Oliver's tourist spiel and train love"
+  }
+ ],
+ "invariants": [
+  "The station man gives his name as Oliver; before that the plate says Station Worker.",
+  "Oliver is friendly, calls Jinguji 'mister' casually (お兄さん).",
+  "Salzburg: about three to three and a half hours by express train from here; called one of the three most beautiful cities in the world and the Rome of the North.",
+  "A train accident near the German border caused many casualties; Oliver finds such stories hardest in his job.",
+  "Jinguji says he is not a tourist."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "station worker",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoking is fine, just do not litter."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "station worker (Oliver)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お兄さん = friendly 'mister', not literal.",
+   "subtext": null
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Oliver",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "世界三大美麗都市, 北のローマ: claims about Salzburg.",
+   "subtext": "Tourist boast; keep as stated."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence of exasperation: Oliver will not let him speak."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

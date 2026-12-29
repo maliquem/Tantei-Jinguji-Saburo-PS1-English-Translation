@@ -1,0 +1,365 @@
+{
+ "summary": "Morning of April 21, back at the office. Murooka was arrested last night and Jinguji (narrator) thinks the PCD case is nearly closed and Yuka can be treated. Then Kumano reports Murooka's interrogation: he staged the murder-suicide on someone's orders, was only a broker, sold nearly all his PCD, and none was seized. The someone is a woman who also first abducted Yuka. Jinguji and Youko split up; the player may then look around, sort the facts, smoke, and leave.",
+ "tone_profile": "Jinguji: dry, short, tired sentences; relief that curdles into dread after Kumano's report. Kumano grave, fatherly. Youko warm, controlled, worried about Yuka.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "recap, confident",
+   "pacing_hint": "neutral summary voice"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "078",
+   "mood": "calm, tinged with unease",
+   "pacing_hint": "short idle looks; hope before the news"
+  },
+  {
+   "start_line_id": "079",
+   "end_line_id": "154",
+   "mood": "relief, then doubt, then resolve",
+   "pacing_hint": "dialogue with long pauses"
+  },
+  {
+   "start_line_id": "155",
+   "end_line_id": "233",
+   "mood": "grave, the key reveal",
+   "pacing_hint": "Kumano's report builds; 175 is the turn"
+  },
+  {
+   "start_line_id": "234",
+   "end_line_id": "278",
+   "mood": "brooding, unsettled",
+   "pacing_hint": "interior; cigarette beats"
+  },
+  {
+   "start_line_id": "279",
+   "end_line_id": "349",
+   "mood": "restless, resolved",
+   "pacing_hint": "inventory screens short; leaving lines brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (俺), past tense. Date stamp: April 21, 9:10 a.m. (013).",
+  "Murooka was arrested the evening before (brandy alone to celebrate, S20_01/022). He is called the 'broker' (ブローカー) by Kumano and Youko-side lines.",
+  "Before Kumano's report, Jinguji and Youko believe Murooka made and sold PCD and that it was seized, so Yuka can be treated with PCD doses (092-095, 016-019). Keep that as their belief; the news breaks it.",
+  "PCD: Yuka's only cure is PCD in decreasing doses; she has a time limit (タイムリミット). With no PCD seized the treatment is back to square one (120).",
+  "Murooka confessed he staged the Kawashima-Yuka murder-suicide, but on someone's orders, and he had already sold almost all his PCD on that someone's orders; he doesn't know the recipe.",
+  "Until 175 the someone behind Murooka stays 'someone' (何者か, そいつ); 175 is where it becomes 'a woman'. Never he/she before then.",
+  "The woman gave orders by phone, handed PCD over via coin lockers, and also first abducted Yuka (Murooka's statement); she made contact with Yuka on the night of April 16 (205). She stays unnamed, with no hint of who.",
+  "Kawashima is dead; Yuka is in hospital, unconscious; Kumano has just told Yuka's family (194) or still has to (188).",
+  "Youko goes to check Kawashima's neighborhood (his apartment is near Bun'ei University); Jinguji goes to the university to find people who knew about Kawashima and Yuka.",
+  "The 'PCD' scrap: written by Yuka (Miki testified); nobody knows who taught her the word; keep PCD as three bare letters.",
+  "Items: Polaroid of Murooka was given by Kumano; a second man in the photo is a PCD buyer and victim (315-316).",
+  "Quotes over several boxes open in each box and close in the last (058-059, 092-097, 109-113, 117-121, 135-149, 157-159, 164-169, 171-175, 177-181, 196-200, 202-205, 207-210)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the police theory (Yuka)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "というのだ = 'so it was claimed'",
+   "subtext": "this is the staged story, not fact: Yuka supposedly killed Kawashima and tried to die with him"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Murooka (as Jinguji believes this morning)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he thinks the plan was Murooka's; it is overturned by 162; keep the confidence and the unease at 022 (うまく行ったと信じたい = wanting to believe)"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano, sitting glum",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the look warns that the report is bad"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "タイムリミット = Yuka's deadline before PCD withdrawal kills her"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "the phone",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "general truth, present tense OK"
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, reassuring",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'a woman who knew about Yuka and Kawashima': a woman who knew both of them, from the university side; no more specific than that"
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "relief before the bad news; 094 Jinguji assumes the PCD was seized"
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko, then someone at the door",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "109-110 he is cut off by a knock; 'Come in'; Kumano enters"
+  },
+  {
+   "line_id": "123",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, pleading",
+   "register_shift": null,
+   "idiom_or_pun": "私からもお願いします = 'I'm asking you too'",
+   "subtext": "she joins the plea to get the PCD, for Yuka's sake; not a plain 'please'"
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'川島と室岡につながる人間' = someone linked to both Kawashima and Murooka"
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant then firm",
+   "register_shift": "from 'Yes' to asking to act on her own",
+   "idiom_or_pun": null,
+   "subtext": "135-137 is one quote with a pause; 142 she will look around Kawashima's circle for people who knew about Yuka"
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "the person they are after (相手)",
+   "addressee": "Youko",
+   "register_level": "casual, protective",
+   "register_shift": null,
+   "idiom_or_pun": "頭の切れるやつ = a sharp one",
+   "subtext": "gender-neutral: 'whoever we're up against'; he warns her to be careful"
+  },
+  {
+   "line_id": "152",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "勇み足 = a hasty misstep",
+   "subtext": "don't let worry for Yuka make you rush"
+  },
+  {
+   "line_id": "158",
+   "resolved_subject": "Murooka (自分 = himself)",
+   "addressee": "Jinguji",
+   "register_level": "Kumano, grave",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he confessed that he himself staged the murder-suicide"
+  },
+  {
+   "line_id": "162",
+   "resolved_subject": "an unnamed someone (何者か)",
+   "addressee": "Jinguji",
+   "register_level": "Kumano, grave",
+   "register_shift": null,
+   "idiom_or_pun": "差し金 = was put up to it, pulling the strings",
+   "subtext": "keep the instigator genderless: 'someone', 'whoever'; same for 165, 171-174"
+  },
+  {
+   "line_id": "166",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "Kumano",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'only a broker' as far as PCD goes, doesn't know the recipe"
+  },
+  {
+   "line_id": "171",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "黒幕 = the man or woman behind the scenes",
+   "subtext": "'そいつ' stays neutral until 175"
+  },
+  {
+   "line_id": "175",
+   "resolved_subject": "the mastermind",
+   "addressee": "Jinguji and Youko",
+   "register_level": "Kumano",
+   "register_shift": "first time it is a woman",
+   "idiom_or_pun": null,
+   "subtext": "the only thing known is that she's a woman; nothing else; no name"
+  },
+  {
+   "line_id": "178",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "Kumano",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano calls Yuka 由香さん; English: plain 'Yuka'; Murooka never met the woman, only her phone orders (180)"
+  },
+  {
+   "line_id": "186",
+   "resolved_subject": "the result of the interrogation",
+   "addressee": "Kumano",
+   "register_level": "Youko, polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'this' = that PCD cannot be given; asks whether Yuka's family knows; 188 not yet told, 194 just told"
+  },
+  {
+   "line_id": "203",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "Kumano",
+   "register_shift": null,
+   "idiom_or_pun": "最初に = the very first abduction of Yuka",
+   "subtext": "Murooka's testimony confirmed it; 205 Jinguji concludes she met Yuka on April 16"
+  },
+  {
+   "line_id": "207",
+   "resolved_subject": "someone who knew Kawashima had been after Yuka",
+   "addressee": "Kumano",
+   "register_level": "Jinguji, thinking aloud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "deduction: only someone with that knowledge could stage it; no suspect named; 'a woman who knew both' is the lead"
+  },
+  {
+   "line_id": "214",
+   "resolved_subject": "Kumano and Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お互いな = 'same goes for us both'",
+   "subtext": "Yuka's deadline pushes the police too"
+  },
+  {
+   "line_id": "233",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he left without even touching his coffee"
+  },
+  {
+   "line_id": "256",
+   "resolved_subject": "whoever made PCD",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "技力 = technical skill",
+   "subtext": "PCD was thought impossible to refine; keep 258 gender-neutral ('者')"
+  },
+  {
+   "line_id": "264",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "味を落とす = spoil the taste",
+   "subtext": "he doesn't light up because the doubt would ruin the taste; 'can imagine' = he can predict it"
+  },
+  {
+   "line_id": "272",
+   "resolved_subject": "the woman",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'今まで会った誰かなのか' = could she be someone he has already met; no name, no hint"
+  },
+  {
+   "line_id": "276",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the quoted phrase 'a person who knew the dead Kawashima' is the new reason to go to the university"
+  },
+  {
+   "line_id": "294",
+   "resolved_subject": "the scrap",
+   "addressee": null,
+   "register_level": "item description",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "302-307 refer to the maker with 人物/人間/誰か/犯人: keep neutral"
+  },
+  {
+   "line_id": "312",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "張本人 = ringleader",
+   "subtext": "this variant is before the report: he still believes Murooka is behind everything; 313-314 already doubts it"
+  },
+  {
+   "line_id": "321",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "だったという = reported, not witnessed",
+   "subtext": "he was reportedly just a dealer ignorant of the recipe"
+  },
+  {
+   "line_id": "327",
+   "resolved_subject": "the woman",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "駒 = a pawn on the board",
+   "subtext": "she hid and moved Murooka like a pawn"
+  },
+  {
+   "line_id": "338",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お願いします = 'I'm counting on you'",
+   "subtext": "ready 'Thank you.' is thin: it is a send-off with trust, not thanks"
+  },
+  {
+   "line_id": "346",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks himself what he even wants in his private room, but goes anyway (347)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

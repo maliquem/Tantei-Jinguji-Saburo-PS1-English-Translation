@@ -1,0 +1,324 @@
+{
+ "summary": "Narrated by Jinguji (ore), in the afternoon before the evening crowd, at Bar Kasumi. Between investigation jobs for Kuma (the drug case) he drops in for a breather and a chat with the sisters Kasumi (older, serious, can't drink) and Manami (21, cheeky, drinks hard). Mostly optional look/talk branches: the sisters' history, banter, smokes, blackjack/darts, one drink. In the Manami branch she probes whether he likes her sister. He leaves for work in every exit. Same bar, regulars and rules as the approved sample S25_04.",
+ "tone_profile": "Warm, easy, lightly wry first-person past-tense noir (Jinguji, dry, short sentences). A rare off-duty scene: cozy, gently comic; the sisters' lines are lively dialogue, Jinguji's narration stays understated with a soft spot for Kasumi. Same voice and facts as S25_04.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "relaxed, wry",
+   "pacing_hint": "slow; scene-setting"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "028",
+   "mood": "cheerful goodbye / idle inventory",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "053",
+   "mood": "fond, observational",
+   "pacing_hint": "slow, one thought per box"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "092",
+   "mood": "cozy, idle",
+   "pacing_hint": "medium; narration about the bar and regulars"
+  },
+  {
+   "start_line_id": "093",
+   "end_line_id": "131",
+   "mood": "warm banter, then an interrupted moment",
+   "pacing_hint": "medium, lively; 124 trails off"
+  },
+  {
+   "start_line_id": "132",
+   "end_line_id": "163",
+   "mood": "flirty, teasing",
+   "pacing_hint": "quick back-and-forth"
+  },
+  {
+   "start_line_id": "164",
+   "end_line_id": "194",
+   "mood": "attentive hostess courtesy",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "195",
+   "end_line_id": "213",
+   "mood": "polite, slightly torn (work vs. a drink)",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "214",
+   "end_line_id": "221",
+   "mood": "teasing, awkward",
+   "pacing_hint": "short; a dare"
+  },
+  {
+   "start_line_id": "222",
+   "end_line_id": "250",
+   "mood": "playful",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "251",
+   "end_line_id": "269",
+   "mood": "friendly, instructional",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "270",
+   "end_line_id": "286",
+   "mood": "teasing; a small hush on 275-276",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "287",
+   "end_line_id": "300",
+   "mood": "light, joking",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore): first person, past tense, dry. Never Kumano.",
+  "Bar Kasumi is run by the sisters Kasumi (older) and Manami (younger, 21, junior college graduate last year). Their parents died in a traffic accident 8 years ago; the bar is about 10 years old. Same facts as S25_04.",
+  "Kasumi cannot drink (very weak, rumored personality change); Manami is a heavy drinker. Never swap them.",
+  "Jinguji is on a job Kuma asked of him (the drug case) and says the case will soon be settled; he is working, so he declines or limits drinking in some branches.",
+  "Kasumi addresses him as Mr. Jinguji; Manami as Jinguji; he calls them Kasumi and Manami (the -chan is dropped); Manami calls Kasumi 'Sis'.",
+  "Marlboro is his brand; Kasumi and Manami keep a stock for him. His usual drink is Camus on the rocks; Manami drinks from his kept Camus bottle.",
+  "Blackjack rules: closest to 21 wins; face cards 10; ace 1 or 11; hit/stand; ties go to the dealer; ace + jack of spades pays five times. Do not change these numbers.",
+  "Boss Gouzou of the Kanto Meiji-gumi is said to have visited the bar (081-082).",
+  "Boxes 262-269 have no speaker tag but are Kasumi explaining the rules; 252-260 are Manami.",
+  "Line 180 (he feels drunk after one drink) is the lead-in to S25_04, where he falls asleep: keep it light and short."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The promise with Kuma' = the drug-case job Kuma gave him; he makes himself go back to work."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'こういった仕事をやっているくせに' = although she works in this trade (a bar)",
+   "subtext": "Light irony: a barkeeper who never drinks. 035: rumor of a personality change when she does."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "頭が上がらない = cannot hold her head up to someone, owes them and cannot argue",
+   "subtext": "She teases her sister in words but knows she owes her everything."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "the sisters",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Matching uniforms' (おそろいの制服): both wear the same bar uniform."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm one of those regulars myself.' Self-mocking aside."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi calls to her sister in back; 095-096 Manami teases that he has been away a long time and she missed him."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ドジ = clumsy, a klutz",
+   "subtext": "Sisters bicker; Jinguji calls a halt in 100."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Say, Kasumi, about...' He starts to say something personal and is cut off by a customer coming in (125). Leave it trailing; do not complete the thought."
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He uses the interruption to leave, possibly relieved."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Smuggled pistols are everywhere now' = 1996 background; Jinguji answers 'scary'. Keep period tone."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Give me a discount when I hire you.' Flirty. 147: she says she attracts men, so might want a bodyguard; joke, no real danger."
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He offers her a drink on his tab; 152 she mixes it from his kept Camus bottle."
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi is 'extremely weak' with alcohol, not simply abstaining; matches 034."
+  },
+  {
+   "line_id": "156",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A reproachful 'Manami...' (calling her sister out for drinking on shift), cut off by the door bell in 157."
+  },
+  {
+   "line_id": "179",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dots show him fading; 180 says 'damn, drunk on a single glass', leading into S25_04."
+  },
+  {
+   "line_id": "199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Working on what Kuma asked, but one drink won't hurt.' 200: 'the usual' = Camus on the rocks (201)."
+  },
+  {
+   "line_id": "203",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She worries she is keeping him from work; the soft reluctance hints she likes having him there. 204: Manami says he has been chatting with her all along."
+  },
+  {
+   "line_id": "214",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do you think of my sister?' Fishing: 216 'what kind of person do you like'. His 215 stammer shows he is caught off guard."
+  },
+  {
+   "line_id": "270",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "大好き in a joking sense",
+   "subtext": "He dodges by saying he likes Kasumi 'about as much as you', Manami. She scolds him for evading (271); Kasumi appears with drinks (272-273)."
+  },
+  {
+   "line_id": "274",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "気になる存在 = someone who stays on my mind, not an outright declaration",
+   "subtext": "'The truth is, Kasumi is someone who matters to me.' Manami goes silent in shock (275-276); when Kasumi walks in he says it was just silly talk (279). Menu label is fixed as 'I'm Crazy About Her', but the line itself is softer."
+  },
+  {
+   "line_id": "281",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Really? Not that I care.' Feigned indifference, but narrator senses her voice lifting (282): she is relieved he has no interest in her sister, or pleased to tease. Keep ambiguous. 285: 'Don't tell Sis.'"
+  },
+  {
+   "line_id": "288",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "真っ昼間 = broad daylight (exaggeration)",
+   "subtext": "It is early (069), not necessarily midday: he is joking."
+  },
+  {
+   "line_id": "290",
+   "resolved_subject": "Manami (rumor)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'drank vodka instead of milk' = rumor that she drank from infancy",
+   "subtext": "Comic exaggeration, introduced by 'there are even rumors'."
+  },
+  {
+   "line_id": "293",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He answered '1 or 2 a day': she teases 'no way, so you won't smoke any more today then?' with a mischievous look (294). Playful disbelief, not praise."
+  },
+  {
+   "line_id": "299",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "またまた = oh come on",
+   "subtext": "He answered '100 a day': she laughs it off as a lie."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

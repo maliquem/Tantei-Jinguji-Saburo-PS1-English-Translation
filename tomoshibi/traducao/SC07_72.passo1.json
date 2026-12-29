@@ -1,0 +1,34 @@
+{
+ "summary": "Night return to the Nishi-Shinjuku Prince Hotel entrance, with the same cigarette jokes as the daytime visit and a brightly lit entrance. In one branch he killed time on a lobby sofa.",
+ "tone_profile": "Dry, businesslike, hotel glitter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "restless",
+   "pacing_hint": "short lines, mostly shared with SC07_67"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0059",
+   "mood": "glittering, wry",
+   "pacing_hint": "short descriptions"
+  }
+ ],
+ "invariants": [
+  "Same hotel as SC07_67; many boxes repeat it exactly and fill in by themselves.",
+  "0001-0002: the lobby lights are as bright as day; he passed the time on a sofa before acting."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0054",
+   "resolved_subject": "the hotel interior light",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "光の結晶 = crystals of light (flowery)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

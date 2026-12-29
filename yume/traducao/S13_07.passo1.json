@@ -1,0 +1,69 @@
+{
+ "summary": "Outside the campus, by the Mini, Jinguji takes stock: the day yielded almost nothing. He buys cigarettes, smokes, tries to sum up the investigation, and chooses between heading back to Shinjuku or staying.",
+ "tone_profile": "Jinguji, dry and tired; short reflective boxes; pressure of time (fourth day).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "frustrated, quiet",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "058",
+   "mood": "smoking, trying to organize his thoughts",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "102",
+   "mood": "restless, ready to leave",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. He drove from Shinjuku in his Mini; it is parked near here.",
+  "Today's campus work produced almost no information; he has done everything he can there today.",
+  "It is the fourth day since Yuka vanished (042); traces fade with time, so efficiency and speed matter.",
+  "Menu names: 新宿西口 = Shinjuku West Exit, 大学正門前 = University Gate."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The endless sky seems to mirror how open and unresolved the investigation is."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His mind is hazy (もやがかかった) against a clear blue sky."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "四日目 = the fourth day (counting the day she vanished).",
+   "subtext": null
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has the facts but cannot concentrate; the 'sum it up' scene ends without a conclusion."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

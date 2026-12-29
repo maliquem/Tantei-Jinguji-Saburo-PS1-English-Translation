@@ -1,0 +1,102 @@
+{
+ "summary": "19 April. Kumano walks through Yodobashi Station after Miura's death: a short exchange with a busy reception clerk who consoles him, then thoughts on where to go (Forensics for the autopsy result, the interrogation room, or back to his desk).",
+ "tone_profile": "Subdued; comfort from a gruff friend; reluctance in his own feet. Light mustache gag.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "tired",
+   "pacing_hint": "observations of reception and meeting room door"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "019",
+   "mood": "gruff warmth",
+   "pacing_hint": "short exchange, friend rushes off"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "053",
+   "mood": "dry",
+   "pacing_hint": "mustache and notebook items"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "064",
+   "mood": "reluctant",
+   "pacing_hint": "short; picks where to go"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; he calls Jinguji 'Jinguji' and Miyoshi by name only if needed.",
+  "The news of Miura's death has already spread through the station (003).",
+  "The reception clerk is a friendly male colleague who calls him 'Kuma' and tells him it's not his fault; Kumano thanks him.",
+  "Next task is the autopsy result at Forensics (025, 061); going to the interrogation room is painful (058)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "The station",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "三浦死亡のニュース = news of Miura's death."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Reception clerk",
+   "addressee": "Kumano",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "しけたツラ = glum mug",
+   "subtext": null
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Reception clerk",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "例の事 = that business (Miura's death), unnamed",
+   "subtext": null
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Reception clerk",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It wasn't your fault.' Kumano's reply is a flat 'Thanks, pal.'"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Reception clerk",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offer to go drinking again; the clerk is busy."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His feet don't want to move: mild personification, keep."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Feet carry him to Criminal Investigations without a reason (aimless)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

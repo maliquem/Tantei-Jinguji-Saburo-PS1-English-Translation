@@ -1,0 +1,154 @@
+{
+ "summary": "Jinguji, 18 April, 10:10 a.m., back at Bun'ei University gate. Optional recap of the case: Yuka's disappearance reported the night before, Miki's job, the PCD memo found in Yuka's room, Miki's account that Yuka stared at it with a frightened face before vanishing, his guess that PCD is chemical. Menus at the gate: sign, buildings, students, cigarettes, notebook, cell phone, PCD scrap, moves.",
+ "tone_profile": "Jinguji: dry, short sentences, concrete; worry under control; self-mocking about cigarettes. Quiet campus morning.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "summary",
+   "pacing_hint": "quick and factual"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "021",
+   "mood": "grim, resolved",
+   "pacing_hint": "short sentences; the gate, the unease"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "039",
+   "mood": "idle",
+   "pacing_hint": "observations"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "064",
+   "mood": "self-mocking",
+   "pacing_hint": "smoking gags"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "085",
+   "mood": "routine items",
+   "pacing_hint": "PCD scrap must stay as bare PCD"
+  },
+  {
+   "start_line_id": "086",
+   "end_line_id": "100",
+   "mood": "decision",
+   "pacing_hint": "one line per destination"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺). Past tense for narrated events. Date and time header: April 18, 10:10 a.m.",
+  "Recap: Yuka's disappearance came to Jinguji at about 9 p.m. last night. The client is her sister Miki. The memo with 'PCD' was found in Yuka's room (the scrap is torn from a notebook page). Per Miki, just before vanishing, Yuka stared at it with a frightened face. Jinguji reasons PCD is chemistry-related because Yuka was a chemistry researcher.",
+  "PCD stays three bare letters; Jinguji has no idea what it means. Never reveal pentachlorodolcien.",
+  "Yuka is called by her given name 'Yuka' in narration; Jinguji uses Miki, Kawashima by bare name.",
+  "Kawashima is the man who had been pursuing Yuka; Jinguji wants to question him. In caso 0/2 > 1/2 he has already learned about him (from Masuda, S09_01).",
+  "A '=' box is identical to the earlier S09_00 box. 'I lit a cigarette.' is fixed.",
+  "Cigarette lines vary by case: empty pack, no vending machine, had a smoke; Marlboro smoke blown by the spring wind.",
+  "Menu branches are alternates; the recap choice 'はい' leads to the summary, 'いいえ' skips it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Passive: word came in. Not specified who reported it."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki hired him; he found the memo himself in Yuka's room."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恐ろしい顔 = a face of fear, a frightened look (not frightening).",
+   "subtext": "Miki's testimony, not seen by Jinguji."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three fragments in a row: Yuka's disappearance, the danger she felt, the PCD memo."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言い寄っていた = was making advances on / pestering her.",
+   "subtext": "Kawashima pursued Yuka romantically; no proof he did harm."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "要チェック = needs checking / to be looked into.",
+   "subtext": null
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A suited man looks conspicuous on a campus; dry self-awareness."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: quitting for a while is fine."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mind went blank for a moment: a pause, not worry."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Found at Yuka's home; torn from a notebook page (the pink scrap; do not add the color unless stated)."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can leave the university work to Youko and the others while he follows the Kawashima lead."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

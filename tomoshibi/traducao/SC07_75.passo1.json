@@ -1,0 +1,44 @@
+{
+ "summary": "Jinguji stands among the Shinjuku crowd near the Great Guard underpass, thinking every passer-by is the lead in their own life. He buys cigarettes at the familiar sign machine and notes the traffic below the viaduct.",
+ "tone_profile": "Dry city musing, a little philosophical; sardonic about the traffic banner.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "musing",
+   "pacing_hint": "short, with a reflective turn at 0005"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0051",
+   "mood": "wry",
+   "pacing_hint": "short descriptions, a joke at the end"
+  }
+ ],
+ "invariants": [
+  "The crowd is the usual Shinjuku crowd; Jinguji now finds it normal (0001).",
+  "The sign over the cigarette machine makes him want a smoke by reflex: 'Pavlov's dog' (0050-0051).",
+  "0048: the traffic safety banner hangs on the outside of the Great Guard, and the narration calls it futile (虚しく)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "each person in the crowd",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分の人生という名の舞台で主役を演じている = playing the lead on the stage called one's own life",
+   "subtext": null
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "the Great Guard; その = the viaduct",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "虚しく = in vain / pointlessly",
+   "subtext": "A banner for traffic safety is useless against the flood of cars."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

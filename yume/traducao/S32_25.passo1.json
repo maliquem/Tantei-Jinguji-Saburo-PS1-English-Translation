@@ -1,0 +1,70 @@
+{
+ "summary": "Back at the office Jinguji looks around, finds a map of the Lake Kawanaka area on the bookshelf, marks four search points A to D, smokes, and sets out alone, reasoning that police involvement is risky.",
+ "tone_profile": "Jinguji narrating: heavy, resolute, businesslike once he starts planning.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "047",
+   "mood": "heavy, bitter",
+   "pacing_hint": "office views; map search in bookshelf"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "093",
+   "mood": "focused",
+   "pacing_hint": "cigarette, items"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "112",
+   "mood": "resolved",
+   "pacing_hint": "reasoning about police risk, leaving for the lake"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Oomori's claims and the answering-machine (留守電) tape suggest Youko is held near Lake Kawanaka, maybe at Oomori's hideout; the missing women may be there too.",
+  "He believes Noda is Oomori's accomplice and fears other informants (内通者), so he acts alone.",
+  "Four search points A, B, C, D are marked on the map.",
+  "He believes Oomori is off guard after getting the MO."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has no contact on his cell phone from Youko: bad sign."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "留守電 = the answering machine tape."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "行方不明になっている女性達 = the missing young women."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "内通者 = informant/mole in the police."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

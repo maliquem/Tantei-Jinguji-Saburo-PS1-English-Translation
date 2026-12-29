@@ -1,0 +1,171 @@
+{
+ "summary": "Narrated by Jinguji ('I'). In the alley behind Kima Theater, in Kanto Meiji-gumi turf, he checks his inventory, looks at the shops and a tout, and questions the tout about the grass dealer. Tout: street sellers are foreigners; the boss Gouzou wants the wholesaler, not them. Ends with Jinguji lighting up, or being out of cigarettes.",
+ "tone_profile": "Dry noir, short sentences, self-mocking about smoking. Explanatory narration about how the gang and the shops work (matter-of-fact, mildly fond). Tout: friendly, casual, street-wise, polite to Jinguji.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "scene-setting, routine",
+   "pacing_hint": "brisk menu text and inventory"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "021",
+   "mood": "explanatory, wry respect for the gang's code",
+   "pacing_hint": "steady, short sentences"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "030",
+   "mood": "rueful (no cigarettes), then small gift",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "047",
+   "mood": "explanatory, matter-of-fact",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "070",
+   "mood": "easygoing street chat, then information",
+   "pacing_hint": "conversational, quick exchanges"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "075",
+   "mood": "resolve",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), first person.",
+  "Kanto Meiji-gumi is an independent yakuza group in Shinjuku with a code; its boss is Gouzou Fuurin; the area is their turf.",
+  "Drugs (yaku, shabu, grass) are forbidden in the gang; Gouzou is hunting the wholesaler, not the street sellers.",
+  "The street sellers are foreigners; the plaza in front of Kima Theater, the corner on the cinema side, is where to find them.",
+  "Beer costs 3,000 yen at the tout's kind of place; Jinguji says he can't afford it.",
+  "Jinguji is out of cigarettes in several branches; the tout gives him 2 (028-030).",
+  "Jinguji is on the grass case; 'grass' = marijuana (leaf)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ホームグラウンド = home turf (baseball term)",
+   "subtext": "seedy-looking but he feels at home"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "長い付き合い = long acquaintance; they met through some minor matter (unspecified)"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "the tout",
+   "addressee": "Jinguji",
+   "register_level": "polite, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'if mine will do' = offers his own cigarettes"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "守り代 = protection/guard fee",
+   "subtext": "the young gang member works as a tout and collects the fee from the cabaret"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Meiji-gumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ショバ代 = protection money, gang slang",
+   "subtext": "framed as a service fee; not extortion"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Jinguji",
+   "addressee": "tout",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "joking about a rip-off place; he is broke"
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "グラス = grass because cannabis is a leaf (葉っぱ)",
+   "subtext": "explains the slang to the player"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": "polite, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the dealer will approach you after about half an hour; many customers come for it"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "親父 = the boss Gouzou, as 'the old man'",
+   "subtext": "Gouzou is on edge and desperately searching for dealers"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "pointless catching street sellers; the source (大元) is the target. 058: Jinguji asks why they don't report the plaza gang"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Jinguji",
+   "addressee": "tout",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "polite brush-off: when I have money"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I don't know what it's about, but good luck': he is not briefed"
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": "polite, eager",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offers to light Jinguji's cigarette; 071 is cut off by the tout's interruption"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

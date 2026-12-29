@@ -1,0 +1,27 @@
+{
+ "summary": "Night in the most dangerous back alley of Kabukicho: neon, shady shops, a video shop.",
+ "tone_profile": "Dry, slightly sleazy noir; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0054",
+   "mood": "wry, tense",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "It is the back alley, the most dangerous area."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A long pause: he denies interest in the video shop, then wonders why he thought of it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

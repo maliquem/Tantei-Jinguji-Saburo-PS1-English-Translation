@@ -1,0 +1,54 @@
+{
+ "summary": "The fountain between school buildings: a small park-like space with benches, algae, cracks, spring light. Jinguji pauses here where Youko once arranged to meet Yuka, looks for Masuda and Professor Fujisawa, and finally resolves to visit Oomori's building.",
+ "tone_profile": "Jinguji observant, a little melancholy; the shabby fountain mirrors his mood.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "028",
+   "mood": "pensive, melancholy",
+   "pacing_hint": "descriptive, unhurried"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "133",
+   "mood": "restless",
+   "pacing_hint": "cigarettes carry reasoning; choices repeat"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense.",
+  "This is where Youko arranged to meet Yuka (009); nobody could have guessed the disappearance (010).",
+  "Masuda said Fujisawa is an old professor in a white coat, maybe in front of his lab (021-022).",
+  "Same reasoning as S20_11 about Masuda, Fujisawa, Oomori, the gate man, who stay as above."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "巻込まれる = got swept into the disappearances; subject omitted, it's Yuka"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Fujisawa",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'an old professor in a white coat' is Masuda's description"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "the person who gave orders to Murooka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano said it was a woman; same passing thought about Masuda"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

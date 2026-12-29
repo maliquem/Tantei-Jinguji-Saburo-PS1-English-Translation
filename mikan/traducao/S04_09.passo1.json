@@ -1,0 +1,176 @@
+{
+ "summary": "Jinguji's office. Jinguji (narrator) watches Youko take on Mrs. Hideko Sakai (a farm wife whose husband Kouichi went away for seasonal work and vanished) and lets Youko handle it alone; he asks Mrs. Sakai a few questions. He tells Youko to stay safe and offers help. Mentions coffee, the answering machine, PC communication.",
+ "tone_profile": "Warm, wry narration with fatherly pride in Youko; Sakai nervous and rural; Youko eager.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "quiet, menu",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "020",
+   "mood": "flat, item text",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "038",
+   "mood": "affectionate, observational",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "052",
+   "mood": "gentle questioning",
+   "pacing_hint": "slow, Sakai halting"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "062",
+   "mood": "fond, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "074",
+   "mood": "warm, fatherly",
+   "pacing_hint": "quick back and forth"
+  },
+  {
+   "start_line_id": "075",
+   "end_line_id": "088",
+   "mood": "light, amused",
+   "pacing_hint": "medium"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are separate: caso 0/60 (nobody home) vs caso 1/60 (Youko with client), and the order in which the opening boxes appear (075+, 077+ etc.) is a playing sequence.",
+  "Youko calls him 先生 (Boss) and he calls her 洋子君 in narration, Youko in speech.",
+  "Client: Hideko Sakai, farm wife looking for her husband Kouichi Sakai, who left for seasonal work (出稼ぎ) and was last seen by a coworker at end of August, around Obon. Son works, she keeps the field going; no family problems.",
+  "Youko took the case herself; Jinguji has Kuma's marijuana job and lets her handle it, with a warning to not do anything dangerous and he will help if needed.",
+  "Jinguji addresses Mrs. Sakai politely (坂井さん); she says あたし (rustic, warm).",
+  "The office has a coffee maker, a phone with answering machine, and PC communication; Youko makes the coffee he likes. He smokes from his desk-drawer spare pack."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'自分で仕事を受けた事が嬉しかった' = she was happy to have taken the job on her own."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Because of Youko's nature she can't refuse kind-looking Mrs. Sakai."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows he is gruff and self-deprecating about it; that's why he hands the questioning to Youko."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Sakai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'失礼ですが' = polite opener before a delicate question."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Sakai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The person who saw the husband is someone who went with him for seasonal work."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Mrs. Sakai",
+   "addressee": "Jinguji",
+   "register_level": "polite, rural",
+   "register_shift": null,
+   "idiom_or_pun": "お盆 = Obon festival",
+   "subtext": "Mid-August."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Sakai",
+   "register_level": "polite, kind",
+   "register_shift": null,
+   "idiom_or_pun": "硬くならなくていい = no need to be stiff",
+   "subtext": "He reassures her."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Mrs. Sakai",
+   "addressee": "Jinguji",
+   "register_level": "plain, rural",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hard but managing: son's wages plus her fields."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is asking, hesitantly, to take this case on her own; trails off with …"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "064 is the conditional OK; 065 shows she checks that he really permits it (じゃあ、いいんですか？). Narrative order inside the branch: 063, 064, 065..."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'気持ちのいい人' = a pleasant, likeable person: he finds Mrs. Sakai hard to refuse."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Footsteps on the stairs; Youko returns with the client (078-080)."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprised: Youko has talent and also a head for sales (bringing a client in)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

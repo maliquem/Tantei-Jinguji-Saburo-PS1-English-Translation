@@ -1,0 +1,87 @@
+{
+ "summary": "In the hospital corridor Youko meets Yuka's parents, who thank her; she must hide how shaken she is, and leaves the hospital troubled.",
+ "tone_profile": "Youko: shaken, tender, controlling herself.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "heavy",
+   "pacing_hint": "looks at parents, ward"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "057",
+   "mood": "quiet, polite",
+   "pacing_hint": "short exchanges with the parents"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "094",
+   "mood": "raw",
+   "pacing_hint": "mother, escape to the lobby"
+  }
+ ],
+ "invariants": [
+  "Youko narrates.",
+  "The man and woman are Yuka's father and mother, unnamed until they speak; the woman's own line reveals she is the mother (061).",
+  "Youko has already seen Yuka in the room.",
+  "Parents ask Youko to keep visiting; the mother cries; the father apologizes and says 'come again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "由香の姿を見て来た = she has already seen Yuka's state."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Yuka's father",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お世話になっております = thanks for everything you've done for my daughter."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Yuka's mother",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cuts off in tears."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Yuka's father",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes for his wife; asks Youko to come again."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Yuka's mother",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見舞って下さった = visited Yuka in the hospital."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Has been shaken since the room."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

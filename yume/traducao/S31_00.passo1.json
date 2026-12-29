@@ -1,0 +1,336 @@
+{
+ "summary": "Night, same day as the MO disk. The boss, Kumano and Noda have gone to arrest Oomori; Youko and Miki wait at the office and no word comes. Youko worries, talks with Miki, and works out (a small memory quiz) that Yuka said the cruiser belongs to a lab professor, possibly Oomori, who could flee by sea. Miki offers to fetch the cruise photo from Yuka's room at her home; they must decide where to go. Many look/think boxes repeat by case.",
+ "tone_profile": "Youko narrating: warm, observant, hesitant, soft self-questions; worried waiting. Miki: quick, honest, brave front over fear.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "anxious waiting",
+   "pacing_hint": "recap, then the wait; ellipses are real pauses"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "079",
+   "mood": "tender, watchful",
+   "pacing_hint": "short thoughts about Miki and the room"
+  },
+  {
+   "start_line_id": "080",
+   "end_line_id": "170",
+   "mood": "worried, probing, then a lead",
+   "pacing_hint": "Youko and Miki talk; the cruiser question turns the scene"
+  },
+  {
+   "start_line_id": "171",
+   "end_line_id": "256",
+   "mood": "restless, self-blaming",
+   "pacing_hint": "thoughts after brushing hair back; returned to office"
+  },
+  {
+   "start_line_id": "257",
+   "end_line_id": "433",
+   "mood": "focused, puzzling it out",
+   "pacing_hint": "memory quiz; wrong options send her back to start; right path ends on the marina idea"
+  },
+  {
+   "start_line_id": "434",
+   "end_line_id": "447",
+   "mood": "resolved",
+   "pacing_hint": "short travel prompt"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). 先生 in her narration and speech = Jinguji ('the boss' / 'Boss'); 先生達 = the boss and the others (Kumano, Noda).",
+  "Exception: 由香 said 先生 about the cruiser = a lab professor, not Jinguji (135, 136, 219-221, 291-293, 372-374). In 220 'how many 先生 does one lab have' = professors. In 402 and 391 先生 = Jinguji.",
+  "Oomori is a woman here (彼女, 298), associate professor in the chemistry department. She is not yet caught; the cruiser may be hers. Keep it a hypothesis until confirmed: 'if', 'might'.",
+  "Youko saw the MO data on the office PC (066). The MO holds the PCD manufacturing method, author Kyouko Oomori: evidence she is involved (002-004). PCD stays three bare letters.",
+  "The burglar at Miki and Yuka's home was a man (110), not Oomori. Youko's theory: a male accomplice sent to hide Oomori's link to PCD. Oomori lied about Kawashima and PCD (104).",
+  "Where they are: Kumano went to Oomori's home, Noda to the university (309, 320); the boss is with them. No news yet. Oomori's apartment is near Bun'ei University (090).",
+  "Yuka, in her condition (215), is in hospital (not stated here); Miki asks Youko not to discuss the burglary near her (115-116). Youko is Yuka's friend since high school; met again after 4 years (121), and recently met Yuka at the university (274).",
+  "Quiz (cmd6): who went on the cruise = People from the Lab; owner = A Lab Professor; wrong options (Boyfriend, Miki, A Lab Researcher, High School Friends, Family) send Youko back to re-think. Where Oomori might be: Cruiser is right; On Campus / Around Her Home / Yodobashi Police are ruled out.",
+  "Cruise was at the end of last summer (141); the photo is in Yuka's room (151); the exact room spot is unknown (157).",
+  "It is night, late (165); the street prompts later say it is almost last train."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the boss (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recap. 先生が持ってきた = the boss brought the MO disk. ＭＯ = MO disk. 犯人 here = whoever ransacked Yuka's room, not the culprit of the case."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＰＣＤの精製法",
+   "subtext": "精製法 = how PCD is made (production process), not purification."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the boss, Kumano, Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Oomori is named only as the associate professor; all three go together."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ぬか喜び",
+   "subtext": "False hopes earlier in the case: Miki does not trust it yet."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人逮捕 = Oomori's arrest (the person they now believe is behind it)."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "共犯者 repeated by Miki like a line from a TV drama: she is mulling the word, not afraid."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko catches herself noticing Miki's childlike face while Miki is thinking hard about her question."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すべてのものは秩序のない方へ流れる",
+   "subtext": "Wry reference to entropy (disorder always increases) said of the desk."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her favorite fairy-tale book, a foreign-language one, which she had slipped onto the shelf when she started here; now gone. Light personal aside."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "これでほんとに事件解決なのかな = is this really the case solved?; doubt, not joy."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今度こそほんとに押収 = this time they must really get the PCD seized (earlier tries failed)."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "好きだったみたい",
+   "subtext": "Yuka liked and looked up to Oomori (慕って, 205); admiration, not romance. Miki knew of her only through Yuka's stories."
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki doubts Oomori is the culprit: could the burglar be the real culprit instead of an accomplice?"
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その人物 = the burglar; the MO was what he wanted; goal = hide the tie between Oomori and PCD."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki saw the burglar: a man, certainly not Oomori."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その男 = the burglar; 共犯 = he and Oomori are accomplices (theory)."
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = a professor in Yuka's lab, not Jinguji."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Left unfinished on purpose: the lab professor with a cruiser may be Oomori."
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko offers to go alone because Miki was just burgled; Miki asks her to come along instead."
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "夜中 = very late at night; Youko apologizes for the imposition."
+  },
+  {
+   "line_id": "171",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same lines on a return visit: Miki surprised Youko came back to the office when they were to go for the photo."
+  },
+  {
+   "line_id": "200",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "張本人 = the very person responsible (Oomori), a lab professor to Yuka."
+  },
+  {
+   "line_id": "215",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "廃人",
+   "subtext": "Yuka is a wreck from the drug; Youko imagines she would still worry about Miki first."
+  },
+  {
+   "line_id": "218",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Memory click: Yuka had said 先生 (a lab professor, not Jinguji)."
+  },
+  {
+   "line_id": "291",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = lab professor; links to Oomori (293)."
+  },
+  {
+   "line_id": "294",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生達 = the boss and the others; they left to take Oomori into custody and have not called."
+  },
+  {
+   "line_id": "298",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Oomori, hiding somewhere not covered by the watchers."
+  },
+  {
+   "line_id": "309",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda is watching the university; 先生経由 = news would reach us through the boss."
+  },
+  {
+   "line_id": "320",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano went to Oomori's home; the boss is probably staking it out with him (321)."
+  },
+  {
+   "line_id": "352",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She too is a high-school friend of Yuka but did not go on the cruise."
+  },
+  {
+   "line_id": "434",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "留守番",
+   "subtext": "Minding the office while the others work; she can't leave."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

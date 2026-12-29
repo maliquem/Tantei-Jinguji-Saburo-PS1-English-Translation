@@ -1,0 +1,165 @@
+{
+ "summary": "Youko's diary: a quiet day buying coffee, meeting Mrs. Sakai at Shinjuku Station and bringing her to the office, searching for Mrs. Sakai's husband with Maeda's help and learning he is dead, then joining the serial-murder case: she visits the first witness, finds a necklace at the scene, and is given a bodyguard (Imaizumi) by the boss without being told.",
+ "tone_profile": "Warm, observant, soft first-person diary; polite, hesitant, trailing ellipses when worried; gentle self-questions; quiet grief in the Sakai entries, small pride in the necklace entries.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "easy, warm, curious",
+   "pacing_hint": "slow walk through Shinjuku, then meeting Mrs. Sakai"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "010",
+   "mood": "hopeful, then heavy",
+   "pacing_hint": "slows toward the sad ending"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "014",
+   "mood": "determined, then quietly proud",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "015",
+   "mood": "grateful, a little surprised",
+   "pacing_hint": "single closing entry"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (私), polite diary voice. She calls Jinguji 先生 (the boss) and Kumano 熊野さん, Mrs. Sakai 坂井さん, Maeda 前田さん, Tsuzaki 津崎直也さん, Imaizumi 今泉さん.",
+  "Mrs. Sakai's name is Hideko; her husband is Kouichi Sakai (dead). Youko takes this case while the boss works for Kumano (005).",
+  "Youko finds the golden necklace and keeps it herself (013); it ties to the neck wound Kumano mentioned.",
+  "Jinguji arranged the bodyguard without telling her (015)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "I",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "必ずしも...という訳ではない = not necessarily",
+   "subtext": "a quiet office is not unwelcome; this is a detective office, so peace is not always good"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "I; a middle-aged woman (Mrs. Sakai)",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "都庁前の広場 = the plaza in front of the Metropolitan Government Building",
+   "subtext": "the Metropolitan Government Building / Shinjuku order-vs-chaos leitmotif"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "I; Mrs. Sakai",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "上京 = come up to Tokyo; 旦那さん = her husband (Mrs. Sakai's word for him)",
+   "subtext": "Jinguji's side: Z_JINGMEMO/005"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the boss liked her too",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the boss is busy with Kumano's request, so she takes Mrs. Sakai's case; Jinguji's side: Z_JINGMEMO/005, 009"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "I",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "先生の知り合いの前田さん = Maeda, who knows the boss",
+   "subtext": "Maeda leads the homeless in the underpass"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "I; the brawl involved me and the boss",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "参ってしまった = it wore me out / I was overwhelmed; 乱闘騒ぎ = a scuffle/brawl",
+   "subtext": "the brawl is not described in any memo here; she feels she caused trouble for the boss. Do not invent what happened"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "the man from yesterday",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "昨日のおじさん = the middle-aged man from yesterday",
+   "subtext": "he introduces Maeda to thank the boss for helping him yesterday; the man is not named"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "I was told Kouichi Sakai is dead",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "この世の人ではない = no longer of this world",
+   "subtext": "a gentle euphemism for dead; Jinguji writes only 'meeting his body' (Z_JINGMEMO/016)"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Mrs. Sakai",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "辛い笑顔 = a painful smile; 生涯消えない物 = something that will never fade",
+   "subtext": "Mrs. Sakai forced a smile and thanked her; Youko will carry this case all her life"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "I; the boss",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "ふっ切る = shake off; 直感 = intuition; 手がかり = lead",
+   "subtext": "she joins the serial-murder case to move on; Tsuzaki is the first to find the body (and walked his dog, Puu); Jinguji's side: Z_JINGMEMO/019"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "I",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "色々な想像が働く = my imagination starts working; あくまで想像でしかない = it's only imagination, after all",
+   "subtext": "a quiet unease; she imagines the murder"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "I",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "思いかけないところ (typo for 思いがけない) = somewhere unexpected; 『首の傷跡』 = 'the scar on the neck' (what Kumano said)",
+   "subtext": "gold necklace found; she keeps it. Kumano's side: Z_KUMAMEMO/023; Jinguji's: Z_JINGMEMO/031"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "I",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": "modest, warm",
+   "idiom_or_pun": "糸口 = a lead; 事件解決の役にたてる = to be of use",
+   "subtext": "she is humble: she has no 'boss-like deductive ability'; her pleasure is real"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "the boss asked Imaizumi without telling me",
+   "addressee": "herself",
+   "register_level": "polite diary",
+   "register_shift": null,
+   "idiom_or_pun": "私に内緒で = behind my back, secretly; 気さく = friendly; とてもヤクザとは思えない = he doesn't seem like a yakuza at all",
+   "subtext": "the boss is worried about the Okayasu-gumi; Jinguji's side: Z_JINGMEMO/069, 084; she knows Imaizumi is of the Kanto Meiji-gumi"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

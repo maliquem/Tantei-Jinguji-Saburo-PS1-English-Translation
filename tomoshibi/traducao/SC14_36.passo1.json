@@ -1,0 +1,57 @@
+{
+ "summary": "Pure narration, no choices. Jinguji turns over the idea that Nirasaki was interested in a Fulkian gun broker's deal two or three years ago. He is now one of the three officer candidates of the Meiji-gumi, which forbids guns, so losing interest would be natural; but if the interest never faded he may have grown strong enough to approach brokers alone and smuggle guns himself. It is only speculation, but the hostility Nirasaki showed him at the time of Masataka's attack backs up his hunch.",
+ "tone_profile": "Brooding, dry, tentative: reasoning that he admits is only imagination and hunch.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0009",
+   "mood": "speculative, uneasy",
+   "pacing_hint": "short thought, long thought, ellipsis beat"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0012",
+   "mood": "wary, resolute",
+   "pacing_hint": "memory of Nirasaki's hostility, ending on 'just a hunch'"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0014",
+   "mood": "neutral",
+   "pacing_hint": "blank notebook labels"
+  }
+ ],
+ "invariants": [
+  "The broker interest was two or three years ago (二、三年); other scenes say 'several years ago': keep as written.",
+  "Nirasaki is one of the Three (三人衆) of the Meiji-gumi; the gumi forbids guns.",
+  "The hostility came out when Jinguji confronted him over the attack on Masataka; Jinguji felt it, Nirasaki never said it.",
+  "Everything here is Jinguji's speculation, flagged as such."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "幹部候補三人衆",
+   "subtext": "First mention in this scene: the Three of the Meiji-gumi (officer candidates). 仮にも = and he is, after all, now…"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Nirasaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悪ふざけをたしなめた",
+   "subtext": "Jinguji had rebuked Nirasaki's nasty prank (the attack on Masataka); the hostility seemed deeper than annoyance at that rebuke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

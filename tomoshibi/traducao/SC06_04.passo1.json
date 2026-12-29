@@ -1,0 +1,93 @@
+{
+ "summary": "Bar Kasumi again, a longer visit. Jinguji talks with Kasumi and Manami, orders from the bottle, chats about Kasumi's history (parents' death six years ago), his first visit on a rainy day, and a sushi-chef joke from Manami. Most of this block is already translated phrases from other bar scenes. Exit menu.",
+ "tone_profile": "Warm, unhurried bar scene; Kasumi gentle and a little formal, Manami teasing; Jinguji dry and affectionate.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0080",
+   "mood": "warm, easy",
+   "pacing_hint": "greetings, seat, notebook and bar menu"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0486",
+   "mood": "gentle, teasing",
+   "pacing_hint": "descriptions of Kasumi and Manami, small talk, sushi-chef joke, how long since she started the bar"
+  },
+  {
+   "start_line_id": "0487",
+   "end_line_id": "0888",
+   "mood": "nostalgic, quiet",
+   "pacing_hint": "answers to 'six years'; the rainy first visit; refills and drinks"
+  },
+  {
+   "start_line_id": "0889",
+   "end_line_id": "0901",
+   "mood": "warm, closing",
+   "pacing_hint": "leaving, exit menu"
+  }
+ ],
+ "invariants": [
+  "Kasumi started the bar when her parents died in a traffic accident right after she entered college; that was six years ago (0482-0483, 0084).",
+  "Kasumi puts her sister Manami through high school and junior college (0085).",
+  "Jinguji first came on a rainy day, soaked, when Manami was still in high school (0499, 0505-0506); his name pick 'Kasumi' appealed to him (0520); the name came from her father (0523).",
+  "0550-0552: 'Sorry, I forgot' answers her question about his first visit; she says she can never forget 'that day'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "らしい = hearsay ('from what I hear')",
+   "subtext": "She quit college on her own (自主退学) to take over the bar."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks what kind of person/job she pictured him as; 0201-0204 her answer is the sushi-chef image."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "頑固な店で紹介される無口な職人 = the taciturn craftsman of a stubborn shop that gets profiled in magazines or on TV",
+   "subtext": null
+  },
+  {
+   "line_id": "0486",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "私も年を取るはずだわ = no wonder I'm getting old",
+   "subtext": "Said at about 24: fishing, self-deprecating; he is expected to protest."
+  },
+  {
+   "line_id": "0550",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He claims to have forgotten his first visit (a rainy day); she says in 0552 she can't forget it."
+  },
+  {
+   "line_id": "0556",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神でもない限り = unless one is a god",
+   "subtext": "No one escapes the flow of time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

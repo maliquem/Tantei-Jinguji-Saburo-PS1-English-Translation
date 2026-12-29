@@ -1,0 +1,42 @@
+{
+ "summary": "Night crossing at the start of Ome Kaido. Smoking branches, notebook and save, targets Surroundings and Footbridge, and a choice to move on.",
+ "tone_profile": "Traffic noise, lights, solitary city mood; short past-tense sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, urban",
+   "pacing_hint": "arrival and smoking; Zippo click drowned by traffic"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0025",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes; traffic and footbridge descriptions"
+  }
+ ],
+ "invariants": [
+  "He is at the crossing that is the start of Ome Kaido (青梅街道)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "青梅街道 = Ome Kaido, a real road; keep the name.",
+   "subtext": null
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The footbridge looks oddly dramatic lit by passing headlights."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

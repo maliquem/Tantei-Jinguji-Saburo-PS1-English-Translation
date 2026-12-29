@@ -1,0 +1,135 @@
+{
+ "summary": "The next day Jinguji and Youko see Masataka off at Narita for his flight to Austria to be with Shouka. Menus, then Youko reassures him, Masataka chatters nervously (he studied in Austria and speaks German), and Jinguji sends him off before getting back to the gun-smuggling inquiry.",
+ "tone_profile": "Warm, restrained, a little anxious; a farewell before a trip nobody likes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "quiet",
+   "pacing_hint": "arrival at Narita; no smoking near the counter"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0039",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save menus"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0042",
+   "mood": "idle",
+   "pacing_hint": "airport surroundings"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0060",
+   "mood": "gentle",
+   "pacing_hint": "Youko: reassurance for Masataka; then the two head back to Shinjuku"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0078",
+   "mood": "nervous, warm",
+   "pacing_hint": "Masataka talks too fast; Jinguji tells him to protect Shouka; he leaves"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0082",
+   "mood": "idle",
+   "pacing_hint": "boarding counter and Masataka's big luggage"
+  }
+ ],
+ "invariants": [
+  "Next day, first thing in the morning: Jinguji and Youko see Masataka off at Narita Airport; Masataka is a little tense.",
+  "Masataka will go to Shouka's hospital in Austria; Youko found the hospital with Kumano's help the previous day (0052).",
+  "Masataka claims he studied abroad in Austria, speaks some German, and has been there; he's not sure he said so before (0065-0068). He promises to call when he arrives (0069).",
+  "Jinguji's last lines: 'Protect Shouka'; Youko: 'Take care'.",
+  "0057: Jinguji says Masataka will find his way to where Shouka is, however many days it takes; 0059 resumes the gun-smuggling inquiry.",
+  "0048 is a joke: Masataka will stay by her side except when he's in the restroom.",
+  "Youko calls Masataka and Shouka by given name with a friendly -kun/-chan (dropped in English: 'Masataka', 'Shouka'); Jinguji uses 'Youko' for her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0044",
+   "resolved_subject": "Youko",
+   "addressee": "Masataka",
+   "register_level": "gentle, big-sisterly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reassuring but also nervous herself; くん/ちゃん are dropped in English"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": "casual-polite bluster",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the joke 'except when I go to the bathroom' is Masataka's nervous bravado"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "居場所までなら = as far as reaching her whereabouts; he will make it there however long it takes; it's a reassurance, not a doubt"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual-teasing",
+   "register_shift": null,
+   "idiom_or_pun": "おっちょこちょい: scatterbrained, clumsy",
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": "casual-polite, fast",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the chatter is nerves (0070): over-explaining that he knows German and the country"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is not sure whether he mentioned studying abroad in Austria: a real, loosely-stated fact about him, not a joke"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is too talkative because he is anxious about Shouka"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "stiff gait, doesn't look back: bravery masking worry"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he stuffed things in at random: sloppy, rushed packing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "Narrator: Jinguji (follows S09_08 directly; no pronoun, but the voice and context match). He leaves the leaning apartment at dusk and wonders if the sunset in Murson is the same colour. Line 003 is filler.",
+ "tone_profile": "Jinguji: quiet, lyrical, short.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "melancholy, orange dusk",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, past tense.",
+  "Sunset colour is orange; the thought about Murson is a passing wonder, not a statement."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "苦い思いを噛みしめながら = chewing over a bitter feeling",
+   "subtext": "Sympathy for the workers' hardship."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

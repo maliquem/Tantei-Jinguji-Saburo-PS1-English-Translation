@@ -1,0 +1,76 @@
+{
+ "summary": "Deduction after hearing David's phone call at Function. Jinguji understood only three words: Nirasaki, port, ASAMI. David was addressing Nirasaki Yuuichi (the yakuza), so what links the two is the gun trade (not childhood friends, not a mutual friend). Nirasaki holds a gun, got it on his own, and the Fulkian David hinted to Kisae that he is a dealer or courier. Assuming the call is about gun dealing, port plus guns means smuggling, and ASAMI probably means Asami Wharf on Tokyo Bay.",
+ "tone_profile": "Jinguji reasoning aloud; dry, orderly; wrong branches get a 'not quite' tone, never mocking the player.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "methodical",
+   "pacing_hint": "recap of the call and the first choice"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0031",
+   "mood": "methodical",
+   "pacing_hint": "why the gun trade; chain of evidence"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0045",
+   "mood": "methodical",
+   "pacing_hint": "gun origin and port-and-guns choices; wrong branches reuse SC14_33 lines"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0058",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: The Gun Trade; Acquired on His Own; Smuggling.",
+  "David speaks on the phone to 韮崎祐一, the yakuza (kanji).",
+  "Only three words were clear to Jinguji: Nirasaki, port, ASAMI (written in capitals in the text; keep ＡＳＡＭＩ as ASAMI).",
+  "David's hint to Kisae that he is a dealer or courier was told to Jinguji by Kisae; it may be a joke on a young girl.",
+  "Nobody knows yet that Iwatani is the other 'Nirasaki'; do not hint at it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "David (ダビッド)",
+   "addressee": "Nirasaki, on the phone",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "David of Function called Nirasaki by name on the phone."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "David",
+   "addressee": "Kisae",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "若い小娘",
+   "subtext": "Jinguji's gruff view of Kisae: a young girl David may just have teased."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "David and Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "港/船着き場",
+   "subtext": "The words on the call: port or landing."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "密輸入あるいは密輸出",
+   "subtext": "Smuggling in or out; he is guessing what the call was about."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

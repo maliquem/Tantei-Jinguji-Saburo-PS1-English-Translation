@@ -1,0 +1,29 @@
+{
+ "approved": true,
+ "has_real_conflict": false,
+ "issues": [
+  {
+   "line_id": "0234",
+   "kind": "meaning",
+   "detail": "Same as 0215 (same Japanese): should follow the 0215 fix.",
+   "fix": null,
+   "blocks_approval": false
+  },
+  {
+   "line_id": "0023",
+   "kind": "rules",
+   "detail": "'There was no helping it today' is the 仕方がない 'can't be helped' calque the session list bans. Shared phrase (fixas.json): needs a decision, e.g. 'Nothing more to be done today.'",
+   "fix": null,
+   "blocks_approval": false
+  },
+  {
+   "line_id": "0199",
+   "kind": "rules",
+   "detail": "Choice 'Yes, Please' / 'No Thanks' (0206) break the action-verb rule (e.g. 'Ask Him' / 'Don't Ask Him'). Shared phrase in fixas.json: needs a decision.",
+   "fix": null,
+   "blocks_approval": false
+  }
+ ],
+ "summary": "Sense is right; a corner turn, one smile phrase, and two shared-phrase rule notes.",
+ "model_used": "claude-sonnet"
+}

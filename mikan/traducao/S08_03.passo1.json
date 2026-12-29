@@ -1,0 +1,103 @@
+{
+ "summary": "Narrator: Youko (watashi). At the reclaimed land by the sea, Tsuzaki lets Puu loose and shows where he found the body. Youko studies footprints and reasons that the victim grabbed his killer in desperation; the scar on the suspect's neck could be the victim's last resistance. Puu is drawn to shiny things.",
+ "tone_profile": "Youko: hesitant, analytic, soft self-questions; slight self-doubt next to the Boss.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "somber",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "034",
+   "mood": "reasoning, uneasy",
+   "pacing_hint": "short fragments, trailing off"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "046",
+   "mood": "lighter, warm",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "057",
+   "mood": "polite",
+   "pacing_hint": "calm"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; Kumano told her the suspect's neck had a ligature-like mark ('being strangled by a cord').",
+  "Footprints show a close struggle; a sword would be hard to use in grappling.",
+  "Puu likes shiny things; Tsuzaki wears a necklace.",
+  "The body lay face up.",
+  "Boxes in different branches are not sequential."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If the weapon was a sword, a close tussle is a disadvantage for the killer."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If the suspect's neck scar was made by the murdered foreigner, how? Her theory begins here."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compares herself to the Boss: she cannot reason as well as he does."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Box continues into the next: the suspect's neck scar may be the foreigner's last resistance."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Tsuzaki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No, it's not that', correcting her guess that Puu simply loves him."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puu is after the necklace around Tsuzaki's neck (shiny)."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Tsuzaki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The body lay face up, looking at the sky."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

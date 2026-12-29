@@ -1,0 +1,203 @@
+{
+ "summary": "Youko, back in the office about 30 minutes after Boss left for Bun'ei University to see Yuka, kills time (phone, ashtray, shelf), then phones Yuka's lab. Yuka answers as a joke, they chat warmly, and agree to meet at the campus fountain in 30 minutes. Item and menu text for the whole chapter (planner, cell phone, gift for Yuka) is defined here.",
+ "tone_profile": "Youko narrating in first person: warm, observant, hesitant, soft self-questions, small wry self-observations. Short interior beats; plain words. Phone call: Youko polite then relaxed; Yuka brisk, teasing, sisterly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "idle, slightly bored",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "089",
+   "mood": "quiet routine, thinking of Yuka",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "090",
+   "end_line_id": "115",
+   "mood": "small domestic details",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "121",
+   "end_line_id": "166",
+   "mood": "warm, playful reunion by phone",
+   "pacing_hint": "quick back-and-forth"
+  },
+  {
+   "start_line_id": "167",
+   "end_line_id": "173",
+   "mood": "decision to go",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. 先生 = Jinguji: the boss in narration; Youko says 'Boss' to him.",
+  "Boss already went to Yuka's university after Yuka's call; Youko has not seen Yuka for 4 years (073, and later scenes).",
+  "Ashtray: heaped with butts from this morning; she empties and washes it, knowing it will fill again (025-027). Caso 1/2: ashtray still clean = Boss not back (035).",
+  "Call: Youko phones the lab (number she was just given). Someone answers; it is Yuka herself, teasing. Youko calls her Yuka; Yuka calls her Youko and says Mr. Jinguji (神宮寺さん).",
+  "Yuka asked Boss earlier, 'properly', about 'the matter' (the job) and thanks Youko (135-136).",
+  "Meeting: fountain on campus; notice board with campus map just inside the main gate; Youko says she can arrive in about 30 minutes; Yuka is busy, so the time will be short (147, 150).",
+  "Gift item 差し入れ varies by case: assorted cookies / kintsuba (Yuka always liked Japanese sweets) / cherries bought on impulse. Yuka has no food dislikes and was the biggest sweet tooth among her high school friends.",
+  "The item 'システム手帳' (ring-binder planner/organizer) is Youko's; keep it distinct from Boss's 手帳 'Notebook'.",
+  "Kept recap menu: 000 asks whether to go over events so far; 'yes' recap line 002 = Boss left for the university to check the job details."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Boss (先生)",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boss went to Yuka's university to confirm the job; this is a recap, not a new event."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-reproach in a replay case: she had walked as far as sight of the university, then came back; no need to have returned all this way."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "髪をかきあげた = she pushes her hair back; a recurring nervous habit (later lines call it a bad habit: 'touching my hair again')",
+   "subtext": "Thinking cue, not flirting; shows she is turning something over. Keep the same wording in every scene it recurs."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Boss",
+   "addressee": "Youko herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boss had said (by phone) that the meeting with Yuka was finished; so Youko infers Yuka may be free."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "システム手帳 = organizer/planner, not the plain 手帳 of the Boss",
+   "subtext": null
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cell phone carried for emergencies, a must for a detective's assistant (098)."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "unknown lab staffer who picks up",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The answerer is Yuka, joking; do not reveal it in 125."
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Youko",
+   "addressee": "caller at lab",
+   "register_level": "very polite phone register",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おりますよ。ここに = 'She's here. Right here.' deadpan joke: the speaker is Yuka",
+   "subtext": "Yuka's mock-formal switch from the staffer voice; ends 130 'Honestly, so slow, Youko. It's me.'"
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": "casual, friends",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing about Youko being 鈍い (slow/dull on the uptake)."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's 'Yuka? Oh, stop it...' is mock embarrassment at being fooled."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Echoing 'stop it?' playfully before changing the subject (134 'oh, right...')."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ははぁ…さては神宮寺さんと何か = 'Aha... don't tell me something happened with Mr. Jinguji'",
+   "subtext": "Teasing hint that Youko and Boss might have had a spat or something romantic; Youko denies (143)."
+  },
+  {
+   "line_id": "147",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This late, time together would be really short; she is busy."
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "比較的マシな方 = 'relatively less hectic than usual'",
+   "subtext": null
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits she would actually be glad if Youko came to the university: a hint she is overworked and wants company, not just courtesy."
+  },
+  {
+   "line_id": "162",
+   "resolved_subject": "Yuka",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Directions: notice board just inside the main gate, map on it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

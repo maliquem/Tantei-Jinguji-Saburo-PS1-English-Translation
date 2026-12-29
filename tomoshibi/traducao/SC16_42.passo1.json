@@ -1,0 +1,37 @@
+{
+ "summary": "Vienna orders: sightings after checkout, concert hall, airport.",
+ "tone_profile": "Jinguji's dry first-person menu voice: each order is a short label plus his one-line private comment.",
+ "beats": [
+  {
+   "start_line_id": "SC16_42/0000",
+   "end_line_id": "SC16_42/0031",
+   "mood": "practical, wry",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "The clue is a ticket (チケット); the order text keeps the ambiguity: concert ticket or plane ticket.",
+  "Masataka studied music in Vienna so he might know the halls."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC16_42/0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チケット",
+   "subtext": "Ambiguous: concert or flight ticket; keep 'ticket'."
+  },
+  {
+   "line_id": "SC16_42/0020",
+   "resolved_subject": "Masataka (こいつ)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He studied music abroad here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

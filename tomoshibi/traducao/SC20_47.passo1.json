@@ -1,0 +1,77 @@
+{
+ "summary": "Austria travel guide, part 4: Tyrol, the 'country of mountains' with 3000 m peaks, simpler and less commercialized than Swiss Alps; the town of Hall, whose old bakery was filmed as the Beirtas bakery, built its wealth on rock salt and its mint; and a spring view of Tyrol's green mountains.",
+ "tone_profile": "Friendly tourist-brochure voice (です/ます): polite, plain, welcoming, concrete facts; a short cheerful host, no irony.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "neutral, informative",
+   "pacing_hint": "title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0005",
+   "mood": "welcoming",
+   "pacing_hint": "welcome to Tyrol"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0012",
+   "mood": "neutral, informative",
+   "pacing_hint": "Hall in Tyrol, salt, mint"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0017",
+   "mood": "neutral, informative",
+   "pacing_hint": "Tyrol in spring"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0018",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title (repeat)"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "0008: the {c1}bakery{c0} of Beirtas village in the game was photographed from an old bakery in Hall (the town); keep the mark once.",
+  "Hall means 'salt' (岩塩, rock salt); the town grew on salt mining; a mint was built because a silver mine was nearby; the Guldiner (クルディナー) minted there was the world's first large coin and is said to be the original of the dollar; the mint is now a museum.",
+  "Tyrol: mountains over 3000 m; hiking in summer, skiing in winter; rustic and unspoiled compared with Switzerland."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ハルという街 = the town of Hall (a real town)"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "バイルタス村の{c1}パン屋{c0}: the Beirtas bakery filmed in Hall; keep the color mark around 'bakery'"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "クルディナー: Guldiner, the first large silver coin; 'the original of today's dollar'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

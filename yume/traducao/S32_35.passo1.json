@@ -1,0 +1,53 @@
+{
+ "summary": "At Point A road toward Lake Kawanaka Campsite: rough road, silence, trees, two smoking chimneys in the distance (the factory). He wonders if the 4WD is for roads like this, and urges himself on: dusk is near.",
+ "tone_profile": "Jinguji narrating: tired, observant, brief sentimental moments cut off by urgency.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "026",
+   "mood": "observant, uneasy",
+   "pacing_hint": "rural calm; chimneys in distance"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "058",
+   "mood": "grim",
+   "pacing_hint": "cigarette musings, promise to rescue"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "104",
+   "mood": "methodical",
+   "pacing_hint": "map and movement menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Rough road fits Oomori's 4WD (008).",
+  "Two chimneys are seen in the distance (019, 021): keep two.",
+  "The campsite is called Lake Kawanaka Campsite in the prose and 'Kawanaka Campsite' in the choice (fixas).",
+  "Dusk is near (033).",
+  "Map menu boxes (Point A campground, B high ground with lake view and a factory, C houses, D vacation villas) repeat in every block with the same words; keep the English identical to the ready boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "暦などなくても = even without a calendar; nature marks the seasons."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Facing the factory almost directly (Point B on the map)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

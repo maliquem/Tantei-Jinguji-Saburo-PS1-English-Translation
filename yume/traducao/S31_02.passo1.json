@@ -1,0 +1,84 @@
+{
+ "summary": "Shinjuku West Exit at night. Youko and Miki walk toward Miki's home; look/think boxes about the bright, busy streets; a short chat; then a travel prompt.",
+ "tone_profile": "Youko narrating: reflective, gentle city description; Miki a bit shy about nights out; light philosophy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "reflective",
+   "pacing_hint": "descriptions of the lit towers, sky, crowd"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "045",
+   "mood": "light, chatty",
+   "pacing_hint": "Miki and Youko talk while walking"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "063",
+   "mood": "urgent",
+   "pacing_hint": "thoughts about the photo, the marina, Oomori"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "102",
+   "mood": "neutral",
+   "pacing_hint": "menu and destination prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Shinjuku West Exit side = business towers, quiet; not the shops (those are the east side, 014).",
+  "Miki has no friends in Tokyo yet (036). Last train soon (016).",
+  "Oomori not yet caught. The photo shows a marina; Youko hopes to find it in the office files (059).",
+  "バスロータリー = bus loop (decision). トラベルバック = travel bag (typo)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "028",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "変なヤツに尾けられてた = Yuka being followed by the schoolboy, earlier in the case; 029 ええ、この間の = 'yes, the other day'."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夜が怖くないところが怖い",
+   "subtext": "Paradox: Shinjuku is frightening because night there does not feel frightening; 039 explains. Miki's 哲学的 = 'how philosophical'; keep the paradox clear."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Possibility: the boss and Kumano are now chasing another culprit named by Oomori; she checks anyway."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生なり熊野さんなり = either the boss or Kumano."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バスロータリー",
+   "subtext": "Bus loop (decision list)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

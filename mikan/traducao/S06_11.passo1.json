@@ -1,0 +1,131 @@
+{
+ "summary": "Criminal Investigations at the station. Jinguji, now working for the police, visits Kuma; Kuma says he is about to look into the political group Dai Nippon Doukokukai over the assault Jinguji saw outside the Kima Theater. They exchange brief news, and Jinguji reflects on Kuma's age, character and the friendship.",
+ "tone_profile": "Warm, affectionate narration about Kuma; Kuma jovial, fatherly, old-fashioned speech; Jinguji respectful and relaxed with him.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "tentative, a bit sheepish",
+   "pacing_hint": "short menu and inventory"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "042",
+   "mood": "affectionate observation",
+   "pacing_hint": "slow, warm"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "055",
+   "mood": "friendly, businesslike",
+   "pacing_hint": "short exchanges, Kuma chatty"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "071",
+   "mood": "supportive, resolute",
+   "pacing_hint": "short narration"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person. Kuma calls him 'Jinguji' (神宮寺君); he calls Kuma 'Kuma' in narration and 熊さん.",
+  "Jinguji is a civilian working at the police's request, which is why he can walk in.",
+  "Kuma is probably the oldest man in Criminal Investigations, near retirement, with a trademark mustache he fiddles with.",
+  "Kuma plans to check the political group Dai Nippon Doukokukai (the assault Jinguji saw in front of the Kima Theater).",
+  "Jinguji has nothing worth reporting yet.",
+  "Lines 004-006 say Kuma is not there and has gone to the group, while 034-048 have him at his desk: these are different states of the scene; do not merge or reconcile them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大目に見てもらおう = ask them to overlook",
+   "subtext": "He admits a bit of pushiness."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where Kuma is absent."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kuma had said he was going to the group",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recalls Kuma's earlier statement."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "身につまされる = it hits close to home",
+   "subtext": "He thinks of his own investigation reports."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kuma and Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "親子ほども歳の開き = an age gap like father and son",
+   "subtext": "Despite the age gap they talk freely."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ, ～とる",
+   "subtext": "Kuma's 'Oh? What brings you here?'"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji saw the assault; Kuma will follow up",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The assault by a political group outside the Kima Theater that Jinguji witnessed earlier."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『大日本堂黒会』 is the group's name; he is about to go there."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "musing",
+   "register_shift": null,
+   "idiom_or_pun": "もんだのぅ",
+   "subtext": "Wistful remark about Shinjuku changing."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現役 = still on active duty",
+   "subtext": "He hopes Kuma stays on the force."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

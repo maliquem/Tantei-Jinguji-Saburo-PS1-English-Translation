@@ -1,0 +1,108 @@
+{
+ "summary": "Kumano in the lodge's kitchen: shuttered, dusty, rarely used. In the refrigerator he finds 5-6 vials of PCD, labeled with a refining date, and calls Youko. They realize the PCD can save Yuka and the other PCD addicts. Youko asks whether he has called the police; he has not, or has just done so, depending on the branch. Kumano muses that Oomori's guilt is now certain. Inventory lines and choices to go to the living room or bathroom.",
+ "tone_profile": "Kumano narrating: more hopeful than elsewhere, a small sheepish comic beat with Youko, but the shadow of Noda stays. Past tense; present for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "gloomy, then hopeful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "058",
+   "mood": "wary, then triumphant",
+   "pacing_hint": "slow looking, then the find in 038-044"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "085",
+   "mood": "relieved, warm",
+   "pacing_hint": "quick back-and-forth with Youko"
+  },
+  {
+   "start_line_id": "086",
+   "end_line_id": "104",
+   "mood": "brooding, resigned",
+   "pacing_hint": "slow, unfinished thoughts"
+  },
+  {
+   "start_line_id": "105",
+   "end_line_id": "135",
+   "mood": "sorrowful",
+   "pacing_hint": "inventory lines"
+  },
+  {
+   "start_line_id": "136",
+   "end_line_id": "150",
+   "mood": "plain",
+   "pacing_hint": "functional"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano. In the refrigerator: 5-6 vials of PCD (039); he takes one (041) and reads the label (042). Number: one in hand, 4-5 more (068), enough for everyone.",
+  "Label (042), as a label not a sentence: PCD, then 'refined 4/2' (４／２精製分, April 2 batch). Keep PCD three bare letters.",
+  "The PCD saves Yuka Nagata and the other PCD addicts (047, 064); Yuka is Youko's closest friend (親友). Youko says 由香 bare; Kumano says 由香さん: render as 'Yuka'.",
+  "Kumano wears gloves so as not to leave fingerprints (038); crime scene will go to forensics later.",
+  "Police call: depends on branch (073 'not yet', 075/077 'just called'). Do not harmonize.",
+  "Youko's 大森さん (080, 082) is polite but per the S30 decision Youko now says just 'Oomori'.",
+  "Item boxes (Police Notebook, Missing Person Photo, Polaroid) and their descriptions repeat in every block of this group (marked '=' or already translated): same English everywhere. 警察手帳 = Police Notebook (proof he is a cop, not the organizer or a plain notebook). The dead third girl is the one Youko trusted with a message; Kumano knows she is dead and hopes Youko never learns."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「ＰＣＤ」を打たれていない者 = someone not injected with PCD",
+   "subtext": "Here PCD is injected; S40_00/160 says swallowed. Both are in the original."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Excited, stammering call: よ、洋子君!"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirms: 'This is PCD.'"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "sheepish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He forgot to call the police; the comic ending of a fatherly line."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "由香 bare, her friend; she wants the PCD at Yuka's side as soon as possible."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あんのじょうだ = 'just as I figured'",
+   "subtext": "Oomori would not throw away PCD she worked hard to make."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

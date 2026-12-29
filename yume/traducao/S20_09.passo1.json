@@ -1,0 +1,65 @@
+{
+ "summary": "At Bun'ei University, by the parked Mini Cooper at the usual spot. Jinguji means to question people who knew Yuka and Kawashima. The player can look at the sky, the car, the surroundings, the notebook items (including Fujisawa's memo with Oomori's address), and head for the gate or back to Shinjuku.",
+ "tone_profile": "Jinguji dry, resolved, a little grim about being back here.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "030",
+   "mood": "determined, weary",
+   "pacing_hint": "short looks; outdoor air"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "102",
+   "mood": "driven",
+   "pacing_hint": "items and choices; the gate line is a push of resolve"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense; he drove the Mini Cooper from Shinjuku, parked at the usual spot (000).",
+  "003-005 only when he returns here after having been near the campus: time lost.",
+  "For Miki, for Youko, and for his own peace of mind he has to save Yuka (011-012).",
+  "Murooka's arrest had made him think he would never come back here (028).",
+  "Oomori lives at 'Royal Hills' (069); the memo is Fujisawa's note with Oomori's address, closer to the campus than expected. Don't hint at suspicion.",
+  "Walking distance is plausible; do not give a time or a route."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he came back to the car after being near the campus; he scolds himself for the lost time"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分自身の納得 = his own peace of mind / being able to accept it",
+   "subtext": "he also needs to be able to live with the outcome"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Royal Hills' = a mansion (apartment building); 070 the name sounds upscale"
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "命は保証できない = 'can't guarantee her life'",
+   "subtext": "102 turns urgency into hope as he walks to the gate"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,58 @@
+{
+ "summary": "Great Guard again (second visit variant): the man is spotted, smoke and sign lines, call to Masataka, choices of where to chase. Almost all lines repeat SC05_50.",
+ "tone_profile": "Same as SC05_50: dry, restless, self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "tense, urban",
+   "pacing_hint": "find or lose the man"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0054",
+   "mood": "menu text",
+   "pacing_hint": "labels and phone call"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0097",
+   "mood": "observational, urgent",
+   "pacing_hint": "crowd, sign and man; choices"
+  }
+ ],
+ "invariants": [
+  "The tailed man is the attacker believed to be Isozaki; Jinguji's lines about 'him' (奴/男) are about that man. The decoy operation with Masataka is already called off by phone.",
+  "The man in the ten-gallon hat on the sign is not a person: it is the sign's cowboy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has lost the man completely."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders how Masataka is doing."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "In such a crowd he would soon not know where the man went."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

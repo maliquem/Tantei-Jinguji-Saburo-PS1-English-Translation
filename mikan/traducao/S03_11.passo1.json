@@ -1,0 +1,123 @@
+{
+ "summary": "Next day Youko returns to the underpass. The elderly man she saw hurt (treated) passes by silently; the big man (Maeda, nearly 2 m) arrives. Maeda thanks the Boss through her for helping his people. Youko explains she seeks Kouichi Sakai, a migrant worker who may have ended up there. Maeda: he greeted him in early July and died in mid-September, spitting blood while scavenging; sent to autopsy as unnatural death. Maeda holds a paper bag of his belongings; Youko will hand it to Mrs. Sakai.",
+ "tone_profile": "Youko: polite, heavy-hearted. Maeda: cultivated, firm, measured, grave dignity.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "anxious hope",
+   "pacing_hint": "short; Maeda introduced"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "015",
+   "mood": "quiet",
+   "pacing_hint": "old man answers only by pointing; he is NOT Maeda"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "025",
+   "mood": "calm, respectful",
+   "pacing_hint": "Look boxes stand alone"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "052",
+   "mood": "grave, then heavy",
+   "pacing_hint": "Maeda's lines slow and formal; reveal of the death at 040"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Maeda (about 2 m tall) calls her 'Ms. Youko'; she calls him Mr. Maeda.",
+  "Kouichi Sakai greeted Maeda at the start of July and died in mid-September while scavenging with others; collapsed spitting blood.",
+  "A social worker was contacted, the hospital was too late; he went to autopsy as an unnatural death (変死); details from the police.",
+  "Maeda holds one paper bag, the only keepsake; Youko will deliver it to Mrs. Sakai.",
+  "Maeda knows where the body/grave is but says searching is useless.",
+  "The elderly man in 012-015 and 021-022 is the beaten man, not Maeda; Maeda's thanks (027) is for helping 'my comrades'.",
+  "Maeda's speech continues over boxes: open quotes in each, close on last."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The huge man approaching is Maeda."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": "the elderly man",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asked to the old man hurt yesterday."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": "the old man",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You mean I should go to the exit?' A guess at his gesture."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Maeda",
+   "addressee": "Youko",
+   "register_level": "formal polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Tell Mr. Jinguji': thanks to the Boss for helping the old man (comrade); Youko was there but credit goes to Jinguji."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Maeda",
+   "addressee": "Youko",
+   "register_level": "formal polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "I know where he is, but it is pointless to look: a quiet warning of the bad news."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Maeda",
+   "addressee": "Youko",
+   "register_level": "formal polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Direct: 'He died.' No cushioning."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kouichi Sakai",
+   "addressee": null,
+   "register_level": "formal polite",
+   "register_shift": null,
+   "idiom_or_pun": "ゴミを漁る = rummage through garbage",
+   "subtext": "Scavenging refuse; keep plain, unsensational."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Maeda",
+   "addressee": "Youko",
+   "register_level": "formal polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子さん = 'Ms. Youko'; he holds the dead man's belongings."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Youko",
+   "addressee": "Maeda",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sakai-san' here is Mrs. Sakai, the widow-to-be; Youko will hand it to her."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

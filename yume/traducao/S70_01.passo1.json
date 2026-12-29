@@ -1,0 +1,131 @@
+{
+ "summary": "Kumano announces the quiz result: number right and score out of 100, a comment for every score band, then an optional hint naming the first question the player missed.",
+ "tone_profile": "Kumano: disappointed at low scores, delighted at high, always inviting a retry; chuckles; hints are plain and kind.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "drum roll",
+   "pacing_hint": "result header with two {v}"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "075",
+   "mood": "disappointed to impressed",
+   "pacing_hint": "one short comment, then 'try again' and a sigh"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "107",
+   "mood": "helpful, cheeky",
+   "pacing_hint": "offers a hint; names the first wrong question and its answer"
+  },
+  {
+   "start_line_id": "108",
+   "end_line_id": "130",
+   "mood": "helpful",
+   "pacing_hint": "same for questions 11-20; farewell laugh"
+  }
+ ],
+ "invariants": [
+  "001: first {v} = questions right, second {v} = score out of 100. Keep both, in this order, one per line at most.",
+  "caso n/21 = n questions right. Cases 1-8 share the same boxes, so {v} can be 1: in 008, 012, ... 'Only {v} right?' style, no plural noun that breaks at 1. 040 and 057 are 9-12 and 13-17.",
+  "caso 0 (002-007): Kumano gives away Q1: Deka = detective.",
+  "Hint boxes 084-127 say 'up to question n-1 all right. Question n, TERM means ANSWER'. TERM and ANSWER use the same English as S70_00 (list in the S70_00 invariants). 098-100: Q1 and Q2 right, Q3 wrong; 101: Q1 right, Q2 wrong; 103-106: wrong from Q1.",
+  "128 has no closing mark but is the same line as 107, which does; 129 and 130 follow it in the same speech.",
+  "Quotes: in this casebook many boxes lack the closing mark; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends. For example 002-007 run to the 'Phew…' at 007; 238 of S70_00 continues into 000-001."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "正解数 = number of correct answers; １００点満点 = out of a possible 100",
+   "subtext": null
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "grumbling",
+   "idiom_or_pun": "たったの{v}問か = 'only {v} right?'",
+   "subtext": null
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "{v}問正解か = 'so {v} right…'",
+   "subtext": "lukewarm"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "turns pleased: おほっ, なかなかやるのぉ = well, not bad",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヒントを聞く？ is a prompt before the choices Listen / Don't Listen",
+   "subtext": null
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "dialect-ish 間違ごうとる = 'you got it wrong'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "２問目は…… with a pause: he is about to say it is wrong"
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しょっぱな = right at the start",
+   "subtext": null
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ドラマ = TV cop shows: 'you hear it all the time on TV'",
+   "subtext": null
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "same words as 107, unclosed; flows into 129-130",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

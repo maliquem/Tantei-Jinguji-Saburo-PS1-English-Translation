@@ -1,0 +1,143 @@
+{
+ "summary": "Jinguji (ore) in his private room after learning Imakura is dead. Either he tries to rest or he recalls the call; look-at texts. Neon, Turkey whiskey, empty pack, trembling hands, phone ringing in the office.",
+ "tone_profile": "First person, Jinguji: flat, shaken, dry; sparse sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "shock",
+   "pacing_hint": "short, broken"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "007",
+   "mood": "weary",
+   "pacing_hint": "atmospheric, longer"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "023",
+   "mood": "numb",
+   "pacing_hint": "short items"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "031",
+   "mood": "distracted",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "046",
+   "mood": "brooding",
+   "pacing_hint": "drifting"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "055",
+   "mood": "tired",
+   "pacing_hint": "drifting then phone"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Imakura has died (traffic accident); he suspects a link to the case.",
+  "He is out of cigarettes again (running gag).",
+  "The phone is ringing in the office next door.",
+  "His private room is next to the office.",
+  "Turkey = the whiskey (ターキー)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imakura's death, left bare."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "だれが…… なぜ……",
+   "subtext": "Who did it, and why; unspoken."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ネオンのドレス = Shinjuku personified in a neon dress",
+   "subtext": "Poetic personification."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ターキー = Turkey (bourbon)",
+   "subtext": "He pours Turkey, not his usual Camus."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His mind is hollow and objects barely register."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts to light a cigarette."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His hand trembles from the shock."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "電話",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うるさくなっている = ringing insistently",
+   "subtext": "He is annoyed and numb."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He moves to the office to pick up the phone."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "俺",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小言 = scolding (Youko about smoking)",
+   "subtext": "Youko is not here to scold him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

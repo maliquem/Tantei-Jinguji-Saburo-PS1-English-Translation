@@ -1,0 +1,91 @@
+{
+ "summary": "Kumano at the front desk. A desk-officer friend (also his drinking buddy) calls him Kuma; Ishizuka stands nearby, suggests the team plays at friendship while no clue turns up; Kumano defends the method; Ishizuka says people are dying while they work hard. Later he runs down Noda ('How is he? Useful?'), and Ishizuka sneers 'who knows'. Kumano is angry at insults to his subordinate.",
+ "tone_profile": "Kumano narrating: gruff, loyal; Ishizuka flat, cold, short; desk officer easy and teasing, a friendly ribbing between old pals.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "light",
+   "pacing_hint": "desk officer forgets what he wanted to say"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "028",
+   "mood": "wry, wary",
+   "pacing_hint": "look boxes; 009-011 Ishizuka"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "048",
+   "mood": "stiff, angry",
+   "pacing_hint": "Ishizuka's lines are curt questions; Kumano is silent twice"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "072",
+   "mood": "friendly, then stung",
+   "pacing_hint": "banter, then 067 Ishizuka cuts in"
+  },
+  {
+   "start_line_id": "073",
+   "end_line_id": "143",
+   "mood": "restless, then resolved",
+   "pacing_hint": "mustache and menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. He calls Ishizuka 'Superintendent Ishizuka' (石塚警視); Ishizuka speaks down to him and says お前ら ('you lot').",
+  "The desk officer (受付) calls him 熊さん ('Kuma'); he is an old friend and drinking buddy; he has forgotten what he meant to tell him. Keep it lightly comic.",
+  "Noda has not returned; Kumano can't leave without him. 070 'that Ishizuka detective' is the desk officer's loose use of 刑事 for Ishizuka; Ishizuka's rank is Superintendent (警視).",
+  "Ishizuka's line 'There are people dying while you work hard' (045) is an accusation of slowness; 'We're the police' (047) is his stance, not a boast.",
+  "The meeting-room door: 'there should be a meeting going on now' (027)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "030",
+   "resolved_subject": "Kumano",
+   "addressee": "Ishizuka",
+   "register_level": "polite with edge (ですかな)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do you mean by that?' He answers a silent sneer or a remark not in the script, so keep it neutral; 031 'Has the case progressed?' and 033 'That's what I mean' explain it."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano and his team",
+   "addressee": "Kumano",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "仲良くつるんでる",
+   "subtext": "'It's fine to hang out chummily'; mocking the cozy tour of the station."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "Ishizuka",
+   "register_level": "cold, rhetorical",
+   "register_shift": null,
+   "idiom_or_pun": "一所懸命",
+   "subtext": "Ishizuka quotes Kumano's imagined defense: 'You want to say you are doing your best?'"
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano (and desk officer)",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "どうだかな",
+   "subtext": "'We'll see about that' / 'I wonder.' He doubts Noda is any good: that is what stings Kumano (084)."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wait-for-him branches: either idle until the desk man remembers or talk to Ishizuka; 132 'I always wanted a word with this man' is Kumano's choice to confront."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

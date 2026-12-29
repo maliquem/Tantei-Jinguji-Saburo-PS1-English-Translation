@@ -1,0 +1,28 @@
+{
+ "summary": "Kasumi has shared the keep bottle with Jinguji for two or three glasses; she holds her drink better than she claims. The bottle is nearly empty; he declines freebies and leaves with a promise to return.",
+ "tone_profile": "Warm, quiet, a little wry; Kasumi polite and calm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "calm, companionable, then parting",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. The bottle is his keep bottle. Kasumi drank two or three glasses with him and was not tipsy.",
+  "Most boxes are ready; any new text must match them (Kasumi polite, he casual)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "もう開いてしまう = the bottle is nearly empty",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

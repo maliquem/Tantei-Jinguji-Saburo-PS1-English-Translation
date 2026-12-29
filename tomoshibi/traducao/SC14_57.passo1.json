@@ -1,0 +1,136 @@
+{
+ "summary": "Evening recap deduction in Austria. Jinguji sums up what the Bar Damals tip and the bartender gave him: Iwatani is a gun courier, and the guns are about to move into the mountains. Three questions: where Iwatani and company go next (the mountains), Iwatani's other goal (kill Mutsumi where Kaoru died) and where the rental car is due back (Innsbruck).",
+ "tone_profile": "Dry, analytic first-person reasoning; Jinguji talking himself through a puzzle. Wrong options get a short skeptical aside, the right one a firm conclusion. Urgent at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "reflective",
+   "pacing_hint": "One line each; menu-style prompts before and after the deduction."
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0007",
+   "mood": "tired but sharp",
+   "pacing_hint": "Short declarative recap; the last line trails off into the question."
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0023",
+   "mood": "skeptical",
+   "pacing_hint": "Each wrong option is reasoned away in a few plain sentences; the right one (mountains) is a single confident line."
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0040",
+   "mood": "grim",
+   "pacing_hint": "Motive and method laid out step by step, ending on the car-return question."
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0050",
+   "mood": "urgent",
+   "pacing_hint": "Wrong cities get a groggy shrug; Innsbruck leads to a firm plan for tomorrow morning."
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0063",
+   "mood": "neutral",
+   "pacing_hint": "Notebook picture labels: questions and their options."
+  }
+ ],
+ "invariants": [
+  "Correct answers: they go to the mountains; Iwatani's other goal is to kill Mutsumi; the car is due back in Innsbruck. Wrong: sea, Japan, Fulkia; embezzle the guns, poaching; Salzburg, Obergurgl.",
+  "A European white man brought the handgun in a small suitcase and gave it to Iwatani (per the Bar Damals bartender, on a tip that a gun deal happened there).",
+  "Iwatani is a courier: he receives guns from Eastern Europe in Austria and carries them to the Fulkia border, which lies in the mountains.",
+  "Austria is landlocked, so there is no sea route from here; the guns go into Fulkia overland.",
+  "Kusama and Fujino were found dead from falls in the Austrian mountains, and Shouka was pushed off a mountain too: Iwatani plans to kill Mutsumi in the same situation as Kaoru's death.",
+  "Iwatani's party rented a car today at the rental office Jinguji visited, on a one-way contract (returned at the destination).",
+  "Jinguji was shot at today and is still shaken, which is why he cannot recall the wrong city names clearly.",
+  "Plan: first flight or train out tomorrow morning to Innsbruck, a town ringed by mountains."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual self-address",
+   "register_shift": null,
+   "idiom_or_pun": "俺とした事が = 'for me, of all people' (self-reproach)",
+   "subtext": "He slipped up late in the day (the shooting), yet the day was still productive."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji, with the Bar Damals tip",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タレコミ = a tip-off",
+   "subtext": "The deal itself was reported by an informant; the bartender's account comes after."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "という on 運んでいる = hearsay: this is what Jinguji has learned, not something he saw",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Iwatani and his group",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unfinished sentence: it hands over to the menu question 'what will they do next?'"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: he doubts Iwatani would smuggle guns into Japan himself."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "横流し = diverting goods to sell on the side",
+   "subtext": "Option 'Embezzle the Guns'; the second question about attacking someone like Nirasaki is a rejected alternative."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Iwatani",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "密猟 = poaching",
+   "subtext": "Dismissive: nothing suggests Iwatani poaches."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vague because he is still rattled from being shot at; the wrong cities should feel foggy, not refuted."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Follows the correct answer Innsbruck (the branch label is misleading); a town in the mountains confirms the move toward the peaks."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

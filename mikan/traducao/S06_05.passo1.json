@@ -1,0 +1,98 @@
+{
+ "summary": "Jinguji stands outside his own office building in Shinjuku, out of cigarettes, and reviews the case: Thomas's trail at Venice has gone nowhere, so he turns to Suvichan Sorada, who worked in the Waterfront Development Area. Sorada and his friend Yan were smuggled in by a yakuza broker, which leads him to think of Gouzou Fuurin, boss of the Kanto Meiji-gumi.",
+ "tone_profile": "Jinguji: dry, matter-of-fact noir narration; mild self-mockery about cigarettes and the old building; logical, case-oriented.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "027",
+   "mood": "idle, practical",
+   "pacing_hint": "menu and inventory; short"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "045",
+   "mood": "wry, domestic",
+   "pacing_hint": "short descriptive look-branches"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "055",
+   "mood": "resolute",
+   "pacing_hint": "reasoning chain ends on the name Gouzou Fuurin"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person, past events narrated as his own observations.",
+  "The office is on the second floor of an old building; Youko wants a nicer building, he refuses.",
+  "His private-room window is not visible from the street.",
+  "Thomas's lead at Venice yielded little; next target is Sorada, who worked in the Waterfront Development Area.",
+  "Sorada and Yan entered illegally via a yakuza broker.",
+  "Gouzou Fuurin is the great boss (大親分) of the chivalrous-order group Kanto Meiji-gumi."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has already smoked a whole pack and is out; the thought breaks off."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "たしか = if I remember right",
+   "subtext": "He recalls a spare pack kept at the office."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to move to a better building; he likes the location."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Youko cleans the windows whenever she notices",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spotless glass stands out against the dirty building wall."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders whether Youko is still at the office."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "あの人 = Gouzou Fuurin (named at 055)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頼りにできる = someone he can lean on",
+   "subtext": "The yakuza broker clue points to the one person who can help; name revealed next line."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Gouzou Fuurin",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仁侠組織 = chivalrous-order (yakuza) organization; 大親分 = top boss",
+   "subtext": "『』 brackets mark the name as a title card; render in the same quote style used for titles."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,73 @@
+{
+ "summary": "Kumano, narrating in first person, visits Tsukasa University Hospital as assigned. He gets only a former transplant staffer and learns nothing useful. He suspects Jinguji gave him the dud site and kept the juicy one, then resolves to canvass harder, finds nothing, his instinct stays silent, and he vows to repay Jinguji next time.",
+ "tone_profile": "Kumano first person (washi): jovial self-dramatizing old cop, comic timing, grumbling, sheepish ending.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "dry, official",
+   "pacing_hint": "plain report of the visit"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "018",
+   "mood": "comic suspicion, self-pity, vow",
+   "pacing_hint": "exclamations and trailing dots; ひょほおおおん is a comic wail"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ), NOT Jinguji; he calls Jinguji 神宮寺君.",
+  "Hospital: Tsukasa University Hospital; he spoke to a former transplant staffer through reception.",
+  "Transplants were stopped there half a year ago; former inpatients were moved to other hospitals.",
+  "Nothing about transplants was learned; his cop's instinct (カン) did not fire after long canvassing.",
+  "Line 019 is filler (０１２３４), not text."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "narration (Kumano)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hospital smell of disinfectant, a place where life and death meet."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "おいしいところ = the best part",
+   "subtext": "Suspects Jinguji kept the juicy site for himself (echo of his joke on the phone)."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "してやられた = been outwitted",
+   "subtext": "Admits Jinguji got the better of him."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "comic noise",
+   "register_shift": null,
+   "idiom_or_pun": "ひょほおおおん = a strangled wail, not a word",
+   "subtext": "Self-pitying comic sound."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "melodramatic",
+   "register_shift": null,
+   "idiom_or_pun": "借りを返す = repay the debt",
+   "subtext": "Vows to pay back what he feels he owes Jinguji; mock-heroic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

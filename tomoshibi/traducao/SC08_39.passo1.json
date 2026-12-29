@@ -1,0 +1,54 @@
+{
+ "summary": "A bright Shinjuku shopping area by day: cigarettes, 'day face' vs Kabukicho's night face, a coffee shop whose smell he cannot resist. A menu shows a password.",
+ "tone_profile": "Light, dry, slightly wistful about the coffee.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0044",
+   "mood": "idle",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0059",
+   "mood": "warm, wry",
+   "pacing_hint": "surroundings and coffee shop"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0049-0052 (coffee shop, first state): he has NOT yet had the coffee; the wish 'someday, for sure' is a promise to himself.",
+  "0053-0057 (second state): thanks to Youko's quick thinking he has since drunk the coffee; it was superb; remembering it makes him want another.",
+  "0058: the menu contains a four-letter code. Four-letter code in {c2}…{c0} is a bonus-menu password: copy letter by letter in ASCII capitals, never explain or translate it. He does not know the word and wonders if it is a new kind of coffee: that guess is his own."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "機転 = quick wit/presence of mind",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なになに here = 'but no, not at all', an emphatic denial, not 'let's see'",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "an unspoken vow to come back for that coffee"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

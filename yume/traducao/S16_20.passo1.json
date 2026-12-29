@@ -1,0 +1,229 @@
+{
+ "summary": "In the hospital Kumano tells Jinguji that Yuka was found in Kawashima's flat. Kawashima was dead, stabbed in the abdomen. Yuka, poisoned by an overdose of PCD, survived; a suicide note supposedly in her hand says she made PCD and Kawashima was blackmailing her, so the police treat it as a murder-suicide. She can be treated with the existing PCD supply for about one more week, then dies unless someone who knows the recipe is found. Jinguji doubts it; Kumano asks him to find another explanation. Superintendent Ishizuka warns Jinguji off. They head for the scene.",
+ "tone_profile": "Jinguji narrating: dry, tight, anger held down. Kumano: old, fatherly, gruff, unusually grave and pained, dialect (～おる, ～とる, ～じゃ); Ishizuka: rude, contemptuous, short.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "heavy, silent",
+   "pacing_hint": "long pauses, ellipses are real"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "114",
+   "mood": "grim, informational",
+   "pacing_hint": "Kumano reports in short blocks; 080-112 repeat 046-079 for the second visit"
+  },
+  {
+   "start_line_id": "115",
+   "end_line_id": "135",
+   "mood": "earnest, pained, loyal",
+   "pacing_hint": "steady, builds"
+  },
+  {
+   "start_line_id": "136",
+   "end_line_id": "161",
+   "mood": "tense, humiliating",
+   "pacing_hint": "Ishizuka barks, Jinguji swallows it"
+  },
+  {
+   "start_line_id": "162",
+   "end_line_id": "224",
+   "mood": "suspicious, restrained",
+   "pacing_hint": "short thoughts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kumano is 熊さん (Kuma) to him; Kumano calls him 神宮寺君 (Jinguji) and Miki 美貴ちゃん (Miki).",
+  "Yuka: found alive in Kawashima's own flat (川島吾郎の自宅), showing poisoning symptoms from PCD (中毒症状 = poisoning/overdose symptoms, not withdrawal); saved narrowly, 'a little later and it would have been dangerous'.",
+  "Kawashima: dead when found, a knife in his abdomen was the fatal wound. The landlord found the scene. The suicide note was left by Yuka (永田由香の方), not Kawashima. Reported hearsay: the note says Yuka herself made PCD and that Kawashima was blackmailing her over it. Not yet official: police treat it as a murder-suicide (無理心中).",
+  "Treatment: dose can be lowered gradually; Yuka survives for now; but the recipe is unknown. The PCD that Kawashima and others used lets them treat her for at most about another week. Without the recipe by then, certain death. So someone who knows the recipe has to be found.",
+  "Jinguji met Kawashima while searching for Yuka; Kawashima had feelings for her, which she found a nuisance. Blackmail is news to Jinguji, and Kawashima's mental state makes it hard to believe.",
+  "Kumano's request: help find any explanation other than murder-suicide; police are about to pin both the PCD charge and the killing on Yuka, and he does not want to give up on the Nagata sisters. Jinguji: no one who knows her thinks she did it.",
+  "Ishizuka (Superintendent, from Headquarters, put in charge): hostile to private detectives and tells Jinguji to keep out; Kumano is an Inspector. Jinguji swallows his anger for Kumano's sake.",
+  "Items: 手帳 = Notebook, 携帯電話 = Cell Phone, 手帳の切れ端 = Notebook Scrap. Phones are banned in the hospital. Jinguji and Kumano go to Kawashima's flat; the scene is to be reexamined."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "self-correction",
+   "idiom_or_pun": "いや……",
+   "subtext": "'Or rather…' correcting 'we were silent' to 'no words came'. The ready 'No…' reads as a denial."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano is naturally the short-tempered one of the two (compared with Jinguji); now he must be enduring a lot."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, grave",
+   "register_shift": null,
+   "idiom_or_pun": "中毒症状",
+   "subtext": "'Let me give you the conclusion first.' 中毒 = poisoning/overdose; not 禁断症状 (withdrawal)."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This one': コイツ, he is pointing at or holding up something while talking; then 031 names it: PCD."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "unspecified",
+   "addressee": "Jinguji",
+   "register_level": "bitter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why would anyone have to do something so cruel?' No subject in the original; do not name Yuka, Kawashima or a culprit."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He met Kawashima while looking for Yuka; Kawashima had a thing for Yuka, and she found it a nuisance (迷惑 on Yuka's side, 054)."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "police (impersonal)",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "無理心中",
+   "subtext": "'Not official yet, but it is being treated as a murder-suicide.' Keep the glossary term; the unspoken theory is that Yuka stabbed him and tried to die."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Yuka",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "らしい",
+   "subtext": "Hearsay: 'she seems to have been trying to die from an overdose.' 068 そうだ: the note reportedly says so."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Yuka (in the note)",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The note claims Yuka herself made PCD and that Kawashima blackmailed her for it. Reported, not confirmed; Jinguji will doubt it."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, grave",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Treatment is possible only with the PCD that Kawashima and the others had; it lasts at most another week."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's own line in this branch (he finishes Kumano's thought): the same words as Kumano's 077, but spoken by Jinguji. Not '='."
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I can't make sense of it.' 119: 'If someone arranged this' stays vague: 'someone', no sex."
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": "emotional",
+   "idiom_or_pun": "救えなんだと",
+   "subtext": "'I don't want to give up, saying I could not save Miki and her sister.' Fatherly guilt (he lost a subordinate before). 達 = Miki and her sister Yuka."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's not like you.' In 131, そんな事 = that Yuka did it (made PCD, killed): no one who knows her believes that."
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "Ishizuka (still 'a man')",
+   "addressee": "Kumano",
+   "register_level": "rude, official",
+   "register_shift": null,
+   "idiom_or_pun": "油を売る",
+   "subtext": "'Inspector Kumano, I can't have you wasting time here.' Named only in 140."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Jinguji? This guy?': he has heard of him and is sneering."
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": "very rude",
+   "register_shift": null,
+   "idiom_or_pun": "私立探偵風情",
+   "subtext": "'A mere private detective'; 貴様 in 145 = insulting 'you'."
+  },
+  {
+   "line_id": "170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Now I can easily see (why they would think so)': the case against Yuka (making PCD, murder) looks plausible on paper, but he does not buy it."
+  },
+  {
+   "line_id": "175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That' = the blackmail; Kawashima's addicted mental state makes blackmail hard to believe."
+  },
+  {
+   "line_id": "215",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『話はそれから』 echoes Kumano's 037/039 'We'll talk after that'; Jinguji is bothered by how he said it. Keep the same words."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

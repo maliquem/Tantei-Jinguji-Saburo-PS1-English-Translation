@@ -1,0 +1,58 @@
+{
+ "summary": "Outside the Kanto Meiji-gumi office. Smoking musings about whom he is chasing (Iwatani, not Nirasaki, whose trail is Youko's job; or Boss Gouzou has summoned him), notebook, a choice to go in or not.",
+ "tone_profile": "Brooding, businesslike.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0032",
+   "mood": "wary, determined",
+   "pacing_hint": "musings about priorities, Meiji-gumi's shock; short boxes"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0065",
+   "mood": "neutral",
+   "pacing_hint": "notebook"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0074",
+   "mood": "tense",
+   "pacing_hint": "look texts, choice to enter"
+  }
+ ],
+ "invariants": [
+  "Branches differ about who Jinguji is chasing and whether Gouzou has called him; none depends on another.",
+  "The Meiji-gumi is shaken by the betrayal but holds while Gouzou lives; Mizuno and Soejima are well-trained."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飼い犬に手をかまれる = bitten by one's own dog (betrayed by a trusted subordinate)",
+   "subtext": null
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "while the old man is alive the family will not waver"
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the cold wind feels like Nirasaki's mocking laugh"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

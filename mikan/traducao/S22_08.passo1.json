@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji searches the thugs' office (TV on, someone just left); finds only magazines and an address book probably for illegal betting; the elevator hums, he slips into the kitchenette and hears two young men enter the office.",
+ "tone_profile": "Tense, sweaty-palmed, short sentences; a close call.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "alert",
+   "pacing_hint": "slow description, then variants"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "037",
+   "mood": "hurried, wary",
+   "pacing_hint": "short examine variants"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "054",
+   "mood": "panic then relief",
+   "pacing_hint": "fast, then exhale"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), alone. This room is the Okayasu-gumi office (the Door 2 room), empty at this point; TV left on means someone was here and will return.",
+  "He hides in the kitchenette, not the hallway, and two young men then go into the office.",
+  "The address book is probably used for illegal bookmaking (ノミ行為): not enough evidence against Okayasu-gumi.",
+  "He does not smoke here because someone may return.",
+  "Box 054 differs from 045 only in wording (大きなため息 vs 大きな安堵の息): same event."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "関東明治組の事務所を１回り大きくして近代化したような = like Kanto Meiji-gumi's office, one size bigger and modernised",
+   "subtext": "comparison to the Meiji-gumi office he knows; a textbook yakuza office"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "the wall decor",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "堤灯 = paper lanterns with the gang's name; 組員心得 = the gang's code of conduct for members, brush-written, framed",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ノミ行為 = illegal off-track bookmaking",
+   "subtext": "minor crime, not enough to bring the gang down (役不足 = too small a role)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

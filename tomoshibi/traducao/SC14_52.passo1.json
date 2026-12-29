@@ -1,0 +1,102 @@
+{
+ "summary": "Deduction on Iwatani's past after learning it at Maruoki Trading, where he and Kaoru Yoshioka once worked. Kaoru, his girlfriend, died four or five years ago in a mountain accident (not suicide, not murder) in Austria (not Switzerland, not Japan). Both liked trekking. The companion was a friend of Kaoru's (not Iwatani; Makioka said things might have gone differently if Iwatani had been there), a total beginner who slipped on a small cliff; Kaoru went for help and slipped on the path too. The friend survived; Kaoru died. The friend's nickname is Mucchan (not Ricchan or Sacchan). Her features: tall (not long hair, not glasses). In Iwatani's album, a tall woman's face in a photo beside Kaoru is slashed and scribbled out: Iwatani's feeling toward Mucchan is hatred (a misdirected grudge for Kaoru dying to help her). He probably brought her to Austria already. Who is Mucchan? Candidates: unknown, Yuna Akitsuki, Yoshino Kusama, Mutsumi Ichikawa, Shouka Matsuzawa, Chinatsu Negishi, Masae Yuzawa. Answer: Mutsumi Ichikawa, Shouka's senior at her old club, tall, bright and commanding.",
+ "tone_profile": "Careful, melancholy, then sharp when memory clicks. Wrong branches: short 'I wasn't told that' lines, which warn the player to recall facts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "methodical, sober",
+   "pacing_hint": "Kaoru's death: cause"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0046",
+   "mood": "methodical, sad",
+   "pacing_hint": "the accident: place, companion, the friend's name"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0070",
+   "mood": "grim",
+   "pacing_hint": "the friend's look; the slashed photo; hatred"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0111",
+   "mood": "searching, then sudden recognition",
+   "pacing_hint": "who is Mucchan: seven names; Mutsumi hits"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0144",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: A Mountain Accident; Austria; A Friend of Kaoru's; Mucchan; Is Tall; Hatred; Mutsumi Ichikawa. Wrong: Suicide by Jumping, Murder; Switzerland, Japan; No One, Iwatani, Kaoru's Friend and Iwatani; Ricchan, Sacchan; Has Long Hair, Wears Glasses; Pity, Affection (and Fear in the notebook); Someone Unknown, Yuna Akitsuki, Yoshino Kusama, Shouka Matsuzawa, Chinatsu Negishi, Masae Yuzawa.",
+  "Kaoru died the way Shouka was pushed: a fall in the Austrian mountains.",
+  "Makioka (of Maruoki Trading) said the friend is Iwatani and Kaoru's age; he also said Iwatani, had he been there, might have changed the outcome.",
+  "The face in the album photo was cut and scribbled out by Iwatani himself; he hates Mucchan for Kaoru's death.",
+  "Yuna Akitsuki: Chinatsu's childhood friend in Onomichi; Chinatsu Negishi died three years ago, Nirasaki's girlfriend; Masae Yuzawa: landlady of the building where Sachiko Suda lived (Landlady); none of them is Mucchan.",
+  "Jinguji recognizes Mutsumi as Shouka's senior at her old shop; he still doesn't know of any link with Iwatani and just means to go and hear her out.",
+  "Names are 'Ricchan', 'Sacchan', 'Mucchan' in quotes: they must stay in the same form in options and notebook."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Iwatani and Kaoru",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "在籍した頃の同僚",
+   "subtext": "Kaoru was a colleague at Maruoki Trading when Iwatani worked there."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Kaoru",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "滑落",
+   "subtext": "Fell down a slope while trekking; a fall accident, not a jump."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Kaoru's friend",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "むっちゃん",
+   "subtext": "A nickname; the real name is not known yet. Later it turns out to be a nickname for Mutsumi (むつみ -> むっちゃん)."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The faces in the album were destroyed, so he can't verify; this is a test of memory."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has felt since seeing the album that the defaced woman looked familiar."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silent beat of disbelief at the landlady suggestion; keep a pure ellipsis."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,100 @@
+{
+ "summary": "Deduction scene. Jinguji recaps what the search of Shouka's room turned up and works out her destination. The two room clues are the plug adapter pack and the voltage converter pack (220-240V; SE-type plug). Both fit only Europe and the Middle East. The shop clerk at Times Square gave two hints: the flight is 10+ hours (does not separate them) and the destination is still chilly in late April / early May (Europe, not the Middle East). Branches cover wrong answers (tape, cactus, ticket, coaster, pitcher, calendar, Africa, America, Asia, 3 or 18+ hours, currency/time difference/legends) with 'my memory is off' lines.",
+ "tone_profile": "Jinguji thinking aloud, dry and orderly; when a wrong choice is made the narration is mildly self-scolding ('my memory is shaky'), never comic. Past tense is not used here: this is present-moment reasoning.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "one-line menu prompts"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0025",
+   "mood": "methodical",
+   "pacing_hint": "recap of room clues, then the voltage/plug facts"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0045",
+   "mood": "methodical, slightly doubtful on wrong branches",
+   "pacing_hint": "region choice and the converging answer"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0082",
+   "mood": "methodical",
+   "pacing_hint": "clerk's two hints, then conclusion; wrong branches repeat the 'check memory' wording"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0125",
+   "mood": "neutral",
+   "pacing_hint": "notebook (quadro) labels only"
+  }
+ ],
+ "invariants": [
+  "Correct clues in the room: plug adapter pack + voltage converter pack (not tape, cactus pot, plane ticket, coaster, pitcher, calendar).",
+  "Converter pack: 220-240V regions = Africa, Europe, Middle East. Plug type SE: Europe, Middle East, Asia, Latin America. Both = Europe and Middle East.",
+  "Clerk hint 1: flight over ten hours (Europe and Middle East are both about 10-15 hours, so it does not separate them). Hint 2: climate, still chilly in late April to early May. Answer: Europe.",
+  "The deduction option and notebook label for the same thing must read the same (Plug Adapter Pack, Converter Pack, Time to the Destination, Destination's Climate).",
+  "Wrong-branch wording must not give away the right answer; 0073 (Europe) vs 0074 (Middle East) vs 0080-0082 are alternative conclusions, one per answer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong-answer reaction: he does not recall such an item. A bare '…?' is enough."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plain: overseas-travel converter and plug packs were lying around carelessly (無造作に)."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-check before the deduction proper: 'this is still just confirming the facts; getting it wrong here is hopeless'."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "祥香自身がそれを知っていたとは初耳: it was news to him that Shouka herself knew the flight length (the clerk told him)."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Shouka (quoted via the clerk)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The quoted line is what Shouka said to the clerk: 'at this time of year it can still be chilly there'."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The quoted description of the country is the definition to match: 10+ hours from Japan, still chilly late April to early May. Keep the quote marks as in the original."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

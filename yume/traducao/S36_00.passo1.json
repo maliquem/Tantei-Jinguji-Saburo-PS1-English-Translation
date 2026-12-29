@@ -1,0 +1,104 @@
+{
+ "summary": "Kumano narrates at the Criminal Investigations office, Yodobashi station. Noda is absent and his whereabouts unknown; Kumano worries he has been betrayed. Kobayashi needles him in his rough, friendly way, then takes a phone call and tells him Youko Misono has been found dead at the Kawanaka campsite, cause PCD. Kumano refuses to believe it without seeing for himself and decides to go.",
+ "tone_profile": "Kumano: old-fashioned cop, pompous rhythm that collapses into short worried lines; real pain over Noda and Youko. Kobayashi: loud, vulgar, friendly; kind under the bark. The phone-call report is flat, no jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "045",
+   "mood": "heavy, distracted",
+   "pacing_hint": "menu looks with Kobayashi's teasing; Noda's absence"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "075",
+   "mood": "blunt, then shaken",
+   "pacing_hint": "Kobayashi on the phone; then 'be calm' and the news"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "096",
+   "mood": "restless",
+   "pacing_hint": "short thoughts; mustache habit"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "138",
+   "mood": "denial",
+   "pacing_hint": "police notebook; choices of where to go; Kumano refuses to believe"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ). Noda has not shown up and no one knows where he is; Kumano wonders if he was betrayed by Noda, without naming any crime.",
+  "Kobayashi tells Kumano: Youko Misono, 'that Jinguji's assistant', was found dead at the Lake Kawanaka campsite; cause PCD; Kumano says he will not believe it until he sees it himself.",
+  "Kobayashi calls Kumano 'Kuma'; Kumano calls him Kobayashi. Kobayashi says 'Jinguji' bare.",
+  "The 'meeting' (ミーティング) is the station meeting about to begin.",
+  "Kumano fiddles with his proud mustache as a tic.",
+  "Kobayashi's phone is the station line: 'Yodobashi Police Station, Criminal Investigations'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こいつ = Kobayashi; Kumano knows the rough talk hides concern."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "柄でもねえ = 'not like you'",
+   "subtext": "Teasing about Kumano staring out the window."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "裏切られた = was betrayed",
+   "subtext": "Kumano's feeling, with no explanation; do not hint at the reason."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "rough",
+   "register_shift": "from joking to a hushed 'listen calmly'",
+   "idiom_or_pun": null,
+   "subtext": "神宮寺んとこの助手 = 'Jinguji's assistant'."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": "んだとよ = 'so they say'",
+   "subtext": "Reporting a phone message, not his own view."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Kumano",
+   "addressee": "Kobayashi",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Until I see it myself I can't believe a thing like that.'"
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Kumano",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders what that phone call was; the reader has just heard it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

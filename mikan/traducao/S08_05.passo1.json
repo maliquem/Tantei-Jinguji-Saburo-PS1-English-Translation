@@ -1,0 +1,97 @@
+{
+ "summary": "Narrator: Youko (watashi). Back at the office she learns that Ikegami has died; Yono, brought by the Boss, brings the news. The Boss shows Yono the envelope; Yono confirms Ikegami's handwriting. Youko puts off telling them about the necklace.",
+ "tone_profile": "Youko: shaken, subdued grief, polite; numbness before the tears.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "stunned",
+   "pacing_hint": "slow, short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "030",
+   "mood": "grieving, quiet",
+   "pacing_hint": "slow, trailing off"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "036",
+   "mood": "resolve, sorrow",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; she says 'Mr. Ikegami', 'Mr. Yono', 'Boss'.",
+  "Ikegami died; Yono was present at his death.",
+  "Yono and Jinguji were investigating the Okayasu-gumi at the same time without knowing.",
+  "Ikegami's airmail to the Boss arrives (an envelope), and it ends up being his last belongings; Yono recognizes the handwriting.",
+  "Youko decides to leave the necklace for later."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Ikegami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Blunt, shock: Ikegami died."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Boss brought Yono; she does not know him yet."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono was independently investigating Okayasu-gumi at the same time as the Boss."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Youko",
+   "addressee": "Boss",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sealed letter (封書) she hands over is the one from Ikegami."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The airmail (エアメール) addressed to the Boss from Ikegami."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "polite but warm",
+   "register_shift": "polite 'you' to a younger man he has just met",
+   "idiom_or_pun": null,
+   "subtext": "Offers to help; his current case must be wrapped up first."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Will contact him as soon as he learns anything new."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

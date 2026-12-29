@@ -1,0 +1,61 @@
+{
+ "summary": "The Vienna city park: statues of Johann Strauss, Bruckner and Schubert, a flower bed, the Wien river, and faded graffiti on the path. Jinguji enjoys the music-capital calm and thinks of Shinjuku Central Park and of Masataka.",
+ "tone_profile": "Dry, calm, appreciative; short travelogue with wry smoking lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "calm, wry",
+   "pacing_hint": "smoking asides; the elegant park"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0047",
+   "mood": "reflective",
+   "pacing_hint": "park, river, statues; Shinjuku Central Park"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0053",
+   "mood": "observational",
+   "pacing_hint": "flower bed; graffiti"
+  }
+ ],
+ "invariants": [
+  "Place: the city park of Vienna ('the city park'), with a Strauss statue; statues of Bruckner and Schubert nearby; the Wien River crosses the park.",
+  "Masataka played classical music, so the statues might move him.",
+  "0053: faint graffiti on the path reads AUST in {c2}..{c0}, the rest worn away; Jinguji guesses someone meant AUSTRIA. Copy exactly.",
+  "He recalls Shinjuku Central Park: different scenery, same gentle trees.",
+  "He cannot buy cigarettes in the park."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0053",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "AUST is a bonus-menu password; keep the guess at AUSTRIA as plain text."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka had classical training (flute); he'd be moved."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even someone like me' = self-deprecating: not a classical fan, only knows the name from an old CD."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

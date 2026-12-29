@@ -1,0 +1,118 @@
+{
+ "summary": "At Center Gai the Shibuya youths who informed Kumano greet him; they say they saw the man again, now with another man in a nearby alley. Comic haggling over a reward (a cash envelope vs a beef bowl), then they lead the way.",
+ "tone_profile": "Teenage slang (cheerful, rude, funny) against Kumano's amiable patter; real urgency underneath.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "bright, noisy",
+   "pacing_hint": "greetings, scanning the crowd"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "014",
+   "mood": "excited",
+   "pacing_hint": "youth babble"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "028",
+   "mood": "comic",
+   "pacing_hint": "reward banter, ends on 'show me the way'"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "053",
+   "mood": "dry",
+   "pacing_hint": "mustache and notebook"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "059",
+   "mood": "firm",
+   "pacing_hint": "short; hunch"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "The youths speak casual slangy 1998 Shibuya talk; several speak (girl 025 アタシ, boy 026 俺達).",
+  "The 'tall man' (背の高い男) is the dealer; the photo Kumano showed them earlier was of the missing woman.",
+  "They saw the tall man with the woman earlier, and now again with another man (017).",
+  "Dealer is unnamed here (Murooka is named in S12_16 only)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Youths",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Look at the cops with curiosity."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Youths",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "トレンデー = 'trendy' (dated 90s loanword)",
+   "subtext": "Kumano wonders if cops are trendy to them."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why so many people at this hour (daytime)."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youth",
+   "addressee": "Kumano",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一緒にいた男 = the man who was with her (the woman in the photo)."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youth",
+   "addressee": "Kumano",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今度は = this time, with a man (before: with the woman)."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Youth",
+   "addressee": "friends",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": "アレ…金一封 = they forget the word 'kin'ippuu' (cash award envelope)",
+   "subtext": "Comic: they want a reward."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "youths",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "牛丼 = beef bowl",
+   "subtext": "Cheap-meal reward; keep the joke."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『背の高い男』 = quoted nickname; keep it 'tall man' in quotes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

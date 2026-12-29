@@ -1,0 +1,53 @@
+{
+ "summary": "Kabukicho entertainment district in the early morning: shutters down, signs asleep, calm before the night. Jinguji watches the crowd and finds some calm, but chides himself for wasting time.",
+ "tone_profile": "Jinguji dry noir; Kabukicho by day: still, a little tender.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "quiet, reflective",
+   "pacing_hint": "slow images"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "082",
+   "mood": "restless",
+   "pacing_hint": "cigarette beats, choices"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense; 'Shinjuku by day and by night' is a leitmotif.",
+  "Early morning, most shops still shuttered.",
+  "Do not reveal or hint at anything about the woman or Oomori."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'something like an awareness of being alive that is born only in this crowd': he likes it"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "the adult-entertainment businesses",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "風俗店 = sex-industry establishments",
+   "subtext": "don't soften to 'restaurants' or 'bars'; plain but not sensational"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he would normally stand and think here; now every minute counts"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

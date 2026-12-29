@@ -1,0 +1,102 @@
+{
+ "summary": "Character files of Shinji Seki (Heaven's Door barker, ex-Shibuya host) and Masae Yuzawa (landlady of Corpo Midori).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0025",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Shinji Seki: 48, Sep 6, type B, Heaven's Door staff. Masae Yuzawa: 49, May 27, type A, landlady of Corpo Midori.",
+  "Seki: 25 years in Kabukicho; formerly a popular host in Shibuya with over ten regulars; fought the yakuza backing one regular and was hit with a beer bottle (12 stitches, a bald patch); quit hosting with zero savings after gambling it all; drifted to Shinjuku and became a barker, now called the demon of barkers; still single, fed up with women; always hides the scar under a hat and hates taking it off in public.",
+  "Yuzawa: wife of an Okubo landowner who runs apartments and parking lots; unbothered by vacancies; took up gardening, vice-president of the 'Flower and Soil Club'; worried that her 24-year-old daughter has no husband; her son graduated this year and is jobless."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Seki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "呼び込み: the glossary calls this man a barker"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Seki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "顔はともかく: 'looks aside', mild self-deprecating dig at him"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Seki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "指名の客: customers who requested him by name; one regular had a yakuza backer"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Seki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "呼び込みの鬼: demon of barkers, a grudging honorific",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Yuzawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "コーポみどり大家 = Corpo Midori landlady"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Yuzawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "悠悠自適: living comfortably at ease"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Yuzawa's son",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "就職浪人: graduated without a job, drifting"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,76 @@
+{
+ "summary": "Kumano alone in the empty interrogation room after Miura's death, blaming himself; he thinks of drugs, the dealer still on the run, and picks where to go next.",
+ "tone_profile": "Quiet, heavy, self-reproaching. No jokes except the habitual mustache gesture. Short broken lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "guilty, hollow",
+   "pacing_hint": "slow, trailing off, long pauses"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "033",
+   "mood": "dry",
+   "pacing_hint": "notebook items, short"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "041",
+   "mood": "bitter, stalled",
+   "pacing_hint": "slow; the lead is cut"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "050",
+   "mood": "weary",
+   "pacing_hint": "short; leaving because staying hurts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "Scene is after Miura (customer arrested 18 April) died in custody; Kumano thinks he could have prevented it by taking Miura's condition seriously.",
+  "The dealer Murooka is still at large; the Polaroid came from a youngster in Shibuya.",
+  "Do not explain why Miura died; the text does not.",
+  "Leaving the room is because staying is painful (ここにおるのは辛い)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": "Miura (dead)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaks to the dead man; apology."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もっと深刻にとらえていれば = if I had taken it more seriously (counterfactual)",
+   "subtext": "異変 = the change in Miura's condition; say no more than 'change'/'something wrong'."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": "self/rhetorical",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手を染める = get mixed up in (mild reproach)",
+   "subtext": "General: young people and drugs, Miura included."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捜査の糸も切れてしまった = the thread of the Murooka lead is cut",
+   "subtext": "Miura was the way to Murooka."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

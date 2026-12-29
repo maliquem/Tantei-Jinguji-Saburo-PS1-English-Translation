@@ -1,0 +1,117 @@
+{
+ "summary": "Kumano and Noda reach Shibuya and head for the Center Gai meeting point. Kumano reads the crowd and Noda, and the two exchange a few cool words about why the missing youths come to this city and to drugs.",
+ "tone_profile": "Grumbling comedy about youth; Noda formal, closed; Kumano fatherly under it.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "brisk",
+   "pacing_hint": "one order, one clipped reply"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "014",
+   "mood": "wry",
+   "pacing_hint": "observations, comic scorn"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "030",
+   "mood": "reserved",
+   "pacing_hint": "Kumano probes, Noda deflects"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "050",
+   "mood": "dry",
+   "pacing_hint": "notebook items"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "058",
+   "mood": "purposeful",
+   "pacing_hint": "short; ends on the rendezvous"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "Meeting is with informants at the Center Gai entrance (the youths).",
+  "Noda answers Kumano evasively (022-023) and says 'serious?' (055) when Shinjuku is picked (going back).",
+  "Noda's 018 and 019 are one sentence split across two boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "orders",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "待ち合わせは = our meeting (with the informants) is at…"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Noda is like young Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano sees himself in Noda's zeal."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一体何時だと思っとるんだ = rhetorical 'what time do they think it is?'",
+   "subtext": "Daytime; the young should be at school or work."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝めなくなる = no longer be able to see (sky)",
+   "subtext": "Sooner or later no sky in the city."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どこからどこが空なんだか = where does the sky even begin?",
+   "subtext": null
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": "continues into 019",
+   "idiom_or_pun": null,
+   "subtext": "The missing youths sought something in this city, 'and in drugs'."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さあ… / どうでしょう… = noncommittal, avoids an opinion."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, pointed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Are you serious, after we came all this way?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

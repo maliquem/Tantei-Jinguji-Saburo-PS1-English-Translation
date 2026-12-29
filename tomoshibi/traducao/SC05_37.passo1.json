@@ -1,0 +1,132 @@
+{
+ "summary": "Daytime on a small, neat shopping street with a popular coffee shop. Jinguji finds Mizuno slightly out of place among the shops, or finds him gone. Smoking lines carry his thoughts on gun smuggling, a European broker, Yodobashi forensics and Nirasaki; Mizuno offers his men Soejima and Shima, and chats about a buddy's puppy and Reversi.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Mizuno: blunt, hearty, western-Japan lilt, warm; Jinguji relaxed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0073",
+   "mood": "dry, planning",
+   "pacing_hint": "short lines, branch by branch"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0094",
+   "mood": "plain",
+   "pacing_hint": "menu / light observation"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0193",
+   "mood": "warm, chatty",
+   "pacing_hint": "Mizuno's easy patter; Jinguji drops a short question"
+  }
+ ],
+ "invariants": [
+  "Mizuno's men: Soejima (steady for his age) and Shima (a lunkhead who can't bend); both hang around Kabukicho or the East Exit; Jinguji may use them freely.",
+  "Jinguji suspects a link between Nirasaki and the gun smuggling and decides to bet on that hunch; later that night another case will trouble him (do not say what).",
+  "Mizuno's buddy (ツレ, gender-neutral) has a new puppy and they play Reversi: keep 'buddy' as already used.",
+  "Marlboro is bought at a nearby shop."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "異質 = Mizuno looks slightly out of place among the neat shops"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he'll have Youko's coffee back at the office"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "流す = circulate; 影で = in the shadows",
+   "subtext": null
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "forensics on the seized guns are due; Yodobashi station"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the broker may be from Eastern Europe or the guns may come from there"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "foreshadowing: another case will trouble him that night; no detail"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "hearty, western dialect",
+   "register_shift": null,
+   "idiom_or_pun": "ちう = という; 〜けぇ / つかあさい = Okayama-style endings",
+   "subtext": null
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボンクラ = lunkhead, dim",
+   "subtext": "融通の聞かない = can't bend, rigid"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ツレ = buddy / companion: keep neutral and match existing 'buddy'",
+   "subtext": null
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仔犬様様 = thanks to the puppy; the puppy is the hero of the house",
+   "subtext": null
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he suspects he already told this; do not drop the question"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

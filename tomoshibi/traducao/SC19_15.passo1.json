@@ -1,0 +1,52 @@
+{
+ "summary": "Kumano, pretending to be tired, asks whether the player wants to quit for today; he cheers if they keep trying and says he will wait if they stop.",
+ "tone_profile": "Tired-old-man comedy, then warm encouragement.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "weary, coaxing",
+   "pacing_hint": "sigh, hum, offer to stop"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0010",
+   "mood": "warm",
+   "pacing_hint": "two short replies"
+  }
+ ],
+ "invariants": [
+  "He proposes stopping for today; the pre-filled choice '…I'll Do That.' means 'I'll stop', so his question must read as an offer to quit, answerable by 'I'll do that'.",
+  "Keep Trying! leads to cheering; the stop choice leads to 'I'll be waiting for you any time'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ルールールールルルー",
+   "subtext": "Wordless sighing hum that opens the scene; keep it as sound, not words."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'君もそうだろ？' = you must be tired too (an excuse to quit)."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'その言葉を待っておった' = those are the words I was waiting for."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji wakes in his private room (morning, or just goes in), smokes and heads for the office. At the desk he finds a direct-mail piece pitching an investment scheme; the company and product names are four-letter codes.",
+ "tone_profile": "Private, dry, sleepy; wry about junk mail.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0063",
+   "mood": "sleepy, wry",
+   "pacing_hint": "short smoking boxes, self-scolding about wasting time"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0102",
+   "mood": "comic, suspicious",
+   "pacing_hint": "mail contents read out in order"
+  }
+ ],
+ "invariants": [
+  "{c2}RKTI{c0} (the sender) and {c2}SMTM{c0} (the product): four capital letters each, copy them letter by letter, never explain or translate. The mail promises tenfold assets in three years and never says what RKTI is.",
+  "The mail is a scam pitch, and Jinguji thinks so."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "cigarette smoke",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紫色の煙 = purple-tinged smoke",
+   "subtext": "A wry, almost medical description of the smoke waking his cells."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足が鈍る = legs slowing down",
+   "subtext": "Annoyed at himself for lingering."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "the direct mail",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しがない探偵 = humble, small-time detective",
+   "subtext": "Self-mocking: do they think a poor detective has money to invest?"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "the mail",
+   "addressee": null,
+   "register_level": "ad copy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quoted copy, keep the sales-pitch tone, quotes as given. 0098 and 0099 continue it; keep SMTM in color."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

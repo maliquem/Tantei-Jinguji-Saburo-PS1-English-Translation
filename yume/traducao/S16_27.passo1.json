@@ -1,0 +1,103 @@
+{
+ "summary": "In Kabukicho, Jinguji picks out a club barker (the menu calls him 'Clerk') who has been standing here a while and shows him the photo. Depending on visits, the barker is annoyed, finally says Murooka went by toward the back alley. Jinguji follows, smiling at the thought of facing Murooka.",
+ "tone_profile": "Jinguji: terse, driven, a little grimly amused at the end. Barker: young, curt, slangy, bored or annoyed; Jinguji polite but plain.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "071",
+   "mood": "scanning, hopeful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "099",
+   "mood": "awkward questioning of an irritated barker",
+   "pacing_hint": "clipped exchanges; the barker answers in a few words"
+  },
+  {
+   "start_line_id": "100",
+   "end_line_id": "162",
+   "mood": "urgent",
+   "pacing_hint": "cigarette and item boxes"
+  },
+  {
+   "start_line_id": "163",
+   "end_line_id": "186",
+   "mood": "determined, cold smile",
+   "pacing_hint": "183-186 build to the closing beat"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The barker is male, unnamed; he has seen Murooka pass 'just now' toward the back alley (092-096, 156-157).",
+  "Jinguji's stakes: Yuka's life (105) and getting the PCD method out of Murooka (108).",
+  "The man on the right in the photo is Murooka; the barker is shown the photo, not told the name.",
+  "At the end Jinguji is smiling despite the danger (186)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "呼び込み = barker/tout for a bar or club",
+   "subtext": "The menu fixes 店員 as 'Clerk', but in narration he is a street barker."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "the barker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「またかよ」 = 'Again?'",
+   "subtext": null
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "the barker",
+   "addressee": "Jinguji",
+   "register_level": "casual, mildly rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Oh, you're that guy from before…'"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "the barker",
+   "addressee": "Jinguji",
+   "register_level": "casual youth slang (なんスか, ヨ)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Curt; keep him young and bored."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "the barker",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そういや……通った = 'Now that you mention it… he went by'",
+   "subtext": "Grudging."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "製法 = how it is made (recipe/method)",
+   "subtext": "He wants Murooka to tell him how PCD is made or sourced."
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": "Jinguji",
+   "addressee": "the barker",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "すまない = apology that doubles as thanks",
+   "subtext": "'Sorry to bother you / thanks.' The barker's 別に means 'No big deal'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

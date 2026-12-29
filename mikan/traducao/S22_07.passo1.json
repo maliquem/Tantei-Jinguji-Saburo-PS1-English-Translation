@@ -1,0 +1,92 @@
+{
+ "summary": "Jinguji searches the President's Office: finds a magnetic key in the sculpture's wooden base, opens the locked desk with the wire, and finds the real clue on the back of the portrait (a single character, 枝) and a false one in the top drawer (a slip reading 阿部, Abe); the other drawers hold only OWI business papers.",
+ "tone_profile": "Dry, careful search; a spike of excitement at the hidden compartment and the character; puzzlement at the clues.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "calm, observant",
+   "pacing_hint": "slow description"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "044",
+   "mood": "procedural",
+   "pacing_hint": "short variants by game state"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "053",
+   "mood": "tense, then pleased",
+   "pacing_hint": "stepwise discovery, heartbeat at 050"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "064",
+   "mood": "curious, puzzled",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "084",
+   "mood": "dry, disappointed",
+   "pacing_hint": "short examine variants"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), alone.",
+  "Magnetic key is found in a wooden box inside the sculpture's base (not in the desk); it does not fit the desk lock, which he picks with the wire.",
+  "The back of the portrait frame has one scribbled kanji, 『枝』 (read eda, 'branch'); 062 ends with no period in the original, then 063 is just the character, 064 his puzzled question. The single character is the REAL clue for the safe code E-D-A. Do not expand it into letters.",
+  "The slip in the top drawer reads 『阿部』 (Abe); it is a false clue. Jinguji does not recognise the name.",
+  "He relocks the desk so nobody would notice anyone had been there (034, 037).",
+  "Documents show OWI's import of goods from Murson and tax declarations: nothing suspicious."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "062",
+   "resolved_subject": "the back of the portrait frame",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "漢字１文字 = one kanji",
+   "subtext": "the clue must be a single character the player can read as 'eda' / branch"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "枝 = eda = branch (E-D-A)",
+   "subtext": "the reading eda gives letters E, D, A, the safe code in S22_10"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "えだ？ 木の枝 = eda? a tree branch?",
+   "subtext": "he reads it aloud but does not yet get the code"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『阿部』 = Abe",
+   "subtext": "false clue name"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "puts the key in his pocket and restores the box and sculpture exactly"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

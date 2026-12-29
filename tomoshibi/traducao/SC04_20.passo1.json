@@ -1,0 +1,296 @@
+{
+ "summary": "Daytime visit to Bar Kasumi before opening. Manami (cleaning) and Kasumi chat with Jinguji: cigarettes from under the counter, Kasumi worrying about his meals, Manami asking which sister is his type, a promise to treat Manami to a meal, the kept bottle, and the exits.",
+ "tone_profile": "Warm, light banter: Manami loud and teasing, Kasumi gentle and caring, Jinguji dry, a little sheepish.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0069",
+   "mood": "easy, a little apologetic",
+   "pacing_hint": "short lines, smoke narration"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0176",
+   "mood": "caring with Kasumi; teasing and sulking with Manami",
+   "pacing_hint": "quick banter; silence at 0159 and 0163"
+  },
+  {
+   "start_line_id": "0177",
+   "end_line_id": "0678",
+   "mood": "relaxed small talk; light farewell",
+   "pacing_hint": "short, with a comic cut-off at 0674"
+  }
+ ],
+ "invariants": [
+  "Manami says plain 'Jinguji' and calls Kasumi 'Sis'; Kasumi says 'Mr. Jinguji'; Jinguji calls them Manami and Kasumi.",
+  "The bar is not open yet (準備中): Manami was cleaning; Jinguji knows it is a nuisance to come at this hour.",
+  "Manami asks which sister is his type and refuses 'both'; he dodges. Kasumi arrives and misreads the sulking. Manami forgives him if he treats her to a meal sometime; he agrees (0165-0171). This promise returns at the exit (0668-0673); Kasumi does not know about it.",
+  "Jinguji says he has an investigation today (0096); he does not give details.",
+  "Manami is Kasumi's younger sister (Manami Amanuma); the narration lines for her are fixed.",
+  "0678 repeats the stool-glued-to-the-backside joke of SC04_15/0902; keep the same wording for the same joke."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Manami",
+   "addressee": "customer (she does not yet see who)",
+   "register_level": "polite to customers",
+   "register_shift": "switches to casual at 0001 when she recognizes him",
+   "idiom_or_pun": "準備中 = getting ready, not open",
+   "subtext": "She starts the stock apology before she notices who it is."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "何でもいいや = whatever the reason",
+   "subtext": "She does not care why he came; just sit."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "無意識に足がここに向いてしまう = my feet bring me here without thinking",
+   "subtext": "Self-mockery: he knows it is a bother but keeps coming."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "俺は何様なんだろうな = who do I think I am",
+   "subtext": "Wry self-reproach for dropping in on a closed bar and smoking."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "野暮ったい = unpolished, a bit of a bumpkin",
+   "subtext": "He calls himself an uncouth man; Kasumi is kind to him all the same."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi, back from shopping, suspects Manami was rude to him; he waves it off. Keep Manami as the subject of 失礼."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'I get by on convenience-store food'; not 'for now'."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "気が引ける = feel guilty or awkward about receiving so much care",
+   "subtext": "He appreciates her care but feels it is more than he deserves."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "気が気でない = be worried sick",
+   "subtext": "A direct, tender statement of concern; he answers lightly (大袈裟)."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I really mean it, though…': hurt that he laughed it off."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "調査 = investigation/job",
+   "subtext": "He has work to do today and cannot linger; he says no more."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If you feel bad, keep me company while I talk.' He begs off jokingly (0118)."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "意地悪 = mean/teasing",
+   "subtext": "Banter: 'You're just as mean as ever.'"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん = Sis",
+   "subtext": "Teasing that he came to see Kasumi; his denial is 'that's not what I meant'; her 0128 'either way is fine' has a hint of pique."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ずばり聞きます = I'll ask straight out; タイプ = type",
+   "subtext": "Which of the two sisters is his type; he is startled (0133)."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Both' is not allowed; she demands he pick one."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "casual, sulky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Blames Kasumi's bad timing for interrupting her question."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi asks what Manami is angry about; Jinguji says it is nothing."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "polite です",
+   "register_shift": "from casual to です/ます as a cold sulk",
+   "idiom_or_pun": null,
+   "subtext": "'Fine, forget it!' with stiff politeness as a sign of anger. English can use a clipped, formal tone."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "助かったな",
+   "subtext": "Relief that the question was dropped."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "今度 = sometime soon",
+   "subtext": "Asks him to treat her to a meal; this is the price for letting it go."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, playful",
+   "register_shift": null,
+   "idiom_or_pun": "許したげる = I'll forgive you (cute contraction)",
+   "subtext": "A teasing deal, not a real grudge."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "好き嫌いはない = no likes or dislikes in particular",
+   "subtext": "A flat answer; Manami finds it dull (0175)."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "キープ = a kept bottle (bottle he paid for and left at the bar)",
+   "subtext": "It is his own bottle waiting for him: not drinking it is a waste."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "開けてもらう = have the bottle opened",
+   "subtext": "He asks which of the two sisters should open it."
+  },
+  {
+   "line_id": "0661",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If it's work, can't be helped, but you'd better come back.' Not literally 'can't be helped'."
+  },
+  {
+   "line_id": "0668",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reminder of the meal promise; Kasumi's 0670-0673 questions are about it."
+  },
+  {
+   "line_id": "0674",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "scolding",
+   "register_shift": null,
+   "idiom_or_pun": "そういう口の… (cut off)",
+   "subtext": "She starts to scold Manami for her way of talking and is cut off by Jinguji's goodbye."
+  },
+  {
+   "line_id": "0678",
+   "resolved_subject": "Jinguji's backside",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "腰とスツールがくっついてしまった",
+   "subtext": "Same joke as SC04_15/0902; use the same image."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

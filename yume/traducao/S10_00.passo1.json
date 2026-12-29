@@ -1,0 +1,172 @@
+{
+ "summary": "Youko narrates, back at the agency without the boss. Yuka is missing and Miki, her little sister, turns up asking to help with the search. Youko wavers (choices: think it over / agree / refuse), then takes Miki along to find the boss at Bun'ei University and to research the PCD memo. Also lookable objects (Miki, desk, bookshelf with a failed PCD dictionary search), hair-brushing worry thoughts, notebook/cell phone, and the destination menu.",
+ "tone_profile": "Youko's warm, hesitant inner voice: gentle, self-questioning, protective of Miki, anxious about Yuka but trying to stay practical. Miki is bright, earnest and a little breathless, switching between polite and casual with Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "worried recap, then a pause back at the office",
+   "pacing_hint": "short, plain recap"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "044",
+   "mood": "tender observation of Miki; distracted over paperwork",
+   "pacing_hint": "slow, reflective"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "074",
+   "mood": "futile search for PCD in reference books",
+   "pacing_hint": "light, small deflation at the end"
+  },
+  {
+   "start_line_id": "075",
+   "end_line_id": "134",
+   "mood": "Miki's plea, Youko's dilemma, warmth when she agrees",
+   "pacing_hint": "quick rapid-fire dialogue, then softening"
+  },
+  {
+   "start_line_id": "135",
+   "end_line_id": "182",
+   "mood": "private worry and resolve while brushing back her hair",
+   "pacing_hint": "short thought beats"
+  },
+  {
+   "start_line_id": "183",
+   "end_line_id": "218",
+   "mood": "neutral menu text",
+   "pacing_hint": "terse"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (first person). 先生 = Jinguji: 'the boss' in narration, 'Boss' only if she addresses him. He is absent in this block.",
+  "Miki is Yuka's younger sister, calls Youko 'Youko' and Jinguji 'Mr. Jinguji'. Youko calls her 'Miki' and Yuka 'Yuka'.",
+  "Miki told Youko that Yuka was missing, only three days after Youko met Yuka again. The boss searched Yuka's room and found only the memo reading PCD; the next morning he went to Bun'ei University. Youko and Miki have not seen him yet.",
+  "PCD stays as three bare letters, meaning unknown. Nothing in the dictionaries; only PCB (polychlorinated biphenyl) exists. The boss owns no specialist chemistry books.",
+  "Miki's taking part is not yet approved by the boss: Youko will ask him (agree branch), or only wants Miki along for the research (case 3/5). Refuse branch: Miki digs in and says she will stay there until Youko says yes.",
+  "Boxes from different branches (case n/m, choices) are not read in sequence. Choices are 'think it over', 'agree', 'refuse' (short labels).",
+  "Youko's reason for leaving the office: she can't concentrate on paperwork and secretly wants to look into the memo's word herself, regardless of meeting the boss; she believes the research is not dangerous.",
+  "Yuka's own phrase for Miki, quoted in line 025: a spoiled, childish little sister."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Miki phoned or contacted Youko (the original does not say how)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep 'contacted', do not pick phone or visit."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko and Yuka had met again after a long gap",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The three days run from that meeting to the disappearance report. Do not turn it into 'three days missing'."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Yuka's own words about Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『』 = quoting Yuka's teasing term; Miki can only be that childish sister while Yuka exists, i.e. she misses her."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Youko searching the dictionary",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "PCB / polychlorinated biphenyl is a real entry; PCD is not",
+   "subtext": "Real chemical, keep PCB; the near-miss is the point."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "さすがの先生も = even the boss",
+   "subtext": "Affectionate, slightly teasing about the boss."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, breathless",
+   "register_shift": "lines 083-088 run on without letting Youko answer",
+   "idiom_or_pun": null,
+   "subtext": "She says she has nothing to do but time (a student with exams failed): her need to act is emotional, not logical."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite to Miki; humble toward the boss (下されば)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She promises only to ask; the decision is the boss's."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "sulky, casual",
+   "register_shift": "drops polite endings, returns to polite at 106",
+   "idiom_or_pun": null,
+   "subtext": "Childish stubbornness; line 107 narration confirms she dug in."
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She offers to wait for Mr. Jinguji so as not to pull Youko from her work; she saw Youko working at the desk earlier."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The memo's word' = PCD. She admits she wanted to go out anyway, partly to ease Miki's restlessness."
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual, shy",
+   "register_shift": "from honest confession to relief and embarrassed laugh",
+   "idiom_or_pun": "エヘへ = sheepish laugh",
+   "subtext": "Keep the shyness; 127 'thank you' is quiet and heartfelt, 128 Youko's answer is light."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "負けたわ = I give in",
+   "subtext": "Agreement given; her next thought is to keep Miki from troubling the boss."
+  },
+  {
+   "line_id": "167",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Scold her when she comes back' = affectionate, hopeful that Yuka returns."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

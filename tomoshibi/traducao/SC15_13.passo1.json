@@ -1,0 +1,363 @@
+{
+ "summary": "At the office the morning after the knife attack, Jinguji has Masataka go over what happened. Masataka was attacked in the restroom near the East Exit ticket gate of JR Shinjuku Station at about 9:30-10 pm, after seeing Shouka off, by a thuggish young man with something like a knife. He ran through the Alta area, the underpass by Yakitori Alley (South Exit), the Great Guard, the Ichibangai arch and Kabukicho's back alleys to the office. Menu-driven: Observe, Ask, Scare, Small Talk, Pat Shoulder, Smoke, Praise, End Interview.",
+ "tone_profile": "Masataka: breathless, sloppy-polite, apologetic, rattled. Jinguji: calm, firm, paternal, steadying him; narration dry and concerned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "concerned",
+   "pacing_hint": "start; Observe (three states of Masataka's nerves)"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0075",
+   "mood": "tense, halting",
+   "pacing_hint": "Ask: the whole account, then details: place, time, attacker, scene, witnesses, route, motive"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0105",
+   "mood": "pressure then reassurance",
+   "pacing_hint": "Scare, Small Talk, Pat Shoulder: tools to steer his mood"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0128",
+   "mood": "wry, softening",
+   "pacing_hint": "Smoke lines; Praise"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0139",
+   "mood": "closing, comic",
+   "pacing_hint": "End Interview; Masataka insists there is more"
+  }
+ ],
+ "invariants": [
+  "The attack happened last night in the men's room next to the East Exit ticket gate of JR Shinjuku Station, around 9:30 to 10 pm, after Masataka had taken Shouka home and wandered alone. Nobody else was in the restroom; all stall doors were open and he checked when he entered.",
+  "Attacker: a young, rough-looking punk (チンピラ風). Masataka thinks he did not know him but is unsure. He saw something shiny, then a knife-like object. He ran without being caught; the man chased him far.",
+  "Escape route as Masataka lists it: in front of Alta, the underpass, the Great Guard, the Ichibangai arch, a Kabukicho back alley, then the office. In the vague branch he only says he ran around the station and passed Alta and Kabukicho.",
+  "The underpass is the one entered at the side of Yakitori Alley on the South Exit side; he nearly ran into a homeless man there who may remember them. He also thinks a station worker came to see about the noise.",
+  "Masataka has no idea why anyone would attack him; he thought about it all night. He believes the attacker had already lost him when he reached the office area and did not see him enter.",
+  "Masataka says in 0016 he has little stamina; Jinguji's praise in 0119 that he has surprising stamina is Jinguji's flattery, not a contradiction.",
+  "'Last time's wound' (0090) refers to the earlier injury from the evening he first came to the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: he must calm Masataka and let him recall slowly; last night he was too excited."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Someone tried to kill him; no wonder.' Narration, sympathetic."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "plain imperative, お前",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Order to explain again in sequence; blunt but not harsh."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "用を足す = to relieve oneself (polite euphemism).",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Something shiny (a blade) caught his eye; 'えっと思った' = a startled 'huh?' moment before the man rushed him."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'何だっ' is a typo of 何だ; the thought is 'What the...?'"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナイフみたいなもん = 'something like a knife'; he is not sure it was a knife.",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lacks stamina, thought he was done for."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He only thought of fleeing to Jinguji."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Anxious check: 'Is that how it was, does it make sense?'"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "{c1} marks the place name that goes into the notebook."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブラブラ = strolling around aimlessly.",
+   "subtext": "'帰ってきた頃' = around the time he was coming back, i.e. heading back to the station to go home/to the office. Time is only approximate."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Genuinely unsure he did not know him; apologizes."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He checked the stalls when he entered, so he is sure nobody was there."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A station worker 'maybe' came, vague."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confused; apologizes."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Remembers the underpass: he nearly tripped over a homeless man. {c1}地下道{c0} = underpass, a notebook word."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji knows this underpass (next to Yakitori Alley)."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You go in from the side of Yakitori Alley on the South Exit side.'"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks for the whole route; 0058 he protests he cannot give directions."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大ガード: first mention in the group, 'the Great Guard underpass' (the railway overpass/underpass).",
+   "subtext": "He lists places one at a time, with hesitation."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一番街アーチ = the arched gate of Ichibangai in Kabukicho.",
+   "subtext": "The route ends at the office."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'この辺り' = the neighborhood of the office, not the station."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: he is safe here because no one saw him come in."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "荒療治 = harsh treatment, a drastic measure.",
+   "subtext": "He deliberately scares Masataka so he will try harder to remember."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pressure: his life depends on the accuracy of his story."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lightening the mood; Masataka does not want Shouka to worry."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle ribbing: Masataka is too light a person for a serious crime."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'When you first came' = the first time he ran to the office (the day before the attack). He was safe then too."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: the comfort may be hollow but he needs it."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takes a spare pack from the office drawer."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Praise: contradicts Masataka's 'no stamina' (0016); it is flattery to ease his nerves."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お前にしては = 'for someone like you', gentle teasing but warm.",
+   "subtext": null
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bashful, unsure whether he is being praised."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He insists there is more he wants to say."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

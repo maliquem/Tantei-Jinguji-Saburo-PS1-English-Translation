@@ -1,0 +1,84 @@
+{
+ "summary": "Character files of Hans Kogler (Vienna airport worker) and Dr. Reinhard Wagner (surgeon, Vienna Central Hospital).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Hans Kogler: 25, Apr 27, type A, Vienna airport staff. Reinhard Wagner: 55, Sep 9, type B, chief of surgery at Vienna Central Hospital. Session rule: Wagner is 'Dr. Reinhard'.",
+  "Hans: lives in Lower Austria with his parents; born to them late and doted on; a bit of a mama's boy; loves planes; failed pilot training on theory; stays near planes as an airport employee; reports his day to his mother; sometimes scolded for gazing at planes.",
+  "Wagner: from a family of doctors; entered Vienna University medical faculty straight; over 30 years at Vienna Central Hospital since internship; surgeon who publishes on difficult cases; fast promotion, tipped as future director but not boastful; motto: medicine is made of human contact; children like him, a fierce-faced kind man."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Hans",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ニーダーエスターライヒ州 = Lower Austria"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Hans",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マザコン: mama's boy; mild, affectionate tone"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Wagner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Name is Reinhard Wagner; the session rule is to call him 'Dr. Reinhard' in text"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Wagner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "医学は人と人との触れ合いで成り立つ: his motto"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "children",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "怖い顔だけど優しいおじさん: scary face, kind uncle"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,140 @@
+{
+ "summary": "Inside Griechenbeisl. Jinguji shows Iwatani's photo to a chatty waitress and learns he came with a tall woman, spoke excellent German and repeated the word 'ticket'. Jinguji concludes the ticket may mean a concert or a trip and decides to split the work with Youko's group.",
+ "tone_profile": "Bright, quick, informal exchange; the waitress is friendly and a bit nosy; Jinguji relaxed and casual with her.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "brisk",
+   "pacing_hint": "smoking asides and notebook menu"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0058",
+   "mood": "step-by-step investigation",
+   "pacing_hint": "photo, then ticket reasoning"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0081",
+   "mood": "menu utility",
+   "pacing_hint": "save, room, exit"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0134",
+   "mood": "conversational",
+   "pacing_hint": "waitress talk and the ask menu"
+  }
+ ],
+ "invariants": [
+  "Iwatani came to this restaurant two nights ago (the night before the hotel clerk's last day); the hotel told Jinguji he had asked it to book this restaurant.",
+  "The man was with a woman: tall, noticed because the waitress herself is short. Two-seat table near the entrance.",
+  "Customers spoke Japanese the whole time; the man's German was very good.",
+  "The word 'ticket' came up repeatedly; the waitress heard it as the German word 'Ticket'. Meaning stays ambiguous: concert ticket or travel ticket. Jinguji weighs both: he checked out the day after that conversation (transport?) but Vienna is a city of music (concert?). Do not decide.",
+  "Jinguji tells her he is a private detective from Japan, not a cop; she is happy to help.",
+  "Photo: Iwatani, taken from Masataka's room; photo of David: Fulkian gun broker in league with Nirasaki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "the same waitress as last time",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この前 = the previous time / earlier.",
+   "subtext": "Use a neutral 'same waitress as before'."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Better to explain the situation briefly before showing the photo."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "waitress",
+   "addressee": "Jinguji",
+   "register_level": "casual, chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'見たわよ' = 'Okay, I've seen it.'"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "waitress",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You should've said that first.'"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'手分け' = splitting up the search with Youko and the others."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "waitress",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刑事さん = cop/detective.",
+   "subtext": "'Are you a cop?' She guesses."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "waitress",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She remembered Japanese being spoken throughout."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "waitress",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tall woman; the waitress is short."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "waitress",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チケット / German 'Ticket' (ティケット): similar sound.",
+   "subtext": "The waitress thinks the Japanese word sounds like the German one."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It must mean the same as the German Ticket': either travel or event, still ambiguous."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "waitress",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Clue: the man spoke good German; Iwatani's German is strong."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

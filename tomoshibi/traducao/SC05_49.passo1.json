@@ -1,0 +1,249 @@
+{
+ "summary": "Decoy operation at the West Exit: Masataka walks as bait while Jinguji tails the man he thinks is Isozaki. Jinguji loses him, calls Masataka to send him home, then meets Maeda, who offers to find the homeless witness. Branches also cover the man's escape toward the South Exit.",
+ "tone_profile": "Tense, then wry and weary. Maeda calm and courteous, Jinguji friendly, a little self-mocking when he fails.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "tense, tailing",
+   "pacing_hint": "short and urgent"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0023",
+   "mood": "searching, then deflated",
+   "pacing_hint": "find Maeda or lose the man; the call to Masataka ends the decoy run"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0087",
+   "mood": "wry, idle",
+   "pacing_hint": "smoke lines, each a short thought"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0119",
+   "mood": "menu text, call",
+   "pacing_hint": "phone repeat, prompts"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0147",
+   "mood": "observational",
+   "pacing_hint": "Maeda arrives; description lines"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0210",
+   "mood": "friendly, businesslike",
+   "pacing_hint": "Maeda's network; the request to find the old man"
+  },
+  {
+   "start_line_id": "0211",
+   "end_line_id": "0239",
+   "mood": "urgent, self-reproach",
+   "pacing_hint": "the man slips away; 'I curse my indecision'"
+  }
+ ],
+ "invariants": [
+  "The man tailing Masataka is believed to be Isozaki (0000); he keeps distance behind Masataka and flees when he senses Jinguji.",
+  "The decoy operation is called off for the day; Masataka goes back to the office through busy Kabukicho (existing lines).",
+  "Maeda can find the old man who nearly collided with Masataka in the underpass; Maeda's group has a quick network. Description for Chou: mustache under the nose and on the chin, hat, badges and key chains.",
+  "Chou is usually at the Great Guard or the underpass. Jinguji already knows Chou (he met him on an earlier case) and had not realized this was the same Chou.",
+  "Jinguji tells Maeda only that an acquaintance (Masataka, unnamed) was attacked and the chaser may have had a blade; both chaser and chased were young men; the place is the Shinjuku Station underpass.",
+  "Maeda says he will have an answer within a day or two; Jinguji earlier declined his help once (0043), then returns to it.",
+  "The man heads toward the South Exit; the choices are South Exit, Great Guard, East Exit gate."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He concludes the man is Isozaki from the way he runs from him."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He realizes he came the wrong way: Maeda and the man are not here."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He leaves the homeless witness to Maeda and tries elsewhere."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Last time Chou was not in the underpass, so this time the Great Guard."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fears the man's accomplice will come by in a car and pick him up."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Narration (the 'man's voice' is Maeda, not yet named)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda is a big man with a bright smile."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "好漢 = a fine, stand-up fellow",
+   "subtext": null
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大物の風格: the air of a big figure even in rags",
+   "subtext": null
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ギブアンドテイク: a relationship of give and take",
+   "subtext": "He owes Maeda a thank-you for the information."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "Polite, easy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not need to go around asking: he sees his people anyway."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His circle has a well-developed network: one word and information comes in."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "Casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already knew Chou; he never thought the Chou Maeda meant was the same man."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only Jinguji would ask a homeless man about his current work; said without bitterness."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おかげさまで: 'thanks to that', used ironically",
+   "subtext": "He is chased by cases."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "醍醐味: the real relish of the job",
+   "subtext": null
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いっちょうらの帽子: his one good hat (一張羅), always worn",
+   "subtext": null
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He keeps Masataka unnamed: 'an acquaintance'."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You'd have to go ask your buddies, wouldn't you?'"
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both the chaser and the chased were young men."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一両日中に: within a day or two",
+   "subtext": null
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He curses his indecision: he is wasting the chase."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

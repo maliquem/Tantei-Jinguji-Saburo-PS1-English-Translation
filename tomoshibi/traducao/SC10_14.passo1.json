@@ -1,0 +1,170 @@
+{
+ "summary": "In front of the Helblinghaus, a famous old noble house in Innsbruck. The old lady Jinguji met at the Belvedere in Vienna greets him; in some branches she does not recognize him at once. She says she met a pleasant young Japanese man (Iwatani) in Vienna but has not seen him here. She also talks about a train accident near Salzburg that forced her to come by way of Graz, and about liking Austria. She stays near here (her lodgings are close).",
+ "tone_profile": "Dry narration with urban color; the old lady is gracious, chatty, delighted, meandering; Jinguji is polite and slightly rueful, with a missed-chance feeling.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "light, surprised",
+   "pacing_hint": "the house, the old lady appears"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0024",
+   "mood": "wry",
+   "pacing_hint": "smoke lines; thinking about what she may know"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0032",
+   "mood": "neutral",
+   "pacing_hint": "inventory"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0059",
+   "mood": "hopeful then deflated",
+   "pacing_hint": "the Iwatani photo: she knows him from Vienna, not here"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0074",
+   "mood": "warm, parting",
+   "pacing_hint": "David photo, move on, save"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0132",
+   "mood": "observational, chatty",
+   "pacing_hint": "look and talk; her trip stories; the local figure"
+  }
+ ],
+ "invariants": [
+  "The old lady met Iwatani in Vienna a few days ago (a pleasant young man, remembered clearly). She has NOT seen him in Innsbruck and has seen no Japanese since she arrived except a distant tourist group.",
+  "She and Jinguji also met in Vienna at the Belvedere Palace.",
+  "She calls Iwatani 'that gentleman' (紳士), 'young man' (青年); the plural 彼ら in 0045/0124 implies he was not alone in Vienna; do not specify who.",
+  "She came to Innsbruck via Graz because of a train accident near Salzburg: she had to rearrange her tickets and lost time, but saw scenery she would not otherwise have seen.",
+  "She lodges near the Helblinghaus and is often around here.",
+  "LJDH (color {c2}) on the back of a local person's blouson is a bonus-menu password: copy letter by letter."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "old lady",
+   "addressee": "Jinguji",
+   "register_level": "gracious, delighted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She recognizes him from the Belvedere Palace in Vienna"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The old lady who met Iwatani' = she is the same woman; he realizes she too has come to this city"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate error: the box carries a speaker label (老婦人) but is narration; translate without quotes"
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "old lady",
+   "addressee": "Jinguji",
+   "register_level": "gracious, excited",
+   "register_shift": null,
+   "idiom_or_pun": "青年 = young man, fond term",
+   "subtext": null
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "わずかな偶然は皮肉にも すれ違っていた = the slender lead ironically missed him (they passed each other in time)",
+   "subtext": "Bitter irony that she and Iwatani crossed paths before"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "old lady",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼ら = they; she remembers more than one person from the encounter"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やつ = that guy (Iwatani); a harder register than 'Iwatani' used before",
+   "subtext": null
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "old lady",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The one I just told you about' presumes she mentioned the Vienna young man a moment ago"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ようた is a typo for ようだ: translate as intended"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "old lady",
+   "register_level": "polite, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lets her think the missing people are friends; it is half-true"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "old lady",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チケット = rail ticket here (no ambiguity in this box)",
+   "subtext": null
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": "old lady",
+   "register_level": "polite, noncommittal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ready English comes from a Youko line; he is only being courteous, not convinced"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "LJDH is the password on the jacket back: keep the {c2}…{c0} marks around it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

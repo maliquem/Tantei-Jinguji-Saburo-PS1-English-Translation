@@ -1,0 +1,36 @@
+{
+ "summary": "Jinguji studies the framed photo on Iwatani's desk: a short-haired smiling woman, the same one as in the album.",
+ "tone_profile": "Quiet curiosity.",
+ "beats": [
+  {
+   "start_line_id": "SC17_18_0000",
+   "end_line_id": "SC17_18_0018",
+   "mood": "the photo",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "SC17_18_0019",
+   "end_line_id": "SC17_18_0044",
+   "mood": "the frame, then leaving the desk",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The woman in the frame has short hair and smiles in front of a tree-lined street; she is the same woman as in the album photos (seen elsewhere in the room, order is up to the player).",
+  "Jinguji wonders whether she is special to Iwatani; no name yet.",
+  "The frame is plain, calm, an expensive-looking wooden one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_18_0005",
+   "resolved_subject": "the woman in the frame",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The same as the album' only makes sense if the album was seen first; keep the branch independent otherwise."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

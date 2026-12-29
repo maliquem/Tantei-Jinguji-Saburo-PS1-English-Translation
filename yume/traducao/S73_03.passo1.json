@@ -1,0 +1,122 @@
+{
+ "summary": "The damage and suspects, then the deduction quiz. The rope was cut and the angel doll hanging in the room destroyed, with small blood traces on the doll. Four members without alibis are suspects (Sasaki, Setsuko Saitou, Shouko Shinohara, Sonoko Hayata); only Hayata has no rehearsal-room key; injuries are noted. The host asks the player to pick the culprit and the three keys to the case (rope, broken angel, shattered glass); wrong picks get dry brush-offs and a restart.",
+ "tone_profile": "Casebook host voice (Jinguji): casual, confident, speaks to the player as 'you' (君). Short lines, quiz-show swagger, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "neutral, expository",
+   "pacing_hint": "rest of the clue list and suspect profiles"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "034",
+   "mood": "confident, quizzing",
+   "pacing_hint": "choose culprit; replay option"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "111",
+   "mood": "teasing, quiz-show",
+   "pacing_hint": "three-key selection; correct path = rope, broken angel, shattered glass; many branches with repeated lines"
+  },
+  {
+   "start_line_id": "112",
+   "end_line_id": "199",
+   "mood": "dry, deflating",
+   "pacing_hint": "alternative key sets; the host brushes off wrong guesses"
+  }
+ ],
+ "invariants": [
+  "Rope was cut; hanging angel doll destroyed; small bloodstains on the doll; the culprit was hurt while smashing it.",
+  "Four suspects without alibi: Sasaki (key, arm injury from practice), Setsuko Saitou (key, no injury mentioned), Shouko Shinohara (key, arm injury from practice, same as Sasaki), Sonoko Hayata (no key; arm injury from home).",
+  "Members were seen near the room; hence the four.",
+  "The three keys to the case = the rope, the angel, the shattered glass (049 and repeats).",
+  "Wrong guesses are answered with 'I never mentioned that' type remarks (122, 131, 136, 161, 166, 177, 187): keep the wording of each, they tell the player that point is irrelevant.",
+  "114-199: second-round key picks (Pulley, Key's Shape, etc.) are all wrong; 'None of These' makes the host ask for the culprit again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the culprit, unnamed",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "neutral: do not give the culprit a sex here"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "witnesses",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "部員らしき姿 = a figure that looked like a club member, not an identified person"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Hayata",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "部室のカギ: the original says clubroom key, the later boxes say rehearsal-room key; one key; keep consistent with S73_04/019"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ざっとこんなところだ = 'that's about the size of it'",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "the host",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "推理材料が揃わない = without the clues you can't reason; he says it as a half-joke before repeating"
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "……？ = puzzled, then 'then there's nothing for it'"
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "the host",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wordless reaction before the brush-off"
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それはどうかな = 'I wonder about that'",
+   "subtext": "polite hint that the pick is off"
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "the host",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大体 = 'for starters', he never brought up the key's shape"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

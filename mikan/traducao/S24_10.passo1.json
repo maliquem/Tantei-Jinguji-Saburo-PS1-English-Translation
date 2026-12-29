@@ -1,0 +1,94 @@
+{
+ "summary": "Jinguji is in Gotou's waiting room: the only door leads to the room where Gotou died, so the culprit passed here. He looks at the poster (same as at the waste plant visit with Yono) and the sofa set, finding nothing new; police probably already searched.",
+ "tone_profile": "Dry, quiet, a little melancholy; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "watchful",
+   "pacing_hint": "short, precise"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "020",
+   "mood": "wry",
+   "pacing_hint": "short asides"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "031",
+   "mood": "somber, thoughtful",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "038",
+   "mood": "analytical",
+   "pacing_hint": "measured"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), past tense.",
+  "The waiting room has one door to Gotou's private room (where he died); the culprit presumably used it.",
+  "The poster is the same as one Jinguji saw with Yono at the industrial waste plant; Gotou in the poster smiles.",
+  "Nothing unusual found in the sofa set; police probably searched it.",
+  "Cigarette-out and variant branches are not read in sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "産業廃棄物処理施設 = industrial waste plant",
+   "subtext": "Callback: he and Yono saw this poster before."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "the poster",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smiling face of a dead man feels sad."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Gotou in the poster",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry musing: did the picture see the culprit."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "用済み = of no further use",
+   "subtext": "The poster's campaign purpose ended with Gotou's death."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "the table",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "主を無くした = lost its master",
+   "subtext": "Dry joke, followed by 029 self-correction."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "携帯用灰皿 = pocket ashtray",
+   "subtext": "Careful not to disturb the scene while smoking."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

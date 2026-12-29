@@ -1,0 +1,95 @@
+{
+ "summary": "At Bun'ei University's main gate in April, cherry blossoms in bloom. Youko reflects on school days and on Boss never having taken her to see cherry blossoms; she is anxious to be on time for punctual Yuka.",
+ "tone_profile": "Youko narrating in first person: warm, observant, hesitant, soft self-questions, small wry self-observations. Short interior beats; plain words. Gentle nostalgia, a slight romantic wish about Boss, mild nervousness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "arrival",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "027",
+   "mood": "wistful, observing",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "044",
+   "mood": "urgency, hair habit",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "077",
+   "mood": "choosing a destination",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Season is April, the start of the school year (005-006).",
+  "Yuka works at Bun'ei as a research student (000).",
+  "Youko has never been cherry-blossom viewing with Boss and wishes he would invite her (008-009).",
+  "Yuka is meticulous and hates unpunctuality; she is giving up busy time to see Youko (040-041).",
+  "Choices: 中に入る = Go Inside (the campus); 文永大学周辺 = Around Bun'ei University (leave the campus, 077).",
+  "001 and 002 are return cases: she left the campus before meeting Yuka, or came back in."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko",
+   "addressee": "Boss, in her head",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お花見 = cherry-blossom viewing party",
+   "subtext": "A gentle romantic wish; do not overstate."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "およばれ = being invited to someone's home",
+   "subtext": "Feels like a guest in someone's house: respectful and a bit shy."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "本当なら… trails off: 'should be, in theory...' wistful; implies it often does not feel that way (or hers was not). Do not complete the thought."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko",
+   "addressee": "students (addressing them in her head)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Humorous apology to students."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka in her thoughts",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No closing punctuation in the original: a half-whispered worry."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "髪をかきあげた = she pushes her hair back; a recurring nervous habit (later lines call it a bad habit: 'touching my hair again')",
+   "subtext": "Thinking cue, not flirting; shows she is turning something over. Keep the same wording in every scene it recurs."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

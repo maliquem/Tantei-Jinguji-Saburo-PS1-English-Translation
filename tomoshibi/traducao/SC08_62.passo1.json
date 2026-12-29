@@ -1,0 +1,53 @@
+{
+ "summary": "Outside Maruoki Trading, Iwatani's former company, in two states (arriving, and after the visit). He wonders why Iwatani is tied to Austria, and then, after the visit, what he has learned.",
+ "tone_profile": "Dry, thinking aloud; reflective after the visit.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "thoughtful",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0056",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0068",
+   "mood": "dry",
+   "pacing_hint": "surroundings, company, going in"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000: this is Maruoki Trading, where Iwatani once worked; 0001 he has come out of the building.",
+  "0008-0009: there must be a reason for Iwatani's fixation on Austria; he hopes to find part of it here.",
+  "0015-0017 (after the visit): he understands the link between Iwatani and Austria; what remains is the woman called Mucchan. Do not explain or identify Mucchan in these lines.",
+  "0058-0059: 'his current company' is Yuuwa Trading; compared with it there is a huge gap; seen normally, Iwatani walked an elite course.",
+  "0061: Maruoki is not small, but beside Yuuwa Trading it looks dim."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "むっちゃん = a woman's nickname in quotes",
+   "subtext": "clue, not yet understood"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雲泥の差 = a world of difference",
+   "subtext": "'his company' = Iwatani's present firm, Yuuwa Trading"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

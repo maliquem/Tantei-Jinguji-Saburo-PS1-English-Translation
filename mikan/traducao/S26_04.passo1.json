@@ -1,0 +1,94 @@
+{
+ "summary": "The player picks Suspect A or B and two of five items; Youko reacts with graded hints (near miss, too far-fetched, off). Correct answer: Suspect A with Thread and Wire.",
+ "tone_profile": "Teasing, encouraging host; shifts between polite and friendly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "explaining the choice",
+   "pacing_hint": "clear"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "064",
+   "mood": "menu items",
+   "pacing_hint": "1 line"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "105",
+   "mood": "hint reactions",
+   "pacing_hint": "playful trailing off"
+  },
+  {
+   "start_line_id": "106",
+   "end_line_id": "145",
+   "mood": "B-branch reactions",
+   "pacing_hint": "apologetic"
+  }
+ ],
+ "invariants": [
+  "Narrator/host is Youko.",
+  "All sub-branches are alternatives selected by the player, not read in sequence; many boxes repeat via = (same line).",
+  "Suspect A's correct pair is Thread + Wire (any order). Suspect B's items are all wrong.",
+  "Reaction tiers: 'very good point but...' (065-073, 084-089: one correct item first, the other wrong, 'if it's thread, then…' trailing off), 'so close! one more twist' (074-077, 082-083, 090-093, 098-101: Marble/Wire/Thread...), 'bit overthinking' (078-081, 094-097, 102-105), Suspect B: 'a bit different...'. Do not leak the answer.",
+  "Box 146 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "065",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "いいところをついている = you're onto something",
+   "subtext": "encouraging, not a confirmation"
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "〜とくれば = 'if it's X, then…' (trails off)",
+   "subtext": "hints the partner item is needed"
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "やっぱりダメ = 'no, still not it'",
+   "subtext": "gentle"
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "あとひとひねり = 'just one more twist'",
+   "subtext": "close"
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "考えすぎ = overthinking",
+   "subtext": null
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "polite then casual",
+   "register_shift": "です/ます first, then plain てね",
+   "idiom_or_pun": null,
+   "subtext": "107: 'maybe I explained it badly' = self-doubt; sincere, not sarcastic"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,77 @@
+{
+ "summary": "Jinguji arrives in front of Yodobashi Police Station, where his friend Kumano works. Day or night, smoking monologues (no smoking at the door), a few hints that he suspects Sachiko worked nights near Kabukicho according to Mrs. Suda's story. Menu: Surroundings, Entrance, and the choice to go in.",
+ "tone_profile": "Dry, affectionate, first-person past tense. Easy rhythm of a man who knows the place.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "wry",
+   "pacing_hint": "arrival and smoking monologues"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0097",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0109",
+   "mood": "quiet, fond",
+   "pacing_hint": "the station at night and the entrance choice"
+  }
+ ],
+ "invariants": [
+  "Jinguji suspects from Mrs. Suda's story that Sachiko had worked nights in Shinjuku, likely near Kabukicho; this is a likelihood, not fact (線が強い).",
+  "Kumano is called a good friend and the best detective in Shinjuku.",
+  "Fixed series phrases: 'I lit a cigarette' and 'Out of cigarettes' (no-cigarette boxes). Smoking lines are short, wry and different from each other."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji praises Kumano as 新宿きっての名刑事: Shinjuku's best detective."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is not worried: he knows many people at the station; the joke is the doubled 'probably… probably'."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "線が強い = the line (of inference) is strong",
+   "subtext": "A probable theory, not confirmed."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "眠らない = a place that never sleeps; the station is busiest in the night."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is unsure what the station staff think of him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

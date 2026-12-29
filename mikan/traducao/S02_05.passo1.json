@@ -1,0 +1,56 @@
+{
+ "summary": "In the chief's living room, where he is a guest, Yono looks at the ceiling, portraits of past chiefs and a pillar; the house feels like rural Japan, and he thinks of home and of Somchai's behavior.",
+ "tone_profile": "Quiet, nostalgic, with growing unease about the village's secrets; Yono's reflective voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "calm, thoughtful",
+   "pacing_hint": "setup, menu, notebook"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "024",
+   "mood": "nostalgic, uneasy",
+   "pacing_hint": "short reflective boxes per object"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first person.",
+  "He sleeps in the chief's living room as a guest; he has been there nearly two weeks.",
+  "The house reminds him of his grandfather's house in the Japanese countryside.",
+  "He has a wife and child waiting in Japan and a small apartment (023-024): do not name them here.",
+  "Photos show past village chiefs, and he wonders whether the village's strange atmosphere was inherited from them.",
+  "Menu items fixed: Ceiling, Photo, Pillar."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "019",
+   "resolved_subject": "the village",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "怪しげというか神秘的 = suspicious, or rather mystical",
+   "subtext": "he corrects himself mid-sentence; unsure which word fits"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "past chiefs",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "歴代指導者達 = succession of leaders",
+   "subtext": "trailing: he wonders what they hid"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "女房 = (informal) wife",
+   "subtext": "self-consoling; wife and child are the reason he can put up with the cramped apartment"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,36 @@
+{
+ "summary": "At Bar Kasumi, after a quiz about his tastes, Manami leans toward Jinguji and announces with mock astonishment that, adding it all up, his ideal woman is her. Jinguji says nothing, decides it is fine if it pleases her, wishes she showed a bit more modesty, and swallows the remark.",
+ "tone_profile": "Comic, light. Manami bubbly and shameless; Jinguji dry and indulgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "comic, teasing",
+   "pacing_hint": "her speech is bouncy and quick; his silence is a beat of its own"
+  }
+ ],
+ "invariants": [
+  "The conclusion that his ideal woman is Manami is her joke; Jinguji does not confirm or deny it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She names him in the third person while teasing him to his face."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恥じらい = bashfulness, modesty",
+   "subtext": "He wishes she were a little less brazen but chooses not to say it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,85 @@
+{
+ "summary": "Jinguji, narrating, in the corridor of a classroom building at Bun'ei University. Mostly look-at boxes (empty hall, classroom 104 where a lecture is under way, a door), cigarette boxes (smoking is banned), and the inventory and where-to-go menu. He remembers he must find Kawashima, the man who was after Yuka.",
+ "tone_profile": "Jinguji, dry and plain, mild humor about no cigarettes and the lecture.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "quiet, observant",
+   "pacing_hint": "look-at boxes"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "028",
+   "mood": "wry, resolved",
+   "pacing_hint": "cigarettes; reminds himself of Kawashima"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "049",
+   "mood": "routine",
+   "pacing_hint": "inventory"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "059",
+   "mood": "routine",
+   "pacing_hint": "menu of destinations"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The corridor is empty because lectures are on.",
+  "Plate on the door reads 104: Room 104.",
+  "Smoking is banned here; his pack is empty or he refrains.",
+  "Kawashima is the man who was pursuing Yuka, per Masuda. Do not describe him more than that.",
+  "'The professor I met in front of the lab' = Oomori, introduced earlier."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders whether the students are listening or dozing: light joke."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Curious about the subject but would not peek."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "肺を休めさせよう",
+   "subtext": "'Give my lungs a rest' is a joke about being forced not to smoke."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kawashima is the man who had been pursuing Yuka (Masuda's tip)."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The professor he met = Oomori; 'the lab' = the chemistry lab where Yuka worked."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

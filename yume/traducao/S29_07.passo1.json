@@ -1,0 +1,137 @@
+{
+ "summary": "Kumano visits Ishizuka's dark moonlit room. Ishizuka asks who it is, is curt, refuses thanks ('I didn't help you, I just happened to be there'), then tells Kumano he knows who attacked him and that his softness and misplaced loyalty brought this about, endangering Miki Nagata and nearly costing the evidence. Betrayer and betrayed are equally soft. He never says Noda's name. Kumano can only keep silent. On the window look he thinks of Noda.",
+ "tone_profile": "Kumano's tense, solemn narration with dry sparks of humor about Ishizuka's face; Ishizuka is cold, short, contemptuous; Kumano answers with stiff dignity.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "entering the dark room, wary",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "043",
+   "mood": "idle looking while collecting nerve; Noda on his mind",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "061",
+   "mood": "stiff thanks rebuffed",
+   "pacing_hint": "clipped"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "089",
+   "mood": "Ishizuka's cold lesson, Kumano defeated",
+   "pacing_hint": "measured; his lines are short and hard; pauses at each beat"
+  },
+  {
+   "start_line_id": "090",
+   "end_line_id": "133",
+   "mood": "plain; leave decision",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Ishizuka (Superintendent) speaks rudely to him; Kumano speaks politely first (045, 048), then firmly (051).",
+  "Ishizuka insists he did not help on purpose: he happened to be there (049-050), while chasing a suspect (S29_08/041).",
+  "Ishizuka says Kumano knows who attacked him and why (062-068); he calls Kumano soft ('peace-addled'), tells him not to have useless sympathy, and says the softness led to this and put Miki Nagata in danger and nearly got key evidence taken.",
+  "Final point 078: the one who betrays and the one who is betrayed are equally soft at root. Ishizuka never names Noda (079).",
+  "Kumano recalls that the man at the scene was Noda (034-035). Neither says it aloud here.",
+  "He should not mention going to Jinguji or the lobby in this scene; it is only him and Ishizuka."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano (unseen in the dark)",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who is it?' Short, no politeness."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry joke: 'his face says he has had a lot of trouble; at least trouble with people never ends.' Keep the dry humor, light."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "傷にさわる = it would aggravate his wound",
+   "subtext": "Time to leave him to rest."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "やわ = soft, weak",
+   "subtext": "'My body isn't as soft as yours.' Bodily and a dig at his character; 'アンタ' is rude 'you'."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "平和ボケ = peace-addled, dulled by easy living",
+   "subtext": "'Even someone as peace-dulled as you.'"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't have useless feelings (情).' 情 = sympathy / attachment."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Because of that (your softness) you put Miki Nagata in danger and almost let key evidence be taken.' Names her with full name 永田美貴."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano and Jinguji's circle",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "馴れ合い好き = fond of cozy mutual-familiarity",
+   "subtext": "'You lot who love being chummy.' Plural アンタら."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The fundamental softness is the same on both sides, the betrayer and the betrayed. Do not soften it."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Kumano (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Without saying anything direct, Ishizuka confirmed every suspicion Kumano refused to admit."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

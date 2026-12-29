@@ -1,0 +1,62 @@
+{
+ "summary": "Miki's own room, messy. Miki is embarrassed to have Youko in it; Youko's presence makes it look better. Nothing in her room helps with Yuka's research or PCD; they decide to go on.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. The funniest block of the pair: embarrassment, nervous jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "embarrassed, comic",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "057",
+   "mood": "dialogue and menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "Nothing in Miki's room relates to Yuka's research or PCD; she even threw away her high-school chemistry textbook.",
+  "Yuka gave her a bottle of nail polish remover recently; Miki wears no nail polish yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "風景を絵にする人 = someone who turns scenery into a picture; Youko makes the messy room look like a painting.",
+   "subtext": null
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "クマ here = dark circles under the eyes, not a bear; ニキビ = pimples.",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She rubs her hands together nervously without reason."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, whining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pleading to get out of her messy room."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

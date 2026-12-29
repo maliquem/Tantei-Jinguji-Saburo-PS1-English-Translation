@@ -1,0 +1,62 @@
+{
+ "summary": "Miki and Youko wait in an empty classroom corridor with closed doors; voices behind doors fade as classes end. Miki admires Youko, feels shut out of college life, and a little afraid in the shiny silent hallway. Nothing is learned.",
+ "tone_profile": "Miki's inner voice: light, a little scared, wistful about not being in college yet.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "037",
+   "mood": "quiet, slightly spooked",
+   "pacing_hint": "short observational boxes"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "082",
+   "mood": "idle talk and menu replies",
+   "pacing_hint": "very brief"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; in the hallway only she and Youko are visible.",
+  "Lessons are ending (variants from 'voices heard' to 'no voices'); no clue is found.",
+  "Move menu names: Library, Outside the Lab, Bulletin Board."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This is what grown-ups are like', in the sense of reliable people."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Envy mixed with not wanting to admit it; she is waiting to enter university."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if they could hear, they wouldn't understand the technical words."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If a class is in session, nobody walks in the hallway; so asking questions is hard."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

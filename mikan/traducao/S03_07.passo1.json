@@ -1,0 +1,78 @@
+{
+ "summary": "Youko, narrating alone (watashi), stands in central Shinjuku searching for Mr. Sakai's husband Kouichi. Hub scene with look/menu/destination boxes; her musings are lonely and cold toward the crowd.",
+ "tone_profile": "Youko voice: warm, observant, hesitant; soft self-questions, trailing ellipses. Shinjuku seen as cold and lonely.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "lonely, uneasy",
+   "pacing_hint": "slow, reflective; menu/choice boxes are labels"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "015",
+   "mood": "resolute, worried",
+   "pacing_hint": "short item descriptions"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "023",
+   "mood": "wistful, quietly critical of the city",
+   "pacing_hint": "each Look box is a separate stand-alone musing; trailing off"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi), not Jinguji. She calls Jinguji 先生 = Boss.",
+  "She is searching for Kouichi Sakai on behalf of his wife (Sakai-san); 'Sakai-san' in 004 is the wife (Mrs. Sakai), in 016-019 the husband Kouichi.",
+  "Look boxes with different case numbers are alternatives, not a sequence.",
+  "No cell phones; the notebook is the paper system diary."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Central Shinjuku feels lonely in every season; she has never come to like it."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her habit when she thinks: pushing her hair back."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sakai-san' here is the client, Mrs. Sakai; she replays what the wife told her."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sakai Kouichi-san' is the missing husband."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仮面をつけたような人の群れ = a crowd as if wearing masks",
+   "subtext": "Contrast with Jinguji (先生), who mixes easily with the crowd; she cannot."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

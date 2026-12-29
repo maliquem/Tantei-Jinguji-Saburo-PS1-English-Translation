@@ -1,0 +1,290 @@
+{
+ "summary": "Night on Ichibangai. The Heaven's Door tout approaches; Jinguji may chat, ask about the shop, be teased, and decide whether to go in. Many branches repeat the tout's pitch depending on past refusals. Menu lines and smoking asides keyed to progress.",
+ "tone_profile": "Neon-lit, wry; tout oily, relentless and comic; Jinguji half amused, half resisting.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0126",
+   "mood": "restless",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0148",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0178",
+   "mood": "neon, ironic",
+   "pacing_hint": "descriptions, the tout appears"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0397",
+   "mood": "comic, pushy",
+   "pacing_hint": "repeated pitch and refusal, kept short"
+  },
+  {
+   "start_line_id": "0398",
+   "end_line_id": "0415",
+   "mood": "deciding",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The tout works at Heaven's Door, where Sachiko worked before; Youko's report said so (0190).",
+  "The tout resents Jinguji from an earlier encounter (he ignores him, 0158-0161); later in the night he is friendly.",
+  "The tout calls him お兄さん: 'sir'. 'Take a look inside' always ends with him shouting one-customer welcome (一名様ごあんなーい！).",
+  "Jinguji says he is looking for something around the clubs (探し物) without saying what; the tout keeps using 探し物.",
+  "In some branches the tout promises to talk about anything if he enters (0354).",
+  "'Go' always leads into the shop; 'Don't Go' is polite refusal."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was thrown out: the earlier exchange ended badly."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calm in the noise."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is too late tonight: the apartment visit is tomorrow first thing."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A nuisance caught him."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "As he turns to leave, the tout says he obviously wants to drop in."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "oily to startled",
+   "idiom_or_pun": null,
+   "subtext": "Recognises the man he mistook for a debt collector."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tout",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その節は = 'about the other time'.",
+   "subtext": "A half-apology for the earlier misunderstanding."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is ignored: dry humor."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この前 = the other day.",
+   "subtext": "Pretends surprise; sales warmth."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stock pitch: friendly, courteous, cheap, wide choice."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この前 = the other day."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さっき = earlier tonight.",
+   "subtext": "Same man seen a while ago."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "サービス = both 'service' and an implied favor.",
+   "subtext": "Innuendo, not explicit; Jinguji is briefly tempted (0184) then reasons it away (0185)."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's report named this shop as Sachiko's workplace."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thanks to Youko he has no need to ask the tout for the shop's name."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Tout",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一名様ごあんなーい！ = stock shout to staff: 'one customer, welcome'.",
+   "subtext": "He calls it out to the inside as soon as the customer agrees."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot afford to idle."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あら = mock-hurt interjection.",
+   "subtext": "つれない = cold, unfriendly."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo in 行動に出るは: read 'to act without confirmation'."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The possibility that Sachiko worked there is not denied; there is no proof."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One-shot: 'might find what you're after in one go'."
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will talk only inside the shop, i.e. he is selling."
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "商売魂 = hustle.",
+   "subtext": "Dry admiration."
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers information in exchange for a visit."
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stammers: tempted, then covers with his investigation."
+  },
+  {
+   "line_id": "0403",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Certain now: Heaven's Door is where Sachiko used to work."
+  },
+  {
+   "line_id": "0412",
+   "resolved_subject": "Tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お目が高い = you have an eye for quality.",
+   "subtext": "Flattery."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,84 @@
+{
+ "summary": "Ten-question quiz about Sanzou Kumano, same format and score messages as the Youko quiz; on a perfect score Kumano himself cheers.",
+ "tone_profile": "Friendly, plain quizmaster voice (same as the other S82 quizzes); short question stems; options are names, places, items with decoys that sound plausible. Kumano's cheer is old-fashioned.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "cheerful",
+   "pacing_hint": "intro and rules, same as S82_04"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "063",
+   "mood": "light, plain",
+   "pacing_hint": "ten questions, four options each"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "088",
+   "mood": "teasing, then congratulatory",
+   "pacing_hint": "score bands; Kumano cheers on 10"
+  },
+  {
+   "start_line_id": "089",
+   "end_line_id": "091",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Facts and decoys: Q1 (005): the police station where Kumano works: Yodobashi, Iidabashi, Sakurabashi, Akebonobashi (all '-bashi', all decoys but the first). | Q2 (011): favorite food: sushi, meat-sauce pasta, katsudon, steak (ビフテキ, an old-fashioned word for beefsteak). | Q3 (017): favorite drink: beer, Autumn Leaves (枯葉), Denki Bran (電気ブラン, a Tokyo brandy liqueur), Snow Country (雪国, a cocktail). | Q4 (023): blood type: A, B, O, AB. | Q5 (029): family: single; married, no kids; married with a son; married with a daughter. | Q6 (035): what he writes in his police notebook (警察手帳 = police notebook): diary, allowance record, portraits (似顔絵), flip book (パラパラ漫画). | Q7 (041): favorite drinking district: Kabukicho, Yaesu, Shimbashi, Ueno. | Q8 (047): weight: 67, 77, 87, 97 kg. | Q9 (053): what Kumano calls himself in Japanese: watashi, washi (hiragana), washi (katakana), taka (hawk). The stem must say 'in Japanese'. | Q10 (059): his rank: Assistant Inspector, Inspector, Superintendent, Senior Superintendent (警視正).",
+  "Score messages follow S82_04's; where a line is '= S82_04/..' the English is identical, only 'Kumano' replaces 'Youko'.",
+  "Kumano's perfect-score cheer 「やるもんだのう！」 is the same words as S82_02/130; reuse that English.",
+  "No password in this quiz."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "the quizmaster",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "-橋署 = all decoys end in -bashi",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察手帳 = police notebook (decision list), a different object from 手帳",
+   "subtext": null
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "the quizmaster",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自分の事を何と言う = which first-person word he uses (わたし / わし / ワシ)",
+   "subtext": "this is a reading/writing question; add 'in Japanese'"
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タカ = hawk, next to わし (eagle) as a bird gag",
+   "subtext": null
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "やるもんだのう = 'you've got it in you'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

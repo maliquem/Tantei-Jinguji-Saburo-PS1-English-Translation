@@ -1,0 +1,105 @@
+{
+ "summary": "Closing frame of the opening: Jinguji lights a Marlboro, looks out on the Kabukicho neon through fogged glass and muses on Shinjuku, then on the night the case began, and starts to recall it.",
+ "tone_profile": "Quiet, reflective first-person noir; short sentences, self-mocking about the city he can't leave; slight melancholy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "ritual, calm",
+   "pacing_hint": "two alternate smoke openings, either branch"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0009",
+   "mood": "reflective, tired affection",
+   "pacing_hint": "slow exhale, then musing on the city"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0012",
+   "mood": "turning inward",
+   "pacing_hint": "the night the case began; the memory starts"
+  }
+ ],
+ "invariants": [
+  "He is at the window looking at Kabukicho at night; the glass fogs with his smoke.",
+  "The city is described as a 'quiet beast with great motion hidden inside'; he admits he is hopelessly fond of it.",
+  "0010-0012: the case began on 'that night' when he also looked at the town like this. Keep the past tense of recollection and do not name or date it.",
+  "The first box has two alternatives (drawer carton vs his own pack in his pocket); both end with him lighting one cigarette."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しがない = humble, small-time, down-at-heel; 棲家 = den, dwelling",
+   "subtext": "Self-deprecating: a small-time detective who lives in this city."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あらゆる人間のあらゆる顔 = every face of every kind of person",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His smoke fogs the glass; no weather or mood stated."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今日は少し、ぼやけて見えた = looked a bit blurred today",
+   "subtext": "Literal: neon blurred (by the fogged glass or by mood). Do not explain."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "情けない事に……気に入っちまっている = 'pathetically, I've grown fond of it'",
+   "subtext": "Colloquial -ちまっている: wry."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大きな動きを内に秘めた静かな獣",
+   "subtext": "A sleeping beast about to move: keep as image."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの夜 = 'that night' (the night the case began)",
+   "subtext": "Do not date it; ties to the next scene."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの日から……あの時から = 'from that day, from that moment'",
+   "subtext": "Beginning of the case, with a falling cadence."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

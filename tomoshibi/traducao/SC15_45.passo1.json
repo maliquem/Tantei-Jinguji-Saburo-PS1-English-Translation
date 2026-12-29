@@ -1,0 +1,199 @@
+{
+ "summary": "At the Avis rental office in Austria, Jinguji questions a blue-eyed, timid, polite receptionist (Andrea). Depending on rapport she confirms a Japanese couple rented a white sedan yesterday under 'Iwatani', returning it at the Innsbruck office. Jinguji can explain the case briefly or thoroughly; she is shaken but not hostile. No smoking here.",
+ "tone_profile": "Jinguji formal and respectful (watashi/desu-masu) with a stranger; the receptionist is gentle, shy and a little flustered ('mah'); narration dry with a touch of vanity.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "appraising",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0060",
+   "mood": "polite Q&A; trust depends on rapport",
+   "pacing_hint": "medium; the 0020-0022 payoff"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0080",
+   "mood": "small talk; she opens up, then rebuffs a joke",
+   "pacing_hint": "gentle"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0113",
+   "mood": "serious explanation; mild alarm",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0131",
+   "mood": "no-smoking gag, closing",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "A Japanese couple rented a car here yesterday; the contract is in the man's name, Iwatani.",
+  "The car was a white sedan, rented as a one-way drop-off at the company's Innsbruck office.",
+  "The receptionist does not recognize David. She confirms the photo of Iwatani is the man.",
+  "Jinguji's explanation: the man may kill his female companion; the man himself is hunted by a gun-smuggling organization; thorough version mentions the Austria-Fulkia route, courier role, past failure. Hedged phrasing stays hedged.",
+  "Smoking is not allowed; the receptionist (Andrea) says so."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stranger, so watashi-level politeness; 'with a Japanese couple' not yet described as chased."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite, prickly",
+   "register_shift": null,
+   "idiom_or_pun": "お客様じゃないんでしたら……",
+   "subtext": "'If you are not a customer…' unfinished: she is cold to non-customers."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Receptionist",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silent beat (the ≈ is just an echo of an ellipsis)."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "追っていらっしゃるという",
+   "subtext": "'The one you said you were chasing': she has heard his explanation before in this exchange."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tall woman for a Japanese woman: description, not insult."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Receptionist",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The contract is under Iwatani's name; the 'sama' honorific gives 'Mr. Iwatani'."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirms it must be the right couple."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Receptionist",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "乗り捨て",
+   "subtext": "Drop-off at a different branch (one-way rental)."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She barely glanced at the photo; she does not trust him."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leading question about rude customers; he expects her to open up."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Receptionist",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shy and unskilled with words ('I'm not good at talking')."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Claims that in Japan people cannot keep private cars for lack of parking; used as flattery for the shop."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "受付嬢の審査基準",
+   "subtext": "A joke: 'are there standards for hiring receptionists?' (beauty screening)."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She takes it as a flirtatious joke and refuses to engage."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ようなんです",
+   "subtext": "Hedged: the man 'seems to be' a courier; keep the hedging."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブツ",
+   "subtext": "'Goods'; 'killing the woman he brought from Japan, as it seems'."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Andrea",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Here the receptionist's speaker tag is Andrea; the narrator never reveals her name outside this tag."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

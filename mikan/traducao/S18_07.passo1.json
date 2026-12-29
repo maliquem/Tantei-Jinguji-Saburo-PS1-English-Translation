@@ -1,0 +1,78 @@
+{
+ "summary": "Narrator: Jinguji. In Forensics, Ms. Miyoshi works with her Kumano doll and is busy analyzing the soil sample from the waste plant where illegal entrants work; he asked for it through Kuma. She scolds him for reaching for a cigarette, teases that the analysis will turn up something, and is thrilled by his old-style pull tab but too busy to look at it.",
+ "tone_profile": "Light, comic; bright and odd Miyoshi, self-mocking Jinguji",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "light",
+   "pacing_hint": "setup, then the no-smoking scolding"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "024",
+   "mood": "wry",
+   "pacing_hint": "look-around descriptions"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "047",
+   "mood": "playful",
+   "pacing_hint": "short exchanges; Miyoshi cheerful and rushed"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he addresses her as Miyoshi, she calls him Mr. Jinguji.",
+  "He left the soil sample (from the industrial waste plant) with Kuma for analysis; results are not out yet.",
+  "Smoking is banned in her lab; she scolds him.",
+  "She collects old-style pull tabs and carries the Kumano doll."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "030",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'something will come out of it' is a teasing hint, not a result"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "お楽しみ = a treat to wait for",
+   "subtext": "she keeps the result as a surprise"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he returns her game: he will keep the source secret too"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she brushes off the offer to show the notebook: too busy now, show me properly next time"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wry about her energy; 'must be youth' with a self-mocking sigh"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,117 @@
+{
+ "summary": "Jinguji re-checks Masataka's account of the May 1 attack, the two possible witnesses, and concludes the attack was aimed at Masataka; with the case stalled, he chooses what to do next and ends on the decoy operation.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0009",
+   "mood": "reflective",
+   "pacing_hint": "set-up, where it happened"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0028",
+   "mood": "testing his memory",
+   "pacing_hint": "route and witnesses"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0041",
+   "mood": "concluding",
+   "pacing_hint": "who was targeted, where to keep Masataka"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0055",
+   "mood": "uneasy",
+   "pacing_hint": "what to investigate tomorrow"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0069",
+   "mood": "pressured",
+   "pacing_hint": "stalled, escalating to the decoy"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0107",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Masataka's account: on the night of May 1 a stranger with a blade suddenly attacked him; he escaped by a hair, the attacker kept chasing him, and he finally lost him by running wildly. Route: In front of Alta, station underpass, the Great Guard (underpass), Ichibangai arch, Kabukicho back alley, Jinguji Detective Agency.",
+  "Where Masataka was attacked: station underpass / Alta Plaza / Shinjuku Station restroom. No confirming line here; later scenes (SC14_23 and SC14_29) place it in the Shinjuku Station restroom near the East Exit gate. Keep the three labels distinct.",
+  "Two people could count as witnesses along that route: one who came to see the commotion when Masataka fled the scene (police officer / station worker / yakuza), and one who passed close to Masataka and his pursuer during the chase (hostess / student / homeless person), with the place of that near miss (station underpass / Kabukicho back alley / Yasukuni Street). The text confirms none of these answers here; keep every label.",
+  "The attacker was a young man Masataka did not recognize; his face was unclear; Masataka had no idea why he was attacked (0029).",
+  "Conclusion: whatever the attacker intended (kill or just wound), the attack was aimed at Masataka and he may still be hunted. Wrong: random street attack, answered by a mistaken 'bad luck, he wasn't the target' line.",
+  "Handling Masataka: hide him at the office (few people know his link to Jinguji) vs send him home (the attacker won't go to his house, but nothing guarantees he would stay put alone).",
+  "Next day's options: the scene and escape route / witnesses / the suspects' background; after repeated wrong picks the options become: check the scene and escape route / look for witnesses / decoy operation. Keep both sets distinct.",
+  "Decoy operation (おとり捜査): the last resort, using Masataka's status as target to lure the attacker out by having him walk Shinjuku. Jinguji moves to it after stalling for days; each wrong choice makes him more anxious about the lack of progress ('time for rough measures').",
+  "Days of work have produced no progress (0054).",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "a person unknown (何者か)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刃物 = a blade/knife",
+   "subtext": "Do not decide the attacker's gender here; 'someone with a blade'."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "a person who nearly crossed paths with Masataka and the man chasing him",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "正隆達 = Masataka and his pursuer (達 is not 'friends'); ニアミス = near miss, brushed past",
+   "subtext": "He was close enough to see them; a potential witness."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "通り魔 = a random assailant who attacks passers-by",
+   "subtext": "The option 'random attack' is wrong because the attacker chased Masataka across Shinjuku."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "the attacker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unclear whether he meant to kill or only to hurt; either way Masataka was the target."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "荒療治 = drastic, heavy-handed treatment",
+   "subtext": "Hint that he will resort to the decoy operation."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逆手にとって = turn it to one's advantage; おびき出す = lure out; 向こうのお出まし = wait for the other side to show up",
+   "subtext": "Dry resolve; he is about to use Masataka as bait."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

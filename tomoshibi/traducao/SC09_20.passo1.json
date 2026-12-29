@@ -1,0 +1,323 @@
+{
+ "summary": "Jinguji steps into the Bauer garden, talks with Charlotte, Fritz and Tess, lights a cigarette, and agrees with Charlotte to help with the search and to meet at Michaelerplatz at night. She asks him to see the detective at the suburban hospital. He then returns to the living room or has Charlotte bring the car around.",
+ "tone_profile": "Bright morning, light and affectionate with the children and the dog; Charlotte brisk and warm; Jinguji dry and amused, with a thread of urgency.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "sunny, light",
+   "pacing_hint": "greetings, dog antics, smoking asides"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0075",
+   "mood": "neutral, setting",
+   "pacing_hint": "inventory, descriptions of the surroundings and going back"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0147",
+   "mood": "friendly, practical",
+   "pacing_hint": "Charlotte offers help, sets a meeting point, asks about car"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0183",
+   "mood": "playful, eager",
+   "pacing_hint": "Fritz and Tess; Fritz wants to help"
+  }
+ ],
+ "invariants": [
+  "Charlotte offers to help the search (interpreting or her own inquiries) and Jinguji accepts, with Alfred's permission and only while it is safe (0092 to 0095).",
+  "Meeting point for the night: Michaelerplatz (a car can park; town center; easy to find). The exact spot will be shown on the way (0105). Orders to Charlotte are given in the car.",
+  "Charlotte asks him to see the detective who stays at the suburban hospital before the search starts; she says he wants to hear how Shouka's discharge was handled, which was somewhat forced (0085 to 0087).",
+  "Tess is a rescue dog who has saved many lives, was recently involved in Shouka's rescue, and has been honored (0158, 0159). Fritz looks after Tess while Charlotte helps Jinguji.",
+  "Fritz wants to go along if anything happens; his Japanese compliments are that of a 13-year-old; Tess sniffs out people even in the mountains (0175, 0176).",
+  "Jinguji has low blood pressure; he envies Charlotte's morning energy (0078).",
+  "In 0042 Jinguji hopes the hospital detective is a Kuma or Fred type; do not name him here.",
+  "Choice labels for returning to the living room and for letting Charlotte fetch the car are already set (Go Back / Not Yet, etc.).",
+  "Box 0073 has a wrong speaker label (神宮寺 on a narration line): translate it as narration, no quotes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Tess",
+   "addressee": null,
+   "register_level": "animal sound",
+   "register_shift": null,
+   "idiom_or_pun": "ワンッワンッ = bark",
+   "subtext": "Plain barks: Woof woof!"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji / Fritz",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "あらあら = 'oh my'",
+   "subtext": "Teasing: Tess has taken a liking to Saburo; she calls him Saburo."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Tess",
+   "addressee": null,
+   "register_level": "animal sound",
+   "register_shift": null,
+   "idiom_or_pun": "クゥ〜ン = whine",
+   "subtext": "Soft whine."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Fritz",
+   "addressee": "Charlotte / Jinguji",
+   "register_level": "boyish, casual",
+   "register_shift": null,
+   "idiom_or_pun": "庭の奥 = far end of the garden",
+   "subtext": "Tess ran off again."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Fritz",
+   "addressee": "Charlotte",
+   "register_level": "boyish, casual",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん = 'big sister'",
+   "subtext": "Fritz addresses Charlotte as his sister; use a natural English sibling form (Sis or Charlotte), not a literal 'elder sister'."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "訓練にならない",
+   "subtext": "'Not much training this way' (dry)."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He puts up with having none until he returns to the living room where the spare packs are."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "刑事 = the detective",
+   "subtext": "Hoping he is a Kuma or Fred sort of cop; fear of a hard one."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地の不利 = disadvantage of not knowing the ground",
+   "subtext": "Charlotte's local knowledge compensates."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "忘れてしまった匂い",
+   "subtext": "A smell he had forgotten for years; quiet nostalgia."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "wrong speaker label 神宮寺",
+   "subtext": "Narration, not speech; no quotes."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She comes to a matter she forgot to mention yesterday."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "少し強引だったじゃない = 'it was a bit pushy, wasn't it'",
+   "subtext": "Shouka's discharge was forced; the detective wants it explained."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "brisk",
+   "register_shift": null,
+   "idiom_or_pun": "独自調査 / 通訳",
+   "subtext": "She offers independent inquiries or interpreting."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "brisk",
+   "register_shift": null,
+   "idiom_or_pun": "指をくわえて見てる = 'watch with a finger in the mouth'",
+   "subtext": "Idiom: stand by helplessly."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そんな感じはする",
+   "subtext": "He recognizes her as someone who cannot sit still."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "お任せ下さい = 'leave it to us' (mock formal)",
+   "subtext": "Joking polite register; a small laugh (not the Hee hee of the series list)."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "歩きで戻る",
+   "subtext": "It is hard to walk back from here; hence a fixed meeting place."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "brisk",
+   "register_shift": null,
+   "idiom_or_pun": "どこからでも通じてる",
+   "subtext": "Even if lost, every road leads to the center."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "brisk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She will show the exact spot when they go there on the way out."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She would like to give him a sightseeing tour if this were not a case."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "気の早い話",
+   "subtext": "'A bit early to ask, I suppose'; wants him back after all this ends."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "brisk",
+   "register_shift": null,
+   "idiom_or_pun": "車を回してこようか = 'shall I bring the car around'",
+   "subtext": "Offer, not an order."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "岩谷という人 = 'that man Iwatani'",
+   "subtext": "She speaks of Iwatani as 'that person called Iwatani'."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "proud, boyish",
+   "register_shift": null,
+   "idiom_or_pun": "災害救助犬 = rescue dog",
+   "subtext": "Recently rescued Shouka; many lives saved; a decorated dog."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "emphatic, boyish",
+   "register_shift": null,
+   "idiom_or_pun": "ぜぇぇぇったい = drawn-out 'ab-so-lute-ly'",
+   "subtext": "Stress through repetition and long vowels."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "わんぱく坊主 = mischievous little rascal",
+   "subtext": "Affectionate; Fritz's will is firm."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "boyish",
+   "register_shift": null,
+   "idiom_or_pun": "山の中で迷子",
+   "subtext": "Tess would find you in the mountains; sets up the Tyrol trip."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fritz",
+   "register_level": "awkward",
+   "register_shift": null,
+   "idiom_or_pun": "そ、そうか = stammering",
+   "subtext": "A little taken aback; reassured on the surface."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "願わくは",
+   "subtext": "He hopes it never comes to that."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "boyish",
+   "register_shift": null,
+   "idiom_or_pun": "犯人 = culprit",
+   "subtext": "A 13-year-old speaks of 'the culprit'; keep that bluntness."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

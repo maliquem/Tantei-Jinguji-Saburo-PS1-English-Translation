@@ -1,0 +1,59 @@
+{
+ "summary": "Jinguji pauses at the entrance to Kabukicho at dusk. Neon lights, crowds and night shops; he accepts the PCD lead at the university has fizzled but feels reawakened.",
+ "tone_profile": "Jinguji, dry but fond of the neon crowd; thirsty hint; patient.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "fond, watchful",
+   "pacing_hint": "look-around boxes"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "039",
+   "mood": "calm, patient",
+   "pacing_hint": "cigarette beats"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "067",
+   "mood": "restless",
+   "pacing_hint": "menus and travel"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, evening of 4/18, Kabukicho entrance.",
+  "007: hope of solving PCD at the university has collapsed; his investigation 'has only just begun' (009).",
+  "Detective must stay calm (027)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he likes the strong will born only in such a crowd"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thirst = wanting a drink"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "盛り = peak (of the night's revelry)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

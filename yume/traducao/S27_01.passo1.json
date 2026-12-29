@@ -1,0 +1,301 @@
+{
+ "summary": "Youko narrates, still at the agency. Twenty minutes later Kumano and Noda arrive in answer to her message. She tells them about the break-in at Yuka's home and her suspicion of Associate Professor Oomori (she denied knowing Kawashima; Youko has a photo of Kawashima with a woman in a pub, and that woman is Oomori). Jinguji returns with Miki and the MO disk hidden behind the lampshade; the monitor shows a PCD production file made by Oomori, locked by a password. Master goes to the police, Youko keeps a backup. Jinguji reports that Miki saw someone who looked like Ishizuka running away. Kumano and Noda leave to take Oomori in; Jinguji goes with Kumano; Youko stays with Miki.",
+ "tone_profile": "Youko narrating: calm, careful, polite, with small worries; Kumano jovial then grim; Noda stiff and correct; Jinguji dry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "anticipation",
+   "pacing_hint": "short opening; time card"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "122",
+   "mood": "waiting, observing",
+   "pacing_hint": "looking at each person"
+  },
+  {
+   "start_line_id": "123",
+   "end_line_id": "229",
+   "mood": "briefing, rising tension",
+   "pacing_hint": "Youko explains in order; Kumano's reactions"
+  },
+  {
+   "start_line_id": "230",
+   "end_line_id": "333",
+   "mood": "revelation, then resolve",
+   "pacing_hint": "the MO scene; each branch repeats the same lines"
+  },
+  {
+   "start_line_id": "334",
+   "end_line_id": "405",
+   "mood": "hopeful, uneasy",
+   "pacing_hint": "Youko's inner thoughts, then the backup"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. She calls Jinguji 'Boss' in speech and 'the boss' in narration, Miki 美貴ちゃん, Kumano 熊野さん (Inspector Kumano), Noda 野田さん (Detective Noda).",
+  "This is the same scene Miki narrates in S26_06: every line spoken by Jinguji, Kumano, Noda and Youko that appears in both must read word for word the same (236-243 = S26_06/029-035; 256-261 = 045-054; 273-291 = 142-163; 080-082 = S26_06/057-060; 304-307 = S26_06/003-004, 199-201; 334 = 'I'm back.').",
+  "The break-in at Yuka's home (the Nagata house) happened this evening; Miki phoned Youko around nine-thirty, about an hour before Youko phoned Kumano (127-129). Do not add a.m. or p.m. Miki came home from the hospital, found someone going through Yuka's room, was seen and the person fled; Miki phoned the police first.",
+  "Youko's evidence: Oomori told Jinguji she did not know Kawashima, but a lab colleague said she must; Youko has a photo of Kawashima with a woman in a pub, and the woman is Oomori. So Oomori hid a link to Kawashima (157-166, 221-222).",
+  "The burglar's aim was the MO disk. Only Yuka's room was torn up, no valuables touched. The culprit/intruder stays neutral (犯人): do not use he or she.",
+  "On the monitor: a PCD production procedure file, maker Kyouko Oomori; the contents cannot be opened without the password (112-121, 250-251). The master goes to the police; Youko makes the backup.",
+  "The Ishizuka sighting is only a possible misidentification in the dark (185-186, 270-271). Noda's remark that Ishizuka's behavior is hard to explain must be played straight.",
+  "Kumano and Noda leave: Noda to the university, Kumano to Oomori's home (280); Jinguji goes along (287-288); Youko stays with Miki (291)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Time card: 'Twenty minutes later'."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君 = 'Youko'; 熊野だ = 'It's Kumano.'"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano got the message via the colleague she left it with (S27_00)."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda argues that Oomori may really have forgotten Kawashima: the lie is not proof."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "grim",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴 = Oomori; rough word, no pronoun needed; she fits all the culprit's conditions."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "重要な参考人 = a very important person of interest; keep 'person of interest'."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "shocked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "賊 = intruder, burglar (neutral); 石塚警視/石塚さん = Superintendent Ishizuka. 共犯者 = accomplice."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの人 = Ishizuka; mild remark, no accusation."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "走り去る人物 = someone running away, not necessarily the burglar."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "uncertain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She can neither believe nor deny that Ishizuka broke in."
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "精製手順 = refining procedure (the file title).",
+   "subtext": null
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "由香の家 = Yuka's home, the house she shares with Miki. 何者かに = by someone unknown."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "偽装心中 = fake murder-suicide; 'at the worst possible moment'; he doubts coincidence."
+  },
+  {
+   "line_id": "144",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "物色している人 = someone rummaging; sex unstated."
+  },
+  {
+   "line_id": "161",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano/Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Photo of Kawashima with a woman in a pub; Youko did not know her, and she is Oomori."
+  },
+  {
+   "line_id": "172",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why is such data in 永田由香's room: he uses her full name, as a police matter."
+  },
+  {
+   "line_id": "178",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "incredulous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "逃げて行く賊の姿が石塚さんに似ていた: quoting what he has just been told."
+  },
+  {
+   "line_id": "199",
+   "resolved_subject": "Noda",
+   "addressee": "Youko",
+   "register_level": "stiff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "われわれ警察 = we of the police; he is ashamed of being useless."
+  },
+  {
+   "line_id": "221",
+   "resolved_subject": "Youko",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if Oomori had forgotten Kawashima, she would have seen his picture in the newspapers about the staged murder-suicide."
+  },
+  {
+   "line_id": "236",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko/Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 = whoever broke in; stay neutral. The prepared English 237 'he had a clear purpose' breaks this."
+  },
+  {
+   "line_id": "253",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial, shocked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "恩師 = Yuka's mentor (her teacher); he calls Oomori that. Do not add a name."
+  },
+  {
+   "line_id": "270",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Possible misidentification: someone of similar build mistaken for an acquaintance in the dark."
+  },
+  {
+   "line_id": "273",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "重要参考人 = person of interest; 一刻も早く = the sooner the better."
+  },
+  {
+   "line_id": "282",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大森さえ押さえれば = once Oomori is held."
+  },
+  {
+   "line_id": "308",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brushing her hair back is her habit; repeated line, same English each time."
+  },
+  {
+   "line_id": "333",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "空き巣 = ordinary sneak thief."
+  },
+  {
+   "line_id": "358",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's way of getting along with the police: master to the police, copy for the agency."
+  },
+  {
+   "line_id": "398",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puts the MO into the drive of the agency computer."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

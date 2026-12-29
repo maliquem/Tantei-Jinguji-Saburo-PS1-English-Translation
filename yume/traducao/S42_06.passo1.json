@@ -1,0 +1,400 @@
+{
+ "summary": "Climax at the park. Jinguji confronts Noda, who holds Miki; Kumano arrives and shouts that Oomori is caught. Noda panics, Miki breaks free and runs, his gun is knocked away and ends at Jinguji's feet after Youko throws herself in; Noda seizes Youko. Jinguji faces the choice to pick up the gun and shoot, hears an inner voice, and in both branches does not shoot. He puts the gun down, walks toward Noda, tells him of his talk with Murai, and Noda reveals his and Oomori's past and motive (revenge on society). Jinguji and Kumano appeal to him to stop.",
+ "tone_profile": "Jinguji: stripped, haunted, then steady; short sentences, plain words. Noda: mocking and manic, rudeness to Jinguji, then raw grievance about Kyouko. Kumano: broken, tender, no bluster. Youko: few words, calm. No melodrama; the horror is in plain statement.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "standoff, inward",
+   "pacing_hint": "slow, many ellipses"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "068",
+   "mood": "explosive, chaotic",
+   "pacing_hint": "very fast action beats"
+  },
+  {
+   "start_line_id": "069",
+   "end_line_id": "117",
+   "mood": "haunted, decisive",
+   "pacing_hint": "fragmented, inner voice vs Youko"
+  },
+  {
+   "start_line_id": "118",
+   "end_line_id": "186",
+   "mood": "tense stillness",
+   "pacing_hint": "short; action then silence"
+  },
+  {
+   "start_line_id": "187",
+   "end_line_id": "260",
+   "mood": "confrontational, bitter",
+   "pacing_hint": "long speeches, Noda interrupted by Jinguji"
+  },
+  {
+   "start_line_id": "261",
+   "end_line_id": "332",
+   "mood": "grief, appeal",
+   "pacing_hint": "measured, building to a quiet close"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Order of stages: (A) Miki is Noda's hostage while Jinguji and Kumano talk (cases around 128-153, 162-163, 123-126); (B) Kumano shouts that Oomori is caught, Miki shoves Noda and runs, the gun is knocked loose, Youko knocks/throws it to Jinguji, Noda seizes Youko (032-068); (C) Noda holds Youko (189-191: 'this woman'), Jinguji puts the gun down and advances (179-198).",
+  "Both choices end with Jinguji NOT shooting: 'Don't Shoot' directly; 'Shoot' leads to Youko's plea and his refusal (113-114).",
+  "The katakana-only lines (055-057, 069, 075-084, 113-114) are an inner voice, not speech: no quotes, flat and eerie; 113-114 mean 'I will not shoot'.",
+  "'That time' (あの時) refers to a past failure/event of Jinguji; never explained in this block: do not specify.",
+  "Noda calls Oomori 'Kyouko' (given name), says the two were close from long ago, and blames Tetsuji Murai ('that man', 251-264) for destroying their longing/ideal and her emotions. Noda says it was Murai; he does not describe what Murai did.",
+  "Jinguji met Tetsuji Murai (201) and was told of Kyouko's childhood and Murai's regret (203-212): keep that vague, no detail beyond what is said.",
+  "Noda did not kill Kumano outright; Oomori did not kill Yuka outright (296-303): 'You didn't spare them; you could not.'",
+  "Kumano's lines: Noda once told him he never understood Kumano's way of living; 'Not yet… you still have plenty of chances to learn it' (310-314); 'You smiled for me back then' (316).",
+  "Noda's threat: he will break Youko's neck / kill her if Jinguji comes closer (187-191).",
+  "Jinguji's final point: the place to return to is not the past but now (328-329).",
+  "Save prompt at 330 (Yes/No)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'End it now' = stop (not just surrender)."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She seems to smile at him despite being held; a trusting smile (also 016, 168)."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is driven on by the time he has lived through: not by Oomori's orders alone."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "rude, shouting",
+   "register_shift": "formal mask gone",
+   "idiom_or_pun": null,
+   "subtext": "First use of 'Kyouko' for Oomori: intimate."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki shoves Noda and runs; the gun is thrown into the air."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "urgent, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Take it' = she sends the gun to him; passive 'it was knocked/flicked' in 050."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "inner voice",
+   "addressee": "Jinguji",
+   "register_level": "flat command",
+   "register_shift": null,
+   "idiom_or_pun": "katakana = non-human, mechanical voice",
+   "subtext": "'Pick it up… You…': fragmentary orders; the voice later says 'Shoot' repeatedly."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Noda",
+   "addressee": "everyone",
+   "register_level": "rude, manic",
+   "register_shift": "slurred, elongated vowels",
+   "idiom_or_pun": null,
+   "subtext": "He has lost control: 'kill the lot of you'."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "inner voice / Jinguji",
+   "addressee": "Youko (thought)",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Youko… what will I do': he thinks of her before the choice."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The word means 'No, it's different (from back then)', not 'That wasn't it'. See next line."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Good call': sneering praise for not shooting."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had not hesitated back then: he trusted himself; so why does he doubt now."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "'ruled by a dream'",
+   "subtext": "Echo of the dream/waking motif; keep the word 'dream'."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "pleading",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki is still held here (stage A)."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": "mock politeness on 'Mr. Jinguji'",
+   "idiom_or_pun": null,
+   "subtext": "'Playing the hero again?'; calls himself the villain."
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji and police",
+   "register_level": "rude, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You hypocrites'; blames society."
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks if Jinguji is all right."
+  },
+  {
+   "line_id": "163",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "weak, frightened",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Written in soft kana: a faint 'Mr. Jinguji…'."
+  },
+  {
+   "line_id": "176",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sees Jinguji light a cigarette; 'What are you playing at?'"
+  },
+  {
+   "line_id": "189",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "rude, shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The hostage is Youko ('this woman', 191)."
+  },
+  {
+   "line_id": "201",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "level, formal-ish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Tetsuji Murai' named in full; Jinguji will not say what Murai did."
+  },
+  {
+   "line_id": "208",
+   "resolved_subject": "Murai",
+   "addressee": "Noda (via Jinguji)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Murai hoped Noda was at Kyouko's side; he trusted Noda to protect her."
+  },
+  {
+   "line_id": "216",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "rude, laughing",
+   "register_shift": "laugh then fury",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "226",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The one who lost someone he trusted' = Kumano."
+  },
+  {
+   "line_id": "227",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I never asked anyone to trust me.'"
+  },
+  {
+   "line_id": "239",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "bitter",
+   "register_shift": null,
+   "idiom_or_pun": "'those days' = Kyouko's childhood before the damage",
+   "subtext": "Kyouko was nearly back to who she once was: 'because of you lot'. 'You' = Jinguji and the police."
+  },
+  {
+   "line_id": "242",
+   "resolved_subject": "the man = Murai",
+   "addressee": "Jinguji",
+   "register_level": "bitter",
+   "register_shift": null,
+   "idiom_or_pun": "'longing' / 'ideal' (same word family as 'ideal' in 308)",
+   "subtext": "'Longing shared by Kyouko and me': the dream they had; keep it a dream/longing, not 'admiration'."
+  },
+  {
+   "line_id": "250",
+   "resolved_subject": "Kyouko",
+   "addressee": "Jinguji",
+   "register_level": "bitter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Revenge became her only support."
+  },
+  {
+   "line_id": "259",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "sarcastic",
+   "register_shift": "mock gratitude",
+   "idiom_or_pun": null,
+   "subtext": "'We should thank Murai': he gave us the will to live."
+  },
+  {
+   "line_id": "267",
+   "resolved_subject": "Noda",
+   "addressee": "everyone (the world)",
+   "register_level": "mocking, cheerful",
+   "register_shift": "wheedling polite plural",
+   "idiom_or_pun": "'in a flash / with a bang' (pa-a-tto)",
+   "subtext": "A grotesque cheerful invitation to vanish together; 265-266 are wild asides."
+  },
+  {
+   "line_id": "269",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "casual, unhinged",
+   "register_shift": "slang, light tone",
+   "idiom_or_pun": null,
+   "subtext": "'I learned as a cop': nobody is right."
+  },
+  {
+   "line_id": "283",
+   "resolved_subject": "Noda about Kyouko",
+   "addressee": "Jinguji",
+   "register_level": "fierce",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That woman' = Kyouko; he will protect her for life."
+  },
+  {
+   "line_id": "286",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "hard, dry",
+   "register_shift": "from level to harsh",
+   "idiom_or_pun": "'stop being spoiled'",
+   "subtext": null
+  },
+  {
+   "line_id": "296",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why not kill Kumano outright? Not 'refused to', 'could not'."
+  },
+  {
+   "line_id": "306",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A way for the two of you to go on living': together, outside revenge."
+  },
+  {
+   "line_id": "310",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "fatherly, gentle",
+   "register_shift": "no bluster",
+   "idiom_or_pun": null,
+   "subtext": "'You said you never got to know my way of living': he answers 'not yet'."
+  },
+  {
+   "line_id": "316",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You smiled for me': a past moment, unspecified."
+  },
+  {
+   "line_id": "328",
+   "resolved_subject": "Jinguji",
+   "addressee": "Noda",
+   "register_level": "steady",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The place to return to': the present, not the past."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

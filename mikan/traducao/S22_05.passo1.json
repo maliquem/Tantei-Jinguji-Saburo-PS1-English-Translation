@@ -1,0 +1,156 @@
+{
+ "summary": "Jinguji sneaks through the Okayasu building, finds the 3rd floor is Okayasu-gumi's office, and eavesdrops on two thugs: Maehara killed Ikegami (the reporter he killed in Murson) and the serial murders, and a stolen ledger is back in the safe; he deduces the kitchenette hides the safe ('they only see it when making tea').",
+ "tone_profile": "Dry, tense first-person noir; short sentences, held breath. Rising shock at the overheard talk, then cold resolve.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "cautious, scouting",
+   "pacing_hint": "slow, observational"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "013",
+   "mood": "impatient, frustrated",
+   "pacing_hint": "short reactive lines; variants by game state"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "045",
+   "mood": "hostile, boastful thug talk overheard",
+   "pacing_hint": "fast, slangy, overlapping"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "057",
+   "mood": "stunned, then controlled",
+   "pacing_hint": "heartbeat, then sorting thoughts, then backing away"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "096",
+   "mood": "neutral, procedural",
+   "pacing_hint": "short examine/inventory/branch variants"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), alone, eavesdropping at the office door; he has not met Maehara.",
+  "Ikegami (Gami) was killed by Maehara of Okayasu-gumi; Maehara is also the Foreign Worker Serial Murders killer. Jinguji learns this here, from the thugs.",
+  "The ledger (帳簿) Ikegami stole in Murson was recovered by Okayasu-gumi and is kept in a safe; the boss (オヤジ = Hitoshi Okayasu) keeps the safe key himself.",
+  "Thugs: 若い男 (young man, early 20s) and 男 (older/other); both are low-level and boasting. They say they see the safe only when pouring tea or moving goods: this is the hint that the safe is in the kitchenette.",
+  "Floor: 4th/5th storage, 1st/2nd OWI offices, 3rd floor = Okayasu-gumi (red carpet). Doors: Door 1 Meeting Room, Door 2 The Office (two men inside when they are back), Door 3 President's Office, plus kitchenette.",
+  "Quotes: 031, 032, 037, 038, 040, 041, 044, 045 open a quote that continues into the next box; the quote closes only where the original has the closing bracket (033, 036, 039, 042, 043, 045).",
+  "Inventory entries (手帳, プルリング, 針金, マグネットキー) already have fixed English; magnetic key was found in the president's office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "the young thug",
+   "addressee": "the other thug",
+   "register_level": "rough young yakuza slang",
+   "register_shift": null,
+   "idiom_or_pun": "オヤジ = the boss (Okayasu), 'old man'",
+   "subtext": "says the boss is soft; would snatch the detective's assistant (Youko) himself"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "the older thug",
+   "addressee": "the young thug",
+   "register_level": "rough, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "息がかかってんだゾ = under the influence/protection of Kanto Meiji-gumi",
+   "subtext": "warns that touching Jinguji's circle risks Kanto Meiji-gumi retaliation"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Maehara (killer), Ikegami (the 'ブン屋'), the ledger",
+   "addressee": "the young thug",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ブン屋 = newspaperman (slang); 兄貴 = senior gang member; 殺った = killed",
+   "subtext": "the reporter killed in Murson is Ikegami; the ledger he stole came back; with it the other side (Kanto Meiji-gumi/the reporters) can do nothing"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "the young thug",
+   "addressee": "the older thug",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "手が出ない = can't lay a hand on it, and also helpless",
+   "subtext": "agrees the rivals are helpless, adds that the gang's own members cannot reach the safe either"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "young thug",
+   "addressee": "other thug",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "お茶汲み = making tea; ブツ = goods/stuff",
+   "subtext": "KEY CLUE: the safe is seen only while making tea, so it is in the kitchenette (line 086-088 echoes this)"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Maehara",
+   "addressee": "the older thug",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "アブネー人 = a dangerous guy",
+   "subtext": "Maehara laughs while telling how he killed Ikegami"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Maehara",
+   "addressee": "the older thug",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he should simply bury the bodies unnoticed"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Maehara",
+   "addressee": "the older thug",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "わざと逃がして = lets the victim run on purpose; コロシ = killing",
+   "subtext": "Maehara hunts victims for sport; this explains the serial murders"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "the boss (オヤジ) and Maehara",
+   "addressee": "young thug",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "キレる = snap",
+   "subtext": "even the boss cannot rein Maehara in"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Maehara",
+   "addressee": null,
+   "register_level": "Jinguji's narration",
+   "register_shift": null,
+   "idiom_or_pun": "「前原」 in brackets = a name he is hearing for the first time",
+   "subtext": "first time Jinguji learns the killer's name"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "社長 = president, i.e. the gumi boss Hitoshi Okayasu (company front)",
+   "subtext": "the president's office is the yakuza boss's room"
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "thugs (quoted)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "quote of the thugs' remark; this is a deduction, not new information"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

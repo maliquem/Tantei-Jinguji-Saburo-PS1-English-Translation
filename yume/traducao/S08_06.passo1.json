@@ -1,0 +1,237 @@
+{
+ "summary": "Kumano narrates, outside Yuka Nagata's home. A girl (Miki, Yuka's younger sister) opens the door, then Youko and Jinguji are there. Miki explains Yuka lives with her, always home by about 9 p.m., and did not return or call since last night. She says Jinguji and Youko had looked into someone following Yuka three days ago. Jinguji says he has a lead nearby (Izumicho 2-20) and goes; Youko stays with Miki; Kumano and Noda follow. Look/menu filler.",
+ "tone_profile": "Kumano gentle and fatherly with a frightened girl, jovial with Youko and Jinguji; Noda guarded; Miki halting, close to tears, then polite and pleading; Jinguji dry and reassuring; Youko warm and big-sisterly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "formal, expectant",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "029",
+   "mood": "tender, observant",
+   "pacing_hint": "Kumano's reflections"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "072",
+   "mood": "anxious, then reassuring",
+   "pacing_hint": "Miki's speech breaks off with dashes; Kumano calms"
+  },
+  {
+   "start_line_id": "073",
+   "end_line_id": "109",
+   "mood": "surprised reunion, urgent",
+   "pacing_hint": "quick overlapping chatter; Miki pleads at 096-099"
+  },
+  {
+   "start_line_id": "110",
+   "end_line_id": "147",
+   "mood": "idle, then departing",
+   "pacing_hint": "short boxes; 145-147 brisk exit"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Before 033 he does not know the girl's name; she called the police. Her name is Miki Nagata, Yuka's younger sister. Kumano then calls her 'Miki'.",
+  "Yuka and Miki live together in this apartment. Yuka usually gets home about 9 p.m. and calls if late. No call since yesterday; she never stayed out without word.",
+  "Miki says she and Youko (Yuka's friend) asked Jinguji's team three days ago to look into someone following Yuka; Jinguji said not to worry.",
+  "Kumano deduces Jinguji went to the stalker; he must not name or describe the stalker (not stated).",
+  "Jinguji's lead address: Izumicho 2-20, not far. Youko stays with Miki. Jinguji calls Kumano 'Kuma'.",
+  "Noda finds Jinguji oddly intriguing; Kumano says that shows he is a good judge of people. Jinguji already knew Noda's name ('You're Noda, right?').",
+  "Days since vanishing: Miki says she has had no word since last night but also that three days passed since the request: keep both as written."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "the girl (Miki)",
+   "addressee": "Kumano",
+   "register_level": "polite, eager",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We've been waiting for you': she called the police"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腐れ縁 = an irksome-but-lasting bond; fate keeps throwing them together",
+   "subtext": "Affectionate grumbling"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Relieved that a woman (Youko) is here to comfort the girl"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano guesses her as the missing woman's sister and the caller; she is still 'the girl' in narration"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "信頼 = trust",
+   "subtext": "Echoes the trust theme; Kumano feels bound to deserve it"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "gentle, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "美貴ちゃん = affectionate 'Miki'",
+   "subtext": null
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She starts to say 'from the university' and corrects herself to say her sister is a research student"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "the earlier missing people",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Those people' = victims from the TV news; the cause is unknown"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心当たり = a hunch / someone he has in mind",
+   "subtext": "Kumano asks what lead Jinguji might have"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "'we' (Miki and the family side) asked Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Japanese drops the asker; keep it as 'we had them look into'"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Then he went to that person'; the person stays unnamed"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "approving",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You have a good eye for people', a hint of irony/pride; leave open"
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji and Noda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing question, since they seem to know each other; do not add that they met earlier"
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, evasive",
+   "register_shift": null,
+   "idiom_or_pun": "まあ、そんなところだ = 'Something like that'",
+   "subtext": null
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ちょっとした知り合い = 'a slight acquaintance'",
+   "subtext": "Understates that she is a client; keep him vague"
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Miki",
+   "addressee": "Youko and Jinguji",
+   "register_level": "urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls them by name, so she already knows them"
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual, big-sisterly",
+   "register_shift": "drops polite form",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lead nearby, not certain; he does not say what it is"
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = 'Boss' (Youko to Jinguji)",
+   "subtext": null
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cannot rule out a link to the serial case; telling the girl would be too cruel"
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "an unseen man (Jinguji)",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "男の声 = 'A man's voice'; speaker label only",
+   "subtext": "Kumano names him at 117"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

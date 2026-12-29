@@ -1,0 +1,348 @@
+{
+ "summary": "The park plaza. Masataka asks Jinguji's help finding the old lady's wallet; Jinguji accepts (or declines with a lesson); the young pair search; the wallet is found and returned. Menu for asking about description, place, contents.",
+ "tone_profile": "Warm and light, then a short fatherly lesson; Masataka puppy-eager, Shouka gentle.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "bright",
+   "pacing_hint": "greeting and the plea"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0036",
+   "mood": "dry",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0117",
+   "mood": "still",
+   "pacing_hint": "park description"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0138",
+   "mood": "comic-eager",
+   "pacing_hint": "Masataka's pitch, Jinguji gives in"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0150",
+   "mood": "firm, fatherly",
+   "pacing_hint": "the lesson in the decline branch"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0204",
+   "mood": "heartwarming",
+   "pacing_hint": "wallet found, couple runs off"
+  },
+  {
+   "start_line_id": "0205",
+   "end_line_id": "0235",
+   "mood": "detail-gathering",
+   "pacing_hint": "clue questions"
+  },
+  {
+   "start_line_id": "0236",
+   "end_line_id": "0263",
+   "mood": "light",
+   "pacing_hint": "Shouka's request, the find"
+  },
+  {
+   "start_line_id": "0264",
+   "end_line_id": "0298",
+   "mood": "wry",
+   "pacing_hint": "searching"
+  },
+  {
+   "start_line_id": "0299",
+   "end_line_id": "0314",
+   "mood": "calm",
+   "pacing_hint": "exit options"
+  }
+ ],
+ "invariants": [
+  "The cat has been left at Shouka's apartment for the day.",
+  "The old lady's wallet is a small brown clasp coin purse with a bamboo picture and a turtle-shaped charm; the original gives conflicting colors (Masataka: brownish; Shouka: red; 0181: brown with a vermilion bamboo). Keep as written.",
+  "She fed pigeons at the entrance, then sat on a bench in the sun; she bought pigeon feed in the park.",
+  "It holds not much money but a photo of her grandchild, a boy of about five.",
+  "In the accept branch Jinguji only searches while in the park; whoever finds it gives it to Masataka.",
+  "In the decline branch Jinguji tells Masataka to try on his own first and come back if truly stuck; he promises help then.",
+  "Where found: shown in 0166 (Jinguji hands it over) or 0180 (Masataka finds it himself)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Male voice (Masataka)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A voice calling out before seeing him."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The kitten stays at her flat at least during the day."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "案の定 = as expected",
+   "subtext": null
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": "teasing",
+   "idiom_or_pun": "やらかす = to mess up",
+   "subtext": "He first assumes Masataka caused trouble."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls her 'おばあさん' kindly; Jinguji says ばあさん."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sees where this is going."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": "hopeful",
+   "idiom_or_pun": null,
+   "subtext": "A timid 'Can't you...?'"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not as if he were idle."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": "pleading",
+   "idiom_or_pun": null,
+   "subtext": "'Even so, somehow...'"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Masataka and Shouka (together)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joint thanks."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ついでに = while I'm at it",
+   "subtext": "Limited help."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can you say you did your best?'"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compares Masataka's wallet task with his own paid job: once you take something on, same responsibility."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "firm",
+   "register_shift": "softening",
+   "idiom_or_pun": null,
+   "subtext": "He promises help if it truly fails."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji (narrator speech)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "fond",
+   "idiom_or_pun": "ハッパをかける = to give a push",
+   "subtext": "Praise slipped in: 'He's a good man.'"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "teasing",
+   "idiom_or_pun": null,
+   "subtext": "'I'll go along with the man's duty.'"
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-eager",
+   "register_shift": null,
+   "idiom_or_pun": "本職 = the real professional",
+   "subtext": null
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The pair run off like puppies."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "boastful",
+   "idiom_or_pun": null,
+   "subtext": "He says he may have talent for beating a real detective."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reports what Masataka said when he found it: now we need not trouble Mr. Jinguji."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Red color; contradicts Masataka's brownish (keep both)."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "evasive",
+   "idiom_or_pun": null,
+   "subtext": "He asked about money; she answers with the photo."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "For Masataka, a wallet search is a big deal."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only in the decline branch: Shouka understands his speech and smiles without words."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She means 'you are really on another level'."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "amazed",
+   "idiom_or_pun": "うっそ = no way",
+   "subtext": null
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "灯台下暗し = it's darkest under the lighthouse (what is closest is hard to see)",
+   "subtext": "A proverb; keep the sense."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "プルトップ = an old-style pull-tab from a can",
+   "subtext": "'Nostalgic' tab: dates him."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Never mind the child's shoe; the wallet comes first."
+  },
+  {
+   "line_id": "0297",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unless someone already took the money and tossed it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

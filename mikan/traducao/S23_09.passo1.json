@@ -1,0 +1,38 @@
+{
+ "summary": "Narrator Yono. At the door of Gotou's private room he knocks, gets no answer, knocks harder and the door swings open on a dim room. It is still a little early for the appointment (about 14-15 minutes), but he goes in intending to begin the deal early.",
+ "tone_profile": "Tense, procedural; short.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "uneasy, resolute",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono. Three boxes have only 3 lines.",
+  "'約束の時間' = the time Gotou set for the meeting; '14-15 minutes' means fourteen or fifteen minutes left.",
+  "He intends to start the 'deal' (取引) with Gotou, i.e. the evidence-for-promise exchange."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "１４〜５分",
+   "subtext": "'14〜5分' = fourteen or fifteen minutes, written loosely."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou (absent)",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "取引",
+   "subtext": "The 'deal' = handing over evidence in exchange for the promise not to publish his name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

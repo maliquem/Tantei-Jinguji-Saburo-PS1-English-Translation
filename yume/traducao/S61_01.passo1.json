@@ -1,0 +1,43 @@
+{
+ "summary": "Both wardrobes were ransacked, even the jacket pockets; no MO disk; maybe the intruder had a clear target.",
+ "tone_profile": "Dry noir narration; short thoughts on what the intruder wanted; the three-ellipsis search beat; cases grow terse. Do not say who the intruder is.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "thinking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "028",
+   "mood": "patient",
+   "pacing_hint": "search beats"
+  }
+ ],
+ "invariants": [
+  "Second visit to Yuka's room, now ransacked; Jinguji is looking for the MO disk the intruder was after (after Miki came home and the intruder fled).",
+  "Both wardrobes are ransacked; pockets are disturbed; he wonders whether the intruder wanted valuables. The jackets' pockets are all disturbed. Any hiding place would be somewhere the intruder did not search."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "the intruder",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "金目の物: valuables",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "the intruder",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If the disk is anywhere, it is in a place the intruder did not search."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

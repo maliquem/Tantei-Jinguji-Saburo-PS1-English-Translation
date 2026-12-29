@@ -1,0 +1,87 @@
+{
+ "summary": "At the entrance to Kabukicho by day. Jinguji looks at the signs, shops and crowd, smokes and thinks about PCD. His body knows these streets and the old haunt calms him. He ponders giving the bottle to Miyoshi, then picks his next stop.",
+ "tone_profile": "Jinguji, dry and wistful; Kabukicho by day vs by night is a leitmotif; he calls it a place he likes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "contemplative city observation",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "070",
+   "mood": "smoking, brooding, comforted by the old district",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "080",
+   "mood": "choosing",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kabukicho in the daytime (before the shops fill); the district is one of Japan's biggest entertainment areas.",
+  "He thinks Miyoshi would gladly analyze the bottle (063-064).",
+  "027 is a bare label-like box: 'a faint clue: PCD'.",
+  "Menu names: 看板 = Sign, 店 = Shops, 人ごみ = Crowd, アルタ前 = In Front of Alta, 靖国通り = Yasukuni Street, コマ劇場前 = Koma Theater."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He likes the strong will that only this crowd gives rise to."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目を覚まされ = woken up; echoes the wake/dream motif lightly.",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "風俗店 = adult-entertainment shop, open before dark.",
+   "subtext": "012 is a dry quip on how keen the business is. Do not sensationalize."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fragment, no verb: 'A faint clue, PCD.'"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "冴え = his usual mental sharpness.",
+   "subtext": null
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "古巣 = old haunt, home ground.",
+   "subtext": "He feels relief at being back; his mind goes blank as he smokes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,35 @@
+{
+ "summary": "Jinguji walks into Shinjuku Central Park in daylight. Masataka's call can come in (already translated). The park is sunny and full of families and couples; the trees are fresh and green.",
+ "tone_profile": "Light, open, calm; descriptions of sun and green; a quiet interlude.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "phone call from Austria",
+   "pacing_hint": "already translated"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0091",
+   "mood": "calm park, light smoking murmurs, neutral menus",
+   "pacing_hint": "short, easy"
+  }
+ ],
+ "invariants": [
+  "Shinjuku Central Park in clear daytime weather; families and couples.",
+  "Park has no cigarette vending machine; he leaves to buy cigarettes if he is out.",
+  "The park's trees are among the greenest places in Shinjuku."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0037",
+   "resolved_subject": "families and couples",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subjects are dropped: the people in the park are looking for a brief rest."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,76 @@
+{
+ "summary": "Youko wanders into a building that looks like the research wing: quiet corridor, shelves of lab equipment, a closed door. She feels like an intruder and decides to go to the meeting place.",
+ "tone_profile": "Youko narrating in first person: warm, observant, hesitant, soft self-questions, small wry self-observations. Short interior beats; plain words. Curious, a little uneasy at trespassing.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "uneasy curiosity",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "019",
+   "mood": "curiosity about equipment",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "033",
+   "mood": "unsure, hurrying",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "066",
+   "mood": "choosing a destination",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. She does not know whether this is Yuka's lab (028-029): keep it uncertain.",
+  "Equipment: a device with a cylinder on top and a gas-cock-like fitting underneath; she cannot tell what it is (016). Do not identify it.",
+  "Filtration devices and heating devices evoke nostalgia; she once got burned during an experiment when little (018-019).",
+  "Door shut, no voices, she will not open it (021-026).",
+  "Choices: 教室前 = Classrooms (ordinary classroom building, 064); 図書館 = Library (066)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "研究棟 in quotes: 'what looked like the Research Building'",
+   "subtext": "She is guessing from appearance."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She picks up one piece of equipment out of many."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小さい頃 = when I was little",
+   "subtext": "Literal; keep childhood experiment burn."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt whether this is the lab where Yuka belongs; many similar labs."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

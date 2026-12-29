@@ -1,0 +1,137 @@
+{
+ "summary": "Night at the Kabukicho Ichibangai arch. Jinguji meets Kuma again (the same encounter as SC03_22 at night), gets the Karasuhama tip, and Kuma hurries off. Neon, cigarette asides, menu lines on the arch and Kuma.",
+ "tone_profile": "Warm friendly banter over neon night; at ease in his own city.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "pleased, then neon",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0029",
+   "mood": "comfortable, wry",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0114",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0137",
+   "mood": "warm then rushed",
+   "pacing_hint": "Kuma talks, hurries off"
+  }
+ ],
+ "invariants": [
+  "Same facts as SC03_22: Kuma = Sanzou Kumano, veteran Inspector at Yodobashi; he tells Jinguji to ask Karasuhama, the Alta police box officer by the East Exit.",
+  "Kuma leaves in a hurry; he says he will be in touch (0136).",
+  "It is night: the neon has come on."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano (man's voice)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed voice until 0002."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The arch is 'showing off' its beauty: personification."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing about his Marlboro habit."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A place that jars outsiders is comfortable for him."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-aware: maybe only he feels that way."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The glowing arch releases the 'power' stored during the day: mild personification."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pre-written English says 'those mustache': keep 'that mustache'. Flag."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The three of us = Jinguji, Youko, Kuma."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ぼちぼち = so-so."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "friendly",
+   "register_shift": "sincere",
+   "idiom_or_pun": null,
+   "subtext": "He had forgotten about Karasuhama."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふもっ！ = a start of surprise.",
+   "subtext": "He suddenly remembers urgent business."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

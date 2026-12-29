@@ -1,0 +1,198 @@
+{
+ "summary": "Jinguji reports at the client's door. Miki (not yet named) opens it, hostile; Yuka comes out, Miki is introduced, and Jinguji tells Yuka the stalker is found. Narration then sees a hitch: Yuka asked 'who was it?'.",
+ "tone_profile": "Dry noir with comic sister banter; reflective, melancholy narration about wounds; Jinguji's quiet suspicion at the end.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "tense, awkward",
+   "pacing_hint": "door opens, girl is suspicious"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "036",
+   "mood": "comic",
+   "pacing_hint": "quick sibling banter"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "048",
+   "mood": "light, teasing",
+   "pacing_hint": "Miki's age, shouting from inside"
+  },
+  {
+   "start_line_id": "049",
+   "end_line_id": "064",
+   "mood": "serious, quiet",
+   "pacing_hint": "report; narration slows"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "080",
+   "mood": "uneasy, reflective",
+   "pacing_hint": "short suspicious beats, ellipses"
+  },
+  {
+   "start_line_id": "081",
+   "end_line_id": "106",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. It is night (009).",
+  "The girl at the door is Miki Nagata, Yuka's younger sister, 19, a cram school student since this spring after failing the entrances. Until Yuka says her name (033/039) she is only 'the girl'; Jinguji does not know who she is.",
+  "Jinguji introduces himself as a private detective, politely (私), and asks for Yuka by given name.",
+  "He tells Yuka everything; he says Saitou will not do it again; he does not name Saitou in the spoken lines.",
+  "Hitch he notices: Yuka asked 'who was it?' (誰) not 'what kind of person', as if she had a guess, and her 'I see...' sounded disappointed. He decides it is overthinking and the case is closed. Keep both quotes exact: 『誰だったんです？』 and 『そうですか……』.",
+  "No smoking in a client's home.",
+  "The save prompt (080) is a system line."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "the girl (Miki, unnamed)",
+   "addressee": "Jinguji, unseen at first",
+   "register_level": "polite/domestic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She sounds cheerful on opening, then cools when she sees him."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "girl = Miki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Ah... you're the one...' she has been told about the detective; her voice turns cold. Trailing-off, no quote close on this box."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka, calling into the house",
+   "register_level": "casual, childish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お姉ちゃん = 'Sis'; 探偵さん is slightly teasing"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Yuka",
+   "addressee": "Miki",
+   "register_level": "scolding, sisterly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fears Miki was rude; the first time Miki is named."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka",
+   "register_level": "casual, indignant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Proof she was indeed rude."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": null,
+   "addressee": "the girl",
+   "register_level": "polite, formal with a stranger",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks for 由香さん by given name because he does not know the girl's surname relation; the address table gives Ms. Nagata for his own address to Yuka."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "予備校生 = cram school student who failed the university entrance exams",
+   "subtext": "Yuka is embarrassed, gentle self-mockery about her sister; 'next year for sure' is a joke."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Miki, shouting from inside the house (voice only)",
+   "addressee": "Yuka and Jinguji",
+   "register_level": "casual, shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic: she heard them."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "slangy, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "聞こえてるっつーの = 'I can hear you, you know!'",
+   "subtext": null
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "from polite hesitation to a brisk, businesslike delivery",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Already?' is surprise but also a flicker of something else; do not make it either relief or fear."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "誰 asks 'who', which is what the narration picks up on at 066-071; keep the word as 'who'."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent reaction box, a pause before he explains."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite thanks; she will pay 'at a later date'."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人様の家 = someone else's home (politeness norm)",
+   "subtext": null
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The girl is openly wary of him; a call now would look rude."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

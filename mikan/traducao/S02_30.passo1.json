@@ -1,0 +1,98 @@
+{
+ "summary": "Narrator Yono. Days later, at Mitsubeni Murson, he meets a courteous manager and reports suspected illegal dumping by factories at Lemcha. The man seems genuinely concerned, asks which company, says Mitsubeni strictly told affiliated factories to follow Daban's limits and that the water reports sent to Mitsubeni showed no problems. Yono softens and waits for his own lab result.",
+ "tone_profile": "Yono: cautious, guarded then hopeful. The manager: smooth, polite corporate, sincere-sounding. Tension beneath courtesy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "guarded",
+   "pacing_hint": "short framing"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "031",
+   "mood": "hopeful, observing",
+   "pacing_hint": "branch looks; Yono's reflections on corporate ethics"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "051",
+   "mood": "polite confrontation, thaw",
+   "pacing_hint": "measured corporate speech; Yono's softening"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Setting: Mitsubeni Murson (Mitsubeni Trading's Murson office); the person in charge is a man.",
+  "Yono suspects industrial waste is being dumped illegally into the sea since the industrial park was built at Lemcha; he does not know which company's factory.",
+  "The manager says the water test reports delivered to Mitsubeni showed no problems and met Japanese standards (later revealed to be forged).",
+  "Yono, without proof, is cautiously hopeful and awaits his own water quality result.",
+  "The manager promises a quick re-investigation; the company president backs coexistence with the local environment."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "三紅商事 = Mitsubeni Trading (appointment); visited Mitsubeni Murson, its local arm."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "エコノミックアニマル = economic animal",
+   "subtext": "Pleased that even such a company exists."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence runs across 014-015: with clear evidence and Mitsubeni Murson's help, he might stop the factories that dump industrial waste illegally."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "the manager",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono reads him as sincerely sorry."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "the manager",
+   "addressee": "Yono",
+   "register_level": "polite corporate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Environmental destruction is a wrong in itself."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Yono",
+   "addressee": "the manager",
+   "register_level": "polite",
+   "register_shift": "softens",
+   "idiom_or_pun": null,
+   "subtext": "Sympathizes: a company this size cannot keep track of the sites."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "the manager",
+   "addressee": "Yono",
+   "register_level": "polite corporate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reports 'delivered to us' showed nothing; they were forged, irony only later."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

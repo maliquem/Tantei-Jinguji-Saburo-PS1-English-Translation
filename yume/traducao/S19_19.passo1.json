@@ -1,0 +1,38 @@
+{
+ "summary": "Kumano (narrator) orders Noda to split up and search for Murooka, without chasing him too far; he swears not to lose him this time.",
+ "tone_profile": "Clipped orders from a veteran cop, with grim resolve in the narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "tense, determined",
+   "pacing_hint": "short, fast"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano, ワシ voice; Noda answers 'Understood.' stiffly, played straight.",
+  "Murooka got away once before; 003-004 'this time' refers to that.",
+  "One quote over 000-001: opens in each box, closes at 001."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "senior to junior, firm",
+   "register_shift": null,
+   "idiom_or_pun": "手分けして = split up",
+   "subtext": "深追いはするな = do not chase him too far; a safety order, fatherly, and the Noda storyline gives it weight"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今度こそ = this time, unlike the last time he escaped"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,59 @@
+{
+ "summary": "Evening version of the Yakitori Alley scene (SC05_63): Jinguji returns behind the station, nearly collides with a man leaving a shop, smoking asides, looks at the alley (yakitori smell, a shop, the underpass), and a man he takes for Isozaki flees toward the Great Guard.",
+ "tone_profile": "Dry noir; slightly melancholy night mood in the smoking asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "alert, then wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0049",
+   "mood": "idle",
+   "pacing_hint": "smoking one-liners"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0093",
+   "mood": "tense",
+   "pacing_hint": "look, recognition, flight"
+  }
+ ],
+ "invariants": [
+  "Same as SC05_63, but at night: the man he bumps into comes out of a shop; the sighting is a hunch that it is Isozaki.",
+  "Lines 0008-0009 are narration even though the speaker tag says 'man' (data quirk): do not put them in the man's mouth.",
+  "The alley smells of grilled chicken (yakitori); the shop is a regulars' place."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker tag says 男 but the line is narration; same for 0009."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "trailing 'I reached for a cigarette…'",
+   "subtext": "He finds the pack empty (0013), a small comic beat."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The faded alley suits drifting smoke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

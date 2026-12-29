@@ -1,0 +1,53 @@
+{
+ "summary": "Correct-answer screen: Youko congratulates the player and begins the official solution (wire loop on the table leg, out through the mail slot, candle under the wire).",
+ "tone_profile": "Delighted host turning methodical.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "delighted",
+   "pacing_hint": "bright"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "006",
+   "mood": "explanatory",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (host).",
+  "Solution part 1: after the stabbing, the culprit hooks a looped wire on a table leg and runs it out through the mail slot; a candle (taken from the rooms) is set right under the wire beside the body.",
+  "Box 007 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": null,
+   "addressee": "player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "breaks the poker face; she is thrilled"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Youko",
+   "addressee": "player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "正直言って驚きです = honestly I'm amazed",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "輪にした針金 = wire made into a loop",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

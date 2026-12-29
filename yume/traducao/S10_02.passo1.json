@@ -1,0 +1,209 @@
+{
+ "summary": "Youko narrates at the Shinjuku West Exit with Miki. Looks at Miki, the skyscrapers, and chats with Miki about Yuka rarely coming to Shinjuku. Street survey: passersby are asked about Yuka Nagata, about PCD and about Shinjuku Station, with a run of comic non-answers. Closing worry thoughts, notebook/cell phone, and a destination menu.",
+ "tone_profile": "Youko's gentle, slightly self-mocking asides amid worry; Miki quick and teasing. The passersby are light comic relief, with a dark undertone only the reader catches (the PCD jokes).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "calm scene setting, tender thoughts about Miki and Yuka",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "027",
+   "mood": "light banter, then a dry conclusion: Shinjuku is not Yuka's turf",
+   "pacing_hint": "quick back-and-forth"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "096",
+   "mood": "comic street survey, Youko patient and wry",
+   "pacing_hint": "snappy punchlines, each answer a mini-gag"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "115",
+   "mood": "steady resolve masking fear",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "116",
+   "end_line_id": "141",
+   "mood": "neutral menu",
+   "pacing_hint": "terse"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Miki is with her. PCD stays three bare letters; the passersby know nothing.",
+  "Yuka rarely comes to Shinjuku, especially the West Exit; Miki says so. Miki says Youko last saw Yuka four years earlier (016).",
+  "Youko says Yuka is 25 (039, 051). This contradicts other scenes where she is 24; keep as written.",
+  "The passersby are different people in each case; their lines are not a continuous conversation.",
+  "Each survey answer must keep its own joke: another Yuka (Suzuki), a different idol, a female politician, a vaccine, a UN acronym, a fad word, a PC model, a station complaint list.",
+  "Destination choices: not moving, around Bun'ei University, Yuka's home, in front of Alta, in front of the Koma Theater, the office. Labels must match the same targets in other scenes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the scene",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "West Exit = straight, orderly lines (modern high-rise district); East Exit = cluttered, the old Kabukicho side."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Buildings seem to have moods, but the mood is really hers."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka is not familiar with Shinjuku."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Yuka came to Shinjuku often, she could have contacted Youko sooner."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "冷えきって = grown completely cold",
+   "subtext": "Joke: Youko and Yuka were not close, which they plainly are. Youko is not hurt."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Youko",
+   "addressee": "passerby",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka's age is 25 here; keep."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "passerby (woman)",
+   "addressee": "Youko / herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "スズキユカ = Suzuki Yuka",
+   "subtext": "Another Yuka, a different surname. Keep it Japanese."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "passerby",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ミズノサチコ, ブレイク寸前のアイドル = an idol on the verge of a break",
+   "subtext": "A name sharing no syllable with Nagata Yuka; 048 narrates that nothing matches."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "passerby (woman)",
+   "addressee": "Youko",
+   "register_level": "casual, hopeful",
+   "register_shift": null,
+   "idiom_or_pun": "永田 = Nagata, as in Nagatachou, the political centre; 女性議員 = a woman lawmaker",
+   "subtext": "She thinks she is on a quiz show and hopes for a prize; 055 'Ah, so close!' = she thinks she nearly won."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "passerby (man)",
+   "addressee": "Youko",
+   "register_level": "casual, self-correcting",
+   "register_shift": "from confident to flustered",
+   "idiom_or_pun": "打った = got a shot; the text reads BCD, but the joke is the vaccine BCG (BCG then BCD ≈ PCD)",
+   "subtext": "Likely an original typo for BCG; render as the vaccine mix-up, do not leave it meaningless."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "passerby (young woman)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'New diet drug' is a throwaway guess; it brushes against what PCD is, so keep 'drug' wording light."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "passerby (man)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": "triumphant then deflated",
+   "idiom_or_pun": "国連平和維持活動 = UN peacekeeping; 071 corrects it to PKO",
+   "subtext": "He confuses the acronym with PCD; PKO is the real acronym."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "passerby (older woman)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "MK5 = a mid-1990s fad word (マジでキレる5秒前, 'five seconds from snapping')",
+   "subtext": "She takes PCD for young people's slang, a fad that will end up on TV."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "passerby (man)",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "パソコンの機種 = a PC model",
+   "subtext": "PC-D reads like a computer model."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "passerby (young man)",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan list of Shinjuku Station's inconveniences; keep the exit names (West, East, South, Central West, Central East)."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She did not ask for directions; the humour is her restraint."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "passerby (man)",
+   "addressee": "Youko",
+   "register_level": "casual, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": "住み心地 = comfort of living there",
+   "subtext": "Dry hint that he lives in or around the station (a homeless joke); keep the dry tone, do not explain."
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "嘘でもはったりでも = even by bluffing",
+   "subtext": "She will wear a confident face for Miki's sake even if she feels none."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

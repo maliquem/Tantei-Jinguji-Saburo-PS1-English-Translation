@@ -1,0 +1,51 @@
+{
+ "summary": "In front of Yodobashi Police Station, wondering if Kumano is in. Smoking branches, notebook and save, targets Surroundings, Shield and Entrance with a choice to go in.",
+ "tone_profile": "Quiet, dry, slightly self-mocking past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "wry",
+   "pacing_hint": "arrival and smoking"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0043",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes; shield; entrance choice"
+  }
+ ],
+ "invariants": [
+  "He is thinking of reporting to Kumano, but the Meiji-gumi would not be found here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: in front of a police station is the safest place in Shinjuku."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ジェラルミン/ジュラルミン = duralumin; riot-police shield.",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Meiji-gumi men are unlikely to be around the station, so he'll move on."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

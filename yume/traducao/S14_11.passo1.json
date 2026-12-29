@@ -1,0 +1,88 @@
+{
+ "summary": "Youko and Miki in Miki's room. Look boxes on a vanity, the slightly messy room. Chat: Miki's functional taste matches Yuka's; the room was once Yuka's bedroom. Youko's thoughts: she hopes Miki can relax with her there.",
+ "tone_profile": "Youko: warm, touched at being let in. Miki: sheepish, polite. Light.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "warm, gently observing",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "032",
+   "mood": "easy chat",
+   "pacing_hint": "relaxed dialogue"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "059",
+   "mood": "protective thoughts, menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. It is Miki's room, a bit messy compared to Yuka's.",
+  "Before Miki came, Yuka slept in this room and used the other as a study (026); this is hearsay from Miki ('so I was told'). Do not claim Yuka still sleeps here.",
+  "Miki: no frilly ornaments; she likes functional and clean, like Yuka.",
+  "Miki arrived with almost nothing (006).",
+  "Target and menu names fixed (Vanity, Inside the Room, Living Room, Yuka's Room)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "気を許す = let her guard down with someone",
+   "subtext": "Youko is glad Miki let her in naturally."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "身一つで転がり込んだ = showed up with nothing but herself",
+   "subtext": "A vanity is a surprise for such a girl."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "本当に由香の妹ねえ = you really are Yuka's sister",
+   "subtext": "Followed by 022-023, her thought: same clean, functional taste."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "だって = hearsay: that's what she was told",
+   "subtext": "Yuka used two rooms before Miki came."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not if it's you.' Miki trusts Youko."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "腰を上げる = get going",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

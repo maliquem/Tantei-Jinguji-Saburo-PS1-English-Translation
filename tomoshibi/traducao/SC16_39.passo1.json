@@ -1,0 +1,29 @@
+{
+ "summary": "Orders for Youko about Sachiko's death, Yoshino Kusama and Miki Fujino (from Iwatani's diary), and their death reports.",
+ "tone_profile": "Jinguji's dry first-person menu voice: each order is a short label plus his one-line private comment.",
+ "beats": [
+  {
+   "start_line_id": "SC16_39/0000",
+   "end_line_id": "SC16_39/0017",
+   "mood": "practical, wry",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "Kusama and Miki Fujino appear in Iwatani's diary; hypothesis: Iwatani killed them.",
+  "Miyoshi of forensics gives Sachiko's cause of death.",
+  "Bars/hostess angle for identities; death reports to confirm the hypothesis."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC16_39/0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "仮説の裏を取る = verify the hypothesis."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

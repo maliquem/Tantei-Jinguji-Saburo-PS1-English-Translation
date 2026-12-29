@@ -1,0 +1,156 @@
+{
+ "summary": "Inside Griechenbeisl, Jinguji questions a lively waitress about Iwatani. Shown the photo (from Masataka's room) she first cannot place him until the Hotel Astoria connection jogs her memory. She recalls him with a tall woman at a two-seat table near the entrance, talking Japanese, repeating the word 'ticket'. Jinguji cannot tell whether it means a train or plane ticket or a concert ticket, and decides to split the search with Youko and the others.",
+ "tone_profile": "Casual, chatty waitress; Jinguji friendly and relaxed with her, dry in narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, lightly comic",
+   "pacing_hint": "waitress appears; smoking asides"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0052",
+   "mood": "patient, procedural",
+   "pacing_hint": "items and photos, showing the photo"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0062",
+   "mood": "thoughtful",
+   "pacing_hint": "reasoning about 'ticket'; save"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0083",
+   "mood": "relaxed",
+   "pacing_hint": "interior, exit, parting words"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0134",
+   "mood": "chatty, probing",
+   "pacing_hint": "waitress answers question by question"
+  }
+ ],
+ "invariants": [
+  "The man is Iwatani; his photo was taken from Masataka's room. He ate here two nights ago (night before last) and checked out of Hotel Astoria yesterday (the day after).",
+  "Jinguji heard at the hotel that this man asked them to book this restaurant; saying that is what jogs the waitress's memory.",
+  "He sat at a two-person table near the entrance, with a tall woman (the waitress is short); they spoke Japanese; Iwatani's German was good; nothing else unusual.",
+  "The word 'ticket' came up several times in their talk. Jinguji reasons it could be a transport ticket (they checked out the next day) or a concert ticket (Vienna is the city of music) and decides he cannot tell. KEEP the ambiguity: 'ticket', never 'fare', 'pass' or 'seat'.",
+  "The waitress thinks he is a police detective; he says he is a detective from Japan, 'more or less' the same.",
+  "He tells her he is not a customer; on return she teases him to eat here sometime. He is not offered a meal.",
+  "Jinguji decides to split the search with Youko and the others."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Before showing the photo he thinks he should briefly explain why he is asking."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waitress",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His source is the hotel where Iwatani stayed: Iwatani asked the hotel to book this restaurant."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "the waitress",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You should have said that first': mild reproach, light mood."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plaquinha reads Jinguji but the text is narration: translate as narration, no quotes."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same mislabelled narration as 0075."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waitress",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sort of. A detective in Japan.' He admits he is not police but close."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "the waitress",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She noticed Japanese being spoken the whole time at their table, and finds Japanese intonation odd."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "the waitress",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tall woman; the waitress mentions she herself is short, which is why she remembers."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "the waitress",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": "German 'Ticket' (read ティケット) sounds like Japanese チケット: that is why she assumed it was an ordinary word.",
+   "subtext": "In English the sound link vanishes: she is saying the word they used sounded just like the German one."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "the waitress",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He concludes it means what the German 'Ticket' means (any ticket); does not settle transport vs concert."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "the waitress",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The man' = Iwatani; his German was good."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "the waitress",
+   "addressee": "Jinguji",
+   "register_level": "friendly, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "探偵さん is a friendly label for him (on return), not his name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,80 @@
+{
+ "summary": "In front of Alta in Shinjuku. The cell phone rings (Masataka calling from Austria), then Jinguji meets Officer Karasuhama of the Alta police box. Karasuhama doesn't know a Nirasaki, then recalls that Europeans favor a club in the Kabukicho main strip whose name sounds like 'Fashion' or 'Passion' (he is weak on foreign words).",
+ "tone_profile": "Karasuhama is pompous and earnest; Jinguji is dry and mildly amused.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense",
+   "pacing_hint": "same call as the other phone scenes"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0101",
+   "mood": "idle",
+   "pacing_hint": "meeting Karasuhama; smoking asides"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0172",
+   "mood": "comic",
+   "pacing_hint": "parade-ground speech against Jinguji's deadpan"
+  }
+ ],
+ "invariants": [
+  "Same phone call as the other call scenes: Masataka rings from Austria; Shouka has woken and says the man who pushed her gave a name (the katakana ニラサキユウイチ); Jinguji doubts it; at dusk he finds Nirasaki at Hanazono Shrine. Keep 'Nirasaki' with nothing that decides if the two are one man.",
+  "Karasuhama has heard nothing of Nirasaki; Jinguji drops it so as not to leak info (Kuma, Imaizumi).",
+  "Karasuhama remembers a club in the Kabukicho main strip popular with Europeans (not necessarily Fulkians), where people speak a language other than English; he thinks the name resembles 'Fashion' or 'Passion'; Jinguji will look for it.",
+  "He means a dance club, not a hostess club; keep that distinction in English.",
+  "Karasuhama says 本官 for himself; Jinguji calls him Officer Karasuhama.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Karasuhama once lectured him about smoking in front of him"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "casual, flattering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He remembers Karasuhama boasting about knowing the district like his own house"
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "語尾のこうあがる『クラブ』= club with the rising accent: the dance-club reading, not the hostess club",
+   "subtext": "Cannot carry the accent in English; convey 'a dance club, not the kind with girls'"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "横文字に弱い = weak on foreign-word terms",
+   "subtext": "Sets up the garbled name"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "ファッション/パッション for ファンクション: misremembered name, comic",
+   "subtext": "Same joke as the Function-hunting scenes; keep both words"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

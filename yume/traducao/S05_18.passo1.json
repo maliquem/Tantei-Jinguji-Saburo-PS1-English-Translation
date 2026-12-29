@@ -1,0 +1,146 @@
+{
+ "summary": "Jinguji catches (or cuts off) the frightened prowler in the playground and calms him. The boy, Toshio Saitou, high school student, admits he only wanted to look at Yuka, and Jinguji promises not to involve the police.",
+ "tone_profile": "Dry noir, gentle with the boy, comic stammering; reflective ending.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "tense, comic",
+   "pacing_hint": "yelps"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "021",
+   "mood": "controlled",
+   "pacing_hint": "looks and observations"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "030",
+   "mood": "comic frustration",
+   "pacing_hint": "stammering apologies"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "065",
+   "mood": "gentle, serious",
+   "pacing_hint": "explanation, confession, promise"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "101",
+   "mood": "routine",
+   "pacing_hint": "smoking and menu lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, night, children's playground.",
+  "The prowler is a frightened high schooler, Toshio Saitou (name only in narration at 062), who lives nearby.",
+  "Jinguji does not name Yuka first: the boy asks 'Yuka...?' and Jinguji confirms with silence then 'Yes' (040-045).",
+  "The boy only wanted to look; he did not mean anything worse. He did not appear on Mondays and Thursdays because of his part-time job.",
+  "Jinguji promises to keep it from the police if he stops (058-060).",
+  "Narration (062-065): the case ends without harm; he feels some relief."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "the prowler",
+   "addressee": null,
+   "register_level": "panicked yelp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic cry of fright."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "the boy",
+   "addressee": "Jinguji",
+   "register_level": "panicked, stammering polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeated すいません in stammering; do not smooth it away."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry, mild joke at himself",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You'd think I was the villain.'"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "the boy",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks who hired the detective and names Yuka himself."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "the boy",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The boy says 由香さん, a polite-affectionate form that shows a one-sided familiarity."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His 'Yes' is the quiet confirmation."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "the boy",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pure devotion, 'just looking was enough'; innocent, not menacing."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "the boy",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Mon/Thu gap is explained by his part-time job; 'I held back' = he wanted daily meetings."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "calm, sympathetic but firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Understands the longing, not the act."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Promises silence (to the police) in exchange for understanding."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration names Toshio Saitou, a local high schooler, for the first time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

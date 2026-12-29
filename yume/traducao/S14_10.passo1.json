@@ -1,0 +1,87 @@
+{
+ "summary": "Youko and Miki in Yuka's room. Look boxes on Miki, the bare desk with only a computer, the very tidy room with a stuffed toy on the bed. Chat about Yuka's computer and the room's emptiness. Youko's thoughts: the room feels lonely because Yuka's bright presence is missing.",
+ "tone_profile": "Youko: gentle, aching. Miki: casual, small, sad. Quiet.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "lonely, observing",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "037",
+   "mood": "soft talk about Yuka's things",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "069",
+   "mood": "lonely thoughts, menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. This is Yuka's room: tidy to bareness, one computer on the desk, a stuffed toy on the bed.",
+  "Miki has not turned the computer on since Yuka vanished (026). Yuka used it mostly for work.",
+  "Do not hint that anything is hidden in the room or the computer.",
+  "Target and menu names fixed (Desk, Inside the Room, Living Room, Miki's Room)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the room",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "想起させる = brings to mind",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "分子式 = molecular formulas",
+   "subtext": null
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Practical on the outside, loves cute things underneath."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ワープロ代わり = just as a word processor",
+   "subtext": "Writing by hand is faster for her."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Playful: the computer misses Yuka too."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The room only feels big because Yuka is not in it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,193 @@
+{
+ "summary": "Youko brings Sakai into the agency. In the office branches Jinguji, caught lost in thought, is introduced to the client; Youko asks the questions while he watches, then he joins in and puts her on the case alone, telling her to see Maeda in the underpass (he is working on the grass case Kuma asked for). Sakai's husband Kouichi is 53, thin since his illness; contact lost in mid-March; sighted at the end of August. Youko takes his photo and goes out into Shinjuku.",
+ "tone_profile": "Warm, light comedy (Sakai flustered by Jinguji), turning serious on the husband's possible fate in the underpass.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "tender, uneasy",
+   "pacing_hint": "medium; the jump from 000 to 005 skips the office conversation"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "025",
+   "mood": "observing, intimate",
+   "pacing_hint": "slow; separate cases"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "044",
+   "mood": "comic and serious",
+   "pacing_hint": "medium; Q&A in quotes"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "066",
+   "mood": "brisk, trusting",
+   "pacing_hint": "medium; 053 is a garbled box"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "084",
+   "mood": "practical",
+   "pacing_hint": "brisk; Q&A"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi).",
+  "000-004 and 005-009 are the framing: she guides Sakai in, then later sees her out; the office conversation sits in the branches between.",
+  "Jinguji tells Youko to ask Maeda in the underpass (already known to her), is occupied with the grass job for Kuma, and forbids danger.",
+  "Husband: Kouichi Sakai, 53, taller than Sakai, thin since his illness; contact lost mid-March; sighted end of August, around Obon.",
+  "Youko worries the husband may have become one of the underpass people (008-009).",
+  "Sakai is nervous and Jinguji is gentle with her; Jinguji uses 'Sakai-san' with polite speech.",
+  "Typo 失躁 (038) means disappearance (失踪); box 053 repeats the start of its phrase by mistake and means 'Boss began speaking before I did'.",
+  "Hair-touch and notebook phrases are shared."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Youko",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Boss told me to visit Maeda' links to 062."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Youko",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Life as an underpass resident': she fears the husband became homeless."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'The image far from mine' means Jinguji looks nothing like gentle Youko, so Sakai tenses.",
+   "subtext": "Sets up the joke at 040-043."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sakai",
+   "register_level": "polite, tactful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether the family had problems: probing for a voluntary disappearance."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Typo: 失躁 = 失踪.",
+   "subtext": null
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Sakai",
+   "addressee": "Youko",
+   "register_level": "rural, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Dashing, hard-bitten handsome man' = Jinguji."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Youko",
+   "addressee": "Sakai",
+   "register_level": "light, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A joke: she is flustered by him every day."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Sakai",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll bet' agrees with the joke."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "flustered, brief",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Ah, uh, yes' = caught off guard."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Let's see what you can do.",
+   "subtext": null
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Garbled box.",
+   "subtext": "Intended: 'Boss started speaking before I did'."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": "trails off",
+   "idiom_or_pun": null,
+   "subtext": "She wants to handle the case herself; 057 continues."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": "calm and decisive",
+   "idiom_or_pun": "'The grass' means marijuana, Kuma's request.",
+   "subtext": null
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, gently instructive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda is someone Youko already knows."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A trust-giving question: 'You can do this alone, right?'"
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Sakai",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Husband is slightly taller than her and has grown thin since the illness."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

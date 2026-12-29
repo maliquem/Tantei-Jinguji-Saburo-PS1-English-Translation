@@ -1,0 +1,37 @@
+{
+ "summary": "Youko on Yasukuni Street: traffic, shops, crowds. She still looks for Yuka's face in crowds, and asks the way to Pub Azami; it is close.",
+ "tone_profile": "Youko, tired by the noise, resolute.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "105",
+   "mood": "weary, purposeful",
+   "pacing_hint": "short observation boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko.",
+  "Pub Azami is just along this street (076)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even though Yuka has been found (is in hospital), she still catches herself looking for her in crowds, the lively Yuka she remembers from the university."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "passer-by",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two speakers in one box: the passer-by, then at 070 the companion."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

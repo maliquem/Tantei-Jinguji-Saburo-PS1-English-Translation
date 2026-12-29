@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji returns to the neighbourhood and sweeps streets and shadows again. Nothing turns up, so he considers reporting to the client and picks the next spot.",
+ "tone_profile": "Dry, patient noir; mild frustration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "patient",
+   "pacing_hint": "scene setting and first look"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "030",
+   "mood": "tired, thinking",
+   "pacing_hint": "smoking beats"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "090",
+   "mood": "routine",
+   "pacing_hint": "menus; choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, night, residential streets near the client's house.",
+  "He judges that the client noticed the tail, so a third party like him would not miss the stalker either (015-016).",
+  "From the client's account the stalker is not good at hiding (057).",
+  "Menu wording identical to S05_14/S05_16.",
+  "Choice 行く / 行かない answers 'Go to the client's house?' (005); 行く leads to 009 'enough for today', 行かない leads to 007 'search a bit more'. Do not swap them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "空振り (swing and miss) = fruitless today",
+   "subtext": "Came up empty."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "she = the client",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Logic: if she could notice being followed, a trained third party certainly can."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "the stalker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His profile of the culprit: clumsy at hiding."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

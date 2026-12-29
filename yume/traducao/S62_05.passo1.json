@@ -1,0 +1,44 @@
+{
+ "summary": "Two bookshelves: manga and some art books; surprising tidiness; the Kawashima Jinguji never knew.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "curious",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "013",
+   "mood": "pensive",
+   "pacing_hint": "reflective"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "The back shelf: mostly manga with art books; he wonders whether Kawashima was interested in art. The front shelf: only manga, neatly arranged, more than he expected.",
+  "Jinguji concludes Kawashima had stable periods; he knew too little about Kawashima."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何かを思うところ: had something on his mind",
+   "subtext": "Open-ended: why art books?"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺の知らない川島吾郎: a Gorou Kawashima I did not know",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

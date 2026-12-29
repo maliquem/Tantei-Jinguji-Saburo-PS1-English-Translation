@@ -1,0 +1,39 @@
+{
+ "summary": "Jinguji recounts the first two incidents: Iwakami found dead on a rock 200 m offshore, visible from the villa window; and a person trying to call the police being attacked.",
+ "tone_profile": "Dry, factual narration; slight sarcasm ('ご丁寧にも').",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "grim, factual",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Narrator/host is Jinguji, addressing the player.",
+  "Incident 1: Iwakami found dead the next day; the body had been carried to a rock outcrop about 200 m from the villa, clearly visible from the villa window.",
+  "Incident 2: after the body was found, the person who tried to call the police was attacked by someone.",
+  "Box 004 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "ご丁寧にも = 'how considerate of them': sarcasm",
+   "subtext": "the body was placed on purpose in plain sight"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": "player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "1人 = the victim was alone when attacked",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

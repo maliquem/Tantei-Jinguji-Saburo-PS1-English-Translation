@@ -1,0 +1,241 @@
+{
+ "summary": "Jinguji questions Mrs. Yuzawa, the chatty landlady of Corpo Midori in Okubo, about her former tenant Sachiko Suda. Learns: Sachiko stopped paying rent about a year ago, was last seen then, left all belongings and clothes behind, worked nights, was said to have worked at a club called Lily on the East Exit side of Shinjuku when she moved in about three years ago. Flattery works only on her plants; advice on the pots and smoking near the plants go badly.",
+ "tone_profile": "Domestic comedy. Yuzawa is fussy, chatty, proud of her gardening and quick to bristle; Jinguji is polite and patient, wry in narration about how he rides out her talk.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "watchful",
+   "pacing_hint": "Short observation lines about her mood."
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0035",
+   "mood": "comic",
+   "pacing_hint": "Her gardening monologues; Jinguji lets them wash over him."
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0100",
+   "mood": "investigative",
+   "pacing_hint": "Plain facts about Sachiko, plus Yuzawa's own theories (night flight, elopement)."
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0114",
+   "mood": "brisk",
+   "pacing_hint": "Photo shown; she can only confirm it is Miss Suda."
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0161",
+   "mood": "comic",
+   "pacing_hint": "Praise attempts; plain flattery fails, plant talk works, unwanted advice ends the talk."
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0189",
+   "mood": "wry",
+   "pacing_hint": "She bans smoking near her plants; stubborn variants."
+  },
+  {
+   "start_line_id": "0190",
+   "end_line_id": "0201",
+   "mood": "decisive",
+   "pacing_hint": "Exit prompts."
+  }
+ ],
+ "invariants": [
+  "Corpo Midori is Mrs. Yuzawa's apartment house; she renamed it a few years ago from the bland 'Okubo Corpo' to something green and lively. She and her husband (who inherited the land from his parents) have a daughter; she manages the building reluctantly.",
+  "Yuzawa does not get involved with tenants and knows little about Sachiko; she says Sachiko seems to have left without notice.",
+  "Sachiko worked nights (hostess work, 'water trade'); Yuzawa only heard the name Lily when Sachiko moved in, about three years ago. Lily was said to be near Shinjuku Station's East Exit, no details.",
+  "Jinguji brings up Heaven's Door in Kabukicho; Yuzawa concludes Sachiko must have quit Lily and moved on.",
+  "No complaints about visitors; no close friends or boyfriend came to the apartment (schedules did not match).",
+  "Rent has been unpaid for about a year; the neighbor on that side stopped hearing any noise around then. Yuzawa saw her every three days or so on her morning route and no longer does.",
+  "Sachiko left all her furniture and most of her clothes behind: she simply stepped out one day and did not return. Yuzawa guesses a flight from debt, and jokes about an elopement.",
+  "Jinguji's advice on arranging the pots is taken as an insult and ends the talk. Smoking is refused because of the plants; asking again makes her angrier."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "casual, brisk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Isn't that why you came?': Jinguji has asked something obvious."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "gushing",
+   "register_shift": null,
+   "idiom_or_pun": "みどり = green, plant life",
+   "subtext": "Pleased that he noticed the name; the renaming story is her own pet theory about green."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "gushing",
+   "register_shift": null,
+   "idiom_or_pun": "大久保コーポ = the old plain name",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "proper, brisk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Impersonal: she rarely has contact with tenants."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "proper",
+   "register_shift": null,
+   "idiom_or_pun": "借金取り = loan shark or debt collector",
+   "subtext": "She is sizing him up and decides he looks harmless."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The two menu labels 0025 and 0026 are one phrase split across two lines: 家のまわりの + 植物の事 = 'plants around the house'. The pre-filled English has them as 'The Plants' and 'Around the House' (looks reversed); passada 2 should check order."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuzawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He steers her into a topic she loves so she keeps talking; the narration says he rides out the flood."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "水商売 = bar and hostess trade, not judged",
+   "subtext": "She does not care what the tenants do for work."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuzawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He offers Heaven's Door from what the barker told him; she infers she moved from Lily to there."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "dismissive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's not as if I'm going there.'"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "夜逃げ = a night-time flight to dodge debts",
+   "subtext": "Her theory; she says plainly it is only her own idea (0080)."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "愛の逃避行 = romantic elopement",
+   "subtext": "She loves romantic stories; the narration says she drifts into her own fiction."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuzawa",
+   "register_level": "polite, stiff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tries empty flattery and she cuts it off."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "proper",
+   "register_shift": null,
+   "idiom_or_pun": "おべっか = flattery",
+   "subtext": "She is the landlady only because her husband inherited the land."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "proper",
+   "register_shift": null,
+   "idiom_or_pun": "おほめに預かる = accept praise graciously",
+   "subtext": "Unfazed by flattery."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "植木 vs ガーデニング = 'potted trees' sounds like an old man; the trendy loanword is 'gardening'",
+   "subtext": "A playful correction."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "furious",
+   "register_shift": "Breezy to sharp at once.",
+   "idiom_or_pun": null,
+   "subtext": "He told an expert how to arrange her garden."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If you want to smoke that badly, go elsewhere': she ends the interview."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "sharp",
+   "register_shift": null,
+   "idiom_or_pun": "副流煙 = secondhand smoke",
+   "subtext": "She does not care about his own health, only her plants."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'at least'",
+   "subtext": "Avoid 'for now'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

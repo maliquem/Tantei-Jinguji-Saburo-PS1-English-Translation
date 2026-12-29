@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji alone in the shrine grounds, day then no-smoking musings, then looking around: grey sky over the vermilion shrine, no worshippers, a fortune-slip draw, the trees.",
+ "tone_profile": "Dry first-person narration, quiet and idle, a little self-mocking. Pure atmosphere; no plot.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "quiet, idle",
+   "pacing_hint": "opening image and smoking lines"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0049",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes (notebook, save)"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0075",
+   "mood": "wry, calm",
+   "pacing_hint": "look at surroundings, shrine, fortune slip, trees"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "No cigarettes can be bought at the shrine: he puts up with it or moves on to buy some.",
+  "Fortune slips: 0062 is the best fortune (大吉), 0065 a modest one (末吉); the lines under 失せ物 (lost things) and 旅行 (travel) are list-style fortune text.",
+  "Third draw 0068 is not a fortune: the slip reads a four-letter code in colour. Four-letter code in {c2}…{c0} is a bonus-menu password: copy letter by letter in ASCII capitals, never explain or translate it.",
+  "0053-0054 and 0055-0056 are the same text in two branches; 'today too' means he has come here before."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺ぐらいなもん = 'probably only me'",
+   "subtext": "self-mocking: he keeps coming to a place nobody visits"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not bad' is a dry understatement, he is mildly pleased"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the fortune box is at the side of the shrine; he is only half interested"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

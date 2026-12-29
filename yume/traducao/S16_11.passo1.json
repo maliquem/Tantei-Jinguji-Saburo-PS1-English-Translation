@@ -1,0 +1,114 @@
+{
+ "summary": "Jinguji at the university gate, the third day in a row. He notices a middle-aged man in dirty work clothes loitering and watching the grounds (the same man he saw two days ago); when he speaks to him, the man runs. A phone call from Youko cuts it short: Yuka has been found.",
+ "tone_profile": "Jinguji: dry and impatient; short sentences; the annoyance with the bossy staffer and the urgency of the phone.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "regret, resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "045",
+   "mood": "observant, alert",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "090",
+   "mood": "frustrated, interrupted",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "091",
+   "end_line_id": "144",
+   "mood": "urgent",
+   "pacing_hint": "short; the phone call hits abruptly"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Third day in a row at the university (000); on the first day he saw Kawashima but did not get him to talk (001).",
+  "The middle-aged man at the gate: no name, no identification, no hint of who he is. The same man seen two days ago (040). Dirty work clothes (044). He runs when Jinguji speaks to him (060).",
+  "The loud university staffer who bars him is a man (see S16_12).",
+  "098-099 is Jinguji's comic panic: he picks the notebook while the phone rings: 'Wrong! That's not the tool I want!'",
+  "108-111: phone call. Jinguji answers 'Jinguji.' Youko says 'Boss, it's Youko. Yuka, Yuka has been found!' Youko calls him 先生 = Boss.",
+  "075: Masuda, whom he met at the library, said Kawashima comes to the university nearly every day.",
+  "078: Kawashima's disappearance may be tied to Yuka's disappearance, to Jinguji meeting him, or to PCD being reported."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'meeting Kawashima on day one but giving up just because he could not get him to talk'"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まいったな = what a pain / he got the better of me",
+   "subtext": "the 'university staffer' is the fussy employee from earlier; he is male"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he feels like having Kawashima paged over the campus loudspeaker; a joke he cannot act on"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the middle-aged man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he cannot enter because of the noisy staffer; guess, not fact"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "the middle-aged man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he bolts while Jinguji is distracted by the phone"
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "impatient: he opened the notebook while the phone is ringing; 'Wrong! The tool I want isn't this!'"
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the problem: how did Yuka have the note before the police announced it"
+  },
+  {
+   "line_id": "144",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he fears he will regret ignoring the man"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

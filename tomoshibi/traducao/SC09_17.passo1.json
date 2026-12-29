@@ -1,0 +1,94 @@
+{
+ "summary": "A lively food market. Jinguji describes the stalls, talks with a chatty vegetable seller (who praises her produce, notes his good German and says no Asian man has come to buy vegetables), and cannot place the odd vegetables. He has no cigarettes and doesn't buy anything.",
+ "tone_profile": "Light, dry humor; the seller is brisk and chatty; Jinguji amused.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "wry, lively",
+   "pacing_hint": "market atmosphere; smoking asides"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0031",
+   "mood": "routine",
+   "pacing_hint": "notes, move-on choice, save"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0043",
+   "mood": "observational",
+   "pacing_hint": "stalls and vegetables"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0074",
+   "mood": "comic, chatty",
+   "pacing_hint": "vegetable seller's pitches"
+  }
+ ],
+ "invariants": [
+  "Place: a food market in Vienna; shoppers are mostly local Austrians; he is probably the only East Asian.",
+  "The seller says she has not seen an East Asian buying vegetables: no information about Iwatani; he asks, she does not know.",
+  "He speaks German with her; she is impressed.",
+  "Cucumbers are thicker than in Japan.",
+  "He doesn't buy anything; at the end he says he will come back another time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "the seller",
+   "register_level": "polite (私)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Short, polite leave-taking; he does not use the casual 俺 here."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "the seller",
+   "addressee": "Jinguji",
+   "register_level": "casual, hawking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お兄さん = 'young man/mister' as a sales call."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "the seller",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His German is good; they speak German, narrated in Japanese."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "the seller",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks he is not a tourist and asks if it's business."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A face of middle-aged women everywhere': affectionate, a little condescending."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "the seller",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'…probably': the hedge after the boast is the joke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

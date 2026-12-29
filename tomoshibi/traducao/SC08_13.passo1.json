@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji drops in on Manami at the bar at an odd hour; they chat, he gets a pack of Marlboro from her, and he leaves for work.",
+ "tone_profile": "Light, affectionate banter; Manami teasing and open; Jinguji dry with a soft spot.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wry, easy",
+   "pacing_hint": "short; he arrives at a bar that seems empty"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0347",
+   "mood": "relaxed, affectionate",
+   "pacing_hint": "banter, small talk, then a gentle goodbye"
+  }
+ ],
+ "invariants": [
+  "Manami is out buying ingredients for tonight's dinner when he arrives; she is learning to cook.",
+  "He leaves 'to go to work' (the investigation)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A deadpan non-excuse; a joke."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual teasing",
+   "register_shift": "switches to mock-polite in 0008",
+   "idiom_or_pun": "お口が上手 = smooth talker",
+   "subtext": "She reads his line as a smooth pickup line."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's complaint that she drank two thirds."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The long silence is hesitation about her cooking; 'I'll look forward to it' is polite and a little doubtful. Do not make it sarcastic."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "命を削る = wear down one's life",
+   "subtext": "Manami says his work looks like he is burning his life away."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Strange hour' = he showed up at an odd time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

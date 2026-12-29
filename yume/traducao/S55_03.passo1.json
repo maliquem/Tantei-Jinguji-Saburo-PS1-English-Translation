@@ -1,0 +1,78 @@
+{
+ "summary": "Deduction on the break-in at Yuka and Miki's home: the intruder searched drawers and boxes, but switched on the MO drive while the PC stayed off, which gives the target away: an MO disk (not the drive, not a hard disk, not a floppy). Jinguji concludes the disk was not found and must still be in the room.",
+ "tone_profile": "Jinguji alone, reasoning aloud: dry, short sentences. Wrong-answer boxes are self-mocking one-liners ('Something's off', 'I'm losing it'); correct-answer boxes are the real argument, plain and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "analytical",
+   "pacing_hint": "what clue betrays the target"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "028",
+   "mood": "analytical",
+   "pacing_hint": "what can be done by powering the MO drive alone"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "040",
+   "mood": "conclusive",
+   "pacing_hint": "target is an MO disk; it is probably still in the room"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The intruder is neutral (犯人): 'whoever', 'the intruder'; no he/she (decision on the intruder). They were still searching when Miki got home (039).",
+  "Reasoning: only the MO drive was powered, the PC was off (008, 030); a drive alone can only insert or eject a disk (020); if they had wanted the drive they could have taken it (032); a hard disk would require powering the PC first (034); a floppy makes no sense (031). So the target is the MO disk (037), which has probably not been found (038): it is still somewhere in the room (040).",
+  "Terms: MO drive, MO disk (first 'MO disk', then 'the disk'), the PC (パソコン), wardrobe, desk drawer, lamp: use the established English of the menus (fixas).",
+  "Question stems that end in '……' lead straight into the option text shown below them; the English stem must read naturally with every option."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "墓穴を掘る = to dig one's own grave",
+   "subtext": "The intruder gave themselves away by one careless act."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Running the MO drive with the PC off means the target was not the PC but the drive's contents.'"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ただ一つ = 'the one reason': to take out the disk inside."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "おそらく…発見されていないはず = 'probably not found yet' (a deduction, not a fact)."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "美貴が帰宅した段階 = at the moment Miki came home; the intruder was still searching then."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

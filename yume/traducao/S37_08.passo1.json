@@ -1,0 +1,66 @@
+{
+ "summary": "Jinguji narrates, back at the campground, which is now the crime scene of the girl's death. Kumano says the cause of death was PCD; she was found this morning, two or three hours dead. Jinguji wonders where she came from and why she had Youko's pass holder.",
+ "tone_profile": "Jinguji narrating: sober, procedural, pained.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "uneasy",
+   "pacing_hint": "return; Kumano's question"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "023",
+   "mood": "grim",
+   "pacing_hint": "police at work, a puzzle"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "038",
+   "mood": "tense",
+   "pacing_hint": "cause and time of death"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "127",
+   "mood": "methodical",
+   "pacing_hint": "cigarettes, map menu, going back the way they came"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The dead girl: cause PCD; found this morning; already dead two or three hours when found (030).",
+  "She had Youko's pass holder with the sketch (021).",
+  "The campground has no lake view (048) and is not the sketch's place."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの娘 = the dead girl; why did she have Youko's pass holder?"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "例のＰＣＤ = 'that PCD' = the drug they already know"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The question is where she came from': where she was kept before"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

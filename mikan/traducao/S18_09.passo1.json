@@ -1,0 +1,77 @@
+{
+ "summary": "Narrator: Jinguji. Back at the office, Yono is waiting; a call from Kazuya Imakura of the National Organ Transplant Institute asks to meet him. Yono reports on Toua General: nothing except its transplant record, but Tanigawa's talk proves Ikegami visited. Jinguji says three hospitals all had transplant links but only Toua still does them. They plan next steps: re-check the hospitals (Jinguji) and Gotou (Yono), who had a liver transplant at Toua, lobbied for the waste plant and has yakuza rumors. The phone rings.",
+ "tone_profile": "Earnest, professional; Jinguji dry and supportive, Yono careful and analytical",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "preoccupied",
+   "pacing_hint": "short setup; thoughts about Yono and Gami"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "029",
+   "mood": "serious, collegial",
+   "pacing_hint": "exchange of results"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "044",
+   "mood": "analytical",
+   "pacing_hint": "Yono lists points in separate boxes; phone rings at the end"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "050",
+   "mood": "uneasy",
+   "pacing_hint": "smoking thoughts about Okayasu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he calls Yono by name, Yono calls him Mr. Jinguji.",
+  "Imakura phoned to ask to meet; the phone rings at the end of the Yono talk.",
+  "Yono learned from deputy director Akio Tanigawa that Ikegami visited Toua.",
+  "Gotou had a liver transplant at Toua, was linked to the waste plant, and has rumored yakuza ties; Ikegami was chasing him.",
+  "Jinguji will redo the hospital investigation; Yono will re-examine Gotou from the transplant angle.",
+  "Gouzou's warning (Okayasu targets us) appears only in Jinguji's thoughts here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Imakura",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the call asks for a meeting; this is the call that rings in 043"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Imakura",
+   "addressee": null,
+   "register_level": "casual among colleagues",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "好意的 = friendly, cooperative"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his earlier Gotou visit seemed unimportant, so it left little impression"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the phone is Imakura's call"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

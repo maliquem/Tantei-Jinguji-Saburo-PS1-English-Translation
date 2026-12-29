@@ -1,0 +1,217 @@
+{
+ "summary": "Chapter card, Case 8: arrival at Vienna airport. The Bauer family welcome Jinguji and Youko; Masataka and Shouka are already there. Alfred reveals he is a smuggling officer and that his work and Jinguji's case are the same. Charlotte, Fritz, Tess and the rest chat; Shouka insists on helping despite her health; all head to the Bauer home.",
+ "tone_profile": "Warm, light, dry; family banter, Alfred jovial then exact; a little foreboding in the smoking lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "warm, expectant",
+   "pacing_hint": "chapter card, arrival, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0079",
+   "mood": "alert",
+   "pacing_hint": "surroundings, sign, Alfred's reveal"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0110",
+   "mood": "warm",
+   "pacing_hint": "Alfred, Charlotte and the drive home"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0191",
+   "mood": "comic, warm",
+   "pacing_hint": "Fritz, Tess, Masataka, Shouka, Youko"
+  },
+  {
+   "start_line_id": "0192",
+   "end_line_id": "0196",
+   "mood": "neutral",
+   "pacing_hint": "departure gate"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000: chapter card 'Case 8', title 'To Vienna, Austria'.",
+  "0002-0005: Bauer family welcome; sun is bright (long daylight); they chat about Masataka's time here.",
+  "0007-0010: he has packed many Marlboros but they are deep in his bag; he skips smoking.",
+  "0024: Iwatani spoke of a 'ticket'; if it means a plane ticket, the airport might hold something. Keep 'ticket' ambiguous.",
+  "0055-0056: the sign reads Terminal 1; English appears alongside German at an international airport.",
+  "0061-0064: he notices Alfred was not expected today and asks if he left work early.",
+  "0070: Alfred has said earlier that he is a customs investigator (smuggling officer); his work and Jinguji's case are the same; he truly wanted to see them soon; details at his house.",
+  "0076-0079: Austria and Fulkia are neighbours; the Austrian side may have information.",
+  "0082-0089: Alfred's wife died six years ago of illness; she was frail; he is not sad, because she left him two angels.",
+  "0115-0134: Fritz says Masataka told him Jinguji and Youko are lovers; Masataka scrambles; Fritz says they suit each other; 0134: someone else once said much the same (Masataka).",
+  "0138-0153: Tess is petted; Masataka grumbles that she is happier with others; Jinguji teases.",
+  "0166-0178: Shouka left hospital against advice; she wants the truth; she will rest at the Bauer home.",
+  "0188-0191: Youko wants to go to the house mostly for Shouka's sake."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "title card: ordinal + Case, title in curved quotes"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "narration, Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "話題の花に = as a subject of conversation",
+   "subtext": "Masataka is already here"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "空気が済んでいる (typo for 澄んでいる)",
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チケット = ticket (plane or admission?)",
+   "subtext": "keep the ambiguity"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "jovial, 俺",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he heard of Jinguji's insight before meeting him"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "professional 私",
+   "register_shift": "from jovial 俺 to exact 私",
+   "idiom_or_pun": "単刀直入 = get straight to the point",
+   "subtext": null
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Alfred",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "母さん = his late wife, said as 'the kids' mother', not 'Mom'",
+   "subtext": null
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Charlotte",
+   "addressee": "Alfred",
+   "register_level": "daughter, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "父さん = Father",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Charlotte",
+   "addressee": "Alfred",
+   "register_level": "affectionate scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Fritz",
+   "addressee": "Jinguji",
+   "register_level": "boyish",
+   "register_shift": null,
+   "idiom_or_pun": "コイビトドウシ in katakana = 'lovers', a word he is trying out",
+   "subtext": null
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "flustered, unsure how to react"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "やっべ = 'uh-oh'",
+   "subtext": null
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "dry reproach",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka pins it on Fritz"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どっかの誰かさん = 'some certain somebody'",
+   "subtext": "callback to Masataka's earlier compliment"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "人を見る = judge people by character",
+   "subtext": null
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "eager 'su' speech",
+   "register_shift": null,
+   "idiom_or_pun": "生っ粋のウィーンっ子 = a true Viennese",
+   "subtext": null
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お家 = the Bauer home",
+   "subtext": null
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん = Shouka, no -chan in English",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

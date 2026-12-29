@@ -1,0 +1,84 @@
+{
+ "summary": "Character files of Evelyn Kiesinger (German housewife on her first trip to Austria) and Erich Langer (Innsbruck accountant and dog lover).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Evelyn Kiesinger: 64, May 14, type A, housewife in Frankfurt. Erich Langer: 23, Oct 23, type A, accountant at a design firm.",
+  "Evelyn: husband is a construction-company executive; three daughters all married abroad; started solo trips to spite her busy husband and got hooked; curious, travel relieves stress; this is her 15th trip and first abroad, to Austria, easy since it is German-speaking; wants to visit her daughters in England, Spain and China, and will start English lessons after this trip.",
+  "Erich: born and raised in Innsbruck; lives alone ten minutes by bicycle from the Old Town; a dog fanatic who drifts toward every dog; owns a golden retriever named Yutos (ユートス) whose company he loves best; his girlfriend recently dumped him for paying dogs more attention than her, and the dog consoled him; dreams of buying land in a village near Innsbruck and breeding dogs; reads dog books in slack work time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Evelyn",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "夫へのあてつけ: out of spite at her husband"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Evelyn",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "十五回目にして: on her 15th trip"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Erich",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ユートス: dog's name in katakana; give an English spelling in pass 2; not in the glossary"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Erich",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自分のことを見てくれない: she said he never looked at her; she dumped him"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Erich",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ブリーダー = dog breeder"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

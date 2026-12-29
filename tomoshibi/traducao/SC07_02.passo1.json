@@ -1,0 +1,181 @@
+{
+ "summary": "Jinguji drops by Bar Kasumi, where Kasumi is cleaning the back. Branching talk: cigarettes (she hands him a pack and asks him to smoke less), worry about his safety, a joke about 'no guarantee of tomorrow' that angers her, and ways to make up. Cards, jukebox, and leaving also appear.",
+ "tone_profile": "Warm, gentle, slightly wistful with Kasumi; she is polite and unhurried, her anger quiet and firm; Jinguji dry, a little contrite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0063",
+   "mood": "relaxed, intimate",
+   "pacing_hint": "slow; trailing ellipses and silences"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0149",
+   "mood": "worried, then tense, then reconciled",
+   "pacing_hint": "pauses; Kasumi's anger builds in short sentences"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0435",
+   "mood": "quiet, easy, or awkward when she is still angry",
+   "pacing_hint": "menu look-texts and short exits"
+  }
+ ],
+ "invariants": [
+  "Kasumi says 'Mr. Jinguji' (神宮寺さん); Jinguji calls her Kasumi (かすみ), plain, casual.",
+  "Kasumi is the owner and speaks politely with ～ですわ; Manami is her younger sister (mentioned 0428).",
+  "The case is a gun-smuggling investigation (拳銃密輸調査); he cannot honestly say it is safe (0082).",
+  "0084 / 0099 / 0109: the three answers are 'No danger' (a comforting lie), 'There may be danger' (honest, with duty to bear it), 'Very dangerous' (a bad joke).",
+  "0110-0111: the 'no guarantee of tomorrow' remark is a JOKE; 0113 says so. Kasumi's anger is about joking over his own safety.",
+  "Anger branches: praising her looks and cooking both backfire (0125-0126, 0130-0131); only apologizing sincerely works (0148). Caso 3 repeats the same options.",
+  "0150-0153: she forgives, 'quits worrying so much'; he thinks coming during a case only worries her.",
+  "0155 = 0119, 0158-0185 = 0122-0149 earlier in the branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji (unseen)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wary voice from the back; she does not yet know who it is"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, considerate",
+   "register_shift": null,
+   "idiom_or_pun": "お取り込み中 = busy / in the middle of something",
+   "subtext": "hesitating to intrude on her before opening"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reassures him she was only cleaning the back; 奥 = back room or back of the bar"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he cannot ask for cigarettes; awkward tone"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asking about packs per day; setup for her request to cut back"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "silence",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "her silence is reproach; he knows he will not quit"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she senses he walks into danger on purpose; a quiet accusation of recklessness"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, self-reproaching",
+   "register_shift": "apology to confession",
+   "idiom_or_pun": "悪い方悪い方に = thinking the worst each time",
+   "subtext": "she suspects he is lying to spare her worry, and half knows she is right"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "plain, serious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "honest answer; danger comes with the job"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, quick",
+   "register_shift": null,
+   "idiom_or_pun": "冗談 = joke",
+   "subtext": "he realizes the joke fell flat"
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite but sharp",
+   "register_shift": "gentle to angry",
+   "idiom_or_pun": "言っていい冗談と悪い冗談 = jokes you may make and jokes you may not",
+   "subtext": "genuine hurt, not a pose"
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, fishing",
+   "register_shift": null,
+   "idiom_or_pun": "極上の逸品 = her finest dish, a playful flourish",
+   "subtext": "a clumsy attempt to change the subject; it backfires"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "大人げない = childish / not behaving like an adult",
+   "subtext": "she admits she overreacted"
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he proposes a poker game, cut off by her silence"
+  },
+  {
+   "line_id": "0425",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, light",
+   "register_shift": null,
+   "idiom_or_pun": "邪魔者は退散 = the nuisance will clear out",
+   "subtext": "self-deprecating, and he is not really a nuisance"
+  },
+  {
+   "line_id": "0427",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "warm open invitation to come any time; 0428: 'Manami and I' will be waiting"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

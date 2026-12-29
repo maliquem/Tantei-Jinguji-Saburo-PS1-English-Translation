@@ -1,0 +1,145 @@
+{
+ "summary": "Youko (watashi) heads for Shinjuku Station on her way to a body-discovery site and is hailed by Inspector Kumano. He fumbles his excuse, admits he went to the Doukokukai, describes marks on Ueda's neck and jokes that he only has eyes for her.",
+ "tone_profile": "First person, Youko: soft, observant, worries, gentle humor; Kumano jovial, pompous.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "thoughtful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "025",
+   "mood": "neutral",
+   "pacing_hint": "menu items"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "029",
+   "mood": "light",
+   "pacing_hint": "spoken"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "052",
+   "mood": "probing",
+   "pacing_hint": "dialogue, long boxes"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "054",
+   "mood": "wistful",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi).",
+  "She is on her way to the scene of a body, not to the office.",
+  "Kumano went to the Doukokukai, saw marks on Ueda's neck (a cord-like mark, not old).",
+  "She calls Jinguji 先生 (Boss).",
+  "Same encounter as S18_14, narrated by Kumano."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "私 (Youko)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "猟奇的 = macabre, bizarre",
+   "subtext": "She looks for what the cases have in common."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "誰か (Kumano)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls out; she turns."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "私",
+   "addressee": "先生/熊野さん",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to help the boss and Kumano."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "私",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders whether Kumano likes Shinjuku as the boss does."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "私",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not fit in the street scene, unlike the boss."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "熊野",
+   "addressee": "Youko",
+   "register_level": "jovial, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cheerful dodge: 'came just to see your face'."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "熊野",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まんざらウソではない = not entirely a lie",
+   "subtext": "Half-joke, then the real reason."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "熊野",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "分が悪い = at a disadvantage",
+   "subtext": "He admits the Doukokukai gave him trouble."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "熊野",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Detail of a cord/strangulation-like mark, not necessarily murder attempt."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "熊野",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mark is fresh, meaning unclear."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "熊野",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一筋 = devoted to one only",
+   "subtext": "Flirty joke; she asked about the boss."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

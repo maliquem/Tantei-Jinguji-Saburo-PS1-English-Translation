@@ -1,0 +1,30 @@
+{
+ "summary": "Youko leaves Pub Azami at dusk and walks the crowded street in Shinjuku, watching traffic, neon and crowds, thinking of Yuka and of the photo. She decides to run back to the office to show the boss.",
+ "tone_profile": "Youko's reflective, slightly anxious city observation; plain words, no humour.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "043",
+   "mood": "restless, hopeful",
+   "pacing_hint": "short observational boxes ending in a push toward the office"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko, past tense. Evening, Shinjuku.",
+  "The photo may be a clue; the woman is unidentified; she wants to show it to the boss before deciding anything.",
+  "Yuka has already been found (013: 'even now'); Youko still looks for her in crowds. Keep Yuka's state vague.",
+  "手帳 = organizer. 'The woman in a position to know about Kawashima and Yuka' (040) is the fixed label."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even now that Yuka has been found' she still looks for the cheerful Yuka she knew at the university"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

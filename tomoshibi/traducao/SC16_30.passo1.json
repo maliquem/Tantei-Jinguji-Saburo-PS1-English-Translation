@@ -1,0 +1,30 @@
+{
+ "summary": "Orders for Youko and Masataka for finding Shouka's trail: area around her apartment, Times Square shopping, airport, date spots.",
+ "tone_profile": "Jinguji's dry first-person menu voice: each order is a short label plus his one-line private comment.",
+ "beats": [
+  {
+   "start_line_id": "SC16_30/0000",
+   "end_line_id": "SC16_30/0020",
+   "mood": "practical, wry",
+   "pacing_hint": "labels short; descriptions two short lines each"
+  }
+ ],
+ "invariants": [
+  "Context: Shouka has gone on a trip and left no clue; Jinguji is still in Japan.",
+  "Times Square is the Shinjuku store where Shouka bought travel goods; Masataka went to the store with her.",
+  "Date course is known only to Masataka.",
+  "Jinguji worries about leaving an amateur like Masataka free to do as he likes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC16_30/0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Amateur, and Masataka at that: a little uneasy."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

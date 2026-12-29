@@ -1,0 +1,221 @@
+{
+ "summary": "Miki, in Yuka's hospital room, first feels relieved that the PCD dealer has been arrested (Youko told her). Kumano then visits and admits the broker had sold off all the PCD and knows no recipe, so Yuka's treatment is postponed until the real culprit is caught. Miki goes numb and drifts out of the room.",
+ "tone_profile": "Miki's inner voice: quick, girlish, exhausted; relief at first, then hollow shock, bitter flashes, tears held back. No jokes except the gentle teasing of the nurse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "relief",
+   "pacing_hint": "recap of what Miki believes before Kumano speaks; short lines"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "163",
+   "mood": "tender, hopeful, fragile",
+   "pacing_hint": "look-around monologues; calm, a little wistful"
+  },
+  {
+   "start_line_id": "165",
+   "end_line_id": "183",
+   "mood": "shock",
+   "pacing_hint": "Kumano halting and sheepish, Miki's silences carry the weight"
+  },
+  {
+   "start_line_id": "184",
+   "end_line_id": "334",
+   "mood": "numb, bitter, lost",
+   "pacing_hint": "fragmentary thoughts; trailing ellipses"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki (first person, 'I'). Her sister Yuka is in a hospital bed, asleep on drugs.",
+  "PCD is the poison and also the only cure: Yuka can recover only by being given PCD in gradually smaller doses; without it her withdrawal worsens and she will die (006-007).",
+  "Kumano's news: the dealer/broker was arrested, but had already sold all the PCD and says he does not know the recipe. Treatment is postponed. The ONLY way left to get PCD for Yuka is to catch the real culprit (180).",
+  "Kumano is the white-bearded older man the nurse mentions; Miki and Youko owe him thanks. Youko told Miki about the arrest (166).",
+  "Miki has not told her parents about the arrest; they stay with Yuka at night.",
+  "Do not name or sex the real culprit (真犯人)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "ＰＣＤを持ってる人 = the arrested dealer",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki wrongly believes he holds PCD stock; dramatic irony, keep it plain."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "永田さん = Yuka, the patient",
+   "addressee": "Miki",
+   "register_level": "polite nurse",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki is a Nagata too; the nurse means the patient, so 'your sister' is clearer than 'Ms. Nagata'."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "後光が見える = sees a halo behind him",
+   "subtext": "gratitude exaggerated, comic"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "足向けて寝られない = can't sleep with my feet toward him (I owe him hugely)",
+   "subtext": "find an English idiom of lifelong debt"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "失礼ながら = 'no offense' to the police",
+   "subtext": "she did not expect such a quick arrest"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano (thought)",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Said before he speaks: even if the dealer had no PCD on him, surely he knows where it comes from or how it's made."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "今の話 = the talk with Kumano about no PCD",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki fears Yuka overheard that the treatment is postponed; tells herself Yuka cannot understand."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka",
+   "register_level": "thought, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "apology is vague: sorry for feeling it is hopeless / for being weak; do not specify"
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shown in the branch before Kumano's news: she thinks Yuka looks peaceful because of the good news."
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'never leave this room' hints Yuka may die; keep it unspoken."
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She might lash out at Kumano if she cried; she turns to the window to avoid it."
+  },
+  {
+   "line_id": "153",
+   "resolved_subject": "Miki teasing the nurse",
+   "addressee": "nurse",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't tell me you like that type?' = romantic joke; nurse denies at 154-158 (he reminds her of her late father)."
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「お父さん」って感じ = has a fatherly feel",
+   "subtext": null
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": "ブローカー = the arrested broker/dealer",
+   "addressee": "Miki",
+   "register_level": "Kumano, bluff then sheepish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano says broker; Miki says dealer (売人). Keep both words; same man."
+  },
+  {
+   "line_id": "180",
+   "resolved_subject": "真犯人 = whoever is really behind PCD",
+   "addressee": "Miki",
+   "register_level": "Kumano, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not the broker. No he/she."
+  },
+  {
+   "line_id": "220",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "国民みんなのお父さん = everybody's dad",
+   "subtext": "affectionate; contrasts with her own father"
+  },
+  {
+   "line_id": "224",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She said hurtful things to her father yesterday and is too embarrassed to apologise."
+  },
+  {
+   "line_id": "261",
+   "resolved_subject": "犯人 = the arrested criminal (dealer)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki's loose use of 犯人; no gender. 266: 'make them make it' (作らせる)."
+  },
+  {
+   "line_id": "245",
+   "resolved_subject": "Miki",
+   "addressee": "Japanese chemists",
+   "register_level": "angry thought",
+   "register_shift": "from fair (242-243) to furious",
+   "idiom_or_pun": null,
+   "subtext": "irrational demand that chemists simply make PCD; exclamations are real"
+  },
+  {
+   "line_id": "299",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "舌を噛んで死ぬ = hyperbole, 'I'd die' if she lost it",
+   "subtext": "comic exaggeration"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

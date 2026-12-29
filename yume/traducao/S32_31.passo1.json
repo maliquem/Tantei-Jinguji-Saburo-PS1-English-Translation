@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji drives to the factory seen from the lake; nothing suspicious there: a huge smoking chimney, a not-so-new building, a road ending at it. He keeps searching.",
+ "tone_profile": "Jinguji narrating: weary, determined, sparse short sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "weary, watchful",
+   "pacing_hint": "short looks at chimney, factory, surroundings"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "054",
+   "mood": "grim, determined",
+   "pacing_hint": "cigarette thoughts"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "101",
+   "mood": "methodical",
+   "pacing_hint": "map and movement menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "The factory is 'some factory' (何かの工場): its product is unknown.",
+  "The road leads to the factory; no cars around.",
+  "Chimney count: 003 and 007 speak of one huge chimney; the other blocks say two chimneys (S32_29/015, S32_30/037, S32_35/019). Keep each as written.",
+  "Map menu boxes (Point A campground, B high ground with lake view and a factory, C houses, D vacation villas) repeat in every block with the same words; keep the English identical to the ready boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "何かの工場 = a factory whose purpose he doesn't know."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君達 = Youko and Miki."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "How did Youko and Miki track Oomori? He wonders whether they found something he doesn't know."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

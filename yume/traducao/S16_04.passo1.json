@@ -1,0 +1,95 @@
+{
+ "summary": "Jinguji stands in front of Alta in the morning crowd, thinking about PCD, drugs and Yuka. First visit: he is on his way to Yodobashi Police Station and Miyoshi. Later visits: he walked up to the station and turned back, or has already heard Miyoshi. He smokes, watches the crowd, and chooses where to go next.",
+ "tone_profile": "Jinguji, dry and reflective; city-watching with a faint loneliness, then self-mockery at his own dithering.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "restless, scattered thoughts",
+   "pacing_hint": "short broken lines"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "027",
+   "mood": "contemplative city observation",
+   "pacing_hint": "medium, descriptive"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "056",
+   "mood": "impatient with himself",
+   "pacing_hint": "short, cigarette beats"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "119",
+   "mood": "deciding",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Morning rush; the target is a meeting-place plaza with the giant screen.",
+  "Cases of 000/001 vs 002/003: first arrival (on the way to the station) vs after standing at the station entrance and turning away. 004-007 is after he heard Miyoshi.",
+  "Only after Miyoshi: PCD is a drug (the police named a new drug 'PCD'), and Yuka's note says the same three letters. Not before.",
+  "053: the 'shady guy' who came up with drugs is Kawashima, not named here and not a PCD broker; 055 the thought that Yuka might be tied to PCD brokers.",
+  "112-113: 'one more small lead' reachable from the west exit side: keep it unnamed (it is the university); the place is named only in S16_05 after Miyoshi.",
+  "044: Miyoshi is expected at the station."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アルタ前イコール待ち合わせ場所 = 'Alta Square equals meeting place'",
+   "subtext": "wonders when that equation became fixed; habitual statement, present tense ok"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "people in general",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the screen was a novelty at first; ready ≈ line from another narrator is fine"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "river metaphor: the suit-colored flow of commuters",
+   "subtext": "keep the river image: the flow starts at Shinjuku Station and runs along the road"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the shady man in this case = Kawashima (university, drug use). No name, no he/she beyond 'guy'"
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "遠回り = a detour: he goes west before the station"
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'one more small lead' left unnamed on purpose; do not say university here"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

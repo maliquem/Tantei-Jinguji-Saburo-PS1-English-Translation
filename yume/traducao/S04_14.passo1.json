@@ -1,0 +1,75 @@
+{
+ "summary": "In front of Alta, Shinjuku, crowds and the big screen. Kumano ponders Noda's dislike of crowds and pride and promises to learn from him; Noda complains of wasted time. Travel menu includes the station route.",
+ "tone_profile": "Gentle, a little wry Kumano; Noda dry; Kumano narrates (first person, old-fashioned 'washi'); Noda is the young sergeant with him.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "030",
+   "mood": "observant",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "041",
+   "mood": "tense then conciliatory",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "049",
+   "mood": "thoughtful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "104",
+   "mood": "mundane",
+   "pacing_hint": "menu, repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano.",
+  "Line 043 says TWO missing persons (行方不明者二人), though the photo is the third: keep as written.",
+  "Noda says he will go home if this is a detour; Kumano says he plans to learn from him.",
+  "Kumano wants to finish the case before other teams make trouble (016)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ハイカラ = old-fashioned word for 'stylish/modern'",
+   "subtext": "Humor from Kumano using dated slang about ads"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "fatherly formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tells Noda he is not being sarcastic: he really wants to learn how young people think"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda's type loses trust once and is hard to repair"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'two' missing persons contradicts the three in the photo; original inconsistency, keep"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

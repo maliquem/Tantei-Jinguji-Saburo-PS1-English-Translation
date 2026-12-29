@@ -1,0 +1,108 @@
+{
+ "summary": "Jinguji caught the attacker, Isozaki, and recaps his confession: he was asked to do it by a third party and told to make sure he killed Masataka. The man behind it is Nirasaki, which stuns Jinguji, who resolves to confront him.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0009",
+   "mood": "tense",
+   "pacing_hint": "the capture, who was caught"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0018",
+   "mood": "testing his memory",
+   "pacing_hint": "the reason and the order"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0029",
+   "mood": "shocked",
+   "pacing_hint": "who gave the order; Nirasaki"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0037",
+   "mood": "confused",
+   "pacing_hint": "wrong answers rejected one by one"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0052",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Jinguji caught the attacker and made him admit he attacked Masataka in the restroom. Name options: Soejima / Hatayama / Tanizaki / Isozaki; the man is Isozaki (the culprit option list includes Tanizaki, a false name).",
+  "Reason: Isozaki was asked by a third party to do it, though he had never met Masataka (0016). Wrong: a misdirected grudge, a sudden impulse, self-defense.",
+  "Isozaki was ordered 'Make sure you kill him' (確実に殺して来い); that is why he chased Masataka so doggedly (0017).",
+  "The man behind it: Nirasaki, who used Isozaki as his pawn (0025). Jinguji finds it hard to believe, since Imaizumi trusts Nirasaki as one of the Three of the Meiji-gumi, but Isozaki's manner did not look like lying (0026-0027). He decides to see Nirasaki quickly and question him (0029).",
+  "Wrong answers: Isozaki himself (he was not mentally ill; he was just afraid of whoever hired him and of the Meiji-gumi; the client is also a Meiji-gumi man, 0030-0031); Washizawa (he is the man who told Jinguji about Isozaki, so why would he, 0033); Imaizumi (too surprising, 0036).",
+  "Nirasaki here is the Meiji-gumi's 韮崎 (kanji). Say nothing that links him to any other 'Nirasaki'; keep him as vague as the original.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": "Isozaki (the order given to him)",
+   "addressee": "Isozaki, by the client",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『確実に殺して来い』 is a quoted order; keep it blunt."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手駒 = a pawn, a piece he moves at will",
+   "subtext": null
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Imaizumi trusts Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the Three of the Meiji-gumi (first mention in this scene)",
+   "subtext": "Jinguji cannot picture Nirasaki doing this."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神ならぬ身 = being a mortal and not a god",
+   "subtext": "No amount of thinking can read Nirasaki's mind."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "多重人格 = split personality; 精神分裂 = old term for schizophrenia, used loosely",
+   "subtext": "He is dismissing the idea that Isozaki was unwell: he was only frightened. Period attitude; keep it as a layman's remark."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Logic: Washizawa is the one who told him about Isozaki, so he would hardly have given his own order away."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

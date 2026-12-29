@@ -1,0 +1,78 @@
+{
+ "summary": "Jinguji stands outside Alta in Shinjuku, watching the crowd, the giant screen and the gray sky, and thinks about the city; he is out of cigarettes and heads back to the office for his stock.",
+ "tone_profile": "Dry, reflective, hardboiled; city-watching, a little lyrical but plain. Short sentences, concrete images.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "calm, observant",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "026",
+   "mood": "reflective, wry",
+   "pacing_hint": "slow look boxes"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "030",
+   "mood": "idle",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he has been in Shinjuku a long time.",
+  "It is morning (030, a morning walk) at Alta, the building with the big screen.",
+  "Out of cigarettes; a stock is at his office (事務所).",
+  "The sky is a gray wall; no stars are visible in Shinjuku."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "大きな１つの生き物 = one great living creature",
+   "subtext": "The crowd as a single organism."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lives and breathes in this city, unlike those just passing through."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "喧騒 = bustle, din",
+   "subtext": "He wants no part of the din but likes watching it."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "関わる事が仕事 = getting involved is the job",
+   "subtext": "The 'dramas' are other people's lives; a detective's job is to step into them."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "星が見えるのは人がいなくなった時だけ",
+   "subtext": "Ambiguous and bleak: stars show only when the people are gone. Keep the ambiguity."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

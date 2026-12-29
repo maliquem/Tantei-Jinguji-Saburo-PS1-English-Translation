@@ -1,0 +1,157 @@
+{
+ "summary": "Chapter card '7th Case' with the title 'To Nirasaki's Hometown'. Jinguji arrives at the station of the small town where Nirasaki and Chinatsu grew up, and walks the shopping street. He talks to Kimura, the owner of an electrical shop who ignored him at first, and learns of Akitsuki, a childhood friend of Nirasaki and Chinatsu. The next goal is Akitsuki and the temple where Chinatsu's grave lies, where Nirasaki might be.",
+ "tone_profile": "Light, relaxed small-town noir: warm, slightly nostalgic; Kimura friendly, chatty, a little nosy; narration drier at the start.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "fresh, curious",
+   "pacing_hint": "chapter card, date and arrival"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0070",
+   "mood": "relaxed, wry",
+   "pacing_hint": "smoking asides; notebook; menu"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0112",
+   "mood": "gentle, comic",
+   "pacing_hint": "calling into the shop; Kimura's reluctant answers"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0131",
+   "mood": "warm, reminiscing",
+   "pacing_hint": "Kimura's talk about the town"
+  }
+ ],
+ "invariants": [
+  "Chapter card: 7th Case, title 'Nirasaki's Hometown' (type 『』 → quotes). 0001 date is {v}/{v}.",
+  "The town is the hometown of both Nirasaki and Chinatsu; it is unnamed in these boxes. Do not name it.",
+  "He buys a pack of Marlboro here (0006), so in later boxes he has cigarettes again. Kimura told him about Akitsuki, a woman who knows both Nirasaki and Chinatsu (0009-0010).",
+  "Kimura is about 50 (0095), proprietor of Kimura Electric (キムラ電器); he is friendly but at first ignored the calls: 'I wasn't ignoring you' (0112).",
+  "0019-0020: in one branch he thinks he made Kimura angry by pestering him and must apologize."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Narrator card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Title in 『』 = chapter title, quoted"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足跡を追う = follow someone's footsteps",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He finds a shop and buys a pack: the cigarettes problem is solved"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The town accepts everyone, so it feels familiar even though he's never been here"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "平に = humbly, abjectly",
+   "subtext": "Apology to Kimura; light comic note"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Kimura",
+   "addressee": "Jinguji",
+   "register_level": "polite shopkeeper",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Seen as a customer: Kimura thinks he came back to buy something; spoken when Jinguji, after saying goodbye, is still inside the shop (inferred from the branch)"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dim figure at the back of the shop: someone is home"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Unknown man (Kimura)",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kimura is still unnamed to Jinguji; plaquinha 男の声 then 男"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Kimura",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second meeting: 'You again?', said mildly; not hostile"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Kimura",
+   "addressee": "Jinguji",
+   "register_level": "polite, a bit exasperated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was ignoring Jinguji's calls but won't say so; 'I haven't been ignoring you' is a polite excuse"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "世話役 = the neighborhood's informal organizer",
+   "subtext": null
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Kimura",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Disparages Tokyo, then catches himself since Jinguji is from Tokyo (he assumes)"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kimura has gone into the shop; he got what he needed anyway"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

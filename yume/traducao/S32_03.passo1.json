@@ -1,0 +1,58 @@
+{
+ "summary": "In front of Alta, the Shinjuku meeting spot. Jinguji watches the crowd and the big screen, smokes, and waits for lab results while worrying about Youko.",
+ "tone_profile": "Dry, observant, tired; city as a restless organism.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "observing the crowd",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "035",
+   "mood": "smoke, patience, worry for Youko",
+   "pacing_hint": "normal"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "120",
+   "mood": "items and destination choices",
+   "pacing_hint": "normal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Youko is in trouble and the tape and MO analysis are pending (same facts as S32_02).",
+  "The city's will and drive is something Jinguji needs (007)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This unstopping city and the strong will of those who live in it' is what he needs; reads as drawing strength from the crowd."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "people who act as if they own the place",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "虫が好かん = rub me the wrong way (no insects)",
+   "subtext": "He likes crowds; it is the swaggering ones he cannot stand."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "the big screen on the Alta building",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even people waiting no longer glance at it: fleeting."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

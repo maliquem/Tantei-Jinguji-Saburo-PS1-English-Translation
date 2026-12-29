@@ -1,0 +1,77 @@
+{
+ "summary": "Deduction after searching Iwatani's apartment. Findings tied to the case: a handgun (an aluminum case in the closet held dozens of new-model handguns identical to Nirasaki's) and a diary. The diary has four pages with only a name and date: 5/{v} Shouka Matsuzawa; 2/12 Yoshino Kusama; 11/23 of the previous year Miki Fujino; 5/4 of the previous year Sachiko Suda. They are probably people he killed or badly injured and the dates; only the culprit would know the dates. This nearly settles that the Austrian Nirasaki is Iwatani. Puzzle: how did Iwatani and Nirasaki meet and why do they cooperate? Next: work with Youko to find Nirasaki's gang.",
+ "tone_profile": "Grave, analytical. Wrong branches are brief flat lines of doubt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0037",
+   "mood": "methodical",
+   "pacing_hint": "two choice rounds with many short wrong-branch lines"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0045",
+   "mood": "grave",
+   "pacing_hint": "the guns and the diary pages"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0048",
+   "mood": "puzzled, resolute",
+   "pacing_hint": "the unanswered question and the next step"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0060",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Handgun; Diary.",
+  "Diary has four pages with a name and date only, in this order: Shouka Matsuzawa (May, day unspecified here), Yoshino Kusama (2/12), Miki Fujino (previous year, 11/23), Sachiko Suda (previous year, 5/4).",
+  "Names in 0042: given name first (Shouka Matsuzawa, Yoshino Kusama, Miki Fujino, Sachiko Suda).",
+  "Dates are those of killing or serious injury; only the culprit would know them, so the diary is Iwatani's.",
+  "Dozens of guns in an aluminum case match Nirasaki's gun: Iwatani is in on the smuggling with Nirasaki.",
+  "Why they cooperate is unknown at this point; do not explain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0042",
+   "resolved_subject": "Iwatani's diary",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "５月{v}日",
+   "subtext": "Month is fixed (May), day is the {v} variable. Decision list: {v}月{v}日 = {v}/{v}; here only the day is variable, so write it as 5/{v} to match the other dates. 前年 = last year; 同じく前年 for Sachiko = also last year."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouka's page: she was pushed but survived, hence 'killed or badly hurt' (殺された、あるいは大怪我を負わされた)."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Austrian Nirasaki = Iwatani is now nearly certain; checking Kusama and Fujino would firm it up."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君 = Youko: he will work with her to find Nirasaki's gang."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

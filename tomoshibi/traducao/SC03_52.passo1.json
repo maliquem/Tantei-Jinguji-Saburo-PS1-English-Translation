@@ -1,0 +1,175 @@
+{
+ "summary": "Inside the izakaya, Jinguji asks Kuma why he was called out. Kuma admits he wanted a drink but also has business: a new route for smuggling handguns into Shinjuku is rumored, nothing has been seized yet, and unfamiliar guns are turning up in scattered crimes. He asks Jinguji, who knows shady people, to pass along anything on gun smuggling. Jinguji agrees to look into it more seriously. Menu targets: Interior, Counter, Kumano, Pay Phone.",
+ "tone_profile": "Warm and friendly, then serious about guns. Kuma: fatherly bluster, chuckling, sheepish when caught out. Jinguji: dry, fond, a little wary.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "warm",
+   "pacing_hint": "Jinguji calls Kuma's bluff; smoking at a good table"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0036",
+   "mood": "calm",
+   "pacing_hint": "notebook, room and counter descriptions"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0059",
+   "mood": "serious, then resigned",
+   "pacing_hint": "Kuma explains the gun route and asks a favor"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0065",
+   "mood": "wry",
+   "pacing_hint": "pay phone descriptions"
+  }
+ ],
+ "invariants": [
+  "Kumano says a new route for gun smuggling (拳銃密輸ルート) into Shinjuku is rumored, but no guns from it have been seized, so a full investigation cannot be opened on rumor alone.",
+  "Crimes with guns of an unfamiliar type are appearing here and there, not many yet.",
+  "Kuma does not ask Jinguji to investigate; he asks him to pass on anything about gun smuggling that comes up. He hints (and lets it go) that Jinguji has contacts with shady people; Jinguji acknowledges Kuma's looking the other way.",
+  "Jinguji agrees; since his case has reached a pause he will look into it properly, not as a sideline.",
+  "Fixed series phrases: 'I lit a cigarette' and 'Out of cigarettes' (no-cigarette boxes). Smoking lines are short, wry and different from each other."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses Kuma has a reason beyond drinking."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits the drink invitation was genuine, but not the only reason."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "むほっ = a startled chuckle-grunt",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma scratches his head sheepishly: caught out."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji asks a staff member to bring Marlboro; no vending machine here."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Manners: no smoking when Kuma is talking seriously."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The information is vague: the route is only said to exist."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "らちがあかない = no progress",
+   "subtext": "Without a seizure he cannot go full investigation."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ぽつぽつ = here and there, sparsely",
+   "subtext": "Not many; just starting to be noticeable."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Alludes to Jinguji's dubious acquaintances."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ウォッホン = clearing his throat",
+   "subtext": "He cuts himself off: better not to dwell on that."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma tolerates Jinguji's underworld contacts; that is why he cannot refuse."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "片手間 = on the side, half-heartedly",
+   "subtext": "He will do more than a side effort."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ピンク電話 = pink pay phone, the small pink payphone found in shops and pubs",
+   "subtext": "An old-fashioned shop phone, now rare."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "テレホンカード = prepaid telephone card; 携帯電話 = cell phone",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

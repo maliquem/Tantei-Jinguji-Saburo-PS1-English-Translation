@@ -1,0 +1,27 @@
+{
+ "summary": "Night in the busiest part of the entertainment district: neon, light everywhere.",
+ "tone_profile": "Dry, with a flicker of wonder; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0047",
+   "mood": "wry, dazzled",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "It is night."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0045",
+   "resolved_subject": "the neon",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刺激臭 (pungent smell) / 刺激 (stimulation)",
+   "subtext": "Plays on the word for an acrid smell: the light here is a sensory assault; the quip stays light."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,89 @@
+{
+ "summary": "Outside Yodobashi Police Station at dusk. Jinguji works up the nerve to go in and see Miyoshi with the PCD scrap; in the post-visit variant he stands outside disappointed by what Miyoshi told him. Kuma's workplace, favors and sentiment are touched on.",
+ "tone_profile": "Jinguji, dry, a bit nervous about an answer he wants badly; fondness for Kuma and the station; mild wry guilt about using public services.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "anticipation (before) / disappointment (after)",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "028",
+   "mood": "familiar, affectionate, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "085",
+   "mood": "stalling with a cigarette, then pushing himself in",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Yodobashi Police Station: Inspector Sanzou Kumano ('Kuma') of Criminal Investigations and forensics officer Shiho Miyoshi work here.",
+  "Before meeting Miyoshi (000-004): it is already fully dark; after meeting her (005-009): night is only drawing near. The original contradicts itself: keep each box as written.",
+  "After the visit (006): what Miyoshi told him was not what he had hoped; the box does not say what she told him. Do not invent it.",
+  "If Miyoshi cannot explain PCD, he is at his wit's end (063).",
+  "Kuma may grow sentimental about cases, looking down on downtown Shinjuku from Criminal Investigations (028).",
+  "Menu names: 淀橋署 = Yodobashi Police Station (target), 中に入る = Go Inside, 新宿西口 = Shinjuku West Exit, アルタ前 = In Front of Alta."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, warm",
+   "register_shift": null,
+   "idiom_or_pun": "我がいとしき友人 = my dear friend (affectionate, slightly mock-grand). 警部 = Inspector.",
+   "subtext": null
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "三好志保女史",
+   "addressee": null,
+   "register_level": "narration; 女史 = wry formal honorific",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plain 'Shiho Miyoshi' will do; she is capable as a forensics officer."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He did reckless things in his past and the station looked the other way; 015-016: hopes they overlook that he uses a public office privately in return for cooperating (ギブアンドテイク)."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "熊さん",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma's softer, sentimental side about cases; keep it gentle."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "グズる = to dawdle, dither.",
+   "subtext": "Wry: since when had he been such a ditherer?"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お手上げ = at my wit's end, hands up.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

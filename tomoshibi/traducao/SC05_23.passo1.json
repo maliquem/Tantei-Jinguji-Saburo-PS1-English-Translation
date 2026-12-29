@@ -1,0 +1,165 @@
+{
+ "summary": "Outside Gouzou's mansion (the Meiji-gumi headquarters). On leaving, Kumano phones Jinguji's cell asking him to come to Yodobashi Police Station for new information on the gun. Smoke lines; menu: look around, gate, the guard. Jinguji tells the guard he was called by Gouzou via Imaizumi and is let in; if he lingers, the guard sends him away.",
+ "tone_profile": "Dry; the formality of yakuza security. Kumano on the phone is gruff, apologetic, avuncular.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "arrival; Kumano's call as he leaves",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0047",
+   "mood": "smoke lines and reflections on Gouzou",
+   "pacing_hint": "wry, reflective"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0057",
+   "mood": "menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0100",
+   "mood": "gate and the guard",
+   "pacing_hint": "terse, procedural"
+  }
+ ],
+ "invariants": [
+  "Kumano (熊さん = Kuma) phones: he has new information on the gun but not by phone; he can't leave the station and asks Jinguji to come to Yodobashi Police Station (0004-0011).",
+  "Gouzou's mansion is the Meiji-gumi headquarters; only a few senior men may enter freely (0059-0060). Jinguji gets in by saying Imaizumi's message: Gouzou called him; he is 'Jinguji of Kabukicho' (0071-0072).",
+  "After the Gouzou meeting: Gouzou personally apologized, so the Masataka matter is fully settled (0032-0034); next is the gun-smuggling probe (0036-0038).",
+  "Kuma is always a bit uneasy about Jinguji's ties to Gouzou; Jinguji has solved cases for Gouzou before (0025-0026)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano (voice)",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, informal",
+   "register_shift": "Jinguji-kun (神宮寺君)",
+   "idiom_or_pun": null,
+   "subtext": "ワシ = his gruff 'I'."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "例の拳銃 = 'that gun we know about'",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "お互い様 = 'we're both busy'",
+   "subtext": "Gruff politeness."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Decides on Yodobashi right away."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma always looks conflicted about his ties with Gouzou."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "持ちつ持たれつ = give and take",
+   "subtext": null
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "謝罪を申し立ててきた = delivered an apology",
+   "subtext": "Gouzou apologized in person; Masataka would jump for joy."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "the guard",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite brush-off as he leaves."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If your business is done, leave'; hostile."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "組長 = boss",
+   "subtext": "Gouzou is boss of the Kanto Meiji-gumi."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＳＰ = a bodyguard (security police) type",
+   "subtext": "He looks like a bodyguard."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": "the guard",
+   "register_level": "clipped",
+   "register_shift": "uses 豪造親分 = the boss",
+   "idiom_or_pun": null,
+   "subtext": "Message from Imaizumi; Gouzou called him."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why didn't you say so at the start?'"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Don't loiter."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

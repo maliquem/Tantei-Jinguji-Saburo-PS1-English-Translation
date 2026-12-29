@@ -1,0 +1,55 @@
+{
+ "summary": "Kumano's reaction to 18, 19 or 20 correct answers; then the same hint offer and hint boxes as in S70_01, ending with the farewell laugh.",
+ "tone_profile": "Kumano delighted, teasing the player to go for the perfect score; recruits the player for Yodobashi.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "delighted",
+   "pacing_hint": "18 and 19 right: so close; 20 right: praise with a quip"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "083",
+   "mood": "helpful",
+   "pacing_hint": "hint boxes, copies of S70_01"
+  }
+ ],
+ "invariants": [
+  "000, 003, 006 hold fixed numbers (18, 19, all 20): no {v} here.",
+  "004: 'one more question' in the singular.",
+  "008: the player's knowledge is not very useful, 009: Kumano wants them at Yodobashi Police Station to use it.",
+  "011-083 = S70_01/076-130 word for word (marked =); only the speech closes differ where the original differs (021 etc. close with the same words as S70_01/107).",
+  "Quotes: in this casebook many boxes lack the closing mark; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すごい知識 = amazing store of knowledge",
+   "subtext": null
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a wink: the knowledge is of little real use"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "淀橋署に来て = come work at Yodobashi Police Station",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

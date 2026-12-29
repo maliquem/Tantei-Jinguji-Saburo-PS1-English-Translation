@@ -1,0 +1,85 @@
+{
+ "summary": "Deduction in Vienna after learning that Iwatani and Mutsumi rented a car at the station. As suspected, they rented it right away rather than wait for a train, which suggests hurry. It is a one-way rental, returned at the destination: Innsbruck (not Salzburg, not Obergurgl). Whatever the final destination, they get out at Innsbruck at least. Oliver, the Vienna West Station worker, said Iwatani told him 'planes are no good'; but Innsbruck can be reached by plane from here, so why? Candidates: motion sickness (he flew from Japan, so no), security screening (yes: he carries a gun, perhaps already received; he may act soon), no smoking on board (inconvenient, but Jinguji can bear that). Correct: Security Screening. Since they are going to Innsbruck, Jinguji and company need a car, will pull out for today and leave first thing tomorrow.",
+ "tone_profile": "Dry, brisk, slightly self-teasing on wrong branches (a detective who forgets what he just heard).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "brisk",
+   "pacing_hint": "rental car return location, choice and corrections"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0029",
+   "mood": "methodical, wary",
+   "pacing_hint": "why not by plane; three options"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0031",
+   "mood": "resolute",
+   "pacing_hint": "plan for tomorrow morning"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0039",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct: Innsbruck; Security Screening. Wrong: Salzburg, Obergurgl; Motion Sickness, No Smoking on Board.",
+  "Oliver is the station worker at Vienna West Station (Austrian Federal Railways); he reported Iwatani's remark 'planes are no good'.",
+  "The car was rented here (the group: 岩谷達 = Iwatani and Mutsumi) on a one-way (drop-off) contract, to be returned at the destination.",
+  "Iwatani is helping carry guns (運び屋): he may have already received a gun and cannot carry it on a plane.",
+  "Jinguji smokes: he can put up with a no-smoking flight if in a hurry."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Iwatani and Mutsumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "案の定",
+   "subtext": "As he had guessed, they rented a car here."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Iwatani",
+   "addressee": "rental clerk",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "乗り捨て契約",
+   "subtext": "One-way rental: car dropped off at the destination."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Iwatani",
+   "addressee": "Oliver",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'飛行機は駄目だ' = 'Planes won't do / are out'; Jinguji had read it as 'a place you can't reach by plane'."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "背に腹は代えられぬ",
+   "subtext": "Proverb: when pressed, you give up the lesser thing (here: smoking); 'beggars can't be choosers'-type."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'俺達' = Jinguji and Youko; they need their own transport (a car) and will leave first thing tomorrow."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,191 @@
+{
+ "summary": "At the Asami Wharf port office, Jinguji questions Miyake, a lazy petty clerk who hides behind 'rules are rules'. He confirms Nirasaki has been seen at the wharf, often, and with the Fulkian David (shown by photo). Optional chat, lecture, bribe-ish gift of salted kelp, a ban on smoking.",
+ "tone_profile": "Dry noir against a drawling bureaucrat; Jinguji stays courteous; comic friction; Miyake explodes in rough speech only when insulted or needled.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "wary, probing",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0062",
+   "mood": "stonewalling, then grudging admissions",
+   "pacing_hint": "drawling, evasive"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0101",
+   "mood": "photos and a gift; suspicion confirmed",
+   "pacing_hint": "brisk, then a pause"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0144",
+   "mood": "comic, prickly",
+   "pacing_hint": "snappy; outbursts"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0161",
+   "mood": "wrap-up",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Miyake is a man (uses あたし) and works at the Asami Wharf port office; he rarely leaves the office and has not tracked visitors.",
+  "He has seen Nirasaki several times at the wharf, quite often: a man who does not fit the port.",
+  "He has seen David (the Fulkian, from the photo) with Nirasaki; he says David may also come often. This confirms the two met at the wharf.",
+  "Miyake never lets Jinguji smoke: 'rules are rules'.",
+  "He takes the salted kelp and says there is no rule against gifts; he is not treating it as a bribe.",
+  "Recurring tag: 一応、規則だから (it is the rule). Keep it recognizable as a tag."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold branch: impossible to read; no charm."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warm branch: his opinion of Jinguji has improved a little, though it does not show."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": "bureaucratic drawl",
+   "register_shift": null,
+   "idiom_or_pun": "一応、規則だから",
+   "subtext": "Stock refusal: fill in the form, no exceptions."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyake",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "こいつ",
+   "subtext": "He points at the photo of Nirasaki; casual 'this guy' is intentional."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Disgust: a suspicious man came and went and Miyake never looked into it."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言い訳するだけの良識",
+   "subtext": "Sarcastic: at least he had the decency to make an excuse."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyake",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あのフルキア人",
+   "subtext": "David, from the earlier photo."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I knew it!': the two did meet at the wharf."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks David looks like a movie star and says he saw someone like him on a rental video."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts to recognize David; the line trails off."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "袖の下",
+   "subtext": "'Under the sleeve' = a bribe. He means: this is not a bribe, is it? and since there is no rule against gifts, he accepts."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": "very rough",
+   "register_shift": "from lazy drawl (あたし) to street-rough (俺, てめぇ, オラァ)",
+   "idiom_or_pun": null,
+   "subtext": "He takes the chat about earthquakes and wars as a dig at his ignorance."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gleeful gossip about celebrity scandals; contrasts with his lack of interest in world affairs."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyake",
+   "register_level": "pointed, still polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He accuses Miyake of hiding behind rules to stay lazy."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Miyake",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "to street-rough",
+   "idiom_or_pun": "四半世紀食ってんだよ",
+   "subtext": "'I've made my living at this for a quarter century.'"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls the place is no-smoking and gives up without asking."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

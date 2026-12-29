@@ -1,0 +1,51 @@
+{
+ "summary": "In front of the Bauer house in the morning. The others are already in Charlotte's car while Jinguji takes a moment alone in the fresh air, smokes or doesn't, and notices the castle-like house, the forest and the sky before they set out.",
+ "tone_profile": "Dry, calm, appreciative; brief wry smoking lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "calm, wry",
+   "pacing_hint": "smoking asides; the air is clean"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0031",
+   "mood": "routine",
+   "pacing_hint": "notes, photos, save, head out"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0047",
+   "mood": "appreciative",
+   "pacing_hint": "forest, castle-like house, sky"
+  }
+ ],
+ "invariants": [
+  "Place: outside the Bauer house, in Charlotte's family estate by the forest; everyone is already in Charlotte's car.",
+  "His cigarettes are used up and it is silly to go back in for more.",
+  "The house is old and castle-like (a century or more), with a spire; ordinary families live in such buildings, unlike Japan's quick rebuilds.",
+  "Weather is good, which helps the investigation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asked the others to get into Charlotte's car first."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even though the air is far better': he keeps smoking despite knowing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

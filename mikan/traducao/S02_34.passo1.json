@@ -1,0 +1,61 @@
+{
+ "summary": "Narrator Yono. With villagers' consent he contacts Mitsubeni Murson and demands the factories halt at once, threatening a media leak. The real report shows organic mercury and toxins far above Murson's limits. The chief says contact them; Somchai realizes his brother Narawat helped, reflects on irony.",
+ "tone_profile": "Yono: businesslike, determined. Somchai: heavy, reflective, few words. Chief: silent, grave.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "decisive",
+   "pacing_hint": "brisk narration with threat"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "024",
+   "mood": "grave",
+   "pacing_hint": "short looks and recap"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "034",
+   "mood": "emotional, restrained",
+   "pacing_hint": "Somchai's lines slow and heavy"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Yono tells Mitsubeni Murson he is a journalist and will leak to the media unless the factories stop immediately.",
+  "The sample contained organic mercury and toxic substances far over Murson's own limits.",
+  "Somchai realizes his younger brother Narawat helped; Narawat left the village because he could not bear poverty.",
+  "Chief authorizes contacting Mitsubeni Murson at once."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence continues across 002-003: if the request is refused, he'll leak it to the media."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Somchai",
+   "addressee": "himself",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stunned; silence follows."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono",
+   "register_level": "blunt, reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He' = Narawat; life is ironic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

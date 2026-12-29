@@ -1,0 +1,98 @@
+{
+ "summary": "Kumano briefs Jinguji on the Shibata murder and its suspects, then Yuuki's own statement of her alibi.",
+ "tone_profile": "Procedural, plain police briefing; Yuuki's statement is defensive and sulky.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "procedural",
+   "pacing_hint": "victim, scene, time of death, the message"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0019",
+   "mood": "procedural, suspicious",
+   "pacing_hint": "suspect Yuuki, motive, discovery"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0026",
+   "mood": "defensive, sulky",
+   "pacing_hint": "Yuuki's alibi"
+  }
+ ],
+ "invariants": [
+  "Victim: Takahiro Shibata, a young businessman. Scene: a room at K Hotel. Weapon: a beer bottle from the room's fridge, struck hard from behind.",
+  "Autopsy: death between 2 and 3 p.m. The police still think the crime happened after 3 p.m.: a message in his own voice was left on his home answering machine from his cell. Keep the message wording identical to SC19_21/0210.",
+  "The message was logged at 3:10 p.m. His mother came home at 5 and checked it. So the crime happened after the message.",
+  "Chief suspect: his girlfriend Izumi Yuuki, 25. Reportedly she tried to break up but he refused and kept stalking her. She had large debts. Conveniently, he had made her his life-insurance beneficiary without telling his mother. She came with him to K Hotel (confirmed by hotel staff) and she is the one who led to the discovery.",
+  "She left the hotel alone, came back after 6, rushed to the front desk and asked them to open Shibata's room because there was no answer; inside, Shibata lay dead.",
+  "Yuuki's statement: with Takahiro at K Hotel only until 2:30; at 3 she had a date with her friend Uchiko; karaoke 3 to 5, then bowling until 6; he was alive past 3, so she could not have killed him; go ask the staff if you doubt it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'氏' = Mr., newsreport formality."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Autopsy says 2 to 3 p.m.; the 'but…' sets up why the police still believe later."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'というも' is a typo for というのも (the reason is)."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'らしいんだ' = reportedly; keep the hedge."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'都合のいい事に' = conveniently (for her); dry irony."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Yuuki",
+   "addressee": "Kumano and the police",
+   "register_level": "rude, sulky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is irritated at being asked again."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Yuuki",
+   "addressee": "the police",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'店員' = shop staff at the karaoke and bowling places."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

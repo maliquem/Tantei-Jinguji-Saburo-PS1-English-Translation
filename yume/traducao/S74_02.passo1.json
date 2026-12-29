@@ -1,0 +1,83 @@
+{
+ "summary": "The kitchen part: stove with a pot of curry (surface flat, no splashes, stove not moved for a long time), plastic trash can (light, would break if a man stood on it; orange peel and paper scraps inside), a high cupboard Eiko can reach but short Miisuke cannot (cups and tea stored there), a packed freezer (ice tray all full, nothing taken out), a small fridge (eggs, spinach, milk), a sink with vegetable scraps and no tea leaves, and the option to return to the main room or move on to deduction.",
+ "tone_profile": "Youko as radio host: bright, polite desu/masu, playful corner-host patter, a little mock-formal; warm teasing when the player errs. A few cheerful housekeeper asides (curry, cooking).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "060",
+   "mood": "observant, guiding",
+   "pacing_hint": "kitchen objects one at a time, variants repeat"
+  },
+  {
+   "start_line_id": "061",
+   "end_line_id": "066",
+   "mood": "cheerful",
+   "pacing_hint": "prompt to deduce"
+  }
+ ],
+ "invariants": [
+  "Pot of curry: surface flat, no splashes on pot or lid; stove not moved in a long time (grease and water marks).",
+  "Trash can: small, plastic, would crack under a man's weight (he cannot stand on it); light, cannot kill with it; contains scrap paper and one orange peel.",
+  "High cupboard: Eiko reaches it, short Miisuke does not; cups, teapot and tea are kept there; Eiko must have put them away after making tea.",
+  "Freezer: crammed, nothing could be added or removed; the ice tray has all its cubes, none taken out.",
+  "Fridge: eggs, spinach, carton milk; little food but the curry used it up; tidy.",
+  "Sink: clean, no dishes; the strainer holds vegetable scraps only, no tea leaves: no one re-brewed tea after using the pot or cups as a weapon."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "感心感心 = 'good for her'",
+   "subtext": "Youko approves of cooking for oneself, a motherly aside"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "カレーは二日目がおいしい = 'curry tastes best on the second day', a throwaway aside"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "the trash can",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "男の人が乗っかったら = if a man (Miisuke) stood on it; it cannot work as a step to the high shelf"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Eiko / Miisuke",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "棚 = the cupboard is out of Miisuke's reach"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "the freezer",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no room to add, so nothing could have been removed either"
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "re-brewing tea would leave leaves in the strainer; none found"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,81 @@
+{
+ "summary": "Narrator: Inspector Kumano (washi) by continuity; the dialogue is Kumano briefing Jinguji at the station: Ueda was arrested yesterday as a suspect in the foreign worker murders, has confessed to only one killing so far, and the sword seized from the Doukokukai tested positive for blood. Closing narration: Jinguji's job for Kumano is done.",
+ "tone_profile": "Kumano: official, matter-of-fact, brisk; Jinguji terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "matter-of-fact, closing the case",
+   "pacing_hint": "steady exposition"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "008",
+   "mood": "flat",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Ueda was arrested yesterday as a suspect (容疑者) in the Foreign Worker Serial Murders.",
+  "He admits only one killing so far; superiors consider him the real culprit (ホンボシ) for all.",
+  "Blood reaction found on the Japanese sword seized from the Doukokukai.",
+  "Box 008 (０１２３４) is filler, ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano addresses him as 神宮寺君."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Ueda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ホンボシ",
+   "subtext": "Police slang: the true culprit."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": "Jinguji drops the usual casual 'Kuma' tone in the official setting",
+   "idiom_or_pun": null,
+   "subtext": "Quiet, a bit flat: he is not convinced it is over."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Ueda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Earlier assault on a foreigner in Kabukicho; he threatened the victim at the time."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Ueda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Straight to the interrogation room' = Ueda was taken straight there; the sword evidence follows."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: the request to Jinguji is finished."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

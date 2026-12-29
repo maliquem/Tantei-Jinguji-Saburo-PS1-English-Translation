@@ -1,0 +1,56 @@
+{
+ "summary": "Youko, outside the office, lingers by the window and shops, gets her bearings, and plans to follow Kawashima's trail: his apartment near the university, the part-time job, and the bar where he was to meet a woman near Yasukuni Street.",
+ "tone_profile": "Youko, observant, restless, practical; small domestic details.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "091",
+   "mood": "restless purpose",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko; early afternoon, Boss already out.",
+  "Plan: Kawashima's apartment (near Bun'ei University), his part-time job, and the shop where he was to meet a woman near Yasukuni Street (the 'Pub Azami').",
+  "The antique shop opened below the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "目印 = landmark",
+   "subtext": "A detective agency must avoid anything that makes it conspicuous."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "しゃれにもならない = it wouldn't even be funny",
+   "subtext": null
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "アンティークショップ",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It sits among snack bars and looks out of place."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Heard' in Japanese: she was told the place is toward Yasukuni Street; she does not yet know its name in this box."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

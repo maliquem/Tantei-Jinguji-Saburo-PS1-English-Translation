@@ -1,0 +1,60 @@
+{
+ "summary": "Jinguji on Yasukuni Street watches the river of cars and people, reflecting on being a bystander and on a city where one can hide. Sweet shops suddenly remind him of Youko.",
+ "tone_profile": "Jinguji, contemplative and dry; river and dream imagery; gentle fondness at the Youko remark.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "contemplative",
+   "pacing_hint": "observational"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "040",
+   "mood": "calm",
+   "pacing_hint": "cigarette beats"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "070",
+   "mood": "restless",
+   "pacing_hint": "menus and travel"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, at night on Yasukuni Street.",
+  "011-012: this stretch is the 'daytime' area of Shinjuku; the joke is that it is 'in charge of the day shift'.",
+  "013-014: seeing confectionery shops makes him think of Youko; do not add a reason.",
+  "020: Shinjuku may be the best city to hide in (relevant to Yuka)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "この街の夢 = the city's dream",
+   "subtext": "dream motif: the traffic seems like the city's endless dream"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "さしづめ昼担当 = would you say, the day-shift",
+   "subtext": "light joke, personifying districts as shifts"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "links sweets with Youko (she may like them); keep unexplained"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

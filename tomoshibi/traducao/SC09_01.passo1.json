@@ -1,0 +1,60 @@
+{
+ "summary": "Outside Vienna Central Hospital, where Shouka was treated: smoking lines about being short on cigarettes, plan to find Iwatani's trail (Hotel Astoria, tourist spots), choice to go back to Michaelerplatz. Descriptions of the hospital and the sky.",
+ "tone_profile": "Dry, steady, a little foreign-land wonder.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0044",
+   "mood": "focused",
+   "pacing_hint": "opening, smoking lines, items, return choice, save"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0065",
+   "mood": "calm",
+   "pacing_hint": "surroundings, hospital, sky"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000-0002: first the hospital where Shouka stayed; 0001 a return visit; 0002 he is outside again.",
+  "0006: spare cigarettes were left at the Bauer home; no vending machine here.",
+  "0010: the road is so clean he cannot drop a speck of ash.",
+  "0015: a detective wants to hear his story; do not specify who is to be questioned.",
+  "0016-0022: he must resume the investigation; find Iwatani's movements; comb through tourist sights; or visit the hotel called Astoria where Iwatani likely stayed.",
+  "0029-0034: item descriptions; the photo of Iwatani was taken from Masataka's room; David is a Fulkian gun broker in league with Nirasaki.",
+  "0035-0037: he will go back to Michaelerplatz first so as not to waste time in unfamiliar streets.",
+  "0050-0053: the hospital stands on a hill at the west edge of the city; the centre mixes modern and historic buildings, here historic ones dominate, but this hospital is fairly modern.",
+  "0060-0063: a vivid blue sky unlike Shinjuku's; it shows how much people alter nature."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the detective who wants to hear the story' is left vague"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アストリア = Astoria (hotel)",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シラミ潰し = leave no stone unturned",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

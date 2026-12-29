@@ -1,0 +1,51 @@
+{
+ "summary": "Outside the hospital, tired, Jinguji looks at the scene, buys Marlboros and thinks: the MO disk must hold the PCD formula, Oomori is the key, and both injured men (Kumano and Ishizuka) came out without serious harm. He decides to return to the office and report to Youko, and to warn Youko and Miki to be careful.",
+ "tone_profile": "Dry noir, short sentences, weariness, concern for Kumano.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "tired, worried about Kumano",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "026",
+   "mood": "smoke and planning",
+   "pacing_hint": "normal"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "051",
+   "mood": "routine items, then resolve to go back",
+   "pacing_hint": "normal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Kumano stays inside the hospital alone.",
+  "The MO disk likely holds the PCD formula; Oomori Kyouko is the target of the case ('the story is reaching its climax').",
+  "He did not contact the office yesterday and wants to report to Youko and warn Youko and Miki.",
+  "Ishizuka will keep investigating regardless of injury."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Ishizuka, who is also injured",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ishizuka was hurt too (ケガ)."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "二人 = Kumano and Ishizuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both injured men got off without serious harm; do not read it as Kumano and Noda."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

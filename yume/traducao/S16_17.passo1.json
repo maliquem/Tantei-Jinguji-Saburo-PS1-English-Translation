@@ -1,0 +1,95 @@
+{
+ "summary": "Jinguji stands outside the Qualitative Chemistry Lab where Yuka worked. He checks the door (someone seems to be inside, a woman), the shelf and the surroundings, notes that the lab is non-smoking, and eventually decides whether to go in again, move on or return to the library or classrooms.",
+ "tone_profile": "Jinguji narrating: dry, procedural, short; mild guilt at disturbing Oomori; patient suspicion.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "restless",
+   "pacing_hint": "short arrival beats"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "053",
+   "mood": "cautious, observational",
+   "pacing_hint": "small looks, ellipsis pauses"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "079",
+   "mood": "uneasy",
+   "pacing_hint": "item checks, same as library"
+  },
+  {
+   "start_line_id": "080",
+   "end_line_id": "103",
+   "mood": "hesitant, then resolved",
+   "pacing_hint": "decision to enter or leave"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Place: outside the lab (定性化学研究室, Qualitative Chemistry Lab), which Associate Professor Oomori runs. Yuka worked here.",
+  "Oomori is mentioned as already shocked by the PCD news yet she did not know PCD. Jinguji wonders how Yuka could know a name Oomori did not. Keep it a puzzle, no accusation.",
+  "Masuda said earlier that she was in the same lab as Yuka (the Qualitative Chemistry Lab).",
+  "The lab is no-smoking; Oomori warned him about it earlier. His pack is empty.",
+  "In the choice about who is inside: Oomori and Masuda are plausible, Kawashima and Yuka are wishful or absurd.",
+  "The item here is システム手帳 = Organizer (the target name stays 'Organizer'); in S16_16 and S16_19 the item is 手帳 = Notebook."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "015",
+   "resolved_subject": "Masuda (彼女)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She' = Masuda, who had said she used to be in the same lab as Yuka, i.e. the Qualitative Chemistry Lab."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "the person inside",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Footsteps suggest a woman, so it would be Oomori or Masuda, not Kawashima."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The only person I met here these days is Oomori' is about this spot; keep as written."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'=' of S16_16/078 but the item is an Organizer here; the English must say organizer, not notebook."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where he has already spoken to Oomori: 'I've already finished talking with her; no point in disturbing her again.'"
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows he is disturbing Oomori's paper but opens the door anyway."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,37 @@
+{
+ "summary": "At Bar Kasumi, Kasumi leans over the counter and sits on a nearby stool beside Jinguji. She recalls the day he first came to the bar, when they had a drink together just like this, and wonders aloud how long such moments will last. Jinguji, listening, thinks back to those days, realizes six years have passed, and catches himself being sentimental.",
+ "tone_profile": "Soft, wistful, restrained; Kasumi unhurried and sincere, Jinguji quietly moved and embarrassed by it.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "nostalgic, tender",
+   "pacing_hint": "slow; let her pauses breathe"
+  }
+ ],
+ "invariants": [
+  "Six years have passed since Jinguji first came to the bar and he and Kasumi first shared a drink.",
+  "Kasumi's closing line is a wistful question about how long moments like this will last; give no reason and no answer."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'With that' follows a line spoken before this box (not in the block); keep it connective."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quiet unease or longing about whether this closeness will last; do not explain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

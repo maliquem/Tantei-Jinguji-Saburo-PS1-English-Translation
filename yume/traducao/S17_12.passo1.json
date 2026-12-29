@@ -1,0 +1,108 @@
+{
+ "summary": "Youko searches in front of Koma Theater; the same pest corners her; he turns threatening and Noda arrives and scares him off.",
+ "tone_profile": "Youko: tense, desperate. Man: goes from jokey to menacing. Noda: formal, polite.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "044",
+   "mood": "irritated",
+   "pacing_hint": "looks"
+  },
+  {
+   "start_line_id": "045",
+   "end_line_id": "096",
+   "mood": "harassed",
+   "pacing_hint": "pester and choices"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "114",
+   "mood": "cornered",
+   "pacing_hint": "menace"
+  },
+  {
+   "start_line_id": "115",
+   "end_line_id": "150",
+   "mood": "relieved",
+   "pacing_hint": "Noda"
+  },
+  {
+   "start_line_id": "151",
+   "end_line_id": "179",
+   "mood": "resolved",
+   "pacing_hint": "exits"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; the man is the same pest from S17_09.",
+  "She almost hits him; he threatens to call his buddies.",
+  "Noda ('Detective Noda' to Youko) arrives and says 'police'; the man calls out a fake friend 'Tanaka' and flees.",
+  "Noda cautions Youko not to overdo it, then leaves; play Noda straight."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "100",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "かくなる上は = 'in that case', she resolves to hit him."
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "man",
+   "addressee": "Youko",
+   "register_level": "menacing",
+   "register_shift": "from jokey to menacing",
+   "idiom_or_pun": "てめえ, 殴ろうってのか = you gonna hit me?",
+   "subtext": "He sees her raised hand."
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "man",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "携帯で呼んだ = called on his cell phone."
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "Noda",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls her 洋子さん; she calls him 野田さん."
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Noda",
+   "addressee": "man",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "モン = もの, 'police officer'."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "fake friend call",
+   "subtext": "Pretends to see a friend (Tanaka) to slip away."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Noda",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Understands her feelings but advises not to overdo."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

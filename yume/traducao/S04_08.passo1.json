@@ -1,0 +1,111 @@
+{
+ "summary": "Kumano narrates, canvassing the south part of Center Gai at night. After brush-offs and a 'pickup' joke, a group of Shibuya youths recognise the photo: the woman was screaming like mad here about two days ago, and was with a tall man. Kumano leaves his contact info. Menu looks (youths, sky, crowd, shops), mustache lines, notebook, photo, choices.",
+ "tone_profile": "Kumano: tired, fatherly toward the youths and Noda, doggedly hopeful once he has a lead. Youths: casual, slangy, overlapping chatter, several different speakers.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "026",
+   "mood": "reflective, wry",
+   "pacing_hint": "short menu lines, sky lines are sad and quiet"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "037",
+   "mood": "eager",
+   "pacing_hint": "fast Q and A with youths, then contact info"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "070",
+   "mood": "tense hope",
+   "pacing_hint": "mustache then short thoughts that sharpen after the tip"
+  },
+  {
+   "start_line_id": "078",
+   "end_line_id": "107",
+   "mood": "flat comedy, then the breakthrough at 096-105",
+   "pacing_hint": "short brush-offs; the youths chatter among themselves"
+  },
+  {
+   "start_line_id": "108",
+   "end_line_id": "126",
+   "mood": "neutral",
+   "pacing_hint": "menu choices and travel lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano; Center Gai South; night.",
+  "The tip: the woman in the photo was seen screaming 'like she'd gone crazy', about two days ago, in the company of a tall man (boyfriend or friend, unknown). The witness cannot recall details but could recognise him.",
+  "Kumano gives the youths a contact so they can call if they remember more.",
+  "The tall man is a new clue; Kumano says this is very valuable and wants to strengthen the Shibuya canvass.",
+  "Kumano wishes Noda could spend his time on fun like the youths.",
+  "Victims: third missing person; photo is her.",
+  "Speakers in 097-104 are several different youths talking among themselves, not one person."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": "a youth",
+   "register_level": "polite old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "確か……かね？",
+   "subtext": "He echoes the youth's 'I'm sure / definitely' as a question: 'You're sure?'. The next line 'Sure, sure!' answers it."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "a youth",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker uses あたし (a girl); 036 is a different, male-sounding youth. Do not merge them."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "youth",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not know if the man was boyfriend or friend; the word is 'tall man', not 'her boyfriend'."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "passerby",
+   "addressee": "Kumano",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": "新手のナンパ = a new kind of pickup line",
+   "subtext": "Kumano: 'Of course not'."
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "youth A",
+   "addressee": "youth B",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Oh, do you know her?': they talk to each other, not to Kumano."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "a youth",
+   "addressee": "group / Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Come to think of it, about two days ago? I did see her': hedged on the date."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "the border between city lights and the sky looks sad; 'the most important things are hardest to see'",
+   "subtext": "Reflection that echoes the missing girls, not a literal remark on stars."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

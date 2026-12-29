@@ -1,0 +1,120 @@
+{
+ "summary": "Inside the Times Square department store, in the travel section. The clerk (a woman) greets him. Smoking lines: the store is nearly all non-smoking. Menus. He calls her over from the back to ask more about Shouka, and can talk to her, question her, or leave.",
+ "tone_profile": "Dry and mildly impatient; the clerk is crisp, polite and professional.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0029",
+   "mood": "wry, restrained",
+   "pacing_hint": "entering, greeted by the clerk; smoking and no-smoking lines"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0056",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save menus"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0086",
+   "mood": "calm",
+   "pacing_hint": "looking at the interior and shelves, calling the clerk, leaving"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0103",
+   "mood": "formal",
+   "pacing_hint": "looking at and talking with the clerk"
+  }
+ ],
+ "invariants": [
+  "The store is a giant, polished department store; the clerk is the one he questions about Shouka, and she is female (彼女, 0011 and 0024); the target 店員 is 'Clerk' (no gender).",
+  "Smoking is banned nearly everywhere in the store except designated areas (0017-0019).",
+  "0060-0063: he calls out to the back, then again, with no answer (the dotted boxes 0061, 0063, 0070 are silent waiting: keep them as ellipses); 0064-0065: she appears as if only now aware he had been calling.",
+  "The clerk's lines are very polite shop-speak (ございます); Jinguji uses plain polite requests. 0096-0099: she pitches the store for travel plans; he says he isn't traveling."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the neat store shows its quality: a respectable big department store"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no cigarettes sold here; the already-translated sentence should stay as is"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "clerk (female)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女: the clerk is a woman, even though 店員 is neutral"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he dithers between smoking and staying to question her"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "casual self-talk",
+   "register_shift": null,
+   "idiom_or_pun": "うーん: a sigh of craving",
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "clerk",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'as if only now noticing he had called' = she had ignored or missed him; mild irony"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "clerk",
+   "register_level": "polite request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she assumes he's a traveler (it's the travel-goods section)"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'聞く事は聞けた' = he had learned what he needed, so being left alone is fine"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

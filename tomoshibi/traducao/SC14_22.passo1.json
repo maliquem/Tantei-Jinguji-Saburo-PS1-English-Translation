@@ -1,0 +1,104 @@
+{
+ "summary": "Jinguji recaps the attacker's look (a celebrity lookalike, clothes, one standout feature), then chooses where to investigate and what to do tomorrow, ending on the decoy as a last resort.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "reflective",
+   "pacing_hint": "set-up"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0023",
+   "mood": "testing his memory",
+   "pacing_hint": "celebrity, clothes, feature"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0028",
+   "mood": "thoughtful",
+   "pacing_hint": "what the profile gives him; where to look"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0040",
+   "mood": "probing",
+   "pacing_hint": "three places, each judged"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0051",
+   "mood": "uneasy",
+   "pacing_hint": "tomorrow's plan, escalation"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0074",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "The attacker looked like a celebrity: Hikaru Koshikawa (right, 0011), not Akira Matsushita, Jun Hashimoto or Kenji Ishida. Koshikawa's image is fresh, but the attacker had murky eyes (0012/0013).",
+  "Clothes on the attack day: leather jacket / judo uniform / sweatshirt / camouflage. A further feature: scar on the left cheek / chain hanging at the waist / hair down to the waist / carried a rifle. The text does not confirm the right options.",
+  "The notebook label for hair says 'hair to the shoulders' (髪が肩まで) while the dedução option says 'hair down to the waist' (腰まで): an inconsistency in the original; keep both as written.",
+  "Next: finding a young punk with this look; where to investigate: Shinjuku Station (where Masataka was attacked, but a chance witness who knows the attacker is unlikely) / the Kanto Meiji-gumi (controls the Shinjuku area, so someone may know street punks outside the gang) / near the underpass (Masataka's escape route).",
+  "Tomorrow's options: ask around for leads / collect more sighting reports / decoy operation; the decoy is the last resort, using Masataka as bait (0051). Days of work have produced one sighting report (0041).",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "the attacker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "にごった目 = murky, clouded eyes",
+   "subtext": "Contrast with Koshikawa's clean image."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チンピラ = small-time punk, street hoodlum",
+   "subtext": "He is looking for a young punk; no need to search blindly."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "the Kanto Meiji-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "総元締め = the overall controlling power (of the area); ゴロツキ = street thugs, ruffians",
+   "subtext": "Even people outside the gang may be known to someone in it."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "危険な橋を渡る = take a dangerous risk; 焦りは禁物 = haste is forbidden",
+   "subtext": "Advice to himself not to jump to the decoy."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逆手にとって = turn it to his advantage; おびき出そう = lure out",
+   "subtext": "Last resort: use Masataka as bait."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,121 @@
+{
+ "summary": "Miki and Youko stand outside Miki's apartment building at night. Miki fears going back into the burgled flat; Youko steadies her and is preoccupied with the marina in the cruiser photo. Branches: before entering, or after leaving with the photo.",
+ "tone_profile": "Miki narrating: scared, brave in small steps, embarrassed at being scared; light humming and self-talk. Youko is warm and calm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "frightened, trying to be brave",
+   "pacing_hint": "short thoughts, pauses"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "053",
+   "mood": "gentle, reassuring",
+   "pacing_hint": "Youko soothing, Miki sheepish"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "088",
+   "mood": "restless, scared of the flat",
+   "pacing_hint": "thoughts about wanting to leave or go in"
+  },
+  {
+   "start_line_id": "089",
+   "end_line_id": "102",
+   "mood": "neutral menu text",
+   "pacing_hint": "item and move choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; the building is where she and her sister live.",
+  "The burglary just happened; a man ran out of Yuka's room (told in S30_08).",
+  "Yuka is in hospital and will come home later; Miki says she must tidy before then.",
+  "Youko wants to get to the office to research the marina in the cruiser photo.",
+  "Miki calls her sister 'my sister' (お姉ちゃん), never 'Sis' in narration."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怖さ半減 = fear halved",
+   "subtext": "the room she dreads is her sister's / the burgled flat"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko wouldn't punch out a burglar, unlike Jinguji, but she steadies Miki emotionally"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki has decided to stop leaning on people; wants not to look needy"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": null,
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko teases lightly about the humming"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Youko guesses Miki is worried about locking up",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "soft, parental",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko guesses Miki dreads going in after the break-in"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あんな荒れ放題の部屋 = Yuka's room, ransacked",
+   "subtext": null
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もうすぐ由香が戻ってくる = Yuka will be home soon from hospital"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "そうね = agreement, not 'you are right' in a quarrel",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

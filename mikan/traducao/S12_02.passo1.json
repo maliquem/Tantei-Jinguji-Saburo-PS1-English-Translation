@@ -1,0 +1,80 @@
+{
+ "summary": "Yono, in the busy Narita terminal, asks at Information where the coin lockers are for this key. Reflects on Jinguji, Ikegami's trust, and what Ikegami left behind. Inventory shows the printout of Ikegami's floppy: a note on Okayasu-gumi's income from smuggling, with 'D' and 'R: Shouichirou Gotou' left unexplained.",
+ "tone_profile": "Yono first person. Earnest, reflective, longer sentences; slight nervous hope.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "bustling, purposeful",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "041",
+   "mood": "anticipatory, reflective",
+   "pacing_hint": "short branch boxes"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "049",
+   "mood": "document text, dry",
+   "pacing_hint": "formal"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), not Jinguji.",
+  "Yono was in Murson earlier and came back (034).",
+  "The locker is found by the key's colour and the number stamped on it (009, 011).",
+  "Ikegami entrusted the key to Jinguji, who is no journalist; their trust runs deep (013-015).",
+  "Printout 044-049: one memo; boxes 046-047 are one sentence. Only one point is known so far about Okayasu-gumi's profits; risk is too high so other angles are needed.",
+  "D and R stay as bare letters: 'D:' blank, 'R: Shouichirou Gotou'. Do not explain them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence continues into 008-009: the receptionist woman showed the lockers on a map."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "the receptionist",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She seems to have been able to pinpoint the locker area from the key's colour."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "無縁と思われる人物",
+   "subtext": "A man you would not link with journalism; thus Ikegami's choice shows personal trust."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "When he flew back from Murson he never imagined key evidence was waiting here."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "document",
+   "addressee": null,
+   "register_level": "report style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bare letters D and R; 'Look into these people as well.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

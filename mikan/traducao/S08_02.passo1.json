@@ -1,0 +1,62 @@
+{
+ "summary": "Narrator: Youko (watashi). Walking toward the sea behind Tsuzaki, she explains who she is and why she is investigating. Light chat about Puu and the case; Tsuzaki's alibi was airtight.",
+ "tone_profile": "Youko: gentle, observant; Tsuzaki: easygoing, kind.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "quiet walk",
+   "pacing_hint": "calm"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "023",
+   "mood": "light, pensive",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Youko told Tsuzaki her identity and purpose (detective agency employee).",
+  "The culprit has not been caught (at this point), the victims are all foreigners.",
+  "Tsuzaki's alibi is clear; he is not a suspect."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Youko",
+   "addressee": "Tsuzaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She disclosed her position and the purpose of the investigation."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": "Puu",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Greeting the dog, first impressions."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Tsuzaki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls her 探偵さん (a detective): small talk."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Tsuzaki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The culprit: has he not been caught yet?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

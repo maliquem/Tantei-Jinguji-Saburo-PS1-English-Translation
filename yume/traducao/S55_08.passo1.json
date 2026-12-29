@@ -1,0 +1,97 @@
+{
+ "summary": "Deduction on the woman behind Murooka: Kuma said it is a woman who gives him orders; she also directed the fake murder-suicide of Yuka and Kawashima, which only someone who knew Kawashima's feelings for Yuka would fall for, so the person knew it. Jinguji recalls who told him: a woman at the university, Masuda (research student in Yuka's lab), whom he met in the library. He wonders if Masuda could be involved but cannot say without checking.",
+ "tone_profile": "Jinguji alone, reasoning aloud: dry, short sentences. Wrong-answer boxes are self-mocking one-liners ('Something's off', 'I'm losing it'); correct-answer boxes are the real argument, plain and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "analytical",
+   "pacing_hint": "the woman behind Murooka and the staged murder-suicide"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "022",
+   "mood": "reflective",
+   "pacing_hint": "who told him about Kawashima's feelings; wrong names rejected"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "027",
+   "mood": "uneasy, deliberate",
+   "pacing_hint": "Masuda fits; he does not believe it yet and plans to check"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. 'A woman' behind Murooka is Kuma's report (004, 007). 偽装心中 = 'fake murder-suicide' (never just 'suicide'). The fact the culprit used: 'Kawashima had feelings for Yuka' (008, 010): use the same wording in both quoted places and echo the earlier 'affection' wording of S55_06.",
+  "He learned that fact at the university: it was Masuda, a research student in Yuka's chemistry lab, in the university library (024). Rejected options: Youko (he himself told her, 017), Miki (018), Yuka (019-020), Oomori (021-022: a woman at the university, but not her).",
+  "He does not accuse Masuda: 'Surely not Masuda…' and 'she did not look like someone who would turn to crime' (025-026); he will check. Do not name Oomori as culprit in these boxes; do not call Masuda 'the culprit'.",
+  "If the phrase for 'the woman who knew this fact' (024) repeats the fixed deduction phrase 'the woman in a position to know about Kawashima and Yuka', use it.",
+  "Question stems that end in '……' lead straight into the option text shown below them; the English stem must read naturally with every option."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong first guess; 'Kuma said it was a woman', 'I gave a daft answer right off'."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma said Murooka takes orders from a woman'; the trick of the staged murder-suicide was also her instruction."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「川島が由香に好意を持っていた」",
+   "subtext": "Quoted fact; the culprit used it: anyone who knows it would be fooled."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It was I who told Youko this' rules her out."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A woman at the university but not her' covers Oomori without naming her as innocent."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Masuda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "化学研究員生 = research student in the chemistry lab",
+   "subtext": "He met her in the university library."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masuda satisfies the condition (a woman who knew the fact), but he voices it as dread, not accusation."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

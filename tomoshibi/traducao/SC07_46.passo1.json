@@ -1,0 +1,44 @@
+{
+ "summary": "Jinguji at a shrine in the daytime; the place calms even a boor like him. Smoke lines: no cigarettes for sale at a shrine, the sudden cold after warm weather, the overcast sky dulling the vermilion of the grounds. Menu: Surroundings (Honami, Shouka's landlady, does not seem to be here today; the rustling trees give him a moment's calm) and Trees (steady in every weather; watching them eases his shoulders when stuck on a case).",
+ "tone_profile": "Dry, quiet, a little contemplative; short sentences, mild self-mockery about smoking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "calm, tired",
+   "pacing_hint": "short boxes, smoke musings"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0053",
+   "mood": "peaceful, wry",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "0048: Honami is Shouka's apartment landlady and is a regular at the shrine; today she is not here (variant only).",
+  "0007-0008: the weather has been unseasonably cold after warm days; strange weather every year lately.",
+  "No smoking sale at a shrine; he can wait or go elsewhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "野暮な男 = an unrefined, unromantic man",
+   "subtext": "Even a boor like him is calmed by a place like this."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "the trees",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "樹々の合唱 = the chorus of the trees",
+   "subtext": "He finds a moment of peace amid the tension of the case."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,50 @@
+{
+ "summary": "Searching the dresser (cosmetics), study books and magazines (a girls' comic), then the drawer prompt.",
+ "tone_profile": "Dry noir narration, short sentences, Jinguji's plain observation; mild self-mockery; searches take three ellipsis beats ('…', '……', '………') as a timed search animation.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "patient, a wry thought",
+   "pacing_hint": "search beats"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "038",
+   "mood": "patient; wry",
+   "pacing_hint": "search beats"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "042",
+   "mood": "neutral",
+   "pacing_hint": "prompt"
+  }
+ ],
+ "invariants": [
+  "The 'pink slip' (ピンク色の紙切れ) is the pink scrap of paper with three letters, PCD; Jinguji is searching Yuka's room for it. Never name PCD or its contents in these boxes.",
+  "Cosmetics and the dresser: nothing. Study books of many fields. Magazines include a girls' comic: he wonders if a woman of Yuka's age reads those and if Youko does; stops himself from prying.",
+  "Drawer prompt: やめておく Not Now / 開けてみる Open It."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "025",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He finds a girls' comic unusual for a woman her age."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "self-mocking",
+   "idiom_or_pun": "余計な詮索: needless prying",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

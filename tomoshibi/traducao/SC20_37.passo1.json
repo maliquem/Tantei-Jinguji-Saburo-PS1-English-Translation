@@ -1,0 +1,93 @@
+{
+ "summary": "Character files of Marta Fischart (elderly ex-noblewoman) and Sophia Rath (Vienna greengrocer).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name in katakana, romanized name in full-width letters, occupation. Keep every mark once.",
+  "Marta Fischart: 77, Feb 16, type A, unemployed (the file spells her name Maetha; glossary: Marta Fischart). Sophia Rath: 47, Jul 31, type O, owner of the greengrocer Kravitz.",
+  "Marta: head of the formerly noble Fischart family; big house outside Melk; widowed 14 years; lives with maids and butler; three sons run a real-estate company managing the vast estate; walks the grounds and listens to music; weekly car trip to Vienna to worship at St. Stephen's Cathedral, stroll the city, and end at her favorite Hotel Sacher cafe with Sachertorte and a Melange; very well thought of for her gentle, refined manner.",
+  "Sophia: cheerful chatty, caring market woman selling vegetables in Vienna; Kravitz was her husband's shop, and he vanished ten years ago saying he would strike it rich; kept the shop alone with a young daughter and son; proud of quality vegetables and lectures customers; her son now helps and she teaches him to judge vegetables; her daughter, 25, just introduced a boyfriend, a serious farmer's eldest son; happy about her good children but says that saying so out loud would mean retiring, so she keeps going."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Marta",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ｍａｅｔｈａ is a typo in the file; use Marta Fischart"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Marta",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "シュテファン大寺院 = St. Stephen's Cathedral"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Marta",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ザッハー = Hotel Sacher; ザッハトルテ = Sachertorte; メランジェ = Melange coffee"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Sophia",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "八百屋クラヴィッツ: greengrocer named Kravitz (glossary)"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Sophia's husband",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一山当ててくる: to strike it rich; he never returned"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Sophia",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それを口に出すのは現役引退の証拠: saying it aloud would mean she is retiring"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

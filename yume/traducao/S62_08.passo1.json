@@ -1,0 +1,34 @@
+{
+ "summary": "Air conditioner (old type, no timer, heavy power use) and upper closet.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "noting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "011",
+   "mood": "neutral",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "Cases: it seems an old type; where is the remote?; it still heats and cools; this type uses a lot of power and is hard to run together with other appliances; no timer function is rare nowadays."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the air conditioner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "併用: use together",
+   "subtext": "Heavy power use."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

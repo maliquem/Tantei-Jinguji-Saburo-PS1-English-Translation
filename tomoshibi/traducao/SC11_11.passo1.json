@@ -1,0 +1,276 @@
+{
+ "summary": "Airport departure lounge in Vienna. The Bauer family sees the four guests (Jinguji, Youko, Masataka, Shouka) off. Menu scene read in any order: Jinguji says goodbye in turn to Alfred (job offer joke), Charlotte (teasing about the discharge, 'tell us when you are healed'), Fritz (prank souvenir of Meissen china), Tess, Masataka, Shouka and Youko (about Mutsumi staying behind). It ends with the choice to set out.",
+ "tone_profile": "Warm, wistful, light comedy; no tension left. Jinguji dry and affectionate; Alfred jovial and gruff; Charlotte brisk and fond; Fritz cheeky; Masataka sloppy-polite and comic; Shouka gentle with small laughs.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "bustle, reluctance to part",
+   "pacing_hint": "family and guests gathered at the departure lobby"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0033",
+   "mood": "routine menu text",
+   "pacing_hint": "cigarette lines, notebook, photos, set out / not yet, save"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0099",
+   "mood": "affectionate farewells, banter",
+   "pacing_hint": "each target is its own small exchange; Fritz's prank is the comic centre (0067-0078)"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0137",
+   "mood": "quiet, tender, then light",
+   "pacing_hint": "Masataka and Shouka show how far they have come; Youko's mind on Mutsumi; flight time"
+  }
+ ],
+ "invariants": [
+  "Setting: the Vienna airport departure lobby; Jinguji, Youko, Masataka and Shouka fly home today; the Bauers are Alfred, Charlotte and Fritz (the family will be three again).",
+  "Jinguji and Shouka were both told by the doctor to stay hospitalised; Charlotte pushed hard for them to be allowed home. Shouka's right arm is out of the sling but still stiff; her injury will take a while to heal.",
+  "Fritz put a coffee cup, saucer and spoon that Masataka used into Masataka's bag without packing: Shouka says they are a matched Meissen set and a sterling-silver spoon; Alfred says Masataka can return them next visit. Masataka is dismayed but takes it well.",
+  "Fritz wanted to ride the Prater Ferris wheel with everybody before they left (the Wiener Riesenrad).",
+  "Mutsumi is staying behind in Vienna for some days: she was admitted as a precaution, the trouble is mainly mental shock, and she wants to go around alone mourning Kaoru and her friends. She is slowly recovering.",
+  "Charlotte wants to be told when the injuries heal, or she will come to Japan to visit. Jinguji jokes the office floor will give way.",
+  "0021 and 0024 and 0025 are ready item texts (Photo of Iwatani / Photo of David / Fulkian gun broker)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手持ちの新しい煙草",
+   "subtext": "He opens a fresh pack from his own supply (not Alfred's); no big beat."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雰囲気に浸る",
+   "subtext": "He decides to soak in the atmosphere a little longer: a gentle choice, not a decision to stay."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "肌に合わない = doesn't suit me",
+   "subtext": "Polite refusal of the offer to join the Austrian police: detective work fits him, a cop's job does not. Keep it light."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": "Charlotte",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "誰かさん = a certain someone",
+   "subtext": "He means Charlotte, who insisted the doctor release them; he teases without naming her."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "brisk, huffy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She bristles at the tease: she did it because she thought they would want to go home soon. Keep her 'Saburo!' sharp."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "warm, relieved",
+   "register_shift": "from huffy to soft",
+   "idiom_or_pun": "ふふ",
+   "subtext": "A soft laugh: if he can joke, he is fine. Charlotte is not in the fixed 'Hee hee' list: pass 2 chooses a natural laugh."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Charlotte",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "今度こそ事務所の床が抜けそうだ = this time the office floor will really give way",
+   "subtext": "'Pushing in' on the office would be too much weight for the floor. 今度こそ implies an earlier near-miss (or a standing joke); do not explain it. Charlotte does not get it (0062)."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "兄貴役",
+   "subtext": "Masataka played big brother to Fritz, who has only a sister: tender observation."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Fritz",
+   "addressee": "Masataka",
+   "register_level": "boyish, sly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fritz gives the mug, saucer and spoon with a straight face: a prank, but he seems innocently pleased. Keep it deadpan."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Shouka",
+   "addressee": "Masataka",
+   "register_level": "gentle, amused",
+   "register_shift": null,
+   "idiom_or_pun": "マイセン = Meissen",
+   "subtext": "Shouka knows the value of the set: that is the reveal that makes Masataka panic."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Alfred",
+   "addressee": "Fritz",
+   "register_level": "jovial, gruff",
+   "register_shift": null,
+   "idiom_or_pun": "小坊主 = little rascal; 仕方ないな",
+   "subtext": "Affectionate scolding. Not 'it can't be helped' (decision): say what an American father would say."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Alfred",
+   "addressee": "Masataka",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lets Masataka off: bring the set back next time you visit."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Masataka",
+   "addressee": "Fritz",
+   "register_level": "casual, laughing",
+   "register_shift": null,
+   "idiom_or_pun": "やりやがったな",
+   "subtext": "Mock outrage, not anger."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Fritz",
+   "addressee": "everyone",
+   "register_level": "sulky, childlike",
+   "register_shift": null,
+   "idiom_or_pun": "プラーターの観覧車",
+   "subtext": "The Prater Ferris wheel (Wiener Riesenrad): a plan the boy had for the group."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tess seems to talk to them; 'clever fellow'."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "これ以上は語るまい",
+   "subtext": "He chooses to say no more, reading Masataka's eyes: respect, not coldness."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, earnest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels he has grown up a bit: his own words, quiet; no brag."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, wistful",
+   "register_shift": null,
+   "idiom_or_pun": "懐かしのオーストリア",
+   "subtext": "'Dear old Austria': a wry fondness said as they leave; do not invent an earlier stay. He wishes he could have seen more, with Shouka (0106)."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At bottom he is still the same Masataka; the sameness is a relief after the case."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Charlotte pressed the doctor to say they were fine; the doctor agreed."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "casual, wry",
+   "register_shift": null,
+   "idiom_or_pun": "怪我仲間でお互い様",
+   "subtext": "If Shouka had been admitted, he would have been too: 'fellow wounded, so we're even'."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Shouka",
+   "addressee": null,
+   "register_level": "soft, sharp breath",
+   "register_shift": null,
+   "idiom_or_pun": "あいた……",
+   "subtext": "She tries to show she is fine, then winces: a deliberate echo of Masataka's 'Ow!' in the first office scene (SC02_01 'あだっ/あでっ'). Use the same cry as there."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The déjà vu is the earlier Masataka showing off his bandaged body and wincing; so Shouka is getting like Masataka."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, concerned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mutsumi was admitted 'as a precaution'."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, quiet",
+   "register_shift": null,
+   "idiom_or_pun": "弔いをして回る = go around holding memorials",
+   "subtext": "Mutsumi wants to go alone to the places connected with Kaoru and her friends; reported secondhand ('apparently')."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Mutsumi will be fine… I'm sure': he says her name bare; a wish more than a certainty."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

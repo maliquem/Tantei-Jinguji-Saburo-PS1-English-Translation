@@ -1,0 +1,134 @@
+{
+ "summary": "At the hospital with Kumano silently behind him, Jinguji looks around and, under a pretext, asks a talkative nurse whether the electric-shock equipment left the hospital. She finally recalls that a night-shift friend got a scare in the dark, and it was Dr. Tanigawa; Jinguji sees a faint hope and plans to press Tanigawa.",
+ "tone_profile": "Tense and quiet; the nurse's chatty, slangy, scatterbrained speech lightens it. Jinguji polite and cautious in dialogue, grim in narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "focused, tense",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "028",
+   "mood": "uneasy, quiet",
+   "pacing_hint": "slow look boxes"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "049",
+   "mood": "suspense then relief",
+   "pacing_hint": "pauses and hesitation (034-043), small payoff at 044-049"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; Kumano is beside him and silent.",
+  "Jinguji pretends to be someone the hospital director asked to check how equipment is managed: a ruse.",
+  "He asks whether the electric-shock equipment was taken outside the hospital in the last few days.",
+  "The nurse says the night before last (おととい) a friend on night shift was startled in the dark; it was Dr. Tanigawa, so she sees nothing odd. Keep 'the night before last' as written.",
+  "Jinguji answers politely and hides his reaction; the narration says he will break Tanigawa by talking to him.",
+  "The reception woman is the same pretty receptionist as last visit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "持ち出されたか否か = whether or not it was taken out",
+   "subtext": "The one thing still to verify: did the equipment leave the hospital that day?"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "例の = that (receptionist you remember)",
+   "subtext": "Same receptionist as last time, sitting there composed."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "派手な見ばえ = flashy look",
+   "subtext": "The nurse looks flashy for a nurse; keep vague."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": "nurse",
+   "register_level": "very polite, falsely formal",
+   "register_shift": "Fully polite to hide his pretext",
+   "idiom_or_pun": "院長から頼まれまして = at the director's request (a lie)",
+   "subtext": "This is a lie. 院長 (director) is not Tanigawa (deputy director)."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "nurse",
+   "addressee": "Jinguji",
+   "register_level": "casual, bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "ご苦労様 = thanks for your trouble",
+   "subtext": "She is relaxed and trusting."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "賭け = a gamble",
+   "subtext": "If the question falls flat, the clue is shut."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "nurse",
+   "addressee": "Jinguji",
+   "register_level": "casual, slangy",
+   "register_shift": null,
+   "idiom_or_pun": "えっとぉー = 'umm...'",
+   "subtext": null
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "nurse",
+   "addressee": "Jinguji",
+   "register_level": "casual, slangy",
+   "register_shift": null,
+   "idiom_or_pun": "超びっくり = super startled (youth slang)",
+   "subtext": "The friend on night shift was scared by someone in the dark, and the someone was Dr. Tanigawa (047). Do not explain what he was doing."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "nurse",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks it harmless because it was Dr. Tanigawa; her naivety is what gives him away."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": "nurse",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hides his excitement: 'Then there's no problem.'"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "落とす = to break a suspect, get a confession",
+   "subtext": "He will crack Tanigawa in conversation."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

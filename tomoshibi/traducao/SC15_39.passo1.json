@@ -1,0 +1,289 @@
+{
+ "summary": "Jinguji talks with Yuna Akitsuki, Nirasaki's and Chinatsu's old friend, at her seaside home in Onomichi. She confirms both photos, knows nothing of Nirasaki's return, explains that news of Chinatsu's death reached the town late, and says her grave is at Jourenji temple on the hillside. Cheerful, gossipy chatter with a sad core; she flirts a little.",
+ "tone_profile": "Bubbly, gossipy and warm; breaks into sadness when Chinatsu comes up. Jinguji is polite and slightly charmed; narration is dry and gentle.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "light",
+   "pacing_hint": "setup and a read of her ease"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0068",
+   "mood": "chatty, then quiet",
+   "pacing_hint": "family chat, then Nirasaki and Chinatsu; the grave"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0111",
+   "mood": "surprised, sad",
+   "pacing_hint": "photo checks"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0136",
+   "mood": "comic, flirty",
+   "pacing_hint": "praise; her husband's smoking"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0148",
+   "mood": "menu, light",
+   "pacing_hint": "end-of-questioning prompts"
+  }
+ ],
+ "invariants": [
+  "Yuna Akitsuki, 28, was Chinatsu's and Nirasaki's closest childhood friend; married five years, two small children.",
+  "She does not know that Nirasaki is back and cannot guess where he would go; his home is gone.",
+  "News of Chinatsu's death reached the town late, via Nirasaki's remark to one person; funeral held in Tokyo; Chinatsu has no kin here.",
+  "Chinatsu is buried in her family grave, in the Jourenji cemetery on the hillside; Akitsuki does not know who arranged for her to come home.",
+  "She does not know Shouka or David."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening: Jinguji asks for a little of her time."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "chatty, bubbly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Akitsuki: five years married, two kids aged four and two."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "町工場 = small neighborhood factory",
+   "subtext": "Her husband works at a small town factory ('humble'); she would like to take a part-time job but he forbids it."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "嫌だわ = oh, stop it",
+   "subtext": "She denies being happy ('nothing but complaints'); Jinguji notes in narration that she looks happy anyway."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "三丁目 = 3-chome (a neighborhood block)",
+   "subtext": "'The Nirasaki boy from 3-chome': a childhood friend; she has not seen him for years."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chinatsu's boyfriend: she knows him that way too. 彼氏 = boyfriend."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "softened",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She mentions Chinatsu died three years ago with a small drop in tone; Jinguji says he has heard."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "menu",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0038 and 0039 are ONE two-line menu title ('The Story That Nirasaki / Came Home'); ready-made, keep."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is genuinely puzzled: 'Why would he come back, what for?'"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His family home is gone, so she has no idea where he could stay."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: 'Of course she can't think of any place.' For Nirasaki, losing Chinatsu in Tokyo is fresh; for Akitsuki, who lives happily here, he is only the past. Narrator's gentle irony."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "softened",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chinatsu had no kin here; news reached the town late and only through Nirasaki's careless remark to someone still in touch."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Akitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chinatsu is in the family grave in Onomichi."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "softened",
+   "register_shift": null,
+   "idiom_or_pun": "取り計らい = arrangement, doing the needful",
+   "subtext": "'Whose arrangement was that?': she does not know who brought Chinatsu home. Leave the question open; do not hint at an answer."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "浄蓮寺 = Jourenji",
+   "subtext": "The temple is called Jourenji ({c1}…{c0} marked); keep the color marks; the grave is on a hillside, by the sea view."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nirasaki? From 3-chome?': she is surprised at the old friend's photo."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She gushes: he turned out handsome."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No wonder I'm getting old': playful self-mockery."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She recognizes Chinatsu's photo with shock: 'Why? How come?'"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Akitsuki (tag says Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "POSSIBLE WRONG SPEAKER TAG: tagged Jinguji, but the sense is Akitsuki asking him, after he says he has heard of the death: 'But why? Why do you have photos of the two of them?' Read as her question."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "Akitsuki",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A flattering line to a woman who is 28: 'you don't look like Nirasaki's classmate'."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "お上手ね = you are good at flattering",
+   "subtext": "'Oh, you flatterer!' She is pleased; 'childish' = her modest line about country life."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "照れてしまいますう〜",
+   "subtext": "Voice quirk: ～ですう〜 drawn out; shy. 0122 is a rhetorical question phrased as ありません without the question mark: 'Isn't it just that country women are a novelty to you city folk?'"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: her wide smile shows she does not mean the modesty."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cigarettes sold in a place like this; ready-made."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You needn't ask permission' with a gush."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Akitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "それにひきかえ = by contrast",
+   "subtext": "'Our men are rough': her husband even smoked beside her while she was pregnant; she sighs 'compared to you...'. 0136: she gazes at him with open admiration."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

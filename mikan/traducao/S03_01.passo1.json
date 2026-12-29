@@ -1,0 +1,80 @@
+{
+ "summary": "Youko (narrator, first person, 'watashi') at the quiet detective agency. She says the coffee is gone and goes out to buy some; Jinguji, absorbed in thought, tells her to take her time. Her private thoughts about him and her habit of brushing her hair back fill the branches.",
+ "tone_profile": "Gentle, observant, slightly wistful; light humour at her own absent-mindedness.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "calm, domestic",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "011",
+   "mood": "absent-minded musing",
+   "pacing_hint": "slow; separate cases of hair-touch"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "029",
+   "mood": "affectionate observation",
+   "pacing_hint": "slow; menu/inventory standalone"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi), not Jinguji.",
+  "She calls Jinguji 'Boss' (sensei); he calls her Youko.",
+  "She is leaving to buy coffee, with his okay to take her time.",
+  "'Our agency' is peaceful lately; she half doubts whether that is a good thing.",
+  "Jinguji is lost in thought and answers little.",
+  "Hair-touch gesture is a fixed phrase."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Maybe peaceful is actually better' is ambiguous: is calm good for a detective? Keep her wavering.",
+   "subtext": null
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "office politeness",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Take your time' is permission to dawdle."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The thing she forgets is the coffee; see 009."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her thought slides from his love of coffee to realising the coffee is gone (023)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,100 @@
+{
+ "summary": "Narrated by Kumano. Morning-after street outside Cabaret K in Kabukicho. A young foreign waiter (Southeast Asian) is cleaning the storefront. Kumano asks about the attaché case, shows Nakai's photo, and tries speaking slowly; the waiter has little Japanese and sends him to the master inside. Kumano slips past into the dim club. A scene about decency and language barriers, not interrogation.",
+ "tone_profile": "Kumano's gruff, warm narration; he is impressed by the waiter's diligence. The waiter speaks broken katakana Japanese: render as simple, correct-enough English, short sentences, dropped articles, no phonetic accent, no mockery.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "quiet street, admiring",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "022",
+   "mood": "wry, thoughtful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "030",
+   "mood": "observant, respectful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "043",
+   "mood": "polite, slightly awkward language gap",
+   "pacing_hint": "short exchanges; 041 slow and syllable by syllable"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "047",
+   "mood": "quick, comic",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano.",
+  "The waiter is a foreign (Southeast Asian) worker at Cabaret K cleaning up after last night; he speaks very little Japanese.",
+  "Kumano asks whether an attaché case was among the things left behind the night before last (034); the waiter says nothing at first (035), then says his Japanese is poor and the master is inside (039).",
+  "Kumano concludes the master did not see the case (015) so it may have been lost in the park (016); after checking inside he returns to this thought.",
+  "The waiter blocks entry in 044-045 ('not open yet') but not in 037-040; Kumano passes behind him saying 'excuse me' (037, 046). Different branches."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Foreign laborers in Shinjuku are common: a plain, unjudging remark, a touch of respect (030)."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "the waiter",
+   "addressee": "Kumano",
+   "register_level": "broken polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who is that?': he does not recognize Nakai in the photo."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": "the waiter",
+   "register_level": "plain casual",
+   "register_shift": null,
+   "idiom_or_pun": "忘れ物 = lost property",
+   "subtext": "He asks whether it turned up among items left behind the night before last, the night Nakai drank."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "the waiter",
+   "addressee": "Kumano",
+   "register_level": "broken polite",
+   "register_shift": null,
+   "idiom_or_pun": "マスター = the club's manager/owner; イラッシャル = is there",
+   "subtext": "'I speak little Japanese. Master is inside.'"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": "the waiter",
+   "register_level": "slow, simplified",
+   "register_shift": "speaks syllable by syllable to be understood",
+   "idiom_or_pun": "ア、タッ、シュ、ケー、ス = 'at-ta-ché case' spoken slowly",
+   "subtext": "Comic: the waiter still does not understand (042). Write the word in separated syllables, in at most 3 lines."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "the waiter",
+   "addressee": "Kumano",
+   "register_level": "broken polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No, no. Shop not open yet.' He stops Kumano from entering (045)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

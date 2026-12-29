@@ -1,0 +1,99 @@
+{
+ "summary": "Narrated by Jinguji (ore). At the plant gate, the old local guard mistakes Jinguji and Yono for lost tourists. Yono smoothly plays a tourist and talks him into showing them inside; Jinguji lets Yono lead and feels slightly guilty about deceiving a nice man. The nameplate reads Mitsubeni Industrial Waste Treatment Facility, which surprises Jinguji.",
+ "tone_profile": "Light, wry, slightly tense; Yono's act is comic-lite, the guard warm and rural.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "wary arrival",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "035",
+   "mood": "observation and the nameplate reveal",
+   "pacing_hint": "independent boxes by branch"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "063",
+   "mood": "friendly con, tension under it",
+   "pacing_hint": "quick banter; narrator comments at 042, 050, 059"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; Yono does the talking by his own initiative.",
+  "The guard is an older man, hired locally, with a regional accent like Mrs. Sakai's; he thinks they are tourists who took a wrong turn.",
+  "Yono says their lodging is Shionoyu Hot Springs; the guard says tourists should take the right branch at the three-way fork for the hot spring town.",
+  "It is Sunday, so the plant is closed and no trucks pass.",
+  "The nameplate reads Mitsubeni Industrial Waste Treatment Facility; Mitsubeni is a major zaibatsu with hundreds of group companies.",
+  "The guard lets them in on condition that they not tell many people.",
+  "Jinguji did not know the Mitsubeni Group was in this business."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the plant",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "single entrance, like a military base"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji and Yono",
+   "register_level": "rural, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'you took a wrong road, didn't you?'"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "the guard",
+   "addressee": "Yono",
+   "register_level": "rural, casual",
+   "register_shift": null,
+   "idiom_or_pun": "話題んなった = rural contraction",
+   "subtext": "it was in the news for a while"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono is acting like a real tourist"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Yono",
+   "addressee": "the guard",
+   "register_level": "casual, wheedling",
+   "register_shift": "loosens from polite to friendly",
+   "idiom_or_pun": "オジさん = uncle/mister, friendly for an older man",
+   "subtext": "tourist act to get inside"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji admires how naturally Yono named a real famous place"
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "the guard",
+   "addressee": "Yono and Jinguji",
+   "register_level": "rural, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is bending the rules; asks them to keep it quiet"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

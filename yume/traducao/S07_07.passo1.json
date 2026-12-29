@@ -1,0 +1,112 @@
+{
+ "summary": "Jinguji reaches the children's park (Izumicho 2-1), dim and quiet, the opposite of Kabukicho. In the dark he sees two figures entwined and at first reads it one way, then realises they are practising martial-arts sparring and moves on toward Saitou's home (2-20).",
+ "tone_profile": "Tense, then a flash of dry comedy at the sparring misreading; otherwise short, bleak lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "oriented",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "035",
+   "mood": "uneasy",
+   "pacing_hint": "menu one-liners; the 021-029 ellipses grow one dot at a time = straining to see"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "046",
+   "mood": "comic misdirection",
+   "pacing_hint": "build up to a wrong reading, then the correction"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "084",
+   "mood": "practical",
+   "pacing_hint": "cigarette and movement lines"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, night, Izumicho 2-1 (the park where he talked to Saitou before). Saitou's home (2-20) is further along the road.",
+  "The park is poorly lit; Yuka may have passed through it on the way home.",
+  "Figures in the park: two people sparring (組み手); the narration deliberately lets him misread it first (038-040) and corrects it at 041-046. Do not reveal 'sparring' before line 041.",
+  "035: the people who were sparring earlier are gone.",
+  "Movement labels: Intersection, Near Yuka's House, Residential Area, Edge of Residential Area (住宅街の外れ), Stay Here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Something moves at the back of the park; 019 'my imagination?'."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "021-029 are ellipses that lengthen line by line (3 to 13 dots) as time passes while he stares; in English each should stay a single …"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two figures entwined: first read as something else; keep that reading open, do not say fighting or sparring."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "misreading: 'あんな事' = that sort of thing (public intimacy)",
+   "subtext": "Comic wrong guess: 'Surely not in a park at night, doing that…'."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "correction: 'あの男まるでなっちゃいない' = that man is hopeless (at it)",
+   "subtext": "The man's technique is poor: this is where the reading flips to martial arts. 044-045: he thinks 'Yes! A foot sweep!'."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'組み手' = sparring practice; he scolds himself for watching it."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The people who were sparring' only makes sense once 046 is known; seen in a later pass through the menu."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'住宅街' near Yuka's house; label stays the plain Residential Area."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

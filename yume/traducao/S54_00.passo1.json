@@ -1,0 +1,259 @@
+{
+ "summary": "Jinguji, narrating, passes time by phone: calls Youko for a pointless good-morning, calls Yodobashi Station and gets Kobayashi, dials old and random numbers from his cell phone's memory with absurd results, sets the ringer, and decides whether to go back to the investigation.",
+ "tone_profile": "Jinguji: dry, idle, self-mocking, short lines, ellipses are pauses. Youko: polite, patient, eventually amused. Kobayashi: loud, rude, comic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "057",
+   "mood": "idle, mischievous",
+   "pacing_hint": "the pointless calls to Youko"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "094",
+   "mood": "idle, mischievous",
+   "pacing_hint": "the same calls to Youko's home"
+  },
+  {
+   "start_line_id": "095",
+   "end_line_id": "145",
+   "mood": "comic exasperation",
+   "pacing_hint": "calls to Kobayashi"
+  },
+  {
+   "start_line_id": "146",
+   "end_line_id": "409",
+   "mood": "absurd, wry",
+   "pacing_hint": "random numbers in the phone's memory"
+  },
+  {
+   "start_line_id": "410",
+   "end_line_id": "421",
+   "mood": "neutral",
+   "pacing_hint": "ringer and exit prompt"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Menu extras: no plot. Repeated lines must be the same in every branch (the '=' entries).",
+  "010, 029, 044: 'Jinguji Detective Agency' (office phone); 068, 087: Youko answers at home: 'Misono speaking'. Dialogue 011-018 repeats word for word at 069-077.",
+  "050-055: ＹＴＪＮ has no meaning (Youko says so): copy the letters; it is a 'little charm to make things fun'.",
+  "102: Jinguji asks for 'Inspector Kumano'; 107: Kobayashi is an Assistant Inspector (警部補) and a 'devil of a detective' (鬼刑事) at Yodobashi; Kobayashi calls himself 俺様 and Kumano 'Kuma'.",
+  "152-155: the woman thinks he is a pest who keeps calling her and threatens to sue; 155 ぬれぎぬ = false accusation (his thought).",
+  "167: a recorded greeting that gets cut off: 'I'm out. However, we have adopted a system that lets us catch your call right away…'",
+  "159, 172, 225, 238, 291, 304, 357, 370: the 'number not in service' announcement is cut off by '…' in the original.",
+  "180 and 182: the woman's 'Hello?' is a recorded greeting; Jinguji answers it before noticing (183).",
+  "190-196: a man says 山 and Jinguji blurts 川: a mountain/river countersign; the man had expected a friend. The English must invent an equivalent pair (e.g. 'Mountain.' / 'R… river.').",
+  "207: しんちゃん = a boyfriend named Shin (no -chan); マジ切れ = 'I'm really furious'.",
+  "411-416: ringer settings 1 to 5 and vibrate."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he calls Youko just to say good morning"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she assumed he was in his room"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "動けない…とか？ = 'Can't you move?' (hangover joke)"
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'let's tease Youko'"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "reg": null,
+   "register_shift": "from stern to amused (ふふっ)",
+   "idiom_or_pun": null,
+   "subtext": "she forgives him"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＹＴＪＮ = meaningless letters; おまじない = a little charm",
+   "subtext": "楽しくなる"
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he answers the station phone"
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's not Kuma.'"
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": null,
+   "addressee": "Kobayashi",
+   "reg": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks for Inspector Kumano"
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺だ、俺！= 'It's me, me!'",
+   "subtext": null
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "鬼刑事 = a fearsome/'demon' detective",
+   "subtext": null
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "reg": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "こちとら = 'we here'",
+   "subtext": "'Some of us are busy.'"
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "せっかち = impatient",
+   "subtext": null
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = 'yours truly, the great me'",
+   "subtext": "'Are you messing with me?'"
+  },
+  {
+   "line_id": "152",
+   "resolved_subject": "the woman who answers",
+   "addressee": "Jinguji",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she believes he is a persistent pest"
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "ぬれぎぬ = false accusation",
+   "subtext": "Jinguji's dry thought"
+  },
+  {
+   "line_id": "167",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "recorded greeting cut off",
+   "subtext": null
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the number is gibberish: 'Who has a number like this?'"
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "留守電に話し掛けて = talked to the answering machine",
+   "subtext": "embarrassed"
+  },
+  {
+   "line_id": "192",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "山 / 川 = a mountain-and-river countersign",
+   "subtext": "the caller took Jinguji for a friend"
+  },
+  {
+   "line_id": "196",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Does he always talk to his friends like that?'"
+  },
+  {
+   "line_id": "207",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "reg": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "マジ切れ = furious",
+   "subtext": "she takes him for her boyfriend"
+  },
+  {
+   "line_id": "410",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'this is just like prank calls'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

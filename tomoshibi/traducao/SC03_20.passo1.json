@@ -1,0 +1,112 @@
+{
+ "summary": "Inside Sachiko's empty room, 105. Jinguji finds a bare, dusty room: nothing useful. The landlady has cleared the belongings. The phone is dead. He decides to leave.",
+ "tone_profile": "Bare, melancholy, dry; short sentences; a sympathetic undertone for the client.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "bleak",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0018",
+   "mood": "somber",
+   "pacing_hint": "one wry thought per smoking state"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0033",
+   "mood": "idle",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0067",
+   "mood": "empty, searching",
+   "pacing_hint": "terse object-by-object checks"
+  }
+ ],
+ "invariants": [
+  "The room is empty and dusty: nobody has lived there for a long time.",
+  "The landlady has apparently cleared out the contents; no clues here.",
+  "The phone is cut off (unpaid bills), no speed-dial or address book, no answering machine or tape; he cannot call.",
+  "Opening the curtains is advised against: showing a vacant room invites burglars (0054-0055).",
+  "Jinguji's duty: find Sachiko Suda as soon as possible (0014-0015)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pointless to smoke in a room with no occupant; he decides to look for cigarettes outside."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "察するに余りあるな = I can hardly imagine how much it must hurt.",
+   "subtext": "Sympathy for the client, Mrs. Suda."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is a mission, not a mood: she must be found."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji (inference)",
+   "addressee": "Yuzawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The landlady probably disposed of the contents."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuzawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild annoyance at the landlady for destroying leads; keep it dry, not angry."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mockery: of course nothing was there behind the curtain."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Quoted 'come and rob me' = an invitation to thieves.",
+   "subtext": "Letting the street see a vacant room is like saying 'please burgle me'."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leave the speaker unstated: the phone has no recording tape that would have held clues."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,82 @@
+{
+ "summary": "Old Town alley by day. A drunk with a red face accosts Jinguji, boasts of his nose, tells him the best liquor is what you drink with good friends (or the worst is drinking alone, if he declines), and recommends the monthly market in the square, which ends today. Also a look at the City Tower.",
+ "tone_profile": "Comic, folksy; the drunk rambling, Jinguji dry and patient.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "wry",
+   "pacing_hint": "arrival of the drunk, smoke lines"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0036",
+   "mood": "neutral",
+   "pacing_hint": "notebook, look"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0071",
+   "mood": "cheerful, slurring",
+   "pacing_hint": "drunk's talk; choice to listen"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0076",
+   "mood": "pleasant",
+   "pacing_hint": "tower descriptions"
+  }
+ ],
+ "invariants": [
+  "The market is a once-a-month event, with handmade spirits and liqueurs from villages near and far; today is the last day (0071).",
+  "Choice labels: Ask / Don't Ask. The two different morals: best drink = shared with trusted friends; worst = drinking alone with nobody to listen."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "drunken, slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slurred cheer; plain slangy English, no phonetic spelling."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "兄ちゃん = kid / buddy",
+   "subtext": "Calls him young man; おいら = a rustic 'me'."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "鼻は世界一 = best nose in the world",
+   "subtext": "He boasts he can smell any liquor; Jinguji is not looking for liquor (0046)."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "知ったかぶり = know-it-all",
+   "subtext": "Insulted by 'I don't want to hear it'; he supplies the worst drink instead."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nice life, drinking in broad daylight.' Wry."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

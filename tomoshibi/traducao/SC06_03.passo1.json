@@ -1,0 +1,222 @@
+{
+ "summary": "Jinguji alone in his private room, the evening before Masataka flies to Austria (Shouka was found injured in Austria and is unconscious). Branch lines on the morning's preparations, smoking musings, the notebook, and a thinking menu: how to pursue Nirasaki and gun smuggling, who to ask next (Karasuhama, Imaizumi, Mizuno, Yodobashi station). Room, desk, bookshelf, window menu.",
+ "tone_profile": "Dry, tired, restrained worry for Shouka; plain planning prose, small wry details about the room.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "worried, quiet",
+   "pacing_hint": "morning preparations, smoking lines, notebook"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0046",
+   "mood": "neutral",
+   "pacing_hint": "notebook and items menu"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0106",
+   "mood": "focused, deductive",
+   "pacing_hint": "thinking menu: plan by branch, who to ask next"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0147",
+   "mood": "tired, calm",
+   "pacing_hint": "save, room, desk, bookshelf, window"
+  }
+ ],
+ "invariants": [
+  "Masataka leaves for Austria tomorrow; Youko did all the arrangements in one day (0001).",
+  "Shouka is unconscious in Austria; Jinguji can do nothing from Japan and leaves her to Masataka (0065).",
+  "The link between Nirasaki and gun smuggling is Jinguji's intuition from Mizuno's account today, not a fact (0047, 0093).",
+  "Kanto Meiji-gumi forbids guns (拳銃御法度); such offers do not go up to the boss (0079); Imaizumi handles them (0082).",
+  "The new-model handgun likely came from Eastern Europe because of Eastern European parts (0072); the forensic result is still pending (0069).",
+  "Two or three years ago a Fulkian broker approached the Meiji-gumi; Mizuno remembers best (0087-0089).",
+  "0059 keeps the {c1} mark around 'In Front of Alta'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "世話役 = the one who looks after things (organizer for Masataka)",
+   "subtext": "She ran around inside and outside the office and finished everything in one day."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日のニュース = last night's news broadcast (SC06_05)",
+   "subtext": "He still lacks details of Shouka's condition."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やまやま = very much so (I'm dying to worry), but...",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "生死の境をさまよう = hovering between life and death",
+   "subtext": "Refers to Shouka as seen by Masataka."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "直感 = intuition (not evidence)",
+   "subtext": "Based on what Mizuno told him today."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "張る = stake out, tail",
+   "subtext": null
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "豪語する奴 = a man who boasts",
+   "subtext": "He means Karasuhama, left unnamed in this branch; sarcastic fondness."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Just when he was close to learning where Shouka had gone, he learns her fate from the news."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺など = someone like me (self-deprecating)",
+   "subtext": "Masataka will help Shouka more than he could."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "確か = if I remember right",
+   "subtext": null
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "組長まで上げる話ではない = not a matter that gets taken to the boss",
+   "subtext": null
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今泉辺り = someone like Imaizumi",
+   "subtext": "Tentative: he hopes Imaizumi might know."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "調べてくれと頼んだきり = only asked him and did nothing since",
+   "subtext": null
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "保守派 = old-guard, traditionalist member",
+   "subtext": "Mizuno is the traditionalist."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Nirasaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いわれのない敵意 = hostility with no reason given",
+   "subtext": "奴 = Nirasaki; he was hostile because Jinguji was looking into the new handgun."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺の城 = my castle (own space)",
+   "subtext": "The private room is the one place nobody intrudes."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "黒壇 is a typo for 黒檀 = ebony",
+   "subtext": null
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "久々に少し興奮している = a little keyed up for the first time in a while",
+   "subtext": null
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警告灯 = aircraft warning lights on skyscrapers; heartbeat metaphor",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恋人 = Shouka's lover, i.e. Masataka",
+   "subtext": "Poetic: far away she 'waits' for him (she is unconscious)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

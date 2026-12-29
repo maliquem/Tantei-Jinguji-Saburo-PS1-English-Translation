@@ -1,0 +1,69 @@
+{
+ "summary": "At the door of the flat. Miki wonders if Yuka might be home, Youko notices her hope, and they decide whether to go in or head back out. Doorbell and lock details; the menu again.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. Hope she tries not to feel; fond about the doorbell; a sharp pang at 012.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "tense, hopeful",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "032",
+   "mood": "gentle dialogue",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "064",
+   "mood": "hoping against hope",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "The doorknob and lock were replaced recently, after Yuka was followed by someone suspicious (the stalker case; no name here).",
+  "Miki now fears Yuka may have left on her own, in which case a sturdy door made no difference.",
+  "Youko notices Miki's moment of hope (021)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Someone odd' following Yuka = the earlier stalking case; keep unnamed."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subtext: Miki's fear that Yuka left of her own will."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The hope was visible; Youko read it."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "casual, pep talk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hang in there, me!!' spoken aloud."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

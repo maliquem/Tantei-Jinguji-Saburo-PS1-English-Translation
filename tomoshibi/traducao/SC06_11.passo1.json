@@ -1,0 +1,281 @@
+{
+ "summary": "Bar Kasumi in the daytime; Manami alone with Jinguji. She claims she has psychic powers and tests him with a telepathy game: he thinks of a drink and she guesses. Branches by his choice (Camus, coffee, doburoku). Talk afterwards: he does not want ESP, compatibility joke, a murmur about his future wife. Cards, bottle gift (shelf full), exit.",
+ "tone_profile": "Light, bright, teasing; Manami chatters, Jinguji answers dry and affectionate.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0053",
+   "mood": "warm, comic",
+   "pacing_hint": "Manami's greeting and 'I had a hunch', smoking lines, descriptions"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0173",
+   "mood": "playful",
+   "pacing_hint": "the telepathy game, three branches"
+  },
+  {
+   "start_line_id": "0174",
+   "end_line_id": "0199",
+   "mood": "teasing, tender",
+   "pacing_hint": "follow-up talk, compatibility joke, her murmur"
+  },
+  {
+   "start_line_id": "0200",
+   "end_line_id": "0460",
+   "mood": "relaxed",
+   "pacing_hint": "cards and bottle gift, mostly already translated"
+  },
+  {
+   "start_line_id": "0461",
+   "end_line_id": "0473",
+   "mood": "warm, closing",
+   "pacing_hint": "exit menu"
+  }
+ ],
+ "invariants": [
+  "Manami is alone with him here (daytime); she says she felt all morning he would come, and exclaims at the moment he walks in (0003-0004).",
+  "Telepathy game: he must say 'correct' if she is right (0083). Camus = she guesses coffee, wrong. Coffee = she is right and Jinguji privately sees it as plain deduction, not ESP, and does not spoil her joy. Doburoku = she can't guess, protests the bar has none; he feels a little mean (0173).",
+  "Jinguji says he does not want ESP: people's hearts are better unread (0179-0180).",
+  "Manami's 0197 murmur (about whoever becomes his wife) stays ambiguous; he did not hear it and she denies saying anything.",
+  "Bar stocks no doburoku (0170-0171).",
+  "Bottle-gift lines 0214-0220: shelf is full, a bottle can be given only after one of his is opened."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, bouncy",
+   "register_shift": null,
+   "idiom_or_pun": "予感 = hunch/premonition",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "超能力者 = psychic, person with ESP",
+   "subtext": "She jokes; keep light."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三分の二 = two thirds",
+   "subtext": "Teasing: she drank most of it."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "固い事いいっこなし = no stiff talk",
+   "subtext": "Stock coaxing phrase: don't be so strict."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "迷惑だとわかっていても = knowing it's a bother to them",
+   "subtext": "He keeps coming to the bar anyway."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "弱気 = faint-hearted, a bit down",
+   "subtext": "He half-admits he may be feeling vulnerable."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "実証 = prove (by demonstration)",
+   "subtext": "Playful pomposity."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence while she 'concentrates'; her act of reading his mind."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "心の声 = inner voice",
+   "subtext": null
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She insists he must say 'correct' if she is right, so he can't cheat."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ズバリ = exactly, bull's-eye",
+   "subtext": "Announcing her guess."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ハズレだ = wrong, a miss",
+   "subtext": "Dry, calm; not smug."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "こんな時間に = at this hour (daytime)",
+   "subtext": "Camus is a cognac; it is early."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不思議な力の存在は否定された = the existence of mystic power has been disproved",
+   "subtext": "Mock-formal."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says 'correct' as promised."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この時間に頼むもの = what one would order at this hour",
+   "subtext": "Coffee is the obvious choice by time of day, so it is elementary reasoning, not ESP."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どぶろく = doburoku, cloudy unfiltered sake",
+   "subtext": "Chosen to be unguessable; keep 'doburoku'."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それを当てるから超能力 = guessing that is what makes it ESP",
+   "subtext": "Deadpan logic."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "意地が悪かった = was a bit mean",
+   "subtext": null
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "惚れ直した = fell for you all over again",
+   "subtext": "Teasing flirt, not a confession."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "調子いいな = you're glib",
+   "subtext": "Fond."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "超最高 = the very best",
+   "subtext": "Self-flattering joke about their compatibility."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "幸せ者 = lucky man",
+   "subtext": "She is joking about herself being 'such a cute girl'."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Manami",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "奥さんになる人は大変だろうな = whoever marries you is going to have a hard time",
+   "subtext": "Murmured, ambiguous; do not say whether she means herself."
+  },
+  {
+   "line_id": "0465",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, hostess play",
+   "register_shift": null,
+   "idiom_or_pun": "こんな私でよろしかったら…お相手 = if you don't mind someone like me, I'll keep you company",
+   "subtext": "Playful hostess-style courtesy; 0466 he accepts."
+  },
+  {
+   "line_id": "0473",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "たわいのない話 = idle chatter",
+   "subtext": "He will stay a bit longer."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,66 @@
+{
+ "summary": "Jinguji narrates, at Point B, a hill overlooking Lake Kawanaka with a store. He sees a wine factory with two tall chimneys on the far side and wonders whether the sketch's single chimney is one of them. Cigarettes, map menu, move-on choice 'Factory'.",
+ "tone_profile": "Jinguji narrating: observant and dry; sets the sketch against the landscape.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "calm",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "040",
+   "mood": "analytic",
+   "pacing_hint": "store, factory, surroundings, mountains"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "063",
+   "mood": "tense",
+   "pacing_hint": "Kumano notes the chimney problem"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "133",
+   "mood": "methodical",
+   "pacing_hint": "menu; go to the factory"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Point B is a high place overlooking the lake; the wine factory has TWO chimneys; the sketch has ONE (027-028, 046).",
+  "The sketch drawing shows no building besides a single chimney (017).",
+  "Mountains still carry some snow."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "川中湖周辺での目印になるだ is a typo for だろう: 'it would make a good landmark around Lake Kawanaka'"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the sketch's chimney was only one, wasn't it?'"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the place he seeks: where the chimney is seen across the lake"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

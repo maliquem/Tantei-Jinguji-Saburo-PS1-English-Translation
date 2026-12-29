@@ -1,0 +1,74 @@
+{
+ "summary": "Kumano narrates. In the lobby of Nishiyama General Hospital, dreading Miki's disappointment. A kindly young nurse offers a listening ear; Kumano may talk or decline, but in the end cannot bring himself to confide. Flavor text on nurse, surroundings, sofa, reception. Menus: stay, hospital room, outside.",
+ "tone_profile": "Kumano subdued; the nurse is gentle and polite; mild old-man remarks about young women.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "dread",
+   "pacing_hint": "slow, trailing off"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "027",
+   "mood": "awkward, quiet",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "051",
+   "mood": "gentle, hesitant",
+   "pacing_hint": "short exchange"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "109",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miki will be disappointed by the report.",
+  "The nurse is in her early twenties and kind; Kumano declines or nearly confides but does not.",
+  "Kumano apologizes (すまんのう) and she insists it is fine."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "nurse",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Old-fashioned remark: a pleasant, well-mannered girl; keep it mild, not leering."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "nurse",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers to listen."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "nurse",
+   "register_level": "fatherly",
+   "register_shift": "breaks off",
+   "idiom_or_pun": null,
+   "subtext": "He almost confides about Miki then stops; do not say what."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "nurse",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why is she being so kind to me?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

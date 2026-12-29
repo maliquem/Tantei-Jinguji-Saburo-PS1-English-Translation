@@ -1,0 +1,96 @@
+{
+ "summary": "They approach the lit house; the woman who answers is Hideko Sakai, the client from Tokyo whose case Youko handled. She is astonished and invites them in.",
+ "tone_profile": "Jinguji, first person (ore): surprised, warm. Sakai: country speech, homely, kind.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "knocking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "014",
+   "mood": "mutual recognition",
+   "pacing_hint": "quick dialogue"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "041",
+   "mood": "quiet observation",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The woman is Hideko Sakai; her husband Kouichi was found dead in Shinjuku (cause: cancer, as Jinguji recalls).",
+  "Youko took her case; Jinguji met her once.",
+  "Sakai speaks in Tohoku country speech, warm and plain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Sakai",
+   "addressee": null,
+   "register_level": "country",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed speaker line; a woman from inside."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sakai",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both react at the same time."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Sakai",
+   "addressee": "Jinguji",
+   "register_level": "country, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says 'the detective from when I went to Tokyo'."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Sakai",
+   "addressee": "Jinguji",
+   "register_level": "country",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What on earth happened?'"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Sakai",
+   "addressee": "Jinguji and Yono",
+   "register_level": "country",
+   "register_shift": null,
+   "idiom_or_pun": "家さ入んな = come inside the house",
+   "subtext": null
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hedged memory: cause of death was cancer."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts to light a cigarette, stops himself as improper."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

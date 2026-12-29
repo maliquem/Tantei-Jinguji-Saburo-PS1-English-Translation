@@ -1,0 +1,433 @@
+{
+ "summary": "Jinguji questions Washizawa of the Meiji-gumi (one of the Three) about the man who attacked Masataka. Washizawa knows the thug from Jinguji's clues (camouflage, chain at the waist, looks like singer Koshikawa with muddy eyes) and names him: Isozaki, a cheap punk Nirasaki uses as an errand boy and not a member of the gumi. Washizawa's mood is tracked: lies, insults to Kabukicho and rough clues make him shut down and leave. Menu: observe, ask, show key chain, chat (Kabukicho, Kanto Meiji-gumi, Gouzou), smoke, end.",
+ "tone_profile": "Jinguji brisk and a little wary; Washizawa terse, polite, proud of Kabukicho and the gumi, easily offended; the 'Mr. Jinguji' courtesy cools fast when he is insulted.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "tense, reading him",
+   "pacing_hint": "observation lines, short"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0102",
+   "mood": "probing, evasive",
+   "pacing_hint": "clue-by-clue questioning; Washizawa stalls, then names Isozaki"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0117",
+   "mood": "dry, faintly comic",
+   "pacing_hint": "key chain; Washizawa mocks Jinguji's odd taste"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0207",
+   "mood": "warm, then prickly",
+   "pacing_hint": "chat about Kabukicho, the gumi, the Boss; some answers anger him"
+  },
+  {
+   "start_line_id": "0208",
+   "end_line_id": "0225",
+   "mood": "wry, strategic",
+   "pacing_hint": "smoke lines; Washizawa offers a Marlboro in one branch"
+  },
+  {
+   "start_line_id": "0226",
+   "end_line_id": "0242",
+   "mood": "closing",
+   "pacing_hint": "end-of-questioning lines"
+  }
+ ],
+ "invariants": [
+  "The suspect's clues in Jinguji's mouth: young punk, camouflage jacket, army pants, safety boots, chain at the waist, looks like singer Hikaru Koshikawa but with muddy/dull eyes, knife.",
+  "Washizawa gives the name only in the last branch of the Koshikawa question: Isozaki; a cheap punk Nirasaki (of the Meiji-gumi) uses personally as an errand boy; NOT a Meiji-gumi member, only a petty thug who has been seen a few times around the gumi office. 韮崎 here is the Meiji-gumi Nirasaki (kanji).",
+  "In the branches where Washizawa suddenly seems to recognize the description and then denies it, he really does know and hides it because Jinguji is not trusted yet.",
+  "Washizawa grew up in Kabukicho; Boss Gouzou took him in as a kid (about 12-13 years ago); he considers the gumi his family and Kabukicho his home turf.",
+  "Jinguji says he has known the Meiji-gumi and the Boss for about five years since an incident; he has lived in Kabukicho five years. Washizawa heard from Imaizumi that Jinguji lived several years in America; if Jinguji lies about being Kabukicho-born, he is caught and Washizawa leaves.",
+  "Right answers to 'what do you like about Kabukicho': the crowd of people, or 'just because'. 'Nature' and 'good water and air' are insults to Kabukicho and make him leave; the wrong-answer wording must stay absurd.",
+  "Jinguji's Key Chain (peace-sign, picked up in Shinjuku Central Park) does not belong to Washizawa; he teases Jinguji for showing it.",
+  "Imaizumi is the 'eldest son' of the gumi family, the Boss its father."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "the man (Washizawa)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "苦虫をかみつぶした = a face as if chewing a bitter bug (sour scowl)",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "潔癖症 = fastidious, a stickler for neatness (not germ-phobia)",
+   "subtext": "Slicked-back hair, tight tie."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": "casual, to a gang member he knows",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My acquaintance' = Masataka, attacked with a knife in a Shinjuku Station restroom."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, rough edge",
+   "register_shift": null,
+   "idiom_or_pun": "ガキども = brats, kids",
+   "subtext": "Politely refuses: too little to go on."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Washizawa is sulking: 'he's put out'. Mood is a game state, keep it soft."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: Kabukicho has countless fights every night; few become cases."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants details about the man."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "軍隊 = 'some kind of army unit?'",
+   "subtext": "Literal-minded; Jinguji clarifies: fashion."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腰に鎖 = a chain hanging from the waist (wallet chain)",
+   "subtext": "Clue: camouflage jacket, army pants, safety boots."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "掃いて捨てるほど = plenty, a dime a dozen",
+   "subtext": null
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目がにごっている = eyes dull and clouded",
+   "subtext": "Matches Chou's description."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Realization: camouflage clicks for him. Branches decide whether he admits it."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He denies knowing, but his face gave it away (0081)."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'They don't trust me' = Washizawa hides what he knows."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Washizawa",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Muttered realization: the camouflage guy does look like Koshikawa."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パシらせてる = uses as a personal errand boy; 安いチンピラ = cheap punk",
+   "subtext": "ウチの韮崎 = 'our Nirasaki' of the gumi."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "若いもん = young member (of the gumi)",
+   "subtext": null
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The punk is an outsider, not a gumi man."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry: 'at least it's not yours.'"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "意外に = 'of all people'",
+   "subtext": "Mild mockery of Jinguji, still polite."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if it belongs to the punk."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing: 'you like odd things'."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺の庭 = my own backyard/playground",
+   "subtext": "Gouzou took him in when he was a kid."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A place that looked like the one I used to live in' = vague on purpose (his time in New York is not named here)."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今泉の兄貴 = Imaizumi (older sworn brother)",
+   "subtext": "Catches Jinguji in the lie: Imaizumi said he lived in America some years."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Weak cover: 'oh, right, that happened too'."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has offended him."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sincere answer: the people gathered here."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Absurd answer on purpose: a joke Kabukicho does not deserve."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mocking Kabukicho = mocking him."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Washizawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Likes the ugly parts: indifferent crowds, smoggy air, neon-hidden stars."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = the old man (Boss Gouzou)",
+   "subtext": "Taken in as a kid; about twelve or thirteen years."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows Jinguji has been around the gumi for a long time."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手前味噌ですが = it may sound like boasting, but",
+   "subtext": null
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仁義 = code of honor and obligation",
+   "subtext": "Family, comfortable home."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Humble: Jinguji knows the Boss better than he does."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "男になれる = feel like a real man",
+   "subtext": null
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Washizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さしづめ = 'I'd say', 'you could say'",
+   "subtext": "Boss is the father, Imaizumi the eldest son."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the Three of the Meiji-gumi",
+   "subtext": "Washizawa knows Jinguji's brand: thoughtfulness fit for one of the Three. First mention in this branch."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "事務所 = the room where they talk (the gumi office); keep as 'the office'."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the Three of the Meiji-gumi (first mention in this branch)",
+   "subtext": "He should have good sources, so ask while he is willing."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My information is not enough yet' = he has not got enough to ask more."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

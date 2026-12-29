@@ -1,0 +1,266 @@
+{
+ "summary": "Miki, in her flat after the police have left, waiting for Jinguji. Recap: the dealer's arrest was false hope; the dealer only sold PCD, the real maker is someone else; Yuka cannot be dosed; that night Yuka's room was ransacked and Miki saw Detective Ishizuka's back running from the building. Miki surveys the room (books, clothes, the desk thrown about), the police said it looked professional, only Yuka's room was touched, and she reasons the intruder fled without finding the target. The doorbell rings: it must be Jinguji. Items and move menu.",
+ "tone_profile": "Miki: casual, quick, frightened but trying to hold it together, small jokes and self-talk.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "recap, uneasy",
+   "pacing_hint": "recap in short bursts"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "056",
+   "mood": "shaken",
+   "pacing_hint": "room and desk, doorbell urging in some branches"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "096",
+   "mood": "anxious, then hopeful",
+   "pacing_hint": "thoughts after touching her ear; doorbell"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "119",
+   "mood": "neutral",
+   "pacing_hint": "items and move menu"
+  }
+ ],
+ "invariants": [
+  "Narrator Miki, past tense; 'my sister' for Yuka, 'Mr. Jinguji' for Jinguji (no 'Sis' unless she addresses Yuka).",
+  "The dealer (Murooka) is arrested but PCD was not seized; the real maker is someone else; Yuka cannot be given PCD to taper off.",
+  "Miki saw Ishizuka's back running in front of the flats after chasing the intruder (006); she calls him 刑事.",
+  "Only Yuka's room was ransacked; living room and Miki's room untouched (069-070). The intruder was still searching when Miki came home and fled (073-074): the target was not found and may still be in the room (077).",
+  "Police left; Miki left the room as it was for Jinguji (015, 017-018, 045, 049).",
+  "Doorbell rings in some branches (031, 054, 079+, 115-119): Miki expects Jinguji."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ぬか喜び = false hope",
+   "subtext": "The arrest of the dealer was not the end"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The dealer sold, the real maker (真犯人) is another; no pronoun"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her real shock: Yuka cannot be dosed with PCD"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何者か = 'someone' (no sex)",
+   "subtext": null
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "曲者 = intruder; 石塚刑事 = 'Detective Ishizuka' (Miki's usage; cf. 警視 elsewhere); 後ろ姿 = back view",
+   "subtext": "She saw only his back; keep it as stated"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "日本の警察 = Japan's police, a general remark by a Japanese speaker, not a foreigner's",
+   "subtext": "Mild wry thanks"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Waiting for Jinguji"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The police have gone"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Never seen her sister's room like this, which makes it scarier"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "the doorbell",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "催促している = 'urging', i.e. the bell keeps ringing",
+   "subtext": "Branch: visitor impatient"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見る影もない = nothing left of it",
+   "subtext": null
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "物盗りというより嫌がらせ = more like spite than burglary",
+   "subtext": null
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お客さん = the visitor (Jinguji)",
+   "subtext": null
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Afraid of destroying evidence"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Let him in"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "プロの手口 = a professional's method",
+   "subtext": null
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うちなんか = 'a place like ours'",
+   "subtext": "Self-deprecating"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Loneliness and fear come back"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まるで…知ってたみたい = as if they knew",
+   "subtext": "No pronoun for the intruder"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "失踪 = Yuka's disappearance",
+   "subtext": null
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her deduction: the intruder left without finding the target"
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "他の人 = someone other than Jinguji",
+   "subtext": "Tense: she has grown suspicious (083)"
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "舌を噛んで死ぬ = hyperbole: 'I'd die of it'",
+   "subtext": null
+  },
+  {
+   "line_id": "115",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "呼び鈴 = doorbell",
+   "subtext": "She ignores the bell"
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Miki",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "駆け寄るように = dashed out",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

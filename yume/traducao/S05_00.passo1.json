@@ -1,0 +1,95 @@
+{
+ "summary": "April 14, 12:30 p.m. Jinguji returns to the front gate of Bun'ei University to meet client Yuka Nagata. Recap option, menu looks at cherry blossoms, gate, buildings, students, cigarettes, inventory (notebook, cell phone, memo), and the choice to enter.",
+ "tone_profile": "Jinguji: dry, short, wry, nostalgic; first person 'I' (ore).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "expository",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "038",
+   "mood": "relaxed, nostalgic",
+   "pacing_hint": "short sentences"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "046",
+   "mood": "dry smoker humor",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "078",
+   "mood": "mundane",
+   "pacing_hint": "menu, repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Date and time stamp: April 14, 12:30 p.m. (午後12時30分).",
+  "The recap says the phone call came from Youko's friend of high school days, Yuka Nagata.",
+  "The memo, written by Youko, reads 'Bun'ei University, Building A, Room 205, Chemistry Lab' (keep identical wherever quoted, same in S05_02 and S02_01).",
+  "Phone is switched off because he calls too much during work (line 061); in S05_02 he switches it off before the meeting.",
+  "He is out of cigarettes or cannot smoke without ashtray: smoking theme."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Time stamp text with leading full-width spaces; render as a dated caption"
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He turned the phone off because he tends to call too much while working; implies he pesters Youko"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Variant when he has already visited the lab; memo is now only a reminder"
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: can't pass for a student while smoking"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Building older than 40-50 years; understated awe"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was called an oddball as a student; self-mocking"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

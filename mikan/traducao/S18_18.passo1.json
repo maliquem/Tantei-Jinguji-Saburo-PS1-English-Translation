@@ -1,0 +1,60 @@
+{
+ "summary": "Narrator: Jinguji. Inside Toua General's waiting room he wants to see Dr. Tanigawa. At the reception he asks for him and gives the false name Sasaki. Look boxes: waiting room (disinfectant smell, rich cold decor, pretty receptionist, ammonite in a marble pillar), reception. Smoking is not allowed.",
+ "tone_profile": "Wry, observant, slightly uneasy",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "focused",
+   "pacing_hint": "setup and reception"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "014",
+   "mood": "brisk",
+   "pacing_hint": "alias at the desk"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "031",
+   "mood": "idle",
+   "pacing_hint": "item, look and exit branches"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "He gives the receptionist the false name Sasaki (佐々木); this is an alias, not the bar owner.",
+  "He wants to meet Deputy Director Tanigawa, whom he knows only by rumor.",
+  "No smoking in the hospital."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もっとも、 + 007 'though first I have something to do' refers to meeting Tanigawa before smoking"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "alias Sasaki; the narration 014 says it is a false name"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "there is still business here; he steps out for now"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

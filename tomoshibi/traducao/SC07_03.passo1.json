@@ -1,0 +1,72 @@
+{
+ "summary": "Jinguji enters or wakes in his private room behind the office: smoking lines, a notebook menu, then a choice to go to the office. The room is his place to think; mornings are warm or smell of coffee.",
+ "tone_profile": "Dry, quiet, restful first-person narration; the smoking lines are small asides about sleep and fatigue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "calm, restful",
+   "pacing_hint": "very short; ellipses on tired thoughts"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0085",
+   "mood": "idle, practical",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "The place is Jinguji's private room (私室), a rest room beside the office; the office is a separate place.",
+  "0004-0005: coffee smell means Youko is in already; 0005 states it as a guess ('seems').",
+  "0010-0011: the cigarette packs are Marlboro, piled messily on the desk.",
+  "0083 and 0085 depend on the choice: Go / Don't Go (stay and relax)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he infers she has arrived from the coffee smell; 洋子君 shows his fond, casual address"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "吸いきったか = he has smoked the last of them",
+   "subtext": "he finishes the pack and decides to go to the office"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = first, at least",
+   "subtext": "the plan is to look in on the office"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has not dreamed lately; he reads that as deep sleep, not as trouble"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": "落ちたようにソファで寝る = drop onto the sofa like falling",
+   "subtext": "sleeping in the room means he still has energy to spare"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

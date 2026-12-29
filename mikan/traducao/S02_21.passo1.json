@@ -1,0 +1,36 @@
+{
+ "summary": "At the seaside, bright sun on the deep blue sea, no children or vacationers or fishermen in sight; only wind. A huge concrete factory dominates the horizon; Yono wonders whether it is the source of the village's misfortune.",
+ "tone_profile": "yono: desolate, brooding.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "bright sun, hollow mood",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "022",
+   "mood": "emptiness and accusation",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The weather is clear but no one plays or fishes; only wind crosses the sea.",
+  "A giant concrete factory is visible on the horizon.",
+  "Yono wonders if it is the root of the misfortune, not yet certain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sea gave the villagers such anguish: note he says it of the sea itself, as tragic irony."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

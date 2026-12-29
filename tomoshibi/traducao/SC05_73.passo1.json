@@ -1,0 +1,49 @@
+{
+ "summary": "Night version of the restroom scene (SC05_66) with a longer toilet gag: Jinguji stares at the toilet, thinks someone is behind him, and a man flees, misunderstanding. Smoking asides, exit, and questions to the station worker.",
+ "tone_profile": "Deadpan comic, short sentences; the worker is polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "wry, comic",
+   "pacing_hint": "short, building craving"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0044",
+   "mood": "absurd",
+   "pacing_hint": "toilet gag with a comic payoff at 0038-0042"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0065",
+   "mood": "plain",
+   "pacing_hint": "question and answer"
+  }
+ ],
+ "invariants": [
+  "The restroom is the one by the ticket gate; the worker confirms two young men ran out on 1 May.",
+  "The toilet gag: after Jinguji stares at the toilet, he senses someone behind him and a man runs off with the wrong idea; it ends with 'good grief'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "便意 = the urge to relieve oneself",
+   "subtext": "He is not here to use the toilet."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "a man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man misreads Jinguji (as a pervert / someone after him) and runs off; unspoken."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

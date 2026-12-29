@@ -1,0 +1,41 @@
+{
+ "summary": "Narrator: Jinguji. In Kabukicho he enjoys the bustle, thinks he needs cigarettes (a vending machine is nearby) and plans to tell Kuma what Imaizumi said and ask him about it. The serial murders are back to square one.",
+ "tone_profile": "Dry, observant, relaxed in the noise",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "relaxed, wry",
+   "pacing_hint": "short menu prompts, pull tab aside"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "024",
+   "mood": "descriptive",
+   "pacing_hint": "look-around: day-time shops and the night-time adult shops"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "030",
+   "mood": "thoughtful",
+   "pacing_hint": "smoking thoughts about Kuma"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; a weekday daytime in Kabukicho.",
+  "He wants to talk to Kuma about what Imaizumi of the Meiji-gumi told him.",
+  "He is out of cigarettes here; there is a vending machine nearby."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the bustle comforts him, a small paradox"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

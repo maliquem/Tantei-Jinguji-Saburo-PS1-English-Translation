@@ -1,0 +1,104 @@
+{
+ "summary": "Jinguji reaches Ichibangai in Kabukicho as day turns to neon dusk. He buys Marlboros, watches a pushy tout haul in customers, gets cornered by the tout himself and brushes him off. Atmosphere and menu text; no case clue.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. The tout is a comic firehose of sales patter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, atmospheric",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0052",
+   "mood": "comic pressure",
+   "pacing_hint": "tout's patter tumbles fast; Jinguji cuts in curtly"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0057",
+   "mood": "calm",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "No case clue here. The arch marks the entrance to Kabukicho, Japan's biggest entertainment district.",
+  "The tout offers a discount coupon and then a 'secret service' coupon whose contents are a surprise; Jinguji refuses and leaves without looking back.",
+  "Do not turn the tout's offer into anything explicit; it stays a suggestive sales pitch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0030",
+   "resolved_subject": "tout",
+   "addressee": "passing customers",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ご案内 = ushering in: 'one customer coming through!' standard tout call",
+   "subtext": null
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": "oily-polite flattery",
+   "register_shift": null,
+   "idiom_or_pun": "社長 = flattery used for any well-dressed man, not a literal company president",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "渋い = stylish and mature",
+   "subtext": null
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マル秘 = hush-hush",
+   "subtext": null
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'find out when you use it' is a wink: suggestive, nothing explicit"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "tout",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd be fired if this got out' is a sales trick, not a real risk"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "tout",
+   "register_level": "curt, drops politeness",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is too busy for this; refusal, not interest"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "知らん = しれん, colloquial 'might as well'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

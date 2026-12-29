@@ -1,0 +1,114 @@
+{
+ "summary": "Incident 3 (jewel theft) and four suspects' statements: Kyouda (actor), Segawa, Yuuki (second victim), Kinoshita (manager); the jewel remarks set up the quiz.",
+ "tone_profile": "Jinguji's dry framing around four distinct voices: sleazy, flustered, calm, bitter.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "introducing",
+   "pacing_hint": "dry"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "019",
+   "mood": "Kyouda, then Segawa accusing others",
+   "pacing_hint": "gossipy, defensive"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "028",
+   "mood": "Yuuki: calm account",
+   "pacing_hint": "quiet, measured"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "032",
+   "mood": "Kinoshita: stiff, bitter",
+   "pacing_hint": "formal, cold"
+  }
+ ],
+ "invariants": [
+  "Boxes outside 「 」 are Jinguji's narration; boxes in 「 」 are the suspect speaking: 006-010 Kyouda, 012-019 Segawa, 023-028 Yuuki, 030-032 Kinoshita. A quote runs open across boxes with no closing quote until the last one of each speech.",
+  "Kyouda: arrogant, slangy, bad reputation, spendthrift; he is Shiori's kept man (ヒモ, 月に500万 = about 5,000,000 yen a month, from Segawa).",
+  "Segawa: stammering, defensive ('わ、私にだって'), snipes at others; she says Yuuki was cheated of jewels by Shiori (014), Kinoshita was bullied and half-neurotic (016), Kyouda is a kept man.",
+  "Yuuki: found the body, told Kinoshita, who went out; Yuuki went to Kinoshita's room to call the police and was knocked out from behind by something sniffed (a drug/anaesthetic); Shiori was her育ての親 (like a foster parent who raised her). Out ~15 minutes, found by Kinoshita.",
+  "Kinoshita: after Yuuki's message she went outside; at that time everyone except Yuuki was outside; Shiori's death may be 'heaven's punishment' (天罰) for tormenting so many.",
+  "Segawa's 008-009 relays Segawa's own earlier words ('Those things, show-off to us, we wouldn't know the value') inside Kyouda's quote: 009-010 nested quote.",
+  "Box 033 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Kyouda",
+   "addressee": "Jinguji/others",
+   "register_level": "rude, young-slangy",
+   "register_shift": null,
+   "idiom_or_pun": "なんで俺が疑われてんの = why am I suspected",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kyouda",
+   "addressee": null,
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "おいしい女 = a lucrative catch",
+   "subtext": "he is a kept man; the 'victim' claim is a swagger"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Segawa (as quoted by Kyouda)",
+   "addressee": null,
+   "register_level": "sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "inner quote: Segawa's own jab that nobody there could judge the jewels: she claims not to know their worth, which matters later"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Segawa",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": "値打ち = value",
+   "subtext": "stammer reveals nervousness; subtext: she doesn't know jewels (S27_04 hint)"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Segawa",
+   "addressee": null,
+   "register_level": "catty",
+   "register_shift": null,
+   "idiom_or_pun": "ヒモ = gigolo/kept man",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kinoshita (found Yuuki)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "その間約15分 = about 15 minutes of absence",
+   "subtext": null
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Yuuki",
+   "addressee": null,
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": "育ての親 = the one who raised me",
+   "subtext": "sincere affection hiding her motive; later reveal"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Kinoshita",
+   "addressee": null,
+   "register_level": "stiff polite",
+   "register_shift": null,
+   "idiom_or_pun": "天罰 = divine punishment",
+   "subtext": "bitterness; a motive hint"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

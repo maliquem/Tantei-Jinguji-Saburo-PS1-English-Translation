@@ -1,0 +1,508 @@
+{
+ "summary": "Office hub for the gun/Nirasaki investigation after Masataka has flown to Austria to be with the injured Shouka. Jinguji comes back to the office in many variants (Youko scolds him for sleeping on the sofa in his clothes), smokes, plans the day (Fulkian broker David, Nirasaki's movements, Miyoshi at the police lab, Function club, Asami Wharf, the taxi, Imaizumi), assigns Youko a task, and takes Masataka's daily morning phone calls from Austria (Shouka still unconscious but stable; a stranger says her fall was no accident). An answering-machine message from Miyoshi and a call from Imaizumi (Nirasaki has vanished) also appear. Non-linear: target, verb and branch chosen by the player.",
+ "tone_profile": "Dry first-person Jinguji, businesslike with flashes of warmth. Youko is gentle, a little stern about his habits, and teasing. Masataka is eager and fragile on the phone, bouncing back at once. Imaizumi is courteous and furious.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0057",
+   "mood": "routine, slightly sheepish",
+   "pacing_hint": "office-return variants, Youko's gentle scolding"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0187",
+   "mood": "wry, focused",
+   "pacing_hint": "smoke lines that pick a lead for the day"
+  },
+  {
+   "start_line_id": "0188",
+   "end_line_id": "0214",
+   "mood": "routine menu",
+   "pacing_hint": "item boxes and planning openers"
+  },
+  {
+   "start_line_id": "0215",
+   "end_line_id": "0282",
+   "mood": "brisk",
+   "pacing_hint": "orders to Youko, safety reminders, send-off"
+  },
+  {
+   "start_line_id": "0283",
+   "end_line_id": "0348",
+   "mood": "quiet, domestic",
+   "pacing_hint": "save, room, door, Youko look/talk, a call about to ring"
+  },
+  {
+   "start_line_id": "0349",
+   "end_line_id": "0376",
+   "mood": "tense then relieved",
+   "pacing_hint": "answering machine and Masataka's first calls"
+  },
+  {
+   "start_line_id": "0377",
+   "end_line_id": "0381",
+   "mood": "alarmed",
+   "pacing_hint": "Imaizumi's call"
+  },
+  {
+   "start_line_id": "0382",
+   "end_line_id": "0448",
+   "mood": "warm, anxious",
+   "pacing_hint": "Masataka's calls: nerves, bravado, then the worrying news"
+  },
+  {
+   "start_line_id": "0449",
+   "end_line_id": "0561",
+   "mood": "reflective, tender",
+   "pacing_hint": "Youko look/talk reactions, the Imaizumi problem"
+  }
+ ],
+ "invariants": [
+  "Timeline: Masataka has gone to Austria (Shouka is in hospital there, unconscious, not in danger; visitors not allowed yet). Jinguji and Youko went to the airport. The time zone gap means it is night in Austria when Masataka calls in the morning, Japan time.",
+  "Masataka will call every morning from now on (not collect calls: that was a joke).",
+  "Nirasaki (韮崎) and his men have vanished (told to Youko in 0056 and by Imaizumi). Imaizumi was to decide what to do with Nirasaki; Jinguji feels he owes it to Imaizumi to tell him first before Kuma (police).",
+  "0238-0239: the taxi is Joutou Taxi, number 3231; picked up Nirasaki on Yasukuni Street the evening of 5/{v}.",
+  "0242: Nirasaki lives in a small building named Sunny Palace near the East Exit.",
+  "Miyoshi's message (0354-0357): forensics at Yodobashi Police Station; she found several things about the seized new-model handgun; come by when free; the courtesy call costs him a beer.",
+  "Masataka learned from two Austrians (siblings Charlotte and Fritz, found Shouka with the dog Tess) that Shouka's injury may not be an accident; Jinguji tells him not to interfere and only listen.",
+  "Jinguji will not send Youko on anything directly involving Nirasaki, except the stakeout order (0241-0246) which he warns is dangerous.",
+  "Branches differ by what the player has done: do not use 'again' unless the original does (second trip to Asami Wharf, Function, Miyoshi).",
+  "0248: Nirasaki and David (Fulkian broker) are suspected of dealing guns at Asami Wharf; the Japanese man who had been meeting with Nirasaki (0257) is still unidentified.",
+  "0524: the Nirasaki in Austria is written in katakana (ニラサキ): do not say or imply whether he is the same man as the Meiji-gumi Nirasaki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "またソファでお休みになったんですか = he slept on the sofa again; 疲れ、取れませんよ = you won't get rested",
+   "subtext": "mild scolding, fond"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he slept in his clothes again"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "他人事みたいに = as if it were someone else's business",
+   "subtext": null
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Masataka (voice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "fragment from the middle of a speech; no setup in this branch (a phone voice); do not invent context"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Nirasaki and his gang",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手下 = underlings, his men",
+   "subtext": null
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma; 迷惑かけてる = he has put Kuma to trouble by stretching the gun investigation",
+   "subtext": null
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ようだ = he realizes on waking, not a guess",
+   "subtext": null
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今の正隆の話 = what Masataka just said on the phone (the fall may not be an accident)",
+   "subtext": null
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拳銃 found in Nirasaki's room; wants proof it is an Eastern European new-model",
+   "subtext": null
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "全ての糸 = all the threads linking Nirasaki, the Eastern European gun and the Fulkian",
+   "subtext": null
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "繁華街にあるクラブ = a club in the entertainment district (Function)",
+   "subtext": null
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの娘 = the girl he met at Function who knows the Fulkian",
+   "subtext": null
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "David let slip the word ASAMI = Asami Wharf",
+   "subtext": null
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "筋 = what is proper; he owes it to Imaizumi to tell him before Kuma",
+   "subtext": null
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "さっきの留守電 = the answering-machine message they just heard",
+   "subtext": null
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thank Miyoshi for calling"
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "{v} = a day number",
+   "subtext": null
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "韮崎と会っていた日本人の男 = the Japanese man who'd been meeting Nirasaki",
+   "subtext": "identity unknown; stay as vague as the original"
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さっそうと = briskly, with a flourish",
+   "subtext": null
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺は俺で = I have my own work to do",
+   "subtext": null
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明治組 = the Meiji-gumi (to see Imaizumi)",
+   "subtext": null
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka has arrived safely in Austria"
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "オーストリアは夜中 = it would be the middle of the night in Austria",
+   "subtext": null
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん = Shouka (diminutive)",
+   "subtext": null
+  },
+  {
+   "line_id": "0342",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is up early, she says nothing is different; the call is due as promised yesterday"
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Miyoshi (voice)",
+   "addressee": "Jinguji",
+   "register_level": "polite, slightly cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "ビール一杯おごりでＯＫ = a beer on you and we're even",
+   "subtext": "the favor of phoning costs him a drink"
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "男の声 = unknown caller, then names himself",
+   "subtext": null
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "やられました = we've been had / played",
+   "subtext": null
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'thanks to you' = arrived safely"
+  },
+  {
+   "line_id": "0384",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "面会謝絶 = no visitors allowed",
+   "subtext": null
+  },
+  {
+   "line_id": "0394",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コレクトコール = collect call; a joke, then 0396 うそうそ = 'just kidding'",
+   "subtext": null
+  },
+  {
+   "line_id": "0392",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺さんも寝過ごさないですむでしょ = so you won't oversleep",
+   "subtext": "he'll be the wake-up call"
+  },
+  {
+   "line_id": "0401",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事故じゃないって言う人 = someone who says it was no accident (Charlotte, named in 0404)",
+   "subtext": null
+  },
+  {
+   "line_id": "0408",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彼女の言ってる事 = what Charlotte says",
+   "subtext": null
+  },
+  {
+   "line_id": "0410",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "だとしたらかえって危険だ = if so, it's all the more dangerous",
+   "subtext": null
+  },
+  {
+   "line_id": "0415",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二人から話を聞く = just hear out the two of them (Charlotte, Fritz)",
+   "subtext": null
+  },
+  {
+   "line_id": "0432",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he perks up at once"
+  },
+  {
+   "line_id": "0443",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いじけ禁止 = I'm banning myself from sulking",
+   "subtext": null
+  },
+  {
+   "line_id": "0461",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she senses Imaizumi's feelings about Nirasaki's betrayal"
+  },
+  {
+   "line_id": "0463",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "self-reproach: he has not even met Imaizumi yet"
+  },
+  {
+   "line_id": "0471",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あいつ = Masataka",
+   "subtext": "wishes Masataka were as composed as Youko"
+  },
+  {
+   "line_id": "0491",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'something might come out' once Shouka wakes"
+  },
+  {
+   "line_id": "0508",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "今泉さん, 韮崎さん = Mr. Imaizumi, Mr. Nirasaki",
+   "subtext": null
+  },
+  {
+   "line_id": "0516",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "豪造親分 = Boss Gouzou",
+   "subtext": "Nirasaki had been favored by Imaizumi and hurt him"
+  },
+  {
+   "line_id": "0524",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ニラサキ (katakana) = the man called Nirasaki in Austria",
+   "subtext": "do not identify him with the Meiji-gumi Nirasaki"
+  },
+  {
+   "line_id": "0530",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "活を入れる = to give a jolt of encouragement",
+   "subtext": null
+  },
+  {
+   "line_id": "0534",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "いいコンビ = a good pair",
+   "subtext": "fond teasing; Jinguji objects in 0535"
+  },
+  {
+   "line_id": "0561",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "かわいそう = pitiable; the caller is waiting",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

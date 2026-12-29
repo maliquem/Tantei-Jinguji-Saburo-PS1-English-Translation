@@ -1,0 +1,167 @@
+{
+ "summary": "Jinguji in the Criminal Investigations room. Kuma is out (at a hospital, per Kobayashi). He looks around the room, talks with Kobayashi, who teases him, mentions the new recruit Noda, and tries to keep him from leaving. Smoking is out of the question.",
+ "tone_profile": "Jinguji, dry and friendly. Kobayashi: loud, vulgar, rude on the surface and friendly underneath, barks then laughs.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "046",
+   "mood": "idle looking around, affectionate toward Kuma",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "077",
+   "mood": "comic banter",
+   "pacing_hint": "Kobayashi barks, Jinguji answers politely"
+  },
+  {
+   "start_line_id": "078",
+   "end_line_id": "134",
+   "mood": "restrained",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "135",
+   "end_line_id": "140",
+   "mood": "comic annoyance",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Kobayashi is Assistant Inspector (警部補), Kumano is Inspector (警部): both are 'department head' class only by company analogy (010).",
+  "Kobayashi: judo 5th dan, kendo 6th dan (013). Keep numbers.",
+  "Kuma is out, supposedly at a hospital; Noda may have gone with him (068). Jinguji has met Noda once (069). Noda is gloomy and unfriendly (071-075): play straight, no hint of more.",
+  "Jinguji speaks polite Japanese to Kobayashi; Kobayashi speaks rough to Jinguji and calls him Jinguji; he calls himself 俺様.",
+  "Kobayashi dislikes cigarettes (085); Jinguji does not smoke here.",
+  "034: 探偵と刑事部長 is loose; Kuma is not head of the station (METODO S13_15/015)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "部長クラス = 'department-head level, in company terms'",
+   "subtext": "an analogy; do not turn Kuma into the department chief"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "a detective, revealed in 027 as Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker plate says only 'detective'; it is Kobayashi, named in the next line"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji and Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刑事部長 = loose title for Kuma",
+   "subtext": "'no detective-and-cop roles, just partners'; avoid 'chief of the department' as a literal rank"
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "the empty desks",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "主を失っている = 'lost their masters'",
+   "subtext": "only means the owners are out (046), not dead; write 'more than half the desks were empty'"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "クビ突っ込む = stick one's neck in",
+   "subtext": "'poking your nose in another case?'"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ジャマすんじゃねぇぞ = don't get in the way of the police"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "リークしろ = leak",
+   "subtext": "mock-outrage at being asked how work is going; 060 reveals it is a joke (the same 'Wahaha, I'm kidding, Jinguji' as the voice sheet example)"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "交通課 = Traffic Division; 巡査 = patrol officer",
+   "subtext": "a very pretty new patrolwoman; he offers to take Jinguji to look at her"
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'don't you care about women?' friendly insult"
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Noda",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "calls the new man Noda; he is not there; Noda is named here and in 069 by Kobayashi's speech"
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Noda (the one who is gloomy)",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お前といっしょだ = 'he's just like you'; and 'be sociable like me'"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Noda (or Jinguji himself)",
+   "addressee": "Kobayashi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ambiguous in Japanese: 'Isn't he sociable?' about Noda (topic of 074-075) or 'Aren't I?'; read it as Noda, because 075 describes Noda shutting himself in his shell"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Noda",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "自分の殻に閉じこもる = retreat into one's shell",
+   "subtext": "no hint of anything sinister; just antisocial"
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "席を立つ = get up and leave",
+   "subtext": "rude to walk off mid-conversation; Jinguji is leaving, not literally leaving a chair"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

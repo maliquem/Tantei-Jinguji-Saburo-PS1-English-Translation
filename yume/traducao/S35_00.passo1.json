@@ -1,0 +1,157 @@
+{
+ "summary": "Jinguji narrates. He wakes from a nightmare in his car at Lake Kawanaka, where he has driven to find Youko and Miki, who he believes Oomori is holding; he located the area from a conversation Youko managed to record for him while captive. Menu looks at the car, then his cell phone rings: Kumano tells him Youko's body has been found at the campsite near the lake, cause of death PCD, identified from the ID in her belongings. Jinguji answers numbly that he is fine; Kumano will join him.",
+ "tone_profile": "Jinguji: dry, short sentences, numbed fear; the nightmare is fragmentary voices. Kumano on the phone: fatherly, shaken, bluster gone; his lines are halting. Play the call straight; the shock is in the pauses.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "nightmarish, then grim",
+   "pacing_hint": "dream voices in fragments, then a flat waking; ellipses as breaths"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "070",
+   "mood": "tense, strained",
+   "pacing_hint": "short car musings; the phone rings and he hopes it is Youko"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "087",
+   "mood": "restless",
+   "pacing_hint": "item menus; notebook, cell phone"
+  },
+  {
+   "start_line_id": "088",
+   "end_line_id": "116",
+   "mood": "stunned, quiet",
+   "pacing_hint": "phone call; Kumano's pauses are long; Jinguji's numb replies"
+  },
+  {
+   "start_line_id": "117",
+   "end_line_id": "148",
+   "mood": "numb, urgent",
+   "pacing_hint": "scrap, map, point choices; one-line reactions"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, in his own car (he drove his beloved car), in the early morning. Lake Kawanaka is where he came to search for Youko and Miki, held by Oomori.",
+  "He found the rough location from a conversation with Oomori that Youko herself managed to record while captive. Do not say how it was recorded or delivered.",
+  "He plans to hand the search to the police if he has found nothing by noon.",
+  "Kumano's call: Youko found dead at the Kawanaka campsite; cause of death PCD; she was identified from the ID in her belongings; Kumano is nearly there and asks Jinguji to be present at the scene.",
+  "In the dream the lines in katakana are voices that tell him not to go ('Don't go... it's useless...'); lines 004-005 in quotes are a woman's plea 'Hurry... please...', speaker unspecified.",
+  "Items: the notebook scrap with only 'PCD' written on it was found at Yuka's home, probably a page torn from a notebook.",
+  "PCD is three bare letters.",
+  "Item 地図 is a map of the Lake Kawanaka area with search points marked (A, B, D); the campsite is on it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "voices in the dream",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "katakana text marks a flat, mechanical voice (the dream's) as opposed to the hiragana/kanji of his own thoughts",
+   "idiom_or_pun": null,
+   "subtext": "Four negative commands in a row (don't go, it's useless, hopeless, no good); 006 'too late'. Keep them short and bleak."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "a woman (unnamed)",
+   "addressee": "Jinguji",
+   "register_level": "urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker not identified; may be Youko or Yuka. Do not choose."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "愛車 = his car (a Mini); a car-loving detail, not 'my beloved'."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "吹き込んでおいてくれたらしい = she seems to have recorded it for him even while a prisoner; the 'conversation with Oomori' is a recording of a talk between Youko and Oomori."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ダッシュボード target = Glove Compartment (already fixed), but line 023 says the CDs are in the 'dashboard': keep both consistent with 'glove compartment'."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The police' = Kumano's side; waiting longer is more dangerous for the women."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴 = Oomori, but keep it as 'that one' without name or he/she."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さん = Kuma; 'こんな朝早くに' = so early in the morning."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なんてこった = 'good Lord'",
+   "subtext": "Dismay, not a curse."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "gentle, halting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "死体で見つかった = was found dead (a body), the news of death."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Youko's body",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "身分証 = ID in her belongings (the pass holder), so identity is inferred from the item, not a visual ID."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ああ = 'yeah'",
+   "subtext": "Agrees with the question 'Are you all right?' but is plainly not; a 'No, I'm fine' reads as refusing concern, which changes the beat; prefer a spoken yes-sound ('Yeah, I'm fine…')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

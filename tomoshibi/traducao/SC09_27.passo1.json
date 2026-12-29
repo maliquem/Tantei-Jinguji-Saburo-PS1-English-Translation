@@ -1,0 +1,177 @@
+{
+ "summary": "After treatment, a doctor tells Jinguji he should stay in hospital with the gunshot wound. Jinguji refuses: he must go to Innsbruck tomorrow. He argues, pleads, is grudgingly allowed to go, and promises to return with Shouka once everything is over. The doctor also treated Shouka.",
+ "tone_profile": "Gruff, direct two-man exchange; Jinguji earnest and informal; the doctor stern, dry, begrudging.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "uneasy, wry",
+   "pacing_hint": "treatment over, smoking asides"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0042",
+   "mood": "neutral",
+   "pacing_hint": "inventory, room, the doctor's mood"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0087",
+   "mood": "tense, then softening",
+   "pacing_hint": "Jinguji refuses; doctor gives in"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0106",
+   "mood": "warm, gruff",
+   "pacing_hint": "leaving; computer"
+  }
+ ],
+ "invariants": [
+  "Jinguji has to go to Innsbruck tomorrow (0043); hospital stay refused. A gunshot wound can bring a fever; the wound is shallow but not closed (0004, 0068).",
+  "He tells the doctor the case spans Japan, Austria and Fulkia and a new victim is about to be made (0048 to 0051); he does not name Mutsumi.",
+  "The doctor treated Matsuzawa (Shouka) too, who left hospital by force (0085). Jinguji tells him she is recovering well (0073).",
+  "The doctor orders both of them to come back when it is all over, or he will not let them go back to Japan (0062, 0063). He warns Jinguji to avoid hard exercise (0067 to 0070).",
+  "Both men speak roughly and informally (あんた, お前); Jinguji does not use polite forms here.",
+  "Box 0101 is mislabeled with the doctor as speaker; it is narration (Jinguji bows slightly and leaves). Translate as narration, no quotes.",
+  "0055 to 0057 answers the doctor's question in 0086 (are all Japanese like this?): it is only us who are special."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Doctor",
+   "addressee": "Jinguji",
+   "register_level": "gruff, informal",
+   "register_shift": null,
+   "idiom_or_pun": "何だ、もう起きたのか",
+   "subtext": "Surprised he is already up."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot ask the doctor for a cigarette."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Doctor",
+   "register_level": "blunt, informal",
+   "register_shift": null,
+   "idiom_or_pun": "明日にはインスブルックに行かなきゃならない",
+   "subtext": "Innsbruck is tomorrow's destination."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Doctor",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "松沢祥香もあんたが担当したんだってな",
+   "subtext": "He uses her surname with the doctor."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Doctor",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": "股にかけた = spanning (idiom 'straddling')",
+   "subtext": "Three countries involved."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Doctor",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "日本人が、というよりは",
+   "subtext": "Answers the question in 0086; we are the exception, not Japanese in general."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Doctor",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "観光客って柄じゃない",
+   "subtext": "Not the tourist type."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Doctor",
+   "addressee": "Jinguji",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "自分の不幸を嘆くとしようか",
+   "subtext": "He will mourn his own bad luck; dry."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Doctor",
+   "addressee": "Jinguji",
+   "register_level": "grumbling",
+   "register_shift": null,
+   "idiom_or_pun": "現金な奴 = a quick-turning, opportunistic fellow",
+   "subtext": "Jinguji thanks him as soon as he gives in."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Doctor",
+   "addressee": "Jinguji",
+   "register_level": "stern",
+   "register_shift": null,
+   "idiom_or_pun": "二人とも",
+   "subtext": "Jinguji and Shouka."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Doctor",
+   "addressee": "Jinguji",
+   "register_level": "stern",
+   "register_shift": null,
+   "idiom_or_pun": "日本には帰さんぞ",
+   "subtext": "Will not let them go home otherwise."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Doctor",
+   "addressee": "Jinguji",
+   "register_level": "resigned",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ",
+   "subtext": "Resigned sigh; not Jinguji's catch-phrase."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Doctor",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "強引だった",
+   "subtext": "Shouka's discharge was also forceful; Jinguji is worse."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Doctor",
+   "addressee": "Jinguji",
+   "register_level": "gruff, exasperated",
+   "register_shift": null,
+   "idiom_or_pun": "日本人は皆、こうなのか？",
+   "subtext": "Rhetorical."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "wrong speaker label 医師",
+   "subtext": "Narration, not speech; no quotes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

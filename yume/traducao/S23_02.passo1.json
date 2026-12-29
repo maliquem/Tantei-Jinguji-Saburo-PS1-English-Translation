@@ -1,0 +1,66 @@
+{
+ "summary": "Youko arrives at Shinjuku Station area, looks at the sky and buildings, then finds Pub Azami in the business phone directory and asks passers-by the way. One passer-by confuses it with Snack Asami in Kabukicho.",
+ "tone_profile": "Youko, reflective, brisk; a little wistful about the city and the sky.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "144",
+   "mood": "reflective, purposeful",
+   "pacing_hint": "short observation boxes; passers-by dialogue plain and casual"
+  }
+ ],
+ "invariants": [
+  "Narrator Youko; weekday afternoon (000).",
+  "The place is called 'Pub Azami' (パブあざみ); passers-by may confuse it with 'Snack Asami' (スナックアサミ, in Kabukicho). Youko says that is not it (121).",
+  "Pub Azami is in the business directory, near Yasukuni Street and reachable from here on foot; it is NOT in the by-name directory.",
+  "Youko will go on to Yasukuni Street; the map shortcuts at 133-144 are only travel choices."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The buildings' moods are really her own mood."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "パ…パ…ハ、花岡、羽田、林 = flipping through the kana pages: パ, then lands among H names",
+   "subtext": "Japanese gojuon directory: パ sits in the ハ row, so she scans a page of H surnames. English needs its own alphabetical gag (P… P… then a run of unrelated names) so it reads as a failed search."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "職業別 = business listings",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『パブ、ビストロ』 = heading 'Pubs, Bistros'",
+   "subtext": "She finds the category page for pubs and bistros."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "passer-by",
+   "addressee": "Youko",
+   "register_level": "casual, helpful",
+   "register_shift": null,
+   "idiom_or_pun": "『スナックアサミ』 vs 『パブあざみ』",
+   "subtext": "The names differ by one letter on purpose (Azami / Asami); keep the near-collision."
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "連れの人 (companion of the passer-by)",
+   "addressee": "Youko",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A man (俺); he says the pub is along Yasukuni Street and decent."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

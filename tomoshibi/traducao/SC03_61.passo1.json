@@ -1,0 +1,68 @@
+{
+ "summary": "Jinguji stands on the street of old inns in Shinjuku, in front of the Ogino Inn (day branch). Smoking boxes (no cigarette vending machine nearby; the machine he finds sells juice), surroundings, flowerpots on the wall, the inn itself, and the choice to go in.",
+ "tone_profile": "Quiet, observational, dry; a calm, slightly nostalgic street.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "wry",
+   "pacing_hint": "arrival and smoking"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0095",
+   "mood": "neutral",
+   "pacing_hint": "notebook and save"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0111",
+   "mood": "quiet",
+   "pacing_hint": "street, flowerpots, inn and the choice to go in"
+  }
+ ],
+ "invariants": [
+  "Daytime: the guests are out, so there is no one worth asking on this street.",
+  "No cigarette vending machine nearby; he finds a juice one.",
+  "Fixed series phrases: 'I lit a cigarette' and 'Out of cigarettes' (no-cigarette boxes). Smoking lines are short, wry and different from each other."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Small comic let-down: the vending machine sells juice."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A traditional inn can feel more relaxing than a fancy hotel; keep the reflective, understated tone."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Daytime hours: no guests in sight, so he should ask elsewhere."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The inn people clearly tend the flowerpots lovingly."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

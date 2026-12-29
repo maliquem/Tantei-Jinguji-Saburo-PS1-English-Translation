@@ -1,0 +1,37 @@
+{
+ "summary": "In front of Yodobashi Police Station, daytime then night: detectives work around the clock; he thinks of greeting Kuma but does not smoke here. He sees detectives through the glass, probably talking about the Nirasaki case.",
+ "tone_profile": "Quiet, nocturnal, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0048",
+   "mood": "idle",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0059",
+   "mood": "alert",
+   "pacing_hint": "surroundings, entrance"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0002: the sun is down; there is nowhere nearby to buy cigarettes.",
+  "0010: police 'white and black' blur into the dark.",
+  "0050-0051: as long as crime exists in Shinjuku, the station lights stay on.",
+  "0054: the detectives are probably discussing the Nirasaki case."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "白と黒の警察のカラー = the black-and-white colours of the police",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

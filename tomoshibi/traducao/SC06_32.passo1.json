@@ -1,0 +1,44 @@
+{
+ "summary": "Night in the Kabukicho back alleys: neon, vices, a video shop. Jinguji comments that a woman alone here is a tout, and denies interest in the video shop.",
+ "tone_profile": "Dry noir with a self-mocking joke.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0041",
+   "mood": "atmospheric",
+   "pacing_hint": "slow imagery and smoking asides"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0056",
+   "mood": "wry",
+   "pacing_hint": "short, a dry self-joke at the end"
+  }
+ ],
+ "invariants": [
+  "A woman walking alone here is almost certainly drumming up customers, not a passerby.",
+  "The video shop is an adult shop unlike ordinary video stores.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "客引き = a person who pulls customers in on the street (not a barker)",
+   "subtext": null
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He denies interest, then wonders why he even thought of it; a joke against himself"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

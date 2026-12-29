@@ -1,0 +1,83 @@
+{
+ "summary": "Hours after returning, Youko and Miki wait at the office; Jinguji is still out. Youko makes coffee, Miki turns on the radio. A news item says the police have identified a new drug and named it PCD. Youko and Miki are stunned: is this the PCD of Yuka's memo?",
+ "tone_profile": "Youko: warm, then shaken. Miki: polite, blunt, then bewildered. The radio is flat news-reader style.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "057",
+   "mood": "quiet waiting, small domestic touches",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "073",
+   "mood": "shock: the radio reveals PCD",
+   "pacing_hint": "radio read straight, then a stunned silence"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Order: this block comes before S14_13.",
+  "Radio news in 061-067 is ready in English; keep the same words in any echo. It names the drug PCD only as 'PCD' (three bare letters).",
+  "The man who died in custody is unnamed; he was a dealing suspect, an addict of an unknown substance, and died of withdrawal.",
+  "Youko's office has no TV, only newspaper and radio (035).",
+  "The serial disappearances (連続失踪事件) were mentioned by Kumano; Youko wonders if they connect to Yuka's.",
+  "Target and item names fixed (Miki, Desk, Bookshelf, Radio, Call)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki's smiles have been rare since Youko met her."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite with sass",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I do check the news these days' is a mild defense. Youko replies 'Pardon me' (025), teasing."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "連続失踪事件 = Serial Disappearances",
+   "subtext": "Youko wonders about a link to Yuka's case."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She hands over the coffee while listening."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "reaction",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A gasp."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She can only ask whether the memo's PCD is this drug; no conclusions."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,129 @@
+{
+ "summary": "Evening at Bar Kasumi with Kasumi and Manami: cigarettes from behind the counter, teasing about Manami as a 'pro', Kasumi's cooking, Manami's cooking test (a nikujaga or sweet-and-sour pork that looks awful), plus exits. Jinguji tells a kind white lie about Manami's cooking in one branch; most of the block is already translated.",
+ "tone_profile": "Warm banter: Manami loud and teasing, Kasumi gentle and slightly shy, Jinguji dry and indulgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "cosy welcome, teasing",
+   "pacing_hint": "short quips"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0214",
+   "mood": "gentle, playful",
+   "pacing_hint": "relaxed back-and-forth with small silences"
+  },
+  {
+   "start_line_id": "0296",
+   "end_line_id": "0377",
+   "mood": "comic dread, then relief and a secret",
+   "pacing_hint": "long pauses, a gasp at 0309, a dry aside at 0330"
+  },
+  {
+   "start_line_id": "0378",
+   "end_line_id": "0902",
+   "mood": "easy, wrapping up",
+   "pacing_hint": "short lines"
+  }
+ ],
+ "invariants": [
+  "Manami says plain 'Jinguji'; Kasumi says 'Mr. Jinguji'; Jinguji calls them Manami and Kasumi.",
+  "The kind lie: Jinguji eats Manami's dish and declares it good; Kasumi later asks quietly whether it was really good (0321-0323), and Jinguji's narration says the truth stays in his heart (0330, 0377). Do not state in the English that the food was bad or that he lied; keep the question open exactly as the Japanese does.",
+  "Manami's headband remark: a headband would suit him; the job he pictured was comic. Keep it silly, no specific job.",
+  "All ⇒ lines are fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0038",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一応プロ = a pro, at least technically",
+   "subtext": "Half-proud, half-joking about being fast at fetching his cigarettes."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent beat, then a stifled laugh at 0040; Manami catches him laughing."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "立派なプロ = a genuine pro, said with a straight face",
+   "subtext": "Praise that is actually a tease; Manami senses it (0045: something about that snags)."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Kasumi (staring at Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi was silently looking at him; she covers with 'nothing'. A hint of affection, no more."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "はちまき = hachimaki, the cloth headband of ramen cooks and festival workers",
+   "subtext": "The mental picture is a shopkeeper type; 'headband' is enough."
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It looks bad, but it tastes great': the dish on the plate is an unfamiliar lump."
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "肉塊 = lump of meat",
+   "subtext": "In the other branch (0353) it is 肉らしきもの, 'something that looked like meat'."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "それならいいんですけれど = if that's so, then fine",
+   "subtext": "Polite doubt: she suspects he was being kind. Manami does not catch on (0325)."
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "casual with sister",
+   "register_shift": "Kasumi turns to Jinguji with 'ね、神宮寺さん？' as a plea",
+   "idiom_or_pun": null,
+   "subtext": "She covers for the whispered exchange."
+  },
+  {
+   "line_id": "0330",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The truth stays with him; keep it vague."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

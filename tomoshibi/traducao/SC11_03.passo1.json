@@ -1,0 +1,144 @@
+{
+ "summary": "At the trailhead. Everyone walks with the four climbers (Jinguji, Youko, Alfred, Masataka) so that Charlotte's follow-up team knows the way. The group is silent. Look and talk with each person: the standing exchange of goodbyes (shared between boxes), Alfred, Charlotte, Fritz, Tess, Masataka, Shouka, Youko. At the end the four set off up the path. Non-linear.",
+ "tone_profile": "Taut, quiet, ceremonial. Short plain sentences; Jinguji dry but moved; friends say little. Tess growls a warning; Charlotte worried and brisk; Shouka grateful and pale.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "tense, silent",
+   "pacing_hint": "the walk, smoke lines"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0030",
+   "mood": "neutral then resolved",
+   "pacing_hint": "menus; look at the mountain; set off"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0123",
+   "mood": "grave, warm",
+   "pacing_hint": "goodbyes shared by many boxes; individual looks and short private lines"
+  }
+ ],
+ "invariants": [
+  "The four who climb: Jinguji, Youko, Alfred, Masataka. Those who stay: Charlotte, Fritz, Shouka and Tess. Charlotte and Tess will follow with the later team (後続隊) and hurry after them.",
+  "Charlotte: spring mountains are far more dangerous than they look; her father (Alfred) is with them so they should be fine; take care.",
+  "Fritz promises to look after Shouka; Masataka tells him to; Masataka says he must see Iwatani's feelings and actions through to the end.",
+  "The standing goodbye exchange is shared across boxes (=): keep identical wording in each.",
+  "Alfred: 'now it really begins'; Jinguji: the time limit is closing in.",
+  "Youko hopes Mutsumi is safe and does not want any more victims.",
+  "The path leads to the Fulkian border, as Sebastian said."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "everyone",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Charlotte's follow-up team's route check is part of the reason they all come along"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ようだ = he realizes he is tense, said wryly",
+   "subtext": "Not 'seems': he notes it about himself"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He had said' = Sebastian said the trail leads to the Fulkian border"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "全ての核心 = the heart of everything (the core of the whole case)",
+   "subtext": null
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "casual, man to man",
+   "register_shift": null,
+   "idiom_or_pun": "タイムリミット = time limit (loanword)",
+   "subtext": "Mutsumi's life, not a general deadline"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Youko",
+   "addressee": "Shouka",
+   "register_level": "casual, big-sisterly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is calm and reassuring"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Let's go' is a decision, not a suggestion; the moment of starting"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: his face shows conflict: eager to see Iwatani and afraid to"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "earnest, casual",
+   "register_shift": null,
+   "idiom_or_pun": "見届ける = see it through to the end",
+   "subtext": "He must witness all of it: Iwatani's feelings and what he is doing"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, grateful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She insisted on being brought along; the thanks are for letting her come this far"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decided earlier to respect Youko's wish to come; he is uneasy but accepts"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ready English '…I suppose you're right.' is weak for a warm agreement; it can read as reluctant"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

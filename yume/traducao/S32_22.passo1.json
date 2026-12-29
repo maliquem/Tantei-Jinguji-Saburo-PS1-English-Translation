@@ -1,0 +1,46 @@
+{
+ "summary": "In front of Alta in Shinjuku: the screen and the crowd; the bleak view of the city. Jinguji decides he has to go back to the office for the Mini and the rest.",
+ "tone_profile": "Jinguji narrating: weary, wistful and restless.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "047",
+   "mood": "weary, restless",
+   "pacing_hint": "looking at the screen and the crowd; hub at the end"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "He needs to fetch the Mini (Mini Cooper) from the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "はかないものだ = ephemeral",
+   "subtext": "The screen nobody watches is as short-lived as the ads."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『昔』 in quote marks = tomorrow's ad is already 'old'",
+   "subtext": null
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "虫が好かん = they rub me the wrong way",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

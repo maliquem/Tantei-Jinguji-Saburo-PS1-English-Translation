@@ -1,0 +1,174 @@
+{
+ "summary": "Yono searches the vast coin-locker room at Narita Airport for locker #5307 matching Ikegami's key, weaving past travelers, an attendant, out-of-order lockers, and decoy #5370 until he finds #5307.",
+ "tone_profile": "Earnest, observant Yono narration ('boku', polite/gentle internal phrasing like 'いいのだけど', calls him 'Ikegami-san'). Steady, slightly weary scanning of endless numbered rows, with a brief false hope at decoy #5370 and quiet anticipation at #5307.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "observant, mildly wry",
+   "pacing_hint": "entry goal (#5307) and brief glimpses of travelers and locker attendant"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "054",
+   "mood": "methodical, growing eye strain, then closing in",
+   "pacing_hint": "row-by-row numerical navigation from 5600s down to 5290s"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "056",
+   "mood": "relieved, expectant",
+   "pacing_hint": "finding the real #5307 and thinking of what Ikegami left"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "069",
+   "mood": "searching, fake-out frustration",
+   "pacing_hint": "remaining rows (5310s-5260s) and the #5370 misread decoy"
+  }
+ ],
+ "invariants": [
+  "CRITICAL: Narrator is Yono (僕), NOT Jinguji—correcting the source metadata note. Box 055 explicitly uses '僕は', box 056 uses '池上さん' (Yono's address for his late boss), and S12_02 is narrated by Yono.",
+  "Key number is 5307 (５３０７). Decoy locker number in 066-069 is 5370 (５３７０): in 066 he initially misreads it as 5307 before realizing the digits are swapped.",
+  "Preserve all locker row numbers and ranges exactly: 5640s, 5650-5659, 5660s (10 lockers per vertical column), 5670s, 5680s, 5690s (highest in the room), 5580s, 5590s, 5600s, 5620s, 5630s, 5520s, 5530-5539, 5540s, 5550s, 5560s, 5570s, 5460s, 5480s, 5490s, 5500s (about 200 away), 5510s, ~5400 (dirty unreadable plate), 5410s, 5420s, 5430s, 5440-5449, 5450s, 5330s, 5340s, 5350s, 5360s, 5270s, 5280s, 5290s (adjacent row), 5310s (adjacent row), 5320s (20 off), 5210s, 5220s (text states '70 off'—keep 70), 5240-5259 (keep exact range), 5250s, 5260s.",
+  "Locked term: 池上 = Ikegami (no -san in English). Fix original JP typo in 047 ('ナンバーとが' -> 'the key number is')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "a traveler nearby",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "subject omitted; observing a traveler with large bags"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "speaker: the traveler from 003",
+   "addressee": "himself",
+   "register_level": "casual masculine",
+   "register_shift": null,
+   "idiom_or_pun": "まいったなあ = oh man / what a pain",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "I (Yono) and the locker attendant (006)",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mutual polite nod"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "speaker: another locker-hunter",
+   "addressee": "himself",
+   "register_level": "muttered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "muttering his own locker number 5553"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "speaker: an older man (012)",
+   "addressee": "none (effort grunt)",
+   "register_level": "exertion",
+   "register_shift": null,
+   "idiom_or_pun": "ふんっ、よっ！ = hmph, ugh!",
+   "subtext": "shoving oversized luggage into a locker"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Yono thinking about the older man",
+   "addressee": "himself",
+   "register_level": "gentle/plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "polite understatement that it won't fit"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "this row (5500s) vs key 5307",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "about 200 lockers away"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "key number",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ナンバーとが = JP typo for ナンバーが",
+   "subtext": null
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "a locker/bank with an 'Out of Order / Do Not Use' sign",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "使用禁止 = Do Not Use / Out of Service",
+   "subtext": null
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "I (Yono: '僕は')",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "relief",
+   "idiom_or_pun": null,
+   "subtext": "explicit 'boku' confirms Yono is the narrator"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "something Ikegami ('池上さん') left behind",
+   "addressee": "himself",
+   "register_level": "earnest, emotional",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono refers to his late mentor with respect; keep 'Ikegami' without -san per glossary"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "5220s vs 5307",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "keep '70' as written in the original"
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Yono hoping",
+   "addressee": "himself",
+   "register_level": "gentle ('いいのだけど')",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mildly worried his target locker might be broken too"
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Yono misreading decoy #5370 as #5307",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "false relief",
+   "idiom_or_pun": null,
+   "subtext": "must match 5307 here so the twist in 068 lands"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Yono realizing his mistake",
+   "addressee": "himself",
+   "register_level": "deflated",
+   "register_shift": "disappointment",
+   "idiom_or_pun": null,
+   "subtext": "swapped digits: 5370 instead of 5307"
+  }
+ ],
+ "model_used": "gemini-helium-high"
+}

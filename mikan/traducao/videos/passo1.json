@@ -1,0 +1,363 @@
+{
+ "MOV_02": {
+  "cena_antes": "S03_10 (Youko narra, no fim: ouve a briga na saída da passagem subterrânea, vê um idoso maltratado por jovens, 'Eu é que tenho de impedir' e depois ouve atrás de si 'Hey, hey. What's all the fuss?' e grita 'Boss!'). O vídeo é a continuação: Jinguji chega e enfrenta os rapazes.",
+  "cena_depois": "S03_11 (Youko volta à passagem; o idoso aparece, 'yesterday's old man... treated properly'; Maeda agradece a Jinguji por ter ajudado 'my people', S03_11.027).",
+  "summary": "Na saída da passagem subterrânea de Shinjuku, dois ou três rapazes (um de moletom amarelo, um de verde) insultam e agridem um morador de rua idoso deitado numa esteira. Youko (mulher de chapéu bege, só aparece, não fala) está a ponto de intervir quando Jinguji chega. Ele manda parar, os rapazes o chamam de tio, ele responde seco e brinca com isso, a briga começa e um policial interrompe.",
+  "tone_profile": "Rua, cena curta de ação. Rapazes: grosseiros, gíria de brigão de rua, covardes contra um velho. Jinguji: calmo, seco, ironia de homem que não se leva a sério; sem discurso. Policial: autoridade comum, grito.",
+  "narrator": "Nenhum no vídeo. A cena em volta é narrada por Youko (S03), mas aqui só há diálogo.",
+  "beats": [
+   {"de": 0.55, "ate": 5.16, "mood": "humilhação do velho", "intencao": "Os rapazes xingam o morador de rua: lixo, fedido, sujo. Não é briga entre iguais."},
+   {"de": 5.82, "ate": 13.46, "mood": "freio calmo", "intencao": "Jinguji entra sem gritar e põe limite. Quando o rapaz berra 'quem é você', ele recusa ser tratado por moleques."},
+   {"de": 17.64, "ate": 22.28, "mood": "provocação e piada", "intencao": "Os rapazes decidem enfrentá-lo e o chamam de tio. Jinguji devolve com piada seca (pede que o chamem de 'rapaz/irmão mais velho'), fechando a conversa e abrindo a briga."},
+   {"de": 28.14, "ate": 29.52, "mood": "corte", "intencao": "Um policial grita; a briga acaba antes de qualquer desfecho."}
+  ],
+  "invariants": [
+   "A vítima é o idoso morador de rua. NÃO é o Maeda: em S03_11 Maeda é outro homem (quase 2 m) e o idoso aparece à parte ('yesterday's old man').",
+   "Jinguji conhece Maeda e Youko procura Maeda (por causa do caso Sakai), mas nada disso é dito no vídeo. Não acrescentar nomes.",
+   "Jinguji não se apresenta nem diz que é detetive.",
+   "Não há desfecho: o policial interrompe, ninguém é preso nem fala de ferimento (o jogo depois diz que o idoso foi tratado).",
+   "Rapazes sem nome, sem idade; só 'rapaz' (若者)."
+  ],
+  "cjk_notes": [
+   {"inicio": 0.55, "resolved_subject": "rapaz(es)", "addressee": "idoso morador de rua (deitado na esteira)", "idiom_or_pun": "ゴミじじい = 'velho lixo'; おいぼれ = velho decrépito. Gíria de moleque, ofensa pura.", "subtext": "Assédio a morador de rua: cheiro e sujeira como desculpa. O texto não dá motivo além de crueldade.", "eco": "S03_10.039: 'A few young men are hurting an older man!' (Youko). S03_11.027 Maeda: 'Please tell Mr. Jinguji how grateful I am for the help he gave my people.'"},
+   {"inicio": 1.7, "resolved_subject": "rapaz (talvez outro rapaz; a fonte junta os dois trechos sob 'rapaz')", "addressee": "idoso", "idiom_or_pun": "くせえ / きたねえ (ス)ラング vulgar para 'fede / é imundo'.", "subtext": "Os dois insultos seguem a mesma linha; pode ser um só falante em fala contínua.", "eco": null},
+   {"inicio": 5.82, "resolved_subject": "Jinguji", "addressee": "os rapazes", "idiom_or_pun": null, "subtext": "'Pare por aqui': comando calmo de adulto, sem ameaça explícita. Ele já ouviu o suficiente.", "eco": "S03_10.016: 'Hey, hey. What's all the fuss?' (ele chegou dizendo isso)."},
+   {"inicio": 9.98, "resolved_subject": "Jinguji", "addressee": "o rapaz que disse 'てめえ'", "idiom_or_pun": "てめえ呼ばわり = ser chamado de 'seu desgraçado/você'. 筋合いはない = 'não tenho por que aceitar' (falta de direito).", "subtext": "Dá lição de educação: criança que mal chegou à idade adulta não tem o direito de falar assim com ele. Chama-os de 'crianças' (子供) de propósito: rebaixa e provoca.", "eco": null},
+   {"inicio": 17.64, "resolved_subject": "rapaz", "addressee": "os companheiros (fala sobre Jinguji, na frente dele)", "idiom_or_pun": "おっさん = 'tio / coroa', pejorativo de homem de meia-idade.", "subtext": "Desprezo: um velho querendo brigar com eles. Prepara a piada de Jinguji.", "eco": null},
+   {"inicio": 20.16, "resolved_subject": "Jinguji", "addressee": "os rapazes", "idiom_or_pun": "Piada seca: おっさん (tio velho) x お兄さん (rapaz / irmão mais velho, tratamento de cortesia para homem mais novo). 'Pelo menos me chame de お兄さん.' O '(おい、)' do início é incerto na transcrição.", "subtext": "Humor autodepreciativo de Jinguji (ele sabe que não é mais jovem) e, ao mesmo tempo, descaso: a briga que vem vale uma piada. Voz de narração dele: seco, sem se gabar.", "eco": "O jogo traduz お兄さん como 'young man' em S11_06.013 'This young man did so much for me.', S11_06.039 'Didn't I tell you, young man,' e S14_06.006 'Hey, young man, come on!'; só o aliciador usa 'pal' (S04_11.047)."},
+   {"inicio": 28.14, "resolved_subject": "policial", "addressee": "todos", "idiom_or_pun": null, "subtext": "Grito de patrulheiro que chega ao barulho. Corta a briga. Não é Kumano.", "eco": null}
+  ],
+  "duvidas_de_transcricao": [
+   "As duas primeiras falas de 'rapaz' (0.55 e 1.7) podem ser de falantes diferentes.",
+   "'(おい、)' antes de 'せめてお兄さんって言えよ' é palpite do reconhecimento de fala; pode não existir.",
+   "O número de rapazes varia entre 2 e 3 nos quadros; a fonte só tem 'rapaz'."
+  ]
+ },
+ "MOV_03": {
+  "cena_antes": "S13_02 (Kumano conta a Jinguji que um estrangeiro morreu doente num apartamento de Ueno, que um dos colegas de quarto é Yan Rauglo e que Yan provavelmente será deportado. Última frase: 'We started walking again, and somewhere along the way our pace had turned into a run.').",
+  "cena_depois": "S13_03 ('I left Yodobashi Police Station and wandered around Shinjuku, thinking about Yan.'; 'This country's prosperity hadn't been won by Japanese hands alone.').",
+  "summary": "Na delegacia de Yodobashi, Jinguji encontra Yan (preso, em sala de interrogatório). Yan, em lágrimas, conta que o amigo morreu: achou que era resfriado, o amigo era forte no país dele; ele jura que a fábrica matou o amigo e ninguém acredita; quer voltar para casa; o Japão é frio. Um policial leva Yan, Jinguji pede desculpas. Fora da sala, Kumano, em tom grave, diz que talvez o Japão esteja errado: estrangeiros pagam caro para vir e a lei e as pessoas daqui são duras demais.",
+  "tone_profile": "Triste, contido, sem melodrama. Yan: inglês simples e completo (regra dela), frases curtas, dignidade; não é choro cômico. Jinguji: poucas palavras, culpado. Kumano: grave e paternal; aqui sem a pose cômica de sempre.",
+  "narrator": "Nenhum no vídeo (a cena em volta é narrada por Jinguji, S13). Kumano fecha o vídeo falando a Jinguji.",
+  "beats": [
+   {"de": 4.96, "ate": 19.72, "mood": "luto de amigo", "intencao": "Yan dá a notícia e conta como foi: parecia gripe, o amigo era saudável no país dele. Jinguji pergunta com carinho."},
+   {"de": 23.04, "ate": 36.18, "mood": "desamparo", "intencao": "Yan diz que culpou a fábrica e ninguém aqui acredita; quer ir para casa; o Japão é frio."},
+   {"de": 38.24, "ate": 43.1, "mood": "separação", "intencao": "O policial leva Yan. Jinguji só consegue pedir desculpas."},
+   {"de": 46.16, "ate": 61.68, "mood": "reflexão grave de Kumano", "intencao": "Kumano admite que o Japão talvez erre: eles pagam alto, a lei e as pessoas são duras. É o único comentário político do vídeo; vem do policial, não do detetive."}
+  ],
+  "invariants": [
+   "Yan é do país Murson, mora em Ueno com dois compatriotas, é amigo e colega de barco de Sorada; trabalhou na Asahi Industries (S13_02.025). Entrou ilegalmente; será provavelmente deportado.",
+   "O amigo que morreu é o homem doente do apartamento (S09_08.031: 'coughing without letup'), morto de câncer de pulmão segundo a autópsia (S13_02.033); não há causa suspeita no laudo. Yan acusa 'a fábrica' (a fábrica grande onde o amigo trabalhava, ver eco). O vídeo não diz qual fábrica; manter 'that factory'.",
+   "Jinguji NÃO sabia da morte antes de Kumano contar (S13_02); aqui Yan fala sobre o amigo como se Jinguji já soubesse que algo houve ('Jinguji, friend died').",
+   "Yan chama Jinguji de Mr. Jinguji; Jinguji chama Yan só de Yan; Kumano fala de si como 'ワシ'.",
+   "Kumano está do lado de Yan por dentro mas não pode fazer nada: é policial. Nada de acusar o governo; ele diz 'talvez'.",
+   "Não adiantar a conclusão do caso (a fábrica é uma planta de resíduos da Mitsubeni com solo cancerígeno, só revelada em S24_20)."
+  ],
+  "cjk_notes": [
+   {"inicio": 4.96, "resolved_subject": "Yan", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": "Yan fala 'Jinguji-san' e 'friend dead'. Dá a notícia primeiro, explica depois. Voz de choro contido.", "eco": "S13_02.035-.037 (Kumano): 'The foreigners who lived with him. Their friend was suffering, and they couldn't do anything for him, so they just left him there. / They had no insurance.'"},
+   {"inicio": 9.0, "resolved_subject": "Jinguji", "addressee": "Yan", "idiom_or_pun": "一体 = 'what on earth'.", "subtext": "Pergunta com delicadeza, sem interrogar. Ele já ouviu de Kumano e quer ouvir de Yan.", "eco": "S13_02.028 'What on earth is it?' (a mesma fórmula de 一体)."},
+   {"inicio": 13.8, "resolved_subject": "Yan (sobre o amigo morto)", "addressee": "Jinguji", "idiom_or_pun": "'はじめ、風邪だと思いました' = 'no começo achei que era resfriado'. 国 = o país natal dele (Murson).", "subtext": "O homem era forte e saudável 'lá': o adoecimento começou no Japão, depois do trabalho na fábrica. É a tese de Yan, sem prova. Não afirmar que a fábrica matou.", "eco": "S09_08.063 Jinguji: 'A cold? You don't look well…'; S09_08.064 Yan: 'He work in cold place. Not used to.'; S09_08.031: 'There was a third man in the back, but he was ill. He lay under his futon, coughing without letup.' O mesmo homem, a mesma 'gripe'."},
+   {"inicio": 23.04, "resolved_subject": "Yan", "addressee": "Jinguji (e, por trás, os policiais)", "idiom_or_pun": "'あの工場が友達殺したと言っているのに' = 'eu estou dizendo que aquela fábrica matou meu amigo, e (ninguém ouve)'. 'に' final: queixa que fica no ar.", "subtext": "Yan já tentou convencer a polícia e não foi ouvido. A acusação dele, vista pelo jogador de fora, é a primeira pista da planta de resíduos (S09_08.053 'big factory', S14_04, S24_20).", "eco": "S09_08.053 Yan: 'Work in big factory.'; S14_04.028 'Mitsubeni Industrial Waste Treatment Facility'; S24_20.006: 'the incidence of cancer is estimated to exceed 200 times the normal rate.'"},
+   {"inicio": 30.3, "resolved_subject": "Yan", "addressee": "Jinguji", "idiom_or_pun": "ここの人 = 'as pessoas daqui' (japoneses), não 'o povo de Ueno'.", "subtext": "Ninguém acredita nele. É fala curta e solta, entre pausas.", "eco": null},
+   {"inicio": 34.22, "resolved_subject": "Yan", "addressee": "Jinguji", "idiom_or_pun": "'日本は冷たいです' = 'Japão é frio (de coração)'. 冷たい é a mesma palavra que o jogo usa para a cidade de Shinjuku.", "subtext": "Desabafo de quem será deportado e perdeu o amigo. Não é raiva, é cansaço. Não confundir com ódio.", "eco": "S03_12.026 Sakai (marido morreu sem-teto em Shinjuku): 'You didn't have to put up with being all alone in a cold city like this…'; S03_09.021 Youko: 'I feel the coldness of this tide of people all over again…'. Contraste: S24_15.033 'there were others, like Yan, who were grateful to the Okayasu-gumi for bringing them to Japan.'"},
+   {"inicio": 38.24, "resolved_subject": "policial", "addressee": "Yan", "idiom_or_pun": null, "subtext": "Ordem curta, sem brutalidade. Quem tira Yan da sala.", "eco": null},
+   {"inicio": 41.6, "resolved_subject": "Jinguji", "addressee": "Yan", "idiom_or_pun": "すまない = 'sinto muito' (forma masculina de pedir perdão).", "subtext": "Pede desculpas por não poder fazer nada. Prepara a narração da cena seguinte.", "eco": "S13_04.036: 'Yan had begged me for help. And I hadn't been able to do a thing.'; S13_04.001: 'Yan's anguished cry still rang in my head.'"},
+   {"inicio": 46.16, "resolved_subject": "Kumano", "addressee": "Jinguji", "idiom_or_pun": "'わしらは、日本は間違っておるのかもしれん' sai truncado: sentido provável 'nós, o Japão, talvez estejamos errados'. おる/ん = fala de velho (ワシ).", "subtext": "Um policial dizendo que o próprio país pode estar errado: peso. Voz baixa, sem bravata. Não vira discurso contra a polícia.", "eco": "S13_03.002 (narração de Jinguji logo em seguida): 'This country's prosperity hadn't been won by Japanese hands alone.'; S13_03.004: 'And what could we do for them…?'"},
+   {"inicio": 49.88, "resolved_subject": "Kumano", "addressee": "Jinguji", "idiom_or_pun": "'高い代償を払って' = pagando um preço alto (dinheiro de corretor, dívidas, família).", "subtext": "Refere-se às dívidas da viagem clandestina (corretor yakuza).", "eco": "S06_16.046 Yan: 'To come to Japan, it costs much money. I have big debt.'; S09_08.045: 'Much debt. Among us, nobody without debt.'"},
+   {"inicio": 55.66, "resolved_subject": "Kumano", "addressee": "Jinguji", "idiom_or_pun": "'法律も人間も' = a lei e também as pessoas.", "subtext": "Fecha com pergunta retórica ('んじゃないのかな'): ele pensa, não ordena.", "eco": "S13_02.037: 'And having entered illegally, they couldn't go to a doctor, however much money they had, I suppose.'"}
+  ],
+  "duvidas_de_transcricao": [
+   "46.16 'わしらは、日本は間違っておるのかもしれん' é estranho: talvez 'わしら、日本は…' (pausa) ou 'わしらの日本は…'.",
+   "13.8 'はじめ、風邪だと思いました': sujeito é Yan, e a fala continua em '彼、国ではとても健康な男だった' (passado: o amigo era saudável).",
+   "Os blocos 23.04 a 36.18 são três legendas curtas seguidas; a fonte as separa por silêncio, não por frase."
+  ]
+ },
+ "MOV_04": {
+  "cena_antes": "S20_07 (Kumano entrega a Jinguji o relatório com o atestado de óbito de Kazuya Imakura e pergunta 'Would you care to see him?'; Jinguji acena que sim). O vídeo é a visita ao necrotério.",
+  "cena_depois": "S20_08 (escritório, noite, Youko 'It isn't your fault, Boss') ou S20_09 (manhã seguinte: Jinguji conta aos outros o que há na fita; Yono pergunta 'Did Mr. Imakura have a family?' e ele responde 'They should be at Yodobashi Police Station by now, seeing him.'). A fita só é citada em S20_09, depois deste vídeo.",
+  "summary": "No necrotério de Yodobashi, Kumano diz que a perícia acabou e a família vem buscar o corpo amanhã. Jinguji pede um minuto sozinho e chama Imakura. Kumano lista os pertences do morto: tudo de detetive de romance (caderno, câmera, o mesmo cigarro de Jinguji, gravador). O gravador está ligado: Imakura narra, como detetive de ficção, que mais um paciente foi sondado para uma cirurgia e que o homem foi 'a Toua'. Imagem de gravação e de sirene: Jinguji grita ao motorista para ir mais rápido, Imakura diz que o seguiam, que foi descoberto, e termina dizendo que não conseguiu ser como Jinguji. Jinguji fica sozinho com o que ouviu.",
+  "tone_profile": "Luto. Kumano grave e delicado, frases lentas. Jinguji: poucas palavras, sentimento reprimido (mesma voz da narração S20_01-06: oco, culpado). Imakura na fita: entusiasmo infantil de fã de romance policial, a coisa mais cruel do vídeo.",
+  "narrator": "Nenhum. Imakura fala de uma fita e (no trecho final) de uma lembrança ou fantasia; Jinguji reage.",
+  "beats": [
+   {"de": 8.5, "ate": 22.8, "mood": "protocolo e despedida", "intencao": "Kumano informa; Jinguji pede um último momento e chama o morto pelo nome."},
+   {"de": 24.6, "ate": 40.54, "mood": "ternura triste", "intencao": "Kumano mostra os pertences e conta que Imakura queria ser detetive como Jinguji."},
+   {"de": 41.2, "ate": 54.36, "mood": "voz do morto", "intencao": "O gravador toca: Imakura narra a investigação dele, sem saber que é a última. Jinguji, em reconstrução ou lembrança, manda o motorista correr."},
+   {"de": 54.8, "ate": 63.5, "mood": "agonia", "intencao": "Imakura sangrando (cena imaginada ou lembrada): perseguido, descoberto, pede desculpas por não ser Jinguji. Jinguji manda que pare de falar."},
+   {"de": 87.1, "ate": 91.2, "mood": "eco final", "intencao": "Jinguji sozinho repete para si que um jovem queria ser detetive."}
+  ],
+  "invariants": [
+   "Imakura (Kazuya) é do Instituto Nacional de Transplante de Órgãos, fã de romance policial (Holmes, Poirot, Kindaichi), educado e nervoso; morreu atropelado por carro que fugiu, a caminho do escritório de Jinguji (S20_07).",
+   "A fita contém só estas palavras-chave: que 'mais um paciente foi sondado para operar' e que o homem foi 'à Toua'. O sujeito de 'ofereceu' NÃO está dito: em S20_09.090-.094 Yono pergunta se foi a Toua que ofereceu e Jinguji responde que não, que quem leva a proposta é a Okayasu-gumi. Manter o sujeito vago.",
+   "Imakura foi seguido e percebeu ('尾行、気づかれ…'): é o que faz a morte parecer assassinato. Não dizer quem o seguia.",
+   "Jinguji não estava no acidente (Kumano diz que os detalhes ainda são desconhecidos); a troca 'Driver, hurry!' / 'Enough, don't talk' é lembrança ou fantasia dele, ou reconstituição do vídeo. Não afirmar que ele estava lá.",
+   "A família chega 'amanhã' (S20_09 mostra isso 'agora', na manhã seguinte).",
+   "O cigarro 'igual ao seu' é o Marlboro de Jinguji. Imakura já tinha dado a ele um maço inteiro (S15_03.055)."
+  ],
+  "cjk_notes": [
+   {"inicio": 8.5, "resolved_subject": "Kumano", "addressee": "Jinguji", "idiom_or_pun": "'引き取りに来る' = vem retirar (o corpo).", "subtext": "Informa o tempo que Jinguji tem: hoje é a última noite do corpo ali. Kumano deixa a decisão de ficar a ele.", "eco": "S20_09.087: 'They should be at Yodobashi Police Station by now, seeing him.'"},
+   {"inicio": 13.7, "resolved_subject": "Jinguji", "addressee": "Kumano", "idiom_or_pun": "'最後にいいですか' = 'posso (ficar com ele) um último instante?'. Fala polida: ele usa です/ます com Kumano.", "subtext": "Pede para ficar a sós com o morto. Pedido de luto.", "eco": "Jinguji com Kumano é polido, bare names só com amigos: S13_01.023 'What is it, Kuma?'"},
+   {"inicio": 22.1, "resolved_subject": "Jinguji", "addressee": "Imakura (morto)", "idiom_or_pun": null, "subtext": "Só o nome, baixo. Sem 'senhor'.", "eco": "S20_05.013: 'He'd idolized detectives, and he had gladly helped with my investigation.'; S20_09.068: 'I'd only met him a handful of times, but he was a hard man to dislike.'"},
+   {"inicio": 24.6, "resolved_subject": "Kumano", "addressee": "Jinguji", "idiom_or_pun": "'小説の探偵が持つようなもの' = coisas que um detetive de romance carregaria (cliché de gênero). O tom é afeto, não deboche.", "subtext": "Kumano percebe que Imakura imitava Jinguji. O comentário é a homenagem a um rapaz que queria ser como ele.", "eco": "S15_02.048 Imakura: 'I'll have you know I read a lot of detective novels. Holmes, Poirot, Kindaichi… They're so cool!'"},
+   {"inicio": 34.14, "resolved_subject": "Kumano", "addressee": "Jinguji", "idiom_or_pun": "'君と同じ銘柄' = a mesma marca (Marlboro).", "subtext": "O cigarro igual ao dele é o detalhe que dói em Jinguji. Aqui só se fala 'a mesma marca'; Marlboro é a marca dele em todo o jogo.", "eco": "S15_03.055: 'Imakura gave me a whole pack.'; S06_08.040: 'it didn't stock my brand, Marlboro.'"},
+   {"inicio": 41.2, "resolved_subject": "Jinguji", "addressee": "Kumano", "idiom_or_pun": null, "subtext": "Surpresa seca: gravador como prova.", "eco": null},
+   {"inicio": 42.8, "resolved_subject": "Imakura (na fita)", "addressee": "ele mesmo (testa o gravador)", "idiom_or_pun": "'スイッチは入れたよ' = 'liguei o interruptor'. Fala de personagem de filme: ele se dirige ao gravador como se fosse o assistente.", "subtext": "Imakura brinca de detetive: o tom é o mesmo de S15_02, entusiasmado e infantil.", "eco": null},
+   {"inicio": 45.34, "resolved_subject": "Imakura (na fita)", "addressee": "gravador / ninguém", "idiom_or_pun": "'また一人' = mais um (já houve outros). '持ちかけた' = propôs / sondou (sem sujeito expresso).", "subtext": "Frase interrompida (……): é o relato do que viu naquela noite, sem sujeito. Mantém ambiguidade sobre quem sondou o paciente.", "eco": "S20_09.047 (Jinguji repete a fita): '‘A patient was offered surgery.’ ‘At Toua…’'; S20_09.090 Yono: 'When he said a patient was offered surgery, does that mean ‘Toua offered the surgery’?'; S18_13.068: 'A man who looked like a yakuza seems to have pitched it to him there.'"},
+   {"inicio": 50.76, "resolved_subject": "Imakura (na fita)", "addressee": "gravador", "idiom_or_pun": "'男は……東亜に……' = 'o homem ... (entrou / foi) à Toua'; verbo cortado.", "subtext": "O homem seguido foi ao Hospital Geral Toua. É a pista que leva a Toua. Imakura ainda não sabe que será a última frase útil dele.", "eco": "S20_09.047: '‘At Toua…’'; S20_10.001: 'The name Imakura left behind had brought us here.'"},
+   {"inicio": 53.1, "resolved_subject": "Jinguji", "addressee": "motorista (de táxi ou de patrulha)", "idiom_or_pun": null, "subtext": "Reconstrução ou lembrança: ele corre para o lugar do acidente. Grito, sem polidez.", "eco": "S20_06.003: 'If it was tied to this case, then in a way I had killed him, hadn't I?'"},
+   {"inicio": 54.8, "resolved_subject": "Imakura", "addressee": "Jinguji", "idiom_or_pun": "'尾行、気づかれ……' = 'me seguiam / a perseguição, fui notado'; frase truncada. Jargão de romance policial (tailing).", "subtext": "Imakura estava seguindo alguém e foi descoberto; é o que fez o carro atropelá-lo. Fala em respiração quebrada.", "eco": "S20_07.003: 'He was apparently struck on his way to your office.'"},
+   {"inicio": 56.86, "resolved_subject": "Jinguji", "addressee": "Imakura", "idiom_or_pun": "もういい、喋るな = 'chega, não fale (poupe força)'.", "subtext": "Cuidado, não grosseria.", "eco": null},
+   {"inicio": 59.3, "resolved_subject": "Imakura", "addressee": "Jinguji", "idiom_or_pun": "'神宮寺さんには、なれない……か……' = 'eu não consegui ser como o senhor Jinguji, afinal'.", "subtext": "Última frase: ele admite que não será detetive e que quis ser Jinguji. É o centro emocional do vídeo.", "eco": "S20_05.013: 'He'd idolized detectives…'"},
+   {"inicio": 87.1, "resolved_subject": "Jinguji", "addressee": "ele mesmo", "idiom_or_pun": "'探偵が憧れ、か' provavelmente '探偵に憧れ、か' = 'idolatrar detetives, então'. Ver dúvidas.", "subtext": "Murmura sozinho. Ironia e culpa: ele é o detetive que um rapaz queria imitar e que o deixou morrer.", "eco": "S20_08.026: 'Damn it! Some detective!'"}
+  ],
+  "duvidas_de_transcricao": [
+   "87.1 '探偵が憧れ、か……': quase certo que é '探偵に憧れ、か' (eco de Kumano 'は君のような探偵に憧れていた'). Se for 'が', o sentido seria 'um detetive como objeto de admiração'. Recomendo a leitura com 'に'.",
+   "54.8 e 59.3 vêm rotulados '今倉' (não '(テープ)'): são rememoração ou fantasia, fora da fita. Quem traduz deve deixar claro só pelo tom, sem narração.",
+   "53.1 e 56.86 são falas de Jinguji ligadas à cena imaginada; Jinguji de fato não estava no local.",
+   "A sequência 53.1 a 63.5 é rápida; os quadros mostram sirene vermelha e Imakura sangrando, sem vozes de apoio."
+  ]
+ },
+ "MOV_05": {
+  "cena_antes": "S19_05 (Yono, narrando, corre ao hospital depois de dizer a Jinguji que a casa pegou fogo: 'Mr. Jinguji, I'm not giving up!'). Pode ser também S20_14 (Yono vai ao hospital).",
+  "cena_depois": "S23_01 (Yono narra: 'I walked out of the hospital with everything in me wanting to turn back.'; no escritório diz a Youko que a esposa está bem e o filho não acordou).",
+  "summary": "Quarto de hospital. Yono, ajoelhado junto à cama do filho Mamoru, chama o nome dele e pede perdão. Chega o médico: o menino ainda não acordou, a intoxicação por monóxido de carbono é grave e a equipe fez o possível. Yono pergunta pela esposa (Yukie): queimadura leve no braço, tornozelo quebrado, ombro direito machucado. O médico acrescenta que o menino também não corre risco de vida e pede que Yono não desanime.",
+  "tone_profile": "Íntimo, quase sem som. Yono sussurra, culpado; fala de pai desesperado, não de jornalista. Médico: profissional, claro, sem consolo exagerado. Silêncios longos entre as falas.",
+  "narrator": "Nenhum no vídeo. O ponto de vista é de Yono, o narrador de S19, S23 e S02 (僕).",
+  "beats": [
+   {"de": 18.15, "ate": 21.38, "mood": "culpa", "intencao": "Yono chama o filho e pede perdão."},
+   {"de": 24.85, "ate": 33.12, "mood": "medo", "intencao": "Pergunta pelo filho. O médico diz que ele ainda não voltou à consciência e fala de intoxicação grave; 'fizemos o possível' soa como má notícia."},
+   {"de": 35.14, "ate": 45.46, "mood": "alívio parcial", "intencao": "Yono pergunta pela esposa; o médico descreve ferimentos leves. Yono responde só 'entendo'."},
+   {"de": 46.62, "ate": 50.58, "mood": "consolo", "intencao": "O médico diz que o filho também não corre risco e pede que ele não desanime."}
+  ],
+  "invariants": [
+   "Mamoru (守) é o filho de Yono, inconsciente, com intoxicação grave por monóxido de carbono; sem risco de vida. A mulher de Yono, Yukie (雪枝), tem queimadura leve no braço, tornozelo fraturado e ombro direito contundido: sem risco.",
+   "Ordem das notícias: primeiro o susto ('ainda não voltou', 'fizemos o possível'); só depois a tranquilização sobre a vida do menino. Não adiantar o alívio.",
+   "Yono se sente culpado: dias antes Jinguji mandou tirar a família de casa e ele chegou tarde (S19_04.003). 'Perdão' é por isso.",
+   "O médico é sem nome, nenhuma referência a incêndio criminoso ou à Okayasu-gumi.",
+   "Yono chama a esposa de 妻 e o filho só pelo nome."
+  ],
+  "cjk_notes": [
+   {"inicio": 18.15, "resolved_subject": "Yono", "addressee": "Mamoru (inconsciente)", "idiom_or_pun": null, "subtext": "Só o nome, em voz baixa.", "eco": "S19_04.004: 'Where were Yukie and Mamoru!'"},
+   {"inicio": 20.55, "resolved_subject": "Yono", "addressee": "Mamoru", "idiom_or_pun": "許してくれ = 'perdoe-me' (masculino, de pai para filho, sem honorífico).", "subtext": "Culpa por ter investigado em vez de proteger a família; a culpa de ter chegado tarde.", "eco": "S19_04.003: 'It was my fault!'; S19_05.000: 'If I had acted sooner, this would never have happened.'"},
+   {"inicio": 24.85, "resolved_subject": "Yono", "addressee": "médico", "idiom_or_pun": "先生 = doutor.", "subtext": "A primeira pergunta é pelo filho, não pela esposa.", "eco": null},
+   {"inicio": 28.98, "resolved_subject": "médico", "addressee": "Yono", "idiom_or_pun": "'一酸化炭素中毒がひどくて' = intoxicação por monóxido de carbono grave. '最善を尽くしました' = fizemos o possível (frase de má notícia, mas aqui antecede boa notícia).", "subtext": "O médico ainda não diz que o menino vai viver; a tradução não pode tranquilizar cedo.", "eco": "S23_01.028 Yono: 'My wife is all right. My son… He still hasn't regained consciousness…'"},
+   {"inicio": 35.14, "resolved_subject": "Yono", "addressee": "médico", "idiom_or_pun": "妻の容態 = estado de saúde da esposa.", "subtext": "Segunda pergunta, em voz mais baixa: ele pensou primeiro no filho.", "eco": null},
+   {"inicio": 38.72, "resolved_subject": "médico", "addressee": "Yono", "idiom_or_pun": "'腕に軽い火傷と足首の骨折、右肩の打撲といったところです' = lista de lesões leves, tom de inventário.", "subtext": "Três ferimentos, numa fala só: leve, fratura, contusão. 右肩 = ombro direito.", "eco": "S19_05.024 Yono: 'They've just been taken to the hospital…'"},
+   {"inicio": 44.86, "resolved_subject": "Yono", "addressee": "médico", "idiom_or_pun": "そうですか = 'entendo / ah, certo' sem alívio visível.", "subtext": "Resposta vazia: o alívio ainda não chegou porque o filho não acordou.", "eco": null},
+   {"inicio": 46.62, "resolved_subject": "médico", "addressee": "Yono", "idiom_or_pun": "命には別状ありません = 'a vida não corre perigo'. 気を落とさないように = 'não desanime'.", "subtext": "Fecha com consolo curto, mesmo tom do médico: profissional.", "eco": "S23_01.000: 'I walked out of the hospital with everything in me wanting to turn back.'"}
+  ],
+  "duvidas_de_transcricao": [
+   "18.15 '守……' pode ser mais de uma chamada; a fonte mostra só uma.",
+   "'許してくれ' está na fonte sem sujeito; é de Yono para o filho (não para a esposa), pela imagem."
+  ]
+ },
+ "MOV_06": {
+  "cena_antes": "S24_26 (Harumi: a gangue cercada se rende, um tiro, um Mercedes foge e as viaturas vão atrás; última fala: Kumano 'Jinguji! We're going after them, too!').",
+  "cena_depois": "MOV_07 (a prisão de Okayasu), depois S24_15.",
+  "summary": "Dentro do carro, Kumano chama pelo rádio as viaturas (PC3), informa que o suspeito foge num Mercedes preto pela rodovia da baía rumo a Ichikawa e pede bloqueio de todos os acessos e reforço das viaturas em movimento; começa a dizer que ele e Jinguji vão seguir o suspeito. Quando o Mercedes aparece, Jinguji o enxerga e Kumano lhe pede que pegue o volante (nos quadros, Kumano aponta a arma pela janela).",
+  "tone_profile": "Ação policial, ritmo curto, rádio. Kumano profissional e seco, sem piadas nem 'ワシ' brincalhão. Jinguji: polido com Kumano (です/ます), eficiente, sem comentário.",
+  "narrator": "Nenhum.",
+  "beats": [
+   {"de": 5.22, "ate": 17.3, "mood": "comando por rádio", "intencao": "Kumano passa a posição e as ordens: suspeito, carro, rota, bloqueio, reforço."},
+   {"de": 26.9, "ate": 29.7, "mood": "expectativa", "intencao": "Os dois buscam o carro; Jinguji o enxerga."},
+   {"de": 37.68, "ate": 39.32, "mood": "urgência", "intencao": "Kumano passa o volante a Jinguji para atirar."}
+  ],
+  "invariants": [
+   "O fugitivo é o Mercedes preto: na cena anterior, 'um Mercedes' sai cantando pneu após um tiro (S24_26.019). A fala de Kumano chama o ocupante de 'ホシ' (suspeito, gíria policial). Não nomear Okayasu aqui: a identidade só aparece no MOV_07.",
+   "Rota: via expressa da baía (湾岸線, Bayshore Route) em direção a Ichikawa (市川, província de Chiba). Rádio: 'PC3' = viatura 3 (patrol car).",
+   "Kumano trata Jinguji como colega: 'Jinguji'. Kumano não usa o apelido 'Kuma' consigo mesmo.",
+   "Quem dirige antes é provavelmente Kumano (rádio na mão); Jinguji assume o volante só no fim, deduzido do pedido."
+  ],
+  "cjk_notes": [
+   {"inicio": 5.22, "resolved_subject": "Kumano", "addressee": "viaturas (rádio)", "idiom_or_pun": "'ＰＣ３、ＰＣ３、こちら熊野だ' = chamada de rádio, repetida. 'こちら' = aqui é.", "subtext": "Usa a forma seca de comando; é a voz de 'Inspector Kumano', não do velho brincalhão.", "eco": "S24_14.037 (rádio para ele): 'Inspector Kumano, the ship's been sighted. Please stand by at your assigned position. Over.'; S24_14.038 Kumano: 'Understood. Standing by in position.'"},
+   {"inicio": 7.58, "resolved_subject": "Kumano", "addressee": "rádio", "idiom_or_pun": "ホシ = suspeito (gíria). 湾岸線 = Bayshore Route. 市川方面 = rumo a Ichikawa.", "subtext": "Informação de rota: o suspeito vai para o leste, saindo de Harumi.", "eco": "S24_26.019: 'a Mercedes tore away with its tires screaming'; S24_26.020: 'Several patrol cars lurched forward and went after it.'"},
+   {"inicio": 11.4, "resolved_subject": "Kumano", "addressee": "rádio", "idiom_or_pun": "'直ちに各インターを封鎖' = fechar na hora todos os acessos da via expressa (インター = interchange).", "subtext": "Ordem de cerco.", "eco": null},
+   {"inicio": 13.4, "resolved_subject": "Kumano", "addressee": "rádio", "idiom_or_pun": "'応援体制を頼む' = preparem-se para dar apoio.", "subtext": "Todas as viaturas em movimento são chamadas.", "eco": null},
+   {"inicio": 17.3, "resolved_subject": "Kumano", "addressee": "rádio", "idiom_or_pun": "'わしらはこのままホシを……' interrompida (corte do vídeo ou corte da transmissão).", "subtext": "Ele ia dizer 'vamos seguir o suspeito'. Frase truncada, deixar truncada.", "eco": "S24_14.040: 'Let's go, Jinguji! The scoundrels are here at last!'"},
+   {"inicio": 26.9, "resolved_subject": "Kumano", "addressee": "Jinguji", "idiom_or_pun": "'そろそろ見えるはずだが' = já deve aparecer.", "subtext": "Conversa dentro do carro, em voz baixa e tensa.", "eco": null},
+   {"inicio": 28.95, "resolved_subject": "Jinguji", "addressee": "Kumano", "idiom_or_pun": "'ああ、いました' = 'sim, ali está' (polido).", "subtext": "Jinguji enxerga o Mercedes antes de Kumano.", "eco": null},
+   {"inicio": 37.68, "resolved_subject": "Kumano", "addressee": "Jinguji", "idiom_or_pun": "'ハンドルを頼む' = 'pegue o volante'. 神宮寺君 (君 = tom paternal de Kumano).", "subtext": "Quem dirige passa o volante porque vai atirar (imagem de Kumano com a arma na janela). O 'Jinguji' vem sem 'Mr.'.", "eco": "S24_18.044 Kumano: 'Jinguji, why is it that we have to go and arrest a man…' (sem Mr.); S24_26.021: 'Jinguji! We're going after them, too!'"}
+  ],
+  "duvidas_de_transcricao": [
+   "'ＰＣ３' pode ser leitura do reconhecimento de fala; PC = patrol car é a leitura mais provável.",
+   "17.3 a 26.9 há um corte longo sem fala: o vídeo provavelmente pula a perseguição."
+  ]
+ },
+ "MOV_07": {
+  "cena_antes": "MOV_06 (a perseguição) logo antes.",
+  "cena_depois": "S24_15 ('Along with the raid at Harumi, the Okayasu-gumi's office in Ueno was also raided...') e S24_16 ('After Okayasu's arrest, I went straight to Toua General Hospital.').",
+  "summary": "À noite, numa estrada, depois da perseguição: Kumano, em tom oficial, prende Hitoshi Okayasu em flagrante por infração à lei de controle de imigração e à lei de trânsito e manda levá-lo. Um policial leva Okayasu algemado. Okayasu, com a marca vermelha no rosto, chama Jinguji pelo nome e diz que devia ter cuidado dele primeiro. Jinguji acende um cigarro.",
+  "tone_profile": "Frio e seco. Kumano: forma jurídica, sem raiva, voz de homem cansado. Okayasu: ameaça baixa de quem sabe que perdeu, sem gritar, direta a Jinguji. Jinguji: silêncio.",
+  "narrator": "Nenhum.",
+  "beats": [
+   {"de": 5.42, "ate": 18.76, "mood": "ato oficial", "intencao": "Kumano dá a voz de prisão em fórmula legal e ordena a condução; o policial executa."},
+   {"de": 25.58, "ate": 31.84, "mood": "ameaça fria", "intencao": "Okayasu, já preso, vira-se para Jinguji: devia ter começado por ele."}
+  ],
+  "invariants": [
+   "O preso é Hitoshi Okayasu (丘安仁), chefe da Okayasu-gumi; no áudio ele é 'Hitoshi Okayasu' (decisão dela, 2026-12-17). Idade 53, vinte homens, empresa de fachada OWI (S06_18).",
+   "A voz de prisão cita só duas infrações (imigração e trânsito): é o motivo formal que cabe na hora. Não acrescentar homicídio nem tráfico de órgãos; isso virá depois (S24_15).",
+   "Okayasu NÃO confessa nada. 'Devia ter começado por você' = ele reconhece Jinguji como a ameaça que o derrubou.",
+   "Okayasu chama Jinguji de 'Jinguji-san' (神宮寺さん): tratamento educado, ameaça em tom polido.",
+   "Jinguji não responde (a imagem mostra ele acendendo um cigarro)."
+  ],
+  "cjk_notes": [
+   {"inicio": 5.42, "resolved_subject": "Kumano", "addressee": "Okayasu", "idiom_or_pun": "'出入国管理法違反' = infração à lei de controle de imigração; '道路交通法違反' = infração à lei de trânsito; '現行犯として逮捕する' = prendo em flagrante (現行犯).", "subtext": "A acusação é pretexto: cobre a entrada ilegal no cais e a fuga em alta velocidade. Kumano sabe que o resto virá do inquérito. Forma oficial com nome completo.", "eco": "S24_15.022: 'The Okayasu-gumi owned up without a fight. All of it, they confessed, had been their work.'; S06_18.068: 'The boss is Hitoshi Okayasu, 53.'"},
+   {"inicio": 16.4, "resolved_subject": "Kumano", "addressee": "policial", "idiom_or_pun": "連行しろ = 'leve-o' (imperativo seco).", "subtext": "Ordem sem emoção.", "eco": null},
+   {"inicio": 17.55, "resolved_subject": "policial", "addressee": "Kumano (はっ) / Okayasu (来い)", "idiom_or_pun": "はっ = 'sim, senhor'; 来い = 'venha' (rude).", "subtext": "O policial responde ao superior e depois trata o preso com a rudeza de procedimento.", "eco": null},
+   {"inicio": 25.58, "resolved_subject": "Okayasu", "addressee": "Jinguji", "idiom_or_pun": "神宮寺さん = 'Mr. Jinguji'. Ele conhece o nome e o rosto.", "subtext": "Parada antes da frase: ele chama pelo nome para dar peso ao que vem.", "eco": "S06_19.054: 'A jet-black Mercedes limousine had pulled up in front of the building.' (primeira vez que Jinguji o viu, de longe)."},
+   {"inicio": 27.34, "resolved_subject": "Okayasu", "addressee": "Jinguji", "idiom_or_pun": "'あんたを最初にやっとくべきだった' = 'devia ter acabado com você primeiro' (やる = eliminar). Sem pergunta, só constatação.", "subtext": "Reconhece que errou ao atacar a família de Yono, o escritório e Imakura antes de Jinguji. É a admissão indireta dos três ataques. Voz baixa, rancor, sem bravata.", "eco": "S24_15.019-.021: 'Imakura's death staged as a traffic accident. The fire at Yono's house. The bullets into my office.' (S24_15: 'owned up... All of it... had been their work.'); S20_08.019: 'Their declaration of war on me had been savage and cruel.'; S19_05.014: 'The Okayasu-gumi's work, I'd guess.'"}
+  ],
+  "duvidas_de_transcricao": [
+   "O falante de 25.58 e 27.34 vem como '丘安' (só o sobrenome); pela imagem (rosto de cicatriz vermelha no terno verde-limão) é Okayasu.",
+   "'あんた' é o tratamento rude: ele tutea Jinguji."
+  ]
+ },
+ "MOV_08": {
+  "cena_antes": "S24_19 (Itagaki é levado de viatura) ou S24_20 (consequências do caso, deportação dos trabalhadores de Murson); o vídeo é uma visita posterior a Itagaki preso. Observação: S24_16.001 diz que Jinguji queria ver Itagaki 'just once' (no hospital, S24_18). Esta visita é uma segunda conversa, depois da prisão.",
+  "cena_depois": "MOV_09 (Yono confronta o presidente da Mitsubeni) e MOV_10 (epílogo de Natal); depois S25_01.",
+  "summary": "Parlatório da delegacia: Itagaki, de cabelos brancos, atrás do vidro perfurado. Jinguji faz uma única pergunta: o Grupo Mitsubeni ajudou muito na fundação do Hospital Geral Toua e Itagaki e o presidente Tsurumaki foram colegas de faculdade; a Mitsubeni está envolvida no transplante ilegal? Itagaki responde que não. Tsurumaki não sabia de nada do transplante ilegal; ele, Itagaki, só quis salvar o filho do amigo e evitar que o melhor amigo conhecesse a mesma dor que ele conhecia. Foi só isso.",
+  "tone_profile": "Duas vozes contidas, cada uma com uma face de aço. Itagaki: digno, calmo, final; poucas contrações, sem humor. Jinguji: formal e direto ('あなたに…'), sem 'Mr.' repetido.",
+  "narrator": "Nenhum.",
+  "beats": [
+   {"de": 16.75, "ate": 24.52, "mood": "abertura seca", "intencao": "Itagaki reconhece o visitante e pergunta o que quer; Jinguji diz que é uma pergunta só."},
+   {"de": 26.1, "ate": 42.82, "mood": "pergunta montada", "intencao": "Jinguji expõe a ligação (dinheiro da Mitsubeni na fundação; Itagaki e Tsurumaki, colegas) e pergunta se o grupo participou do transplante ilegal."},
+   {"de": 46.85, "ate": 67.06, "mood": "resposta pessoal", "intencao": "Itagaki nega; Tsurumaki não sabia; o motivo dele foi amizade e dor própria. Encerra."}
+  ],
+  "invariants": [
+   "A resposta de Itagaki é só sobre o transplante ilegal. Não diz nada sobre contrabando de gente nem sobre a mão de obra ilegal (isso será tema de MOV_09 e MOV_10).",
+   "A 'mesma dor' de Itagaki NÃO é explicada no jogo (não está em nenhuma cena). Não inventar filho, esposa nem doença.",
+   "Hideki Tsurumaki, o filho do presidente, recebeu um rim em 11 de agosto, em cirurgia de emergência marcada por Tanigawa. A cirurgia é o que Itagaki diz ter feito para 'salvar o filho' do amigo; o vídeo não repete a data.",
+   "'Tsurumaki' sem honorífico na boca de Itagaki (amigo). Jinguji diz 'Mr. Tsurumaki' (鶴巻氏), tratamento formal.",
+   "Itagaki diz 'No' em inglês (ＮＯ) com ênfase; manter como 'No.' limpo."
+  ],
+  "cjk_notes": [
+   {"inicio": 16.75, "resolved_subject": "Itagaki", "addressee": "Jinguji", "idiom_or_pun": "'君か' = 'é você'. 君 = tratamento superior-inferior de Itagaki.", "subtext": "Sem surpresa: S24_18.031 'I thought you would come, Jinguji.' Aqui já está preso e sem poder.", "eco": "S24_18.031: 'I thought you would come, Jinguji.'"},
+   {"inicio": 18.4, "resolved_subject": "Itagaki", "addressee": "Jinguji", "idiom_or_pun": "'今さら' = 'a esta altura, agora que já é tarde'.", "subtext": "Ele já não tem nada a perder e mesmo assim pergunta o motivo da visita; há resignação.", "eco": "S24_18.034: 'Jinguji, it seems that somewhere along the way, I stepped off the rails…'"},
+   {"inicio": 22.2, "resolved_subject": "Jinguji", "addressee": "Itagaki", "idiom_or_pun": "'質問が一つだけ' = uma única pergunta (promessa de brevidade).", "subtext": "Ele sabe que a resposta é a que importa; não quer discussão.", "eco": null},
+   {"inicio": 26.1, "resolved_subject": "Jinguji", "addressee": "Itagaki", "idiom_or_pun": "'三紅グループ' = Mitsubeni Group (no áudio, decisão dela). '莫大な援助' = ajuda enorme (financeira).", "subtext": "Ele acumula fatos (a Mitsubeni bancou a fundação) para que Itagaki não possa negar a relação.", "eco": "S14_04.029: 'Mitsubeni. One of Japan's leading zaibatsu, with hundreds of companies in its group.'; S02_35.003: 'Mitsubeni Group itself also pressed the companies...'"},
+   {"inicio": 31.1, "resolved_subject": "Jinguji", "addressee": "Itagaki", "idiom_or_pun": "'鶴巻氏' = Mr. Tsurumaki (氏, formal). '大学での同期' = colegas da mesma turma.", "subtext": "A ligação pessoal é o centro da pergunta.", "eco": "S20_12.088 Saitou: 'Apparently Director Itagaki and the Mitsubeni president were classmates at university.'; S20_12.087: 'Son of Toshinari Tsurumaki, the president of Mitsubeni.'"},
+   {"inicio": 38.28, "resolved_subject": "Jinguji", "addressee": "Itagaki", "idiom_or_pun": "'臓器不正移植' = transplante ilegal de órgãos. 'それが知りたいんです' = 'é o que eu preciso saber' (です/ます, pedido).", "subtext": "Última pergunta do caso, quase súplica.", "eco": "S24_15 inteira ('illegal transplants'); S18_13 ('illegal donors')."},
+   {"inicio": 46.85, "resolved_subject": "Itagaki", "addressee": "Jinguji", "idiom_or_pun": "'ＮＯだ' = 'não' em inglês dito pelo médico culto, para dar peso.", "subtext": "Negativa curta e final. Voz de quem já disse tudo.", "eco": "S18_19.074 Itagaki: 'How utterly absurd.' (mesma firmeza)."},
+   {"inicio": 49.38, "resolved_subject": "Itagaki", "addressee": "Jinguji", "idiom_or_pun": "'鶴巻は…何も知らなかった' = Tsurumaki não sabia de nada (do transplante ilegal).", "subtext": "Protege o amigo. Pode ser verdade ou ser defesa; o jogo deixa em aberto (MOV_09 e MOV_10 continuam a pergunta).", "eco": null},
+   {"inicio": 54.4, "resolved_subject": "Itagaki", "addressee": "Jinguji", "idiom_or_pun": "'彼の息子を救いたかった' = quis salvar o filho dele; 'のだよ' = tom de explicação final.", "subtext": "Motivo declarado de Itagaki: amizade. Ele reconhece a própria culpa sem pedir perdão.", "eco": "S24_18.036: 'As director of Toua General Hospital, I am simply settling the account, in my own way.'"},
+   {"inicio": 57.8, "resolved_subject": "Itagaki", "addressee": "Jinguji", "idiom_or_pun": "'私と同じ苦しみを味わってもらいたくなかった' = não queria que ele provasse a mesma dor que eu provei.", "subtext": "Há uma dor passada dele, nunca explicada. A frase abre uma porta que o jogo não fecha.", "eco": "S24_18.039-.040: 'We save lives with our transplants, and out of sight, people are being killed… Have you ever heard anything so laughable?'"},
+   {"inicio": 65.4, "resolved_subject": "Itagaki", "addressee": "Jinguji", "idiom_or_pun": "'ただ、それだけのことだよ' = 'é só isso'.", "subtext": "Encerra a conversa.", "eco": null}
+  ],
+  "duvidas_de_transcricao": [
+   "46.85 'ＮＯだ': a transcrição reconheceu a palavra inglesa; é fala real, não erro.",
+   "26.1 '三紅グループ' é como se diz no áudio; o jogo escrito diz 'Mitsubeni' e 'Mitsubeni Group' (glossário).",
+   "Local: parlatório com vidro perfurado e policial à porta; o vídeo não diz a delegacia."
+  ]
+ },
+ "MOV_09": {
+  "cena_antes": "S24_20 ou MOV_08. Yono está solto (o jogo não mostra a soltura; S24_21-23 e S24_24 mostram Yono preso, mas essa fase vem antes da batida).",
+  "cena_depois": "MOV_10 (epílogo de Natal).",
+  "summary": "Gabinete de Tsurumaki ao entardecer. Yono, de caderno na mão, o entrevista. Tsurumaki nega: a mão de obra ilegal foi coisa do responsável da planta de resíduos com a Okayasu-gumi. Admite, no máximo, falha de gestão. Yono insiste: um só homem, Okayasu? Um grupo que escolhe estrangeiros que não podem reclamar? Sobre a ODA, Tsurumaki cede só que a Mitsubeni pode estar indiretamente ligada, mas diz que as fábricas deram empregos e modernização. Yono, sarcástico, elogia o 'estrategista' e pergunta se matar para salvar o filho é ser pai. Tsurumaki quase confessa (o filho tem de herdar a Mitsubeni), depois ameaça com 'obstáculos' que seriam só previsão. Yono responde que acredita no poder da caneta e que a injustiça tem de ser exposta.",
+  "tone_profile": "Duelo verbal de entrevista. Tsurumaki: autoridade arrogante de magnata; polido enquanto se sente seguro ('知らんな', 'のだよ'), depois rude ('貴様', 'お前ら'). Yono: educado, firme, sarcástico no meio, frio no fim. Sem raiva gritada.",
+  "narrator": "Nenhum. O ponto de vista é de Yono (僕), narrador de S02, S19 e S23.",
+  "beats": [
+   {"de": 4.82, "ate": 41.64, "mood": "negação e desvio", "intencao": "Yono pergunta de contrabando e de trabalhadores ilegais; Tsurumaki joga a culpa na planta e na Okayasu-gumi e finge desconhecer."},
+   {"de": 40.04, "ate": 62.7, "mood": "cerco pela ODA", "intencao": "Yono liga ODA e imigração; Tsurumaki admite ligação 'indireta' e se defende com empregos e modernização."},
+   {"de": 64.5, "ate": 86.62, "mood": "armadilha", "intencao": "Yono elogia com sarcasmo e joga a pergunta sobre os assassinatos de estrangeiros e o transplante, e sobre ser pai."},
+   {"de": 87.26, "ate": 114.94, "mood": "quase confissão e ameaça", "intencao": "Tsurumaki diz que o filho deve herdar a Mitsubeni, esquiva-se, avisa de 'obstáculos'; Yono pergunta se é ameaça; resposta 'previsão, ou profecia'."},
+   {"de": 115.82, "ate": 125.92, "mood": "resposta final", "intencao": "Yono responde com a fé na caneta e na verdade."}
+  ],
+  "invariants": [
+   "Tsurumaki (Toshinari Tsurumaki) é presidente da Mitsubeni; o filho Hideki Tsurumaki recebeu um rim em 11 de agosto, na Toua, com cirurgia marcada por Tanigawa (S20_12).",
+   "Yono entrevistou a Mitsubeni em Murson antes (S02_30) e fez acordo de não publicar os dados (S02_36.003). Aqui ele volta, sem esse constrangimento.",
+   "Tsurumaki NÃO diz 'sim, eu sabia'; ele diz 'meu filho tem de herdar a Mitsubeni' em resposta a 'pessoa mata para salvar o filho', e não confirma quando perguntado se admite.",
+   "O sarcasmo de Yono ('Sasuga desu', 'bom estrategista', 'topo do Grupo') é irônico, não elogio.",
+   "Yono trata Tsurumaki por 'Mr. Tsurumaki' (formal, 鶴巻さん) e 'あなた'. Tsurumaki só chama Yono de 'お前ら' e '貴様' no fim; antes não usa nome.",
+   "'Okayasu Hitoshi' é Hitoshi Okayasu; 'ODA' fica como 'ODA'; 'foreign worker murders' = os assassinatos de trabalhadores estrangeiros (nome oficial: Foreign Worker Serial Murders).",
+   "'Pen' é uma imagem de Yono desde S02_29.073; não é ameaça."
+  ],
+  "cjk_notes": [
+   {"inicio": 4.82, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'何が聞きたい？' = 'o que quer saber?' tom de quem concede entrevista com má vontade.", "subtext": "Já está na defensiva; começa a entrevista pela porta do cansaço.", "eco": null},
+   {"inicio": 6.56, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'密入国のこと' = entrada ilegal no país (contrabando de pessoas).", "subtext": "Lista dois temas: imigração clandestina e trabalhadores ilegais na planta de resíduos.", "eco": "S02_29.032 Ikegami: 'Mine's illegal entry.'"},
+   {"inicio": 14.2, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'知らんな' = 'não sei de nada' (pronto, seco). Repete em 38.38.", "subtext": "Repetição como muro. Mesma frase nos dois momentos.", "eco": null},
+   {"inicio": 15.46, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'つるんで勝手にやったこと' = fizeram (por conta própria) em conluio.", "subtext": "A culpa é de um subordinado e de um bandido. É a estrutura de bode expiatório que Jinguji descreve em MOV_10 ('勝手に').", "eco": "S14_02.036: 'A giant like Mitsubeni stood behind it. Why would it work foreigners illegally?'; S14_04.028 'Mitsubeni Industrial Waste Treatment Facility'."},
+   {"inicio": 20.6, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'言えんでもない' = dupla negação: 'não se pode dizer que não houve'.", "subtext": "Admissão mínima e calculada de 'falha de gestão'.", "eco": null},
+   {"inicio": 24.16, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'全ては…一人が画策した' = tudo foi planejado por um só?", "subtext": "Pergunta retórica: ele sabe que Okayasu era peça, não cérebro.", "eco": null},
+   {"inicio": 28.48, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'ことなのだろう' = 'suponho que seja isso'.", "subtext": "Fecha a história e mantém distância ('yakuza usou estrangeiros por dinheiro').", "eco": null},
+   {"inicio": 33.0, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'文句を言えない外国人だけを選んで' = só os que não podem reclamar.", "subtext": "Acusação indireta de exploração planejada.", "eco": "S24_20.007: 'They'd given up treating them as human beings at all…'"},
+   {"inicio": 40.04, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "ＯＤＡ = ajuda oficial ao desenvolvimento; fica como 'ODA'.", "subtext": "Muda para o ângulo que ele já investigou em Murson (S02).", "eco": "S02_29.053: 'I think it could strengthen my piece as an example of the damage ODA does.'; S02_29.057 Ikegami: 'You take ODA, I take illegal entry, and we stand as equals.'"},
+   {"inicio": 49.22, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'間接的に関わりがあるのかもしれん' = 'pode haver ligação indireta' (concessão em linguagem de advogado).", "subtext": "Admite o mínimo, e logo muda de assunto para empregos e modernização.", "eco": "S02_35.000: 'These days, criticism is growing that big business offers aid only to chase profit...'"},
+   {"inicio": 58.54, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'雇用の拡大と近代化' = mais empregos e modernização.", "subtext": "Argumento oficial do 'bem' que a ODA trouxe; Yono viu o oposto em Lemcha.", "eco": "S02_29.070: 'A generation ago, Japan had suffered a great deal of damage from pollution too.'"},
+   {"inicio": 64.5, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'さすがです' = 'como se esperava de você' (elogio irônico). '策士' = estrategista, maquinador. '頂点に立つだけのことはある' = 'merece o topo'. 'そのことは認めましょう' = 'isso eu admito'.", "subtext": "Sarcasmo frio: elogia a habilidade para não responder. Prepara a armadilha.", "eco": null},
+   {"inicio": 73.84, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'ご存知のはずですね' = 'o senhor deve saber'. '外国人労働者殺人事件' = os assassinatos de trabalhadores estrangeiros.", "subtext": "Liga os assassinatos ao transplante ilegal (o filho do presidente foi paciente). Tsurumaki não pode negar sem mentir.", "eco": "S05_22.003: 'The Foreign Worker Serial Murders.'; S20_12.085-.087 (Hideki Tsurumaki, kidney, 11 August)."},
+   {"inicio": 81.36, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'人の親ということですか' = 'enfim, o senhor também é pai'.", "subtext": "Yono é pai de Mamoru, que quase morreu: a frase é pessoal.", "eco": "S23_01.001: 'They had tried to take my wife and son from me.'"},
+   {"inicio": 87.26, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'ねばならん' = dever (o filho tem a obrigação de herdar).", "subtext": "É a quase confissão: o motivo do transplante é a sucessão. Sem frase 'sim, eu sabia'.", "eco": null},
+   {"inicio": 92.04, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'うるさい奴だな、貴様は' = 'que sujeito insistente'. 貴様 = você (insulto).", "subtext": "Perde a polidez pela primeira vez.", "eco": null},
+   {"inicio": 94.92, "resolved_subject": "Tsurumaki", "addressee": "Yono (e quem o acompanha)", "idiom_or_pun": "'よしんば…としても' = 'mesmo que fosse verdade'. 'お前らごとき' = gente como vocês (desprezo).", "subtext": "Diz que a imprensa não pode nada contra ele.", "eco": null},
+   {"inicio": 101.58, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'妨害がつきものだしな' = 'essas coisas sempre vêm com sabotagem'.", "subtext": "Ameaça velada, sem 'eu farei'. O sujeito de '妨害' não é dito.", "eco": "S20_08.019: 'Their declaration of war on me had been savage and cruel.'"},
+   {"inicio": 106.88, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'それは脅迫ですか' = 'isso é uma ameaça?'.", "subtext": "Quer a palavra dita para anotar.", "eco": null},
+   {"inicio": 110.32, "resolved_subject": "Tsurumaki", "addressee": "Yono", "idiom_or_pun": "'個人的な予測' = uma previsão pessoal; '予言' = profecia.", "subtext": "Negação plausível: nada que se possa citar. 'Previsão' se corrige para 'profecia', mais sinistra.", "eco": null},
+   {"inicio": 115.82, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'ペンの力を信じます' = acredito no poder da caneta (da imprensa).", "subtext": "Resposta à ameaça: não vai recuar, ao contrário de Murson, onde aceitou calar os dados.", "eco": "S02_29.073: 'With the power of this pen of mine, I might be able to stop Lemcha's misfortune.'; S02_36.003: '…on the condition that I not make public the data I held.'"},
+   {"inicio": 118.88, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'どんな場合においても' = em quaisquer circunstâncias.", "subtext": "Princípio, não ameaça.", "eco": "S10_09.059 Gotou (ironia involuntária): 'You do your best, too, and tell the voters the truth.'"},
+   {"inicio": 122.2, "resolved_subject": "Yono", "addressee": "Tsurumaki", "idiom_or_pun": "'すぐにペンの力を信じられるようになりますよ' = 'logo o senhor também vai acreditar na caneta'.", "subtext": "Contra-ameaça calma: a imprensa vai chegar nele.", "eco": null}
+  ],
+  "duvidas_de_transcricao": [
+   "24.16 a 26.84: '全ては丘安仁一人が画策したと?' pode ser '全て' (todas as coisas) ou '全ては' (tudo isso); sentido igual.",
+   "94.92 'よしんば貴様の言っていることが全て事実だとしても' e 98.38 'お前らごときには': 'お前ら' no plural sugere que Tsurumaki fala de Yono e do jornal; não de outra pessoa na sala.",
+   "Quadros mostram só Yono com caderno e Tsurumaki; a fonte tem só duas vozes."
+  ]
+ },
+ "MOV_10": {
+  "cena_antes": "MOV_09, depois da prisão dos chefes e do desfecho da investigação (fim de S24). O vídeo é o epílogo de Natal.",
+  "cena_depois": "S25_01 (Jinguji de manhã diante do Alta, no mundo livre, sem mais caso).",
+  "summary": "Jinguji, fumando, reflete (narração) sobre a estrutura: o transplante ilegal veio da Toua e da Okayasu-gumi, o filho do presidente Tsurumaki só foi paciente; o trabalho ilegal é outra coisa, mão de obra barata em lugares perigosos: o lucro é da Mitsubeni e da Okayasu-gumi, e se a Okayasu-gumi passar por responsável único, toda a culpa vai para ela. Youko recebe Yono e o pequeno Mamoru; Jinguji pergunta como vão e Yono diz que a vida enfim se acalmou. Yono pergunta se Jinguji lembra da Mitsubeni e conta o que descobriu: Mitsubeni comandava a imigração ilegal e a Okayasu era só o rabo de lagarto; o mérito é de Ikegami. Jinguji diz que o fraco sempre leva a pior, mas que ele não quer que Yono desista, que deve haver saída e que a imprensa tem o dever de contar a verdade. Depois Kumano chega vestido de Papai Noel, o menino ganha presente e todos brindam.",
+  "tone_profile": "Dois movimentos. Primeiro a voz de Jinguji: seca, reflexiva, noir, com frases curtas. Depois cena de festa: leve, calorosa, comédia de Kumano (humor que tem de continuar engraçado). Yono: sério e cansado, mas com esperança. Youko: calorosa, organiza a festa.",
+  "narrator": "10.2 a 45.62: Jinguji, em monólogo/narração (fala em forma simples, sem destinatário; os quadros mostram só ele fumando). Depois, só diálogo.",
+  "beats": [
+   {"de": 10.2, "ate": 45.62, "mood": "análise silenciosa", "intencao": "Jinguji resume sozinho o desenho: transplante x trabalho ilegal, e como a culpa foi empurrada para a Okayasu-gumi."},
+   {"de": 48.34, "ate": 56.56, "mood": "reencontro caloroso", "intencao": "Youko vê Yono, o menino corre até ela, Jinguji pergunta como estão, Yono diz que enfim se acalmou."},
+   {"de": 57.76, "ate": 90.46, "mood": "revelação política", "intencao": "Yono conta a Jinguji que a Mitsubeni estava por trás e a Okayasu foi o rabo de lagarto; o mérito é de Ikegami."},
+   {"de": 91.2, "ate": 117.34, "mood": "resignação e resistência", "intencao": "Yono diz que a injustiça o revolta; Jinguji fala do fraco que se dá mal e diz que ele não pode desistir, que a imprensa tem o dever de contar."},
+   {"de": 128.06, "ate": 157.46, "mood": "festa", "intencao": "Papai Noel Kumano entra, Youko chama os dois da esquina, brindam."}
+  ],
+  "invariants": [
+   "Quem sabe o quê: Jinguji e Yono concluem (sem prova de tribunal) que a Mitsubeni controlava o contrabando e a Okayasu-gumi era bode expiatório. Itagaki (MOV_08) negou só a ligação com o transplante; Tsurumaki (MOV_09) negou tudo.",
+   "Os dois nomes do filho do presidente: Hideki Tsurumaki (英樹). O pai: Toshinari Tsurumaki (俊成). No jogo: 'Tsurumaki' sem honorífico em inglês.",
+   "Jinguji em fala: 'Yono' (与野さん), sem honorífico; Youko chama Jinguji de 'Boss' (先生); Mamoru chama Youko de 洋子姉ちゃん ('Big sis Youko', sem -chan); Kumano é 'Kuma' para Jinguji.",
+   "A reportagem de Ikegami: o crédito é de Ikegami ('Mr. Ikegami'), não de Yono.",
+   "Natal: o presente é do 'Papai Noel Kumano'; Mamoru é criança que ainda acredita; Youko o trata como criança de verdade.",
+   "O brinde é 'cheers' coletivo; o falante é 'todos' (全員), incluindo o menino."
+  ],
+  "cjk_notes": [
+   {"inicio": 10.2, "resolved_subject": "Jinguji (narração)", "addressee": "nenhum", "idiom_or_pun": "'臓器不正移植' = transplante ilegal de órgãos. 'あれは…だろう' = suposição reflexiva.", "subtext": "Pensamento direto: presente do indicativo, sem 'I thought'. É a voz seca da narração de Jinguji no resto do jogo.", "eco": "S24_14.021-.024: 'How deep he was in the illegal transplants, I didn't know. But he had to have had a hand in them.'; S20_12.085-.087."},
+   {"inicio": 17.48, "resolved_subject": "Jinguji (narração)", "addressee": "nenhum", "idiom_or_pun": "'その患者だったというだけだ' = 'só foi o paciente (nada mais)'.", "subtext": "Exonera Hideki Tsurumaki: ele foi paciente, não mandante.", "eco": "S20_12.087: 'Oh, he's a VIP. Son of Toshinari Tsurumaki, the president of Mitsubeni.'"},
+   {"inicio": 25.1, "resolved_subject": "Jinguji (narração)", "addressee": "nenhum", "idiom_or_pun": "'しかし、不法就労に関しては違う' = 'mas o trabalho ilegal é outra coisa'.", "subtext": "Muda o tom: aqui há culpa da empresa.", "eco": "S14_02.036: 'Why would it work foreigners illegally?'"},
+   {"inicio": 28.4, "resolved_subject": "Jinguji (narração)", "addressee": "nenhum", "idiom_or_pun": "'懐が潤う' = 'encher o bolso' (idioma). '危険な場所で働かせる' = pôr para trabalhar onde é perigoso.", "subtext": "O dinheiro vai para a Mitsubeni e a Okayasu-gumi; o risco, para os estrangeiros.", "eco": "S24_20.007: 'Okayasu and his men hadn't stopped at feeding off their workers.'"},
+   {"inicio": 38.52, "resolved_subject": "Jinguji (narração)", "addressee": "nenhum", "idiom_or_pun": "'勝手に' = por conta própria. 'という構造だ' = é essa a estrutura.", "subtext": "Descreve o mecanismo do bode expiatório que Tsurumaki praticou em MOV_09. O 'conta própria' tem de repetir o de MOV_09.", "eco": "MOV_09 15.46 (Tsurumaki): 'つるんで勝手にやったこと'."},
+   {"inicio": 48.34, "resolved_subject": "Youko", "addressee": "Yono", "idiom_or_pun": "'あ、与野さん' = 'ah, Yono'. Sem -san em inglês (regra dela).", "subtext": "Surpresa simpática. Youko chama Yono de 'Yono'.", "eco": "S23_01.027 Youko: 'Good morning. …How are your wife and son?'"},
+   {"inicio": 49.48, "resolved_subject": "Mamoru", "addressee": "Youko", "idiom_or_pun": "'洋子姉ちゃん' = 'maninha Youko', tratamento infantil carinhoso (姉ちゃん = irmã mais velha, informal).", "subtext": "O menino acordou, melhorou, e conhece e adora Youko. É a prova visível de que o menino está bem.", "eco": null},
+   {"inicio": 52.04, "resolved_subject": "Jinguji", "addressee": "Yono", "idiom_or_pun": "'やあ' = 'oi' (informal). 'その後どうだい' = 'e então, como vão as coisas desde aquilo?'.", "subtext": "Pergunta sobre a família e a recuperação.", "eco": null},
+   {"inicio": 54.5, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'ようやく落ち着くことができました' = 'consegui finalmente me acalmar / a vida finalmente se acalmou'.", "subtext": "Alívio de quem passou pelo incêndio e pela prisão.", "eco": "S23_01.028: 'My wife is all right. My son… He still hasn't regained consciousness…'"},
+   {"inicio": 57.76, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'三紅のことを覚えていますか' = 'lembra da Mitsubeni?'.", "subtext": "Introduz a tese dele. Jinguji acabou de pensar na mesma coisa (monólogo).", "eco": null},
+   {"inicio": 64.15, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'差し金' = por instigação / sob as ordens de. 'どうします' = o que faria?", "subtext": "Pergunta hipotética que é uma afirmação.", "eco": "S02_35.003: 'Mitsubeni Group itself also pressed the companies...'"},
+   {"inicio": 74.84, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'陰で操っていた' = manobrava nos bastidores. 'トカゲのしっぽ' = rabo de lagarto (aquilo que se corta para escapar): Okayasu foi descartado para salvar o corpo. Idioma: 'tail-cutting / fall guy'.", "subtext": "Tese: a Mitsubeni é o corpo; a Okayasu, o rabo.", "eco": null},
+   {"inicio": 83.94, "resolved_subject": "Jinguji", "addressee": "Yono", "idiom_or_pun": "'よくそこまで調べたな' = 'você foi longe, hein' (admiração).", "subtext": "Reconhecimento seco e caloroso.", "eco": null},
+   {"inicio": 86.88, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'別に僕の手柄じゃないです' = 'não é mérito meu'. '池上さんのおかげ' = graças ao Sr. Ikegami.", "subtext": "O crédito é do falecido Ikegami; Yono continua a obra dele.", "eco": "S02_29.056: 'Why not write it together, Kyousuke?'; S23_01.016: 'Printout: The contents of Mr. Ikegami's floppy disk'."},
+   {"inicio": 91.2, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'企業のせいで国を出て日本に来た彼らが、その企業のために犠牲になる' = 'quem saiu do país por causa de uma empresa é sacrificado pela mesma empresa'.", "subtext": "É a ironia central: os migrantes de Murson e a Mitsubeni nos dois lados.", "eco": "S02_29.069: 'I was sure the cause of it all had to be pollution disease from factory effluent.'; S02_35.000 (ODA)."},
+   {"inicio": 97.28, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'納得がいきません' = 'não consigo aceitar'.", "subtext": "Indignação contida (frases curtas quando está bravo).", "eco": null},
+   {"inicio": 99.56, "resolved_subject": "Jinguji", "addressee": "Yono", "idiom_or_pun": "'バカを見る' = ser o trouxa, levar a pior. '…か。' = pergunta retórica, sem esperar resposta.", "subtext": "Resignação de quem viu a Mitsubeni escapar; a frase seguinte corrige.", "eco": null},
+   {"inicio": 105.76, "resolved_subject": "Jinguji", "addressee": "Yono", "idiom_or_pun": "'でもね、与野さん' = 'mas veja, Yono' (adversativa amigável).", "subtext": "Muda de resignação para incentivo.", "eco": "S19_05.028 Yono: 'Mr. Jinguji, I'm not giving up!'"},
+   {"inicio": 107.18, "resolved_subject": "Jinguji", "addressee": "Yono", "idiom_or_pun": "'諦めてほしくない' = 'não quero que você desista'.", "subtext": "Retribui a frase de Yono em S19_05.", "eco": "S19_05.028: 'Mr. Jinguji, I'm not giving up!'"},
+   {"inicio": 112.12, "resolved_subject": "Jinguji", "addressee": "Yono (e Ikegami / a imprensa)", "idiom_or_pun": "'君たち' = vocês (os jornalistas). '義務がある' = vocês têm o dever.", "subtext": "A verdade é dever da imprensa, não do detetive.", "eco": null},
+   {"inicio": 116.96, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'はい' = 'sim'.", "subtext": "Palavra única, resposta calma.", "eco": null},
+   {"inicio": 128.06, "resolved_subject": "Kumano", "addressee": "todos, especialmente Mamoru", "idiom_or_pun": "'おほーい！' = 'ho ho ho!' (riso do Papai Noel). 'わしゃ…じゃよ' = fala de velho. 'サンタ' = Papai Noel.", "subtext": "Kumano se diverte com a fantasia; quer ser engraçado mas é carinhoso com o menino.", "eco": "Kumano 'ワシ, bluster, then a sheepish ending' (biblia). S18_14.001: 'What on earth does Jinguji find to love in such a clamorous town? I simply cannot follow him…' (voz dele)."},
+   {"inicio": 133.16, "resolved_subject": "Youko", "addressee": "Mamoru", "idiom_or_pun": "'守君のために' = por causa do Mamoru.", "subtext": "Fala com o menino, com ternura.", "eco": null},
+   {"inicio": 136.76, "resolved_subject": "Kumano", "addressee": "Mamoru", "idiom_or_pun": "'いい子にしてたみたいだから' = 'parece que foi um bom menino'.", "subtext": "Voz de Santa para criança. Kumano em modo paternal.", "eco": null},
+   {"inicio": 142.38, "resolved_subject": "Jinguji", "addressee": "Kumano (para Yono e Youko)", "idiom_or_pun": "'やるね、熊さんも' = 'Kuma, você manda bem'. 熊さん = Kuma.", "subtext": "Elogio zombeteiro, carinhoso.", "eco": "Jinguji chama Kumano de 'Kuma' (glossário)."},
+   {"inicio": 144.1, "resolved_subject": "Yono", "addressee": "Jinguji", "idiom_or_pun": "'素晴らしいキャスト' = 'escalação perfeita' (cast = elenco de peça; piada de figurino).", "subtext": "Brincadeira com o ator escolhido para Papai Noel: o bigode e a barriga de Kumano.", "eco": null},
+   {"inicio": 146.6, "resolved_subject": "Youko", "addressee": "Jinguji e Yono", "idiom_or_pun": "'そんな隅っこにいないで乾杯しましょうよ' = 'não fiquem aí no canto, vamos brindar'.", "subtext": "Os dois homens ficaram de lado, conversando de caso. Youko os traz para a festa.", "eco": null},
+   {"inicio": 153.52, "resolved_subject": "Jinguji", "addressee": "todos", "idiom_or_pun": "'じゃあ始めるとしますか' = 'então vamos começar' (polido, brincalhão com 'ああ' sem graça).", "subtext": "Jinguji cede e abre o brinde, um pouco sem jeito.", "eco": null},
+   {"inicio": 156.65, "resolved_subject": "todos", "addressee": "todos", "idiom_or_pun": "乾杯 = 'saúde / cheers'.", "subtext": "Final do jogo; calor humano.", "eco": null}
+  ],
+  "duvidas_de_transcricao": [
+   "A voz de 10.2 a 45.62 não tem rótulo 'narração' na fonte; é fala solta de Jinguji. A forma simples (だ/だろう) e os quadros dele sozinho, fumando, indicam monólogo/narração.",
+   "Local da festa não é dito; pelos quadros pode ser o escritório de Jinguji ou um quarto de hospital. Não nomear o lugar na legenda.",
+   "'洋子姉ちゃん' em 49.48 vem sob rótulo 'Mamoru' (守), mas a fonte coloca 'あ、洋子姉ちゃん！' como fala do menino; é isso.",
+   "A ordem entre 48.34 e 52.04 depende de quem entra: Youko diz 'あ、与野さん' e Mamoru 'あ、洋子姉ちゃん' quase juntos, e Jinguji fala depois."
+  ]
+ }
+}

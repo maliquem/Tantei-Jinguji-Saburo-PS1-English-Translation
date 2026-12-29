@@ -1,0 +1,169 @@
+{
+ "summary": "Shinjuku West Exit. A schoolgirl hands Miki her lost notebook; Miki's embarrassment; small talk with Youko (how long in Tokyo, studies, Shinjuku's smell, hotel lounge, Gulliver, being dragged around by Yuka); looks at buildings, sky, surroundings; ear-touch thoughts; menu to the agency, Alta, Koma Theater, home.",
+ "tone_profile": "Miki: bright, flustered, funny; guilt about not searching hard enough; warm with Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "observational",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "019",
+   "mood": "startled, comic",
+   "pacing_hint": "quick, exclamations"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "073",
+   "mood": "affectionate, wry",
+   "pacing_hint": "slow, looking"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "201",
+   "mood": "chatty, light",
+   "pacing_hint": "quick dialogue"
+  },
+  {
+   "start_line_id": "203",
+   "end_line_id": "282",
+   "mood": "drifting, anxious",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "283",
+   "end_line_id": "335",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The schoolgirl is a stranger and speaks casually to older women; she is younger than Miki (096).",
+  "The notebook (手帳, Miki's: 'notebook') is a secret diary-like book; Miki says she'd bite her tongue and die if she lost it (010, same idea as the item text). Keep it secret what is in it (154).",
+  "Miki came to Tokyo about two months ago, is a rounin at a prep school, wants to study languages (English, Spanish); Yuka studies/works in chemistry.",
+  "Youko is the same age as Yuka and five years older than Miki (040). Yesterday was Miki's first day of searching (204).",
+  "In 118-127 and its twins Youko and Miki say the same words in every location."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the schoolgirl",
+   "addressee": "Miki (not Youko)",
+   "register_level": "casual teen",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko answers (004) thinking it is for her; 005 お姉さん = Youko, a polite 'miss'."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "舌を噛んで死ぬ = would die of mortification (bite my tongue and die). Same phrase as the item box: keep one wording.",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "声かけられる = being approached by strangers, which happens to Youko often because she is striking (023)."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko = same age as Yuka; gap with Miki five years."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バスロータリー = bus loop (decision), never rotary.",
+   "subtext": null
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "からまれる = being hassled by someone looking for trouble.",
+   "subtext": null
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "the place",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新宿の匂いがする = Shinjuku itself has a smell/air, as rain or sun does. It is NOT Miki who smells of Shinjuku."
+  },
+  {
+   "line_id": "144",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガリバー = Gulliver (giants and tiny people): big on the west side, small on the east.",
+   "subtext": null
+  },
+  {
+   "line_id": "146",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お姉ちゃんの調査 = the search for Yuka (not an investigation Yuka was doing). 148-149: Youko has been dragged around by Yuka since high school."
+  },
+  {
+   "line_id": "211",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "212 女の声 = the schoolgirl, not yet seen or identified by Miki: only a voice."
+  },
+  {
+   "line_id": "228",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "霊感商法 = spiritual-goods scam; キャッチセールス = street pitch.",
+   "subtext": null
+  },
+  {
+   "line_id": "255",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Yuka is doing this to make her reflect on all the worry she caused before, she has reflected enough. 257: Miki is the one who is meant to be worried about, not the worrier."
+  },
+  {
+   "line_id": "335",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Movement is blocked: present tense, the girl is still talking to them."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

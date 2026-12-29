@@ -1,0 +1,65 @@
+{
+ "summary": "Kumano, outside Yodobashi Police Station, picks where to search next; hints at whether the case was turned in at the station; thinks Nakai is careless.",
+ "tone_profile": "Kumano voice, dry, mild grumbling.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "routine",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "011",
+   "mood": "hopeful, then deflating",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "019",
+   "mood": "routine, mild scorn",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "023",
+   "mood": "wry",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). The station is Kumano's own workplace.",
+  "The bar owner at K did not see the case (reported in 010).",
+  "Nakai lost important documents in the case."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Nakai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano judges Nakai for losing important papers."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Nakai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まのぬけた = absent-minded, dim",
+   "subtext": null
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "the station",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wishes the station wouldn't give him more work."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

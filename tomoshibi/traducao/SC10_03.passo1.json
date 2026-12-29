@@ -1,0 +1,84 @@
+{
+ "summary": "Night at St. Anne's Column. Jinguji meets a local office worker, asks if he saw a Japanese man and woman (showing Iwatani's photo), and the man has not. On a second visit the man recognizes him; small talk about his city and Innsbruck. Optional: a paper on the column reads ISBG (a password to keep). Menu: notebook, photos, move on.",
+ "tone_profile": "Quiet night walk, polite small talk, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "cold, quiet night",
+   "pacing_hint": "smoke lines and notebook"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0047",
+   "mood": "polite, slightly disappointed",
+   "pacing_hint": "photo question and move on"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0091",
+   "mood": "courteous, friendly",
+   "pacing_hint": "looking around, finding the man, asking"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0100",
+   "mood": "idle, then amused",
+   "pacing_hint": "column look, touch, hidden note"
+  }
+ ],
+ "invariants": [
+  "The man has not seen Iwatani or a Japanese man and woman (0029-0030, 0035, 0082).",
+  "He has lived in the city all his life and has never been to Japan; people come from Germany, Italy and Fulkia (0076-0077).",
+  "The note on the column reads ISBG in color {c2}: copy the four letters exactly, never explain them; Jinguji removes the paper.",
+  "He asks the man first through the photo, later when they meet again 0052-0053 the man remembers him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0045",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Orphan line after the farewell branch: 'What is it? Did something happen?' It may belong to a branch where Jinguji lingers; translate as a standalone question."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "man",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is mostly inside buildings during the day, so he would not have noticed. 0088 is a variant of the same excuse (at work)."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "man",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "住めば都 = home is wherever you live",
+   "subtext": "Answer to 'is Tokyo nice?': it grows on you. 0075 he laughs, same everywhere."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tourists fill the street so Iwatani's pair could be overlooked; he asks anyway, just in case."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Four capital letters in {c2}: ISBG is a bonus-menu password; not an organization. Keep letters and color mark."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

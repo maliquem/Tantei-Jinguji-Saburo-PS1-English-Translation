@@ -1,0 +1,28 @@
+{
+ "summary": "Jinguji stands in the reception room of the station. With no cigarettes he cannot smoke; otherwise he lights up. A short exit prompt and the choice not to leave yet.",
+ "tone_profile": "Short, dry, first-person past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "brief, routine",
+   "pacing_hint": "very short boxes: arrival, smoking, exit choice"
+  }
+ ],
+ "invariants": [
+  "Smoking line: 'I lit a cigarette' is a fixed series sentence; the no-cigarettes line is fixed too.",
+  "The reception room is where he stops (応接室); at the end he leaves it or stays to hear more."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "応接室 = reception room (visitor room), not the front desk."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

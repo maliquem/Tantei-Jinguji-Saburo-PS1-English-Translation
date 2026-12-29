@@ -1,0 +1,122 @@
+{
+ "summary": "At the village entrance Yono recalls how long he has been here and that one thing still nags him: the mountain path the chief has forbidden him to enter. He looks around and recalls the villagers' account of how the factory ruined them.",
+ "tone_profile": "Yono's reflective reporter voice; quiet curiosity turning to unease about the village's secrets, and sympathy for the villagers.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "restless, curious",
+   "pacing_hint": "slow, longer reflective sentences"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "024",
+   "mood": "businesslike",
+   "pacing_hint": "menu, glasses, destinations, notebook"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "035",
+   "mood": "uneasy, reluctant",
+   "pacing_hint": "the forbidden path and places the chief restricted"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "044",
+   "mood": "sober, admiring",
+   "pacing_hint": "the villagers' account of the factory's damage"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕); first person.",
+  "The village is just south of the capital Daban along the coast; the entrance is where he stands.",
+  "The mountain path is forbidden by the chief; Yono respects it for now; the chief says it is a sacred place for the village.",
+  "Stay-length stays as the original (about one month in 001, two weeks in 036); do not reconcile them.",
+  "Villagers' account: farmers lost land for the factory, the sea was polluted, catches dropped, those who could not live in the village left for cities, so the population fell sharply.",
+  "Menu/choice items are fixed (Mountain Path, House, Villager, Pier, Beach, Village Chief's House, Chaiwat's Shop, Cancel)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "あの山道 = 'that mountain path'",
+   "subtext": "the path is the one thing left unexplored, the object of his curiosity"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "眼が悪くなった = his eyesight has worsened; rationalizing why the glasses keep slipping"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "the chief (restricted it)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "マナー違反 = bad manners / breach of etiquette",
+   "subtext": "he treats it as a courtesy matter, not a legal one"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "outsiders",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "よそもの = outsiders",
+   "subtext": "らしい = he heard it, not certain; trailing off"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he took care not to violate villagers' privacy"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "が、しかし = but, even so",
+   "subtext": "despite his care, a few places in the village were off limits"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "the villagers (the account)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "農民 = farmers; という = reported speech",
+   "subtext": "it is what villagers told him, not his own observation"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "the villagers",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "必然的に = naturally, as a result: a chain of cause and effect"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "genuine admiration for the villagers' resilience"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

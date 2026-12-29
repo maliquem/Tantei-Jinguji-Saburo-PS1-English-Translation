@@ -1,0 +1,49 @@
+{
+ "summary": "Youko, narrating, at a busy passage (the station underground). She remembers Maeda, a friend of the Boss who lives somewhere in the underpass, and decides to look for him for information.",
+ "tone_profile": "Youko: hesitant, hopeful, soft.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "purposeful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "018",
+   "mood": "hopeful, anxious",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "024",
+   "mood": "discouraged",
+   "pacing_hint": "Look boxes stand alone"
+  }
+ ],
+ "invariants": [
+  "Maeda is an acquaintance of Jinguji (先生), not necessarily of Youko; she has met him a few times (S03_10).",
+  "Narrator is Youko; destination 'Underpass' is the lead."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『前田さん』 in corner quotes = a name she sets apart as a known person",
+   "subtext": "Maeda is the Boss's acquaintance living in the underpass; no quote marks needed in English."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Boss also said Maeda might know something."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

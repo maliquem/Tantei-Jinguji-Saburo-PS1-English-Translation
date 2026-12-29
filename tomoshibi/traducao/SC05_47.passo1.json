@@ -1,0 +1,53 @@
+{
+ "summary": "Masataka tells how he began the flute: a music teacher's flute at primary school, local and national prizes, music college, a year of study in Vienna where he was crushed and learned little more than scraps of German and the taste of beer and wine.",
+ "tone_profile": "Proud and nostalgic, then deflating into rueful self-mockery. Spoken, quick, sloppy-polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "proud, nostalgic",
+   "pacing_hint": "a run of little boasts, each one a step up"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0011",
+   "mood": "deflated, wry",
+   "pacing_hint": "short beats: 'hubris', Vienna, the fall, the last real playing"
+  }
+ ],
+ "invariants": [
+  "Masataka comes from the countryside, where flutists were rare; he won a district contest and placed in the national contest; the trophy is probably still at his parents' home.",
+  "He went to a music college (音大) on his parents' money, then studied one year in Vienna and felt crushed: he learned bits of German and the taste of beer and wine.",
+  "That year was the last time he played the flute seriously."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe that's why I got ahead of myself': hubris."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking list of what he brought back from Vienna."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That' = the year in Vienna; he says it was probably the last time he really played."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

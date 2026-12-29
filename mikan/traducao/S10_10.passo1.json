@@ -1,0 +1,108 @@
+{
+ "summary": "Yono's own scene, at Soubunsha. Menu/examine text: his thoughts about the case and Ikegami, his notebook, and a printout of Ikegami's floppy on the Okayasu-gumi's income from smuggling.",
+ "tone_profile": "Yono, first person (boku): earnest, reflective, longer sentences; the printout is dry memo shorthand.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "quiet, reflective",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "010",
+   "mood": "restless resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "019",
+   "mood": "routine",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "025",
+   "mood": "grief for Ikegami, ambition",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "031",
+   "mood": "dry, analytical",
+   "pacing_hint": "memo style"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku), not Jinguji.",
+  "Ikegami is dead; Yono will finish his report, then go back to freelancing.",
+  "The printout is Ikegami's floppy; D and R stay bare letters; R is Shouichirou Gotou.",
+  "Okayasu-gumi earns from foreigners smuggled in, but the risk is too big, so other angles must be investigated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yono (the place = Soubunsha office)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calmest place for him because it is Ikegami's workplace."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Once the report is done he goes back to freelance; implies finishing it ends his tie to Ikegami's world."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wanted to surpass Ikegami while Ikegami was still alive; now impossible."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "memo title",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Title of a printout section, not a sentence."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "memo",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leading colon marks a bullet-style definition: the profit is collecting a fee from the smuggled foreigners."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "memo",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence continues across boxes 028-030; keep it as one flowing statement."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Ikegami (author of the memo)",
+   "addressee": null,
+   "register_level": "memo",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "D and R are unexplained bare letters here; R = Gotou. '追って' = to be followed up later."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

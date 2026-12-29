@@ -1,0 +1,51 @@
+{
+ "summary": "Bookshelf, heater and remote: the heater can be set to turn on but not off by timer; the remote is for an air conditioner with no timer.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "neutral",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "009",
+   "mood": "noting an oddity",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "017",
+   "mood": "noting",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "Heater: can be turned on by timer reservation but cannot be turned off by timer; if you fell asleep it would stay on (009).",
+  "Remote: for the air conditioner; this old type has no timer function; on/off are all manual.",
+  "015 reads: 'With this you couldn't even fall asleep with it left on', not a conclusion; keep the literal sense."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "the heater",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タイマー予約: scheduled on-timer",
+   "subtext": "On by timer, no off by timer."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "a person using the air conditioner",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ambiguous: with no timer you can't set it to turn off, so you couldn't sleep leaving it on. Keep literal; do not turn it into a clue."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

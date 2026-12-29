@@ -1,0 +1,111 @@
+{
+ "summary": "Night on Yasukuni Street. Miki and Youko look at the signs, traffic, crowd and each other before choosing where to go next; Miki's thoughts are idle and comic with a thread of fear of losing Youko.",
+ "tone_profile": "Miki narrating: quick, chatty, a little silly, homesick for normal life; the comfort she takes in Youko is real. Short thoughts, exclamations, backing down.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "idle, wry, a little dazed",
+   "pacing_hint": "short looking-around thoughts"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "036",
+   "mood": "light, teasing",
+   "pacing_hint": "quick banter, Youko calm"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "056",
+   "mood": "restless, impatient to leave",
+   "pacing_hint": "one or two thoughts per hint"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "072",
+   "mood": "neutral menu text",
+   "pacing_hint": "item and move choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; she calls Youko 'Youko' and her mother and sister by 'my mother' / 'my sister', never 'Sis' in narration.",
+  "Location is Yasukuni Street at night; Miki is a cram-school student (she hopes to be at university next year).",
+  "Youko calls her 'Miki'.",
+  "The ear-touch / hair-brush lines are fixed hint-menu prefixes; the thought after each is free."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko is the one who might vanish",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki fears losing Youko, as she lost her sister; light tone hides it"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "消え入る = fade away, be swallowed by the noise",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "時間という概念にとらわれない = Shinjuku ignores the idea of time; joke about nonstop nightlife",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "wistful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "来年 = next year at university; she failed her entrance exams"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry understatement: the electric bill must be terrible"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": null,
+   "addressee": "Miki",
+   "register_level": "Youko amused, mildly teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "joke: night-only activity will make eyes 'degenerate' like cave fish",
+   "subtext": null
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "しらん = casual 'I wonder', playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,29 @@
+{
+ "summary": "Masataka cheerfully leaves the office, telling Jinguji that Shouka comes back tomorrow, thanking him and promising to visit. The 'senão' branch drops the Shouka line.",
+ "tone_profile": "Light, relieved, Masataka's eager casual-polite speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "bright, grateful",
+   "pacing_hint": "fast, bouncy"
+  }
+ ],
+ "invariants": [
+  "Masataka believes Shouka is coming back tomorrow; it is only his belief and must not be commented on.",
+  "He is leaving the office (where he had been staying) in good spirits.",
+  "The last box (0005) is an empty target and does not need translating."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'また遊びに来ます' = he will come by again; a social phrase, not a plan."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

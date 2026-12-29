@@ -1,0 +1,60 @@
+{
+ "summary": "At the village entrance Yono resolves to verify whether the water test report was right and to respect villagers' pain by not going to the temple path. He reflects on the village's natural harmony and his need to help.",
+ "tone_profile": "yono: reflective, protective.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "setting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "026",
+   "mood": "resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "036",
+   "mood": "tender observations",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The village lies a short way south along the coast from Daban.",
+  "The mountain path leads to the temple holding the sick; he must not touch the villagers' wound, so he does not go there now.",
+  "He aims to check whether the earlier water test report was accurate."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Do not go up: respecting the villagers' pain, not a locked door."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He must do his utmost so they do not regret telling him the truth."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The village shows that convenience is not everything."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

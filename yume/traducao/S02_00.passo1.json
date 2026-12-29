@@ -1,0 +1,330 @@
+{
+ "summary": "Jinguji wakes from the recurring bad dream in his private room behind the office, hungover with fatigue after finishing a pile of paperwork. The office phone rings; he does not answer, smokes, and through the wall overhears Youko's side of a call with an old friend (Yuka) who wants a detective. He tries to deduce the caller and subject from Youko's half of the conversation, then goes to the office.",
+ "tone_profile": "Jinguji narrating: dry, drowsy, self-mocking, short sentences. Smoking and laziness are the jokes; no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "weary, uneasy",
+   "pacing_hint": "two short beats, long pause"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "043",
+   "mood": "lazy, dry, self-mocking",
+   "pacing_hint": "slow, looking around the room"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "089",
+   "mood": "drowsy, wry",
+   "pacing_hint": "cigarette routine; ellipses are real pauses"
+  },
+  {
+   "start_line_id": "090",
+   "end_line_id": "107",
+   "mood": "mildly alarmed, put off",
+   "pacing_hint": "phone ringing; he does not move"
+  },
+  {
+   "start_line_id": "108",
+   "end_line_id": "186",
+   "mood": "curious, playful puzzle",
+   "pacing_hint": "he recalls the call; same lines repeat if he retries"
+  },
+  {
+   "start_line_id": "187",
+   "end_line_id": "269",
+   "mood": "idle, then eavesdropping",
+   "pacing_hint": "phone rings, Youko answers next door, he overhears"
+  },
+  {
+   "start_line_id": "270",
+   "end_line_id": "283",
+   "mood": "reluctant resolve",
+   "pacing_hint": "short, ends with curiosity about the consultation"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He is in his private room; Youko is in the office next door. He calls her Youko, never 'Ms.'",
+  "He only hears Youko's half of the call, never Yuka's. He learns from it that the caller is Nagata Yuka, an old friend, that it is about an investigation (someone, a suspicion), and that Youko will consult him.",
+  "Youko's phone call with Yuka is quoted again in S02_00 (overheard, Youko's side only) and S03_00 (both sides), and as evidence in S55_00: every shared line must read word for word the same in all places.",
+  "The call mentions meeting at the coming-of-age ceremony (seijinshiki) and a kimono; Yuka's number and the home phone detail are only Youko's side.",
+  "The bad dream is a recurring leitmotif: do not explain or describe it.",
+  "He is out of cigarettes in some branches and takes a spare pack: keep the smoking details as written (empty box, spare pack in the drawer or on the desk).",
+  "He has finished a batch of jobs the day before; it is nearly noon; he slept in his clothes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Again... that dream, huh': the dream is the recurring bad dream; leave it unexplained."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fell asleep here last night over the paperwork; the complaint about paperwork is self-directed, not at Youko."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Unfortunately, this is definitely my own room': dry joke, a sofa that stinks of smoke and a desk full of clutter.",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wondering aloud if Youko has not arrived yet; shortly after he realises she must be in the office."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He notices something off: Youko should be in the office, yet no one picks up the phone."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Sarcastic: a new job tends to arrive just when the old ones are done.",
+   "subtext": "'It is always like that.'"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Joking: 'Working energetically right after waking is not bad... no, it is bad.'",
+   "subtext": null
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The office phone keeps ringing and nobody answers (heard through the wall); not him calling."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has been thinking this for months; a self-mocking admission, not a plan."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I know it's out of control, but...': he lights up anyway; the sentence is left hanging."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nobody picks up... though nobody but Youko would': Youko is the only person who could be answering, hence the puzzle."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As expected, I couldn't take it easy': the smoke gets interrupted by the thought of the call."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She said it was a consultation for me': he caught that part of Youko's side of the call."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He believes he can tell who called and what it was about from Youko's voice alone; this starts the little deduction exercise."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I can't accept this': he is not satisfied with his own deduction."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprise at hearing Yuka's name; first 'Yuka' of the call."
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "成人式 = the coming-of-age ceremony at twenty, where women wear kimono.",
+   "subtext": "Yuka has just said (unheard) that Youko looked beautiful in a kimono."
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": "mock-formal",
+   "register_shift": "drops from casual to exaggerated politeness (由香さん, desu/masu) as a tease",
+   "idiom_or_pun": null,
+   "subtext": "Youko turns Yuka's compliment back on her with fake formality; playful, not cold."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Finishes the teasing line: 'in the kimono'."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Laughing: 'still the same, Yuka'. Yuka has just snapped back, unheard."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gently puzzled: Yuka phoned the agency, though Youko had given her the home number. Do not add a reason."
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two questions in one box: what kind of investigation, then whether Yuka has any idea (who/what)."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka has gone silent or drifted: Youko calls her back."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Youko",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'It's fine / don't mention it', answering Yuka's thanks (unheard), then goodbye.",
+   "subtext": "Closes the call warmly."
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reconstructs the call as 'something like that'; he is not certain of it."
+  },
+  {
+   "line_id": "145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I just got something wrong, no need to go back over it': he is dismissing the retry."
+  },
+  {
+   "line_id": "201",
+   "resolved_subject": "Youko",
+   "addressee": "caller",
+   "register_level": "polite, professional",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her standard answer; the only moment Jinguji realises she is there."
+  },
+  {
+   "line_id": "203",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She was there after all': relief and a little embarrassment."
+  },
+  {
+   "line_id": "230",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I couldn't help listening in': mild guilt, dry."
+  },
+  {
+   "line_id": "283",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The consultation she mentioned also nags at me': he overheard Youko say she would consult him; leave the content vague."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

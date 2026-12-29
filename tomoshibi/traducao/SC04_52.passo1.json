@@ -1,0 +1,112 @@
+{
+ "summary": "Night, outside Shouka's apartment building, Narukozaka Heights. They say good night; Shouka asks Jinguji to tell Masataka to see her off properly tomorrow. Jinguji thinks of Sachiko Suda, Shouka's age and a co-worker, whom he failed to find. Shouka is off on a trip starting tomorrow.",
+ "tone_profile": "Quiet, fond, a little melancholy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "gentle",
+   "pacing_hint": "goodnight; Shouka's request"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0017",
+   "mood": "melancholy",
+   "pacing_hint": "thinking of Sachiko Suda"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0030",
+   "mood": "idle",
+   "pacing_hint": "smoking beats"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0053",
+   "mood": "quiet",
+   "pacing_hint": "street asleep; last words"
+  }
+ ],
+ "invariants": [
+  "The building is Narukozaka Heights (ハイツ成子坂) (0001); call it an apartment house/apartment.",
+  "Shouka asks that Masataka come to see her off properly tomorrow (0009).",
+  "Sachiko Suda is Shouka's age and used to work at the same place; Jinguji has not been able to find her (0013-0017).",
+  "Shouka is going on a trip starting tomorrow (0047). Do not add anything about destination or company.",
+  "Masataka is asleep at the office (0048)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She lingers silently before asking her favor."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Questioning '?' then a follow-up question."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time here: 'one more time he thought they were happy', then a memory of Sachiko."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "仲間 = coworkers, same workplace",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His failure to find her may be what makes him think this."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: has Masataka used up a lifetime's luck here?"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "あらぬ疑い = unfounded suspicion",
+   "subtext": "Standing around a girl's apartment could be misread."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is tired from being dragged around by Masataka; she goes on a trip tomorrow."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

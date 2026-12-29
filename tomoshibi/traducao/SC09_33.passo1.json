@@ -1,0 +1,43 @@
+{
+ "summary": "Night outside the restaurant Griechenbeisl, where Iwatani and a companion reserved a table. Jinguji smokes or doesn't, looks around, and may go in. Menu: surroundings, restaurant, going in.",
+ "tone_profile": "Calm, slightly wistful night description; plain and concrete.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "resolved, restless",
+   "pacing_hint": "short lines"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0049",
+   "mood": "observational",
+   "pacing_hint": "descriptions; entering choice"
+  }
+ ],
+ "invariants": [
+  "Iwatani's party reserved this restaurant; Jinguji is sure they ate here.",
+  "The restaurant is named Griechenbeisl; the original spells it two ways (0001, 0047): always 'Griechenbeisl'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Restaurants built to look like this also exist in Japan, but they are nearly all imitations."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "書き入れ時: peak business hour.",
+   "subtext": "Evening is when the place earns most."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,128 @@
+{
+ "summary": "Walking back to the Mini at night, Miki stops and stares at her apartment building, anxious. Jinguji resolves to tell her what he has found: Murooka is a pawn, Oomori may be behind him, much is unknown. Miki steadies herself and they head back to the office.",
+ "tone_profile": "Quiet, heavy night scene. Jinguji is gentle in deeds, blunt in words; Miki frightened but brave. Serious, unsensational.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "worried, still",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "023",
+   "mood": "lonely",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "050",
+   "mood": "serious, then resolved",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "065",
+   "mood": "brooding",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "125",
+   "mood": "practical",
+   "pacing_hint": "neutral"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Miki is 19; her room is on the first floor and is dark. She is in shock that Oomori is Yuka's supervising associate professor.",
+  "What he tells her: Murooka is only a pawn; Oomori is the likely one moving him; open questions: why Oomori got into drugs, why she did that to Yuka, who the man who ransacked the house was and how he fits.",
+  "Certainty he states: if Oomori admits her lie and they get hold of PCD, Yuka will surely be saved. PCD stays three letters, unexplained.",
+  "Kuma should be at the office; plan: tell him about Oomori so the police move, and get the MO analyzed.",
+  "He is out of cigarettes in the first cmd4 branch; in the others he lights one. Miki promises not to sink again until Yuka is saved.",
+  "Jinguji's report is meant to make a 19-year-old face reality, not a client report."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Contrast: not a report to a client but to make a girl face reality"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji (reporting)",
+   "addressee": "Miki",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "駒 = pawn/tool in a game",
+   "subtext": "Oomori is only 'likely' (可能性が高い); do not state it as proven"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Oomori",
+   "addressee": "Miki",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "担当助教授 = the associate professor in charge of Yuka; the shock is for Miki"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, shaken",
+   "register_shift": null,
+   "idiom_or_pun": "真犯人 = the real culprit",
+   "subtext": "Keep the culprit gender-neutral where the original is"
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "the man who ransacked her home",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "男 is stated, so 'man' is allowed; identity unknown"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": "plain, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "認め = Oomori admits her lie; ＰＣＤさえ手に入れば = if we merely get PCD"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "emotional but firm",
+   "idiom_or_pun": "お姉ちゃん = her sister Yuka",
+   "subtext": "Narration/speech: 'my sister' or 'Yuka', not 'Sis' (she is speaking about her)"
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Breathes the warm night air in place of a cigarette"
+  },
+  {
+   "line_id": "123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki's feet are rooted; he wonders whether to drag her on, then decides to finish telling her first"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

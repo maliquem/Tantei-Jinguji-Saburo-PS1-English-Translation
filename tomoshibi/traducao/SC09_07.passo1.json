@@ -1,0 +1,68 @@
+{
+ "summary": "Jinguji walks into the Hotel Astoria lobby and speaks to a polished front-desk clerk, then looks around (chandeliers, postcards, spotless counter). Asking for Marlboro, the exit and questions to the clerk are the menu.",
+ "tone_profile": "Dry; the clerk is immaculately polite; light travelogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "polite, wry",
+   "pacing_hint": "clerk greeting, cigarette exchange"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0047",
+   "mood": "observational",
+   "pacing_hint": "lobby, counter, clerk"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0052",
+   "mood": "formal, businesslike",
+   "pacing_hint": "clerk's offers to help; Jinguji asks his question"
+  }
+ ],
+ "invariants": [
+  "Place: lobby of the Hotel Astoria in Vienna. Iwatani stayed here; Jinguji wants to confirm whether he is still registered/present.",
+  "Jinguji asks for Marlboro and the clerk fetches it; a smoking area exists but he will smoke outside.",
+  "The clerk is formal hotel staff, never casual."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "the front clerk",
+   "register_level": "polite-casual (かな)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Short, courteous ask for cigarettes."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "在否 = whether he is (still) there.",
+   "subtext": "He must first confirm if Iwatani is staying."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "the front clerk",
+   "register_level": "formal-ish",
+   "register_shift": null,
+   "idiom_or_pun": "折り入って = there is something particular I need to ask.",
+   "subtext": "Moves from small talk to the real question."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "the front clerk",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I wonder if I was of help': deferential, not doubtful."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

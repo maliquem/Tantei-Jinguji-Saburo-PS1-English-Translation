@@ -1,0 +1,58 @@
+{
+ "summary": "Kumano walks the dim corridor to Yuka's room, steeling himself to see her and to tell Miki. He fears the case is worse for the delay Ishizuka scolded him for. Menu boxes of hesitation: the emergency exit tempts him, the room is dark and unsunlit.",
+ "tone_profile": "Kumano narrating: heavy, steady, plain; no jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "heavy",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "026",
+   "mood": "isolated, grim",
+   "pacing_hint": "look boxes; 010-015 the emergency exit is a moment of weakness he rejects"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "042",
+   "mood": "guilty, anxious",
+   "pacing_hint": "033/039 echoes Ishizuka's accusation"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "083",
+   "mood": "hesitant",
+   "pacing_hint": "menu boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miki has not yet arrived (021, 082-083).",
+  "The corridor gets no sunlight (007): echoes the sunlight motif of Miki's scenes.",
+  "033/039: 'as Superintendent Ishizuka puts it, the delay in the investigation caused this?' is Kumano's guilt, not agreement.",
+  "'Hospital Room' (病室) and 'Yuka's Ward' (由香の病室) are different targets; keep both as ready.",
+  "020/025 犯されて is the same typo as S19_04/003: 'poisoned by PCD'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "020",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "犯されてしまった (typo of 侵されて)",
+   "subtext": "'Yuka Nagata, who has been struck down by PCD'."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As long as I'm working the Serial Disappearances, I can't avoid meeting Yuka.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

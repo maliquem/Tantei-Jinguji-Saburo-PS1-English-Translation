@@ -1,0 +1,48 @@
+{
+ "summary": "Ome Kaido Crossing at night: car lights, a few smoke lines, menu text, and thoughts about Shinjuku's traffic.",
+ "tone_profile": "Quiet, observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "still",
+   "pacing_hint": "lights and smoke"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0025",
+   "mood": "menu text",
+   "pacing_hint": "labels"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0030",
+   "mood": "observational",
+   "pacing_hint": "traffic"
+  }
+ ],
+ "invariants": [
+  "Ome Kaido begins here; the Great Guard and Yasukuni Street carry as much or more traffic."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "The original has a typo 揺れれて: read as 揺れて ('swaying')",
+   "subtext": null
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "るつぼ: a crucible of cars",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,65 @@
+{
+ "summary": "Staff joke screen: the director's muttering, a tired young woman complaining about bugs and no sleep.",
+ "tone_profile": "Cute, whiny, self-mocking developer's aside in a young woman's colloquial voice; comic exhaustion, short boxes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "neutral, informative",
+   "pacing_hint": "title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0005",
+   "mood": "neutral, informative",
+   "pacing_hint": "short whiny complaints, drawn-out sighs"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0006",
+   "mood": "neutral, informative",
+   "pacing_hint": "title (repeat)"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0008",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "No character file: a comic aside from the development team. Page 0001-0005 is one speaker, the (female) director, whining about bugs, all-nighters, cup ramen and wanting to ship the master.",
+  "Box 0006 repeats the title of box 0000 (filled automatically)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the director (a woman)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "う〜ん, つらいよう, ねむいよう: drawn-out whining endings, cutesy",
+   "subtext": "Playful complaint"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "the director",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お肌がぼろぼろ: her skin is wrecked from all-nighters"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "the director",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マスター: the final gold master disc sent to the factory"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

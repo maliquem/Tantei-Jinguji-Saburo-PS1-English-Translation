@@ -1,0 +1,53 @@
+{
+ "summary": "On an unfamiliar route the dog suddenly balks, then breaks away, and the man chases after it.",
+ "tone_profile": "Same casual dog-talk; turns from teasing to sudden alarm and annoyed shouting.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "easy, teasing, then puzzled",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "004",
+   "mood": "startled, irritated",
+   "pacing_hint": "sharp shouts, then a sigh"
+  }
+ ],
+ "invariants": [
+  "Narrator is still the unnamed man with the dog; he has little time (he has to get to work).",
+  "The dog has never been on this route; it becomes frightened and runs off, the man goes after it.",
+  "Quote stays open across boxes; box 004 ends the speech (closing quote there). Box 005 is the digit filler 01234, keep as is."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the dog suddenly stops or hangs back",
+   "addressee": "the dog",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そんなに恐いんなら…… trails off: he is half-joking, about to say something like 'then we'll turn back / let me carry you'",
+   "subtext": "he reads the dog's behavior as fear of a new place and has no idea of the real cause"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "the dog bolts, pulling free",
+   "addressee": "the dog",
+   "register_level": "rough shouting",
+   "register_shift": "from coaxing to shouting",
+   "idiom_or_pun": "こらっ = hey!",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "I",
+   "addressee": "the dog / himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "しょうがないなぁ = resigned 'oh, for crying out loud', then follows it",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

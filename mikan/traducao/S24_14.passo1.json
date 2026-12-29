@@ -1,0 +1,136 @@
+{
+ "summary": "Narrator: Jinguji (ore). Two weeks after the hospital search, on November 18, Jinguji and Kumano stake out Harumi Pier in a car, waiting for the Okayasu-gumi smuggling ship. Out of cigarettes, cold, tension with small friendly talk (canned coffee, tea). Radio call: the ship has appeared.",
+ "tone_profile": "Cold, patient noir stakeout; wry about smoking; warm with Kuma.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "cold, tense, atmospheric",
+   "pacing_hint": "slow, sea imagery"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "025",
+   "mood": "reflective",
+   "pacing_hint": "slow, thoughtful"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "075",
+   "mood": "waiting, then rush",
+   "pacing_hint": "quiet; radio call quickens it"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Date is November 18 (written in the ledger of Okayasu-gumi), place Harumi Pier. 001 is a header card ('...Harumi Pier... November 18...').",
+  "Kumano never asked where Jinguji got the tip; Jinguji had broken into Okayasu-gumi's office (illegal entry), and Kuma kept quiet to protect him.",
+  "Tanigawa is already arrested for Gotou's murder; Itagaki will be held responsible.",
+  "Jinguji has no cigarettes; his last was smoked earlier.",
+  "Kuma offers canned coffee to Jinguji, hot tea for himself; says it is not Youko's coffee.",
+  "The pull tab line: he never found a use for them; now truly trash.",
+  "Radio message 037 (and 072 repeat): Inspector Kumano, ship appeared, hold position, over."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "two weeks after the search",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 家宅捜査 here is the hospital search."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "seawater",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "汚れを吸い取った緑色の海水",
+   "subtext": "Green water soaking up the filth of all Tokyo residents; metaphor."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Illegal entry and smuggling certain to happen today."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji's tip",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The tip's source was unclear, hence Kuma's trouble getting the raid approved."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見当がついていた = had an inkling",
+   "subtext": "Kuma may have guessed what Jinguji did."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "家宅侵入 = breaking into the office",
+   "subtext": "Kuma kept his mouth shut to hide Jinguji's break-in."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Itagaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手を付けた = got involved in",
+   "subtext": "A man like Itagaki, why get into illegal practices; unanswered."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "きおった (dialect) = it's come",
+   "subtext": "'Here they come at last!'"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Doesn't look like anything's moving.' Soft trailing."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "とまではいかないが = 'not quite as good as'",
+   "subtext": "Dry joke about Youko's coffee being better."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maehara killed Gami (Ikegami); Jinguji wonders if he can stay calm."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

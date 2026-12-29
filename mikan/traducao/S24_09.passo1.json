@@ -1,0 +1,78 @@
+{
+ "summary": "Jinguji stands outside Gotou's office after the murder. Press have thinned out. He checks the sign and the office entrance, buys cigarettes at a vending machine, and repeats his reasoning about who benefits from Gotou's death.",
+ "tone_profile": "Dry, observational noir; short sentences; quiet cynicism about the press.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "watchful, wry",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "033",
+   "mood": "somber, observant",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "042",
+   "mood": "analytical, confident",
+   "pacing_hint": "measured"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), past tense.",
+  "Gotou was murdered in his office; this is the scene of the murder. Few reporters and a few police remain. There is only one entrance.",
+  "He buys Marlboro at a vending machine nearby (his usual brand).",
+  "Branch boxes (line 041 and 042) depend on the destination chosen, not read in sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "025",
+   "resolved_subject": "the office",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "主のいない事務所 = an office with no master",
+   "subtext": null
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "the press",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "マスコミが喜ぶ格好の材料 = just the sort of material the media love",
+   "subtext": "Dry cynicism."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Gotou (if he talked)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "窮地にさらされる = both put in a tight spot",
+   "subtext": "Same reasoning as S24_05/024-025, shortened (says '不正' not '不正臓器移植')."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo option 'Go Inside' (中にはいる) shown after he has already finished the reasoning: he has no need to look inside again."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "カンが正しければ = if my hunch is right",
+   "subtext": "Toua General Hospital will give the clue to arrest the culprit."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

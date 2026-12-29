@@ -1,0 +1,210 @@
+{
+ "summary": "Youko (narrating) and Miki stand in front of Alta in Shinjuku, looking for any lead on Yuka's disappearance and a place to research the meaning of PCD. Youko studies Miki's grief, they chat, and Youko questions strangers with comic, fruitless results.",
+ "tone_profile": "Youko: warm, observant, soft self-questions; light comedy in the street answers; undercurrent of worry for Miki.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "calm, busy crowd",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "030",
+   "mood": "tender, worried",
+   "pacing_hint": "reflective, short observations"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "051",
+   "mood": "gentle, Miki brave then breaking",
+   "pacing_hint": "dialogue, small pauses"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "129",
+   "mood": "comic, deadpan",
+   "pacing_hint": "quick exchanges with stranger replies"
+  },
+  {
+   "start_line_id": "130",
+   "end_line_id": "152",
+   "mood": "tired, searching",
+   "pacing_hint": "short reflective"
+  },
+  {
+   "start_line_id": "153",
+   "end_line_id": "179",
+   "mood": "neutral menu",
+   "pacing_hint": "one line each"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; she calls Miki 美貴ちゃん, Yuka 由香; Miki calls Youko 洋子さん/'you' politely and Yuka お姉ちゃん (sister).",
+  "Miki joined the investigation by asking to; she has lived with Yuka only a few months (034).",
+  "Today's plan: find a place where chemistry can be researched to learn what PCD means (134, 137).",
+  "Alta = the big screen building at Shinjuku East Exit; the screen is hard to see from the street below (023).",
+  "The Shinjuku area has no known link to Yuka, so searching here is put off (046-051).",
+  "Location choices: Shinjuku West Exit, Kabukicho, Yasukuni Street, In front of Koma Theater, Office.",
+  "Passers-by (辺りの人) are anonymous strangers; each answer is a separate case, never a sequence. They never know Yuka or PCD.",
+  "Youko tells strangers Yuka is 25 (original says 25 here; elsewhere 24). Keep 25 as written.",
+  "PCD stays three bare letters; nobody in these scenes knows what it means; Youko does not know either.",
+  "Menu/target/choice names must match the same English in every scene (Miki, Shops, Notebook item, Cell Phone, Stay Here, Go Out)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko cannot picture ordinary-looking Miki asking to join the investigation; 005 wonders if anyone can change when it counts. Miki's request is a known fact."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Shinjuku screen: music and laughter sound hollow compared with the real drama of the city; not about TV content being bad per se.",
+   "subtext": null
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": null,
+   "addressee": "Youko",
+   "register_level": "polite, young",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki says she rarely comes to Shinjuku and doesn't know it yet."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Yuka",
+   "addressee": "Miki (self-talk then to Miki)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko realizes Miki has only lived with Yuka for a few months."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Miki and her sister Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki starts a happy memory, then catches herself: 'before sis disappeared'. Youko's 042 gently prompts; Miki covers (043-044). 045 is a long silence, she is near tears. Do not state the grief."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "casual, to Miki",
+   "register_shift": null,
+   "idiom_or_pun": "無謀もいいとこ = it would be sheer recklessness.",
+   "subtext": null
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "polite, to a stranger",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Age given as 25 (kept as written)."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Stranger: the only Yuka they know is Suzuki Yuka, so it's not her. Name should stay Suzuki Yuka.",
+   "subtext": null
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "stranger",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Stranger confuses 'Nagata Yuka' with a nearly-famous idol, then corrects to 'Mizuno Sachiko'.",
+   "subtext": "074: Youko's thought: not one character matches (Mizuno Sachiko has no characters in common with Nagata Yuka). The English names must also share no obvious letters/sound or the joke fails."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "chatty, tip-of-the-tongue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "077-083: stranger thinks it's a quiz show, guesses a woman legislator, says 'so close!' when Youko declines. Youko's 081 is speechless; 082 is a polite exit."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Is it a credit card or something?' is a guess at an abbreviation; she is unsure (092 'no?').",
+   "subtext": null
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Stranger names a past idol group, then corrects to 'CCA'; 'Huh?' (100) is Youko's baffled reply; 102 Youko doubts such a group existed. Pun by mismatch with PCD: keep both as three bare letters.",
+   "subtext": null
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stranger recites trivia: the giant monitor is 'Alta Vision'; the building has the studio of the long-running noon show. Do not name the show."
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Youko thinks: I wasn't asking for directions (the stranger answered as if she were).",
+   "subtext": null
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "私は髪をかきあげた = Youko brushes her hair back; recurring beat before her thought, same in every location.",
+   "subtext": "Beat for the cmd4 lines; keep identical wherever it recurs."
+  },
+  {
+   "line_id": "149",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko regrets that she reminded Miki Yuka is gone; 'they were always together'."
+  },
+  {
+   "line_id": "156",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "システム手帳 = personal organizer notebook (Youko's); same English as the item everywhere in the group."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

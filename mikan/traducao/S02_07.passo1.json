@@ -1,0 +1,61 @@
+{
+ "summary": "Out in the moonlit village, Yono sees the chief and Somchai walking toward the forbidden path, and decides to follow them to the temple.",
+ "tone_profile": "Tense, curious, tipping from caution to compulsion.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "calm, watchful",
+   "pacing_hint": "setup, menu"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "019",
+   "mood": "surprised, tense",
+   "pacing_hint": "spotting the two men"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "024",
+   "mood": "resolved, uneasy",
+   "pacing_hint": "following into the dark"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first person.",
+  "It is night; moonlight is bright enough to see by; the village has no neon at all.",
+  "The side street leads to the forbidden mountain path; two figures are walking there and they are the chief and Somchai (013 'if I'm not mistaken').",
+  "Yono decides to follow them; he feels his reason can no longer hold him back (019).",
+  "He follows them to the temple (神殿, shrine/temple): the temple is first named in 020."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "two people walking",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "見間違いでなければ = if my eyes aren't deceiving me",
+   "subtext": "identification is tentative"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "爆発寸前 = on the verge of exploding; 理性を呼び戻す = call my reason back",
+   "subtext": "his doubts have overpowered his judgment; he knows he is crossing a line"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he strains his eyes in the dark; 023 'Isn't that the chief and Somchai…?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

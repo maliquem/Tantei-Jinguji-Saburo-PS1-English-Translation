@@ -1,0 +1,63 @@
+{
+ "summary": "Yasukuni Street at night. Youko watches Miki gaze at the signs and traffic; humorous chat about electricity bills; self-blame and urge to get the photo; travel prompt.",
+ "tone_profile": "Youko narrating: warm admiration of Miki's curiosity; Miki jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "observant, fond",
+   "pacing_hint": "signs, traffic, shops"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "031",
+   "mood": "comic",
+   "pacing_hint": "Miki's electricity-bill jokes"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "050",
+   "mood": "urgent",
+   "pacing_hint": "thoughts about the photo, the marina"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "076",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. 靖国通り = Yasukuni Street. Oomori may flee by cruiser; they should be heading for Miki's home or the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "恐ろしい事になっていそうね = 'it must be terrifying', mock-serious about the bill."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "すごい事言い出すのね = 'you come up with the wildest things'."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マリーナヘ is マリーナへ (typo)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

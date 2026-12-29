@@ -1,0 +1,77 @@
+{
+ "summary": "Profile cards 11/12: Sentarou Mitsuhashi, Tetsuji Murai, Megumi Isozaki.",
+ "tone_profile": "Extras profile text: plain, short, friendly-neutral third person, present tense, like a game manual. Dry facts; mild humor only where the original has it. No narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "neutral, mellow",
+   "pacing_hint": "Mitsuhashi card"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "012",
+   "mood": "neutral, heavy",
+   "pacing_hint": "Murai card: ex-cop addict and father of Oomori"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "021",
+   "mood": "neutral, bleak",
+   "pacing_hint": "Isozaki card; Last two lines are menu options (Finish / Back to Start) and the repeated card footer."
+  }
+ ],
+ "invariants": [
+  "Mitsuhashi: 70, landlord of Mitsuhashi Apartments; left real estate at 50 after 32 years, started running apartments in Yoyogi with savings; sickened by shady sales in the real estate days; now enjoys shogi and an easy life; lives with his 68-year-old wife; three sons are salarymen in Tokyo; careful not to meddle in tenants' lives.",
+  "Murai: 57, unemployed; from Akita; father of Kyouko Oomori; Oomori is his wife's maiden name; was a police officer; on a momentary lapse tried stimulant drugs (覚醒剤) and began his fall; became addicted, beat his wife and daughter, sold the household goods to buy more; discovered, dismissed, arrested, sentenced; divorced while in prison; recovered from addiction and his mind came back, spending his days in prison in regret; released last autumn; has been travelling to find his wife and daughter, whose whereabouts are lost, to apologize.",
+  "Isozaki: 20, part-timer; expelled from a private Tokyo high school after being caught shoplifting for fun; with friends expelled with her she hangs around Shibuya daily; moves between friends' homes, no contact with parents for nearly two years; then met Murooka, a PCD dealer; hooked on PCD, she does whatever he says for the drug."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Murai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大森は妻方の姓 = Oomori is the wife's surname, so Murai is Kyouko's father"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Murai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ほんの気の迷い = a moment's lapse",
+   "subtext": "覚醒剤 = stimulant drugs, not PCD"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Murai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "実刑判決 = actual prison sentence",
+   "subtext": null
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "補導 = taken into custody by police for juvenile misconduct",
+   "subtext": null
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Isozaki",
+   "addressee": "Murooka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＰＣＤ売人 = PCD dealer",
+   "subtext": "PCD stays three bare letters"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,104 @@
+{
+ "summary": "Narrator: Yono. Interview with Gotou, in a wheelchair after recent surgery, pompous and boastful. Yono flatters him; Gotou says he had end-stage cirrhosis, four months of treatment, and gives away Dr. Akio Tanigawa of Toua General Hospital. Menu/inventory boxes are fixed.",
+ "tone_profile": "Gotou: pompous, condescending, self-satisfied. Yono: polite, flattering, privately sceptical, reporter's instincts.",
+ "beats": [
+  {
+   "start_line_id": "017",
+   "end_line_id": "024",
+   "mood": "observing the room",
+   "pacing_hint": "descriptive"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "040",
+   "mood": "pompous monologue, boredom",
+   "pacing_hint": "long speech chain"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "057",
+   "mood": "probing under flattery",
+   "pacing_hint": "builds to Tanigawa's name"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "060",
+   "mood": "farewell, ironic",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Gotou is in a wheelchair, in a soft suit, with a grey blanket over his legs, after recent surgery (liver trouble, stress).",
+  "Gotou says he had end-stage cirrhosis, about four months of treatment, and credits Dr. Akio Tanigawa at Toua General Hospital.",
+  "Yono does not know it was a transplant; he treats the illness as a possible lead only.",
+  "Gotou talks about his proposal on industrial-waste recycling facilities, begun when he was a prefectural assembly member.",
+  "Yono calls Gotou 先生 (Mr. Gotou); in narration he says bare 'Gotou'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "022",
+   "resolved_subject": "Gotou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "大理石まがい = fake marble",
+   "subtext": "Pretentious furnishings; Nietzsche and Rousseau sets he never reads."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『黒い影』 = fictional psychological-horror title",
+   "subtext": "Trendy books for show."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "casual-pompous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where the speech has finished: 'And that's about the size of it.'"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "おだてあげた = flattered him",
+   "subtext": "Deliberate flattery to loosen his tongue."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Yono",
+   "addressee": "Gotou",
+   "register_level": "very polite, flattering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Request to record his 'battle with illness' is a fishing excuse."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "内科の権威 = authority in internal medicine",
+   "subtext": "Gotou's wording; the biblia calls Tanigawa a surgeon, so keep what Gotou says."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Gotou",
+   "addressee": "Yono",
+   "register_level": "patronising",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irony: Gotou urges him to tell voters the truth."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

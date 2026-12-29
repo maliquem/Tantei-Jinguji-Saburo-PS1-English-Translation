@@ -1,0 +1,30 @@
+{
+ "summary": "Domkuan International Airport lobby, crowded. Yono waits among Japanese tour groups, holding Ikegami's ashes in white satin. He and Ikegami are going home to Japan in a way neither expected.",
+ "tone_profile": "Subdued, numb, solemn.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "hollow, solemn",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (boku); 'Domkuan International Airport' is the name.",
+  "Ikegami's remains (ashes) are carried in white satin; Yono holds them firmly.",
+  "The 'unexpected return' means Ikegami comes home as ashes.",
+  "Box 003 is the bare digit string 01234; copy it exactly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono and Ikegami (the two returning)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Return in an unexpected form' = Ikegami returning dead, as ashes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

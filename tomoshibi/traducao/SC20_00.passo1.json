@@ -1,0 +1,36 @@
+{
+ "summary": "Character file for Saburo Jinguji.",
+ "tone_profile": "Neutral, compact profile-card prose.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "informational",
+   "pacing_hint": "one card"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0011",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "'Character File' header lines are pre-filled (Character File). Labels (Name/Occupation/Age/Birthday/Blood Type) sit in {c2}…{c0}. The kana reading line under each name has no Japanese-script equivalent: drop it. '/' in the source marks a line break inside one box.",
+  "Saburo Jinguji, Head of Jinguji Detective Agency; 30; birthday 2/6; blood type AB.",
+  "Third son of Haruhiko Jinguji, head of the international corporation Jinguji Group. After university he refused to succeed his father and went alone to America; in New York he worked as a detective's assistant and built his know-how. Returned, opened Jinguji Detective Agency in Kabukicho, Shinjuku. Since then, with his assistant Youko Misono, he has solved many difficult cases.",
+  "His fame reaches Shinjuku's Yodobashi Police Station (his jurisdiction) and the Kabukicho area."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "profile",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'総帥' = head/chairman of the group; 'コンツェルン' = Jinguji Group (fixed)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

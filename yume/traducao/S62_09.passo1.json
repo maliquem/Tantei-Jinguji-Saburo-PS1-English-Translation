@@ -1,0 +1,28 @@
+{
+ "summary": "Closet: he'd like to open it but cannot; leave it to the police.",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "neutral, wry",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "He would like to open it but cannot act on his own; being here is already acting on his own (wry); what he wants to check is not a spot anyone would see; leave such places to the police."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "self-mocking",
+   "idiom_or_pun": "勝手な事: acting without authorization",
+   "subtext": "He is there with Kuma's tolerance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

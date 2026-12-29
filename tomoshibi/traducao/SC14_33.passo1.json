@@ -1,0 +1,91 @@
+{
+ "summary": "Deduction scene at Asami Wharf after Miyake said he saw Nirasaki and David meeting there. Since the Kanto Meiji-gumi forbids guns, Nirasaki's gun means he got it on his own. The memo in his room says 'Function' and 'David'; Function is the Kabukicho club where a Fulkian called David deals in something. Years ago Nirasaki was interested in a Fulkian gun broker, so gun trade plus harbor suggests smuggling. The new-model handgun information came from Miyoshi of Yodobashi Forensics, who left a message on the answering machine; wrong choices (Karasuhama, Shirahato, Kuma, Kasumi) are rejected.",
+ "tone_profile": "Jinguji reasoning aloud, dry and logical. Wrong branches: mildly self-mocking ('I am not such a drunk that thinking of bars scrambles my memory').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0017",
+   "mood": "methodical",
+   "pacing_hint": "how Nirasaki got the gun; wrong-branch corrections"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0035",
+   "mood": "methodical",
+   "pacing_hint": "Function and David; the smuggling link"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0055",
+   "mood": "methodical, wry on wrong picks",
+   "pacing_hint": "who analyzed the guns"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0074",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Correct answers: Acquired on His Own; Kabukicho Club; Smuggling; Miyoshi (Yodobashi Forensics).",
+  "Nirasaki here is 韮崎 the yakuza (kanji); David (ダビッド, also Ｄａｖｉｄ) is a Fulkian dealer at the club Function.",
+  "Miyake is the Asami Wharf port office clerk who saw the two meet.",
+  "Only the Meiji-gumi's gun ban is stated; no one else in the gumi is known to carry a gun.",
+  "Names of choices and notebook labels must match each other (Issued by the Meiji-gumi / Passed On by a Member / Acquired on His Own / Mail Order)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴 = Nirasaki; 'what it means that he holds a gun' leads into the choices."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "映画のような話",
+   "subtext": "Mail order is 'like something from a movie' (a rejected wrong answer)."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fulkians show up at the Kabukicho club (Function)."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アルタ前の…… = the Karasuhama of the Alta police box."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アル中",
+   "subtext": "Self-mocking: he is not enough of a drunk to mix up his memory over a bar."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

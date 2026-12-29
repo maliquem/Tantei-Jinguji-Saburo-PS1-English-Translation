@@ -1,0 +1,182 @@
+{
+ "summary": "Forensics room at Yodobashi station. Miyoshi, the oddball forensics officer, greets him with 'Anything to analyze?', asks for strange objects, bans smoking, and asks for his old pull tabs. If he gives one, she tips him off about the bar near his office (Bar Kasumi). Optional looks at the notebook and pull tabs.",
+ "tone_profile": "Dry, deadpan comedy; Jinguji bemused by Miyoshi's non sequiturs. Narration in his first-person (ore).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "neutral, setup",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "011",
+   "mood": "wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "017",
+   "mood": "flat, item text",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "022",
+   "mood": "wry, observational",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "045",
+   "mood": "comic, deadpan",
+   "pacing_hint": "quick exchanges, punchline lands on the last line of each"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "057",
+   "mood": "mild comic",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "062",
+   "mood": "deadpan letdown",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "095",
+   "mood": "comic, then amused resignation",
+   "pacing_hint": "Miyoshi bubbly, Jinguji clipped"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). The scene is a collection of separate branches; boxes of different branches are not read in sequence.",
+  "Miyoshi is a woman, forensics officer; addresses him as Jinguji-san (Mr. Jinguji); he calls her by surname.",
+  "Smoking is banned in the forensics room; Jinguji puts the cigarette back each time.",
+  "Miyoshi collects old-style pull tabs (プルリング); giving one earns a hint: look in front of his office to find the regular bar (Bar Kasumi), and she promises more tips for more pull tabs. Refusing gets only her disappointment.",
+  "The Kumano doll was made by her, modeled on Kuma.",
+  "Notebook and pull tab item texts are shared with other scenes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "担当係官の三好女史: 女史 is a respectful term for a (professional) woman; Miyoshi is the forensics officer in charge."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "the doll",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'この人' in 009 = Miyoshi, whose taste he can't understand; the doll is of Kuma (Kumano)."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "何か鑑識します？ = 'Shall we analyze something?' used as a greeting, like 'What can I do for you?'",
+   "subtext": "The oddity is that she greets with a forensics offer; 024 comments on it."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Genuinely disappointed that there is nothing to analyze."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "Answer to 'what would you do with it?' is 'analyze it', a flat tautology.",
+   "subtext": "Deadpan joke; Jinguji's '…' silence in 033 is the reaction. 039 and 048 (S04_11) reuse it."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "外に出たい leads to 'to look for strange things' in 038.",
+   "subtext": "She envies his being busy and out and about; but her reason for going out is comic."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'見てあげますよ' = offering to analyze whatever he carries; he proposes his notebook."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Truncated on purpose ('I was about to light a…'); he is interrupted by realizing/being told it is no-smoking."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji (while looking at the notebook)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Absurdly tautological analysis: 'a black leather notebook, nothing more'; 062 is his self-mockery for expecting something."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "プルリング is the old pull-tab (ring that detaches from the can), not the current stay-on tab."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second visit variant (caso 1): she asks if he is really giving the pull tab; same offer as 069."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Game hint: 'look closely in front of the office' = the way to Bar Kasumi appears on the street screen. 'なじみのバー' = his regular bar. She has only heard good things about the bar; she has not necessarily been."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pouting: she had meant to reward him with good information."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

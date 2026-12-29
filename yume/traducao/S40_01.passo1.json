@@ -1,0 +1,225 @@
+{
+ "summary": "Kumano in the lodge's living room. He finds the phone with an answering machine and plays the message: Noda, speaking intimately to Kyouko, asks if she got the MO, says things are too hot on his side, proposes meeting at the usual place, warns her about Jinguji and Kumano, and says he will wait. This confirms Noda is Oomori's accomplice. Kumano is crushed; Youko, who knew, comforts him quietly. Kumano phones Yodobashi Police Station for backup and ambulances. Other boxes: looking around, inventory, movement choices.",
+ "tone_profile": "Kumano narrating, gloomy and shaken: the usual bluster drops away and the mustache tic turns into grief. Short, halting lines around Noda. Past tense; present only for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "gloomy, watchful",
+   "pacing_hint": "slow looking-around"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "065",
+   "mood": "dread, then grief",
+   "pacing_hint": "long pause before play; message lines short and flat; ellipses are real silences"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "097",
+   "mood": "strained, tender",
+   "pacing_hint": "Youko soft, Kumano breaks"
+  },
+  {
+   "start_line_id": "098",
+   "end_line_id": "113",
+   "mood": "brisk, businesslike",
+   "pacing_hint": "phone call, clipped"
+  },
+  {
+   "start_line_id": "114",
+   "end_line_id": "134",
+   "mood": "grieving, brooding",
+   "pacing_hint": "slow, unfinished thoughts"
+  },
+  {
+   "start_line_id": "135",
+   "end_line_id": "165",
+   "mood": "sorrowful",
+   "pacing_hint": "inventory lines, plain"
+  },
+  {
+   "start_line_id": "166",
+   "end_line_id": "202",
+   "mood": "numb, then purposeful",
+   "pacing_hint": "functional choices; 182-183 stunned"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ). Youko calls him 熊野さん (Inspector Kumano); he calls her Youko; Noda bare.",
+  "Rooms: living room (居間), isolation ward (隔離室, same English as the menu, also in prose), bedroom, kitchen, outside. The phone has an answering function (留守番機能付き = answering machine).",
+  "Noda's message (054-058), same words as S40_00/101-102: he calls her 'Kyouko' (京子, given name, intimate) and himself 'ore' (the mask is off); asks whether she has the MO (disk); 'it's already dicey on my end'; when she is ready, meet at the usual place; 'watch out for Jinguji and Kumano-san'; 'I'll go ahead and wait'. Kumano recognizes the voice (053) before the label names Noda: keep 053 nameless ('that voice I knew so well').",
+  "Kumano suspected for a while (064-065, 085-088: Noda's behavior had been getting odd); he wanted to believe in Noda until he had proof (019). Youko knew since her abduction and kept silent until asked (015-019); 017 breaks off ('when Youko was held, Noda probably…'): leave unfinished.",
+  "Youko mentions another girl who escaped outside and asks if she was saved (081-082); Kumano's silence (083) is because she is dead and he will not tell her.",
+  "080: 'as long as there is PCD, they'll be saved quickly' is conditional: they have NOT found PCD yet in this scene (that is S40_04).",
+  "069-070 and 043 (S40_02): 臨床実験 (clinical trial) corrected to 人体実験 (human experiments): keep the euphemism-to-blunt contrast.",
+  "Phone call (101-112): Yodobashi Police Station, Criminal Investigations; Kumano's rank Inspector; he reports the culprit's hideout (a private vacation house, 個人別荘), asks for backup and an ambulance for two PCD addicts, does not know the address and explains the route; the station will notify Yamanashi Prefectural Police.",
+  "Oomori is a woman (大森もかわいそうなやつ, 彼女 in S40_02): pity for her and all criminals (115-116), not forgiveness.",
+  "Item boxes (Police Notebook, Missing Person Photo, Polaroid) and their descriptions repeat in every block of this group (marked '=' or already translated): same English everywhere. 警察手帳 = Police Notebook (proof he is a cop, not the organizer or a plain notebook). The dead third girl is the one Youko trusted with a message; Kumano knows she is dead and hopes Youko never learns."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Kumano about Youko's tired face",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Echo of the line already translated elsewhere (≈): 'It was no wonder…'."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Noda (probably), when Youko was held",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence breaks off after 野田は……; do not complete it."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "the voice on the machine",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "聞きなれた = so familiar; Noda is named only by the label in 054."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Noda",
+   "addressee": "Kyouko Oomori",
+   "register_level": "intimate, private",
+   "register_shift": "mask off: ore, given name 'Kyouko'",
+   "idiom_or_pun": null,
+   "subtext": "Tells us Noda and Oomori are close; no hint of how."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Noda",
+   "addressee": "Kyouko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＭＯ = MO (disk); こっちはもうヤバイ = 'it's getting too hot/dangerous on my side'",
+   "subtext": null
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Noda",
+   "addressee": "Kyouko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "例の場所 = the usual place (echo)",
+   "subtext": "Place never named in the message."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Noda",
+   "addressee": "Kyouko",
+   "register_level": null,
+   "register_shift": "bare 'Jinguji' (rude) but 熊野さん keeps -san",
+   "idiom_or_pun": null,
+   "subtext": "Noda is rude to Jinguji (bare name) but keeps a respectful form for Kumano (熊野さん): keep that contrast; it is what hurts Kumano."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "臨床実験 vs 人体実験",
+   "subtext": "Kumano's blunt correction (070): 'to put it plainly, human experiments'."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＰＣＤさえあれば = 'as long as there is PCD'",
+   "subtext": "Conditional, not a find (see invariants)."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent because the girl who fled is dead (see invariants); do not add words."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "broken, pleading",
+   "register_shift": null,
+   "idiom_or_pun": "わかっとった = 'I knew'",
+   "subtext": "Repeats 'I knew' then admits Noda had been acting strange."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ほっておいとくれ = 'leave me be for a while'",
+   "subtext": null
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "the dialing/ringing; open 「 with no closing",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "099-100 are silence/waiting on the line; the original forgot the closing 」 and the next box is another speaker (police)."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "Kumano",
+   "addressee": "the desk officer",
+   "register_level": "curt, official",
+   "register_shift": null,
+   "idiom_or_pun": "犯人のアジト = the culprit's hideout (no gender)",
+   "subtext": null
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Kumano",
+   "addressee": "the desk officer",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "個人別荘 = private vacation house (別荘, not 山荘)",
+   "subtext": null
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "the desk officer",
+   "addressee": "Kumano",
+   "register_level": "polite, snappy",
+   "register_shift": null,
+   "idiom_or_pun": "山梨県警 = Yamanashi Prefectural Police",
+   "subtext": null
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stated plainly: Oomori's accomplice was Noda."
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stunned, 'Why, Noda?'; do not explain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

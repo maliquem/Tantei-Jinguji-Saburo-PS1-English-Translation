@@ -1,0 +1,176 @@
+{
+ "summary": "Jinguji searches the disordered archives room of Toua General Hospital for medical chart shelves F and G, as Saitou instructed, checking dozens of out-of-order lettered shelves, equipment files, medical books, and hospital pamphlets before pulling both target charts.",
+ "tone_profile": "Dry, methodical Jinguji narration ('ore'), mildly exasperated by the chaotic shelving and dryly amused by hospital pamphlets; brief encounters with two records-room staffers. Identical to D3_CARTE except for a 1-particle typo in box 005.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "purposeful, mildly put out",
+   "pacing_hint": "task setup and two brief staff encounters"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "038",
+   "mood": "methodical, surprised at the disorder",
+   "pacing_hint": "rapid shelf-label checks; brief beat of disbelief at 013-015"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "069",
+   "mood": "patient, slightly wry",
+   "pacing_hint": "unlabeled shelves, textbooks, pamphlets (dry joke at 064), and remaining lettered shelves"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "083",
+   "mood": "relieved, decisive",
+   "pacing_hint": "two symmetrical discovery paths (F then G, or G then F) and already-checked states"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), first-person, past tense for actions and present/direct thought for immediate observations.",
+  "D3_CAR (linked to S24_26 in metadata, CAR.BIN) is identical to D3_CARTE (S20_12, CARTE.BIN) across all 84 boxes except box 005 ('書類には' in D3_CAR vs '書類は' in D3_CARTE, both meaning 'the papers he's holding'). Both scenes must translate identically.",
+  "Saitou (斉藤, locked) in the Records Office (記録課) told Jinguji to find shelves F and G.",
+  "Exact shelf labels must be preserved verbatim: A, B, C, D, E-1, P-1, R-2, R-1, Q, P-4, P-3, P-2, R-3, R-4, S-1, S-2, S-3, S-4, E-2 (appears at both 028 and 033), E-3, K, J, I-1, E-4, E-5, L, M-1, M-2, O-3, O-2, O-1, T, I-2, H, plus target shelves F and G.",
+  "Keep 'medical chart(s)' for カルテ and distinguish them from medical equipment files (医療機器の資料), medical books (医学書), and hospital pamphlets (病院のパンフレット).",
+  "Fix original JP typo in 039 ('ナンバーががない' -> no number) and 005 ('書類には' -> 'the papers')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Saitou; Jinguji (implicit listener)",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reminder when entering/searching the room"
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "speaker: a male records-room staffer",
+   "addressee": "Jinguji",
+   "register_level": "casual helpful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "helpful spatial clue: shelf G is farthest from the door"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "the staffer from 003",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "subject dropped; continues describing the same man"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "he (the staffer from 003-004); Jinguji observing",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "書類には = JP typo for 書類は (matches D3_CARTE/005)",
+   "subtext": null
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "speaker: a second, polite staff member",
+   "addressee": "Jinguji",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "並びがバラバラ = arranged all out of order / higgledy-piggledy",
+   "subtext": "explains why finding F or G isn't straightforward"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "I (staff member); you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "politely tells Jinguji to search on his own"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji thinking",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "きっとここが…… = surely this must be (F or E-2)...",
+   "subtext": "sets up the surprise in 014-015"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji reacting to P-1 next to E-1",
+   "addressee": "himself",
+   "register_level": "casual, surprised",
+   "register_shift": "mild disbelief",
+   "idiom_or_pun": "なんだ、〜のか = what, they aren't in order?",
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "shelf label E-2",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "duplicate E-2 label in the source (also at 028); keep exact label"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "this shelf",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ナンバーががない = original JP typo for ナンバーがない",
+   "subtext": null
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself",
+   "register_level": "dry, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry deadpan joke: never figured a hospital needed PR brochures"
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "気合いを入れて = buckle down / get serious",
+   "subtext": "branch when F is found before G"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "relief",
+   "idiom_or_pun": null,
+   "subtext": "branch when F is found second, after G"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "気合いを入れて = buckle down / get serious",
+   "subtext": "branch when G is found before F"
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": "relief",
+   "idiom_or_pun": null,
+   "subtext": "branch when G is found second, after F"
+  }
+ ],
+ "model_used": "gemini-helium-high"
+}

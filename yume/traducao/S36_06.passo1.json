@@ -1,0 +1,150 @@
+{
+ "summary": "Kumano narrates. At a crime scene a young girl lies dead, found this morning. Jinguji suspects she is one of the Serial Disappearances girls; Kumano then recognizes her as the third missing person he was hunting. Jinguji shows Kumano the sketch with Youko's message from the pass holder: Youko says Kyouko Oomori, the PCD suspect, is holding her and three other weak women. Jinguji recognizes the lakeside view (Lake Kawanaka) but notes the sketch shows one chimney where the factory has two. They agree to search at once, the two of them.",
+ "tone_profile": "Kumano narrating: pompous-gruff, fatherly, then stunned. Jinguji terse and tense. Real urgency, no jokes except Kumano's mustache habit.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "bewildered, grim",
+   "pacing_hint": "short exchange, Kumano has no answers"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "022",
+   "mood": "somber, procedural",
+   "pacing_hint": "scene description, Kumano's detective eye"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "071",
+   "mood": "shock, then urgent resolve",
+   "pacing_hint": "recognition, the note, the reveal, the decision to go"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "122",
+   "mood": "anxious, determined",
+   "pacing_hint": "inventory remarks; Kumano orders the cop, plans to get details in the car"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi). He calls Jinguji 'Jinguji'; Jinguji calls him 'Kuma'.",
+  "The dead girl is unnamed; she is the third missing person of the Serial Disappearances. Cause of death is PCD, not stated in this scene.",
+  "Youko's written message (049-052) is a note, not speech: 'I am Youko Misono, assistant at Jinguji Detective Agency in Shinjuku. I am now being held by Kyouko Oomori, suspect in the PCD case. Three other women were already being held; they are weakened. Please notify the police urgently.' The quote marks open in 049 and close at 052 only.",
+  "The sketch shows ONE chimney; the real factory has TWO. Never blur the number.",
+  "Jinguji recognizes the view because he searched around Lake Kawanaka; he knows the place is by the lake.",
+  "Murooka's story: a mystery woman gave the orders. Jinguji says that woman is Oomori (Oomori is named openly here, after the reveal).",
+  "Murooka is already under arrest thanks to Jinguji."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have no idea' (さっぱり); he is as lost as Jinguji"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "someone died, so this is no prank (いたずら); the girl is a real body"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの娘 = the dead girl; first time Jinguji links her to the missing-girl case; he 'might' be right, not certain"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "half-recognition: he has seen her somewhere, cannot place it yet"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I've already given the order about her identity' (to the police)"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the paper comes from the pass holder; 046 the writing is on the back of the landscape drawing"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I've covered most of the area around Lake Kawanaka, so I know this view'; he has been searching there"
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the chimney in the drawing 'should be two' at the real factory; this is the clue, keep the numbers"
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "bluster",
+   "idiom_or_pun": "ふもっ！！！ is Kumano's explosive grunt as he remembers; render as a short exclamation, not a word",
+   "subtext": null
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "bluster, then sheepish apology (スマン)",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Kumano (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Murooka's testimony: a woman behind him gave the orders; Kumano does not yet accept it is Oomori (113 is a question)"
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "question in Kumano's head: is Oomori that mystery woman?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

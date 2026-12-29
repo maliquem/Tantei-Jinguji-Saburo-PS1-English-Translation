@@ -1,0 +1,92 @@
+{
+ "summary": "Narrator: Yono (boku), reporter. In a bare executive-style office at Toua General Hospital, he finishes his interview with Dr. Tanigawa. Tanigawa boasts of Japan's best transplant record and a steady organ supply, takes Yono's barb ('like an engineer') as praise, and lets slip that a reporter named Ikegami came before. Yono now has proof Ikegami visited, and wonders why Ikegami, who worked two reports at once, came here before leaving the country. Item texts: Ikegami's floppy printout on Okayasu-gumi income from smuggling.",
+ "tone_profile": "Cold, clinical, uneasy; Yono observant and reflective, Tanigawa smug and mechanical",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "uneasy, reflective",
+   "pacing_hint": "slow; Yono wonders what Ikegami was after"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "036",
+   "mood": "chilly, observational",
+   "pacing_hint": "look-around descriptions of room, window and Tanigawa; short beats"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "046",
+   "mood": "wary interview, quiet irony",
+   "pacing_hint": "Tanigawa's boasting, Yono's dry barb, then the slip about Ikegami"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "055",
+   "mood": "quiet satisfaction",
+   "pacing_hint": "short; Ikegami's visit is confirmed"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "063",
+   "mood": "dry, memo style",
+   "pacing_hint": "terse report note in Ikegami's voice; one sentence runs across lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono, first person; he calls Ikegami 'Mr. Ikegami' (池上さん).",
+  "Tanigawa is the deputy director and a surgeon; Yono is a reporter interviewing him on his hospital tour.",
+  "Tanigawa admits an earlier reporter 'Ikegami' came and said something similar; Yono now has confirmation Ikegami met him.",
+  "Ikegami visited the hospital before leaving the country and was working on two reports at once.",
+  "Tanigawa takes Yono's 'like an engineer' remark as a compliment; Yono meant it as a dig.",
+  "The floppy printout names only Ikegami's one known point on Okayasu-gumi smuggling income; D and R stay bare letters, R: Shouichirou Gotou, no gloss of what they mean."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "041",
+   "resolved_subject": "Yono",
+   "addressee": "Tanigawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "技術者のような口振り = talks like a technician/engineer, i.e. treats bodies like machines",
+   "subtext": "veiled criticism wrapped in polite words; must read as a barb Tanigawa misses"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Yono",
+   "register_level": "polite, proud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he repeats Yono's word 技術者 proudly, confirming he took it as praise"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Tanigawa",
+   "addressee": "Yono",
+   "register_level": "polite, offhand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "feigned vagueness (確か...かな) about Ikegami; 同じようなこと = something along the same lines, left vague"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Yono (about Ikegami)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "掛け持ち = juggling two things at once",
+   "subtext": "wonders why Ikegami took on this hospital too"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Ikegami (memo voice)",
+   "addressee": null,
+   "register_level": "clipped notes",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "line begins with a bullet-like semicolon; the sentence 060-062 runs on across boxes"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

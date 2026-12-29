@@ -1,0 +1,93 @@
+{
+ "summary": "In front of Alta. Miki watches Youko and the crowd; Youko again asks if Yuka came to Shinjuku, Miki says nothing special. Miki starts to mention a ramen shop Yuka promised to take her to and stops. A sad, quiet block ending in the usual menu.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. The ramen promise should land softly; the rest is idle and wry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "035",
+   "mood": "idle, wry, a little lonely",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "056",
+   "mood": "tentative, then catching herself",
+   "pacing_hint": "dialogue; pause at 051-056"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "091",
+   "mood": "pensive, then small sad joke",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "092",
+   "end_line_id": "111",
+   "mood": "menu",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki (000 is the same sentence Youko narrates elsewhere; keep it equal).",
+  "Miki has been with Yuka only a few months and knows Shinjuku little (044-046).",
+  "Ramen shop: seen on TV, Yuka promised to go with her before she vanished; Miki breaks off mid-line in 050-056.",
+  "Miki is a ronin (failed entrance exams): she compares herself to the idle people sitting in the crowd (029-030)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "030",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "浪人 = a student who failed the entrance exams and is studying to retake them; she says she is as idle as they are.",
+   "subtext": null
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She breaks off because she has just brought up Yuka's disappearance in an everyday anecdote."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'No…' covers the awkward moment; she then says the ramen shop line."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence: she cannot go on."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lashing out at the happy crowd, aware it is unfair (八つ当たり = taking it out on others)."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka",
+   "register_level": "inner voice, childish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maybe Yuka disliked treating her to ramen: Miki offers to pay herself; half joke, half plea."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

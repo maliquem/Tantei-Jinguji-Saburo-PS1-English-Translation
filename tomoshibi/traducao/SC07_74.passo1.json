@@ -1,0 +1,57 @@
+{
+ "summary": "Outside in the night, Jinguji lights a cigarette and goes over Serizawa's talk. The man closest to being the false Nirasaki is Masataka's kind senior. He dislikes suspecting him, but the facts leave no room: Iwatani is possible, so he will investigate Iwatani.",
+ "tone_profile": "Private, serious, restrained; a short monologue with a firm last line.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "grim, thoughtful, resolved",
+   "pacing_hint": "a slow line-by-line monologue ending on a flat decision"
+  }
+ ],
+ "invariants": [
+  "The facts that point to Iwatani: a link to Yuuwa Trading and the ability to accompany Shouka on the trip (0006). He treats it as a possibility, not proof (0007).",
+  "Masataka admires Iwatani; Jinguji knows Masataka would be angry at the suspicion (0004).",
+  "He admits that he is letting a personal feeling into a case, which he normally does not (0005).",
+  "0010 is an empty target (no text)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "幾何学模様の光 = the geometric pattern of lights (windows and neon)",
+   "subtext": "He thinks back to Serizawa's account."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji; the nice-seeming senior of Masataka = Iwatani",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "先輩 = a senior colleague",
+   "subtext": "Wry shock at the irony."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "感化される = to be influenced by someone",
+   "subtext": "Self-mocking: Masataka has rubbed off on him."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flat closing line; the decision is as simple as that."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

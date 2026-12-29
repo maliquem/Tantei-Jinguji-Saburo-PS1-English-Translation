@@ -1,0 +1,28 @@
+{
+ "summary": "Kumano drives to the hospital ahead of Noda, glad Yuka was found alive but dreading having to tell Miki the truth; Yuka is poisoned by PCD.",
+ "tone_profile": "Kumano narrating: heavy, plain.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "heavy, dreading",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. He goes ahead of Noda by car.",
+  "'The truth' he must tell Miki (002) is that Yuka is poisoned by PCD (and the police theory); 003 犯された is a typo for 侵された: 'poisoned/afflicted by PCD'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "犯された (typo of 侵された)",
+   "subtext": "'Yuka Nagata, struck down by the drug PCD', not a sexual meaning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

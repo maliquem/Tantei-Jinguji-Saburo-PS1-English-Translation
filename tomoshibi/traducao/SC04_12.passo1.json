@@ -1,0 +1,757 @@
+{
+ "summary": "Jinguji at Bar Kasumi with owner Kasumi (gentle, formal) and her younger sister Manami (bubbly, teasing). Branches: smoking (Manami asks for a puff; he scares her off with lung cancer, or refuses because he dislikes women smoking), menu targets, ordering food (yellowtail and daikon with a joke about resentment, mozuku in vinegar, or nothing), idle banter, Manami's hobby quiz and snowboard plan, Cards, and a long section where he opens the bottle with Kasumi (shared memories, a day she cannot forget) or with Manami (what kind of woman is she: innocent, grown-up, a dreamy girl), and finally leaving. Most of the middle is already translated.",
+ "tone_profile": "Cozy bar warmth in Jinguji's dry first person, past tense; Kasumi calm, elegant and a bit formal, with a dry sting when teased; Manami loud, cheeky, quick to pout and laugh; Jinguji answers both with mock-seriousness and fond jabs. Light comedy with a quiet sentimental undertone around Kasumi.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "warm, welcoming",
+   "pacing_hint": "entrance; first drink; the bottle ran dry"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0083",
+   "mood": "wry, comic",
+   "pacing_hint": "smoking branches: Marlboros kept under the counter; Manami asks to try; lung-cancer scare; the refusal"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0175",
+   "mood": "gentle, then comic",
+   "pacing_hint": "menu boxes; Kasumi: description, drink order, concern, food choices (the grudge joke)"
+  },
+  {
+   "start_line_id": "0176",
+   "end_line_id": "0294",
+   "mood": "playful",
+   "pacing_hint": "Manami: description, tiredness, Camus pour, hobby quiz, snowboard plan, promise to come back"
+  },
+  {
+   "start_line_id": "0295",
+   "end_line_id": "0363",
+   "mood": "relaxed",
+   "pacing_hint": "cards; ordering and opening the bottle; the aroma and first sip"
+  },
+  {
+   "start_line_id": "0364",
+   "end_line_id": "0439",
+   "mood": "nostalgic, tender",
+   "pacing_hint": "bottle with Kasumi: the time that passed, the first visit, what he remembers"
+  },
+  {
+   "start_line_id": "0440",
+   "end_line_id": "0625",
+   "mood": "quiet to light",
+   "pacing_hint": "remaining Kasumi branches and the start of the Manami bottle path"
+  },
+  {
+   "start_line_id": "0626",
+   "end_line_id": "0755",
+   "mood": "comic",
+   "pacing_hint": "bottle with Manami: what type he likes, a fib, a 'dreamy girl', bottle empty"
+  },
+  {
+   "start_line_id": "0756",
+   "end_line_id": "0787",
+   "mood": "warm, brisk",
+   "pacing_hint": "exit and farewells"
+  }
+ ],
+ "invariants": [
+  "Kasumi and Manami are sisters; Kasumi is the older owner (Manami calls her 'Sis'); Manami Amanuma started helping after junior college.",
+  "Jinguji drinks Camus; Marlboros are kept in cartons under the counter for him.",
+  "Manami is 21; Jinguji is surprised she has turned 21; smoking is legal for her; he either lets her try (and scares her off) or refuses; either way she does not smoke on screen.",
+  "Choice labels 吸わせる / 吸わせない are about letting Manami smoke; 出る at the exit means leave the bar.",
+  "Manami's snowboard plan: she started last year; she titles it 'Saburo Jinguji Escape-from-Aging Plan: Snowboard Struggle Edition' and Jinguji promises only 'someday'.",
+  "In the grudge joke Manami says Kasumi cooked yellowtail and daikon after Jinguji once asked for good food; Kasumi overhears and replies icily, then says it was a joke.",
+  "Do not explain Kasumi's 'that day' (あの日) in 0438; keep it as vague as the original.",
+  "0440 and 0441 仕方ないさ: the series rule forbids 'It can't be helped'; use what an American would say."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "drops the honorific to a warm squeal",
+   "idiom_or_pun": null,
+   "subtext": "Her greeting is a cheerful shout; she calls him Jinguji."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hostess",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The standard welcome; she invites him to sit."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kasumi (urging)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sits in his usual place."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She hands him a pack without being asked twice."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Kasumi and Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They keep cartons of Marlboro under the counter for him."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "客冥利に尽きる = 'a customer couldn't ask for more'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Jinguji, you really do look like you enjoy smoking.'"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Scolds her sister: 'What a shameless thing to ask!'"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お子様 = 'kiddo', teasing; 'Marlboro is too strong for you yet'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Rude! I'm already 21.' She keeps going in 0042."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "法律上も問題ない = 'legally it's fine too' (age 20 and over)."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ドキドキ = she says the heartbeat sound aloud.",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A deadpan scare: lung cancer is said to be the most painful way to die."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She suspects he is exaggerating to scare her."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He insists it is true and that he smokes with that in mind."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Easy to handle' (扱いやすい): fond, a little smug."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She heard him mutter."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A 1990s taste statement: he dislikes women smoking; keep it as his own preference."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "男女差別 = sex discrimination, used jokingly.",
+   "subtext": null
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is saying it out of worry for you."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さぁ、どうかな = noncommittal; he neither confirms nor denies."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭が下がる = takes my hat off to her; admiring, not literally bowing.",
+   "subtext": null
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks what he will drink."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつものやつ = 'the usual'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カミュ = Camus (cognac); 'the day's appetizer'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Better than no work.'"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worried but restrained: 'Please don't overdo it.'"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブリ大根 = yellowtail simmered with daikon; keep as the dish name.",
+   "subtext": null
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A stage whisper meant to be overheard; the 'Sis' stays Manami's word."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quoting Jinguji's past request: he once asked Kasumi to have good food ready."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怨念 = lingering grudge; she jokes the dish carries resentment.",
+   "subtext": "The joke is about Kasumi's being picked-over, not any real grudge."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dangerously calm."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Frozen: 'Sis, you were there?'"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, icy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sarcastic: 'If you don't mind yellowtail with resentment in it.'"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her 'joke' lands as menacing; Jinguji notes it in 0146."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鬼気迫る = chilling, almost demonic.",
+   "subtext": null
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もずく酢 = mozuku seaweed in vinegar.",
+   "subtext": null
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, modest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says she is confident only in Japanese food."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing: 'When did you get so smooth?'"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "slightly elegant ending (ですわ)",
+   "idiom_or_pun": null,
+   "subtext": "She is flustered but pleased."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He orders another instead of food."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Concern for his sleep."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "ですのよ ending: gently scolding",
+   "idiom_or_pun": null,
+   "subtext": "'You may feel young forever but time goes by.'"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Manami Amanuma is Kasumi's younger sister."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says his eyes look lifeless."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't treat me as dead.'"
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しおらしい = meek, subdued.",
+   "subtext": null
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She decides her energy powers him."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "活を入れる = give a jolt of energy.",
+   "subtext": null
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says he looks about the same."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can't count on you.'"
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アル中 = alcoholic; a blunt warning.",
+   "subtext": null
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "What will he do when he is old and cannot work?"
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He jokes that he will chat with her as a granny."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お世辞 = flattery.",
+   "subtext": "Ambiguous: he claims flattery, then says it was a joke; keep it unresolved whether he meant it."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A lie he retracts in 0267."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She refers to herself in the third person as 'Manami-chan': cutesy."
+  },
+  {
+   "line_id": "0276",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "A mock title: 'Saburo Jinguji Escape-from-Aging Plan: Snowboard Struggle Edition'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "善処しよう = 'I'll see what I can do', a politician's dodge.",
+   "subtext": null
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's just like him.'"
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he'll come later and then disappears."
+  },
+  {
+   "line_id": "0441",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないさ is 'It can't be helped' in the usual sense; the series rule forbids that English.",
+   "subtext": null
+  },
+  {
+   "line_id": "0442",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仙人 = hermit sage, a legendary immortal; 'unless you're an immortal, nobody escapes time'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0438",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That day' (あの日) is left unexplained."
+  },
+  {
+   "line_id": "0626",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice 'Long Hair' answers what type he prefers."
+  },
+  {
+   "line_id": "0630",
+   "resolved_subject": "Manami",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A murmured aside he does not catch."
+  },
+  {
+   "line_id": "0631",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He did not hear."
+  },
+  {
+   "line_id": "0697",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lied earlier without thinking."
+  },
+  {
+   "line_id": "0699",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She suspected it all along."
+  },
+  {
+   "line_id": "0701",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A bit hurt: 'Do I seem that childish?'"
+  },
+  {
+   "line_id": "0740",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "夢見る少女 said with a straight face: that is what sets her off."
+  },
+  {
+   "line_id": "0750",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She laughs at him for saying 'dreamy girl' so seriously."
+  },
+  {
+   "line_id": "0754",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He suspects Manami drank most of the bottle."
+  },
+  {
+   "line_id": "0776",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お暇する = take my leave.",
+   "subtext": null
+  },
+  {
+   "line_id": "0779",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks him to stay longer next time."
+  },
+  {
+   "line_id": "0783",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'at least'; her caution to look after his health.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

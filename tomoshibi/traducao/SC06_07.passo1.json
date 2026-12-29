@@ -1,0 +1,268 @@
+{
+ "summary": "Another evening at the office, with the same family of branches as SC06_06 but on earlier/other days. Youko greets him; smoking lines; notebook; a thinking menu about the next lead (Miyoshi at Yodobashi, European dealers, Imaizumi, Mizuno); a break for air; room and Youko look/talk lines; and Youko's daily reports: street canvass, Shinjuku homeless at the West Exit, Karasuhama on Europeans, a rumor of a Westerner offering guns, Miyoshi on the new handgun, Imaizumi missed. Jinguji also tells Youko Mizuno's story about Nirasaki (0152-0161).",
+ "tone_profile": "Same as SC06_06: dry, tired, warm toward Youko; plain reportage; short worry lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "quiet, tired",
+   "pacing_hint": "greetings, smoking lines"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0059",
+   "mood": "neutral",
+   "pacing_hint": "notebook and items"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0111",
+   "mood": "deductive, restless",
+   "pacing_hint": "thinking menu, then he goes out for air"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0166",
+   "mood": "warm",
+   "pacing_hint": "room, Youko look and talk; the Nirasaki hypothesis"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0496",
+   "mood": "dutiful",
+   "pacing_hint": "Youko's reports, many repeats"
+  },
+  {
+   "start_line_id": "0497",
+   "end_line_id": "0777",
+   "mood": "warm",
+   "pacing_hint": "Youko look/talk and repeats of earlier reports"
+  }
+ ],
+ "invariants": [
+  "Same case, earlier stage: Jinguji only suspects Nirasaki through Mizuno's account (0152-0154) and has not yet linked David or the Function club.",
+  "Mizuno told him: when a European dealer once approached the Meiji-gumi, one member showed interest, and that was Nirasaki, one of the Three (0152-0155). It is an hypothesis: Nirasaki's hostility to Jinguji plus the gun link (0156-0160).",
+  "Youko's reports: a rumor of a Western-looking foreigner who offered 'Need a piece?' to a stranger inside a shop in Kabukicho or Okubo (0223-0227); Karasuhama says Europeans are increasing in Shinjuku and people from the same country gather in the same shops (0199-0203); Miyoshi: the gun was seized from an Ikebukuro gang office, very accurate, a bit weaker in destructive power, good for close-range shooting, many Eastern European parts, titanium grip (0238-0245); Imaizumi was out and she left the Meiji-gumi office uneasy (0272-0277).",
+  "Imaizumi's earlier tip: no European broker recently, but a Fulkian broker two and a half to three years ago; Mizuno remembers it best (0095-0096).",
+  "Youko sees nothing wrong with Jinguji's guess: it fits the facts (0161)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The forensic result should be out by now."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "焦りだけが募る = only impatience grows",
+   "subtext": "He feels no clear direction."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すねに傷を持つ = have something to hide",
+   "subtext": "Customers who surely buy guns, or men with something to hide on both sides, or those with demand: who a broker would approach."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "顧客の定着していない新ルート = a new route without regular customers",
+   "subtext": "A new route would start with yakuza as first contact."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Imaizumi (reported)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二年半から三年前 = two and a half to three years ago",
+   "subtext": null
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Imaizumi (reported)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "保守派 = the old-guard faction",
+   "subtext": "Mizuno remembers the case best."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パソコン = computer",
+   "subtext": "1999; she files reports on the computer after fieldwork."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探偵失格 = unfit to call myself a detective",
+   "subtext": "Wry guilt."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Today he heard it from Mizuno of the Meiji-gumi."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the Three",
+   "subtext": "First mention in this scene: 'Nirasaki of the Three of the Meiji-gumi'."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The news surprises him but fits something he already suspected."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "直感 = hunch",
+   "subtext": "He tells her his hunch; see 0159-0160."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "つじつまが合う = it adds up",
+   "subtext": "Hesitant at first (…), then agrees."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Youko (reporting Karasuhama)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "母国の近い者同士 = people from nearby home countries",
+   "subtext": "Europeans from neighboring countries gather in the same shops."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "不確実 = unreliable",
+   "subtext": "She warns this is thin."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "薬物 = drugs",
+   "subtext": "An acquaintance of an acquaintance, looking for drugs, was approached."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "話半分 = take it with a grain of salt",
+   "subtext": null
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Youko (reporting)",
+   "addressee": null,
+   "register_level": "street slang",
+   "register_shift": null,
+   "idiom_or_pun": "ハジキか = Need a piece?",
+   "subtext": "Whispered offer; keep it short and shady."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "欧米人 = Westerner (European or American)",
+   "subtext": "Not specified to be Fulkian; stay vague."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拳銃を流している欧米人 = a Westerner putting guns into circulation",
+   "subtext": null
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "近距離からの狙撃 = precision shooting at short range",
+   "subtext": "Accurate, but a bit weak in power."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "いづらい = I felt out of place",
+   "subtext": "She waited alone at the Meiji-gumi office, uneasy; young men eyed her."
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "切り上げてきてしまいました = I ended up cutting it short",
+   "subtext": null
+  },
+  {
+   "line_id": "0539",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Few Europeans in Kabukicho to talk to."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

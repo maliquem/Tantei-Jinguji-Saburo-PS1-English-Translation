@@ -1,0 +1,73 @@
+{
+ "summary": "Mrs. Suda (the client) hands over a photo of her daughter Sachiko from her high-school graduation, taken at home in everyday clothes because the girl refused a photo with her mother at the ceremony. Jinguji asks to keep it and promises to return it.",
+ "tone_profile": "Soft, hesitant mother; Jinguji polite and formal with a client; brief and quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "gentle, wistful",
+   "pacing_hint": "the mother explains the photo; the photo lies on the desk"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0008",
+   "mood": "professional, courteous",
+   "pacing_hint": "formal exchange about borrowing the photo"
+  }
+ ],
+ "invariants": [
+  "The photo is the most recent one Mrs. Suda has of her daughter.",
+  "The daughter Sachiko Suda refused to be photographed with her mother at graduation: they took one at home, in everyday clothes, afterwards.",
+  "In the photo: a slightly strong-willed-looking girl trying hard to hide her embarrassment.",
+  "Jinguji promises to return the photo at the end of the investigation; he keeps it.",
+  "Jinguji uses polite, formal Japanese with the client; Mrs. Suda is very polite and gently timid."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "私と撮ろうって言った = 'I said let's take one together'",
+   "subtext": "The 'we' is mother and daughter; the girl disliked the idea."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Mrs. Suda",
+   "addressee": "Jinguji",
+   "register_level": "very polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "普段着のまま = still in everyday clothes",
+   "subtext": "The photo was taken at home after the ceremony."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気の強そうな = looking strong-willed",
+   "subtext": "Tsundere-style embarrassment, not hostility."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "formal, polite",
+   "register_shift": null,
+   "idiom_or_pun": "お預かりしても = 'may I hold on to it?' (humble)",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mrs. Suda",
+   "register_level": "formal, polite",
+   "register_shift": null,
+   "idiom_or_pun": "お返しいたします = 'I will return it' (humble)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

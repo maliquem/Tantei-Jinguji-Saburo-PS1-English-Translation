@@ -1,0 +1,305 @@
+{
+ "summary": "Evening hub at the Bauer house in Vienna, non-linear, earlier in the Vienna search than SC09_49 (Jinguji is not wounded here). Jinguji gathers reports on the hunt for Iwatani and Mutsumi: Hotel Astoria, the Griechenbeisl reservation, the 'ticket' talk, Vienna West Station, Avis. Which branch plays depends on who was sent where and what has been found. Side threads: Jinguji has met Stefan (federal crime division) at the hospital and passes on his message to Alfred; everyone has opinions on the prickly Stefan (Masataka dislikes him, Shouka and Fritz like him); Masataka and Shouka's quiet day; Youko's weariness and the sense of time running out.",
+ "tone_profile": "Dry, tired first-person Jinguji narration with urgency under the calm. Light comic relief around Stefan (everyone teasing, Masataka sulking) set against the grim clock on Mutsumi. Reports are plain spoken: Charlotte brisk and frank, Youko polite and gentle, Masataka loose and apologetic, Alfred gruff and jovial, Fritz bright, Shouka soft. Smoking lines wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "tired, wry",
+   "pacing_hint": "opening line, smoking asides, inventory texts"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0083",
+   "mood": "restless, methodical",
+   "pacing_hint": "Jinguji's private recap of the day's findings, one step per box; save prompt"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0090",
+   "mood": "calm, admiring",
+   "pacing_hint": "room descriptions"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0155",
+   "mood": "gruff, amused",
+   "pacing_hint": "Alfred: clue talk, then banter about Stefan"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0374",
+   "mood": "plain, slightly apologetic",
+   "pacing_hint": "Charlotte: remarks about Stefan, then the day-report exchanges with many repeated formula lines"
+  },
+  {
+   "start_line_id": "0375",
+   "end_line_id": "0397",
+   "mood": "warm, light",
+   "pacing_hint": "Fritz and Tess"
+  },
+  {
+   "start_line_id": "0398",
+   "end_line_id": "0592",
+   "mood": "sulky, then anxious",
+   "pacing_hint": "Masataka: Stefan teasing, grief over Iwatani, report variants"
+  },
+  {
+   "start_line_id": "0593",
+   "end_line_id": "0627",
+   "mood": "gentle, kind",
+   "pacing_hint": "Shouka speaks well of Stefan and worries about Masataka"
+  },
+  {
+   "start_line_id": "0628",
+   "end_line_id": "0848",
+   "mood": "tired, anxious",
+   "pacing_hint": "Youko's weariness, then her day reports and Jinguji's replies"
+  }
+ ],
+ "invariants": [
+  "Same search as SC09_49 but earlier: Jinguji is NOT wounded here and no trip to Innsbruck is planned yet. Do not carry over anything from the shooting.",
+  "Clue chain, in order: Hotel Astoria (they checked out yesterday, per 0044) -> the front desk says they booked the Griechenbeisl restaurant the night before checkout (the day before yesterday, 0051) -> the waitress half-remembers two Japanese diners talking about a 'ticket' -> ticket may be a concert ticket or a transport ticket -> Vienna West Station -> staff suggested a plane instead of the cancelled trains; Iwatani said no planes -> staff sent them to Avis in west Vienna.",
+  "'Ticket' (チケット) stays ambiguous (concert vs transport) in every box written before the answer is known; do not resolve it earlier than the original.",
+  "Tense: here Hotel Astoria is spoken of in the PAST ('had been staying there', e.g. 0237, 0348); in SC09_49 the same lines are present tense. Keep the past.",
+  "Original inconsistency, keep as written: Youko's Belvedere sighting is 'yesterday or the day before' (0658).",
+  "Stefan Taut is a section chief at the federal police crime division, Alfred's former junior partner, prickly but decent. Jinguji met him at the hospital today. His message for Alfred (0142): if Alfred slips up on the Iwatani matter, Stefan won't forgive him. Alfred laughs it off; the two are rivals with a bond they both deny (0096-0097, 0152-0153).",
+  "Stefan dislikes Masataka: he said that young punk is no use to talk to (0424); Masataka dislikes Stefan back and sulks. Shouka and Fritz like Stefan: he visited Shouka repeatedly, put her health first, and left without asking questions when she was unwell (a nurse told her afterwards); he always brings Fritz sweets.",
+  "Stefan warned Jinguji to look after Shouka (0599): Jinguji considers assigning Masataka to Shouka's care. Shouka's mood on Stefan: she will thank him before they go home.",
+  "Charlotte and Shouka think Jinguji and Stefan are alike; Masataka says not at all (0173-0175).",
+  "Masataka's day with Shouka: tea in the garden with Fritz and a nap; he slipped on Tess's ball and hurt his tailbone; Shouka laughed. Masataka lost around St. Stephen's Cathedral took half a day to get back.",
+  "Jinguji keeps spare cigarettes (Marlboro) in his suitcase (トランク). The cigarette-out line is a fixed phrase.",
+  "Clock on Mutsumi: Iwatani is out there to kill Mutsumi; 0040 says Mutsumi's death AND Iwatani's own death are drawing nearer; keep both, do not explain the second. Box 0010-0011: the family scene is how life should look; Iwatani 'did up his buttons wrong somewhere' (a figure for going astray).",
+  "Charlotte's own-day reports fail because she does not know Iwatani and cannot describe him; people mention other Asians (a Taiwanese film star).",
+  "Forms of address: Charlotte, Alfred and Fritz say Saburo; Shouka and Masataka say Mr. Jinguji; Youko says Boss; Jinguji says Youko, Shouka, Masataka, Charlotte, Fritz, Fred, Stefan. Charlotte calls Alfred 'Father', Fritz calls him 'Dad'.",
+  "Reply formulas (お疲れさん, ありがとう) are fixed lines; keep them the same wherever the original repeats them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボタンをかけ違える = misbutton a coat; to go off course from some early point",
+   "subtext": "Iwatani lost his way somewhere; the warm family room is what he should have had"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwatani's own death is also said to be near; do not spell out why"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Iwatani and the woman with him (Mutsumi)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "岩谷達: the 達 means Iwatani plus his companion",
+   "subtext": null
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チケット is the key word: ticket, pass or admission, undecided",
+   "subtext": "keep it open: concert or transport"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hope he's still staying there'"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Alfred",
+   "addressee": "himself, then Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "生意気 = cheeky, getting uppity",
+   "subtext": "mock outrage that Stefan sends messages; affectionate"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Stefan, relayed by Jinguji",
+   "addressee": "Alfred",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ドジを踏む = to blunder, botch it",
+   "subtext": null
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "縁がある = we are tied by history",
+   "subtext": "denies friendship; clearly fond of Stefan"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": "Alfred",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Let's leave it at that'; he does not believe the denial"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Charlotte",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she keeps glancing his way: did he actually go see Stefan; 0162 means he will report"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the hospital' = where Stefan was; she is asking whether he went to see him"
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Masataka",
+   "addressee": "Charlotte and Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "protests that Jinguji and Stefan are alike"
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Jinguji",
+   "addressee": "Charlotte and the others",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本当の姿 = his real self / true face",
+   "subtext": "kindness to a stranger may be a real side of Iwatani, alongside the killer; stay neutral"
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "Charlotte",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "東洋人: 'Asian'",
+   "subtext": "locals answered with a Taiwanese film star, so the description failed"
+  },
+  {
+   "line_id": "0366",
+   "resolved_subject": "Jinguji",
+   "addressee": "the others",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "暗に = by implication",
+   "subtext": "no sightings is itself information: they did not stand out"
+  },
+  {
+   "line_id": "0420",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'that detective' = Stefan; he dreads what Stefan said about him"
+  },
+  {
+   "line_id": "0424",
+   "resolved_subject": "Jinguji quoting Stefan",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "若造 = greenhorn, young punk (dismissive)",
+   "subtext": "dry teasing; Jinguji half-enjoys it"
+  },
+  {
+   "line_id": "0427",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'sharp man': a dry jab that he sees through Masataka; 0429 says there is no deeper meaning"
+  },
+  {
+   "line_id": "0431",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どうせオレは若造ですよう: sulking",
+   "subtext": null
+  },
+  {
+   "line_id": "0449",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gentle ribbing of Masataka's clumsiness"
+  },
+  {
+   "line_id": "0599",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "釘をさす = to nail down, warn",
+   "subtext": "Stefan warned him to look after Shouka; the plan is Masataka tends her tomorrow"
+  },
+  {
+   "line_id": "0622",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "看護婦 = nurse",
+   "subtext": "Stefan went away without questioning her when she was unwell"
+  },
+  {
+   "line_id": "0624",
+   "resolved_subject": "Masataka",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reluctantly agrees without admitting he dislikes Stefan"
+  },
+  {
+   "line_id": "0653",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気泡と帰す looks like a slip for 水泡に帰す = come to nothing",
+   "subtext": "translate as the idiom: everything going to waste before he reaches Iwatani"
+  },
+  {
+   "line_id": "0817",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "in this branch the sighting is a car, not a walking pair: an Asian driving, returning to the hotel"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

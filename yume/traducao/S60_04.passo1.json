@@ -1,0 +1,28 @@
+{
+ "summary": "Searching the computer, pen holder and MO drive in Yuka's room.",
+ "tone_profile": "Dry noir narration, short sentences, Jinguji's plain observation; mild self-mockery; searches take three ellipsis beats ('…', '……', '………') as a timed search animation.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "observational, patient",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The 'pink slip' (ピンク色の紙切れ) is the pink scrap of paper with three letters, PCD; Jinguji is searching Yuka's room for it. Never name PCD or its contents in these boxes.",
+  "Her desktop is tidy; nothing superfluous. The pen holder is made of recycled paper (a pointless detail). The MO drive: Youko asked for one at the office; this one is a different make from the office's, which does not matter for MO disks."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'失踪前日' = the day before she vanished."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

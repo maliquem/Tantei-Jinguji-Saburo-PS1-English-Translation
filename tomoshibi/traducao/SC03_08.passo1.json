@@ -1,0 +1,68 @@
+{
+ "summary": "Ending of the evening near the office, mostly smoking monologues and look-around descriptions (many boxes already translated). Jinguji stops before the office or leaves Bar Kasumi; Mrs. Suda will arrive soon; he reflects on three days of work, thinks of a stop at Yodobashi Police Station, and describes Bar Kasumi and the dark road.",
+ "tone_profile": "Dry, tired, noir; short monologues trailing off; night mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "weary, wry",
+   "pacing_hint": "one-line branches; trailing off"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0106",
+   "mood": "neutral",
+   "pacing_hint": "menu items; filtered by ready boxes"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0126",
+   "mood": "quiet, atmospheric",
+   "pacing_hint": "descriptions of the bar, the road and the lamps"
+  }
+ ],
+ "invariants": [
+  "Mrs. Suda is expected at the office soon (the client; 須田 alone in his thoughts); three days are nearly over.",
+  "Sachiko may not have been in Shinjuku at all (0022): the sighting is unreliable.",
+  "Bar Kasumi is his regular place and is within sight of the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "須田 = Mrs. Suda, the client",
+   "subtext": "Short for the client."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三日間という限られた時間",
+   "subtext": "Three days, counting the first day."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "焼きが回る = to lose one's edge, go soft",
+   "subtext": "Jokes about himself."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遠慮深げ = timid, hesitant (the dim lamp)",
+   "subtext": "Personification."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,94 @@
+{
+ "summary": "Idle evening in Jinguji's private room (Youko never goes in). He sits down, looks around, remarks that no job came in today, smokes, and thinks about Kabukicho at night. Pure atmosphere, no plot.",
+ "tone_profile": "Dry, lazy, self-mocking; mild boredom. Same voice as S02_01 office lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "slack, bored",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "021",
+   "mood": "idle musing",
+   "pacing_hint": "short lines"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "032",
+   "mood": "smoking routine",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "051",
+   "mood": "neutral menu",
+   "pacing_hint": "brief"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "This is his own room; Youko is not allowed in (not a complaint: he doesn't mind).",
+  "No client today; evening, already dark.",
+  "Smoking in the room is relaxing because no one minds; smoking outside is getting harder.",
+  "He keeps spare cigarettes in a drawer; keep smoking details consistent with S02_01."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "因果な商売 = a thankless trade with a bit of fate in it",
+   "subtext": "wry, not bitter"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the room is off-limits to her; 別に俺は気にしてない = he doesn't mind"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same sentiment as S02_01 (stupid crimes in good weather)"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he thinks of having Youko tidy up, then drops it: it would be awkward since she is not allowed in"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "cigarettes",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こいつ = the cigarette; smoking staves off hunger"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "と、言いたいところだが = 'I'd like to say so, but...'; he doesn't skip meals unless truly busy"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

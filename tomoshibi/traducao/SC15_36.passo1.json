@@ -1,0 +1,398 @@
+{
+ "summary": "Same scene as SC15_35 (Ichinose, Nikoniko Bento), repeated for another route; the text is identical box for box, only the numbering differs. Jinguji questions Ichinose, owner of Nikoniko Bento in Tokyo, where Chinatsu Negishi worked before she died three years ago. He learns about her bond with Nirasaki, that both come from Onomichi (Hiroshima), and that her grave is there. Non-linear menu: Observe, Ask, Show photos, Praise, Put Down, Smoke. A rough, jokey owner who gets quiet when Chinatsu comes up.",
+ "tone_profile": "Rough, hearty owner who jokes and then goes quiet; short grief beats. Jinguji is polite, careful, a little rueful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wary, light",
+   "pacing_hint": "short setup, then read his mood"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0074",
+   "mood": "gruff, then tender",
+   "pacing_hint": "Q&A; silences when Chinatsu comes up"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0132",
+   "mood": "wry, then sober",
+   "pacing_hint": "photo checks; the Nirasaki photo hits him"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0188",
+   "mood": "comic",
+   "pacing_hint": "praise gets embarrassment, put-downs get anger, smoking gets a scolding"
+  },
+  {
+   "start_line_id": "0189",
+   "end_line_id": "0200",
+   "mood": "menu, light",
+   "pacing_hint": "end-of-questioning prompts"
+  }
+ ],
+ "invariants": [
+  "Chinatsu Negishi died three years ago in a yakuza gang war: Ichinose calls it an accident and refuses to blame her love for Nirasaki.",
+  "Chinatsu and Nirasaki: childhood friends from Onomichi (Hiroshima); Nirasaki went to Tokyo first and called her; she worked at Ichinose's shop because his pay was too low.",
+  "Ichinose and his wife treated her like a daughter; he scolded Nirasaki for living off her; the two lived near the shop.",
+  "Her grave is in her hometown, Onomichi; Ichinose nods silently when asked and does not say who arranged it.",
+  "Ichinose recognizes the photo of Nirasaki as Chinatsu's boyfriend; does not know Shouka, David or Iwatani.",
+  "He shuts down when pressed ('none of your business', 'I refuse')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening line: Jinguji decides to ask a few questions of the bento-shop owner."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reads the owner's jokes as a sign he has relaxed with Jinguji; he is naturally a joker under a scowl."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichinose",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji names her in full to open the subject; Chinatsu Negishi died three years ago."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough, gruff-fond",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ichinose uses the pet name 千夏っちゃん (Chinatsu-chan style) throughout: affectionate, fatherly; render as plain 'Chinatsu' with warmth."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "事故 = accident, said twice",
+   "subtext": "He insists it was an accident (事故); repeats it as if to convince himself. The gang war killed her by chance."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "生まれなければ死ぬ事もない = if you are never born you never die",
+   "subtext": "His logic: saying 'if she had not got mixed up with yakuza' is like saying 'if she had never been born she would not have died': her love for him was her life. Keep the bitter, clumsy comparison."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rough 'おめえ' (you) with a trailing off: 'Of course I did, pal...'"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichinose",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji names her in full to open the subject; Chinatsu Negishi died three years ago."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ichinose is wary: 'Where did you dig that up?'"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This area' = near the shop in Tokyo; Chinatsu and Nirasaki lived together close by at that time."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He used to send her home with two portions of bento: one for each of them."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nirasaki went to Tokyo first and called her from the hometown (Onomichi) to join him."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nirasaki's pay could not feed two, so she came to work at Ichinose's shop."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ヒモ",
+   "subtext": "ヒモ = a man who lives off a woman; Ichinose scolded Nirasaki for it."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ichinose and his wife thought of her as a daughter; mixed feelings about Nirasaki: fond and hateful at once."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's none of your business': he shuts the door."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "jokey",
+   "register_shift": null,
+   "idiom_or_pun": "もちりん / もちろん = baby-talk slip for 'of course'",
+   "subtext": "A deliberate bad pun: Ichinose mispronounces もちろん as もちりん, then 'corrects' himself and laughs. Recreate as a mock slip of the tongue, not a plain error."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "天涯孤独",
+   "subtext": "He says both are alone in the world (天涯孤独); he is loose with details (Nirasaki had a sister, per other scenes). Keep as written."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Now I also have to visit her grave': the grave is in Onomichi, so a trip is a debt of affection."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Ichinose",
+   "addressee": null,
+   "register_level": "silence",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silent beat; ready-made."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "帰してやる, no subject",
+   "subtext": "Subject unspecified: 'sending her back to the hometown she loved was best'. Do NOT say who arranged it (Akitsuki asks that later, SC15_39)."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: he will not meet Jinguji's eyes."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "jokey",
+   "register_shift": null,
+   "idiom_or_pun": "俺のファンかな / なんつってなあ、ガッハッハ = just kidding, ha ha",
+   "subtext": "Ichinose's recurring joke: pretends the woman in the photo might be a fan of his. Never recognizes Shouka. Keep the same cheerful tag line each time."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "jokey",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking brag: 'I can't remember faces, and I'm such a genius.'"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ichinose recognizes the man in the photo; the first reaction is a stunned 'This guy...'."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "今時分 = at this late hour / now of all times",
+   "subtext": "'Of all times, now...': astonished that Nirasaki's past surfaces after three years."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man was the boyfriend of a girl who worked at his shop (Chinatsu), remembered as Nirasaki. 韮崎 appears in kanji here: plain 'Nirasaki'."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ichinose recognizes the man in the photo; the first reaction is a stunned 'This guy...'."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "jokey",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A cheerful Iwatani photo reaction: 'a good-looking kid... is it my young self?' Same joke tag."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why now of all times...': the girl was one of his workers."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ichinose asks if Jinguji has really eaten his bento: it is a test; Jinguji has not (see 0171)."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A snort of disbelief: 'Hmph, what are you on about.' Same for 0162."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A snort of disbelief: 'Hmph, what are you on about.' Same for 0162."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "どっしり = solid, sturdy",
+   "subtext": "Dry quip on 'solid and dependable': 'Thanks, in the body department, anyway.' He is hefty, not a pillar of character."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ordinary flattery will not work on him, so Jinguji tries sharp-tongued criticism."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ordinary flattery will not work on him, so Jinguji tries sharp-tongued criticism."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ordinary flattery will not work on him, so Jinguji tries sharp-tongued criticism."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichinose",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ニコニコ弁当 = Smiling Bento",
+   "subtext": "The shop name is Nikoniko Bento: nikoniko means 'smiling'; the joke is a smiling-named shop with a scary owner."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Ichinose",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ichinose shouts at him for smoking in front of a food shop: comic flash of authority."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

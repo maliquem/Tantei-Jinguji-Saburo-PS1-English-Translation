@@ -1,0 +1,154 @@
+{
+ "summary": "The room-search part of the casebook, narrated by Youko. Victim Eiko Hatono is tall (volleyball) and Miisuke Haneda short; Eiko mocked his height, so he hated her. The player examines the dresser, aquarium, TV, table, victim, shelf unit and kitchen. Clues: bloody handkerchief in the dresser with radial wrinkles and plant-root traces; marbles piled at the left of the aquarium, some on top of water plants; a loose marble under the shelf unit; an empty big glass and a soil-free plant on the shelf unit; a heavy table, TV and dresser that have not been moved; the wound is high on the head and on the right side, struck from behind the toilet door as she came out.",
+ "tone_profile": "Youko as radio host: bright, polite desu/masu, playful corner-host patter, a little mock-formal; warm teasing when the player errs. Descriptive, with small asides.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "clear, expository",
+   "pacing_hint": "scene and relationship; then 'where do you look?'"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "037",
+   "mood": "light, guiding",
+   "pacing_hint": "first walkthrough of the room"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "129",
+   "mood": "observant, detail-by-detail",
+   "pacing_hint": "second pass: each object has several look variants, answers repeat"
+  },
+  {
+   "start_line_id": "130",
+   "end_line_id": "135",
+   "mood": "cheerful",
+   "pacing_hint": "prompt to move on to deduction"
+  }
+ ],
+ "invariants": [
+  "Victim: Eiko Hatono, very tall, said to have played volleyball. Suspect: Miisuke Haneda, small for a man.",
+  "They were friends on the surface; Eiko, taller, mocked him about his height so he hated her.",
+  "The room is about 8 tatami with a small kitchen, carpeted and well kept.",
+  "Dresser: three drawers; top drawer holds a handkerchief with blood in the centre and wrinkles around it as if something was wrapped in it and the edges gathered (radial); tiny root-like traces of a plant; the handkerchief is rather large; underwear and socks under it.",
+  "Middle and bottom drawers: ordinary clothes, untouched. Drawers cannot be pulled out and lifted overhead.",
+  "Fish tank: clean; marbles in a small heap at the LEFT bottom; in places the marbles lie on top of water plants.",
+  "TV: large, heavy, stand marks on the carpet show it has not moved. Table: heavy, leg marks show it has not moved, cannot be lifted by one person.",
+  "Wound on the top of the head: Miisuke can barely reach it; struck from the right, from behind the toilet door as she came out of the toilet; her body, fallen, splits the room in two.",
+  "Shelf unit: two tiers; big empty glass on top; a small plant, pulled from its pot with no soil on its roots, lies near; clock, picture frame of thin glass with a postcard of foreign architecture, a few paperbacks (reach issue: cannot hit her high head); one marble on the floor under the unit, same as those in the aquarium.",
+  "Table items: teapot and two cups with untouched tea; a big glass ashtray piled high with butts, nothing spilled around.",
+  "The only plant in the room is the one on the shelf unit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Eiko Hatono",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とかで = hearsay: reportedly a former volleyball player",
+   "subtext": "surnames Hatono (鳩野) and Haneda (羽田) are not in the glossary"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Eiko",
+   "addressee": "Miisuke",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "表向き = friends on the surface; she mocked him; he resented her"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ああっ！ = she gasps at finding the handkerchief"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "clue: blood in the middle, wrinkles around as if something was wrapped"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "届くか届かないか = 'might or might not reach'",
+   "subtext": "keep the doubt; it is a clue, not a verdict"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "放射線状 = radial",
+   "subtext": "wrinkles as if gathering the corners around something"
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ん？ = she notices something wrong in the middle of a sentence"
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ビー玉が水草を踏んでしまっている = marbles sitting on the water plants, a care-conscious Eiko would not do that"
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "the victim",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヘビースモーカーだったそうで = 'reportedly a heavy smoker'"
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "the victim's body",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "体で部屋を２分割 = once she fell her body lay across the room, so crossing means stepping over her; keep this unemphasised"
+  },
+  {
+   "line_id": "123",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same marble as in the aquarium: the link to the weapon"
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ready to deduce?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

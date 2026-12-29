@@ -1,0 +1,35 @@
+{
+ "summary": "Narrator Yono, on Kaosun Road early in the day. He starts looking for Ikegami's hotel from the memo; the restaurant is not open yet; the map is hard to read, so he decides to ask around.",
+ "tone_profile": "Yono: patient, practical, slightly rueful.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "bustling",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "032",
+   "mood": "practical, searching",
+   "pacing_hint": "single-line observations"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "It is early; shops and eateries are not yet open; few tourists.",
+  "Yono is not hungry yet; he will look for Ikegami's hotel by asking around."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "031",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A map he can barely read but has to rely on."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

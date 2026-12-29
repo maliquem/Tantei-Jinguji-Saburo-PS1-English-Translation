@@ -1,0 +1,71 @@
+{
+ "summary": "Computer, MO drive and pen holder: the computer was not started but the MO drive is powered on, which means the intruder checked a disk and it was not the one wanted; Jinguji suspects Yuka hid the real disk.",
+ "tone_profile": "Dry noir narration; short thoughts on what the intruder wanted; the three-ellipsis search beat; cases grow terse. Do not say who the intruder is.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "thinking, wary",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "028",
+   "mood": "puzzled, then a hypothesis",
+   "pacing_hint": "short; prompt at 020-024"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "038",
+   "mood": "thinking",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Second visit to Yuka's room, now ransacked; Jinguji is looking for the MO disk the intruder was after (after Miki came home and the intruder fled).",
+  "The computer screen is off; no data theft was intended; the intruder did not start the computer; nothing mattered to the intruder but the disk (009).",
+  "The MO drive's power is on although the computer is not (strange). The cord plugged into the outlet is the MO drive's. Likely the intruder switched it on to check the contents of a disk in it, but it was not what they wanted.",
+  "Yuka may have hidden the MO disk somewhere; if the disk is found, the mystery is largely solved.",
+  "Choices: 捜索継続 Keep Searching / 捜索終了 Stop Searching.",
+  "033: the intruder was still ransacking when Miki came home (the item sought is probably still in the room)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ＰＣＤとの関連か' = a link to PCD; PCD is known here."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "the intruder",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "眼中になかった: had no eye for anything else",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "the intruder",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "中にあった: the disk that was in the drive",
+   "subtext": "Reading: the intruder switched the drive on to see what the disk in it held."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Yuka Nagata",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hiding the MO disk somewhere is only his guess."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

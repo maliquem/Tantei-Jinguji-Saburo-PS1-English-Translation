@@ -1,0 +1,149 @@
+{
+ "summary": "At Forensics Kumano learns from Miyoshi that Miura died of shock when his drug was stopped, that the drug is new, can only be tapered with a recipe nobody has, and that she names it pentachlorodolcien, PCD for short. She adds that Jinguji had asked about PCD before anyone knew it existed, leaving Kumano uneasy.",
+ "tone_profile": "Eerie, clinical; Miyoshi polite and slightly odd; Kumano's old-fashioned grumble turning to unease.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "eerie, wry",
+   "pacing_hint": "looks around Forensics; Kumano's affectionate teasing of the staff"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "039",
+   "mood": "grave, clinical",
+   "pacing_hint": "explanation in steps, name reveal"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "049",
+   "mood": "uneasy",
+   "pacing_hint": "Kumano reacts; Miyoshi's odd note about Jinguji"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "083",
+   "mood": "dry",
+   "pacing_hint": "mustache, notebook, Polaroid"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; he calls Jinguji 'Jinguji' and Miyoshi by name only if needed.",
+  "Miura died of shock from withdrawal (禁断症状): stopping the dose overloaded his body.",
+  "A gradual reduction might save an addict, but nobody knows how to make the drug, and the amount found is too small to taper with.",
+  "The drug is new to Miyoshi; by composition she names it pentachlorodolcien, PCD for short (the name was already unknown elsewhere); keep 'pentachlorodolcien' and 'PCD'.",
+  "Before the lab knew PCD existed, Jinguji came and asked what PCD was; Kumano does not know why Jinguji had heard of it.",
+  "Kumano feels a vague unease: no link to the disappearances is established (049)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano thinks she seems calmer than before but is unsure."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "個人的に付き合うのはナニだが = 'I wouldn't want to socialize with them' (euphemistic ナニ)",
+   "subtext": "Affectionate teasing."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "知性派…文字にだけは弱い: boasts he is an intellectual, then admits weakness with text",
+   "subtext": "Comic self-contradiction."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Titles in 「」: 'Crime Scene Photo File', 'Autopsy Photographs', 'Strangulation and Throttling Victims' (絞殺 ligature, 扼殺 manual)."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "casual, direct",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "死因は麻薬 = he heard the cause was the drug."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "禁断症状 = withdrawal; more exactly, shock death."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, hedged",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "と思われます = 'it appears'."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": "sentence trails off 'somehow…'",
+   "idiom_or_pun": null,
+   "subtext": "Reducing the dose gradually might work."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "成分的には…命名できる = 'by composition it could be named'",
+   "subtext": "She is making up the name from the chemistry; the name is hers."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, hesitant",
+   "register_shift": "trails off",
+   "idiom_or_pun": null,
+   "subtext": "神宮寺さん = Mr. Jinguji; he came before PCD was detected and asked about it."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "神宮寺君 = bare 'Jinguji'."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": "self/Miyoshi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why would Jinguji know about an unannounced new drug?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

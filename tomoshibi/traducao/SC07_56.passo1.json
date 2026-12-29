@@ -1,0 +1,105 @@
+{
+ "summary": "At the Yuuwa Trading reception. No smoking; Jinguji reflects that apart from Masataka (now in Austria) he knows only Iwatani (by phone) and, in some variants, Serizawa. The young receptionist, new and a little inexperienced, asks if he knows Masataka (Yagi) of International Planning, asks after him warmly (he sank a project and was down), and wants him to come back soon; Jinguji realizes Masataka is popular. He can ask for Iwatani (on leave), the Nirasaki who took Shouka to Austria (no one of that name is on staff; he expected it), Yagi (on leave, of course), Masataka's supervisor (he is sent to Section Chief Serizawa of International Planning in the first reception room, 23rd floor right), or Serizawa directly (out, or already met).",
+ "tone_profile": "Polite, formal exchange with the receptionist; Jinguji's narration dry and a touch rueful; Masataka jokes are affectionate.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "constrained, practical",
+   "pacing_hint": "no-smoking musings in short boxes"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0082",
+   "mood": "polite, wry",
+   "pacing_hint": "reception talk, Masataka's popularity gag"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0114",
+   "mood": "dead ends, dry",
+   "pacing_hint": "Iwatani, Nirasaki, Yagi absent"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0169",
+   "mood": "hopeful, businesslike",
+   "pacing_hint": "Serizawa appointment and variants"
+  }
+ ],
+ "invariants": [
+  "0006/0008: Masataka is in Austria now; Jinguji knows only Iwatani, from a phone call.",
+  "0064-0065: Iwatani is in International Planning, same department as Masataka (the gap in their impression stuck in memory).",
+  "0090: Iwatani is on leave; 0111: Yagi (Masataka) is on leave (of course); 0102: no Yuuichi Nirasaki is on staff.",
+  "0066/0100: Jinguji doubts the Nirasaki who took Shouka to Austria is really from this firm; the receptionist is asked for 韮崎祐一 (kanji, the spelling Jinguji supplies).",
+  "0132-0133: Serizawa is section chief of International Planning; he will see him in the first reception room, 23rd floor, right.",
+  "0015 vs 0141: in some variants he has not met Serizawa, in others he already has; do not unify.",
+  "0070-0079: the receptionist knows Yagi, was worried (he sank a project), and asks Jinguji to tell him to come back early."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite slipping into casual",
+   "register_shift": "'あいつ' slips out, then 'あ、いや…'",
+   "idiom_or_pun": "元気だけが取り得 = his only merit is energy",
+   "subtext": "He catches himself talking about Masataka too casually."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She laughs because her worry was needless."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprised that Masataka is popular with the women here."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "韮崎祐一 (kanji)",
+   "subtext": "He says the name aloud; the spelling the receptionist uses (kanji) does not settle whether it is the same man; keep 'Yuuichi Nirasaki'."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, comic",
+   "register_shift": null,
+   "idiom_or_pun": "世界七不思議 = one of the seven wonders of the world",
+   "subtext": "A joke: Masataka belonging to International Planning is a wonder."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "生命線 = lifeline",
+   "subtext": "His link to Masataka is his last way in."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Iwatani-Nirasaki connection is now out in the open, so looking into Iwatani is worthwhile."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

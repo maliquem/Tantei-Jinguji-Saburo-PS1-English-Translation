@@ -1,0 +1,28 @@
+{
+ "summary": "Ficus corner: pitcher, CDs, magazine rack with a recipe memo, basket of remotes.",
+ "tone_profile": "Jinguji's search narration: dry, short, observant, alone in the room.",
+ "beats": [
+  {
+   "start_line_id": "SC17_04/0000",
+   "end_line_id": "SC17_04/0043",
+   "mood": "quiet, curious",
+   "pacing_hint": "short caption boxes; each target examined separately"
+  }
+ ],
+ "invariants": [
+  "Memo between books is a recipe (simmered eggplant, sardines with pickled plum): unrelated to her destination.",
+  "His CD stack differs from hers: hers is tidy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_04/0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reads the memo aloud: なになに."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,47 @@
+{
+ "summary": "Jinguji leaves the station thinking of Yan, wanders Shinjuku, brooding on the foreign workers Japan's prosperity depends on, and heads back to the office with no answer.",
+ "tone_profile": "Jinguji first person. Heavy, reflective, restrained anger; not preachy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "brooding",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Box 006 (０１２３４) is filler; ignore.",
+  "Thesis: the nation's prosperity was not won by Japanese alone (002)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Theme of invisible people behind prosperity."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two groups: foreigners who come to Japan to work, and foreigners abroad who work for Japan's sake (overseas production, etc.)."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "この俺達",
+   "subtext": "'We Japanese'; collective guilt."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

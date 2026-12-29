@@ -1,0 +1,65 @@
+{
+ "summary": "Outside the Jinguji Detective Agency, Miki and Youko. Look texts on Youko, office window, shops; Youko says to forget the office and keep walking; ear-touch thoughts; menu to West Exit, Alta, Go Inside.",
+ "tone_profile": "Miki: shy admiration of the agency, worry for Yuka, thankfulness to Youko.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "wistful, curious",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "037",
+   "mood": "gentle, restful",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "067",
+   "mood": "anxious, hopeful",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "094",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. This is her second day at the agency (016).",
+  "Order of the day: S15_11 (Miki arrives, Jinguji out) -> walks -> S15_12 / S15_10 (back at the office) -> S15_14 (radio news) -> S15_13 (Jinguji returns).",
+  "Youko does not know where to go: no purpose today (030)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plain agreement with Youko's suggestion (026)."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お姉ちゃん…… is a silent call to Yuka. The ready ⇒ 'Yuka…' breaks the rule 'Sis' when calling out to her: should be 'Sis…'."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "外国 = abroad: she wonders whether Yuka might be in a foreign country, under a different sky. Idle thought; do not make it a clue."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,72 @@
+{
+ "summary": "Deduction on what PCD is: the three letters are a chemical compound; the P might be 'penta' = 5, though Jinguji says that is only conjecture. Wrong options are corrected by short 'No, that wasn't it' boxes.",
+ "tone_profile": "Jinguji alone, reasoning aloud: dry, short sentences. Wrong-answer boxes are self-mocking one-liners ('Something's off', 'I'm losing it'); correct-answer boxes are the real argument, plain and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "analytical",
+   "pacing_hint": "what PCD is; admits uncertainty then chooses to hypothesize"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "025",
+   "mood": "tentative",
+   "pacing_hint": "what the P stands for; recalls Penta = 5 but no proof"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. PCD stays three bare letters; the original itself raises 'Penta (5)' only as a possibility and says it is speculation (023-025). Do not add the TCD (trichlorodolcien) reasoning or name pentachlorodolcien.",
+  "He acts on the assumption (008) that PCD is a chemical compound; 007 'no proof at all, but it is the natural reading'.",
+  "Number options 1 to 6 as plain digits; 'Penta' in 023 is the Greek prefix for five (ペンタ, written in full-width letters): the English keeps 'Penta'.",
+  "Question stems that end in '……' lead straight into the option text shown below them; the English stem must read naturally with every option."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一通り = 'once through', a rough summary of what he knows."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "せっかくある頭 = 'I have a head, so I might as well use it'",
+   "subtext": "A joke at his own expense."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong digit: 'No, that wasn't it. Check with Youko again.'"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Penta, if I remember right, meant five.' No more than recall."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "憶測 = conjecture",
+   "subtext": "He stresses it is only a guess that the P is 'penta'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

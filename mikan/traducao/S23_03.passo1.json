@@ -1,0 +1,62 @@
+{
+ "summary": "Narrator Yono. He bursts past Gotou's secretary into Gotou's private room, shrugging off the secretary's grab. Thoughts: what he is about to do may be inhumane, but he will not forgive those who hurt his family and their accomplices.",
+ "tone_profile": "Cold, obsessive rage; short exclamatory thoughts.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "forceful, reckless",
+   "pacing_hint": "fast, accelerating into the door"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "016",
+   "mood": "grim resolve",
+   "pacing_hint": "short repeated thoughts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono. The secretary is male (confirmed by 'the man' in S23_04/015).",
+  "Yono ignores everyone in the office and pushes into the private room without announcement, silently and roughly.",
+  "The thoughts in the glasses/look boxes are unspoken."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the things/people around him",
+   "addressee": null,
+   "register_level": "agitated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'そんな物' is vague (surroundings, any obstacle or formality); it is a dismissive burst of impatience, not a reply to anyone. Keep it equally vague."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "the secretary",
+   "addressee": "Yono",
+   "register_level": "officious, superior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'何の用だね' is brusque and condescending, not polite."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "人道に反する",
+   "subtext": "He knows that blackmailing Gotou may be morally wrong ('inhumane/against decency')."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Doesn't matter who is there' = he will go in regardless of any witnesses."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

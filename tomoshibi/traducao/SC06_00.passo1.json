@@ -1,0 +1,433 @@
+{
+ "summary": "Chapter card '5th Case: Shouka Disappears'. Shouka Matsuzawa left on 1 May on a 'mystery tour' (destination unknown to her) and was due back on 7 May; she never arrived and her cell phone is dead. Masataka, who waited at the airport all day, bursts into the office in a panic. Jinguji, Youko and Masataka spend several days (branching by what each was assigned) trying to work out where she went: travel agency, Shouka's apartment and landlady, the travel-goods floor at Times Square (suitcase, a jacket, an atomizer, a hint of 'more than ten hours by plane'), the airport, her senior Mutsumi (away), the neighborhood. Kumano phones and tells Jinguji to switch on the TV: the news says Shouka is in Austria, badly injured and unconscious. Jinguji must decide whether to let Masataka fly there; refusing leads to a grim ending.",
+ "tone_profile": "Dry first-person noir with a worried, tender edge. Masataka: fast, broken, desperate then eager (casual-polite 'su' speech). Youko: calm, exact, warm and always polite; she trails off when worried. Jinguji: short dry sentences, kind and steady with the two of them. Smoking asides are small and wry; the plot is serious and unsensational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "shock, alarm",
+   "pacing_hint": "short, abrupt arrival; Masataka drained of color"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0121",
+   "mood": "wry, worried",
+   "pacing_hint": "smoking asides; the number of days of investigation changes what Jinguji thinks"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0193",
+   "mood": "tense, then a jolt",
+   "pacing_hint": "Jinguji starts to give his conclusion and the phone cuts him off"
+  },
+  {
+   "start_line_id": "0194",
+   "end_line_id": "0232",
+   "mood": "anguished deliberation, then regret",
+   "pacing_hint": "long inner reasoning in short lines; the bad branch ends in a stunned silence"
+  },
+  {
+   "start_line_id": "0236",
+   "end_line_id": "0264",
+   "mood": "heavy, tender",
+   "pacing_hint": "look boxes: the mood of the room, how Youko and Masataka are"
+  },
+  {
+   "start_line_id": "0265",
+   "end_line_id": "0394",
+   "mood": "efficient, kind",
+   "pacing_hint": "report-and-reply exchanges with Youko; clean sentences, plain clues"
+  },
+  {
+   "start_line_id": "0395",
+   "end_line_id": "0618",
+   "mood": "raw, then comforting",
+   "pacing_hint": "Masataka tumbles out his story; Jinguji answers briefly and warmly"
+  },
+  {
+   "start_line_id": "0619",
+   "end_line_id": "1864",
+   "mood": "brisk, repetitive reports",
+   "pacing_hint": "same reports from different days and different speakers; keep each consistent"
+  }
+ ],
+ "invariants": [
+  "Dates: Shouka left on 1 May and was due home on 7 May (7 May is the day of the scene, per 0420). The trip was a mystery tour; Shouka herself did not know the destination. Masataka promised to wait for her at the airport from first thing in the morning; if she came on an earlier flight, she would wait for him there.",
+  "Masataka waited all day, had her paged twice (once around evening, then two or three times after the last flight), and her cell phone never connected. He is sure something happened: she would not forget a promise just because she went abroad.",
+  "No plane crashes and no canceled flights on 7 May (Youko's airport report 0389-0390, and Masataka 0452). Do not add anything about the airport.",
+  "Clues from the Times Square travel-goods floor (Youko or Masataka report them; the wording must match everywhere): Shouka bought a suitcase and asked the clerk about it; she said she had one hint only: she would be on a plane for more than ten hours (十時間以上); she tried to buy a jacket because it can still be chilly there at this time of year (Jinguji: that means at least the northern hemisphere); she bought an atomizer (小さな霧吹き) to spray lotion on her face because planes are dry. Later Masataka recalls she bought something small besides the suitcase and refused his offer to carry it.",
+  "A different clerk is on duty on some days; Masataka remembers the clerk who was there with Shouka was not this very tall one. The clerk's gift coupon shows the letters {c2}AMTN{c0}: copy them letter by letter and never explain them (bonus-menu password). Jinguji thinks the letter order means nothing.",
+  "Shouka's apartment: Youko and Masataka have no key at first and landlady is away; once the old landlady lets them in, Jinguji has already seen the room. Findings: a lotion bottle that looked newly opened is much emptier (she decanted it into the atomizer); her one prized pair of cool sneakers is missing (Masataka teased her for never wearing them), so she probably wore them. Neighbors: one girl two doors down knows Shouka only slightly and did not know about the trip; the mailbox has some junk mail; the newspaper had been stopped before the trip.",
+  "Shouka's landlady is an old woman who takes little interest in tenants ('you needn't ask me before going on a trip') and loves salted kelp; Shouka once gave her some as a souvenir; she swears by the premium salted kelp from the famous tsukudani shop behind Mitsukoshi (this is the source of the item Salted Kelp).",
+  "Mutsumi (Shouka's senior who looked after Shouka's cat) is away on a staff outing from her workplace for two or three days, according to a neighbor. Keep exactly that; say nothing more about her.",
+  "Youko's travel-agency report: Shouka's trip was not a package tour but a private one; an agency would never plan a mystery tour for safety reasons; privately it is reckless unless the organizer is very trustworthy; where the country is safe and the organizer arranges everything it is not hard to do, so no country can be ruled out. Jinguji concludes that knowing the travel companion (同行者) would help find the destination. Do not hint who the companion is.",
+  "Jinguji has been putting off Kumano's handgun case again and again; one day's delay hardly matters but could decide Shouka's life. The Austria news comes by Kumano's phone call (Kumano tells him to switch on the TV); then Shouka is reported injured in Austria, in critical condition and unconscious.",
+  "Youko calls Jinguji 'Boss' (先生), Shouka 'Shouka' and Masataka 'Masataka'. Masataka calls Youko 'Youko' (洋子さん), Jinguji 'Mr. Jinguji', and Shouka plain 'Shouka'. Jinguji calls Youko 'Youko' (洋子君), Masataka 'Masataka' (uses お前 with him), Kumano 'Kuma'.",
+  "Decision branch: 'Let Him Go' (行かせる) -> Masataka is allowed to fly to Austria, Youko helps with the paperwork, Jinguji tells him to go home and pack. 'Don't Let Him Go' (行かせない) -> Masataka does not argue, goes limp; the next night the phone rings and Jinguji thinks only 'Shouka…' and regrets not having let him go. Do not say what the call announces.",
+  "Masataka's first-day report: he went to the neighborhood pharmacy where he first met Shouka, then to Shinjuku Central Park where he met the old woman who once helped them look for a lost wallet, and cried while talking to her. Jinguji comforts him: if someone could do everything on day one, he'd be out of business.",
+  "Masataka's other reports (each in its own branch): trying Shouka's apartment door and being threatened with the police by a neighbor; visiting Hanazono Shrine, Times Square, a fast-food place and a small arcade (their dating spots); asking people in front of Shinjuku Station (one person knew her, but only as a customer of her bar); visiting Mutsumi's apartment building and finding her out."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "色を失う = lose color, go pale",
+   "subtext": "He looks even worse than when he was attacked."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'どうしちゃったんでしょう' = what could have happened to her; breathless, not a question for an answer."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = Boss (series decision)",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "我に帰る = come back to oneself",
+   "subtext": "Her strained voice snaps Jinguji out of a daze (the news has just hit)."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The third time Masataka has burst into this office' (first when hurt, second at his own trouble)."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'first of all', not 'for now'",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さん is Kumano; Jinguji has postponed Kuma's handgun case several times."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'florist owner' is the one person with a link to Shouka at this point; do not substitute another shop."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has a rough idea only: Europe; no country yet."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: Masataka will be calmer once he has proof Shouka is safe."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Austria…' is what the phone/TV just said; he realizes she went to Europe and wonders if he could have changed things by noticing sooner."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拳銃調査 = the handgun case",
+   "subtext": "One more day on the gun case makes little difference, but a day could decide Shouka's life; he hopes it is not that dramatic."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "同行者 = travel companion",
+   "subtext": "Masataka's rage might lead him to do something to the companion; Jinguji does not distrust Masataka."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence only."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふ抜け = limp, hollow",
+   "subtext": "He comes back because being alone is unbearable."
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Masataka",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ただいま / お邪魔します",
+   "subtext": "He does not know whether to say 'I'm home' or 'excuse me' as he comes in; it is a shy joke that lets 'Welcome back' (お帰り, 0246) and his blush (0247) land."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雷鳴のごとく = like thunder",
+   "subtext": "The news about Shouka."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko thinks Masataka should be allowed to go; Jinguji agrees (0263)."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "気候や情勢 = weather or the political situation as reasons for no contact; keep both, vague."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "祥香ちゃん = Shouka (affectionate -chan, drop it)",
+   "subtext": null
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Youko",
+   "addressee": "Masataka",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "正隆くん = Masataka",
+   "subtext": null
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Masataka",
+   "addressee": "Youko/Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "焦らない = I won't rush/panic",
+   "subtext": "A promise to stay patient, said with exaggerated energy."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had given Youko no particular task that day; she acted on her own."
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "travel agent (via Youko)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If the organizer can arrange everything in a safe country, it is not hard to carry out; no country can be named safe."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka/Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It can still be chilly there this time of year' implies at least the northern hemisphere."
+  },
+  {
+   "line_id": "0375",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＡＭＴＮ",
+   "subtext": "Password; copy exactly; the {c2} mark stays; Jinguji sees no meaning in the letters."
+  },
+  {
+   "line_id": "0401",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "救世主 = savior",
+   "subtext": "He looks at Jinguji as if at a savior; Jinguji decides to do all he can."
+  },
+  {
+   "line_id": "0426",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "朝一 = first thing; 427: if she returned on an earlier flight than he guessed, she would wait for him at the airport."
+  },
+  {
+   "line_id": "0428",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two variants (0428 'I phoned here in the morning' / 0429 'I left here in the morning'); he went straight to the airport either way."
+  },
+  {
+   "line_id": "0449",
+   "resolved_subject": "Masataka",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "バミューダトライアングル",
+   "subtext": "Half-joke, half-despair: 'a modern Bermuda Triangle'; he laughs at himself after."
+  },
+  {
+   "line_id": "0460",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "頼りっぱなし = leaning on you the whole time",
+   "subtext": null
+  },
+  {
+   "line_id": "0471",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "運命の神 = god of fate",
+   "subtext": "Wry exaggeration of Masataka's gratitude."
+  },
+  {
+   "line_id": "0531",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": "商売あがったり = I'd be out of business",
+   "subtext": "A joke to console him."
+  },
+  {
+   "line_id": "0609",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji had earlier told him to talk to people he'd met before."
+  },
+  {
+   "line_id": "0766",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "いつはくんだ = when are you going to wear them?",
+   "subtext": "He used to tease her about her single prized pair of sneakers."
+  },
+  {
+   "line_id": "1213",
+   "resolved_subject": "neighbor (via Masataka)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "慰安旅行 = staff outing",
+   "subtext": "Mutsumi is away with her workplace; keep it as just that."
+  },
+  {
+   "line_id": "1250",
+   "resolved_subject": "landlady (via Masataka)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ピントがずれる = out of focus, a bit off the point",
+   "subtext": "She is vague and uninterested in tenants."
+  },
+  {
+   "line_id": "1252",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I told you before, didn't I?' (a branch where Jinguji already knows the landlady loves salted kelp)."
+  },
+  {
+   "line_id": "1226",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A person recognized her, but only as a customer of her bar (店のお客さん); Masataka is first startled, then disappointed."
+  },
+  {
+   "line_id": "0622",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, older cop",
+   "register_shift": null,
+   "idiom_or_pun": "見とるかね = are you watching?",
+   "subtext": "He calls Jinguji 'Jinguji-kun'; the TV news comes in soon."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

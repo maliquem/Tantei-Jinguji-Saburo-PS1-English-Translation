@@ -1,0 +1,39 @@
+{
+ "summary": "Narrator: Jinguji. He searches the rear alley: only an AC unit, no way in. He looks at the multi-tenant building, the Okayasu building, and the AC unit, whose humming means someone is inside. He goes back to the front.",
+ "tone_profile": "Dry, careful, short; all observation.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "028",
+   "mood": "calculating",
+   "pacing_hint": "short look-lines"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, rear of the building: the only thing there is an AC outdoor unit, no entry point.",
+  "The AC unit hums, which means someone is inside.",
+  "The multi-tenant building is five storeys, about the same height as Okayasu's, much older; the Okayasu building has mirror glass and a new, expensive look; ＯＷＩ is Okayasu-gumi's front company ('legit face').",
+  "No smoking (light could give him away); items: notebook and pull tab."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same sentence as S22_01 053 and S22_03 009: keep identical."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "表向きの顔 = public face",
+   "subtext": "OWI is the front company; it must be named OWI."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

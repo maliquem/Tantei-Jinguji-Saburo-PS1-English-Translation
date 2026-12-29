@@ -1,0 +1,53 @@
+{
+ "summary": "Outside the office and near Bar Kasumi at night, Jinguji looks up at his office, smokes, and thinks about the case and Youko. He can look at the surroundings, stop in Bar Kasumi, or pick up cigarette butts (one marked with the bonus-menu password).",
+ "tone_profile": "Dry, quiet night-street narration; self-mocking about smoking and Youko's scoldings.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "quiet, reflective",
+   "pacing_hint": "short thoughts, wry"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0085",
+   "mood": "idle, observant",
+   "pacing_hint": "menu look-texts"
+  }
+ ],
+ "invariants": [
+  "0081: the butt is marked with the four letters ＫＩＯＨ in colour: it is a password for the bonus menu. Copy it letter by letter, keep {c2} and {c0}, never explain it. Jinguji treats it as an unknown brand.",
+  "0004: his thoughts list Iwatani, the handguns, Shouka and Sachiko; 0003 and 0005 wonder what Youko would think.",
+  "0015: the line 'for the case I can't spare my body' is excuse-making, and 0016 says Youko would not accept it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "張り込み = a stakeout",
+   "subtext": "wry: staking out his own office"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "我が愛すべき事務所",
+   "subtext": "mock-affectionate about the shabby office"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "愛煙家として心苦しい",
+   "subtext": "as a smoker he is pained by litter; a self-aware joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

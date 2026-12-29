@@ -1,0 +1,131 @@
+{
+ "summary": "At Point C, a big farm with a farmhouse, barn and fields, Jinguji meets an old woman who asks if he is lost and tells him to use the two big chimneys as a landmark; she also muses about city people and time. No 4WD or suspicious sign.",
+ "tone_profile": "Jinguji narrating: patient, wry, a little wistful in the countryside. Old woman: homely, kind, plain country speech with a slow, wise ring; no regional US dialect.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "029",
+   "mood": "calm, watchful",
+   "pacing_hint": "slow rural views; the old woman keeps staring at him"
+  },
+  {
+   "start_line_id": "030",
+   "end_line_id": "049",
+   "mood": "warm, slightly awkward",
+   "pacing_hint": "short exchanges with the old woman"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "067",
+   "mood": "anxious",
+   "pacing_hint": "smoke and thought; she asks if something is wrong"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "174",
+   "mood": "methodical",
+   "pacing_hint": "map and movement menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "The old woman is an ordinary local, not a suspect; she may be recognised from the earlier visit (008, 062-063).",
+  "She says the big road is to the north along the lake and tells him to use the 'two big chimneys' as a landmark (037, 041): keep two.",
+  "There is a truck behind the farmhouse, no 4WD, nothing suspicious.",
+  "It is early spring, almost evening.",
+  "Map menu boxes (Point A campground, B high ground with lake view and a factory, C houses, D vacation villas) repeat in every block with the same words; keep the English identical to the ready boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the old woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見かねて = she comes over because he has been loitering."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先日 = 'the other day', used loosely for the earlier visit; avoid committing to many days."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ちょっと怪しい雰囲気 = a slightly odd or shady air (not a real suspicion)."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": "the old woman",
+   "register_level": "polite, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Awkward 'Oh, no, nothing…' as she stares at him."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "old woman",
+   "addressee": "Jinguji",
+   "register_level": "homely country speech",
+   "register_shift": null,
+   "idiom_or_pun": "道に迷ったのかえ = 'Lost your way, have you?'",
+   "subtext": null
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "old woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アンタみたいの = 'people like you'; plain, not hostile."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "old woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どうかしなすったか = 'Is something the matter?'"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "old woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アンタ, 都会の人だね = 'You're from the city.'"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "old woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A mild country saying: in a busy city you can't know how to spend time well."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "old woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "おや、お前さんは…… = she recognises him from before; cut off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

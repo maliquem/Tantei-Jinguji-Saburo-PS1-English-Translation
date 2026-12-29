@@ -1,0 +1,29 @@
+{
+ "summary": "Bad-ending narration: Jinguji did not go straight to the grave, took a room at an inn in the unfamiliar town, and while he slept Nirasaki returned to Tokyo; the case ends in the worst outcome.",
+ "tone_profile": "Dry, flat, grim retrospective narration; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "grim, flat",
+   "pacing_hint": "retrospective narration; short sentences"
+  }
+ ],
+ "invariants": [
+  "It is night (0000); he takes an inn room because he doesn't know the town (0001).",
+  "0002-0003: Narration looks back: how could he have foreseen that Nirasaki would go back to Tokyo in the meantime, and the situation reached its worst outcome. Do not say what the outcome was.",
+  "0004 is an EMPTY target label (alvo with no text): nothing to translate; the translator should leave an empty target or follow the tool's rule."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どうして予想し得たであろうか = rhetorical question: how could I have foreseen it",
+   "subtext": "Self-reproach, regret; not an excuse"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

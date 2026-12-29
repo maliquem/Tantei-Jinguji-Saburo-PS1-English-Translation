@@ -1,0 +1,83 @@
+{
+ "summary": "In front of the office (or just out of Bar Kasumi) late at night. Smoking branches (spare pack at the office), notebook and save, targets Surroundings, Bar Kasumi, Office, Road. He can stop in at Bar Kasumi or go into the office; going in ends the day's investigation.",
+ "tone_profile": "Tired, content end-of-day mood; dry past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "tired, relaxed",
+   "pacing_hint": "arrival at the office door or leaving Bar Kasumi"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0034",
+   "mood": "wry",
+   "pacing_hint": "smoking branches and menu boxes"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0048",
+   "mood": "calm",
+   "pacing_hint": "surroundings and Bar Kasumi"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0060",
+   "mood": "quiet",
+   "pacing_hint": "office entrance and the empty road"
+  }
+ ],
+ "invariants": [
+  "Going into the office ends the day's investigation.",
+  "Youko is probably still at the office (the window light is on).",
+  "Bar Kasumi is his regular bar, for years since moving here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders whether Masataka has woken up."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君 = Youko; light means she is still there."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤキが回る = losing one's edge.",
+   "subtext": null
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was there a moment ago."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Re-entering the office means the end of the day's work."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

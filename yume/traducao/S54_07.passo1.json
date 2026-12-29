@@ -1,0 +1,291 @@
+{
+ "summary": "After a break-in at Miki's house, Jinguji stands outside (or just in) Miki's home with Miki. He chooses whether to phone Youko, Yodobashi Station and Kuma, or the house itself, then dials stored numbers. In the main branches Youko learns that nothing was stolen and Miki is unhurt, Kuma is already on his way to the agency, and Kobayashi trades what he knows for ramen and beer: the burglar was efficient, searched only what mattered and avoided fingerprints.",
+ "tone_profile": "Jinguji: dry, a little guilty about leaving Miki waiting. Youko caring and a little exasperated. Kobayashi loud, greedy and funny; the rest light.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "155",
+   "mood": "protective, hurried",
+   "pacing_hint": "Youko calls are short and affectionate; 063-073 is a small comedy"
+  },
+  {
+   "start_line_id": "156",
+   "end_line_id": "256",
+   "mood": "busy, wry",
+   "pacing_hint": "Kobayashi's ramen bargain (210-237) is the comic centre"
+  },
+  {
+   "start_line_id": "257",
+   "end_line_id": "282",
+   "mood": "dry",
+   "pacing_hint": "he argues himself out of phoning Miki's own house"
+  },
+  {
+   "start_line_id": "283",
+   "end_line_id": "535",
+   "mood": "comic, drifting",
+   "pacing_hint": "stored-number gags"
+  },
+  {
+   "start_line_id": "536",
+   "end_line_id": "547",
+   "mood": "functional",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense. In 007 and 085 he says he is at Miki's house and has not yet seen Miki; Youko is at the agency.",
+  "Nothing seems stolen, Miki is unhurt, the damage is a broken window and a messed-up room (033-034). The room was ransacked ('荒らされた部屋'). The intruder stays without he/she ('whoever').",
+  "Kobayashi: 'robbery case around 8:00 today' (213), victim's address Izumicho, Shibuya, outside Yodobashi's jurisdiction (225-226). Burglar was skilled, had a goal, searched a minimal area, took care with fingerprints and knows what makes police work hard (228-230).",
+  "Youko has already left a message for Kuma to come to the office (047, 197-199). Kuma is on his way or is already at the agency, depending on branch (069, 248).",
+  "Jinguji will buy Kobayashi 'extra-large ramen' and beer (220-221, 234); Kobayashi ends delighted that this is all (235-236).",
+  "'MO' appears as the MO disk (052, 130): 'MO disk', not just 'MO'.",
+  "Repeated boxes (=) identical in English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is at Miki's house but has not yet seen Miki; he is stalling and Youko's silence (010) is her disapproval."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "荒らされた部屋 = the ransacked room",
+   "subtext": null
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "泥棒 = burglar/thief",
+   "subtext": "Her word is looser than Kobayashi's 強盗."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Coffee waiting at the office."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＭＯ = the MO disk",
+   "subtext": "'MO disk' on first mention in this block."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所の真下 = directly below the office",
+   "subtext": null
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can see her silhouette in the window while talking."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Exasperated sigh, not anger."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inspector Kumano is already at the office."
+  },
+  {
+   "line_id": "195",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rude, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "お前んトコの人間 = one of yours",
+   "subtext": "Asking whether Youko works for Jinguji."
+  },
+  {
+   "line_id": "198",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reads out Youko's note on a slip: she asks Kuma to come to the office; Kobayashi paraphrases it as a summons (199)."
+  },
+  {
+   "line_id": "211",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "formal-casual",
+   "register_shift": null,
+   "idiom_or_pun": "小林さん",
+   "subtext": "Mr./Inspector Kobayashi per the table."
+  },
+  {
+   "line_id": "213",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "強盗事件 = robbery case; used loosely",
+   "subtext": "In English call it a burglary / break-in; the crime is the break-in at Miki's house around 8:00 today."
+  },
+  {
+   "line_id": "214",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "bullying joke",
+   "register_shift": null,
+   "idiom_or_pun": "漏洩 = leak",
+   "subtext": "Pretends outrage to set up the ramen price."
+  },
+  {
+   "line_id": "216",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A bowl of ramen!' A bribe in jest."
+  },
+  {
+   "line_id": "225",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "cop slang",
+   "register_shift": null,
+   "idiom_or_pun": "ガイシャ = the victim",
+   "subtext": "Victim's address."
+  },
+  {
+   "line_id": "226",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "管轄外 = outside our jurisdiction",
+   "subtext": null
+  },
+  {
+   "line_id": "228",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手際のいいやつ = someone efficient",
+   "subtext": "Neutral, no he/she."
+  },
+  {
+   "line_id": "248",
+   "resolved_subject": "女の声 at the station",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano left saying he was going to the agency."
+  },
+  {
+   "line_id": "272",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "方針 = policy",
+   "subtext": "A joke on his own 'policy' (also 275, 99% waste)."
+  },
+  {
+   "line_id": "289",
+   "resolved_subject": "answering machine (Sato)",
+   "addressee": "caller",
+   "register_level": "casual, fax gag",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sato here, I'm out. For a fax, just send it. For a call…' (cut)."
+  },
+  {
+   "line_id": "295",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why is that announcement so loud? A running gag."
+  },
+  {
+   "line_id": "299",
+   "resolved_subject": "time announcement",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "時報 = time signal",
+   "subtext": "The recording says '…48 minutes, 20 seconds' (the hour is cut). In 314 he says it is late at night."
+  },
+  {
+   "line_id": "312",
+   "resolved_subject": "greengrocer's recording",
+   "addressee": "caller",
+   "register_level": "shop courtesy",
+   "register_shift": null,
+   "idiom_or_pun": "八百正 = a greengrocer's name",
+   "subtext": "Reading uncertain (Yaomasa?); keep as a shop name."
+  },
+  {
+   "line_id": "323",
+   "resolved_subject": "woman on a wrong number",
+   "addressee": "someone else",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is on a train and hangs up without noticing he is a stranger (325)."
+  },
+  {
+   "line_id": "339",
+   "resolved_subject": "man on a wrong number",
+   "addressee": "Takeshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks 'Takeshi' is joking with a fake name."
+  },
+  {
+   "line_id": "373",
+   "resolved_subject": "greengrocer's wife",
+   "addressee": "caller",
+   "register_level": "brusque, brisk",
+   "register_shift": null,
+   "idiom_or_pun": "毎度 = shop greeting",
+   "subtext": "She snaps when the caller says nothing (377); 'さすが、威勢がいい' = spirited."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

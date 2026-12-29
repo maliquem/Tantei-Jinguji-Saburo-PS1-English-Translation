@@ -1,0 +1,28 @@
+{
+ "summary": "Short connector. Noda says Yuka Nagata's home is in Izumicho, Shinjuku Ward, close by, and proposes driving. Kumano agrees; they go to interview her family.",
+ "tone_profile": "Noda efficient and clipped; Kumano's narration plain.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "businesslike",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Noda gives the address area (Izumicho, Shinjuku Ward) and suggests the car.",
+  "Purpose: take statements from Yuka Nagata's family."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, respectful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Inspector Kumano' address; Noda is efficient, not friendly"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

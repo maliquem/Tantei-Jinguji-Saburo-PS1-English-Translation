@@ -1,0 +1,68 @@
+{
+ "summary": "In the station's underground restroom with the station worker (or alone). Smoking asides turn comic: Jinguji cannot smoke here and gets absurdly fixated. He looks at the toilet (increasingly weird), the exit, and questions the worker, who confirms two young men ran out of here and says he is usually near the ticket gate.",
+ "tone_profile": "Deadpan, self-mocking comic; short sentences. The station worker is polite and helpful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "wry, comic",
+   "pacing_hint": "short asides; the craving escalates in the last box"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0041",
+   "mood": "deadpan, absurd",
+   "pacing_hint": "the toilet looks escalate to self-doubt"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0056",
+   "mood": "plain, cooperative",
+   "pacing_hint": "short question-and-answer"
+  }
+ ],
+ "invariants": [
+  "The restroom is the one by the ticket gate where the commotion happened on 1 May; the worker confirms two young men ran out.",
+  "The worker says he is usually around the ticket gate and then leaves the restroom (in some branches he has left by the time Jinguji wants to ask more).",
+  "The toilet gag: Jinguji finds the toilet oddly gripping; it is a joke about fatigue, not a clue."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "変質者 = pervert",
+   "subtext": "He asks himself: would I smoke here even if people took me for a pervert?"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is shocked at how addicted he is."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic: he is oddly fascinated by the toilet bowl; no explanation."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "station worker",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さっきの改札 = the ticket gate they just came from."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

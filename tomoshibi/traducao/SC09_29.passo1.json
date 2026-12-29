@@ -1,0 +1,97 @@
+{
+ "summary": "Jinguji stops in front of the Vienna Federal Police station (at night, or after coming out), smokes or goes without, looks at the shuttered entrance and the eagle crest, and decides whether to go in or head back to Michaelerplatz. Stefan has just been briefed, so there is no need to go in.",
+ "tone_profile": "Dry, night-time narration with small comparisons to Shinjuku.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "dusky",
+   "pacing_hint": "arrival at the station, night"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0035",
+   "mood": "wry",
+   "pacing_hint": "smoking, menu"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0056",
+   "mood": "observant",
+   "pacing_hint": "shutters, crest, entrance"
+  }
+ ],
+ "invariants": [
+  "Place: Vienna Federal Police station. The front entrance is shuttered; use the side emergency exit (0037, 0038).",
+  "It is evening/night; he will return to Michaelerplatz to meet the others (0016).",
+  "Stefan was just briefed; no need to see him again (0051, 0054). Use 'Stefan' without honorific.",
+  "Compare: Yodobashi police station area in Shinjuku is busier at night than here (0040). The Japanese police emblem is the cherry-blossom crest (0045).",
+  "The crest is an eagle; he cannot guess why (0042, 0043)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ウィーン連邦警察署 = Vienna Federal Police Station",
+   "subtext": "Stopped at the front."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "早速行動を開始する",
+   "subtext": "He sets about his plan; no detail given."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spare packs are at the Bauer house."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "何を言われるかわかったもんじゃない",
+   "subtext": "No telling what they'd say if he keeps them waiting."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シャッター",
+   "subtext": "Shutters down; the front is closed for the night."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "淀橋署",
+   "subtext": "Yodobashi Police Station in Shinjuku."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "桜の紋 = cherry-blossom crest",
+   "subtext": "The Japanese police emblem, simpler than European crests."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

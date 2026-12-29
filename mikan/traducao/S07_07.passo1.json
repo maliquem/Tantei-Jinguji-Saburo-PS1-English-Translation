@@ -1,0 +1,92 @@
+{
+ "summary": "Narrator: Kumano. Outside the Doukokukai building (sound truck) he gathers courage; he decided to investigate himself because Jinguji is a civilian. He learns of the group (five members, militant, blacklisted) and finally goes inside.",
+ "tone_profile": "Kumano (washi) narrates in first person; self-dramatizing, dry, jovial, pompous with sheepish drops.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "apprehensive",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "015",
+   "mood": "resolved",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "030",
+   "mood": "menus, recap",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "040",
+   "mood": "descriptive, then entering",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. He had been here before and did not go in (004-006).",
+  "The group has five members; small but militant; on the police blacklist; headquarters in Shinjuku; rallies at Kima Theater.",
+  "He chooses to investigate himself because Jinguji is a civilian."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Off-black sound truck."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "As a Criminal Investigations detective he is safer to investigate."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ビビる = be scared; self-aware cowardice."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "武闘派 = militant faction",
+   "subtext": "Five members."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "…彼らはそう言っている… is wry: they call it a rally."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Enters to talk."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

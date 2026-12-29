@@ -1,0 +1,111 @@
+{
+ "summary": "In front of the Koma Theater. Miki daydreams about the theater and its older fans, notes how loud the barkers are, how narrow the sky looks, and admires that Youko slipped through without being grabbed.",
+ "tone_profile": "Miki narrating: funny, observant, a bit scared of the district at night; comic images (Youko as a plump regular, a necklace of banknotes) must stay light.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "030",
+   "mood": "wry, daydreaming",
+   "pacing_hint": "comic images, then a quiet beat about the last few days"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "046",
+   "mood": "teasing",
+   "pacing_hint": "banter, Youko calm and amused"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "067",
+   "mood": "uneasy, impatient",
+   "pacing_hint": "thoughts, then wish to go home"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "085",
+   "mood": "neutral menu text",
+   "pacing_hint": "item and move choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "呼び込み/客引き are barkers/touts outside the clubs, not ticket sellers of the theater.",
+  "Miki has never been inside the Koma Theater; she goes to concerts.",
+  "Miki's mind keeps returning to recent events (029-030: events around her were more shocking than any movie)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「なんとかちゃーん」 = fans shouting the star's name (stand-in 'Whatshername'); おひねり = coins/bills wrapped in paper and thrown to a performer",
+   "subtext": "Miki's imagined image of Koma, from hearsay"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a necklace of banknotes is her joke about what rich older fans do"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "呼び込み = barkers (club touts)",
+   "subtext": null
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Miki says Youko never got stopped",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "admiration; Youko moves like a local"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足取りが違った = her stride was different, confident",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": null,
+   "addressee": "Miki",
+   "register_level": "Youko teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she gets pestered because she looks young and lost"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "理性のベール = veil of reason; the barkers' voices feel stripped of civility",
+   "subtext": "afraid but drawn"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "by day the crowd feels like housewives, by night like middle-aged men: vulgar, human, harmless",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

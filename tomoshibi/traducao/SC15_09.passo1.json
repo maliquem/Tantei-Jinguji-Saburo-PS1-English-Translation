@@ -1,0 +1,496 @@
+{
+ "summary": "Jinguji visits Mutsumi Ichikawa (Kaede) in her tidy apartment at Maison de Seagull. She is sharp and wary, and how much she says depends on rapport. She reveals she was Sachiko's best friend at Lily, lost contact about a year ago, that Sachiko had a boyfriend, Katsuyuki Matsuoka, who now works at a karaoke place behind Mitsukoshi at the East Exit of Shinjuku. Jinguji can show Sachiko's photo, praise the room, her looks or her character (only the room works), explain himself truthfully (she rejects it) or lie that he is Sachiko's father (she plays along), and ask to smoke (no smoking in her home).",
+ "tone_profile": "Mutsumi: brisk, direct, big-sisterly, quick to bristle; warms when praised sincerely. Jinguji: polite with a slightly fawning edge, dry narration, comic when his tactics fail.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "wary, quiet",
+   "pacing_hint": "start; Observe text shows her suspicion level"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0023",
+   "mood": "tense, suspicious",
+   "pacing_hint": "Ask: opening about Lily or Sachiko, clumsy, she grows more suspicious"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0081",
+   "mood": "opening up, practical",
+   "pacing_hint": "Ask: friendship, when they quit and why, Matsuoka, karaoke place location"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0105",
+   "mood": "puzzled then irritated",
+   "pacing_hint": "Show photo: repeated showing makes her snap"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0143",
+   "mood": "warm then deflecting",
+   "pacing_hint": "Praise: room works, looks and character miss"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0172",
+   "mood": "comic",
+   "pacing_hint": "Explain: truth rejected, a silly lie accepted"
+  },
+  {
+   "start_line_id": "0173",
+   "end_line_id": "0205",
+   "mood": "wry, closing",
+   "pacing_hint": "Smoke lines; End Questioning"
+  }
+ ],
+ "invariants": [
+  "Mutsumi was Sachiko's closest friend at Lily; the other girls were like younger sisters to her, Sachiko an equal. Lost contact with Sachiko about a year ago; before that they called and met sometimes after Mutsumi left. She wants to know if Jinguji finds her contact info (0036).",
+  "Dates: Mutsumi left Lily around February two years ago, after a serious fight with a customer, of her own accord. Sachiko left at about the end of the previous year (about two and a half years ago, narration 0042), on good terms, wanting to try other clubs.",
+  "Sachiko's first job after leaving home was quit without notice; then Lily. At Lily she had few friends outside the shop and was glued to her boyfriend.",
+  "The boyfriend: Matsuoka (Katsuyuki Matsuoka), a bit older than Sachiko, met by being picked up on the street. At first they were inseparable; later it cooled and they were close to splitting around the time she left Lily; Mutsumi thinks they split but is not sure. She met him a few times, about three years ago.",
+  "Mutsumi mistook Jinguji for Sachiko's current boyfriend (0054); he lets her believe it.",
+  "Matsuoka works at a karaoke place in Shinjuku: by the East Exit, behind Mitsukoshi and a little further in. She knows from hearsay.",
+  "The photo is Sachiko at high school graduation. Mutsumi: face not much different, but the Sachiko she knows had much lighter hair and a different eyebrow shape.",
+  "Showing the photo too many times makes her explode and order him to leave (in one variant), otherwise she is only annoyed.",
+  "Mutsumi's dream is to work in interior design/coordination; she loves decorating her place. Praise of the room works; flattery of her looks is brushed off as sales talk; praise of character misses because she is always the one others lean on and she secretly wants to lean on someone.",
+  "If Jinguji tells the truth (a detective hired by Sachiko's mother, Sachiko missing), she does not believe him and calls it a poor lie; if he says he is Sachiko's father (nearly fifty), she laughs and agrees to humor him.",
+  "No smoking in her home (she is surrounded by smoke at work); asking again makes her snap."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煙たがる = to find someone a nuisance, avoid him.",
+   "subtext": "Lowest rapport: her moods show on her face and she plainly wants him gone."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": "blunt, familiar あんた; no courtesy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Suspicious why he asks about the shop itself."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "回し者 = someone sent in by a rival (here, a spy from another club); not just 'a guy from another shop'.",
+   "subtext": "She half-jokes, half-accuses."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: his opening line was careless and made her suspicious."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Tell you? Don't you already know Sachiko?' She tests him; suspects he is some stranger fishing."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一応 = 'after all, in any case'; she is cautious on principle.",
+   "subtext": "She protects a friend; will not tell a stranger everything."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Smart woman'; he blames his own opening."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The others at Lily were like younger sisters; Sachiko was an equal."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If you find her contact info, tell me too': she has genuinely lost touch and is not worried yet."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mutsumi: until about February two years ago. Sachiko: around the end of the year before that."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シャレにならない = too serious to laugh off.",
+   "subtext": "She quit on her own after a serious fight with a customer."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "円満退職 = left on good terms.",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バックレ辞め = quit by simply vanishing, no notice.",
+   "subtext": "Sachiko left home, took a first job and ghosted it, then joined Lily."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "べったり = clingy, inseparable; here 'glued to her boyfriend'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sorry, are you Sachiko's current man? I meant back then.' She misreads Jinguji's interest; 0055 narration: he does not correct her."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "冷めた = cooled off.",
+   "subtext": "Their relationship was nearly over by the time Sachiko quit Lily."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ズルズル = dragging on without a clean break.",
+   "subtext": "'I think they split in the end': she is not certain."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She knew Matsuoka only through Sachiko, who was glued to him."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: she knows nothing about Sachiko now yet knows about Matsuoka; heard it secondhand."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three years ago they hung out as three; 'three years' is her own rough figure."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Karaoke place near the station: East Exit, behind Mitsukoshi, further in."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The photo is from Sachiko's high school graduation."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Bleached her hair more and changed the shape of her eyebrows a little': the Sachiko she knew looked different from the photo."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": "angry, rude",
+   "register_shift": null,
+   "idiom_or_pun": "気持ち悪い = creepy, unsettling.",
+   "subtext": "Her patience snaps at the repeated photos."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flustered stammer."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "グラビア = a magazine photo spread.",
+   "subtext": "Sincere praise (0111 confirms it was not flattery)."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No one even sees it': decorating is her private hobby."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She feels she is getting old but still keeps the dream. Wistful, not bitter."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flattery tactic: he says he is shy with women, especially beautiful ones. It is a line, not a truth."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お上手 = 'you're good with words', a polite brush-off to flattery.",
+   "subtext": "She has heard it a thousand times."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Come to the shop next time': sales patter used to deflect him (0130)."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "竹を割ったよう = straight and frank, with no hidden side (like a bamboo split clean).",
+   "subtext": "Praise of character; seems generic."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reveals loneliness: everyone leans on her and she would like someone to lean on."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He realizes he praised only the surface."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探偵だなんて気味が悪い: she treats 'detective' as a creepy, bad lie.",
+   "subtext": "She believes he is lying."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "縁起でもない = 'don't say such unlucky things!'",
+   "subtext": "Denial: she refuses to believe Sachiko is missing; 'it can't be that big a deal'."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "よそでやってくれない = 'take that somewhere else'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not only was he not believed, it backfired."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan absurd lie: he is 30; 'nearly fifty' and 'don't be so hard on me' are part of the joke."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Giggling that builds to a laugh; she is amused."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バッカねえ = affectionate 'you idiot'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おおかた = 'most likely'.",
+   "subtext": "She guesses he is a boyfriend or such, and sees through him."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Fine, I'll let you be her dad': she humors him, a truce."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No smoking in the apartment; she gets enough of it at work."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Smoke somewhere else, then.' Irritated."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Mutsumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sarcastic: 'Smoke to your heart's content!', not an invitation."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smokers sometimes crave one for no reason."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mutsumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks to smoke by the window; uses 睦美さん (given name + san); use 'Ms. Ichikawa' per the address table."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

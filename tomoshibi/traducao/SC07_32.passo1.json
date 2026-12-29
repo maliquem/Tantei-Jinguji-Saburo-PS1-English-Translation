@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji stops outside Gouzou Fuurin's mansion (arriving) or leaves it (after the talk). Smoke lines: out of cigarettes, no vending machine nearby; afterwards he plans to ask at the Meiji-gumi office where Nirasaki's gang is hiding and buy cigarettes on the way. Menu: Surroundings (the reddish-brown gate; a faint graffiti password GFNI), Gate (enter or not), Meiji-gumi Man (the gatekeeper, hostile and curt, expects Jinguji, rushes him in, or says nothing more).",
+ "tone_profile": "Dry noir narration, short sentences; gatekeeper speech is gruff, rude and clipped (kisama, 'you'), no courtesy beyond the boss's name.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "wry, impatient",
+   "pacing_hint": "short smoke musings; plan after the talk"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0058",
+   "mood": "wary, solemn",
+   "pacing_hint": "gate description, graffiti aside, go-in choice"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0073",
+   "mood": "tense, hostile",
+   "pacing_hint": "curt gatekeeper barks"
+  }
+ ],
+ "invariants": [
+  "Gouzou is waiting inside; keeping the boss waiting is bad (0012, 0058, 0063, 0065).",
+  "0049: the graffiti reads GFNI (a bonus-menu password): copy letter by letter inside {c2}...{c0}, never explain.",
+  "0006/0014: before going to Gouzou's he intends to go to the Meiji-gumi office to ask where Nirasaki's gang is hiding (variant after the talk).",
+  "0068-0071 (second visit): the gatekeeper has heard Gouzou's account; 'that bastard' is Nirasaki, who dragged the boss's name through the mud; he warns Jinguji not to betray the boss's expectations.",
+  "Gatekeeper is a Meiji-gumi man without a name; call him that only in the target menu."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has finished the talk and left the house (opposite of 0000, which is arriving)."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry joke: whoever scribbled on the yakuza boss's gate has guts."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "gatekeeper",
+   "addressee": "Jinguji",
+   "register_level": "gruff, no honorific",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A statement with a trailing pause, confirming identity rather than asking."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "gatekeeper",
+   "addressee": "Jinguji",
+   "register_level": "hostile (kisama)",
+   "register_shift": null,
+   "idiom_or_pun": "ケンカを売る = pick a fight",
+   "subtext": "He treats Jinguji's dawdling as disrespect to the boss."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "gatekeeper (about Nirasaki)",
+   "addressee": "Jinguji",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": "顔に泥を塗る = drag the boss's name through the mud",
+   "subtext": "'That bastard' is Nirasaki, left unnamed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,87 @@
+{
+ "summary": "The caretaker's testimony (rural speech), the police conclude the culprit is one of two other guests, then Youko inspects the scene: key, body, burn on palm, carpet, table, plate with candle wax, ash, door with mail slot.",
+ "tone_profile": "Quiz host plus a gruff rural witness; clues stated flatly and fairly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "blunt, rustic",
+   "pacing_hint": "short, two-box quote"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "004",
+   "mood": "procedural",
+   "pacing_hint": "host"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "015",
+   "mood": "clue-by-clue",
+   "pacing_hint": "each box = a labelled evidence card"
+  },
+  {
+   "start_line_id": "016",
+   "end_line_id": "016",
+   "mood": "inviting",
+   "pacing_hint": "host"
+  }
+ ],
+ "invariants": [
+  "Boxes 000-001 are spoken by the caretaker (管理人), not Youko: rough rural speech (けんど = but, 俺ぁ, ねえよ), one quote open across both boxes.",
+  "Everything else: Youko as quiz host. Items in 『 』 are evidence labels followed by their description.",
+  "Rooms are reached only by passing the caretaker's room and nobody passed: so the culprit is one of the two other guests (a locked-room trick).",
+  "Clues: key lay in the victim's palm; palm has a burn (ヤケド); table has fine scratches; plate on floor with melted candle; candles also lit in the other two rooms; trace ash by the body; door intact with a mail slot (ポスト).",
+  "Weapon is called 包丁 in S26_02 and ナイフ here (007): original inconsistency.",
+  "Spare key (caretaker) and master key are the only other ways to open the room.",
+  "Box 017 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "caretaker",
+   "addressee": "the police/players",
+   "register_level": "rural, gruff",
+   "register_shift": null,
+   "idiom_or_pun": "通らないと行けねえよ = you have to pass...",
+   "subtext": "insists he saw everyone"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "caretaker",
+   "addressee": null,
+   "register_level": "rural, gruff",
+   "register_shift": null,
+   "idiom_or_pun": "見逃す事なんかねえ = I'd never miss anyone",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "乗っていた = lay on the palm",
+   "subtext": "the key was in the victim's hand"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "ヤケド = burn",
+   "subtext": "a clue, not yet explained"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "ポスト = mail slot in the door",
+   "subtext": "key to the trick"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,112 @@
+{
+ "summary": "Jinguji, April 20, 7:50 a.m., in the agency before going to Yodobashi Police Station to hear Miyoshi about PCD. Optional recap of the story; look texts on phone, ashtray, shelf; smoking loop; he calls Kuma; inventory texts on the notebook and the PCD scrap; menu to go out or into his private room.",
+ "tone_profile": "Dry noir; short sentences; self-mocking about smoking and dithering.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "recap, then morning",
+   "pacing_hint": "even"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "067",
+   "mood": "restless, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "099",
+   "mood": "nicotine-loop humour",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "100",
+   "end_line_id": "157",
+   "mood": "inventory, resolve",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. April 20, 7:50 a.m. (010).",
+  "He is on the third day of his investigation into Yuka's disappearance (002).",
+  "The radio news on the night of the 19th gave 'PCD' as a new narcotic; Jinguji agreed last night to meet Miyoshi (forensics) at Yodobashi (008, 026); Kuma may be absent (048).",
+  "Two leads so far: the PCD memo, and a man named Kawashima who stalked Yuka (003). Do not name anyone beyond that.",
+  "He still thinks the PCD word may mean a broker/dealer link for Yuka (098)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "caption",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Date stamp: April 20, 7:50 a.m."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma is forgetful (忘れっぽい); 026 'last night's agreement' = to see Miyoshi."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": "the officer",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊野参造警部 = Inspector Sanzou Kumano; the colleague answers (037) 'Hey, Kuma!'."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano drops the honorific for Jinguji (熊野 -> 神宮寺: Jinguji)."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject of 待っとる = Miyoshi, who stayed at the station all night."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もう一度淀橋署に戻ろう = he has NOT been to the station yet; 'once more' means trying again to set off after dawdling. Do not write 'go back to'."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "胡散臭い奴 = a shady character he met on this case; unnamed, do not guess who."
+  },
+  {
+   "line_id": "146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逆らえない何者かの意志 = an unseen will he cannot resist: a joke at the player's expense. Keep it wry, no name.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

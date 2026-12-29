@@ -1,0 +1,66 @@
+{
+ "summary": "Youko steps into the university library: the smell of books, stillness, a student reading. Observations, then the choice to leave. Cell phones cannot be used here.",
+ "tone_profile": "Youko narrating in first person: warm, observant, hesitant, soft self-questions, small wry self-observations. Short interior beats; plain words. Reverent hush, a bit breathless.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "reverent hush",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "026",
+   "mood": "self-reminder",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "049",
+   "mood": "small item asides",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "058",
+   "mood": "choosing a destination",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. She cannot borrow books because she is not a student; reading in the library is allowed for outsiders (011).",
+  "She used the video and CD booths when she was a student (018-019).",
+  "She cannot use her phone in the library (037): there is no call option.",
+  "From the window view, the fountain from the map would be a detour: better go back (004-005)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The smell of books and quiet make her stand straighter, a little tense."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hyperbole: she feels she is the only one breathing."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "学生さん = students, respectful",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

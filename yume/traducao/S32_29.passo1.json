@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji searches Point B, a high spot above Lake Kawanaka with an old souvenir store, vending machines and a smoking factory. No sign of the 4WD or Oomori; he worries that the hunch is wrong and that the only clue is the words on the tape.",
+ "tone_profile": "Jinguji narrating: tired, anxious, observant; dry asides about Shinjuku versus the countryside.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "033",
+   "mood": "anxious, searching",
+   "pacing_hint": "slow looking around; factory and chimney descriptions"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "066",
+   "mood": "tense, doubtful",
+   "pacing_hint": "cigarette musings; clue is only the tape"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "112",
+   "mood": "methodical",
+   "pacing_hint": "map and movement menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Search targets: 4WD, Oomori, Youko and Miki (洋子君達).",
+  "The factory chimney: 010-011 one very big chimney in smoke; 015 and S32_30/037 and S32_35/019 say two chimneys. Do not add or remove a number.",
+  "The only clue is the tape words analysed by Miyoshi.",
+  "Map menu boxes (Point A campground, B high ground with lake view and a factory, C houses, D vacation villas) repeat in every block with the same words; keep the English identical to the ready boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "操業中 = in operation (smoking), so not abandoned."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さっき見て来た = the factory he saw earlier (second visit variant)."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君達 = Youko and Miki; he wonders whether they are fed."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt about his own hunch (勘)."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "テープの言葉 = the words on the tape; see S32_18 (川中湖, もうすぐ着く)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

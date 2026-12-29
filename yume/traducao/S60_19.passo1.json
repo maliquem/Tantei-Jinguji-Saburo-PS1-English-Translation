@@ -1,0 +1,34 @@
+{
+ "summary": "Searching the blue clothes, a jacket and a suit: tissues, coins, a gum wrapper; the wardrobe.",
+ "tone_profile": "Dry noir narration, short sentences; Jinguji's plain observation of objects, mild self-mockery. Each search ends on a fixed beat of three ellipses ('…', '……', '………') used as the search animation, then the result. Cases (caso n/m) are variants shown on repeat visits; later cases grow impatient or terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "043",
+   "mood": "patient; brief false hope",
+   "pacing_hint": "search beats"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "055",
+   "mood": "patient",
+   "pacing_hint": "search beats"
+  }
+ ],
+ "invariants": [
+  "Jinguji is in Yuka's room (first visit) looking for the pink scrap of paper Miki mentioned (ピンク色の紙切れ, the one with PCD on it). Do not name PCD or its content in these boxes.",
+  "Blue outfit: only pocket tissues. Jacket: coins; a gum wrapper that nearly raised his hopes (024 is a short gasp, 025 deflates it). Suit: sticks of gum only. Wardrobe: nothing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A gasp that turns out to be a gum wrapper; keep the let-down."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

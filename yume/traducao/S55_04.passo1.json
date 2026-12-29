@@ -1,0 +1,105 @@
+{
+ "summary": "Deduction on the answering-machine tape: the tape holds a conversation between Youko and Oomori that was not a normal call. Jinguji reasons it is an open line (a deliberate wiretap by Youko) from which her group's situation follows (taken by Oomori). He picks out the two keywords: 'We'll be there soon' (not far from where it was recorded) and 'It's Lake Kawanaka', and decides to move alone without alerting Oomori.",
+ "tone_profile": "Jinguji alone, reasoning aloud: dry, short sentences. Wrong-answer boxes are self-mocking one-liners ('Something's off', 'I'm losing it'); correct-answer boxes are the real argument, plain and exact. Worry for Youko and Miki shows in 063-064 and then he steadies himself.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "analytical",
+   "pacing_hint": "what the tape is: not a wrong number, a threat or a sales pitch"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "030",
+   "mood": "grim",
+   "pacing_hint": "their situation: abducted by Oomori; he sees a clue is meant for him"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "090",
+   "mood": "focused, then worried",
+   "pacing_hint": "the two key phrases, worry for Youko and Miki, and the decision to go alone"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The tape is the recording on the office answering machine of Youko's open line to him: she (with Miki) is being taken somewhere by Oomori, who does not know she is being overheard (066). The woman who speaks on the tape is Oomori (大森); Jinguji says 'Oomori', never 'Professor' in these boxes.",
+  "The four tape lines must be exactly the English of S31_15 and S32_18: “Awake now?”, “We'll be there soon”, “Beautiful, isn't it?”, “It's Lake Kawanaka”. The two clues: 'We'll be there soon' (not far from where it was recorded, 040) and 'It's Lake Kawanaka' (the place, 047, 061).",
+  "He fears Oomori, cornered, may do something dangerous (067), so he will not stir things up and will act alone (068).",
+  "Question stems that end in '……' lead straight into the option text shown below them; the English stem must read naturally with every option."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stem: 'This tape… rather than someone calling…' trailing; the options are what the call was."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "留守電に入れる = 'put it on the answering machine'",
+   "subtext": "A conversation in the middle of a call is not something one leaves on a machine, which is the clue that the line was left open on purpose."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君達 = Youko and Miki; stem leads into 'Oomori Has Abducted Them' as the correct option."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That is the sensible reading: they are trying to leave me some clue…?' The ellipsis marks his tentative thought."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko and Miki, taken against their will, are telling him where they are."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "盗聴 = eavesdropping/wiretap",
+   "subtext": "Oomori shows no sign of noticing that she is being overheard."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "打って出る = go on the offensive",
+   "subtext": "He considers acting at once, then rejects it (068)."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A bare ellipsis box: a pause."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

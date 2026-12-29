@@ -1,0 +1,189 @@
+{
+ "summary": "In front of Alta. Kumano muses about Noda (the partnership works; Noda dreamed of being a cop since childhood, per Kobayashi; he reminds Kumano of his old hot-blooded subordinates), the big screen, the buildings, the hazy sky and the young people of today. Short talk: Noda is curious about Youko's news; Kumano drifts into thought. Mustache musings: Noda and Jinguji are alike and opposite; a hair comes out.",
+ "tone_profile": "Kumano: nostalgic, grumbling about the changing city; comic punch at 054-056.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "fond",
+   "pacing_hint": "musing about Noda"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "033",
+   "mood": "wistful, grumpy",
+   "pacing_hint": "city and youth observations, one per target"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "046",
+   "mood": "dry",
+   "pacing_hint": "Noda impatient, Kumano distracted"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "063",
+   "mood": "musing",
+   "pacing_hint": "thoughts after the mustache gesture; 054-056 is a comic cut-off"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "101",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano, past tense.",
+  "Kobayashi told Kumano recently that Noda always dreamed of being a police officer (004-005).",
+  "Noda is curious about what Youko wants (041); Kumano has not been listening to him (042).",
+  "Do not name or explain Kumano's former subordinates (006-007); no hint about Noda."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "違和感がなくなる = it stops feeling awkward being together",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小林 = Kobayashi (bare name per the table)",
+   "subtext": null
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "the former subordinates",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "血気盛ん = hot-blooded",
+   "subtext": "Do not elaborate; no word on what happened to them"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今はそんな事関係ないか = 'never mind, not relevant now'",
+   "subtext": null
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不精モン = lazy-bones",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿の象徴がビルというのもな = 'Buildings as the symbol of Shinjuku, though…'",
+   "subtext": null
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "people here",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "空気の汚れ = air pollution",
+   "subtext": null
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "定年も近い = retirement is near",
+   "subtext": "Self-mocking"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite brush-off; the ready ≈ ('I see.') suits"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どうしました？ = 'What's the matter?'",
+   "subtext": "The ready ≈ 'Can I help you?' (Jinguji) does not fit: Noda is asking Kumano why he stopped; use 'What's the matter?'"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "華やかになった = gotten glitzy",
+   "subtext": null
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": "Youko: no table entry for Noda -> Youko; use 'Ms. Misono' (no -san)",
+   "idiom_or_pun": null,
+   "subtext": "Ignores Kumano's remark"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano gripes that Noda did not listen"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeat of S25_04/033"
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, impatient",
+   "register_shift": null,
+   "idiom_or_pun": "いいかげん = 'come on, enough dawdling'",
+   "subtext": null
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "cut-off sentence: the hair is yanked out",
+   "subtext": "Comic; keep the broken 'fiddl…' then 'Ouch!'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

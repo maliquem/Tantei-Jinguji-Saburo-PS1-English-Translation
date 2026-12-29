@@ -1,0 +1,79 @@
+{
+ "summary": "Youko finishes the solution (thread burned through, key drops), explains the culprit's two mistakes (thread ash, scorching-hot key burning the palm), invites players to try Jinguji's edition, and signs off.",
+ "tone_profile": "Host voice: clear, a little proud, ends on a radio-style sign-off.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "explanatory",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "009",
+   "mood": "revealing the mistakes",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "012",
+   "mood": "friendly sign-off",
+   "pacing_hint": "light"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (host).",
+  "Steps: culprit exits, locks the door, passes a thread through the hole in the key, ties the threaded key to the wire, pulls the wire to hold the key over the candle; the flame severs the thread and the key drops near the victim; culprit then unlinks the wire and returns to their own room.",
+  "Two blunders: faint ash from the thread, and a still-hot key dropped on the victim's palm = the burn.",
+  "The sign-off: 'your host was Youko Misono' (お相手は御苑洋子でした), Misono.",
+  "Box 013 is filler digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "カギの穴 = the hole in the key (bow), not the lock's keyhole: ambiguous in JP",
+   "subtext": "if translated 'keyhole' it becomes wrong"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "あせっていた = was flustered",
+   "subtext": "the culprit hurried"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "継ぎ目をたぐり寄せた = pulled in the wire by its joint",
+   "subtext": null
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "the culprit",
+   "addressee": null,
+   "register_level": "host",
+   "register_shift": null,
+   "idiom_or_pun": "なに食わぬ顔で = with an innocent face, poker-faced",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お相手は〜でした = radio/quiz sign-off 'your host was…'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

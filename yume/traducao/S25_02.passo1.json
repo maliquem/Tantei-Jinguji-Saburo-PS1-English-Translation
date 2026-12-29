@@ -1,0 +1,271 @@
+{
+ "summary": "Kumano and Noda stop in at Forensics. Kumano muses about Noda (unflappable with corpse photos, but ill at ease with the lab staff; caught staring at a photo of a train-accident corpse) and about Miyoshi (odd, wedded to her work). Talking to Miyoshi: she cannot yet make PCD; he tells her to look after herself. Talking to Noda: they must catch the culprit; Kumano tells him to see Miyoshi home. Mustache musings: PCD should be wiped out once the addicts are cured. Menu lines to move on.",
+ "tone_profile": "Kumano: wry, fatherly, grumbling about young people; real worry under the jokes; comic timing (the 'Fumo!' beat).",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "light, comic",
+   "pacing_hint": "short boxes, a few build to a punchline (015-017)"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "040",
+   "mood": "wry, a little uneasy about the lab",
+   "pacing_hint": "plain observation, one beat per box"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "071",
+   "mood": "warm, worried",
+   "pacing_hint": "dialogue, short lines; 045-046 is one sentence over two boxes"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "090",
+   "mood": "brooding",
+   "pacing_hint": "thought after the mustache gesture"
+  },
+  {
+   "start_line_id": "091",
+   "end_line_id": "128",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano, past tense, his old-cop voice. Kumano is the one who dislikes corpse photos and specimens; Noda does not (010).",
+  "Miyoshi cannot make PCD yet: in theory it should work, in practice the refining fails. She works day and night. If she succeeds, several addicts are saved.",
+  "Miura's PCD is almost gone (085). The only ways forward are the formula or arresting the real culprit and making them talk.",
+  "Nobody here knows who the real culprit is: 真犯人 stays 'the real culprit', no pronoun; only known fact: strong chemistry knowledge (075).",
+  "Noda: play him straight, nothing beyond the original (unflappable, brusque, a little childlike in 013/017)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Noda",
+   "addressee": "reader (narration)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシのように動じたりしない = unlike Kumano, who does flinch (see 010)",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Miyoshi and Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不感症 = numb, desensitized (not sexual); なべて = on the whole",
+   "subtext": "Kumano's old-man grumble about young people"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Noda (奴)",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鏡 = the microscope's mirror/lens part; 平謝り (006) = apologizing endlessly",
+   "subtext": "Noda is never rattled, so the incident is funny"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "テンポを狂わされる = thrown off his rhythm",
+   "subtext": "Miyoshi's oddness unsettles even Noda"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Noda (奴); 課員 = the forensics staff",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "joke: Kumano fears the photos, Noda fears the people",
+   "subtext": "Kumano also does not understand the staff (011)"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふもっ！！ = Kumano's startled snort, comic",
+   "subtext": "Noda was staring with interest at a photo of a train-accident corpse (轢死体); the 'child-like' remark in 013 pays off"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Miyoshi",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "研究が恋人 = married to her work (idiom); 物好き = eccentric",
+   "subtext": "Kumano shrugs it off kindly"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Miyoshi",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "製造できるようになれば = if PCD can be made, addicts can be tapered and saved",
+   "subtext": null
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, formal",
+   "register_shift": "lab-ish and flat",
+   "idiom_or_pun": null,
+   "subtext": "One sentence over 045-046; she says the theory should work yet it does not. Lab terms as small talk"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "双肩に掛かっとる = rests on your shoulders (idiom)",
+   "subtext": null
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite, stiff, odd",
+   "register_shift": "brisk",
+   "idiom_or_pun": "精進します = 'I'll devote myself' (formal, slightly stiff)",
+   "subtext": null
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "競争 = bright 'race', her sudden enthusiasm",
+   "subtext": "真犯人 neutral: 'the real culprit'"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "精製 = refining, the step that does not go as theory says",
+   "subtext": "She stays late, which is why Kumano worries"
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Kumano",
+   "addressee": "Miyoshi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "trailing sentence: '(A) young woman (out this late)…'",
+   "subtext": "Fatherly worry; leads into 057"
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タイムリミット = the addicts' deadline (they die without tapered doses)",
+   "subtext": null
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff",
+   "register_shift": "sarcastic",
+   "idiom_or_pun": null,
+   "subtext": "'Then why are we still hanging around here?': Noda impatient with Kumano's lingering; no deeper hint"
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ready ≈ 'Yeah, you're right' is too casual for Noda; keep him formal"
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": "about Miyoshi: bare name 'Miyoshi' (no table entry; no -san)",
+   "idiom_or_pun": null,
+   "subtext": "admiring her grit"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "署に戻ったら = once we are back at the station tonight",
+   "subtext": "Matchmaking tease, fatherly"
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Declines, embarrassed; leaves the sentence open"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "the real culprit",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No pronoun: 'whoever made this'"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "whoever is spreading PCD",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本当の悪魔 = the real devil",
+   "subtext": "No pronoun"
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "the real culprit",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "吐かせる = make [them] talk (cop slang)",
+   "subtext": "No pronoun: 'they'"
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "抹消 = erase from the world",
+   "subtext": "Only after the current addicts are fully cured"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

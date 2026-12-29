@@ -1,0 +1,177 @@
+{
+ "summary": "Kumano (narrator) waits in Jinguji's office, weary and anxious after Yuka's collapse. Jinguji withdraws to his private room to think; Youko returns from the hospital; Noda bursts in: an off-duty detective has spotted Murooka, who had escaped. Kumano rushes off. If the player lingers, Kumano leaves with 'here, this is Murooka' and then remembers he already gave Jinguji the photo.",
+ "tone_profile": "Kumano's voice: jovial, fatherly, self-dramatizing old cop (ワシ), comic asides (the prized mustache, 'no time to stare at Jinguji'), under real worry for Youko and Yuka; ends in a rush of impatience, with a sheepish gag.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "039",
+   "mood": "weary, restless, wry",
+   "pacing_hint": "slow idle looks; keep each look short and in character"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "101",
+   "mood": "heavy, tender, waiting",
+   "pacing_hint": "quiet pauses; silences (…) are real beats"
+  },
+  {
+   "start_line_id": "102",
+   "end_line_id": "121",
+   "mood": "electric, abrupt",
+   "pacing_hint": "fast; Noda stiff, Kumano's irritation flips to excitement"
+  },
+  {
+   "start_line_id": "122",
+   "end_line_id": "179",
+   "mood": "urgent, then comic",
+   "pacing_hint": "inventory screens are calm; the 170-179 exit speeds up and ends on the gag"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano, past tense; ワシ voice; Jinguji is 'Jinguji' in his mouth, Youko is 'Youko'; Jinguji calls him Kuma.",
+  "Murooka (Takeshi, 31, dealer) is at large; he got away earlier ('letting him get away hurt'); this time Kumano will not let go (see S19_19/003-004).",
+  "Yuka is in the hospital; Youko is there at first and comes back at 076. Nothing here says Murooka is the mastermind or hints at a woman behind him.",
+  "Noda is stiff and formal ('Inspector Kumano, let's go'); play him straight, no hint of anything more.",
+  "Kumano already gave Jinguji a Polaroid of Murooka; 176 is the joke that he forgot.",
+  "The police notebook is proof Kumano is a detective (decision list: Police Notebook).",
+  "Quotes that run over several boxes (058-059, 081-082, 102-105, 112-114, 117-120, 170-172) open in each box and close only in the last."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano, to himself",
+   "addressee": null,
+   "register_level": "comic, self-dramatizing",
+   "register_shift": null,
+   "idiom_or_pun": "見とれる = to stand gazing, spellbound; he is joking that he is tempted to just stare at Jinguji",
+   "subtext": "gags in the same pattern as 013 (staring at Youko's face); keep them funny, not romantic"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "comic",
+   "register_shift": null,
+   "idiom_or_pun": "山々 = 'I'd love to, but'",
+   "subtext": "light joke over a worried scene"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "the office window (hearsay: らしい)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano only knows it secondhand; the light is poor after noon"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そうすれば今度こそ… trails off: 'this time we'd get him'; Murooka escaped before"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Youko (hasn't come back from the hospital)",
+   "addressee": "Jinguji to Kumano",
+   "register_level": "casual friends",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "041: Kumano says she can't leave the hospital for a while"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly (お前さん)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is not as tired as Jinguji thinks; 045: he can't afford to give up for now"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Kumano, thinking",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he doesn't know what to say to Youko; 054 is Jinguji from the kitchen, offering coffee"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "fatherly (お前さん)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'you don't have to carry this alone'; one quote over 058-059"
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his face showed a trace of resolve when he looked at Youko; 081-082 one quote"
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji came out of his private room",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Noda, at the door",
+   "addressee": "whoever is in the office, then Kumano",
+   "register_level": "stiff, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "103 Noda orders 'let's go'; 104 Kumano repeats it back, bristling at being told; keep Noda's formality, no hint of more"
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "an off-duty detective (the one who saw Murooka)",
+   "addressee": "Kumano",
+   "register_level": "stiff, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "113-114: Noda trails off, relaying what that detective said ('it was probably Murooka')"
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "bluster",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "leaving in a hurry; 'excuse me' as in taking leave"
+  },
+  {
+   "line_id": "137",
+   "resolved_subject": "the third missing person (a young woman)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "146 遊び人 = someone who lived fast (nightlife, boys), not a 'playboy' joke"
+  },
+  {
+   "line_id": "171",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he hands over the Murooka Polaroid ('that's Murooka'); 176 he remembers he had already given it; comic, then 177-179 snaps back to urgency"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

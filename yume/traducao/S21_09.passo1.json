@@ -1,0 +1,75 @@
+{
+ "summary": "Kumano narrates. In the hospital corridor outside Yuka's ward, about to tell Miki the bad news. Flavor text on hallway, emergency door, ward; reflection that new knowledge amounts only to a woman being involved in making PCD; wonders what Ishizuka will do.",
+ "tone_profile": "Dim, echoing, subdued; Kumano resolves not to flee.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "dread",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "025",
+   "mood": "isolated",
+   "pacing_hint": "slow flavor lines"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "038",
+   "mood": "guilt",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "083",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Yuka lies in the ward; Miki may or may not be there.",
+  "Kumano half hoped Miki would not be there.",
+  "The only new fact is that a woman is involved in making PCD.",
+  "He wonders what Superintendent Ishizuka plans next."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The emergency door tempts him to flee; he rejects it: the case has only just started moving."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hoped, somewhere inside, that Miki was not there."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'woman' is the one involved in making PCD; keep it that vague."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "石塚警視 = Superintendent Ishizuka."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

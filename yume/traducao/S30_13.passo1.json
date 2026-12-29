@@ -1,0 +1,194 @@
+{
+ "summary": "Inside the agency. Miki idles and reads; Youko pores over the shelf, finds the marina (Yumenoshima Marina) and explains her reasoning: Oomori may flee by cruiser. Youko leaves alone to check the marina and tells Miki to stay and lock up. Miki, tired, tries Jinguji's phone.",
+ "tone_profile": "Miki narrating: bored, then curious, then anxious; funny asides on dull books. Youko is warm but decisive.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "idle, curious",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "085",
+   "mood": "bored, comic",
+   "pacing_hint": "book snippets; Miki pokes around"
+  },
+  {
+   "start_line_id": "086",
+   "end_line_id": "148",
+   "mood": "urgent, affectionate",
+   "pacing_hint": "long dialogue, then Youko leaves"
+  },
+  {
+   "start_line_id": "149",
+   "end_line_id": "188",
+   "mood": "lonely, resolved",
+   "pacing_hint": "hints after she leaves"
+  },
+  {
+   "start_line_id": "189",
+   "end_line_id": "215",
+   "mood": "drowsy, anxious",
+   "pacing_hint": "phone call, save prompt"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki.",
+  "Marina = Yumenoshima Marina; Youko found it in a guidebook in the office.",
+  "Youko's reasoning: Yuka said a professor with a cruiser took her cruising; if that is Oomori, Oomori could escape by cruiser. No call has come saying the case is solved.",
+  "Youko says 先生 = Jinguji (Boss) and 熊野さん = Inspector Kumano; they do not know about the cruiser.",
+  "Youko goes alone to scout; she wants Jinguji told only if it looks suspicious.",
+  "Miki promised Jinguji to stay with Youko and avoid danger; Youko says that means not acting alone, and also no danger.",
+  "Jinguji's phone is off or out of range; speed dial label is 'Jinguji Cell'.",
+  "Youko says 'Oomori' bare in 108, 117, 127 after 'Associate Professor Oomori' in 107.",
+  "Book quotes (042-043, 065-067, 073-075) are text from the books: quotes open in each box and close in the last."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "joke: unless someone sneaked back and left no trace",
+   "subtext": "Miki playing detective"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mock deduction from the ashtray"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "dictionary preface, in formal register",
+   "subtext": null
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "pseudo-academic katakana jargon (opportunist, initiation, decoy, agape, catharsis); funny because it is hard to follow",
+   "subtext": null
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ham-radio manual terms (ARTS, VFO, VHF/UHF, CW, keyer paddle); keep acronyms and read as dense technical text",
+   "subtext": null
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she realizes she knows few places in Tokyo"
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "relief, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "先生 = Jinguji",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko was worried Jinguji had not called"
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Yuka said it earlier",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reported speech: Yuka said a professor with a cruiser gave her a ride"
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "drops 'Professor'; Youko speaks of her as the culprit",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "そうね…… = thinking aloud, 'well…', not agreement",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "先生 = Jinguji; 熊野さん = Inspector Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki recalls her promise to Jinguji to stay with Youko"
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's reading of the promise: do not act alone; going alone is thus the opposite, so she adds the promise of no danger"
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is going alone and says she will not take risks; irony the reader should feel"
+  },
+  {
+   "line_id": "146",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "brave, a little worrying"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

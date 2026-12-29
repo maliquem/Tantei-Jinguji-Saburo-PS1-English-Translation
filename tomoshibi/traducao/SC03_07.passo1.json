@@ -1,0 +1,71 @@
+{
+ "summary": "Manami teases Jinguji: from everything they have discussed so far, his ideal woman must be her. He is left speechless, lets it pass, and keeps a remark about modesty to himself.",
+ "tone_profile": "Light comic banter in a bar; Manami exuberant and mock-obtuse, Jinguji dry and indulgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "playful, brash",
+   "pacing_hint": "Manami's mock-deduction"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0009",
+   "mood": "dry, amused",
+   "pacing_hint": "silence, then Jinguji's inner remark"
+  }
+ ],
+ "invariants": [
+  "Manami addresses him as Jinguji with no Mr.",
+  "The conclusion that his ideal woman is Manami is her joke based on earlier answers; do not make it a statement of fact.",
+  "Jinguji swallows his remark about modesty and says nothing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "総合すると = putting it all together",
+   "subtext": "The earlier answers about his ideal woman are not in this block; she is joking."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何だなんだ、そうだったのか = comic 'well, well, so that's how it is'",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気づかなかったなぁ",
+   "subtext": "Feigned surprise."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恥じらい = modesty/bashfulness",
+   "subtext": "He wants to say 'a bit of modesty' and does not."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言うまい = 'I won't say it'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

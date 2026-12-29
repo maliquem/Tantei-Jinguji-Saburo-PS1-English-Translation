@@ -1,0 +1,60 @@
+{
+ "summary": "At the campground (Point A): empty ground with tire ruts, sparse trees, quiet. Nothing. He reasons Oomori, having regained the MO, is probably planning to flee, but the tape suggests she is still near the lake.",
+ "tone_profile": "Jinguji narrating: lonely, patient, restrained worry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "lonely, still",
+   "pacing_hint": "nature descriptions"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "028",
+   "mood": "grim",
+   "pacing_hint": "smoke musings, hope for Youko and Miki"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "099",
+   "mood": "methodical",
+   "pacing_hint": "map and movement menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Oomori has recovered the MO and is probably thinking of escape (023).",
+  "The tape hints: Lake Kawanaka and 'soon' (『もう少し』); he trusts them tentatively.",
+  "Map menu boxes (Point A campground, B high ground with lake view and a factory, C houses, D vacation villas) repeat in every block with the same words; keep the English identical to the ready boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "キャンピングカー = camper vans (tracks)."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ＭＯを取り戻した大森 = Oomori, now that she has the MO back."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tape phrases 『川中湖』『もう少し』: keep them aligned with S32_18/114."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

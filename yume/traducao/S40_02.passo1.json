@@ -1,0 +1,98 @@
+{
+ "summary": "Kumano enters the isolation ward (隔離室, the name is Youko's) where two young women sit slumped against the wall, silent, with the same symptoms as PCD patients he has seen. The room is dark, stale and moldy; the shuttered window is nailed. He talks to them without getting a real answer. His thoughts turn to Oomori's human experiments and the irony that her PCD is both poison and cure. Inventory lines and a choice to go back to the living room.",
+ "tone_profile": "Kumano narrating, somber and protective; rough-gentle when he speaks to the women. Mustache tic as a pause. Past tense.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "uneasy, urgent",
+   "pacing_hint": "short, entering the dark"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "027",
+   "mood": "somber, oppressive",
+   "pacing_hint": "slow, sensory (dim, damp, smell)"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "037",
+   "mood": "urgent, gentle",
+   "pacing_hint": "he calls out, they barely react"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "055",
+   "mood": "angry, ironic",
+   "pacing_hint": "slow, unfinished"
+  },
+  {
+   "start_line_id": "056",
+   "end_line_id": "083",
+   "mood": "sorrowful",
+   "pacing_hint": "inventory lines"
+  },
+  {
+   "start_line_id": "084",
+   "end_line_id": "090",
+   "mood": "plain",
+   "pacing_hint": "functional"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano. Two women alive, barely moving; he can see their chests rise (008). They are PCD patients (human-experiment subjects of Oomori) and need hospital and PCD.",
+  "Room: dark (shutters closed and nailed, 022), moldy, stale; the name 隔離室 is Youko's (000); same English as the menu ('Isolation Ward').",
+  "Oomori used them for 臨床実験, corrected to 人体実験 (043, 047).",
+  "053-055: with PCD they can recover; PCD made by Oomori is poison and medicine at once: irony, no more.",
+  "088-089 are refusals to leave yet: he will not go elsewhere before knowing whether they live / before deciding what to do about them.",
+  "Item boxes (Police Notebook, Missing Person Photo, Polaroid) and their descriptions repeat in every block of this group (marked '=' or already translated): same English everywhere. 警察手帳 = Police Notebook (proof he is a cop, not the organizer or a plain notebook). The dead third girl is the one Youko trusted with a message; Kumano knows she is dead and hopes Youko never learns."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "隔離室とはよく言ったものだわい = 'isolation room, they weren't wrong to call it that'",
+   "subtext": "Dark irony: the name Youko gave fits too well."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "the women",
+   "register_level": "loud, slow",
+   "register_shift": null,
+   "idiom_or_pun": "け、い、さ、つ、だ！ = 'PO-LICE!' spelled out, syllable by syllable, as to someone dazed",
+   "subtext": null
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "臨床実験…… いや、人体実験 = 'clinical trials… no, human experiments'",
+   "subtext": "Self-correction to the blunt term."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "PCD made by Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "毒になり、薬になる: poison and medicine; keep the symmetry; 055 皮肉 = ironic."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refusal text, not a plan: he cannot leave before checking whether they are alive."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

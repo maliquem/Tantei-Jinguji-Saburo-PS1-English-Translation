@@ -1,0 +1,155 @@
+{
+ "summary": "19 April. Miura dies in custody. Kumano, shaken, learns from Kobayashi who the two men are (Keiichi Miura and Takeshi Murooka), argues with him about Noda, then goes to interrogate or not; Noda reports the cause of death.",
+ "tone_profile": "Heavy, with comic friction from Kobayashi's needling; Noda subdued; Kumano guilty.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "shaken",
+   "pacing_hint": "narration then Noda's report"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "037",
+   "mood": "somber",
+   "pacing_hint": "looks"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "080",
+   "mood": "gruff comic",
+   "pacing_hint": "briefing with Kobayashi; teasing"
+  },
+  {
+   "start_line_id": "081",
+   "end_line_id": "101",
+   "mood": "grim",
+   "pacing_hint": "Noda's report; thoughts"
+  },
+  {
+   "start_line_id": "102",
+   "end_line_id": "146",
+   "mood": "restless",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (first person, ワシ), past tense; Kumano calls Noda 'Noda', Kobayashi 'Kobayashi'; Noda calls him 'Inspector Kumano'.",
+  "Date is 19 April; Miura was arrested the night before.",
+  "Miura = Keiichi Miura, 27, freeter from Hachiouji, drugs found on him, died of shock from drug dependency.",
+  "Murooka = Takeshi Murooka, 31, earlier arrested for bodily injury resulting in death; address unknown.",
+  "Kobayashi calls Kumano 'Kuma' and Noda 'that Noda guy'; Kumano defends Noda.",
+  "No explanation of what the drug is; 098 is Kumano's open question."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "日報 = daily report."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, alarmed",
+   "register_shift": "uses full name 三浦敬一 in 008",
+   "idiom_or_pun": null,
+   "subtext": "死亡しました = 'has died'."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The narrator names 室岡 already here; keep the name."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "俺様を誰だと… = 'Who do you think I am…' cut off by Kumano."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今拘留中の男 = the man in custody (Miura)."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヤク = slang for drugs."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "傷害致死 = bodily injury resulting in death."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヤロー = derogatory 'that guy' for Noda."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "grudging",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kobayashi concedes grudgingly."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": "Kumano sputters in 077 (バッカモン = 'Idiot!')."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "麻薬中毒によるショック死 = shock death from drug poisoning/dependency."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Kumano",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Open question: can missing the dose for even a day kill? Do not answer."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

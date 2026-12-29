@@ -1,0 +1,59 @@
+{
+ "summary": "Karaoke box area at night. Jinguji stops a man he is sure is Isozaki and tries to press him; Isozaki confirms his name or stays silent and Jinguji lets him go. Smoking lines show Jinguji now links the attack to Nirasaki; next stop is Hanazono Shrine.",
+ "tone_profile": "Dry first-person Jinguji; short wry sentences; fu = a dry exhale, not a laugh. Isozaki: rude, scared, mumbling.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0042",
+   "mood": "dry, watchful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0048",
+   "mood": "plain / atmospheric",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0073",
+   "mood": "tense, clipped",
+   "pacing_hint": "Isozaki's silences"
+  }
+ ],
+ "invariants": [
+  "The man is Isozaki; he confirms his name with 'そ、そうだ' or stays silent.",
+  "行けよ is a dismissal: Isozaki leaves like a man fleeing; Jinguji lets him go and stands there.",
+  "Jinguji will go to Hanazono Shrine to see Nirasaki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the man = Isozaki; 'at last' stopped him"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手ごま (手駒) = pawn",
+   "subtext": "Isozaki was only Nirasaki's tool"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "行けよ = go on, get out; a dismissal"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

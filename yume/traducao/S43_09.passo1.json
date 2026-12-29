@@ -1,0 +1,53 @@
+{
+ "summary": "Closing reflection in a quiet, abstract voice: another stretch of time passes; people have the complicated means of expression called feeling and know so little of it. Four names are offered as the choice that follows.",
+ "tone_profile": "Youko: hushed, abstract, almost a prose poem; short lines, no names until the choices.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "hushed, elegiac",
+   "pacing_hint": "slow, one thought per box"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "011",
+   "mood": "menu",
+   "pacing_hint": "the four names"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; there is no scene action, only reflection.",
+  "000 and 005: 'また、ひとつの時間が…' bookend the passage: keep the echo between them.",
+  "008-011 are the names of the four lead characters, given name first (Saburo Jinguji, Sanzou Kumano, Youko Misono, Miki Nagata)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "people in general",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "they have emotions yet understand them poorly; the 'それ' in 'あまりにそれを知らない' = emotion"
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "作られた自我 = a self that was made/constructed",
+   "subtext": "deliberately vague; do not name anyone"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "たどり着けない果て = an end that cannot be reached",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

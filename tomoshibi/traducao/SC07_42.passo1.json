@@ -1,0 +1,85 @@
+{
+ "summary": "Outside Sachisou, at sunset. Kuma waits; Jinguji compares notes with him after (or before) raiding the apartment: neither Nirasaki nor Iwatani was inside, only low-level thugs, but he learned that Nirasaki's target is the Kanto Meiji-gumi, out of personal revenge (reason unknown), and that Iwatani is behind Masataka's attack. Kuma notes both ringleaders are missing, and recalls that Kobayashi once worked in the juvenile section and may know Nirasaki's early years; Kobayashi is out on this case today, so ask tomorrow. Jinguji can sort out his thoughts (deduction) here, then head back to Youko at the office. Menu: Surroundings (abandoned buildings), Apartment, Kumano.",
+ "tone_profile": "Dry, businesslike; Kuma: fatherly, old-fashioned cop talk with a grunt tic (ふもっ); Jinguji relaxed with him.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "taut, then contemplative",
+   "pacing_hint": "smoke musings before and after the raid"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0054",
+   "mood": "focused",
+   "pacing_hint": "deduction prompt and way back"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0069",
+   "mood": "tense",
+   "pacing_hint": "description of the empty block"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0111",
+   "mood": "conspiratorial, friendly",
+   "pacing_hint": "report and Kuma's tip about Kobayashi"
+  }
+ ],
+ "invariants": [
+  "0073: only low-level punks were inside; neither Nirasaki nor Iwatani.",
+  "0078: the target of the raid they plan is the Kanto Meiji-gumi; 0080: it stems from Nirasaki's personal revenge; the reason is unknown.",
+  "0084-0087: Iwatani is connected to Masataka's attack; the two were close senior and junior.",
+  "0103-0108: Kobayashi worked in the juvenile section; he is helping on this case, so is not at the station today; Jinguji should ask him tomorrow.",
+  "0064: in one variant the main police force has already gone into the apartment."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "ふもっ = Kuma's grunting verbal tic",
+   "subtext": "Keep the same interjection in 0085 for consistency."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma has reached the same conclusion Jinguji has."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ready boxes; context only."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma looks different from usual, tense at a crime scene."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar, dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma's 'ワシ' voice; Jinguji calls Kobayashi 小林さん (Kobayashi)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

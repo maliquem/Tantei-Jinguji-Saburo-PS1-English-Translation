@@ -1,0 +1,102 @@
+{
+ "summary": "Character files of Yuna Akitsuki (Chinatsu's friend) and Nakahiro Ibata (head priest of Jourenji).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Yuna Akitsuki: 28, Jul 7, type O, housewife (maiden name Sakamoto). Nakahiro Ibata: 72, Apr 14, type AB, head priest of Jourenji.",
+  "Yuna: born in Kyoto prefecture, moved to Onomichi at three; a clingy crybaby afraid to sleep alone in the dark; never let go of her teddy bear Rocky, even at kindergarten; friends with Chinatsu since then, playing house in the park with Rocky; still loves stuffed animals, dozens at home; husband Koutarou Akitsuki, a classmate since junior high, who also knows Chinatsu and Nirasaki well; two children Kouta and Chiharu; Chiharu was born after Chinatsu died and named to inherit her kindness.",
+  "Ibata: 15th head priest of Jourenji; at the temple since before the war and helped when it took in evacuated schoolchildren; loves children; was near family to Nirasaki and Chinatsu; each summer holds a gathering to tell the children war stories; his wife and son were both lost to the atomic bomb, he never remarried and lives alone at the temple; no heir is his main worry."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Yuna",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "旧姓坂本: her maiden name was Sakamoto"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Yuna, Chinatsu and Rocky",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "三人: the two girls and the bear"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Yuna's husband",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "夫も千夏や韮崎の事をよく知っている: he knows both Chinatsu and Nirasaki; keep the name exactly"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Yuna",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "千春 echoes 千夏: Chiharu is named for Chinatsu",
+   "subtext": "Chinatsu died before Chiharu was born"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Ibata",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "学童疎開: wartime evacuation of schoolchildren to the countryside"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Ibata",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "原爆: lost wife and son to the atomic bomb; keep matter-of-fact"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Ibata",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "跡継ぎ: no heir to succeed him as priest"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

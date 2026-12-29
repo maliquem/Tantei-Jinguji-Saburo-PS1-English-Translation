@@ -1,0 +1,30 @@
+{
+ "summary": "Narrator Yono. Days later a Mitsubeni Murson inspection team surveys the village damage. A settlement is reached between company and villagers on condition that Yono not publish the data he holds. The damage can never be undone.",
+ "tone_profile": "Yono: sober, bitter-sweet. Short, sad summary.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "somber",
+   "pacing_hint": "short, last box placeholder"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The settlement was conditional on Yono not making his data public.",
+  "The polluted sea and the sick will never be restored.",
+  "Box 004 is a placeholder (digits 01234)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Yono (agrees not to publicize)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Condition: he does not publish the data. Do not make it sound like the company demanded it unilaterally."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

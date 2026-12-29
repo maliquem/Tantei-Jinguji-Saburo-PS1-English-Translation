@@ -1,0 +1,195 @@
+{
+ "summary": "Jinguji, narrator, visits Miyoshi in Forensics. Trade of information: he tells her how he got the PCD note (Yuka's disappearance); she tells him PCD is a new drug, pentachlorodolcien, that kills addicts who stop abruptly. 16 users arrested, 7 dead by this morning; Kumano is chasing the broker. He ends up with the worrying link between Yuka and PCD.",
+ "tone_profile": "Jinguji: dry, observant; wry affection for Miyoshi's eccentricity. Miyoshi: polite but odd, brisk and serious today, bright when explaining chemistry. The drug facts are serious and unsensational.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "tense arrival, Miyoshi serious",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "038",
+   "mood": "idle, wry observation of the room and Miyoshi",
+   "pacing_hint": "light, humane"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "092",
+   "mood": "grave exchange of facts",
+   "pacing_hint": "Miyoshi explains in complete polite sentences; Jinguji short, clipped"
+  },
+  {
+   "start_line_id": "093",
+   "end_line_id": "117",
+   "mood": "calm follow-up and a replay summary",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "118",
+   "end_line_id": "191",
+   "mood": "restless, uneasy, ends on dread",
+   "pacing_hint": "short thoughts; last boxes slow"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Miyoshi calls him 'Mr. Jinguji'; he calls her 'Miyoshi' (and 君, casual and friendly in 056).",
+  "PCD is the abbreviation of pentachlorodolcien (name given here at 068). Reveal: P = penta. Do not explain it; Miyoshi just says the name. 069: it is exactly what Jinguji guessed yesterday (the S13_16 quiz).",
+  "Numbers: 16 arrested (十六人), 7 dead by this morning (七人). A man held at the station died yesterday of the same symptoms and was autopsied; that analysis gave the composition. Only the composition is known, not how to make it.",
+  "Facts of the drug: high stimulant effect, no rebound crash, so popular. A heavy addict who stops suddenly dies of shock from extreme withdrawal; gradually reducing doses may let them recover. Users are young people in Tokyo only; not the yakuza or overseas routes.",
+  "The broker escaped from Kumano; Kumano has his photo; it is only a matter of time. (Do not say who the broker is.)",
+  "Jinguji knew the word PCD before the police announced it (008); yesterday he visited Forensics (031, 052).",
+  "Yuka is the missing relative of a client (046); the 'client' is not named (Miki / Youko stay out of it).",
+  "143-145 are Jinguji's worst-case speculation (Yuka in drug production, kidnapped in an inside quarrel), not facts.",
+  "Miyoshi lectures him at length if he lights a cigarette (121); no smoking here.",
+  "The original's 'yesterday' references (bottle, visits) are not consistent with the other scenes; keep each box as written."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his thought that Miyoshi would be beautiful with a little makeup: a 1998 attitude, keep it mild and fond, do not censor, do not sharpen"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寝グセ = bedhead",
+   "subtext": "rhetorical: how many women in their twenties in Japan go to work with bedhead"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "compares this lab with Yuka's lab at Bun'ei University: the university lab looks better equipped"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plain agreement; the ready 'Of course.' from Youko fits"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "存在しなかった = did not exist (as far as anyone knew)",
+   "subtext": "PCD was unknown before yesterday's announcement; the dash before '昨日までは' is a deliberate beat"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she says 'several' here (数名) and later gives the total of sixteen: both true"
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ペンタクロロドルシエン = pentachlorodolcien (invented)",
+   "subtext": "the ellipsis marks her saying the long name slowly; keep 'pentachlorodolcien' spelled as in the glossary"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "想像した = guessed/imagined",
+   "subtext": "Jinguji guessed the compound yesterday; do not suggest he knew it"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ぶり返しの反動 = comedown / rebound after the high",
+   "subtext": "popular because it has a strong stimulant effect and no crash afterward"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he states the consequence: addicts must keep dosing for life or die"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'that Yuka Nagata must know something' is Miyoshi's inference; it is not an accusation"
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Kumano (熊野さん)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi says Kumano here and 熊さん in 099; table says 'Inspector Kumano' for her; use that, not 'Kuma'"
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "the police / Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "命名しました = named it",
+   "subtext": "PCD is the short name of the compound; ready for replay; do not make it a new coined name"
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi's long lectures about his smoking are a running joke"
+  },
+  {
+   "line_id": "168",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're leaving without telling me anything?'"
+  },
+  {
+   "line_id": "190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "死と背中合わせの快楽 = pleasure with death at its back",
+   "subtext": "his thought about the drug's high that kills when stopped"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

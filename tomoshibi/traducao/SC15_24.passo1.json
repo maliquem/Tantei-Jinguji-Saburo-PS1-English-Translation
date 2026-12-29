@@ -1,0 +1,435 @@
+{
+ "summary": "Jinguji talks with Mizuno, one of the Three of the Meiji-gumi, a loyal, hot-blooded man from Okayama with a western accent. Free-order menu: about himself (dog, cooking, how he joined), the Fulkian broker who offered guns to the gumi years ago, the gumi's reaction, Nirasaki's reaction (he showed interest in guns and fought with Mizuno), views on handguns and the gumi's ban; teasing (clothes, manliness, the gumi, Imaizumi, dog, cooking); smoke; offer a smoke (Mizuno smokes red Lark); end.",
+ "tone_profile": "Mizuno blunt, warm, unhurried, Okayama dialect (ワシ, ちう, ちょる, ですけぇ), easily offended about the gumi and chivalry; Jinguji dry, teasing, a little respectful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "neutral",
+   "pacing_hint": "observation; Mizuno's mood"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0095",
+   "mood": "candid, unhurried",
+   "pacing_hint": "backstory, the broker, Nirasaki, guns"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0168",
+   "mood": "comic, then prickly",
+   "pacing_hint": "teasing menu; some teasing ends the talk"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0221",
+   "mood": "wry",
+   "pacing_hint": "smoke and offer-a-smoke lines"
+  },
+  {
+   "start_line_id": "0222",
+   "end_line_id": "0233",
+   "mood": "closing",
+   "pacing_hint": "end of questioning"
+  }
+ ],
+ "invariants": [
+  "Mizuno is from Okayama, one of the Three; he came to Tokyo, was a notorious delinquent, got humbled ('frog in a well') and apprenticed himself to the gumi to train himself.",
+  "He recently got a dog (his buddy loved it; now he's hooked) and has taken up cooking (he lives with his buddy, who can't cook). The buddy's gender is not given: keep it neutral. He repeats himself and asks 'Did I already tell you this?'",
+  "A Fulkian broker approached the gumi with a gun deal about two or three years ago; Imaizumi handled the talks; the gumi bans guns, so it failed; the Fulkian reportedly went to Shibuya. The gumi kept it in-house.",
+  "Nirasaki (the gumi's Nirasaki, a sworn brother of equal standing to Mizuno) was interested in the broker's talk, visiting dealers; he denied it stubbornly; Mizuno hit him over it and still thinks Nirasaki was in the wrong. Jinguji finds the news disturbing.",
+  "The gumi forbids guns (the Boss's view since then); Mizuno thinks the ban is wonderful and praises it.",
+  "Teasing about manliness, the gumi, or Imaizumi makes Mizuno angry and he walks away; teasing clothes makes him happy; dog and cooking only embarrass him.",
+  "Mizuno smokes red Lark, not Marlboro."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "Okayama dialect, deferential-friendly",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ = I (dialect)",
+   "subtext": "Warm, blunt, unhurried; no US dialect in English."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ツレ = buddy",
+   "subtext": "Gender not given; keep neutral."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Did I tell you this already?' Same line recurs after the dog and cooking stories."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察のお世話になる = to be in the police's care, i.e. to get arrested often",
+   "subtext": "Okayama native."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "井の中の蛙 = frog in a well",
+   "subtext": "He realized his arrogance in Tokyo."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "弟子入り = to join as an apprentice",
+   "subtext": null
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うもうできる = turned out tasty (dialect)",
+   "subtext": "His cooking was an accident that grew into a skill."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フルキア人ブローカー = Fulkian broker",
+   "subtext": "Years ago the broker brought a deal to the Meiji-gumi."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He pretends not to remember: curt, put out."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今泉の兄貴 = Mr. Imaizumi (older member)",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "御法度 = strictly forbidden",
+   "subtext": "The gumi bans guns."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シマ = turf; ただじゃ済まん = they won't get away with it",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even then it shouldn't have been.'"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "内々 = kept inside; 踊らされる = to be stirred up / swept along",
+   "subtext": "The rank and file heard rumors."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ケンカ = fight",
+   "subtext": "Mizuno fought with Nirasaki, who was interested in the story."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自負 = pride, confidence",
+   "subtext": "Nobody on our turf would buy."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "身内の恥 = disgrace within the family (the gumi)",
+   "subtext": null
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "口を出す / 手を出す = say something, then hit",
+   "subtext": "He admits he hit Nirasaki; joke about correcting himself."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一点張り = sticking to one line",
+   "subtext": "Nirasaki kept saying he was not interested."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: 'You think I'd go against the old man?'"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Some say a gun ban is outdated nowadays; Mizuno thinks it's great."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sincere agreement, not teasing."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He might get angry, but... = temptation to tease."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing but kind: pink and white takes nerve."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アメ横 = Ameyoko market",
+   "subtext": "Bought up the pink shirts."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "任侠 = yakuza chivalry/code",
+   "subtext": "Mocking, light."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He objects to casual use of 'chivalry'."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "血の気が多い = hot-blooded",
+   "subtext": "Dislikes his important things being mocked."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits it was his fault."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仁義 = obligation, code of honor",
+   "subtext": null
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大事な客人 = honored guest",
+   "subtext": "He is angry despite respecting him."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi's smooth, dandyish lines are 'a pose'."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不気味 = creepy",
+   "subtext": null
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mock hurt, then admits it does not fit him."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Keep it from the lower ranks.'"
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "触るものすべてに食いつく = snaps at everything it touches",
+   "subtext": "Mizuno is too prickly to be useful."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the Three of the Meiji-gumi (first mention in this branch); 出世頭 = the star",
+   "subtext": "He has been in the gumi long and should know more."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second time he meets Nirasaki's name in an unexpected place."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "五分の兄弟 = sworn brother of equal standing",
+   "subtext": "Nirasaki denied it even to him."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ラーク = Lark cigarettes",
+   "subtext": "'Only Lark', a red-box Lark man."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rough-looking yet delighted smoker; finishes one quickly."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker tag says Mizuno but it is narration: translate as narration, no quotes."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "下手な世辞 = clumsy flattery",
+   "subtext": "Mizuno does not mean it: Marlboro is not to his taste."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

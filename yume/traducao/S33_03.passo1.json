@@ -1,0 +1,173 @@
+{
+ "summary": "Miki meets Ishizuka near Shinjuku Station (with or without his turning up near Yodobashi). She studies his face, he notices an injury, she bickers with him, and then tells him Youko went to Yumenoshima Marina looking for Oomori's cruiser. This is the key beat: Ishizuka takes it seriously, makes Miki guide him to the marina, and says Kumano is not at the station today. Afterward they keep going back and forth.",
+ "tone_profile": "Miki: suspicious, sarcastic, scared underneath. Ishizuka: terse and nasty, then abruptly serious.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "054",
+   "mood": "wary, sulky",
+   "pacing_hint": "look boxes; her suspicion of Ishizuka as the burglar rides under the jokes"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "081",
+   "mood": "tense bickering",
+   "pacing_hint": "exchanges depend on which look boxes were seen; choice to answer or not"
+  },
+  {
+   "start_line_id": "082",
+   "end_line_id": "109",
+   "mood": "tense, decisive",
+   "pacing_hint": "she tells him about Youko and the cruiser; his silence, then orders"
+  },
+  {
+   "start_line_id": "110",
+   "end_line_id": "119",
+   "mood": "irritable",
+   "pacing_hint": "short barks when she backtracks"
+  },
+  {
+   "start_line_id": "120",
+   "end_line_id": "188",
+   "mood": "anxious, dithering",
+   "pacing_hint": "thought boxes, then menu; Ishizuka as maybe-burglar vs maybe-ally"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. She is alone at the agency until she runs into Ishizuka; Youko left the agency last night on a lead and has not returned.",
+  "Miki's house was burgled yesterday; she suspects Ishizuka (he is injured, coat, bearing). Never confirm. Keep every 'maybe he is, maybe he isn't' open (007-009, 019-020, 123-124, 130-137).",
+  "Ishizuka guesses she is heading to the hospital (Yuka's); she says she wants to ask Kumano at Yodobashi.",
+  "Miki's report (086-090): Youko went to Yumenoshima Marina because Oomori might have a cruiser there and might try to flee by it. Subject of 'try to flee' is Oomori.",
+  "Ishizuka takes it seriously: he has Miki guide him and says Kumano is not at the station today (104). In 107-109 she goes along unwillingly.",
+  "Miki wonders whether Ishizuka could be an accomplice of the culprit (149); she gambles and takes him to the marina anyway."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Either 'Coming from that detective's place?' or a sour remark about the agency; he sighs sarcastically."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "東京には空がない (allusion to Chieko Takamura's remark)",
+   "subtext": "She half recalls whose wife said it; she has been away from cram-school studies and has forgotten."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "三者三様。十人十色 (four-character idioms)",
+   "subtext": "Each person has their own reason: 'to each their own'."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Miki",
+   "addressee": "Ishizuka",
+   "register_level": "sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She probes whether the injury is from yesterday, i.e. the burglary at her home; his silence at 067 is not an answer."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "朝っぱらから / 病院か？",
+   "subtext": "He guesses the hospital because her sister Yuka is there."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "小娘",
+   "subtext": "Asking where a wandering 'kid' is going is a police duty; 078: she is in the middle of being caught up in a case."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Doesn't she even realise it'; she should realise she is involved."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Because she might escape by cruiser': the one who might flee is Oomori."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "commanding",
+   "register_shift": "from sneering to all business",
+   "idiom_or_pun": null,
+   "subtext": "He wants her to point out which cruiser is Oomori's; she is unsure (101 'probably')."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano is not at Yodobashi today; he refuses to detour."
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "嫌味の国 (the country of sarcasm)",
+   "subtext": "He seems to have come from the land of sneers to spread them."
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She realises she should have told the police about the cruiser sooner."
+  },
+  {
+   "line_id": "149",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 here: the criminal behind the case (the burglar/culprit); she fears Ishizuka might be one of their associates. Do not say who the culprit is."
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "半分の可能性に賭ける",
+   "subtext": "She bets on a fifty-fifty chance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

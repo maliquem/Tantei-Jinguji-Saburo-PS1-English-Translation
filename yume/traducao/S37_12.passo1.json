@@ -1,0 +1,75 @@
+{
+ "summary": "Jinguji narrates. At the farmhouse in wide fields, an old woman stares at him. She asks if he is lost, tells him to follow the two big chimneys to the main road, and on his second visit says nobody but him has passed her house for days. Nothing matches the sketch. Cigarettes, map menu.",
+ "tone_profile": "Jinguji narrating: polite, patient with the old woman; she speaks rustic, homely, chatty, no American dialect.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "pastoral",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "053",
+   "mood": "observant, puzzled",
+   "pacing_hint": "old woman, fields, barn, no match"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "078",
+   "mood": "polite",
+   "pacing_hint": "talk with the old woman"
+  },
+  {
+   "start_line_id": "079",
+   "end_line_id": "229",
+   "mood": "methodical",
+   "pacing_hint": "Kumano check; inventory and map menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The old woman is unnamed and not suspicious; her tip: follow the lake north to a big road, using the TWO big chimneys as landmark (059-065). Keep 'two'.",
+  "On the second visit Jinguji asks about a woman in her twenties; she has seen nobody pass but him in days (075).",
+  "The farmhouse has no barn big enough for a 4WD (045); lake and chimney are not visible (051). Menu boxes (map points A-D, notebook, pass holder, memo, cigarettes) repeat from the other search scenes: same English each time. Point B appears twice in the map menu (once 'some factory', once 'wine factory')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "055",
+   "resolved_subject": "Old woman",
+   "addressee": "Jinguji",
+   "register_level": "rustic, familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Are you lost?'; local speech (かえ, んよ, ええ), warm and nosy"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Old woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Your kind turns up around here all the time' = lost tourists"
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Old woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You again?' (second visit)"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Old woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No one except you has passed my house in the last few days'; this tells him Youko was not taken this way"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

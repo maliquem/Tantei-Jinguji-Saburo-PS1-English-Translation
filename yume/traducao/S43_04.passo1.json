@@ -1,0 +1,60 @@
+{
+ "summary": "Youko, narrating, searches the east side of the park for Noda and Miki as the sun sets. Every Look screen finds nobody. Menus (organizer, move) follow.",
+ "tone_profile": "Youko: soft, anxious, hesitant, short trailing thoughts. Look screens (木陰, 茂み...) are Youko's direct thought while looking: present tense, trailing off; what she does or decides is past tense.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "032",
+   "mood": "anxious, urgent",
+   "pacing_hint": "short Look boxes; ellipses are real pauses"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "039",
+   "mood": "resolve",
+   "pacing_hint": "hair-brushing gesture, then a push to hurry"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "054",
+   "mood": "neutral menu",
+   "pacing_hint": "system text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. She is looking for the two of them (二人 = Noda and Miki) before dark; nobody is on this side of the park.",
+  "先生 = Jinguji (the boss); 美貴ちゃん = Miki; システム手帳 = organizer.",
+  "054: the choice is 公園南側 (South Side) but the text says 東側 (east): original slip. The opening (000) puts her on the east side. Translator decision: follow the choice ('south', same as S43_05/046) and tell the session.",
+  "No hint yet of who holds Miki or why: the text only says 'the two of them'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "032",
+   "resolved_subject": null,
+   "addressee": "Miki, who is not there (directed thought)",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reassurance to a girl in danger"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Noda and Miki",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "east/south mismatch with the choice 公園南側; likely a typo for 南",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

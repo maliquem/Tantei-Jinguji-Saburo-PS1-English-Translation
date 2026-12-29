@@ -1,0 +1,84 @@
+{
+ "summary": "Thanks to Maeda, the homeless man Chou told Jinguji the attacker looked like a celebrity: the singer Hikaru Koshikawa, though with murky eyes. Jinguji then thinks about the other possible witness and decides on witnesses vs the decoy.",
+ "tone_profile": "Jinguji's private end-of-day reasoning: dry, methodical, a little self-mocking when his memory slips. Short sentences; reasoning in present tense, recalled events in past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "routine",
+   "pacing_hint": "fixed prompt lines, already translated"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "reflective",
+   "pacing_hint": "set-up"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0019",
+   "mood": "testing his memory",
+   "pacing_hint": "the celebrity and his name"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0027",
+   "mood": "probing",
+   "pacing_hint": "the second witness"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0043",
+   "mood": "concluding",
+   "pacing_hint": "credibility, target, handling"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0065",
+   "mood": "neutral",
+   "pacing_hint": "notebook labels"
+  }
+ ],
+ "invariants": [
+  "Witness accounts gave the attacker's clothes on the day (T-shirt / camouflage / hoodie / business suit) and one more standout feature (carried a big paper bag / tattoo on the arm / chain hanging at the waist). The text does not confirm the right options; keep all labels.",
+  "Maeda helped Jinguji reach Chou (長さん), the homeless man who passed Masataka in the underpass; Chou described the attacker.",
+  "The attacker looked like a celebrity: movie actor / idol singer / athlete (Koshikawa is a singer, so idol singer). Name options: Shinya Imagawa / Saburo Jinguji / Hikaru Koshikawa / Takashi Matsubara. The right answer is Hikaru Koshikawa (0014).",
+  "Koshikawa's image is fresh and clean; the attacker had murky eyes (にごった目, 0015/0017).",
+  "Picking Jinguji's own name is a joke on himself: 'my own name doesn't matter right now' (0016).",
+  "The second possible witness: the person who came to look at the commotion when Masataka fled the scene (yakuza / station worker / police officer); not confirmed here.",
+  "Conclusion: whatever the attacker intended (kill or just wound), the attack was aimed at Masataka and he may still be hunted. Wrong: random street attack, answered by a mistaken 'bad luck, he wasn't the target' line.",
+  "Handling Masataka: hide him at the office (few people know his link to Jinguji) vs send him home (the attacker won't go to his house, but nothing guarantees he would stay put alone).",
+  "Next day: keep looking for witnesses vs the decoy operation.",
+  "Deduction options and notebook labels with the same Japanese must get the same English everywhere; wrong options keep the same grammatical form as the right one."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji, confirming Chou's description",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Koshikawa is a fictional singer; the line confirms the name."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺は馬鹿か？ = 'Am I an idiot?'",
+   "subtext": "Self-mockery for answering with his own name."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "にごった目 = clouded, murky eyes",
+   "subtext": "Contrast: Koshikawa's refreshing public image vs the attacker's dark gaze."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,84 @@
+{
+ "summary": "Miki and Ishizuka stand at the spot where Oomori's cruiser is thought to be. Many cruisers are moored and she can't tell which is Oomori's; the only thing she remembers from the photo is an oddly shaped mooring post on a pier. Ishizuka presses her; she names the cruiser nearest that post, doubtful but willing to bet. If she tries to leave, he accuses her of setting him up.",
+ "tone_profile": "Miki: flustered, defensive, a bit proud of playing detective. Ishizuka: pressure, insults ('kid').",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "tense, searching",
+   "pacing_hint": "look boxes; recognition of the post grows"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "050",
+   "mood": "bickering",
+   "pacing_hint": "he demands which cruiser; she names the post"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "071",
+   "mood": "anxious, hopeful",
+   "pacing_hint": "thought boxes"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "098",
+   "mood": "neutral menu, one outburst",
+   "pacing_hint": "notebook and destination menu; going back brings an angry exchange"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The only landmark she remembers from the photo of the cruiser is the oddly shaped post (杭) on a pier; target English is 'Mooring Post'.",
+  "She is unsure (045: 'sorry if I'm wrong'), but says it is the cruiser nearest that post. Ishizuka decides to check that one.",
+  "No people around; Miki notes that this makes it easy to approach other people's boats (020).",
+  "In the 'Marina Entrance' branch Ishizuka accuses her of trying to set him up; she calls him ungrateful to someone who helped him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "鬼の首取ったように",
+   "subtext": "He would gloat over her if she were wrong."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He chose to bet on her word, which she grudgingly credits."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "小娘",
+   "subtext": "'Hurry up, girl.'"
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "ハメる",
+   "subtext": "'Set me up / trick me.' Miki's reply (091) 恩人 = 'after all I've done for you', ironic."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A detective works with her own two feet; she is playing at being one."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

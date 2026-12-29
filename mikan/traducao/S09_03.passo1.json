@@ -1,0 +1,47 @@
+{
+ "summary": "Narrator: Jinguji (ore). The next day Kumano calls him to Criminal Investigations at Yodobashi: Ueda was arrested as a suspect, has admitted one killing, and blood was found on the seized sword. The investigation is over for Jinguji.",
+ "tone_profile": "Kumano: official briefing; Jinguji: short, flat.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "matter-of-fact, hollow",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he calls Kumano 'Kuma' in narration.",
+  "Briefing matches S07_12 (Ueda arrested yesterday, confessed to one case, sword has blood reaction).",
+  "Box 009 (０１２３４) is filler."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The next day, Kuma called him in."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": "polite at the station",
+   "idiom_or_pun": null,
+   "subtext": "Short, noncommittal."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Ueda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ueda's threat during the earlier assault, quoted: 'I'll cut you up with this knife and dump you too'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

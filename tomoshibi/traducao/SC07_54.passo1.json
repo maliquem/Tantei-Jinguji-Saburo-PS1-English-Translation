@@ -1,0 +1,157 @@
+{
+ "summary": "Inside La Mer. Yurina, Shouka's coworker, greets him (first time as a customer-or-not, or after he angered her). Jinguji buys Marlboros from the hostess, or cannot ask in the circumstances. Smoke lines are about having to explain himself, questioning her further, and winning back her good mood. Menu: Think (recap, same as SC07_53), Interior, Counter (bartender shaking; Jinguji prefers brandy, especially Camus, to sweet cocktails), Exit, Hostess (not like Shouka, Sachiko or Mutsumi; flashy but considerate), talk (asks about Matsuzawa Shouka: she is 'Serina', Yurina introduces herself; she saw Shouka's accident abroad on TV), then an age game (he is 30; she asks hers; right answer 27 exactly, best flattery 22, 18 too obvious, 35 an insult; Jinguji tries to apologize for earlier rudeness: 'I was drunk' fails, 'I got carried away' works, a plain apology works).",
+ "tone_profile": "Yurina: playful, sultry, teasing, bossy, with a sharp edge when displeased; Jinguji: dry, self-mocking, a bit hapless around women; narration deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "wary, awkward",
+   "pacing_hint": "greeting and smoke lines depend on her mood"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0087",
+   "mood": "analytical, then easy",
+   "pacing_hint": "recap then club description"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0114",
+   "mood": "light, teasing",
+   "pacing_hint": "introduction and age guessing"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0153",
+   "mood": "comic, tense",
+   "pacing_hint": "the age question and replies"
+  },
+  {
+   "start_line_id": "0154",
+   "end_line_id": "0175",
+   "mood": "contrite, warm",
+   "pacing_hint": "apology choices"
+  }
+ ],
+ "invariants": [
+  "0003-0005: Yurina knows him from an earlier visit that went badly; 'cooled your head' means she was angry with him.",
+  "0093: Shouka's work name is Serina; Yurina calls her 'Serina'.",
+  "0098: Yurina saw Shouka's accident abroad on TV.",
+  "0109-0110: Jinguji is 30 and she guessed it exactly.",
+  "0125-0129 and 0130-0138: Yurina is 27 (27 is 'spot on'); the 'right' flattery is five years younger = 22; 18 is obvious flattery; 35 is a joke at her expense. Her age in this scene is 27, not the 29 given on the voice card.",
+  "0149-0150: the rule she teaches: always say five years younger.",
+  "0159-0167: 'I was drunk' fails; 'I got carried away by your charm' wins mild forgiveness ('outside the shop next time').",
+  "0058-0067: same reasoning recap as SC07_53; keep the vagueness about the Nirasaki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "friendly, sultry",
+   "register_shift": null,
+   "idiom_or_pun": "今日はお客さま？ = are you a customer today?",
+   "subtext": "He was not a customer last time (he came to ask questions)."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "arch, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "頭を冷やす = to cool off",
+   "subtext": "She is still annoyed over the earlier incident."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has no more questions, but since he's here he has to win back her mood."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He doesn't go to such places except on a case."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're the type who looks either younger or older than you are.'"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "苦虫を噛み潰したような顔 = a sour face",
+   "subtext": null
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "arch, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "'You should say five years younger'",
+   "subtext": "He answered her exact age, so she asks if he really thinks she is that old (no flattery); 'まさか、あなた……' is half-offended."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She's got quite a personality': sarcastic."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "casual, bossy",
+   "register_shift": null,
+   "idiom_or_pun": "渡世術 = the art of getting by in the world",
+   "subtext": "0151: he is amused to be lectured on worldly wisdom."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "sharp, smiling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She sees through the excuse; her tone is cutting under a smile (0161)."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Yurina",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "出入り禁止 = banned from the shop",
+   "subtext": "She half-meant to ban him; 'that sort of thing' stays unspecified (he got fresh with her)."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Yurina",
+   "addressee": null,
+   "register_level": "silence",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A long look checking his sincerity; the sheet's 'Masataka' parallel is a false match."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

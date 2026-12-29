@@ -1,0 +1,297 @@
+{
+ "summary": "Inside the Kanto Meiji-gumi office by day. Depending on the day, Jinguji finds Washizawa, Ikeda, Shima or Soejima. Washizawa is stiffly cooperative after being scolded by Imaizumi; the others are friendly juniors. Smoke lines track the case: the hostess's lead on a man who frequented the Meiji-gumi, Isozaki, the new-model handgun, Mizuno, Gouzou's summons, the lab results. Imaizumi is out or in the back room.",
+ "tone_profile": "Dry noir inside yakuza territory; terse, polite-rough Meiji-gumi speech; light comedy from deferential juniors. Jinguji courteous but alert.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "entering and recognizing who is here",
+   "pacing_hint": "short, procedural"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0132",
+   "mood": "smoke lines tracking the case",
+   "pacing_hint": "wry, repetitive"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0171",
+   "mood": "Washizawa: laconic, cooperative",
+   "pacing_hint": "slow, clipped"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0186",
+   "mood": "Ikeda: casual banter",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "0187",
+   "end_line_id": "0245",
+   "mood": "Soejima: earnest, answers about the Meiji-gumi, guns and Mizuno",
+   "pacing_hint": "clear, procedural"
+  },
+  {
+   "start_line_id": "0246",
+   "end_line_id": "0275",
+   "mood": "Shima, leaving",
+   "pacing_hint": "brief"
+  }
+ ],
+ "invariants": [
+  "Washizawa is one of the Three of the Meiji-gumi and Imaizumi's man; he was told by Imaizumi to cooperate (0002-0003). He was scolded by Imaizumi for the earlier friction and cooperates reluctantly (0010-0011).",
+  "Ikeda is Washizawa's man (0177): punch perm, mustache, half eyebrows (0173). Soejima and Shima serve under Mizuno (0211, 0250); Soejima is the one who chased Masataka on the first day (0022).",
+  "Imaizumi is out until evening, or just back and receiving Jinguji in the back room (0181-0182, 0192-0194). Jinguji is allowed in whenever he wants (0194, 0255).",
+  "Smoke-line facts: the Kabukicho hostess told him a man went in and out of the Meiji-gumi (0037, 0062); the culprit's rough appearance is known (0029, 0054); he got the suspect's name from Washizawa (0150); Isozaki is the man to investigate and his link to Nirasaki is the first question (0046-0047).",
+  "The Meiji-gumi bans guns and does not trouble civilians (堅気); Soejima has heard nothing about gun smuggling and says Mizuno knows more (0230-0237). Soejima admires the old man (Gouzou).",
+  "Gouzou is at the Meiji-gumi main residence, not at this office (0116); Jinguji must see him first (0090).",
+  "Menu names: Room, Washizawa, Man, Ikeda, Soejima, Shima, Back Room, Exit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "stiff, polite",
+   "register_shift": "Mr. Jinguji; he calls Imaizumi 'Mr. Imaizumi'",
+   "idiom_or_pun": null,
+   "subtext": "舎弟 = Imaizumi's junior man."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "rough-polite (やす/やした)",
+   "register_shift": null,
+   "idiom_or_pun": "たしなめられた = was scolded/cautioned",
+   "subtext": "Washizawa grudgingly accepts Jinguji's apology; the narrator notes the reluctance (0011)."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Washizawa has not come back yet; the office is empty of him."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes Ikeda as Washizawa's subordinate."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "rough, hearty",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "Doubled friendly greeting; いらっしゃいやし = a yakuza-style welcome."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "確か = half-remembers the name",
+   "subtext": "Soejima was among those who chased Masataka the first day."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The hostess' hint about a man who came and went at the Meiji-gumi."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Washizawa's mood has recovered; handle him carefully."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "ほとぼりが冷めるまで = until things cool down; avoid 'for now'",
+   "subtext": "Washizawa's anger or an incident needs time to settle."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'こいつの言う通り' = whoever he was just talking with told him to ask Mizuno."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gouzou lives at the Meiji-gumi main residence."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The suspect's name (Isozaki) came from Washizawa; hence his sullen face looks welcome."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Washizawa",
+   "addressee": "Jinguji",
+   "register_level": "terse polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A rhetorical-ish 'Was it useful?' without warmth; keep it short."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji (menu)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "男 = Man (unnamed until 0177)",
+   "subtext": null
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": "口ヒゲ = mustache; パンチパーマ = tight permed hair",
+   "subtext": "Description of Ikeda."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendly",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": "兄貴 = 'big brother' in the gang, here Washizawa: write Mr. Washizawa",
+   "subtext": "He introduces himself as Washizawa's man."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says Imaizumi is out and will be back at night."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi is a big shot; things are busy for him, unlike for them."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "junior polite",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi went out and just got back."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "junior polite",
+   "register_shift": "Mr. Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "Mizuno told him to cooperate."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "humble",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴分 = the senior who mentors him",
+   "subtext": "He lives off Mizuno's teachings."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = the old man (Gouzou)",
+   "subtext": "He admires Gouzou's way of thinking."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": "Soejima",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A new gun-smuggling route seems to be feeding the Shinjuku market."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Soejima",
+   "addressee": "Jinguji",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": "堅気 = civilians",
+   "subtext": "The gang's policy: never trouble civilians."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "clipped",
+   "register_shift": "Mr. Jinguji; へい = yes",
+   "idiom_or_pun": null,
+   "subtext": "He is under Mizuno."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Shima",
+   "addressee": "Jinguji",
+   "register_level": "admiring",
+   "register_shift": null,
+   "idiom_or_pun": "タメ口 = speaking as an equal",
+   "subtext": "He is in awe that Jinguji talks to Imaizumi as an equal."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "hearty",
+   "register_shift": null,
+   "idiom_or_pun": "今後ともごひいきに = 'keep your custom'",
+   "subtext": "A salesman's parting line used by a yakuza; comic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

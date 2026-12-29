@@ -1,0 +1,130 @@
+{
+ "summary": "Jinguji and Youko read the airmail: Masataka's letter (he is lodging with the Bauers, has bonded with Charlotte and Fritz, and Tess; asks to be told if anything happens) and a German letter from Charlotte and Fritz inviting them to the house. Jinguji is touched and guilty that Masataka wrote before knowing about Iwatani.",
+ "tone_profile": "Letters in the writers' own voices: Masataka eager, casual-polite; Charlotte warm and frank; Fritz a child's P.S. Narration quiet and fond, with one pang.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wry",
+   "pacing_hint": "short exchange before the reading"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0014",
+   "mood": "warm, boyish",
+   "pacing_hint": "Masataka's letter in plain run of lines"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0018",
+   "mood": "guilty, quiet",
+   "pacing_hint": "slow, one pang"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0032",
+   "mood": "warm, gentle",
+   "pacing_hint": "Charlotte's letter, Fritz's P.S., closing fond line"
+  }
+ ],
+ "invariants": [
+  "Masataka wrote the letter the night he reached the Bauers' house, before knowing anything about Iwatani.",
+  "Alfred (the father) is a police officer who is busy and has not been met; Charlotte and Fritz are the siblings; Tess is their dog.",
+  "Charlotte writes to 'Saburo' and 'Youko' by given names. The Bauers invite them to stay even if no case brings them.",
+  "Masataka says he will call every day with Shouka's reports and asks to be told whenever anything happens.",
+  "Dates are {v}/{v}; the marks stay."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Charlotte's letter is in German in-world; the game shows its Japanese text from 0021 on."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ドイツ語の方が読みやすそう",
+   "subtext": "Joke: Masataka's handwriting is so bad the German looks easier to read."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Masataka (the letter)",
+   "addressee": "Jinguji and Youko",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "オレ",
+   "subtext": "'Mr. Jinguji, Youko' = Masataka's address to them: 'Mr. Jinguji' and 'Youko'. Letter text without quotes."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Charlotte and Fritz",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心を砕く = take great pains for",
+   "subtext": "The two siblings are devoted to helping Shouka."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko notes he wrote it the very night he arrived at the Bauers'."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Masataka",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "溶け込みの早さは日本一 = fastest in Japan at fitting in",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Tell me if anything happens' stings because they now know about Iwatani and have not told him."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Charlotte (the letter)",
+   "addressee": "Jinguji and Youko",
+   "register_level": "warm, formal letter",
+   "register_shift": null,
+   "idiom_or_pun": "親愛なる = Dear",
+   "subtext": "Given names: 'Saburo' and 'Youko'."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Fritz",
+   "addressee": null,
+   "register_level": "child",
+   "register_shift": null,
+   "idiom_or_pun": "おしまい = The End",
+   "subtext": "A child's P.S., playful sign-off; kana-heavy handwriting."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Tess",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A paw print stamped in ink."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

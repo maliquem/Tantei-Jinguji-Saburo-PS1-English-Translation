@@ -1,0 +1,53 @@
+{
+ "summary": "Character files for Gouzou Fuurin and Naohisa Imaizumi.",
+ "tone_profile": "Neutral, compact profile-card prose, with a trace of yakuza gravity.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "informational",
+   "pacing_hint": "Gouzou card"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0018",
+   "mood": "informational",
+   "pacing_hint": "Imaizumi card"
+  }
+ ],
+ "invariants": [
+  "'Character File' header lines are pre-filled (Character File). Labels (Name/Occupation/Age/Birthday/Blood Type) sit in {c2}…{c0}. The kana reading line under each name has no Japanese-script equivalent: drop it. '/' in the source marks a line break inside one box.",
+  "Gouzou Fuurin, boss of the Kanto Meiji-gumi; 69; birthday 12/29; blood type O. He causes civilians no trouble and forbids drugs and handguns. A practitioner of the faint remains of the chivalrous yakuza code in the modern age. Strong organization but not greedy; never forces turf expansion. Built a fortune in one generation from the postwar black market; grew the group by virtue and manly spirit. His upbringing and family are mostly a mystery.",
+  "Naohisa Imaizumi, underboss of the Kanto Meiji-gumi; 33; birthday 6/13; blood type A. Runs the members; called the old man's trusted right hand; sharp judgment and action. Honors the code but is alert to the times and keeps thinking of the group's next era. Despite youth, a fearsome record with many legends. Single; lives in a mansion in Okubo with several younger brothers (舎弟). Since a case, trusts Jinguji completely and looks up to him like a big brother."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Gouzou card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'素人衆' = civilians (non-yakuza); 'ご法度' = forbidden."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Imaizumi card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'懐刀' = trusted right-hand man, not a literal blade."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Imaizumi card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'兄貴分' = big-brother figure; the session fixes 'Big Brother' for that term."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

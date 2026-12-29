@@ -1,0 +1,70 @@
+{
+ "summary": "Youko lets the player view the calendar (January to June or July to December) while studying the cipher, with a nudge to compare the crime dates 3/11 and 5/3 against it.",
+ "tone_profile": "Helpful quiz-host, gently coaching; no solution given.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "helpful, light",
+   "pacing_hint": "offer and calendar choice"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0018",
+   "mood": "coaching, patient",
+   "pacing_hint": "hint, then a check-in loop"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0030",
+   "mood": "coaching, patient",
+   "pacing_hint": "repeat visit; same lines, other calendar half"
+  }
+ ],
+ "invariants": [
+  "The two known crime dates are 3/11 (first crime) and 5/3 (second crime), written month/day. Keep both exactly.",
+  "The puzzle (set up in SC19_05 to SC19_07, solved later): the cipher words Tiger Cliff, Dragon Spring, Monkey Forest each point to a date. Animal = month (Tiger 3rd, Dragon 5th, Monkey 9th). The weekday kanji inside the second word (earth, water, tree = Saturday, Wednesday, Thursday) give the weekday, and how many of them gives which one in the month (Cliff has two earth: second Saturday; Spring has one water: first Wednesday; Forest has three tree: third Thursday). This block must NOT reveal any of that; Youko only says there must be a link between crime dates and cipher.",
+  "Her point (0001): without the calendar the player could understand the cipher and still not name the date. Keep that logic.",
+  "Menu labels are pre-translated: 'Look at January to June', 'Look at July to December', 'Look at the Cipher', 'I Solved It!', 'Keep Looking'. Her wording must match: January to June / July to December.",
+  "Two visits: the first (0007-0011) gives the hints; later visits (0012-0018) ask 'Ready now?'. Boxes 0019-0030 are the same lines with the other calendar half offered. 'Keep Looking' leads to 'Think carefully about why the cipher points to 3/11 and 5/3'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration (Youko)",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fourth-wall aside: she has set things up so the calendar can be seen next to the cipher."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "肝心の日時 = the crucial date and time",
+   "subtext": "The date cannot be named without the calendar."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'何らかのつながり' = some connection, left vague on purpose."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'そろそろいいですか？' = Ready now? Gentle prompt, not impatience."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

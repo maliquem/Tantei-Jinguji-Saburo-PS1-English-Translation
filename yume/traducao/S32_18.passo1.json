@@ -1,0 +1,150 @@
+{
+ "summary": "At Forensics Miyoshi plays the cleaned-up tape: Youko and Oomori, recorded from a cell phone in a moving large 4WD. Jinguji deduces Lake Kawanaka (Yamanashi) from it, thanks Miyoshi, and decides to go. Optional deduce/think-back menu replays the tape.",
+ "tone_profile": "Jinguji narrating: urgent but focused, a little warmth with Miyoshi. Miyoshi: bright, odd, geeky enthusiasm, shy when thanked. Tape: Oomori mocking-polite, Youko calm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "041",
+   "mood": "calm, urgent",
+   "pacing_hint": "looking around the lab; Miyoshi busy variant"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "065",
+   "mood": "focused, brisk",
+   "pacing_hint": "Miyoshi explains the findings"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "110",
+   "mood": "tense, thoughtful",
+   "pacing_hint": "smoking joke, tape quotes, deduction menu"
+  },
+  {
+   "start_line_id": "111",
+   "end_line_id": "136",
+   "mood": "wary, grateful",
+   "pacing_hint": "tape replay then goodbye with a joke about a treat"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; thoughts in present only as direct thought.",
+  "Tape facts: recorded from a cell phone, while a vehicle was moving, probably a large four-wheel-drive; lots of noise; only the speech was extracted.",
+  "Voices on the tape are Youko's and Oomori's (no mention of Miki's voice).",
+  "Tape lines (112-119) are the clue for the S55 deduction: 'Awake now?', 'We'll be there soon', 'Beautiful, isn't it?', 'It's Lake Kawanaka' exactly (decision list).",
+  "Lake Kawanaka is in Yamanashi (060).",
+  "Smoking is banned in the lab; Miyoshi would be furious.",
+  "Miyoshi: she does this because she likes it; the promise of a treat (おごり) stands. 'Treat me and it's OK.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, keen",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noise was heavy, so she isolated the conversation part before analysis."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "川中湖 echoes the tape; 山梨県 is his deduction."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あらたまって = being so formal/serious about thanking her."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『川中湖』『もうすぐ着く』 recall tape words; keep wording of 114 and 116 ('We'll be there soon', 'It's Lake Kawanaka')."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if she is awake: 'Awake now, Youko Misono?' (full name, mocking)."
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": "cold, controlled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We're almost there, so don't rush me.'"
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fixed phrases 'Beautiful, isn't it?' and 'It's Lake Kawanaka'."
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "役に立ってもらう = she will make Youko useful; menace."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Oomori",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off; vague in many ways."
+  },
+  {
+   "line_id": "132",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The treat he promised is a separate matter."
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Treat me and we're good.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

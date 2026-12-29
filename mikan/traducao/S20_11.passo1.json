@@ -1,0 +1,122 @@
+{
+ "summary": "Inside Toua General's crowded lobby, Jinguji asks the reception for director Itagaki, who is about to leave for a conference. Itagaki, courteous but uneasy, agrees to let him see three months of charts and surgery records, under promise not to copy or remove them, and phones the records section to expect him. Later branches: waiting for Itagaki, asking for the way to Records.",
+ "tone_profile": "Narrator is Jinguji (ore): dry, observant, a little wry. Itagaki: dignified, polite, calling him 神宮寺君; Jinguji formal with him.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "observing the lobby, no smoking in hospital",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "034",
+   "mood": "wry observation, formal request to see Itagaki",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "052",
+   "mood": "polite sparring: Itagaki cooperates but wants no copies",
+   "pacing_hint": "dialogue, controlled"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "067",
+   "mood": "waiting and directions",
+   "pacing_hint": "brief"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Itagaki is the director and the same man he met before; he promised to cooperate.",
+  "Itagaki has a conference to attend and only a few minutes.",
+  "Jinguji asks for charts of the past three months including surgery records. Itagaki grants it on condition: no copies, nothing removed (confidential).",
+  "Itagaki phones the records staff (Saitou) to let Jinguji read them.",
+  "Hospitals are non-smoking: Jinguji refrains.",
+  "The branches are alternative paths: 'waiting for Itagaki' and 'going to Records' are not sequential."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He heads for Records, then realizes he doesn't know where it is (hence the reception branch)."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "quoted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He said he would help with the investigation any time; Jinguji wonders if that is innocence or confidence."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Jinguji",
+   "addressee": "Itagaki",
+   "register_level": "formal, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reminds Itagaki politely of his promise."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Itagaki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Softer manner than at the last meeting."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "formal, elevated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Normally we'd need a police warrant, but if it concerns a murder case that's different': he yields while keeping the high ground; ironic edge."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Itagaki",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confidential charts: no copies, nothing taken out."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Itagaki",
+   "addressee": "Saitou (on the phone)",
+   "register_level": "superior to subordinate, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says 医局 (medical office) here, but narration and the receptionist later say 記録課 (records section): treat as the same place."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "the receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Itagaki is just arriving behind Jinguji's back (the branch where he waited)."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Jinguji",
+   "addressee": "the receptionist",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brushes off; Itagaki is already here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

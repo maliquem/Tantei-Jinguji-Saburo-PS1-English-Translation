@@ -1,0 +1,57 @@
+{
+ "summary": "Kumano searches the lodge's bathroom: a plain tiled bath, clean and dry, no sign of use in the last few hours. He muses on the fugitive's daily habits, dreads finding a link to Noda, and calls it the gloomiest search of his career. Inventory lines and a choice to go back to the kitchen.",
+ "tone_profile": "Kumano narrating, subdued and a little bleak; the mustache tic is the only light beat. Past tense; present for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "plain, wary",
+   "pacing_hint": "slow, one look at a time"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "031",
+   "mood": "heavy, dreading",
+   "pacing_hint": "short, unfinished (026 breaks off)"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "062",
+   "mood": "sorrowful",
+   "pacing_hint": "inventory lines"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "067",
+   "mood": "plain",
+   "pacing_hint": "functional"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano (ワシ). Bathroom is off the kitchen. Bathtub drained and washed; tiles completely dry, no sign of use in the last few hours (011); the shower has a boiler that fires for automatic hot water.",
+  "Oomori is called 'a young woman' (005) and took a bath every day; this is observation, not judgment.",
+  "026: the fear is of finding a link between Noda and Oomori; the sentence breaks off. 031: first time a room search weighs on him.",
+  "S40_05 item boxes (Police Notebook, Missing Person Photo, Polaroid) and descriptions repeat from S40_00-S40_04: same English everywhere. The dead third girl is the one Youko trusted with a message; Kumano knows she is dead and hopes Youko never learns."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Kumano about Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "逃亡者とはいえ… = 'fugitive or not, she is a young woman' (still a person with habits)."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leave the sentence unfinished; the dread is Noda."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

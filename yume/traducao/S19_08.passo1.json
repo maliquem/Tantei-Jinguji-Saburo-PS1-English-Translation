@@ -1,0 +1,145 @@
+{
+ "summary": "Kumano visits Yuka's hospital room. A doctor says she is critical: only a miracle kept her alive, and with continued seizures she has at most a week. Kumano, shaken, vows to save her, wants to tell Miki the truth, and does not believe the murder-suicide story.",
+ "tone_profile": "Kumano's narration, grave and subdued; the usual bluster is gone. Short, heavy sentences, pity for Yuka and for Miki, anger at the drug.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "tense, hushed",
+   "pacing_hint": "slow; he enters quietly, sees Yuka looking dead"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "034",
+   "mood": "oppressive, pitying",
+   "pacing_hint": "short observation boxes per menu target"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "054",
+   "mood": "grim, helpless",
+   "pacing_hint": "doctor's verdict, then Kumano alone with Yuka"
+  },
+  {
+   "start_line_id": "055",
+   "end_line_id": "068",
+   "mood": "resolute",
+   "pacing_hint": "mustache gesture, then a thought about drugs or his vow"
+  },
+  {
+   "start_line_id": "097",
+   "end_line_id": "105",
+   "mood": "determined",
+   "pacing_hint": "decides to leave and tell Miki; doubts murder-suicide"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Yuka is unconscious in a hospital bed; she is alive but looks dead.",
+  "The doctor says she is in serious condition, survival itself is miraculous, and with the seizures continuing she has one week at most.",
+  "Kumano told the doctor he is police, not family. The family (Miki) has been contacted and will arrive soon.",
+  "Kumano still doubts the official murder-suicide (無理心中) story.",
+  "Do not name or hint at who made PCD: 作りおる = whoever makes it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "the doctor",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "身内 = relatives, family",
+   "subtext": "The doctor is deciding whether he may discuss her condition."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "the doctor",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "先生 here = doctor, not Jinguji or a teacher",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano, thinking of Miki",
+   "addressee": null,
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: he cannot say what Miki would feel."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "whoever makes PCD (unknown)",
+   "addressee": null,
+   "register_level": "angry thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maker is not identified; keep it vague (they/someone)."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無理心中 = forced murder-suicide, the official story",
+   "subtext": "He wonders whether it really is the truth."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "the doctor",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The doctor asked Kumano to step into the corridor; the following talk happens there."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "the doctor",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "もっても一週間 = at the most one week",
+   "subtext": "A countdown of about a week; do not make it exact or shorter."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": "the doctor",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ご家族 = Miki; she has been called and is on her way."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あと一週間 = the time Yuka has left, said as thought."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": "Yuka (unconscious)",
+   "register_level": "fatherly, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "お前さん",
+   "subtext": "A promise; he does not know if she hears."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こんな事 = ending up like this / taking the drug",
+   "subtext": "He wonders why she was involved; the original does not say she took it willingly. Stay neutral."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

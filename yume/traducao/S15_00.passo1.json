@@ -1,0 +1,141 @@
+{
+ "summary": "Miki narrates the apartment living room again (same visit as S14_09, from her side). Review of the story so far; Miki feels odd and secure having Youko there. Look boxes on Youko, the table and her note. The same chat as S14_09. Her thoughts: fear at home, then her resolve to search for Yuka herself. Menu to her room, Yuka's room, outside.",
+ "tone_profile": "Miki: casual, quick, scared underneath, stubborn; jumps between thoughts; self-conscious humor. First-person present thoughts, past narration.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "recap, resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "057",
+   "mood": "lonely home, the note",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "058",
+   "end_line_id": "083",
+   "mood": "warm chat, same as the Youko version",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "084",
+   "end_line_id": "147",
+   "mood": "fear, then resolve; items and menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki (I, casual). お姉ちゃん = Yuka, 'my sister' or 'Sis'.",
+  "Shared lines with S14_09 (Youko version) must read identically in dialogue; only differences are noted in the sheet (068 comma, 077, 080, 083).",
+  "Miki's note to Yuka (036-039) is word for word the same as S14_09/078-081. In 040 Miki fears that Yuka, even if she returns safe, might be unable to read; keep that eerie.",
+  "Miki met Youko only once or twice, a long time ago, when Yuka was in high school (018); now she leans on her.",
+  "She got Jinguji's permission yesterday to help with the search (091).",
+  "Item 手帳 = Notebook (Miki's own). The ready description (117) says 'The organizer I always carry with me.' It should say notebook, since the item is a Notebook.",
+  "Menu names fixed (Youko, Table, Note, My Room, My Sister's Room, Go Outside, Stay Here, Look, Don't Look)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I ended up coming back home' after leaving."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is not a stand-in for Yuka, but she gives the same easy sense of safety."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has met Youko at most once or twice."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka's chair is left alone at the table."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dark: the fear that Yuka might return unable to read."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Miki",
+   "addressee": "the note (or whoever passes it on)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "頼むよ = please, I'm counting on you",
+   "subtext": "She addresses the paper itself: deliver this message."
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle, joking",
+   "register_shift": null,
+   "idiom_or_pun": "ビーカーとかシャーレ",
+   "subtext": "Same joke as S14_09/031; keep identical."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as S14_09/043-044 merged in one box."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ドキッとする = jump with a start",
+   "subtext": "A ringing phone makes her heart jump (could be Yuka)."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Morning scene: she decides to go to the office; Youko is with her."
+  },
+  {
+   "line_id": "118",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "ready",
+   "register_shift": null,
+   "idiom_or_pun": "舌を噛んで死ぬ = bite my tongue and die (exaggeration)",
+   "subtext": "Ready; echoes S14_02/135."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

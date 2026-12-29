@@ -1,0 +1,118 @@
+{
+ "summary": "Miki narrates. Having been bullied into guiding Ishizuka, she is now at Yumenoshima Marina. All she has to go on is a photo she once saw of Oomori's cruiser, and every pier looks alike. She points him at 'around there' or 'over that way'; he runs off to check, comes back annoyed, or runs off again. Miki wonders what happened to Youko and Oomori, and for a while is left alone and uneasy.",
+ "tone_profile": "Miki: jittery, funny, defensive about her bad memory; secretly pleased when Ishizuka has to run around. Ishizuka: terse, threatening, suspicious she is wasting his time.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "uneasy, wry",
+   "pacing_hint": "arrival; look boxes; she doubts her memory of the photo"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "061",
+   "mood": "fretful",
+   "pacing_hint": "she waits while he checks the spot she named; varied outcomes"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "110",
+   "mood": "bickering, tense",
+   "pacing_hint": "he asks where the cruiser is; she names a spot or admits she doesn't know"
+  },
+  {
+   "start_line_id": "111",
+   "end_line_id": "143",
+   "mood": "anxious",
+   "pacing_hint": "thought boxes while she waits"
+  },
+  {
+   "start_line_id": "144",
+   "end_line_id": "162",
+   "mood": "neutral menu",
+   "pacing_hint": "notebook and destination menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Setting: Yumenoshima Marina, a bright, almost empty day.",
+  "Miki knows the cruiser only from a photo and is unsure of the spot; her two guesses are 'around there' (あの辺) and 'over that way' (あっちの方). Both labels stay vague, they are not map names.",
+  "Ishizuka goes to check the spot she names and orders her to stay put (074). If he comes back annoyed, the spot was wrong (he found, e.g., a family on a cruiser, 058, 103).",
+  "Miki fears the cruiser may already be gone because Oomori may have fled by it (113-114). She wants to see for herself what happened to Youko and Associate Professor Oomori.",
+  "Miki is not lying when she guesses; she says so herself (143)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "洒落のわからないヤツ",
+   "subtext": "'No sense of humour': in her view one wrong guess is nothing to scowl at."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is about to leave her behind; she calls that selfish."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "大概にしろ / ウソとは言わせん",
+   "subtext": "'Enough of the clowning; don't you dare say now that it was a lie.'"
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "何か臭う",
+   "subtext": "A cop's 'something smells off'; he sends her somewhere out of the way."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He found a family enjoying their boat at the spot she named: 'I didn't come to watch families on an outing'."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Miki",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "「じゃあ」って",
+   "subtext": "He quotes her 'well, then' back at her: 'Don't say \"then\"! Are you just guessing?' (nested quote)."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Ishizuka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He runs off again, this time toward 'around there'."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "助教授 = associate professor; Miki's name for her is Oomori / the associate professor."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

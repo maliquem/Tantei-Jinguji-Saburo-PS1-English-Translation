@@ -1,0 +1,87 @@
+{
+ "summary": "Youko, at the park entrance, can ask a bystander about a girl taken by a man in a suit. He saw them go into the park; another man asked the same earlier (the boss). Menus follow.",
+ "tone_profile": "Youko: polite, urgent; quiet worry in the Look boxes (present tense). The man: puzzled, chatty.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "anxious",
+   "pacing_hint": "short Look boxes"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "045",
+   "mood": "urgent, polite",
+   "pacing_hint": "the question and the man's reactions"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "075",
+   "mood": "resolve",
+   "pacing_hint": "hair-brushing, menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. 男の人 = a passer-by at the park entrance, no name. The 'man in a suit with a girl' = Noda and Miki (Youko does not name them to him).",
+  "The man's remark that another man asked the same thing (037, 042) = Jinguji; Youko guesses 'the boss' (038, 043).",
+  "009-010: the police are gathering toward the marina; she wonders what Noda will do.",
+  "066, 071: 私は公園内を… (I); 075: 私達は… (we). Keep the plural in 075 without saying who 'we' are."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": "the man",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "describes Noda and Miki without names"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "the man",
+   "addressee": "Youko",
+   "reg": "plain polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "the man",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり！！ = 'I knew it!'",
+   "subtext": null
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Youko (thought)",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the other man was surely the boss"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Youko",
+   "addressee": "the man",
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "evasive, trying not to alarm him"
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Youko and an unnamed companion",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plural 私達"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

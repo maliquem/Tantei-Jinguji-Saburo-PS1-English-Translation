@@ -1,0 +1,48 @@
+{
+ "summary": "A TV news bulletin: a fall accident in the mountains of southwest Austria; a Japanese woman is rescued, Shouka Matsuzawa, 24, of Shinjuku, in critical condition and unconscious. Youko and Masataka react in shock.",
+ "tone_profile": "Flat newsreader voice, then stunned silence from Youko and Masataka.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "shock",
+   "pacing_hint": "newscast read in formal Japanese; two broken reactions"
+  }
+ ],
+ "invariants": [
+  "The rescued woman is Shouka Matsuzawa, 24, of Shinjuku-ku, Tokyo; critical, unconscious (意識不明の重体).",
+  "The accident happened 'early this morning' in the mountains of southwest Austria; a mountain opening was held only recently and a landslide is thought possible (0006).",
+  "Authorities are checking for a companion or other victims (0007): the news does not say she was pushed.",
+  "Masataka's 0005 is a broken, trailing 'Sho… uka…?'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Announcer",
+   "addressee": null,
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": "本日未明 = in the early hours of today",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Announcer",
+   "addressee": null,
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": "山開き = the start of the mountain season (hiking season opens)",
+   "subtext": "Not 'mountain opening' as a ceremony label in English; say the season opened recently."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Announcer",
+   "addressee": null,
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": "同行者 = a companion who traveled with her",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

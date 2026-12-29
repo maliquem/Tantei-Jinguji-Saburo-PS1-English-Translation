@@ -1,0 +1,122 @@
+{
+ "summary": "Jinguji, narrating, stands before Royal Hills, a ten-story luxury apartment building. He can look at the building, entrance, and stairs; buzz Oomori's room (806) on the intercom and be let in (she is startled but agrees to see him); use items; and decide to go inside or step back out. Variants cover a return visit after he has already seen Oomori.",
+ "tone_profile": "Dry, tense, wary; little humour. He is steeling himself to confront Oomori without any proof.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "resolve, or frustration after the interview",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "053",
+   "mood": "observant; intercom exchange tense and brief",
+   "pacing_hint": "descriptive, then clipped dialogue"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "097",
+   "mood": "brief item remarks",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "098",
+   "end_line_id": "112",
+   "mood": "decision to go in, or reluctant retreat",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Jinguji narrates, past tense. Royal Hills: about ten stories, fairly new; Oomori lives in 806, on the 8th floor. The first floor is a parking garage, so the entrance is on the second floor, up a flight of stairs (038).",
+  "The front door has a keypad lock; he does not know the code, so he must buzz Oomori's room (020-022).",
+  "Oomori answers 'Yes, this is Oomori', is startled when he gives his name, goes quiet, then agrees and buzzes him in (026-034). She calls him Mr. Jinguji; he calls her Professor Oomori.",
+  "Variant (002-005, 104-106): after seeing her, he finds her testimony doubtful: she denied knowing about Yuka and Kawashima, which conflicts with Masuda's account, and her reaction to the middle-aged man bothered him, but there is no proof of lying. Keep her suspicion open, not proven.",
+  "If he turns back, he stops himself: he has her permission, so running away makes no sense (111-112).",
+  "His pack is empty; nothing to buy here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The middle-aged man story I asked last' = his last question to Oomori, about the 55-year-old man with a mole; her attitude to it bothered him."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: on his income he could never live here."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": "Oomori (by intercom)",
+   "register_level": "polite, stranger register",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives only his surname; she knows who he is."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprised; keep it plain surprise, with no stronger hint of guilt than the original."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": "cool, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Very well' after a silence, not eager."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自己顕示欲 = need to show oneself off",
+   "subtext": "A dig at whoever likes showing off; keep it general."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Idle question: does Oomori own a car? Do not underline it."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A woman who might know about Yuka and Kawashima' = Oomori; 105: she denied it, but it conflicts with Masuda's testimony. This is why he cannot clear her."
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pretext to step back out: his pack is out, so buy a pack on the way."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

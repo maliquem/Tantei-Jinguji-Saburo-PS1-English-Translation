@@ -1,0 +1,29 @@
+{
+ "summary": "Nirasaki's private room: desk with memo, ashtray, Zippo oil, CDs, photo frame, lamp, chair.",
+ "tone_profile": "Jinguji's search narration: dry, short, observant, alone in the room.",
+ "beats": [
+  {
+   "start_line_id": "SC17_09/0000",
+   "end_line_id": "SC17_09/0061",
+   "mood": "quiet, curious",
+   "pacing_hint": "short caption boxes; each target examined separately"
+  }
+ ],
+ "invariants": [
+  "This is Nirasaki's private room; time is short, search it quickly.",
+  "Photo frame: a foreign countryside scene and a sepia old actress.",
+  "Lamp is plain but may be the warmest light in the house."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_09/0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nirasaki's room: no hint on which Nirasaki yet; keep the name plain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

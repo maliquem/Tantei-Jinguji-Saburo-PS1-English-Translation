@@ -1,0 +1,156 @@
+{
+ "summary": "Outside the apartment where Yuka and Miki live, Youko worries about Miki, who looks small and fragile. They talk about Miki's plan to live alone, then agree to go research PCD instead.",
+ "tone_profile": "Youko: tender, concerned; Miki: bashful, bubbly then withdrawn.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "tender",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "018",
+   "mood": "neutral",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "066",
+   "mood": "warm then sad",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "082",
+   "mood": "searching",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "103",
+   "mood": "neutral menu",
+   "pacing_hint": "one line each"
+  }
+ ],
+ "invariants": [
+  "Youko narrates. The building is fairly new and nice; someone plays piano (018).",
+  "Miki moved in with Yuka planning to live alone eventually; she told Yuka she couldn't find a place, but she hadn't searched hard because she liked living with her (020-026).",
+  "Miki is thin and small (004).",
+  "It is April (005).",
+  "Yuka's room was already searched; Youko trusts the Boss never overlooked anything (068-071).",
+  "The PCD note was scribbled on a memo tucked in a chemistry textbook; so PCD is likely chemistry-related (079-080).",
+  "Youko asks Miki about her room-hunt 'going to live alone' (020)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irony: Miki came to live here with the intent to leave, and now she is alone anyway."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki is alone in the middle of anxiety because Yuka suddenly vanished."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": null,
+   "addressee": "Miki",
+   "register_level": "casual, big-sister",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko knows Miki meant to live alone; she asks whether she found a room."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka (past)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki told her sister she could not find a place ('can't find one') as an excuse, while she preferred staying (025)."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "Slips from polite to casual, then back to です in 026.",
+   "idiom_or_pun": "厄介になっちゃおっかな = 'maybe I'll just stay and be a burden'; self-mocking.",
+   "subtext": null
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "甘えまくってた: leaned on her sister completely."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "Miki giggle 'Eheh'; keep as laugh, not a word",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is silent after 'it's empty anyway'."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤマを張る = gamble on guessing which topics will come up in an exam; 059 Youko jokes you must not gamble on exams, study all of it; 060 Miki: 'Oops' (she failed all her entrance exams).",
+   "subtext": null
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "PCD",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki wonders if PCD stands for initials; do not guess what."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "Youko, respectful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = the boss; in narration 'the Boss'."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If PCD relates to Yuka's disappearance, its meaning would show what happened to her."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

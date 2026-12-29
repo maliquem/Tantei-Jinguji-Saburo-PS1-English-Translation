@@ -1,0 +1,88 @@
+{
+ "summary": "Morgue scene, quiet and grieving. Incense smoke in dim light. Youko, narrating, holds the paper bag from Maeda: newspaper, vinyl, and at the bottom an unopened bottle of expensive perfume. Mrs. Sakai weeps, then speaks of her husband (o-tou-chan): he promised her perfume, knew only fields and paddies, should have come home, endured the cold city alone. She thanks both Youko and Jinguji; she can now take him home.",
+ "tone_profile": "Youko: hushed, guilt-ridden. Mrs. Sakai: homely, warm, run-on kindness, country speech, breaking down.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "somber",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "021",
+   "mood": "guilt, grief",
+   "pacing_hint": "Look/hair boxes stand alone"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "032",
+   "mood": "raw grief, then gratitude",
+   "pacing_hint": "Mrs. Sakai's speech in broken fragments, last lines quieter"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Speaker 坂井 here is Mrs. Sakai (feminine, あたし); お父ちゃん = her husband Kouichi.",
+  "The paper bag held useless things and, at the bottom, an unopened expensive perfume he bought for her.",
+  "Husband promised to bring her perfume the next time he came home.",
+  "'Both of you' in 029 = Youko and Jinguji (Jinguji is present but silent).",
+  "Quotes: Mrs. Sakai's box continues; keep open quotes in each box, close on last."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "police",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The police were not negligent in failing to identify him from his belongings; he had nothing that proved identity."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Mrs. Sakai",
+   "addressee": "her dead husband",
+   "register_level": "intimate",
+   "register_shift": "to Youko and Jinguji at 029",
+   "idiom_or_pun": "お父ちゃん = 'Daddy / Pa', wife's term for husband",
+   "subtext": "She speaks to the dead man, then turns to the others."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Mrs. Sakai",
+   "addressee": "her dead husband",
+   "register_level": "intimate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He could have come home any time."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Mrs. Sakai",
+   "addressee": "her dead husband",
+   "register_level": "intimate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He did not need to endure being alone in this cold city."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Mrs. Sakai",
+   "addressee": "Youko and Jinguji",
+   "register_level": "warm, plain",
+   "register_shift": "from grief to thanks",
+   "idiom_or_pun": null,
+   "subtext": "Sorry for asking such a troublesome favor."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Mrs. Sakai",
+   "addressee": "Youko and Jinguji",
+   "register_level": "warm, plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Now I can take him home."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

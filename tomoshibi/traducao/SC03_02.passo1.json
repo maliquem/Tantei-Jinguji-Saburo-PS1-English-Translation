@@ -1,0 +1,185 @@
+{
+ "summary": "Jinguji drops into Bar Kasumi before opening. Hostess-owner Kasumi and her younger sister Manami (Kasumi's 'Sis') chat with him, offer a bottle, and run branching small talk (Kasumi: nostalgia, time passing; Manami: teasing, a date proposal, a murder-case guess, a hair-length and 'adult woman' quiz where he lies and confesses). He leaves smiling, or stays put by choice.",
+ "tone_profile": "Warm, light comic banter with Manami (teasing, giggly, self-mocking); quiet, gentle, slightly wistful with Kasumi. Jinguji stays dry and short-spoken, a regular among friends. No case content is shared.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0124",
+   "mood": "warm, relaxed, a little wistful",
+   "pacing_hint": "short exchanges; Kasumi's trailing ellipses and pauses"
+  },
+  {
+   "start_line_id": "0154",
+   "end_line_id": "0234",
+   "mood": "playful, teasing",
+   "pacing_hint": "fast banter from Manami; comic beats after silences"
+  },
+  {
+   "start_line_id": "0300",
+   "end_line_id": "0576",
+   "mood": "quiet drinking, nostalgic with Kasumi; light with Manami",
+   "pacing_hint": "slow narration, then branching small talk"
+  },
+  {
+   "start_line_id": "0639",
+   "end_line_id": "0698",
+   "mood": "comic embarrassment, laughter",
+   "pacing_hint": "quick, builds to Manami's laughing fit"
+  },
+  {
+   "start_line_id": "0740",
+   "end_line_id": "0742",
+   "mood": "easy, content",
+   "pacing_hint": "short closing narration"
+  }
+ ],
+ "invariants": [
+  "Kasumi and Manami are sisters; Manami calls Kasumi 'Sis'. Kasumi owns Bar Kasumi.",
+  "Kasumi says 'Mr. Jinguji'; Manami says plain 'Jinguji'; Jinguji calls them Kasumi and Manami, and uses お前 with Manami.",
+  "Jinguji tells neither sister anything about his case (0227 trails off; 0226-0234 is Manami guessing). Manami's murder/stalker guess is a joke, not a clue.",
+  "'頼まない' / 'いや、そんなに長居する訳じゃないから、今は遠慮しておくよ': he declines an offer (a drink/bottle) because he will not stay long. It is a polite refusal, not a rejection of the sisters.",
+  "The 'Sorry, I Lied' branches (0639-0667): Jinguji earlier said something flattering/false about Manami being an adult woman, then admits he lied on reflex. Manami asks if she seems childish. Keep it light, no real hurt.",
+  "0569-0576: Manami asks about hair length; he says if forced to choose, longer; she decides to grow hers out and he does not catch it. Her hair is currently not long.",
+  "0681-0694: Jinguji calls her a 'dreamy girl' (夢見る少女) with a straight face; the joke is how earnest and girlish the phrase sounds from him.",
+  "The 'いや、そんなに長居する訳じゃ…' refusal and 0742 'stay' are alternate branches of the exit choice; do not link them.",
+  "Fixed series lines in this block: やれやれ = Good grief (0576)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kasumi",
+   "addressee": "an unseen customer at the door",
+   "register_level": "polite shop-keeper",
+   "register_shift": "0001: surprise and warmth once she sees who it is",
+   "idiom_or_pun": null,
+   "subtext": "She has not recognized him yet; 'still getting ready' is the standard closed-for-now line."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual but considerate",
+   "register_shift": null,
+   "idiom_or_pun": "遠慮しておく = polite 'I'll pass', declining an offer",
+   "subtext": "Declining the offer to stay/order, not coldness."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Kasumi (asks if Jinguji is on a case)",
+   "addressee": "Jinguji",
+   "register_level": "polite-honorific (いらっしゃる)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worry for him; 0123 'Please take good care of yourself' is real concern."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, mock-theatrical",
+   "register_shift": "0157 she breaks the act",
+   "idiom_or_pun": "そうか、そうか…会いたかったか = she imitates an old man nodding, answering for him",
+   "subtext": "She is joking that he came just to see her; he is expected to play along."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "つっこんでよ = manzai 'straight man' role: she wants him to retort to her joke",
+   "subtext": "Embarrassed that the joke fell flat."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You have feelings like embarrassment?' is a dry tease, not an insult; 0162 she protests playfully."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "a regular customer (male)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "弁護士の卵 = law student/aspiring lawyer",
+   "subtext": "She is asking advice about a persistent admirer; the ready line 0203 already uses 'he'."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He honestly says romance advice is outside his skill; the 0215 'that's just like you' is affectionate."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Manami (describes a hypothetical culprit)",
+   "addressee": "Jinguji",
+   "register_level": "casual, excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pure guesswork; 0234 'good novelist' is dry sarcasm."
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Moment of savoring; 'lost track of time' = he sat in silence."
+  },
+  {
+   "line_id": "0380",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お年寄りみたいな = 'like an old person'",
+   "subtext": "Gentle reproach for him sounding old; 0381 'that day' is a shared memory she holds onto. Keep 'that day' as vague as the original."
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないさ = nothing to be done, resigned about time passing",
+   "subtext": "FOLHA CONFLICT: the ready choice label reads 'It Can't Be Helped.', which the session rules forbid for 仕方ない. Needs a new label (e.g. 'That's Life.'); 0384 is already 'Nothing to be done about it.'"
+  },
+  {
+   "line_id": "0644",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "子供っぽい = childish",
+   "subtext": "Real small hurt; 0645 narration says she seemed a little down."
+  },
+  {
+   "line_id": "0695",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent beat, he is baffled by her laughter."
+  },
+  {
+   "line_id": "0742",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "俺の腰がまだまだ…いたいと言って聞かない = my backside/hips refuse to leave (腰が重い image)",
+   "subtext": "Comic way of saying he does not want to go yet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,55 @@
+{
+ "summary": "Jinguji moves to Iwatani's private room: desk with photo frame, shelf, drawers, lamp and pen holder; he must decide when to end the search.",
+ "tone_profile": "Dry, tense; trespasser's urgency.",
+ "beats": [
+  {
+   "start_line_id": "SC17_16_0000",
+   "end_line_id": "SC17_16_0037",
+   "mood": "entering and picking spots",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "SC17_16_0039",
+   "end_line_id": "SC17_16_0064",
+   "mood": "end-of-search prompts",
+   "pacing_hint": "short, repeated"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The private room is as strictly tidy and lifeless as Nirasaki's room.",
+  "The lamp is small and black on a bare desk; the pen holder is black with one black ballpoint.",
+  "The key evidence linking Iwatani to the handguns is still missing, so Jinguji does not give up yet.",
+  "Prompt options: Don't Exit / Exit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_16_0000",
+   "resolved_subject": "the room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compared with Nirasaki's room (the one he searched first); 私室 = Private Room."
+  },
+  {
+   "line_id": "SC17_16_0044",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ends the search of Iwatani's room."
+  },
+  {
+   "line_id": "SC17_16_0045",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants proof that ties Iwatani to the guns, not just suspicion."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

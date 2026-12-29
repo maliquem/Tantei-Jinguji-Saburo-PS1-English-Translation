@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji stands outside his own office building, picks where to go next, and muses (menu-driven, branches) about the old building, the window and Youko waiting upstairs.",
+ "tone_profile": "Dry, fond, self-mocking noir narration; short sentences; smoker's guilt.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "settled, wry",
+   "pacing_hint": "short, menu-driven"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "011",
+   "mood": "guilty",
+   "pacing_hint": "beat of self-mockery"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "029",
+   "mood": "homey, anticipatory",
+   "pacing_hint": "slow, each box a separate look/cigarette variant"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), first person, past tense.",
+  "Boxes under different [bracketed] branches (look/smoke/choose) are alternatives, not read in sequence; within one branch they are.",
+  "The office is on the second floor of an old building; Youko is probably already inside but is not seen (only a glimpse of a figure, 019).",
+  "The pack is empty (009); Youko may scold him for smoking too much (011).",
+  "Jinguji calls her 洋子君: Youko, no honorific."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": null,
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ここが俺の城 = this is my castle/stronghold; he means home base, said with mild irony",
+   "subtext": null
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "回っている = revolves around",
+   "subtext": "his whole Shinjuku life centers on this place"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko (will scold)",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he knows he smokes too much; self-mockery"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "the building",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "味がある = has character",
+   "subtext": "affection for the shabby place"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "無性に = an irrational urge",
+   "subtext": "Youko's coffee is a leitmotif"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

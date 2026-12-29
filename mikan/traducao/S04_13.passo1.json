@@ -1,0 +1,101 @@
+{
+ "summary": "Narrated by Jinguji. Meeting-spot plaza; Jinguji muses on the crowd, Shinjuku's streets and the sky while out of cigarettes, pull tabs and notebook menus. He compares Shinjuku with New York, where he once lived, and notes it is a day for sleeping in Central Park, not chasing grass dealers.",
+ "tone_profile": "Dry, reflective noir; short sentences; understated self-mockery. Meditative about the city: affection under a cool surface.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "routine, menu text",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "031",
+   "mood": "reflective, detached",
+   "pacing_hint": "slow, one thought per box"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "039",
+   "mood": "fond, wry",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "046",
+   "mood": "light, rueful",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "055",
+   "mood": "routine",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Jinguji lives in Shinjuku and says it is where he lives and works, not a place of pleasure (031).",
+  "He once lived in New York, which was more orderly than Shinjuku (037); 'ニューョーク' is a typo for New York.",
+  "He is out of cigarettes in branch 004-005.",
+  "Sky is blue today, rare; he is chasing grass dealers (041).",
+  "Central Park here is Shinjuku Central Park."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "famous rendezvous spot for young people; this plaza is the Alta area"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "people in the crowd",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "素知らぬふり = pretending not to know",
+   "subtext": "urban anonymity"
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "visitors",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "contrast: for them an entertainment town, for him the place where he lives"
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "even New York, where he used to live, was more orderly; 'but I don't think that's bad'"
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "因果な商売 = a thankless, fated line of work",
+   "subtext": "self-mocking: chasing dealers on a beautiful day"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cigarette tastes good thanks to the weather"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,53 @@
+{
+ "summary": "Jinguji puts the ledger and the key back, leaves through the first-floor toilet window without leaving a trace, notes the 18 November smuggling date at Harumi as the day he will end Okayasu-gumi, and drives back to Shinjuku to find Kuma at Yodobashi Police Station.",
+ "tone_profile": "Cold determination; a rare note of satisfaction; terse noir closing.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "careful, professional",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "008",
+   "mood": "cold, resolute",
+   "pacing_hint": "short, almost a vow"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "011",
+   "mood": "tired, quietly satisfied",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺).",
+  "He returned the ledger to the safe and the key to the sculpture, and copied the important parts into his notebook.",
+  "Next smuggling arrival: 18 November, by ship, at Harumi; 007 and 008 both begin with the date, as a repeated headline; he vows it will be Okayasu-gumi's 'death day' (命日).",
+  "Kuma (熊さん) is presumably still at Yodobashi Police Station (conjecture, ending in だろう).",
+  "He left Ueno (where the building is) and returned to Shinjuku by the metropolitan expressway at night.",
+  "Box 012 is the filler 01234: ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "命日 = anniversary of a death",
+   "subtext": "deliberate dark irony: the day the gang dies"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "帰還 = return (slightly dramatic)",
+   "subtext": "first real sense of progress in a long time"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

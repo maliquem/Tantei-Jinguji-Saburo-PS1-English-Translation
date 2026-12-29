@@ -1,0 +1,61 @@
+{
+ "summary": "Dusk in Shinjuku near the Great Guard. Jinguji buys cigarettes, smokes, and reviews how to continue the investigation. A few observations about the city: tired salarymen at day, neon at night. Menu look-at texts for the surroundings (headlights under the Guard) and the Great Guard itself (fewer trains at this hour).",
+ "tone_profile": "Dry, reflective first-person narration; Shinjuku at nightfall; self-mocking about cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "tired, reflective",
+   "pacing_hint": "salarymen, neon, cigarette"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0043",
+   "mood": "quiet",
+   "pacing_hint": "look-at texts for the surroundings and the Great Guard"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Place: Shinjuku, near the Great Guard (the viaduct and underpass); time: dusk (case 1 = sunset and neon).",
+  "大ガード = the Great Guard (first time in a scene: the Great Guard underpass)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マルボロ = Marlboro",
+   "subtext": "he buys a pack from a vending machine"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紫煙 = smoke, literally 'purple smoke'; 五体 = whole body",
+   "subtext": "he rethinks his plan of investigation"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガード = the Great Guard viaduct",
+   "subtext": "'light and noise in tow'"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "fewer trains, but the noise stays"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

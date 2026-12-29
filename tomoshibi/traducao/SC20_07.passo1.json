@@ -1,0 +1,84 @@
+{
+ "summary": "Character files of Maeda (ex-associate professor, now homeless leader) and Takahiro Nagaoka (Chou, homeless).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0019",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Akihiro Maeda: 38, May 7, type AB, unemployed. Takahiro Nagaoka: 60, Oct 30, type A, unemployed.",
+  "Maeda: until three years ago an associate professor of law at a famous private university; married a powerful professor's daughter; was framed in a faculty feud and lost his post; his wife filed for divorce; became homeless and uses his knowledge for his friends; they call him the leader and also 'worrywart Mae'.",
+  "Nagaoka: his construction firm went bankrupt 14 years ago; wife divorced him and took the daughter and son to her family home in Gunma; lives in a Shinjuku underpass; gentle sober, weepy drunk; nickname Chou, has not used his real name for years; collects badges and key rings, over a hundred."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "助教授 = associate professor (not full professor)"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Maeda (framed by the faculty)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "身に覚えのない罪: accused of something he never did; lost his teaching qualification"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "世を捨て: dropped out of society entirely"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "his friends call Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「心配性の前ちゃん」: worrywart Mae (前田 -> 前ちゃん); glossary Mae",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Nagaoka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あだ名は長さん: nickname from 長岡; glossary Chou",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

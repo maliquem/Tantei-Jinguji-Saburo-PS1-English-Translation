@@ -1,0 +1,176 @@
+{
+ "summary": "Narrator: Youko (watashi), in the office after seeing the Boss and Yono off. The scene is non-linear: 000-005 opens before; 006-011 is the aftermath of the shot; the player then talks to Imaizumi, who explains he is Jinguji's bodyguard (sent by Gouzou) and tells her about Okayasu-gumi and Maehara. It ends with the shot (124-125). Branch lines give the arrival of Imaizumi (099-106).",
+ "tone_profile": "Warm, hesitant, observant; anxious, worried for the Boss; soft self-questions. Imaizumi loose and friendly yakuza talk with musical endings; Youko always polite.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "anxious, worried",
+   "pacing_hint": "slow, reflective"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "011",
+   "mood": "shock, aftermath",
+   "pacing_hint": "short, physical"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "033",
+   "mood": "puzzled",
+   "pacing_hint": "introductions"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "063",
+   "mood": "unease, gratitude",
+   "pacing_hint": "dialogue about Okayasu-gumi and Maehara"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "098",
+   "mood": "restless, private",
+   "pacing_hint": "look/inspect lines"
+  },
+  {
+   "start_line_id": "099",
+   "end_line_id": "117",
+   "mood": "startled, then relieved",
+   "pacing_hint": "arrival and bodyguard reveal"
+  },
+  {
+   "start_line_id": "118",
+   "end_line_id": "125",
+   "mood": "warm then sudden danger",
+   "pacing_hint": "calm, then abrupt shot"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, past tense; she calls Jinguji Boss; she never met Imakura but knows of him from the Boss.",
+  "Imaizumi (Naohisa), lieutenant of the Kanto Meiji-gumi, was sent by boss Gouzou at Jinguji's request; Youko had not been told. He says 'Weren't you listening?' (031) before she answers Yes/No.",
+  "Imaizumi on Okayasu-gumi: recently founded, boss Hitoshi Okayasu, about 20 members; people smuggling, smuggling, dope, pieces (guns); Takashi Maehara is the dangerous one who laughs while he kills; Okayasu himself can't control him when he snaps.",
+  "The shot at the end (124-125) hits Imaizumi in the shoulder; it is only sounds there; the shoulder wound is shown in 006-011 and confirmed in S21_02.",
+  "Youko was knocked to the floor by Imaizumi (006-007) and hurt her shoulder on the floor; Imaizumi lies over her.",
+  "Footsteps on the stairs are not the Boss's (101); the knock and 'Mr. Jinguji, it's Imaizumi' come from an unfamiliar man's voice."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'先生と与野さん' = the Boss and Mr. Yono; she saw them out of the office just before; scene is at the Boss's office."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She heard of Imakura only through the Boss; Imakura died (S20)."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Youko (pushed down by Imaizumi)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Out of sequence: this aftermath is shown before the shot (124-125) in the file order; the shot comes at the end of the playthrough."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Youko",
+   "register_level": "yakuza, courteous",
+   "register_shift": null,
+   "idiom_or_pun": "舎弟頭 = lieutenant (boss's younger-brother-in-the-rank)",
+   "subtext": "Self-introduction in formal yakuza style; 'アタシ' = loose, friendly."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is touched and a little hurt that the Boss never told her."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Youko",
+   "register_level": "yakuza, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "030 and 031 are one sentence split across boxes (the choice menu follows 031); keep it as one utterance."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Gouzou",
+   "addressee": "Youko",
+   "register_level": "yakuza, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "カタギ = civilian",
+   "subtext": "Gouzou does not normally help civilians; Okayasu's involvement is why."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Okayasu-gumi",
+   "addressee": "Youko",
+   "register_level": "yakuza, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maehara's reading is only 'Takashi/Takafumi' (to confirm); 密入国 = illegal entry, i.e. smuggling people into Japan."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Maehara",
+   "addressee": "Youko",
+   "register_level": "yakuza, friendly",
+   "register_shift": "Self-corrects バラす (to dismember) to the milder 殺す",
+   "idiom_or_pun": "バラす = cut up / kill",
+   "subtext": "Imaizumi softens the word for a lady."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Realises the Boss asked for the bodyguard out of concern for her."
+  },
+  {
+   "line_id": "104",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Youko (behind the door)",
+   "register_level": "yakuza, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says 'Jinguji-san, it's Imaizumi' to the door: he does not know whether the Boss is in."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Youko",
+   "register_level": "yakuza, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yes' branch: he fears he spoiled the Boss's secret."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Youko",
+   "register_level": "shout",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warns her; the next line is the gunshot."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

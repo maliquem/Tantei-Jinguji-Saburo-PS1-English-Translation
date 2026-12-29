@@ -1,0 +1,59 @@
+{
+ "summary": "Youko searches in front of Alta, but a pushy man pesters her; she shakes him off.",
+ "tone_profile": "Youko: polite, then furious. Man: breezy, persistent, pick-up talk.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "024",
+   "mood": "impatient",
+   "pacing_hint": "looks"
+  },
+  {
+   "start_line_id": "025",
+   "end_line_id": "087",
+   "mood": "irritated",
+   "pacing_hint": "pester dialogue, choices"
+  },
+  {
+   "start_line_id": "088",
+   "end_line_id": "126",
+   "mood": "snapping",
+   "pacing_hint": "outburst and exits"
+  }
+ ],
+ "invariants": [
+  "Youko narrates.",
+  "She is searching for the Polaroid man, in a hurry; the man is a random flirt, calls himself オレ.",
+  "Evening: shops beginning to open."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "027",
+   "resolved_subject": "man",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大丈夫 = 'it's fine, it's fine' (brushing her off)."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "man",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シカト = giving the cold shoulder",
+   "subtext": null
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "Youko",
+   "addressee": "man",
+   "register_level": "furious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has not one second to spare."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,108 @@
+{
+ "summary": "Narrator Yono. In the lab room, the clerk, in truth a researcher at the Station, hands Yono the genuine water test report. The Station was built by the dumpers and issues fake results (to the village and to Mitsubeni Murson). He risks his job and prison to help; says Lemcha is his hometown and asks Yono to greet his brother Somchai. He is Narawat.",
+ "tone_profile": "Yono shocked, indignant, then moved. The researcher: calm, grave, controlled, measured speech; quiet courage.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "confrontation, shock",
+   "pacing_hint": "short narration; shock about collusion"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "027",
+   "mood": "grave, quiet revelation",
+   "pacing_hint": "the report handed over; hold the silence"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "050",
+   "mood": "solemn, humane",
+   "pacing_hint": "confession then urgency and a parting request"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The clerk is a researcher at the Station and speaks fluent English; he is Narawat, Somchai's younger brother, who left the village for a better life (revealed in lines 049-050; Yono never learned his name).",
+  "The Station was built by the people dumping waste at the Lemcha industrial park; results sent to the village and to Mitsubeni Murson were fake.",
+  "He gives Yono the real report; if leaked to the press, those involved would have to act.",
+  "He cannot leave the Station yet; Yono must leave quickly before guards come.",
+  "Yono is moved: 'glad there are people like you'.",
+  "Lemcha is the researcher's hometown and Somchai is his brother."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Yono",
+   "addressee": "the clerk",
+   "register_level": "aggressive polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who the hell are you?' tone."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Narawat (not yet named)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hindsight: Yono, clutching the report, notes the brother of Somchai whose name he never asked. Keep as written."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "the researcher",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He looks Yono over, then hands him an envelope from a desk piled with papers."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why he risks danger, his job, even prison."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "the researcher",
+   "addressee": "Yono",
+   "register_level": "calm, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The fake answers went to the village and also to Mitsubeni Murson."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "the researcher",
+   "addressee": "Yono",
+   "register_level": "calm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone like him is needed in Murson, especially in stations under corporate influence."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "the researcher",
+   "addressee": "Yono",
+   "register_level": "calm, soft",
+   "register_shift": "warms",
+   "idiom_or_pun": null,
+   "subtext": "Lemcha is his home; sets up the reveal."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "the researcher (Narawat)",
+   "addressee": "Yono",
+   "register_level": "calm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My brother' = Somchai, in apposition; he asks to be remembered to him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

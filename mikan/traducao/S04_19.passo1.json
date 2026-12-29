@@ -1,0 +1,30 @@
+{
+ "summary": "Narrated by Jinguji. Two days later, several foreigners are arrested for cannabis possession, the apartment is searched and 2 kg of cannabis resin seized; the backers are still under investigation. His job is finished.",
+ "tone_profile": "Dry, report-like, flat.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "flat, factual closure",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Arrests happened 'the day after tomorrow' relative to the report (その翌々日): two days after the previous scene.",
+  "2 kg of cannabis resin seized; the backers remain under investigation.",
+  "Line 003 (０１２３４) is filler and is ignored."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "police",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "現行犯 = caught in the act",
+   "subtext": "その翌々日 = two days after (the day after tomorrow, from the report)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

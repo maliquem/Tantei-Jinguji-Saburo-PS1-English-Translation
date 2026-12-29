@@ -1,0 +1,97 @@
+{
+ "summary": "Jinguji comes back to the university gate at night, hoping Noda has returned. No one is there, no lights, no sign of a stakeout. He wonders whether Noda is acting alone or has run into trouble, goes through the smoking routine (often with no cigarettes and no vending machine) and decides whether to wait or return to the building where Kumano keeps watch.",
+ "tone_profile": "Jinguji narrating: dry, short, growing dread. Wry about having no cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "uneasy",
+   "pacing_hint": "short lines; he returns hoping Noda is back"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "030",
+   "mood": "still, empty night",
+   "pacing_hint": "observation; the campus is dark and deserted"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "088",
+   "mood": "brooding, wry",
+   "pacing_hint": "cigarette routine mixed with worry about Noda and Kuma"
+  },
+  {
+   "start_line_id": "089",
+   "end_line_id": "113",
+   "mood": "routine item text",
+   "pacing_hint": "menu descriptions"
+  },
+  {
+   "start_line_id": "114",
+   "end_line_id": "125",
+   "mood": "grim certainty",
+   "pacing_hint": "photo of Murooka; the woman behind him"
+  },
+  {
+   "start_line_id": "126",
+   "end_line_id": "139",
+   "mood": "indecisive",
+   "pacing_hint": "stay or go back to the building"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Setting: outside Bun'ei University at night; Kumano is staking out Oomori's apartment building.",
+  "Noda is missing from his post; Jinguji does not know why. Do not hint at Noda's loyalties.",
+  "The 'woman' behind Murooka is Oomori (Jinguji's inference, said as 'most likely'); keep it a strong guess.",
+  "Cell phone off for the stakeout; no vending machine nearby here.",
+  "Jinguji already visited the university several times (門 > caso 1/3)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Noda (or anyone)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夜中とはいえ構内には入れないはず",
+   "subtext": "Even at night the grounds should be closed; so where can Noda be?"
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maybe Noda went onto the campus on purpose, a thought followed by 'he must have a plan'."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda perhaps acting alone after some trouble; speculation only."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Before it is too late': he fears Noda/Kuma are in danger."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma is the one still on watch at the building."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

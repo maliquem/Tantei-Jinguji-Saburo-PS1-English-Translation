@@ -1,0 +1,163 @@
+{
+ "summary": "Back at the office, Youko searches the bookshelf and finds the marina in a travel guide. She explains to Miki why she suspects Oomori's cruiser, then convinces Miki to stay in the office overnight while she goes alone to check the marina.",
+ "tone_profile": "Warm, practical. Youko is gently manipulative with Miki and a little guilty; Miki is bright and trusting, then worried and brave.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "082",
+   "mood": "focused, searching",
+   "pacing_hint": "observation and book-by-book trial"
+  },
+  {
+   "start_line_id": "083",
+   "end_line_id": "145",
+   "mood": "earnest, worried",
+   "pacing_hint": "dialogue with long explanations in short boxes"
+  },
+  {
+   "start_line_id": "146",
+   "end_line_id": "214",
+   "mood": "resolved, guilty",
+   "pacing_hint": "thought variants; choice text; farewell"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Miki is staying at the office; she was burgled at home today, so the office is safer than home (017, 135).",
+  "The marina is found by recalling a photo in a travel guide (観光ガイド / Travel Guide), under the heading 'a park with a view of the harbor', name 'Yumenoshima Marina'. Other books (Who's Who, Japanese Film Guide, Bizarre Crimes, Case Files) are wrong.",
+  "Youko's reasoning for the cruiser: Yuka said she had been cruising with 'a professor who owns a cruiser' (103); if that is Oomori, Oomori can flee by cruiser (104-105). It is an inference, not proof.",
+  "Jinguji and Kumano do not know about the cruiser and are, in Youko's view, still staking out (119, 167-168); Jinguji has not phoned (099, 113).",
+  "The backup of the MO disk data is on the office PC; only the password is missing before the PCD recipe can be read (027-028).",
+  "Youko reinterprets the promise to Jinguji: 'not to act alone' (130-132) and 'not to do anything dangerous'; she is going alone anyway. Keep it as a gently self-serving explanation, not a lie told aloud.",
+  "Miki calls Jinguji 'Mr. Jinguji' (神宮寺さん); Youko says 'Boss' (先生). Youko calls Miki 'Miki', Miki calls Youko 'Youko'.",
+  "PCD stays three letters (028)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "調べ倒す / いやらしい探偵根性 = digging into everything, the nosy detective streak",
+   "subtext": "Self-deprecating: wondering what Miki thinks of it."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "ひねた大人 = a jaded, twisted adult",
+   "subtext": "Said of herself, lightly; Miki's open admiration makes even her happy."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "誘導尋問 = leading question",
+   "subtext": "She steered Miki into saying she'd be fine; she needs her to say it even if untrue."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The MO disk's data is backed up on the office PC; the password is still needed."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quoted heading in the guide: a park from which the harbor can be seen (generic, not a real park name)."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "スタア = 'stars' in the old spelling (classic film stars)",
+   "subtext": null
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The angle happens to be similar to the cruiser photo, so it looked familiar."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual, young",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki recalls that Yuka sounded as if she had a good time cruising."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'a professor who owns a cruiser': Yuka never named her; Oomori is only the guess (104)."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The Boss and Inspector Kumano don't know about the cruiser.'"
+  },
+  {
+   "line_id": "122",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual, young",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Mr. Jinguji': Miki's usual term for him."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If the Boss himself goes and she isn't there, she could slip away in the gap.'"
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "warm, a bit evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She bends Jinguji's rule: it meant 'don't do things alone [on your own, Miki]', and 'no danger' is a second promise; both are ones she is stretching for herself."
+  },
+  {
+   "line_id": "135",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "おうち = home",
+   "subtext": "The burglary happened at Miki's home today."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

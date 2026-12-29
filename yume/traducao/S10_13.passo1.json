@@ -1,0 +1,149 @@
+{
+ "summary": "Youko narrates. At the front gate of Bun'ei University with Miki. A middle-aged man loiters in front of the gate and Youko, out of professional habit, suspects him, then talks herself out of it. Menu text for going in, going around, or leaving; late variants wrap up the day.",
+ "tone_profile": "Soft, observant, self-doubting. Light humour at her own suspicious habit; sadness about Yuka under it.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "067",
+   "mood": "watchful, wistful",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "068",
+   "end_line_id": "101",
+   "mood": "warm, determined, then tired",
+   "pacing_hint": "short dialogue"
+  },
+  {
+   "start_line_id": "102",
+   "end_line_id": "142",
+   "mood": "reflective, a little paranoid then relieved",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "143",
+   "end_line_id": "184",
+   "mood": "menu text",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Youko narrates. Miki is 19 and on her first investigation; she has not noticed the middle-aged man (018) and Youko decides not to tell her (019).",
+  "The middle-aged man is NOT identified and has no name or link to the case. Youko only suspects him of something; her own conclusion that he is waiting for someone and embarrassed (134-135) is a guess, not fact.",
+  "Youko and Miki were never challenged as outsiders (084-087); Youko says they did nothing wrong.",
+  "Bun'ei University has a history of nearly a hundred years (055, 'if I remember right').",
+  "Youko and Miki found only basic chemistry facts, no real clue (089-093); Youko will report everything to the Boss (094, 118).",
+  "Youko met Yuka at this university recently (103)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "018",
+   "resolved_subject": "Youko about Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おじさん = middle-aged man (not an uncle)",
+   "subtext": "Miki hasn't spotted him; Youko lets it go."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "the middle-aged man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Seems to dodge the guard (守衛); that is what makes him suspicious."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He draws her eye only because he does not fit the place."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone near the gate, clearly not a student."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite, eager",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wants to solve the PCD mystery; PCD stays unexplained."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite-casual, relieved",
+   "register_shift": null,
+   "idiom_or_pun": "バレなかった = weren't found out",
+   "subtext": "They are outsiders on campus; no one stopped them."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "コソコソ = sneaking about",
+   "subtext": "Trails off: they did nothing wrong, though it still felt a bit sneaky."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even after reading that many books we only got a few basics.'"
+  },
+  {
+   "line_id": "129",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her job makes her suspicious of strangers; she calls it a bad habit."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "危険物 = dangerous object",
+   "subtext": "Half-joking worst case."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "色眼鏡で見る = view through tinted glasses (prejudice)",
+   "subtext": "Scolding herself for judging by appearances."
+  },
+  {
+   "line_id": "174",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My feet stop when something nags at me': habit, so present tense is fine."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

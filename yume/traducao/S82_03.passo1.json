@@ -1,0 +1,84 @@
+{
+ "summary": "Ten-question quiz on Saburo Jinguji himself, then a score message by band and, on a perfect score, a new password, SPRC.",
+ "tone_profile": "Friendly, plain quizmaster; light teasing for low scores, congratulation for a perfect one.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "cheerful",
+   "pacing_hint": "intro and rules"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "063",
+   "mood": "light, plain",
+   "pacing_hint": "ten questions, four options each"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "089",
+   "mood": "teasing, then congratulatory",
+   "pacing_hint": "score band messages 0-10"
+  },
+  {
+   "start_line_id": "090",
+   "end_line_id": "092",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "The quiz has 10 questions; boxes 003-004 repeat S82_02/004-005.",
+  "Facts: Q1 (005): Jinguji's birthday: Feb 6, 11, 14, 24. | Q2 (011): his favorite drink: beer, bourbon, sake, brandy. | Q3 (017): where he trained as a detective: Brooklyn, New York, Washington, Los Angeles. | Q4 (023): the agency's location: Kayabacho, Hyakunincho, Ningyocho, Kabukicho. | Q5 (029): his car: Mini Moke, Gemini, Mini Cooper, Minica. | Q6 (035): his favorite coffee: espresso, cafe au lait, American (アメリカン, weak drip), cappuccino. | Q7 (041): the name of Jinguji's grandfather, also a detective: Shuutarou, Haruhiko, Kyousuke, Yasuaki. (Haruhiko is his father's name in S81_00.) | Q8 (047): what he always carries: address book, necktie, clock, notebook (手帳 = notebook). | Q9 (053): his height: 159, 169, 179, 189 cm. | Q10 (059): how many older brothers does he have: one to four.",
+  "Score messages: 0 to 3: sorry, you still don't know Jinguji; 4 to 6: 'hmm, N points'; get to know Jinguji better; 7 and 8: so close to all correct, keep at it; 9: one away, try again; 10: congratulations, new password SPRC as a reward.",
+  "Password for a perfect score: SPRC (four letters, bare)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "066",
+   "resolved_subject": "the quizmaster",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あなたの得点は…… = drumroll",
+   "subtext": null
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "the quizmaster",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まだまだ = 'not nearly yet'; ねぇ = a soft teasing tail",
+   "subtext": null
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "the quizmaster",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うーん = 'hmm'",
+   "subtext": "the score number is spelled in the line, not a {v}"
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "the quizmaster",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "全問正解、１０点満点 = all correct, ten out of ten"
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "password alone in 『』: SPRC"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

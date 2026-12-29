@@ -1,0 +1,44 @@
+{
+ "summary": "Yasukuni Street: Masataka's call from Austria and the traffic; the road, shops and the smoke.",
+ "tone_profile": "Dry noir, idle.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "tense",
+   "pacing_hint": "same call as the other phone scenes"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0094",
+   "mood": "idle",
+   "pacing_hint": "smoking asides; roadside description"
+  }
+ ],
+ "invariants": [
+  "Same phone call as the other call scenes: Masataka rings from Austria; Shouka has woken and says the man who pushed her gave a name (the katakana ニラサキユウイチ); Jinguji doubts it; at dusk he finds Nirasaki at Hanazono Shrine. Keep 'Nirasaki' with nothing that decides if the two are one man.",
+  "Jinguji says the shops here are close to his office and he uses them a lot.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A wry self-aware remark: drivers hate walkers and walkers hate drivers"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自己中心 = self-centered",
+   "subtext": "Mild self-mockery"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

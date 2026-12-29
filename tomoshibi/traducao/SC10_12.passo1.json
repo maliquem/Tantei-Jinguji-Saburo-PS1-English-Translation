@@ -1,0 +1,136 @@
+{
+ "summary": "The market wagon in the New Town square. Jinguji talks with the stall keeper, a rustic villager who sells village-made jam, liqueur, flour, honey and cheese. After the talk Jinguji works out that Iwatani and a woman went toward Beirtas, the village at the foot of the southern mountain. He decides to wait until everyone is back at the inn and set off tonight. Non-linear hub.",
+ "tone_profile": "Dry, alert Jinguji; the stall keeper is folksy, talkative, warm and blunt, countryman speech with no phonetic spelling. Smoke lines wry; the final thinking lines quicken then rein in.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "light, social",
+   "pacing_hint": "approach the wagon, greeting"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0023",
+   "mood": "wry",
+   "pacing_hint": "smoke lines, including a free pack of Marlboro"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0035",
+   "mood": "neutral",
+   "pacing_hint": "inventory"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0041",
+   "mood": "tense, resolving",
+   "pacing_hint": "deduction: Beirtas; decision to wait for the others"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0075",
+   "mood": "friendly, chatty",
+   "pacing_hint": "wagon, wares and keeper talk; leaving"
+  }
+ ],
+ "invariants": [
+  "Direction found: a Japanese-looking man with a woman went toward Beirtas, a village at the foot of the mountains south of Innsbruck. Jinguji could catch up if he went now, but will not leave Masataka and the others: he sets off tonight when all are back at the inn.",
+  "The stall keeper sells village-made goods (flour, jam, honey, cheese, liqueur); his own family makes the jam and the liqueur; best seller is fresh cheese. He is at the market as the village's representative. His village is NOT named in his lines.",
+  "In the cigarette branch the keeper gives Jinguji a pack of Marlboro (his own) for free: 'keep it'. Jinguji cannot ask twice (second branch).",
+  "The wagon carries the logo PEOF (password for the bonus menu, in color {c2}): copy it letter by letter. Jinguji judges it unimportant.",
+  "The keeper recognizes Jinguji on the second visit ('you came again')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "stall keeper",
+   "addressee": "Jinguji",
+   "register_level": "friendly rustic, 兄ちゃん",
+   "register_shift": null,
+   "idiom_or_pun": "兄ちゃん = familiar 'young man / buddy', not literally brother",
+   "subtext": "'Again' marks a return visit"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "stall keeper",
+   "addressee": "Jinguji",
+   "register_level": "rustic, generous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cigarettes are not for sale; he offers his own pack as a gift"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言ってはみるもんだな = it pays to ask (wry)",
+   "subtext": null
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "the stall keeper or a witness (unstated)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The text gives only 'a Japanese man who looked like Iwatani had a woman with him'; keep 'looked like' (らしき)"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd like to say go now…' = he wants to but cannot; he is reining himself in"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "たいした事ではないだろう = dismisses the PEOF logo",
+   "subtext": "Dry irony: a hidden password treated as nothing"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "stall keeper",
+   "addressee": "Jinguji",
+   "register_level": "rustic, disappointed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild guilt trip: 'you didn't look at my goods after all?'"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "stall keeper",
+   "addressee": "Jinguji",
+   "register_level": "rustic, grumbling but kind",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ねぇなぁ = 'oh well'; never 'It can't be helped'",
+   "subtext": "He deflates when Jinguji is not a customer, but still answers"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "stall keeper",
+   "addressee": "Jinguji",
+   "register_level": "rustic",
+   "register_shift": null,
+   "idiom_or_pun": "細々ーと = scraping by, small-scale",
+   "subtext": "Do not name the village; he talks about it with love"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自然食品などとは縁のない食生活 = a diet that has nothing to do with natural food",
+   "subtext": "Self-mocking: he eats badly, yet this looks good"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

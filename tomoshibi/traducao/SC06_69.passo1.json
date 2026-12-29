@@ -1,0 +1,272 @@
+{
+ "summary": "In the reception room. Smoking lines branch on what has been said so far. Jinguji either hears Miyoshi's forensics on the new-model handgun (accurate, weaker punch, Eastern European parts, titanium grip, baked finish, Tokarev-like) and realizes the gun in Nirasaki's room was this type, or asks Kumano to trace the taxi (Joutou Taxi No. 3231, picked up a man on Yasukuni Street in May), or hears the result: Asami Wharf. Then he thinks it over and decides to check the wharf. Menus and room descriptions follow.",
+ "tone_profile": "Investigative, steady. Miyoshi: bright, nerdy enthusiasm; Kumano: fatherly, brisk; Jinguji dry and thoughtful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "settled",
+   "pacing_hint": "entering the reception room, who is across from him"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0066",
+   "mood": "wry, focused",
+   "pacing_hint": "smoking lines that recap the case thread he is on"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0090",
+   "mood": "neutral",
+   "pacing_hint": "notebook and item menus (salted kelp)"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0103",
+   "mood": "pensive",
+   "pacing_hint": "Jinguji sorts out his reasoning about Nirasaki, guns and the port"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0128",
+   "mood": "neutral",
+   "pacing_hint": "save, room, poster, exit menus"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0171",
+   "mood": "eager, technical",
+   "pacing_hint": "Miyoshi explains the new-model handgun"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0194",
+   "mood": "light",
+   "pacing_hint": "goodbyes with Miyoshi; the Dalai Lama joke"
+  },
+  {
+   "start_line_id": "0195",
+   "end_line_id": "0235",
+   "mood": "warm, hurried",
+   "pacing_hint": "Kumano: result of the taxi trace or the request for it"
+  },
+  {
+   "start_line_id": "0236",
+   "end_line_id": "0249",
+   "mood": "businesslike",
+   "pacing_hint": "Jinguji gives Kumano the taxi details"
+  }
+ ],
+ "invariants": [
+  "'The gun found in Nirasaki's place' (0019, 0049) is the same as the new-model gun Miyoshi describes; 0161 confirms it. Do not add that Nirasaki is a smuggler: Jinguji only says he may be dealing guns (0096).",
+  "Gun facts (Miyoshi): three seized from a gang office in Ikebukuro; type differs from earlier seizures so they went to Forensics; very accurate, somewhat lower destructive power, useful for close-range sniping; uses many Eastern European parts, probably an Eastern European gun; grip is titanium with a baked-on finish giving a distinct gloss; titanium lowers the center of gravity so shooting is steadier and more accurate; otherwise resembles the Tokarev somewhat.",
+  "Smuggling reasoning: Eastern European guns means brokers bring them from Europe (0166); Miyoshi says yakuza routinely carry guns now (0167).",
+  "The Kanto Meiji-gumi bans guns (0094); Nirasaki had one at home, so he must have sourced it himself; the port could be where the smuggling happens (0098). No proven link between Nirasaki and the Fulkians yet (0101).",
+  "Taxi: Joutou Taxi number 3231; picked up a man (Nirasaki) on Yasukuni Street the night of May {v}; model unknown. Kumano can answer 'tomorrow or later'; he will use his own network, not officially; Jinguji promises to explain once it is clear.",
+  "The result: during the stated time the taxi went to Asami Wharf in Tokyo Bay; {c1}Asami Wharf{c0} is colored in 0202, keep the marks.",
+  "0188-0233 Kumano and Miyoshi swap in and out: Miyoshi has more details for Jinguji, so Kumano leaves to fetch her; Miyoshi (not Kumano) stays for the second gun talk.",
+  "0191-0194: Miyoshi's Dalai Lama figure request is a deadpan gag; Jinguji's last box is silent disbelief.",
+  "Item: Salted Kelp, fancy kelp from behind Mitsukoshi, from a famous tsukudani shop (Tsukudaniya), good as a gift. Poster slogan: 'I Am Here for Everyone'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyoshi is about to report on the gun; he wants the details before anything else"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず: no 'For now'; he means 'at least'",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the Meiji-gumi's gun ban is why he suspects Nirasaki is going it alone"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'if' Nirasaki is trading in guns: a hypothesis, not a fact"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no solid link between Nirasaki and the Fulkians yet, so the port visit could be a dead end"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'please come this way' = invitation into the reception room; no 'for now'"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he shows he follows her jargon by tying titanium to golf clubs and watches"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "焼き付け: a baked-on/burned-on finish, not a color",
+   "subtext": "gives the gun a distinctive sheen, a physical clue"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'brokers or the like' = vague; keep it loose"
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あそこ is a vague 'that place' he means to ask about (Function, the Fulkian's club); keep it vague"
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Miyoshi (on the phone)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "voice tag only: she walks to the door to phone"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "light, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she was in turn summoned on that call (by Kumano or her department); that is why she leaves"
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Mr. Jinguji's 'someday' and ghosts: neither has ever been seen' (the usual Japanese saying about ghosts)",
+   "subtext": "she knows he never pays up; teasing, not hostile"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he plays along though he doesn't expect to go to Tibet"
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "silent disbelief: is there even such a thing? Keep the long ellipsis beats"
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "gruff-familiar; 'ワシ'/'言っとった' old man's dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the taxi's destination, in colored text"
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'will it help?' with a modest smile; he doesn't know what the lead is"
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the speaker tag says Kumano but 0227-0229 are narration and thought, in the past tense, not Kumano's speech"
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma leaves at a trot; the following lines are his thoughts about Miyoshi's call"
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "polite, a little out of breath",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "voice-off tag; she steps in"
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "firm, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he will bend the rules but not openly"
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "{v} is a number placeholder: the day of the month; keep the mark"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,41 @@
+{
+ "summary": "Failure messages in the drama club case, one per wrong deduction step. The host is shocked and scolds the player, pointing back to the key facts (the situation, who could enter, the day-before events), and admits he hoped the player would get the two-way choice and the final pick right.",
+ "tone_profile": "Casebook host voice (Jinguji): casual, confident, speaks to the player as 'you' (君). Short lines, quiz-show swagger, no melodrama. Exclamatory, a bit theatrical.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "015",
+   "mood": "shocked, scolding",
+   "pacing_hint": "one pair of lines per failure case"
+  }
+ ],
+ "invariants": [
+  "Case 0-2: 'everything starts here, grasp the situation firmly'.",
+  "Case 3: 'look closely, it is not hard at all'.",
+  "Case 4: if no entry other than the door is possible, work out the conditions for who could enter.",
+  "Case 5: the host says he wanted the player to get the two-way choice right.",
+  "Case 6: if you grasp the previous day's events the answer is simple.",
+  "Case 7: the host wanted the final answer in one go."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "な……！！ = stunned; ぐ/む variants are the same kind of grunt"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "２択 = fifty-fifty pick (Saitou or Shinohara)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

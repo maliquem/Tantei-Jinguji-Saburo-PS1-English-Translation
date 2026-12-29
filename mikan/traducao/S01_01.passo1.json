@@ -1,0 +1,48 @@
+{
+ "summary": "An unnamed man talks to his dog as he takes it on its morning walk, promising to go a bit farther than usual.",
+ "tone_profile": "Casual, mildly grumbling but fond; ordinary salaryman talking to a pet. Light, ordinary opening before the horror.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "relaxed, affectionate, slightly put-upon",
+   "pacing_hint": "quick, chatty, one-sided"
+  }
+ ],
+ "invariants": [
+  "Narrator is an unnamed man (俺) walking his dog; he is NOT Jinguji, Yono or any named character. No names, no addressee other than the dog.",
+  "Every box is one man speaking to the dog; each opens a quote that stays open across boxes (no closing quote until the last box that closes).",
+  "He decides to take the dog farther than the usual route today.",
+  "Box 005 is the fullwidth digit string 01234, a filler/placeholder, not dialogue: keep it as bare digits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the dog is pulling/hurrying him",
+   "addressee": "the dog",
+   "register_level": "casual masculine",
+   "register_shift": null,
+   "idiom_or_pun": "せかすな = don't rush me",
+   "subtext": "mock complaint, clearly enjoys it"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "I (the man)",
+   "addressee": "the dog",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I take you out all the time, don't I?' said as a gentle scold"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "I",
+   "addressee": "the dog",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "giving in; 'a bit farther today' sets up the walk to the discovery in S01_03"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

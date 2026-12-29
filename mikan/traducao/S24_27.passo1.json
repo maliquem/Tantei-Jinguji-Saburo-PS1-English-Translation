@@ -1,0 +1,39 @@
+{
+ "summary": "Jinguji arrives at Toua General Hospital with Kumano, who has been briefed. He is certain who killed Gotou and framed Yono, and swears to make everyone responsible pay.",
+ "tone_profile": "Cold, determined narration; short, firm sentences. Jinguji's private resolve.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "resolute, hard-edged",
+   "pacing_hint": "slow, deliberate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; he visits Toua General Hospital.",
+  "Kumano is beside him and has been told what Jinguji has worked out.",
+  "The killer is not named here: refer to 'he'/'the one' without naming him; the identity comes out in the next scenes.",
+  "Box 004 is the filler '01234': ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the culprit (unnamed)",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "己の身を守ったつもり = thinking he had protected himself",
+   "subtext": "The culprit thought killing Gotou and framing Yono would save him; keep him unnamed."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Everyone who did wrong in this chain of events (the whole conspiracy, not just one person)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "Forensics lab. Jinguji asks Miyoshi, a bright, odd forensics officer, to clean up the noisy answering-machine tape privately; she hesitates, senses it is personal, agrees for the price of a meal, and promises results by evening, sooner if possible.",
+ "tone_profile": "Warm, dry, a little comic; Miyoshi bright and chatty, Jinguji earnest.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "034",
+   "mood": "arrival, observing the lab",
+   "pacing_hint": "normal"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "059",
+   "mood": "awkward request, then agreement",
+   "pacing_hint": "quick dialogue"
+  },
+  {
+   "start_line_id": "060",
+   "end_line_id": "116",
+   "mood": "items, tape handoff, parting",
+   "pacing_hint": "normal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The job is a private favour, not a police request; Miyoshi's price is a meal.",
+  "Results are due this evening (056); she will call the office if sooner (057).",
+  "She is to make the voices in the conversation part of the tape clear (103).",
+  "No smoking in the lab."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Miyoshi, off-screen, busy",
+   "addressee": "Jinguji",
+   "register_level": "polite, bubbly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "bright",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reels off lab jobs (blood test, handwriting analysis) as her idea of small talk."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "訳あり = there's a story behind it",
+   "subtext": "She reads that this is personal and agrees without prying."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This is a tape for an answering machine?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

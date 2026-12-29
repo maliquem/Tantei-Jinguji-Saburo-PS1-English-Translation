@@ -1,0 +1,62 @@
+{
+ "summary": "Night. Jinguji follows Yuka through a lonely, open road toward the residential area. He watches her fear, checks behind him, and in one case finds an empty can reading SOQG.",
+ "tone_profile": "Jinguji: low, alert, sympathetic to Yuka, dry about cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "041",
+   "mood": "tense, quiet",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "073",
+   "mood": "procedural",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "100",
+   "mood": "wary, with a small clue (the can)",
+   "pacing_hint": "short, drawn out"
+  }
+ ],
+ "invariants": [
+  "Narrator: Jinguji. Night, dark, no stars, hardly any traffic; the road is open, so he too is easy to spot.",
+  "Yuka is frightened and keeps looking around.",
+  "The can reads SOQG (four letters, copy exactly). He does not know the brand; it means nothing for the case.",
+  "Phone is switched off while on the job.",
+  "No cigarettes / he lights one: both cases exist.",
+  "Memo case 2: in Youko's handwriting; he has already talked to the client and memorised the place, so it is no longer needed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "その逆もありき",
+   "subtext": "What helps him can also help the culprit; and the reverse."
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The letters read 'SOQG' on the can; keep them as is."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "清涼飲料水 = soft drink",
+   "subtext": "He guesses it is a soft drink brand."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

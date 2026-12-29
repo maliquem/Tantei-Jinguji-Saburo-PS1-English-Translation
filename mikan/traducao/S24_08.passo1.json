@@ -1,0 +1,111 @@
+{
+ "summary": "Jinguji steps into his private room off the office: desk, window, dartboard. Reflective mood: he loves this room but Yono is on his mind. Looking in the desk drawer he finds a Bar Kasumi discount coupon and has to decide whether to go for a drink despite lack of sleep.",
+ "tone_profile": "Quiet, domestic, self-mocking about smoking, books and whisky; lingering worry.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "014",
+   "mood": "relaxed, wry",
+   "pacing_hint": "slow, short boxes"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "034",
+   "mood": "wistful, then pulled back to the case",
+   "pacing_hint": "short reflective boxes; unfinished sentences"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "053",
+   "mood": "idle contentment, cigarette flavor",
+   "pacing_hint": "quiet repetition"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "068",
+   "mood": "tempted, then deciding",
+   "pacing_hint": "short exclamations; two branches"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), past tense. The room is his private room, off the agency office.",
+  "He has not slept since last night and slept little the day before (Imakura's death was reported); the desk drawer holds a Bar Kasumi discount coupon for regulars.",
+  "The choice 行く/行かない has two outcomes: one drink then back to the case, or not going out of loyalty to his friends and to Yono's case.",
+  "The cigarette boxes in the room are his own reserve cartons; branch boxes are not read in sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いじってる場合じゃない = no time to be fiddling with",
+   "subtext": "He had been toying with the pull tab; Yono is on his mind."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long silent pause (………………) before returning to the case."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ケリをつける = settle it once and for all",
+   "subtext": null
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Also covers a hint that this desk is a fine, expensive desk."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "お得意様に配る割引券 = coupon handed out to regular customers",
+   "subtext": "Bar Kasumi is Kasumi's bar; the coupon pulls at him."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "気が触れている = mad / out of one's mind",
+   "subtext": "Self-mockery: only a madman goes to a bar in this state."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "気になる = it nags at me",
+   "subtext": "One-line menu question."
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "仲間達に申しわけが立たない = couldn't face his friends",
+   "subtext": "'仲間達' = those who trust him (Yono, Youko, the regulars); ambiguous, keep general."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

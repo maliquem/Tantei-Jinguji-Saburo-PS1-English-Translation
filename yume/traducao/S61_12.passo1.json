@@ -1,0 +1,34 @@
+{
+ "summary": "Magazines and drawers: already ransacked; the disk is not here; Yuka's secret.",
+ "tone_profile": "Dry noir narration; short thoughts on what the intruder wanted; the three-ellipsis search beat; cases grow terse. Do not say who the intruder is.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "016",
+   "mood": "thinking",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Second visit to Yuka's room, now ransacked; Jinguji is looking for the MO disk the intruder was after (after Miki came home and the intruder fled).",
+  "Magazines lie as before. Drawers within reach were mostly searched; the intruder would not overlook one. What secret did Yuka Nagata have? Where is the MO disk?"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "the intruder",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "wry",
+   "idiom_or_pun": null,
+   "subtext": "If it were as easy as the earlier slip the intruder would have had no trouble."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

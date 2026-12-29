@@ -1,0 +1,61 @@
+{
+ "summary": "Narrator: Yono. Inside Soubunsha he searches Ikegami's desk, scrapbook and three drawers; the third drawer will not close and he finds a floppy in a hard case wedged at the back. Menu/inventory boxes are fixed.",
+ "tone_profile": "Yono: earnest, grieving, methodical.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "quiet, orienting",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "042",
+   "mood": "cluttered office, sorrow at the family photo",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "061",
+   "mood": "discovery",
+   "pacing_hint": "builds to the floppy"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono; his son is Mamoru and Ikegami loved to play with him.",
+  "The drawer is the third of three; it contains toys Ikegami bought for Mamoru.",
+  "The drawer will not go back in because something is jammed inside; the floppy in a hard case is caught on the right side at the back of the desk.",
+  "Ikegami's quoted rule (016) is his teaching: even a thorough investigation misses something; revisit the scene until satisfied.",
+  "Soubunsha writers each work alone; Yono cannot tell what others write about."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Ikegami (quoted)",
+   "addressee": "Yono",
+   "register_level": "maxim",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono recalls this as Ikegami's teaching; it's a quoted rule, not Yono's speech."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Ikegami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "池波正太郎 = real historical-fiction author (Shotaro Ikenami)",
+   "subtext": "Keep the author's name as a real person; paperbacks held by bookends."
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The drawer is crammed, so he removes the whole drawer to check it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

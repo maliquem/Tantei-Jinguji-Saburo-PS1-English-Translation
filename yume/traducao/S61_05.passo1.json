@@ -1,0 +1,41 @@
+{
+ "summary": "Stuffed animal (a joke at his own fondness) and the drawers (1st to 4th): ransacked, no MO disk.",
+ "tone_profile": "Dry noir narration; short thoughts on what the intruder wanted; the three-ellipsis search beat; cases grow terse. Do not say who the intruder is.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "016",
+   "mood": "uneasy",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "045",
+   "mood": "patient",
+   "pacing_hint": "search beats and short comments"
+  }
+ ],
+ "invariants": [
+  "Second visit to Yuka's room, now ransacked; Jinguji is looking for the MO disk the intruder was after (after Miki came home and the intruder fled).",
+  "Drawer choices: 1st to 4th. The intruder has not found the disk, so it is hardly strange it is not in obvious places.",
+  "Following the ransacked traces gets nowhere (030)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "self-mocking",
+   "idiom_or_pun": null,
+   "subtext": "'Have I taken a liking to this thing?' about the stuffed animal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

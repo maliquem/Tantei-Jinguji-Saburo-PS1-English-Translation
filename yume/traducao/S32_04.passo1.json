@@ -1,0 +1,48 @@
+{
+ "summary": "Kabukicho by day. Jinguji watches the daytime signs and crowd, reminds himself he has little time left, smokes, thinks, waits for results.",
+ "tone_profile": "Dry noir; day-lit Kabukicho, affectionate and melancholy.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "contemplative, a little tense",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "043",
+   "mood": "smoking, steady resolve",
+   "pacing_hint": "normal"
+  },
+  {
+   "start_line_id": "044",
+   "end_line_id": "101",
+   "mood": "items and destination choices",
+   "pacing_hint": "normal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Time left to save Youko is short (008). Tape analysis still pending."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "this area (Kabukicho)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The latter' = a place that comes alive at night."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can live in Shinjuku until the noise starts to grate on him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

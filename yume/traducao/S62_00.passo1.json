@@ -1,0 +1,44 @@
+{
+ "summary": "TV, lamp and VCR in the apartment: ordinary; the VCR's dark display was because the breaker had tripped; but who would leave it tripped?",
+ "tone_profile": "Dry noir narration; plain observation of a lived-in bachelor flat; short sentences; the deduction clues (heater, air conditioner, breaker, window condensation) are given flat, with no solution stated.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "neutral",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "019",
+   "mood": "puzzled",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Scene is Gorou Kawashima's apartment; Jinguji is there with police permission (Kuma): do not touch closets or doors/fusuma; no touching until scene inspection ends. Kawashima died here in the staged murder-suicide.",
+  "The lamp has a thin layer of dust, little used recently. The VCR has two decks stacked; the TV and VCR are heavily used.",
+  "The VCR display was dark earlier because the breaker was down; but with a TV and VCR used so often, would anyone leave the breaker down?"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "男の一人暮らし: a man living alone",
+   "subtext": null
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こいつ: the VCR",
+   "subtext": "The display was blank when he entered (earlier) because of the breaker."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

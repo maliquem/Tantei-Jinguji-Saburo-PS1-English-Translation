@@ -1,0 +1,78 @@
+{
+ "summary": "Youko, furious and almost tearful that the player blew the final answer, delivers three Rocket Punches, pants, and sends them back to retry.",
+ "tone_profile": "Comic fury: a gentle woman dropping her manners, then catching her breath and her composure.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "exasperated, scolding",
+   "pacing_hint": "slow-burn disbelief, leading to the threat"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0007",
+   "mood": "explosive, comic",
+   "pacing_hint": "three punches, each louder than the last"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0010",
+   "mood": "winded, recovering",
+   "pacing_hint": "pant, then a firm order"
+  }
+ ],
+ "invariants": [
+  "This is the punishment for a wrong answer at the LAST step ('ここまで来て' = after coming this far). SC19_08 was the warning.",
+  "Youko suspects the player got it wrong ON PURPOSE (わざと). It is a playful accusation, not a real insult.",
+  "Three punch shouts, escalating; the third is garbled (ロクェットプァーンチ). Suggested: 'Rocket Punch!' / 'ROCKET PUNCH!!' / 'RAAWCKET PUUUNCH!!!!' (readable ASCII).",
+  "Closing order: never make this mistake again; if understood, come back and try again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle accusation: you did it on purpose, didn't you."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "feminine plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Talking to herself, certain; the 'わ' ending is soft feminine speech."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'いけない人' = a naughty one (affectionate scolding)."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "lead-in to the punch",
+   "subtext": "'For people like that…!!' trails into the attack."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "出直す = start over / come back and retry, said once she is calm again."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

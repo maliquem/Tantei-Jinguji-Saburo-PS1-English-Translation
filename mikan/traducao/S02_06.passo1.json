@@ -1,0 +1,60 @@
+{
+ "summary": "Yono spent the day preparing to go home, but Somchai's and the chief's behavior keeps him awake; he decides to take a walk in the night air.",
+ "tone_profile": "Restless, uneasy; Yono's reflective voice at night.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "restless, uneasy",
+   "pacing_hint": "slow, reflective"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "019",
+   "mood": "sleepless",
+   "pacing_hint": "short boxes, menu and notebook"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "031",
+   "mood": "nostalgic, uneasy",
+   "pacing_hint": "repeats S02_05's look-at text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), first person; same room as S02_05, same night as the walk that follows.",
+  "He cannot sleep because of the chief's last word, the demon (魔物), plus the forbidden mountain path (011).",
+  "He spent the whole day preparing to go home; he misses his family.",
+  "Keep 魔物 = 'demon' (quoted with 『』 in 010 and 「」 in 011: just quotation marks around the word)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he could not press them further, so he returned with the question unanswered"
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can't sleep… demon?': the question mark is the thought"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "the chief (said and left behind)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "言い残した = said as he left",
+   "subtext": "the chief's parting line, S02_04/036"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

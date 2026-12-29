@@ -1,0 +1,73 @@
+{
+ "SC13_00/0165": {
+  "antes": "- At {m}Function{/m}, {m}David{/m}'s phone call /   Can make out what sounds like “harbor” /   and the Japanese word “Asami” /   {m}Asami Wharf{/m}?",
+  "fix": "- At {m}Function{/m}, {m}David{/m}'s phone call /   Can make out what sounds like “port” /   and the Japanese word “Asami” /   {m}Asami Wharf{/m}?",
+  "motivo": "Notebook must use the scene's words: JP 港 is “port” in SC14_37/0003 and 0031; notebook says “harbor”.",
+  "certeza": "alta"
+ },
+ "SC13_00/0146": {
+  "antes": "- Searched {m}Shouka{/m}'s room /   What was in it: /   - Adapter plug pack for Europe, the Middle /     East, Asia, Central and South America /   - Trash from a voltage converter for /     Africa, Europe and the Middle East",
+  "fix": "- Searched {m}Shouka{/m}'s room /   What was in it: /   - Adapter plug pack for Europe, the Middle /     East, Asia, Latin America /   - Trash from a voltage converter for /     Africa, Europe and the Middle East",
+  "motivo": "JP 中南米 is “Latin America” in SC14_30/0030 and SC17_02/0020; notebook says “Central and South America” (notebook repeats the scene's words).",
+  "certeza": "alta"
+ },
+ "SC13_00/0128": {
+  "antes": "  - Admits attacking {m}Masataka{/m} /   - The attack was on {m}Nirasaki{/m}'s orders /   - Was told “make sure he dies” /   Why would {m}Nirasaki{/m} go after {m}Masataka{/m}?",
+  "fix": "  - Admits attacking {m}Masataka{/m} /   - Attack was on {m}Nirasaki{/m}'s orders /   - Was told “Make sure you kill him” /   Why would {m}Nirasaki{/m} target {m}Masataka{/m}?",
+  "motivo": "JP 「確実に殺せ」 is quoted as “Make sure you kill him” in SC14_24/0017, SC14_25/0020, SC15_19/0046 and SC05_00/0234; notebook paraphrases.",
+  "certeza": "alta"
+ },
+ "SC10_10/0140": {
+  "antes": "And just like that they were gone in a gust, and I was left alone in the inn's lobby…",
+  "fix": "And just like that they were gone in a gust, and I was left alone in the hotel's lobby…",
+  "motivo": "JP 宿 is Hotel Maximilian (called hotel/Maximilian everywhere else); “inn” clashes with the four-star hotel and with Ogino Inn (荻野旅館).",
+  "certeza": "media"
+ },
+ "SC10_12/0041": {
+  "antes": "Tonight, when everyone was back at the inn, we'd set out again.",
+  "fix": "Tonight, when everyone was back at the hotel, we'd set out again.",
+  "motivo": "Same as SC10_10/0140: JP 宿 = Hotel Maximilian, rendered “hotel” everywhere else in the Innsbruck scenes.",
+  "certeza": "media"
+ },
+ "SC14_28/0004": {
+  "antes": "That was two or three years ago. Maybe Nirasaki was just young. /  / He's now one of the Three of the Meiji-gumi, officer material in a gang that bans guns. His interest must be long dead.",
+  "fix": "That was two or three years ago. Maybe he was just young. /  / He's now one of the Three of the Meiji-gumi, executive material in a gang that bans guns. His interest must be long dead.",
+  "motivo": "JP 幹部候補 appears 3 times with 3 renderings (officer material / officer candidate / executive material, SC17_13/0052). One form: “executive material”.",
+  "certeza": "media"
+ },
+ "SC14_45/0010": {
+  "antes": "What linked Nirasaki and Iwatani? A yakuza officer candidate, a trading-company elite… nothing in common.",
+  "fix": "What linked Nirasaki and Iwatani? Yakuza executive material, a trading-company elite… nothing in common.",
+  "motivo": "JP 幹部候補 = same term as SC14_28/0004 and SC17_13/0052; unify as “executive material”.",
+  "certeza": "media"
+ },
+ "SC20_32/0001": {
+  "antes": "{c2}Name{c0} Alfred Bauer / {c2}Occupation{c0} Federal Police Smuggling Officer",
+  "fix": "{c2}Name{c0} Alfred Bauer / {c2}Occupation{c0} Federal Police Customs Investigator",
+  "motivo": "JP 連邦警察密輸取締官; glossary fixes 密輸取締官 as “customs investigator” (Alfred) and SC09_46/0001, SC09_49/0117 use “customs investigator”.",
+  "certeza": "media"
+ },
+ "SC20_11/0015": {
+  "antes": "Twenty-seven years a Meiji-gumi veteran, he has seen countless gang wars and served about six years in all.",
+  "fix": "Twenty-seven years a Meiji-gumi veteran: countless gang wars, and about six years in prison in all.",
+  "motivo": "JP のべにして六年は服役している = six years in prison in total; “served about six years” does not say what he served.",
+  "certeza": "alta"
+ },
+ "SC20_22/0020": {
+  "antes": "His one hobby is betting at Shinjuku WINS on holiday workdays, and he jumps in the moment racing comes up.",
+  "fix": "His one hobby is betting at Shinjuku WINS when he works holidays, and he jumps in the moment racing comes up.",
+  "motivo": "JP 休日出勤時に新宿ウインズへ寄り馬券を買う: he stops by when working on a holiday; “holiday workdays” is unclear.",
+  "certeza": "media"
+ },
+ "_duvidas": [
+  "SC13_00/0113 “Two and a half to three years ago” (JP 二年半〜三年前) sits under Kushiharu's testimony about the man loitering on the night of the attack; reads as a stray line, original as is.",
+  "SC20_30/0020-0024 Chinatsu: saw Nirasaki again at twenty, together two years, but ‘Age 25 (at death)’ (and SC20_30/0015). Contradiction already in the JP; kept.",
+  "SC20_33/0011 profile ‘Reinhard Wagner’ vs SC11_10/0004 ‘Dr. Reinhard’ (JP ラインハルト医師, given name). Faithful to JP; only change if the user wants ‘Dr. Wagner’.",
+  "Imaizumi: ‘executive’ (SC14_27/0050, JP 幹部) vs ‘Underboss’ (SC20_03/0009, JP 若頭). Different JP words, fine, but other parts should not call 幹部 ‘underboss’.",
+  "Marlboro: ‘a pack of Marlboro’ (10x) vs ‘a pack of Marlboros’ (5x: SC15_15/0191, 0227, SC15_17/0213, SC15_23/0191, 0194). Both correct; her call whether to unify.",
+  "220~240V (SC14_30/0029, tilde) vs “For 220-240V.” (SC17_05/0022, hyphen) for the same pack; SE type written “SE type” / “SE Type”. Cosmetic.",
+  "Alfred/Fred in narration mirrors JP (アルフレッド x4 in SC10-SC11, フレッド elsewhere); left as is.",
+  "SC20_15/ Kirishima: SC13_00/0216 ‘Kirishima, Mutsumi's neighbor’ and SC20_17/0012 Yuuko Kirishima (Rose Travel, travel goods) share a surname; check whether the story treats them as the same person.",
+  "Format note: the vozes_*.txt export collapses blank lines and indentation (SC14_28/0004, notebook SC13_00/*); the 'antes'/'fix' above use the real gametrans text (newline = ' / ', indentation kept)."
+ ]
+}

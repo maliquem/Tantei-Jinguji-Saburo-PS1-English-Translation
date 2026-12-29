@@ -1,0 +1,75 @@
+{
+ "summary": "Character files of Yuuki Murachi (Yuuwa Trading receptionist) and Kazuomi Serizawa (section chief).",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 1: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0020",
+   "mood": "neutral, informative",
+   "pacing_hint": "person 2: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0023",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Yuuki Murachi: 22, May 16, type A, Yuuwa Trading receptionist. Kazuomi Serizawa: 34, Apr 2, type A, chief of the Yuuwa Trading International Planning section.",
+  "Murachi: from Aichi; came to Tokyo at 18; new graduate this year; assigned to secretarial and training at reception, now left alone there; college cheerleader; friendly and brisk; saw Masataka trip and hit his head at the entrance on his first days; since then Masataka greets reception before going in and she looks forward to it; her feeling is faint and bittersweet, maybe not quite love; likes the cake buffet near the office but is dieting.",
+  "Serizawa: from Fukuoka; foreign languages university; joined Yuuwa Trading's Fukuoka branch, handled China trade, promoted to Tokyo HQ; section chief of the new International Planning marketing section from its founding; married his Fukuoka girlfriend on transfer, a 4-year-old son; good pay but overwork; strained marriage and a son not attached to him; only hobby: betting at Shinjuku WINS on holiday work days."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Murachi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "現場研修: on-the-job training"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Murachi (she saw Masataka)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Masataka was late, ran in and fell at the entrance on her first days"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Murachi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "淡く切ない。恋とはちょっと違うかな？: her own hesitant thought"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Serizawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿ウインズ: Shinjuku WINS, an off-track betting parlor; 馬券 = horse-race betting tickets",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,97 @@
+{
+ "summary": "Jinguji investigates outside the Times Square department store in Shinjuku. Smoking lines vary by whether he has cigarettes. Looking around/at the entrance shows a woman waiting angrily for a date who gives up and leaves, then a young man who sprints up too late; Jinguji deduces he overslept from excitement. Option to go inside.",
+ "tone_profile": "Dry noir narration, wry observation of passers-by, mild pity for the late young man.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "idle, wry",
+   "pacing_hint": "short smoking beats, one per branch"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0056",
+   "mood": "amused, sympathetic",
+   "pacing_hint": "small comic episode told in sequence: waiting woman, leaves, late man"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0061",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Branches are not read in sequence; the woman/man episode runs 0029-0034 (surroundings) or 0037-0056 (entrance), each in order.",
+  "The woman waited a long time and left angrily; the young man arrived late (0045-0056).",
+  "Jinguji infers: they are not yet a couple; the man was too excited to sleep, has dark circles, fell asleep, woke up late. This is deduction, not fact.",
+  "Vending machine cigarette price is 280 yen; he buys one pack of Marlboro (0002).",
+  "The store is a large department store (hyakkaten) called Times Square elsewhere; 0000 says Times Square is full of shoppers."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The vending machine is close but he decides not to smoke yet: he is not craving one that much."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "a customer who finished shopping",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "満俗 is a typo for 満足 (satisfied)",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry general remark about lovers' quarrels, prompted by the waiting woman; keep it general (present tense truth)."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wondering whether the person she waits for is her lover; question to himself."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "the young man",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji reads from the man's behavior that they are not lovers yet; speculation (どうやら)."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "the young man",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "時すでに遅し = too late, the damage is done",
+   "subtext": "Dry joke at the man's expense; sympathetic."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Result of choosing Go In: he heads into the store (past tense narration)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

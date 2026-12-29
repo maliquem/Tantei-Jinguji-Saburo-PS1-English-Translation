@@ -1,0 +1,54 @@
+{
+ "summary": "Narrator Yono, late at night at the Research Station, furious. He demands to see the person in charge; the receptionist is frightened and reaches for the phone to call a guard. The clerk from his earlier visit cuts the call and drags Yono into a lab-like room.",
+ "tone_profile": "Yono's controlled rage breaking out; short, clipped shouts. Narration tense, comic undertones in the receptionist's fear.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "angry, determined",
+   "pacing_hint": "short, clipped"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "025",
+   "mood": "explosive",
+   "pacing_hint": "shouting then abrupt interruption"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "Late hour; the receptionist is a man and is frightened by Yono; he picks up the phone to call a guard.",
+  "The clerk who dealt with Yono on his first visit hangs up the phone, then restrains Yono and takes him into a lab-like room.",
+  "Yono is not intimidated; he wants the person in charge of water tests."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if he must punch them out, he will find the truth."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Yono",
+   "addressee": "receptionist",
+   "register_level": "polite then forceful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off mid-sentence by the clerk grabbing him; continues in 011."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "the receptionist",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Too startled to speak."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

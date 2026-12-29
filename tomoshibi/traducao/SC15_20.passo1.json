@@ -1,0 +1,398 @@
+{
+ "summary": "Jinguji has caught Isozaki, the punk who chased Masataka, and interrogates him. Isozaki stonewalls, then admits the attack on Masataka in the Shinjuku Station restroom, says he was told to kill him for sure by a Meiji-gumi man acting on his own: Nirasaki. He idolizes Nirasaki and fears the Meiji-gumi. Menu: observe, press (attack, details, motive, who hired him, Nirasaki's motive, relation with Nirasaki, with the Meiji-gumi), threaten, provoke, smoke, end.",
+ "tone_profile": "Jinguji hard and clipped, rough (てめえ) when menacing, shaken at the end; Isozaki sullen, bluffing, whining, then talking fast once cornered.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "tense, cold",
+   "pacing_hint": "observation lines about how Isozaki holds up"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0097",
+   "mood": "hard, probing",
+   "pacing_hint": "confession in steps; the hit-order and Nirasaki's name land at 0057-0058"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0126",
+   "mood": "pressure",
+   "pacing_hint": "threaten and provoke options; Isozaki shifts"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0161",
+   "mood": "grim, internal",
+   "pacing_hint": "smoke lines; Jinguji's unease about Nirasaki"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0172",
+   "mood": "closing",
+   "pacing_hint": "release or not"
+  }
+ ],
+ "invariants": [
+  "Isozaki attacked Masataka Yagi with a knife in the Shinjuku Station restroom, tailing him from Shibuya; Masataka escaped and Isozaki chased him around Shinjuku and lost him.",
+  "Isozaki did not know Masataka and had no grudge: he was asked to do it. The order was not 'rough him up' but 'make sure you kill him'; he was given Masataka's photo.",
+  "The man who ordered it is a Meiji-gumi man acting entirely on his own, without the gumi's knowledge: Nirasaki (韮崎, kanji; the gumi's Nirasaki). Isozaki fears the gumi would punish both.",
+  "Isozaki is not a gumi member; he hangs around the gumi's offices; Nirasaki charmed him ('You're the only one who can do this') and he'd do anything for him. Isozaki does not know why Nirasaki wants Masataka dead.",
+  "Jinguji is stunned by the name Nirasaki; if freed, Isozaki is told to stay out of Shinjuku for a while and that Jinguji will see to his safety.",
+  "Isozaki's Meiji-gumi fear is out of proportion to ordinary fear of yakuza; Jinguji notes it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself, aimed at Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Let's hear what excuses you've got.'"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": "rough, casual (お前)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "八木正隆 given in full; 'the other day' at Shinjuku Station restroom."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": "street, sullen",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Denial."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腹をくくる = to set one's jaw, steel oneself",
+   "subtext": "He has decided to stonewall."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "おっさん = 'mister' / 'old man' (cheeky to a man of thirty)",
+   "subtext": null
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明治組に行く = 'take you to the Meiji-gumi'",
+   "subtext": "Threat; Isozaki panics (0027)."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He followed Masataka from Shibuya."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ミスる = botch it, mess up",
+   "subtext": null
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちょこまか = scurrying around",
+   "subtext": "Masataka ran too fast and slipped away."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not just attack: told to kill him for sure.'"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji repeats the quoted order in his head; keep as a quote of the order."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts to say Meiji-gumi, then corrects himself."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "独断 = acting on one's own authority, without the organization's approval",
+   "subtext": "One member asked him personally."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both the member and Isozaki would be in trouble if the gumi found out."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why would a gumi man target Masataka?"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shock: Jinguji knows this Nirasaki of the Meiji-gumi (kanji name)."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only given a photo and 'kill for sure'."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "聞ける訳がない = 'how could I ask?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Idolizes Nirasaki: cool, smart, handsome."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Isozaki quoting Nirasaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A quote inside Isozaki's quote: Nirasaki's flattering words."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブルっとする = to shiver, a thrill (awe), not fright",
+   "subtext": "He felt a rush when Nirasaki smiled at him."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You'd understand if you met him': Nirasaki's pull; do not explain."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hangs around the Kanto Meiji-gumi but is not a member."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Someone who looks like me, you mean?'"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Isozaki",
+   "addressee": null,
+   "register_level": "mock-plaintive",
+   "register_shift": null,
+   "idiom_or_pun": "濡れ衣 = being falsely accused",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why did you run when you noticed me?' = the chase that caught him."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": "menacing, rough (てめえ)",
+   "register_shift": "from casual お前 to rough てめえ on purpose",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Isozaki's cocky attitude grates on him."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チンピラふぜい = a small-time punk like you",
+   "subtext": "Reverse psychology."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Isozaki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not take the bait; sounds a bit sarcastic."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "敵 = the opponent",
+   "subtext": null
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "死んだ目 = dead eyes; ねめつける = to glare",
+   "subtext": null
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "罪状を認めてもらわん事には = until he admits to the charge",
+   "subtext": "Gruff negative 〜ん."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Isozaki's fear exceeds a normal fear of yakuza."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why would Nirasaki want Masataka?"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "血管が収縮する = he feels the blood vessels tighten",
+   "subtext": null
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "我知らず = without realizing it",
+   "subtext": "His hand shakes."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Isozaki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll see to it that you aren't in danger, but keep out of Shinjuku for a while.'"
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will not let him go yet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

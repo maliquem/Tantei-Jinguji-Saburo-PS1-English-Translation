@@ -1,0 +1,657 @@
+{
+ "summary": "Opening scene of the game. Jinguji (first-person narrator, 'ore') wakes up at his regular bar, Bar Kasumi, not recognizing it for a moment. Kasumi, the owner, greets him; he realizes he dozed off at the counter after a single drink the night before. Player can look at the cards, the room, the darts, Kasumi, and talk to her. Kasumi quietly hands him his Marlboros when his pack is empty. Gentle, unspoken attraction; he leaves for the office, owing her a favor she waves off with 'come again'. Optional blackjack and darts prompts, with Kasumi explaining the blackjack rules.",
+ "tone_profile": "Dry, tired, quiet noir narration; warm and unhurried with Kasumi. Light self-mockery (his vanity about her feelings, smoking). No melodrama; the intimacy is understated and left unsaid.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "disoriented waking, then calm recognition",
+   "pacing_hint": "slow; ellipses carry the grogginess; 000-001 are thoughts, no quotes"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "012",
+   "mood": "menu targets",
+   "pacing_hint": "single-line menu items; 008 and 012 are the same target (Kasumi)"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "017",
+   "mood": "wistful farewell, light and warm",
+   "pacing_hint": "013-014 one speech over two boxes; 016 is her gentle joke-forgiveness; 017 is a three-step exit sentence"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "027",
+   "mood": "casual invitation to play",
+   "pacing_hint": "short; ends on a choice prompt"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "031",
+   "mood": "quiet intimacy, small comic beat about the empty pack",
+   "pacing_hint": "dry; she acts without being asked"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "035",
+   "mood": "light",
+   "pacing_hint": "choice prompt, then a brief refusal"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "047",
+   "mood": "observational, fond of the place",
+   "pacing_hint": "look-at descriptions, one or two short boxes each"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "064",
+   "mood": "embarrassed, gentle, a little melancholy",
+   "pacing_hint": "talk branches, read in order within a branch; 060-061 end on silence"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "073",
+   "mood": "tender, self-deprecating",
+   "pacing_hint": "look-at-Kasumi branches; 071 undercuts 070 with a self-mocking shrug"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "081",
+   "mood": "polite instructional",
+   "pacing_hint": "075-080 is one speech over six boxes: opening quote in each box, close only in the last"
+  },
+  {
+   "start_line_id": "082",
+   "end_line_id": "087",
+   "mood": "smoking reflection, grateful and a bit guilty",
+   "pacing_hint": "two alternative branches, not sequential"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, first person ('ore'). Narration and thoughts carry no quotes; spoken lines do.",
+  "Setting: Bar Kasumi, a bar Jinguji frequents; Kasumi Amanuma is the owner (065). Her younger sister Manami is not there (041); no other customers (040).",
+  "The bar was started by the sisters' late parents; the two keep it going alone (042-043).",
+  "He fell asleep at the counter after only one mizuwari (whisky and water), and he says he drank here 'yesterday' (007). Not drunk, just worn out (069).",
+  "Kasumi was unable to go home because her customer was asleep (068).",
+  "Jinguji says business is slow lately, the opposite of busy (055); he stands up and thanks her for the hospitality (057).",
+  "Kasumi addresses him as Jinguji-san throughout (Mr. Jinguji). He calls her Kasumi (no honorific) in narration.",
+  "He leaves via the door into Shinjuku (017). Youko may already be at the office (063).",
+  "Kasumi keeps a stock of Marlboros for him and hands one over unprompted (029-031). 'Always smokes Marlboro.'",
+  "Blackjack rules as Kasumi states them: closest to 21 wins; face cards count 10; ace is 1 or 11; two cards dealt first, bet chips, flip; hit to draw, stand to stop; a tie goes to the dealer; spade A plus spade J is Blackjack and pays 5x.",
+  "Darts: five darts handed over (046). Blackjack and darts offers: 'play / don't play'; rules offer: 'don't listen / explain'.",
+  "Menu words: Kasumi (talk and look target), Cards (トランプ), the room (店内), Darts. Reuse names from other scenes.",
+  "The empty-pack beat (028) and the smoking lines (062, 082, 085) are Jinguji lighting a cigarette; keep the leitmotif plain, no extra jokes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Groggy, not a literal question to anyone; dots show confusion."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second beat of disorientation: 'where' repeated with growing alarm, 'どこだ' blunter than 000."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "Jinguji; the sight 'jumped into' his view",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Set up as unfamiliar scenery, immediately corrected in 003: it only looks strange from waking."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes the room; 見覚えがある = 'I have seen this place before'."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": "お目覚めですか = honorific 'are you awake'",
+   "subtext": "Soft, unsurprised: she has been watching him sleep."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yesterday I drank in this shop and fell asleep just like that.' Implies he slept overnight at the counter; do not add 'all night' explicitly beyond what 'yesterday' and 'woke up' give."
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same target as 012; keep the same word."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "トランプ = playing cards (Western deck), not 'trump'."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "店内 = inside the bar / the room; short Title-case target."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual-polite to a friend",
+   "register_shift": "casual, closing a farewell",
+   "idiom_or_pun": "おじゃました = 'I've imposed/stayed too long'",
+   "subtext": "Opens a speech continued in 014 (no closing quote at 013). 本当に = he really did overstay, light self-reproach."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "つぐない = make amends",
+   "subtext": "Promise to repay the debt of favor; ties to the series' 'owing a favor' motif. Kept light, not a heavy vow."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "許してあげます = 'I'll forgive you (for that)'",
+   "subtext": "Her price for forgiveness is simply that he return: she gently names the repayment, and it is a mild flirt/wish for him to come back."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three-step sentence: met her eyes, opened the door, stepped into Shinjuku. Final line of the 'leave' ending."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "眠気覚まし = something to wake you up",
+   "subtext": "A friendly offer, not an order."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ボケている = fuzzy/dazed",
+   "subtext": "Wry hesitation before the play/don't-play choice; one-line box."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite honorific",
+   "register_shift": null,
+   "idiom_or_pun": "おやりになります = honorific 'will you play'",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brief indecision before the choice; one-line box."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The empty pack is the series' running leitmotif (out of cigarettes). Deadpan, no fuss."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, brief",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'はい、どうぞ' = 'Here you go.' She has already noticed."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "Kasumi (the one who produced the cigarettes)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "何も言わずとも = without his saying a word",
+   "subtext": "She keeps a stock bought for him: 買い置き. Shows how well she knows him."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Of course' = she picked his brand correctly. Marlboro is the exact brand."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offer to explain rules; one-line box."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "choice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "聞かない = 'don't hear (the rules)'; 034 してもらう = 'have her do it'. Two opposed options, short."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not now' (今は), leaving the door open for later; same line as 047."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "the bar",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつもながらに = as always",
+   "subtext": "Kasumi's care for the place is implied by its tidiness."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "妹のまなみ = her younger sister Manami (the pronoun in the next line, 彼女達, covers both sisters)."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "the bar",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女達 = the two sisters; the parents are dead (亡くなった); the bar was theirs."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the sisters",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "けなげにも = admirably, bravely, in a touching way",
+   "subtext": "Quiet admiration, with sympathy; 'just the two of them'."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shows the player chose to play: he talks himself into it."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ダーツの矢 = the darts themselves, handed over. 046 then says five darts."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, bewildered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speech opens here; the second box (049 onward) is Kasumi's reply. Not a continued speech."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kasumi (speaking about Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "049-050 are one speech over two boxes: open quote in each, close only in 050. 'You looked very tired.'"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "Jinguji (fell asleep)",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "水割り = whisky and water",
+   "subtext": "He fell asleep after one drink: tiredness, not drinking. Face down on the counter."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "迷惑をかけた = caused trouble",
+   "subtext": "Short, brusque apology typical of him."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, reassuring",
+   "register_shift": null,
+   "idiom_or_pun": "気になさらないで = please don't worry (honorific)",
+   "subtext": null
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She guesses he is overworked; a way to explain why he slept."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, wry",
+   "register_shift": null,
+   "idiom_or_pun": "身体がなまっている = body gone soft/rusty from idleness",
+   "subtext": "'The opposite': he has too little work. Dry self-mockery; contrast with her assumption of 'busy'. 055 is one speech across three line-breaks, one box."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, polite thanks",
+   "register_shift": null,
+   "idiom_or_pun": "ごちそうさま = thanks for the meal/drinks (set phrase)",
+   "subtext": "Thanks for the hospitality and the drink; not a literal 'meal'."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "いらしてくださいね = please come again (honorific)",
+   "subtext": "Wish, not formality; she trails off at 'Jinguji-san……'."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そのうちな = 'sometime, one of these days'",
+   "subtext": "Noncommittal; he pauses (………) before answering, showing reluctance to promise."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "silence",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long silence: she has something to say and doesn't. Keep as a single pause, not a spoken word."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Kasumi (stares), Jinguji (finds no words)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mutual unspoken feeling; both stay silent. Neither can say it."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Jinguji (thinking of Youko)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko with the -kun he uses for his employee",
+   "subtext": "He addresses her by given name in narration, with a boss's -kun. Per the guide: bare name Youko."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "そろそろ戻るとするか = time to head back",
+   "subtext": null
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Jinguji (describing Kasumi)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She is also the owner of this bar, Kasumi Amanuma.' Introduces her by full name in the narration; do not use 'Miss' honorific."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "068",
+   "resolved_subject": "Kasumi / Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She could not go home while a customer was asleep: he realizes he kept her."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not drunk; it was tiredness."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "名残惜しそう = looking reluctant to part",
+   "subtext": "He thinks she doesn't want him to leave."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "self-deprecation",
+   "idiom_or_pun": "うぬぼれ = vanity, conceit",
+   "subtext": "He dismisses the thought as his own vanity, with a half-smile."
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "後ろ髪を引かれる = idiom: hard to leave, reluctant to go",
+   "subtext": "Translate by meaning, not the literal 'hair pulled from behind'."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Kasumi's charm",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'All the regulars agree' = a known fact about the bar. Keep dry."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Start of the game."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, explanatory",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "075-081 are one continuous speech: open in each, close only in 081. 'Whoever's hand is closer to 21 than the opponent wins.'"
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "親が勝ち = the dealer (parent) wins",
+   "subtext": "Rule: a tie is a loss for the player; Kasumi is the dealer, and says '私と神宮寺さん' (she and Jinguji)."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "役 = hand/combination; ５倍返し = pays back five times (bet times five)",
+   "subtext": "Spade A + spade J is Blackjack. Keep 'five times'."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Exhaling smoke while looking at her."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Jinguji (leaned on her)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "甘えてしまった = presumed on / took advantage of her kindness",
+   "subtext": "A little guilt, a little gratitude; he knows he leans on her."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "086 ends with a comma and runs into 087: one sentence over two boxes."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji (and brazen customers like him)",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "厚かましい客 = shameless/pushy customer",
+   "subtext": "Self-deprecating: he calls himself a brazen customer and is grateful she never complains."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

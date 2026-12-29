@@ -1,0 +1,105 @@
+{
+ "summary": "Jinguji takes over as host for a harder case: he recalls the morning Kumano came for help with the Shibata murder, where the obvious culprit, Izumi Yuuki, has an alibi built on a voice message left on the victim's answering machine.",
+ "tone_profile": "Cool, wry Jinguji with an old friend; Kumano genial and sheepish.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "proud, inviting",
+   "pacing_hint": "host intro to the player"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "friendly, brisk",
+   "pacing_hint": "flashback: Kumano arrives, asks help"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0029",
+   "mood": "puzzled, serious",
+   "pacing_hint": "the apparent perfect alibi"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0032",
+   "mood": "focused",
+   "pacing_hint": "turning to the scene"
+  }
+ ],
+ "invariants": [
+  "Boxes 0000-0002 are Jinguji speaking to the player: it seems they found the password (the case unlocks that way; likely the bonus-menu password built from the letters, but do not say so) and he rewards them with a much harder case.",
+  "0002 starts a flashback: a morning, Jinguji enjoying coffee Youko made; Kumano drops in unannounced and asks for help again; Jinguji agrees at once (nothing to refuse after so many times).",
+  "Case: the victim is Shibata. The woman Yuuki is obviously the culprit to the eye (ホシ = police slang for the perp), but the police cannot arrest her: she has a perfect alibi that she could not have killed him.",
+  "Her testimony was videotaped. The shop staff (karaoke and bowling) confirmed she told the truth.",
+  "A message in the victim's voice was left on his home answering machine at 3:10 p.m., so the police place the crime after that, when Yuuki was with other people.",
+  "No other real suspect; the alibi looks too neatly calculated and nags at Kumano, but he cannot find a crack. Hence he came to Jinguji.",
+  "Jinguji asks to hear the scene once more; Kumano agrees (leads into SC19_20)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Complimenting the player; 'パスワード' = password."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls him 君 (kun) here; bare 'Jinguji'."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'誰かと思えば熊さんじゃないか' = oh, it's you, Kuma."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふっ、今更断る理由もないだろう",
+   "subtext": "Dry laugh; no reason to say no at this point."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ホシ",
+   "subtext": "Cop slang for the perp."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'店員' = shop staff (at the karaoke and bowling places)."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'計算し尽くされたような' = the alibi looks worked out down to the last detail; that is what bothers him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

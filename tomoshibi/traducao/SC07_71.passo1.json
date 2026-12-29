@@ -1,0 +1,43 @@
+{
+ "summary": "Night in the park. Smoke shadows, quiet trees, a pleasant tactile moment touching a tree, and, in one branch, a groove carved in the bark that spells the colored word MYSM, which he reads as vandalism.",
+ "tone_profile": "Still, gentle, with a deadpan end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "hushed",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0049",
+   "mood": "gentle, then deadpan",
+   "pacing_hint": "a quiet pair of lines about the tree, then the carved word"
+  }
+ ],
+ "invariants": [
+  "0049: the carved word is the colored password MYSM ({c2}...{c0}). Copy letter by letter; never explain it. Jinguji treats it as vandalism (ひどい事をする奴).",
+  "He touches the bark, first cold then slightly warm (0045-0046); the carving is found only in a second touch branch (0047-0049)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "生命の息吹 = the breath of life",
+   "subtext": null
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "彫刻刀 (0048) = carving knife / gouge",
+   "subtext": "He does not understand the letters; the second sentence is about the cruelty to the tree."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

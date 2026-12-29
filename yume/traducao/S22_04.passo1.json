@@ -1,0 +1,37 @@
+{
+ "summary": "At dusk Miki finds herself outside her apartment building; the lit windows make her feel the emptiness of home without Yuka. She climbs the stairs, afraid she will collapse otherwise.",
+ "tone_profile": "Miki, lonely, tired.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "037",
+   "mood": "lonely",
+   "pacing_hint": "short thoughts"
+  }
+ ],
+ "invariants": [
+  "Narrator Miki; it is evening (dusk).",
+  "Her apartment is dark; no one is home (parents are at the hospital)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "マンション",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "面構え = face/look of the building",
+   "subtext": "seems like a devil's castle"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Miki",
+   "addressee": "Yuka",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "へたれる = to wilt/slump",
+   "subtext": "asks for permission to slump just for today"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,47 @@
+{
+ "summary": "Short reminiscence at Bar Kasumi. Kasumi sits on a stool beside Jinguji and recalls the day he first came in; he realizes it has been six years and chides himself for being sentimental.",
+ "tone_profile": "Soft, nostalgic, understated. Kasumi wistful and gentle; Jinguji's dry self-correction.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "nostalgic intimacy",
+   "pacing_hint": "slow, lingering pauses"
+  }
+ ],
+ "invariants": [
+  "Six years have passed since the day he first came to the bar (0006); matches SC05_12.",
+  "The two drank together that first day (0002).",
+  "Kasumi wonders how long moments like this can last (0004); keep it wistful and uncommitted."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That day...' trails off; it is the day he first came to the bar."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kasumi",
+   "addressee": "herself and Jinguji",
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quiet fear that this will not last; do not state a reason."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "柄にもなく = 'out of character'",
+   "subtext": "He teases himself for sentimentality."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

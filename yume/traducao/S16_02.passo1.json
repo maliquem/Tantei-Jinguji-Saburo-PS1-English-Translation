@@ -1,0 +1,59 @@
+{
+ "summary": "Jinguji stands in front of the agency building the morning of April 20, still tempted by the office, the bar and a smoke; menu to West Exit, Alta, Bar Kasumi, Go Inside.",
+ "tone_profile": "Dry, restless, humane; short self-scolding sentences.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "pausing, watchful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "047",
+   "mood": "nicotine-loop humour",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "139",
+   "mood": "inventory, then dithering",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, April 20 morning. Variants after Bar Kasumi: 005 returning from there; 109 'I'd just been in this place'.",
+  "He knows PCD is a drug: two men are on his mind, a man who used drugs at the university and a man who courted Yuka (003-004), unnamed.",
+  "Kasumi is the owner of Bar Kasumi; going to a bar this early is improper (100, 107)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "顔が利く = has some pull, is well known and gets favours; the ready ⇒ 'fairly well known' loses the pull.",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オフィス = the office buildings of the district, not his own agency (事務所).",
+   "subtext": null
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He goes back up only to fetch cigarettes in this variant (煙草を取りに戻る)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

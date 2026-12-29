@@ -1,0 +1,334 @@
+{
+ "summary": "Morning at the Jinguji Detective Agency during the three-day Suda search (days 1 to 3 as branches). Jinguji smokes and plans, then assigns Youko a task by day and by what he has learned so far, while Masataka clowns around, heads off to meet Shouka, and takes a phone call from his senior Iwatani. Also menu text for room/Youko/Masataka/front door/private room and one item (a letter from Sachiko).",
+ "tone_profile": "Light, dry office comedy: Masataka eager and tumbling, Youko warm and exact, Jinguji short and wry; investigation orders are plain and practical. Nothing sinister about Iwatani yet: he is only a kind senior colleague.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "calm, settling into the day",
+   "pacing_hint": "short narration; each branch is a different day or situation"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0098",
+   "mood": "restless, wry, planning",
+   "pacing_hint": "each smoke line opens a short private thought"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0137",
+   "mood": "neutral",
+   "pacing_hint": "item name and description"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0316",
+   "mood": "businesslike, trusting",
+   "pacing_hint": "Jinguji gives orders; Youko answers briefly"
+  },
+  {
+   "start_line_id": "0320",
+   "end_line_id": "0332",
+   "mood": "idle, observational",
+   "pacing_hint": "short descriptions"
+  },
+  {
+   "start_line_id": "0333",
+   "end_line_id": "0449",
+   "mood": "comic, affectionate",
+   "pacing_hint": "Masataka's quick patter, Youko laughing, Jinguji deadpan"
+  },
+  {
+   "start_line_id": "0451",
+   "end_line_id": "0462",
+   "mood": "neutral",
+   "pacing_hint": "menu confirmation lines"
+  }
+ ],
+ "invariants": [
+  "Directions are literal: 新宿駅より西側、南側 (west and south of Shinjuku Station) vs 東側、北側 (east and north). Do not swap.",
+  "Day counting: 0081 says two days remain (today and tomorrow); SC03_04 0066 says two days left counting today. Keep numbers as written.",
+  "Orders to Youko depend on what is known: Karasuhama's sighting of Sachiko as a hostess in Kabukicho (0155, 0160); Sachiko's address (Corpo Midori in Okubo) is a year old, so 'about a fifty-fifty chance' she still lives there (0190); Lily is Sachiko's former workplace, location only known as the East Exit (0242-0243); Carrozza opened where Lily used to be (0267, 0291); Matsuoka is Sachiko's ex-boyfriend (0278, 0282); the woman Shouka mentioned, 'Kaede', is really Mutsumi Ichikawa, who lives in Maison de Seagull in Nishi-Shinjuku (0262, 0265, 0276).",
+  "Yuzawa is Sachiko's landlady (大家); in the item 0137 she handed over the letter Sachiko wrote to her mother. Jinguji must pass it to the client, Suda.",
+  "Jinguji tells Youko to contact him if there is danger (0158, 0176, 0283, 0289); he trusts her to run the day on her own in the 'do as you see fit' branches.",
+  "Masataka's plan: meet Shouka at Hanazono Shrine (East Exit side) and then go to Shinjuku Central Park in Nishi-Shinjuku; Shouka lives in Shinjuku but has never been there. He mentions only 'Shouka' as the date, while the call he takes is from Iwatani.",
+  "Iwatani (Satoshi Iwatani) is Masataka's senior at his company; Masataka forgot to tell the office he was off, so Iwatani called. Present him as kind, dependable, and looking after Masataka. Nothing here may hint at his later role.",
+  "Masataka's injury is visibly conspicuous (0400); Jinguji keeps that thought to himself.",
+  "0316 is Jinguji's own line without quotes: he is speaking to himself.",
+  "Fixed series lines: I lit a cigarette; Save your progress up to here?; Yes / No. SRJJ is not in this block (see SC03_04).",
+  "Do not use 'It can't be helped' for 仕方のない in 0392; say the incorrigible-guy idea (e.g. he is hopeless)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is already preparing today's legwork, a sign she expects to be involved."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "私室 = Private Room (fixed); 顔を出した vs 戻った differ only by branch: coming back vs. looking in",
+   "subtext": "Each branch describes returning from the private room to the office."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is considering borrowing Youko's help because three days is short."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "polite-casual order to a trusted assistant",
+   "register_shift": "君 used with Youko",
+   "idiom_or_pun": "好きなように = however you see fit",
+   "subtext": "He gives her full freedom for the day."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "order",
+   "register_shift": null,
+   "idiom_or_pun": "重点的に = focus on",
+   "subtext": "West and south of the station are the branch's assigned areas."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "分担 = division of labor",
+   "subtext": "He must decide how to split the work with Youko."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Youko (will go)",
+   "addressee": "Youko",
+   "register_level": "order",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'聞いてきてくれ' = go and ask; she is to interview the landlady."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "order",
+   "register_shift": null,
+   "idiom_or_pun": "リリー = Lily (the closed bar)",
+   "subtext": "He admits the lead is thin ('情報が少ないが頑張ってくれ')."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Shouka (said earlier)",
+   "addressee": "Youko",
+   "register_level": "order",
+   "register_shift": null,
+   "idiom_or_pun": "かえで = Kaede, Mutsumi's work name",
+   "subtext": "Jinguji sends Youko because a woman visitor will be less guarded than a man; 0265 gives her real name and building."
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ふっ = a soft amused breath",
+   "subtext": "Affectionate: Youko is eager to start."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She left cheerfully even though he asked nothing of her."
+  },
+  {
+   "line_id": "0316",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker tag without 「 」: a murmured self-address, not a line to anyone present."
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji and Youko",
+   "register_level": "casual-polite (～っすか)",
+   "register_shift": null,
+   "idiom_or_pun": "買い物にでも = 'a shopping errand or something'",
+   "subtext": "He offers to leave so he will not be in the way of the case; 0338 shows he knows meddling is off-limits."
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Youko",
+   "addressee": "Masataka",
+   "register_level": "warm, a bit casual (そうね)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She smiles and hands him a written list: the errand is a kind way to keep him busy."
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "懸念される = be concerned/hesitant",
+   "subtext": "She senses he hesitates to involve her and reassures him."
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "眠い顔なんてしてらんない = can't go around with a sleepy face",
+   "subtext": "He is excited to see Shouka again; 'Shouka' with no honorific."
+  },
+  {
+   "line_id": "0365",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新宿中央公園 first appears in this scene: use the full name Shinjuku Central Park here, with {c1}."
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "風流 = elegant, refined",
+   "subtext": "He jokes that meeting at a shrine is classy; 'Hee hee'-style laugh (へへっ) is his, not Youko's."
+  },
+  {
+   "line_id": "0372",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji and Youko",
+   "register_level": "casual-polite apology",
+   "register_shift": null,
+   "idiom_or_pun": "携帯 = cell phone (new in 1999)",
+   "subtext": "His phone rings; he excuses himself and takes the call."
+  },
+  {
+   "line_id": "0376",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji and Youko",
+   "register_level": "casual-polite apology",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He apologizes for dropping out of the conversation to talk on the phone."
+  },
+  {
+   "line_id": "0377",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Iwatani' is the caller; Masataka is surprised he rang him personally. Use Iwatani with no honorific; he is a respected senior."
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masataka",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "世話になりっぱなし = always being looked after",
+   "subtext": "Friendly guess that Masataka depends on him; Masataka admits it."
+  },
+  {
+   "line_id": "0384",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He forgot to tell the company he would be absent; Iwatani called out of concern. 0385 'unauthorized absence' (無断欠勤) is Jinguji's blunt word."
+  },
+  {
+   "line_id": "0386",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "相談 = asked advice on other matters",
+   "subtext": "He discussed other things; the topic stays unsaid. 0387 'he says just the right thing' is sincere praise."
+  },
+  {
+   "line_id": "0392",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仕方のないやつ = hopeless guy, an incorrigible one (not 'it can't be helped')",
+   "subtext": "Fond exasperation; 0393 'straight' (真っ直ぐ) = earnest, honest."
+  },
+  {
+   "line_id": "0400",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ケガは派手 = the wound is conspicuous",
+   "subtext": "He silently notes Masataka's injury shows; he does not say it."
+  },
+  {
+   "line_id": "0422",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses the caller is not Shouka; the subject of 'そっち' stays with Masataka's call."
+  },
+  {
+   "line_id": "0428",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "浮かれてる = always in high spirits",
+   "subtext": "A teasing remark; Youko's 0429 'Boss, honestly…' is a smiling chide."
+  },
+  {
+   "line_id": "0447",
+   "resolved_subject": "Masataka",
+   "addressee": "the person on the phone (Iwatani, never named here)",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "言ってみるもんですね = 'it pays to say it/ask'",
+   "subtext": "Whatever he confided, he feels better. Keep the topic unspoken."
+  },
+  {
+   "line_id": "0452",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu prompt before leaving; ready lines for 'Go / Don't Go'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

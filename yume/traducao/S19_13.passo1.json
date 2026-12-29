@@ -1,0 +1,199 @@
+{
+ "summary": "Kumano, hunting Murooka and worried about Youko, questions a shop barker at the entrance to Kabukicho. The barker saw the man in the photo go into the back alleys, and says a sharp-eyed man followed. Kumano then runs into Youko and they head after Jinguji.",
+ "tone_profile": "Kumano's narration: urgent and worried; wry about the surly young man; fatherly toward Youko. Barker: curt, bored, rude-ish; Kumano is polite and persistent.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "anxious, hurried",
+   "pacing_hint": "arrival, short"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "073",
+   "mood": "watchful, restless",
+   "pacing_hint": "short observation boxes while scanning"
+  },
+  {
+   "start_line_id": "074",
+   "end_line_id": "103",
+   "mood": "polite pressure on a sullen man",
+   "pacing_hint": "short question and answer"
+  },
+  {
+   "start_line_id": "104",
+   "end_line_id": "168",
+   "mood": "determined",
+   "pacing_hint": "inventory descriptions and thoughts"
+  },
+  {
+   "start_line_id": "169",
+   "end_line_id": "197",
+   "mood": "alarmed, then relieved to find Youko",
+   "pacing_hint": "the barker's last words, then Youko appears"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. He gave Jinguji two photos of Murooka by mistake (he meant one); Youko got hold of one and is hunting Murooka alone. Kumano blames himself.",
+  "The man in the photo is Takeshi Murooka, 31, still on the run; he is the man on the right of the photo. The photo came from a young man in Shibuya.",
+  "The barker says the man in the photo went into the back alleys, and that a sharp-eyed young man (Jinguji) went after him. Kumano is first told 'no', then 'yes', depending on how he asks.",
+  "Kumano asks about a short-haired beauty (Youko). Youko appears at the end; Kumano tells her that someone saw the man go toward the back alleys and a sharp-eyed man chase him, probably Jinguji.",
+  "Murooka is the dealer; keep 'dealer' and 'broker' as the original uses them. PCD recipe must be extracted from him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "a barker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "呼び込み = barker/tout outside a shop; the menu target 店員 = Clerk",
+   "subtext": "He is a young man on the street inviting people into a shop; prose should say barker or tout, not clerk."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "the barker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He glares because Kumano is staring."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "余計なお世話かの",
+   "subtext": "He catches himself giving unasked advice."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "写真を二枚渡さなければ",
+   "subtext": "He handed Jinguji two photos; the second let Youko get one."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "間違って渡してしまった",
+   "subtext": "Handed over by mistake (he meant one)."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "背格好に特徴のある男",
+   "subtext": "Murooka is tall (the original clue 'a tall man'); he stands out in a crowd."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "the barker",
+   "addressee": "Kumano",
+   "register_level": "casual, rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes Kumano from the earlier question."
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Kumano",
+   "addressee": "barker",
+   "register_level": "polite, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "ショートカットの美人さん",
+   "subtext": "Youko, described without a name."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怒らせついでだ",
+   "subtext": "He is already irritating the man, so he may as well ask more."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "barker",
+   "addressee": "Kumano",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He answers about the man in the photo although Kumano asked only about the woman; he saw Murooka earlier from the photo Kumano showed."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＰＣＤの製法",
+   "subtext": "He must get the PCD recipe out of Murooka; more people will die otherwise."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Item description: the Polaroid was given to him by a young man in Shibuya; it shows Murooka."
+  },
+  {
+   "line_id": "141",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふも！！",
+   "subtext": "A grunt of surprise or satisfaction; he has learned the man went to the back alleys."
+  },
+  {
+   "line_id": "142",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鍵を握る男 = the man who holds the key",
+   "subtext": "The man on the right of the photo."
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": "barker",
+   "addressee": "Kumano",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "目つきの鋭い兄さん",
+   "subtext": "Jinguji, unnamed; 'it may be too late' is a warning."
+  },
+  {
+   "line_id": "189",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprise and relief at finding her."
+  },
+  {
+   "line_id": "192",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "目つきの鋭い男 = a sharp-eyed man",
+   "subtext": "He guesses it is Jinguji."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

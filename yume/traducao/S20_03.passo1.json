@@ -1,0 +1,267 @@
+{
+ "summary": "Bar Kasumi, before the evening opening. Manami is alone cleaning; Jinguji (narrator) wanders in, half by accident. They can play cards (blackjack or find the Joker, with a bottle as prize), play the jukebox, look at his kept bottle, and ask Manami about people, cases and objects. She knows nothing and jokes along. He leaves with a smile.",
+ "tone_profile": "Jinguji: dry and rueful, mildly guilty about intruding. Manami: young, sing-song, teasing, flirty and kind, not a clue-giver.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "awkward, warm",
+   "pacing_hint": "Manami's chatter breezy; narration short"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "177",
+   "mood": "light, idle",
+   "pacing_hint": "cards, jukebox, bottle: playful; look screens quiet"
+  },
+  {
+   "start_line_id": "178",
+   "end_line_id": "314",
+   "mood": "playful questioning",
+   "pacing_hint": "Manami's answers quick; jokes land"
+  },
+  {
+   "start_line_id": "315",
+   "end_line_id": "394",
+   "mood": "winding down",
+   "pacing_hint": "short exits"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji, past tense.",
+  "Bar opens at six in the evening; it is before noon now (003, 180). Manami is cleaning, with a vacuum cleaner that drowns out his goodbye (384).",
+  "Manami knows nothing about the case; she says no to every name. Nothing she says may count as a clue.",
+  "PCD stays three bare letters (296 'What's PCD?'; 357-358 she guesses it's short for something).",
+  "Manami calls Jinguji 'Jinguji', and Youko, Miki and others by plain names; she calls Youko his 'secretary' (秘書), her loose word.",
+  "The bottle prize ('as promised', 030/033) is the kept-bottle gift for beating her at cards.",
+  "Murooka's face is in the Polaroid; Manami has never seen him in the bar (375-376)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly, slightly polite (さん)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "surprised and pleased he is there so early (007 'but I'm happy')"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "営業用 = put on for business",
+   "subtext": "he hopes her smile is not just a customer smile"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そうだな…… before the card choices is a thinking beat (Well…), not agreement"
+  },
+  {
+   "line_id": "183",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "聞き込み = canvassing for information",
+   "subtext": "she guesses he's here to ask questions; one quote over 182-183"
+  },
+  {
+   "line_id": "194",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "手違い = a small mix-up",
+   "subtext": "a deliberately lame excuse for landing in a bar"
+  },
+  {
+   "line_id": "197",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I can't serve anything yet, but how about a drink?': teasing, not a real offer"
+  },
+  {
+   "line_id": "211",
+   "resolved_subject": "Jinguji (silent)",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his silence answers 'was I any help?' with 'not really'; 213 'you're honest; you should lie and say yes'"
+  },
+  {
+   "line_id": "218",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'felt like I was in on a case': playful"
+  },
+  {
+   "line_id": "223",
+   "resolved_subject": "the game (prompt)",
+   "addressee": "the player",
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the person's sex?' is a menu prompt before Man / Woman"
+  },
+  {
+   "line_id": "228",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'you're right in front of me' joke, then 230 flirty praise (one quote)"
+  },
+  {
+   "line_id": "234",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she half-knows the full name; she does not know the man as 'Kuma'; don't make her recognize him"
+  },
+  {
+   "line_id": "243",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she has heard the name, vaguely from the papers (he was arrested)"
+  },
+  {
+   "line_id": "249",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "秘書 = 'secretary'",
+   "subtext": "she met Youko once in the bar, never spoke; keep her loose word"
+  },
+  {
+   "line_id": "260",
+   "resolved_subject": "a junior-college friend named Miki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "短大 = two-year junior college",
+   "subtext": "a different Miki, because the surname differs"
+  },
+  {
+   "line_id": "265",
+   "resolved_subject": "a male regular named Masuda",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a salaryman over fifty, not the researcher"
+  },
+  {
+   "line_id": "272",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, joking",
+   "register_shift": "joke, then apology",
+   "idiom_or_pun": "大森 (Oomori) / 大盛り (oomori, large serving of rice): a groaner pun",
+   "subtext": "needs an English sound-alike groaner and her 'sorry'; must not hint that Oomori matters"
+  },
+  {
+   "line_id": "287",
+   "resolved_subject": "Manami (quoting customers)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "まなみちゃん = she speaks of herself in the third person, quoting regulars",
+   "subtext": "'be careful, Manami'; no -chan"
+  },
+  {
+   "line_id": "290",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "誘拐団 = a kidnapping ring",
+   "subtext": "a guess with no basis (291), as she says"
+  },
+  {
+   "line_id": "298",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "心中 = double suicide, two people",
+   "subtext": "'who and who died together?': the option label 'Staged Suicide' loses the two-person sense, so 298 needs 'who with who'; 301 'like a mystery novel'"
+  },
+  {
+   "line_id": "305",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "現物 = the actual thing",
+   "subtext": "he has the object on him; the item screens follow"
+  },
+  {
+   "line_id": "311",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she's seen empty medicine bottles but can't tell which he means; 313 only vitamin bottles"
+  },
+  {
+   "line_id": "316",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he'd buy cigarettes from the bar, but she's busy cleaning"
+  },
+  {
+   "line_id": "358",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "略 = abbreviation",
+   "subtext": "she guesses it's short for something and cannot say what; no hint at the answer"
+  },
+  {
+   "line_id": "371",
+   "resolved_subject": "Manami (looking at Murooka's photo)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'he looks like a bad one'; 375-376 she'd never forget a face like that"
+  },
+  {
+   "line_id": "384",
+   "resolved_subject": "Manami (the vacuum)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "掃除機 = vacuum cleaner",
+   "subtext": "she does not hear him; 387 失礼するよ = 'I'll be going', not an apology"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

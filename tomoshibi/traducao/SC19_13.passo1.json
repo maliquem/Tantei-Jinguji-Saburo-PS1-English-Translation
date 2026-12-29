@@ -1,0 +1,132 @@
+{
+ "summary": "Kumano walks the player through the first two of four stakeout photos (8:30 trash disposal, 10:00 pizza delivery); the player picks what to inspect. A running gag: Kumano garbles the word for a late breakfast.",
+ "tone_profile": "Quizmaster Kumano: chatty, gruff, a bit smug; clues stated plainly and fairly. The brunch bit is pure comic relief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "methodical, wry",
+   "pacing_hint": "photo 1: scene and inspection menu"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0061",
+   "mood": "methodical, comic",
+   "pacing_hint": "photo 2: pizza, the word slip, the reaction"
+  }
+ ],
+ "invariants": [
+  "Photo 1, 8:30 a.m., a WEDNESDAY: Sawada comes out to put out trash. Posted notice: burnable Mon, Wed, Fri; non-burnable Tue, Sat; bottles and PET bottles every Thursday; magazines every other Sunday. Say plainly that this day was Wednesday.",
+  "His trash: only a plastic bag with three beer bottles, some still with liquid in them (Kumano calls him clueless about the rules). Kumano checked them: nothing suspicious. Sanitation workers had not yet come; they came a little after nine and were genuine. Other residents' trash was also there.",
+  "Nobody was around, and the surrounding buildings made it impossible to watch the trash area from afar. (This is why every beer-bottle idea in SC19_14 fails.)",
+  "Sawada had bed hair, as if just up.",
+  "Photo 2, 10:00 a.m.: a pizza delivery person arrives. Neighbors are mostly students living alone, mostly out at that hour. Nobody who looked connected to Sawada ('I think').",
+  "Delivery person: a few words with Sawada, took the payment; Sawada dropped some coins and both picked them up. Afterwards Kumano checked: a real employee of a real pizza shop.",
+  "Sawada was still in pajamas. Apparently short of coins when paying, he went back to his room once.",
+  "Pun/gag: Kumano wants the word 'brunch' (late breakfast) and blurts a similar-sounding wrong word, ボランチ (a soccer position, 'holding midfielder'). First visit (caso 0): wrong word; the menu then offers that word as a choice (0050, a bare label with no pre-made English). The player objects that it is brunch (ブランチ). Kumano falls silent, grudgingly admits that is also said, and snaps back to the case. Second visit (caso 1): he says it correctly, syllable by syllable, sulking about nitpicking.",
+  "The gag has NO bearing on the solution. The wrong word must be identical in 0036, 0037, the menu 0050, 0052 and 0053.",
+  "Pun ideas for English (pick one, same word everywhere): (1) 'branch': a one-vowel slip from 'brunch' like ボ/ブ, absurd to eat; then 0053 'It's brunch, not branch?' and the grudging 'Well, I suppose some people call it that.' (2) an invented mash-up such as 'lunchfast' (or 'breaklunch'): Kumano confidently coins it; the player says 'brunch'; the grudging line becomes 'Some folks do say it that way.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Notice anything?' is his recurring prompt before each photo menu."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ようだ' here is Kumano reading what the notice says; no 'it seems' hedge needed."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'常識知らず' = ignorant of basic manners; bottles out on the wrong day, unrinsed."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Kumano",
+   "addressee": "himself/player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ほれ' = hey, you know; searching for the word."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボランチ for ブランチ (brunch)",
+   "subtext": "Triumphant 'I remember!' with the WRONG word; see invariants for English ideas."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブ・ラ・ン・チ spelled out",
+   "subtext": "Sarcastic, syllable by syllable ('Br-unch'); 'これで満足かね？' = satisfied now?"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あげ足取り' = nitpicking, picking on a slip."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "the player",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice label: must be the wrong word Kumano said (Title Case, one word)."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボランチじゃなくてブランチ",
+   "subtext": "He repeats the player's objection in disbelief: not X but brunch?"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一説には",
+   "subtext": "'According to one theory, that's what it's called': a grudging half-concession."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warning: getting distracted by side issues will keep the case unsolved."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

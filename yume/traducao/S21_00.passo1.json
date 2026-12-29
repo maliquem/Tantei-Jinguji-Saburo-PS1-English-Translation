@@ -1,0 +1,532 @@
+{
+ "summary": "Kumano narrates. Murooka, the PCD broker, is in custody. Kumano and Noda face him in the interrogation room; after silence and a breakdown Murooka talks. He is only a broker, never met the maker (a woman), dealt via lockers, sold his last stock in Shinjuku, referred buyers to cheap sources for the disappearances, killed Kawashima and dosed Yuka on the maker's orders. Kumano ends with three open questions (who the woman is, how she knew Kawashima loved Yuka, how she knew the exact day of the Shibuya security crackdown, which points to a leak inside the police). Rest of the block is menu flavor text in the room.",
+ "tone_profile": "Kumano's weary, fatherly narration: formal-old-fashioned, self-aware, pity for Murooka mixed with duty. Murooka starts mute, then bitter and slangy, then flat and resigned. Interrogation is quiet and human, not a thriller set piece.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "grim hope",
+   "pacing_hint": "slow recap, then resolve"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "030",
+   "mood": "uneasy, pitying",
+   "pacing_hint": "quiet observation lines"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "049",
+   "mood": "tense then breaking",
+   "pacing_hint": "silence, then a burst of shouting, then a soft opening"
+  },
+  {
+   "start_line_id": "050",
+   "end_line_id": "085",
+   "mood": "bitter confession, compassion",
+   "pacing_hint": "slow, pauses; Kumano gentle"
+  },
+  {
+   "start_line_id": "086",
+   "end_line_id": "142",
+   "mood": "procedural, flat",
+   "pacing_hint": "question and answer"
+  },
+  {
+   "start_line_id": "143",
+   "end_line_id": "201",
+   "mood": "darker",
+   "pacing_hint": "Kawashima, Yuka, the maker's cold words"
+  },
+  {
+   "start_line_id": "202",
+   "end_line_id": "212",
+   "mood": "sad",
+   "pacing_hint": "slow close"
+  },
+  {
+   "start_line_id": "213",
+   "end_line_id": "240",
+   "mood": "stiff, worried",
+   "pacing_hint": "short exchanges with Noda"
+  },
+  {
+   "start_line_id": "241",
+   "end_line_id": "315",
+   "mood": "reflective",
+   "pacing_hint": "menu flavor, one or two lines each"
+  },
+  {
+   "start_line_id": "316",
+   "end_line_id": "396",
+   "mood": "wordless pressure",
+   "pacing_hint": "mini-game of looks; ellipses"
+  },
+  {
+   "start_line_id": "397",
+   "end_line_id": "426",
+   "mood": "analytical",
+   "pacing_hint": "Kumano reasons through three questions"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (old, bluff, uses 'the boy/kid' register toward Noda; calls Jinguji by name with 君).",
+  "Murooka was caught with Jinguji's help; Murooka is only a broker (sellers of PCD), not the maker; he cannot make PCD and has none left.",
+  "The maker is a woman. Murooka never met her, only heard her voice on the phone and saw her once at the Shibuya Station locker; recognised the voice. Nothing more about her may be added.",
+  "Deal method: she mails an envelope each time with a locker key and written instructions; he collects PCD and the pay for the last job from the locker.",
+  "Murooka tricked her once: told her buyers wanted PCD at night, asked her to leave it in a Shibuya Station locker, key hidden in a station trash bin; he staked it out.",
+  "Maker's tip: Shibuya security tightened from that day, dispose of stock fast. Last sale was yesterday in Shinjuku. He does not know how she knew.",
+  "Miura was a customer, addicted from PCD a friend gave him; Murooka ran off before handing him any that day; Miura died the next day.",
+  "For the disappearances Murooka, on the maker's orders, pointed people to places to get PCD cheap; a different place each time; he knows nothing after.",
+  "Murooka killed Kawashima on the maker's orders and made it look like a murder-suicide; Jinguji (the man who took him down) saw it was staged.",
+  "The real target was Yuka (the woman); Kawashima was used because he loved her. Murooka also gave Yuka PCD on orders. Maker: 'she is in the way, get rid of her', and refused to explain why Yuka was not finished off; Murooka sensed hesitation or regret in her.",
+  "Kumano's three questions: who the woman is; how she knew Kawashima loved Yuka; how she knew exact date/time of the Shibuya crackdown (leak inside the police cannot be ruled out). No one is named as the leak.",
+  "Noda: play straight; he is worried and eager, no hint of anything more.",
+  "Kumano promises Murooka he will deal with 'that woman' and that Murooka should come to him first after release.",
+  "Jinguji said the PCD memo was found at Yuka's home (PCD stays three bare letters)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Kumano and the team (Murooka is the broker)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano assumes the broker is the one person who knows the whole truth; this later proves too hopeful."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Murooka (相手)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is probably just a broker, so the odds of getting the recipe are low."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Caso 1/2 branch: Noda is already there in 014; 013 only covers the empty-room case."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Here you are' (he was looking for him)."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano wonders if the nervous look is because he is being watched."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": "rough, insolent",
+   "register_shift": "mute to outburst",
+   "idiom_or_pun": null,
+   "subtext": "Hates being looked at with pity."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Murooka (himself)",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unfinished: 'Why me, of all people?'. Keep the trail-off."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": "rough, quiet",
+   "register_shift": "lowers voice",
+   "idiom_or_pun": null,
+   "subtext": "'I was tricked' by whom is left open (the woman who left, or whoever ran up the debt); do not name anyone."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "a woman Murooka loved (ex-lover)",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This woman is NOT the maker; she left him for another man."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'By the time I realised, I had killed two.' Victims not stated; it is in his past before prison."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "出所 = release from prison; he guessed nothing would change outside."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "that woman (the one he blames)",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same ambiguous woman as 054/051; do not make her the maker."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Kumano",
+   "addressee": "Murooka",
+   "register_level": "fatherly, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "You should not endorse the way of life you came to feel (that honest living is pointless) just because you met rotten people."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Kumano",
+   "addressee": "Murooka",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That woman' = the woman Murooka blamed in 063; Kumano's promise. Keep the same vagueness."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": "rough",
+   "register_shift": "hope breaks through",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "085",
+   "resolved_subject": "Kumano",
+   "addressee": "Murooka",
+   "register_level": "sincere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sincere thanks for finally talking."
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So you were the PCD broker?'; the answer is yes."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "組織 = a gang or crime syndicate; he answers no."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "the maker",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The maker' (製造者) is still gender-neutral here; the woman is stated in 099."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "the maker",
+   "addressee": null,
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time the maker is said to be a woman; this is all he knows."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "When the maker phoned with a job, he made up a story that buyers wanted PCD at once."
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He claimed pickup would be at night, so he asked her to leave it in a Shibuya Station locker; key to be hidden in a station trash bin."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Kumano",
+   "addressee": "Murooka",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So you timed it and staked it out.'"
+  },
+  {
+   "line_id": "121",
+   "resolved_subject": "a passer-by",
+   "addressee": null,
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A passer-by spoke to the woman, so Murooka heard her voice by chance."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No' to having PCD left."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "the maker",
+   "addressee": "Murooka",
+   "register_level": "quoted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her message, reported by Murooka. 今日から = from that day, the day of the interrogation or just before."
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He bolted that day before handing over any PCD to Miura."
+  },
+  {
+   "line_id": "156",
+   "resolved_subject": "unnamed witness",
+   "addressee": "Murooka",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Someone says they saw you'; keep the witness unnamed."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "the man who took Murooka down (Jinguji)",
+   "addressee": "Murooka",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "のした = knocked out",
+   "subtext": "Kumano does not name him; 166 'that bastard' is Murooka's reaction."
+  },
+  {
+   "line_id": "169",
+   "resolved_subject": "the maker",
+   "addressee": "Kumano",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The woman' in 169, 172, 174, 175 is Yuka (the target), not the maker. Use 'she/the woman' only where it clearly means Yuka."
+  },
+  {
+   "line_id": "172",
+   "resolved_subject": "the maker",
+   "addressee": "Kumano",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The aim was to pin all the blame for PCD on Yuka."
+  },
+  {
+   "line_id": "174",
+   "resolved_subject": "Kawashima",
+   "addressee": "Kumano",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kawashima loved Yuka; the maker used that."
+  },
+  {
+   "line_id": "182",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": "flat, low",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Yuka; he himself gave her the PCD."
+  },
+  {
+   "line_id": "187",
+   "resolved_subject": "the maker (quoted)",
+   "addressee": "Murooka",
+   "register_level": "quoted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She is in the way, so get rid of her.'"
+  },
+  {
+   "line_id": "191",
+   "resolved_subject": "Murooka (quoting himself)",
+   "addressee": "the maker",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why not finish off the woman (Yuka)?'; reported question to the maker."
+  },
+  {
+   "line_id": "193",
+   "resolved_subject": "the maker",
+   "addressee": "Murooka",
+   "register_level": "cold, curt",
+   "register_shift": "after a silence",
+   "idiom_or_pun": null,
+   "subtext": "Her voice, quoted by Murooka. 'Don't pry. It has nothing to do with you.' Feminine tone allowed; アナタ = 'you', no name."
+  },
+  {
+   "line_id": "195",
+   "resolved_subject": "Murooka",
+   "addressee": "Kumano",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He felt hesitation (迷い) and something like regret (後悔) in her; do not say what she regretted."
+  },
+  {
+   "line_id": "203",
+   "resolved_subject": "Kumano",
+   "addressee": "Murooka",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He must pay for what he did, but Kumano keeps his promise."
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Kumano",
+   "addressee": "Murooka",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'When you come back (after serving the sentence), come to me first.'"
+  },
+  {
+   "line_id": "212",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Murooka is seen as a sad man made by a rotten world; the pity is Kumano's, not an excuse."
+  },
+  {
+   "line_id": "217",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No hidden meaning; he is honestly disappointed."
+  },
+  {
+   "line_id": "235",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 = the culprit(s); no gender, no number."
+  },
+  {
+   "line_id": "289",
+   "resolved_subject": "the mystery woman (maker)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "らしい: it is Kumano's reading of the testimony, hedged ('it seems')."
+  },
+  {
+   "line_id": "306",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He was not the real culprit.' The woman who used him as a pawn is the maker."
+  },
+  {
+   "line_id": "375",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "When Murooka was taken in, Kumano thought he saw regret in his eyes for a moment."
+  },
+  {
+   "line_id": "399",
+   "resolved_subject": "the maker",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question one: who is the woman who makes PCD."
+  },
+  {
+   "line_id": "402",
+   "resolved_subject": "the maker",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question two: how did she know Kawashima loved Yuka, through investigation or as an acquaintance."
+  },
+  {
+   "line_id": "407",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leak from inside the police 'cannot be ruled out'; no suspect named, do not point at anyone."
+  },
+  {
+   "line_id": "411",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The memo with PCD was found at Yuka's home; keep the three bare letters."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

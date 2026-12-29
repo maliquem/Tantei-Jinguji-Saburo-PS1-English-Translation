@@ -1,0 +1,76 @@
+{
+ "summary": "Eleven short scolding reactions from Jinguji when the player gets a late answer wrong, each pointing back to the maid's testimony or the clock's features.",
+ "tone_profile": "Loud, comic exasperation of the host, gruff but friendly; exclamations are the style.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "031",
+   "mood": "exasperated, comic",
+   "pacing_hint": "3 short shouted lines each"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, speaking to the player; every case ends with a hint toward the right answer: maid's testimony (001, 014), how the clock was used (004), what kind of clock it was (021), no day/night difference (024), rings twice (026-028).",
+  "014-015: 'the thing that shouldn't be there' = the alarm clock the maid did not see at 6 am.",
+  "'Two choices' in 017 and 030 = a two-way pick the player should have nailed.",
+  "Keep the shouted !!; the mood is comic.",
+  "Quotes: many boxes lack the closing mark in the original; open in every box and close in the last box of each run, i.e. the last box before a player choice or before the branch ends."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "exasperated: なぜだ！？",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見たままじゃないか = it's exactly what you saw",
+   "subtext": "the clock type is plain from the description"
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "２択を一発で決める = get a two-way choice right first time",
+   "subtext": null
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "深読みし過ぎ = reading too much into it",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昼夜の区別はない = no day/night indicator",
+   "subtext": null
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "２回鳴るという事は…… = trailing: 'if it rings twice then…'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

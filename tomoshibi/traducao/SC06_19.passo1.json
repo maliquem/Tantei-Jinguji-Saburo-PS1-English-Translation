@@ -1,0 +1,43 @@
+{
+ "summary": "Manami, joking, concludes from the whole conversation that Jinguji's ideal woman is herself. Jinguji lets it pass.",
+ "tone_profile": "Comic, teasing; Jinguji's narration is dry and indulgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "teasing",
+   "pacing_hint": "Manami's lines tumble out; little pauses"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0009",
+   "mood": "dry, indulgent",
+   "pacing_hint": "silence, then Jinguji's shrug"
+  }
+ ],
+ "invariants": [
+  "The speaker is Manami; she addresses Jinguji as Jinguji (no Mr.).",
+  "It is a joke at the end of a longer talk (ideal women); Jinguji says nothing against it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, bold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She spins the earlier answers into a joke about herself"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恥じらい = shyness/modesty",
+   "subtext": "He wants her to show a bit of modesty but swallows the remark"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

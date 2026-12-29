@@ -1,0 +1,60 @@
+{
+ "summary": "Jinguji in the waiting room of a Vienna hospital, looking for the detective on Shouka's case. He checks the room, the chairs (a scribbled password) and a lone waiting man, and considers going up to Shouka's former room. Non-linear: player picks targets and verbs.",
+ "tone_profile": "Dry, impatient first-person noir; mild wry asides, focused on the search.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "restless, wry",
+   "pacing_hint": "short smoking asides"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0037",
+   "mood": "observational",
+   "pacing_hint": "quiet room description"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0069",
+   "mood": "purposeful, a little impatient",
+   "pacing_hint": "short refusals to dawdle; password on the chair"
+  }
+ ],
+ "invariants": [
+  "Place: waiting room of a hospital in Austria; stairs on the right lead to the patient rooms, where Shouka's room was. He is looking for a detective who is not in this room.",
+  "No smoking in the hospital; his spare cigarettes are at the Bauer house.",
+  "0054: the scribble on the chair back is the password BRDN, written ASCII inside {c2}..{c0}; copy letter by letter, never explain; Jinguji does not know what it means.",
+  "The waiting man is a stranger; Jinguji decides not to talk to him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0054",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "BRDN is a bonus-menu password: keep the letters exactly and the question that follows (what does it mean?)."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He did not come all the way to Austria to sit in a hospital: impatience, not a joke about hospitals."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He gives up on talking to the man because it would get him nothing; no hostility."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

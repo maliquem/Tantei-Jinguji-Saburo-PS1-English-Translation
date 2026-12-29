@@ -1,0 +1,50 @@
+{
+ "summary": "Jinguji stops in front of the port office at Asami Wharf for a second visit. Nothing new; he may look around, peek at the office or return to the wharf.",
+ "tone_profile": "Idle, flat, drily curious; short sentences; overcast mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "flat, idle",
+   "pacing_hint": "smoking asides, each its own branch"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0037",
+   "mood": "neutral",
+   "pacing_hint": "notebook menu"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0049",
+   "mood": "dull",
+   "pacing_hint": "short descriptions; the player may leave"
+  }
+ ],
+ "invariants": [
+  "Smoking lines vary by how many cigarettes remain and by visit count; each is a separate branch (case 0/1/2): do not link branches or write 'again'. Out of cigarettes from the start of this chapter until a shop sells them (SC08_00).",
+  "This is a repeat visit: 'since my last visit nothing has changed' (0039). The weather is overcast (0008, 0042).",
+  "The office has a marine-blue exterior (0042); he has no reason to go in again (0043)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reaches for a cigarette and finds none; the sentence breaks off in the original"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No new reason to be here; going back to the wharf is the next move"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

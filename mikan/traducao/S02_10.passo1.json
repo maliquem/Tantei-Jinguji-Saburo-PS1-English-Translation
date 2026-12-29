@@ -1,0 +1,148 @@
+{
+ "summary": "Yono wakes in a cave cell after Somchai knocked him out for entering the temple. Overhearing the chief and Somchai, he wins their trust by promising not to expose the village. The chief tells how the factory, built two years ago, poisoned the sea and sickened people; the only water test was done by the factory. Yono urges them to test the water themselves, and the chief lets Somchai free him to help.",
+ "tone_profile": "yono: earnest, reflective, grave; the chief slow and dignified; Somchai blunt and warm.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "tense, groggy, eavesdropping",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "019",
+   "mood": "tentative reconciliation",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "036",
+   "mood": "grave, sorrowful exposition by the chief",
+   "pacing_hint": "slow, heavy pauses"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "051",
+   "mood": "resolve, trust earned",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "084",
+   "mood": "examine/look texts: quiet, inward",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono in first person; everyone else is seen from outside.",
+  "Yono entered a forbidden place (the temple holding sick villagers) and Somchai knocked him out, holding back; Yono is locked in a wooden-barred cave cell.",
+  "The chief fears exposing villagers; Yono promises not to write about what he learned here, only to help.",
+  "The factory has stood in Lemcha for two years; fish are deformed, children, old people and animals are sick with an unknown illness; the factory denies any link.",
+  "The shrine to the village god stood where the factory is; some old people say the demon came because it was destroyed.",
+  "The earlier water test was by factory people and found nothing; Yono tells them to test the sea water themselves, not through the factory.",
+  "The chief gives Somchai the keys and tells him to lead in helping Yono.",
+  "Yono has a feeling he has seen the sufferers' condition somewhere before but cannot place it yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Somchai",
+   "addressee": "the chief (polite)",
+   "register_level": "polite desu/masu to the chief",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening fragment 'です。仕方がない' starts mid-conversation; Somchai is arguing Yono should be told the truth."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "the chief",
+   "addressee": "Somchai",
+   "register_level": "dignified",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'フリージャーナリスト' = freelance journalist; the chief fears he will make villagers a spectacle."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono",
+   "register_level": "casual, familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rough treatment apology; he admits he held back."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mildly scolding but friendly: Yono also broke his promise."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Yono",
+   "addressee": "Somchai and the chief",
+   "register_level": "polite",
+   "register_shift": "Agrees he broke the promise; takes blame without bitterness.",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "the chief",
+   "addressee": "(recalling the factory's reply)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quoted factory reply: 'It has nothing whatsoever to do with the factory.'"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Somchai",
+   "addressee": "Yono (about the old people)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "魔物 = demon/evil spirit",
+   "subtext": "Somchai distances himself: some devout old people say it; he does not."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Yono",
+   "addressee": "Somchai and the chief",
+   "register_level": "polite, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'工場側の人間に頼むのではなく' = do not rely on factory staff."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "the chief",
+   "addressee": "Somchai",
+   "register_level": null,
+   "register_shift": "Chief uses 私 earlier but gives an order here; keep authoritative.",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "072",
+   "resolved_subject": "Yono (inner)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels he has seen this scene (the sick in the temple) before, a hint of the Japanese disease recalled in S02_23."
+  },
+  {
+   "line_id": "075",
+   "resolved_subject": "Yono (inner)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Because the testers were the factory's own people, the clean result is unsurprising."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,125 @@
+{
+ "summary": "St. Anne's Column on Maria-Theresien-Strasse, the main street of Innsbruck. Jinguji shows Iwatani's photo to a friendly office worker (the same man on repeat visits) who has not seen the pair. He can wait here for night or move on. Look/Touch/Climb lines about the column; he refuses to climb, then finds graffiti with the letters EKEL.",
+ "tone_profile": "Dry noir, restless; sightseeing details undercut by urgency. The man is polite, ordinary, a little curious; Jinguji uses polite, careful speech with him.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "calm, observational",
+   "pacing_hint": "the column and the guidebook"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0015",
+   "mood": "wry, restless",
+   "pacing_hint": "smoke lines"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0043",
+   "mood": "neutral, procedural",
+   "pacing_hint": "inventory, photos, wait choices"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0068",
+   "mood": "polite, tentative",
+   "pacing_hint": "move, save, look around, find a man to ask"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0096",
+   "mood": "courteous",
+   "pacing_hint": "the man: looks and talk; photo questions"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0107",
+   "mood": "light, dry",
+   "pacing_hint": "column: look, touch, climb; graffiti"
+  }
+ ],
+ "invariants": [
+  "Location: St. Anne's Column on Maria-Theresien-Strasse (main street, Innsbruck). The column is white with a statue of a woman on top and red flowers in front. The guidebook (brought by Youko) says it dates from about 1700.",
+  "Iwatani's photo: the man has not seen him or any Japanese pair; he spends most days indoors in a building near here.",
+  "The man is an office worker who works in a nearby building; he has lived in this city all his life; he has never been to Japan; Jinguji tells him he is from Shinjuku, Tokyo.",
+  "On a return visit the man has kept an eye out since and still has seen no such people; Jinguji thanks him.",
+  "The Nordkette range (snow-capped) is visible at the end of the street.",
+  "EKEL (color {c2}) is a bonus-menu password written as graffiti on the column: copy letter by letter."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This man' = the man who comes out of a building later (0064); the line is the smoke line in the branch where he is about to question him"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "polite, concerned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Out of order: 0050 follows the goodbye (0046-0049) but works as its own question; do not make it a reply to 0049"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "polite, pleased",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They have met before; he approaches Jinguji"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マリアテレジア通り = Maria-Theresien-Strasse, the real street; ß is not available, write Strasse",
+   "subtext": null
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "polite, social",
+   "register_shift": null,
+   "idiom_or_pun": "住めば都 = wherever you live becomes home; give an equivalent saying, not the literal phrase",
+   "subtext": null
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "polite, tentative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Since then' = since the earlier talk when he described the pair; he asks without hope"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "日本人の恥をさらす = shame Japanese people (national embarrassment)",
+   "subtext": "He will not climb, to avoid embarrassing Japan; irony follows when he finds graffiti"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hopes the graffiti artist was not Japanese: same worry about national shame"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

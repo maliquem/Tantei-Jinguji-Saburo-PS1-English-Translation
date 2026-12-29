@@ -1,0 +1,103 @@
+{
+ "summary": "Narrator: Youko (watashi). Puu digs and brings up a muddy shoe; something shines in the hole: a gold necklace. She reasons the 'cord' that she and Kumano assumed marked the suspect's neck may be this necklace, and pockets it to show the Boss. Tsuzaki muses why the body had such a large hole; the three victims' organs are still missing.",
+ "tone_profile": "Youko: gentle, intuitive, discreet; soft wonder turning to quiet determination.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "curious, then purposeful",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "011",
+   "mood": "unsettling",
+   "pacing_hint": "slow, a beat of silence"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "027",
+   "mood": "discovery, quiet excitement",
+   "pacing_hint": "short fragments, trailing off"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "043",
+   "mood": "warm, light",
+   "pacing_hint": "easy"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; she secretly pockets the necklace found in Puu's hole.",
+  "The necklace is gold, dirty but recent-looking (not old).",
+  "She thinks the 'cord' mark may be this necklace; police could not have found it buried.",
+  "All three victims' organs are still missing; Tsuzaki wonders why the body had a big hole (organ removal).",
+  "Tsuzaki calls her 'Youko' here (洋子さん)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "008",
+   "resolved_subject": "Tsuzaki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He changes subject abruptly to a lingering puzzle."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Tsuzaki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The large hole in the body = organs removed; he does not know that."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration; none of the three victims' organs have been found."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jokingly, a present from Puu to her."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unlike the Boss she relies on intuition."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ひも",
+   "subtext": "The 'cord' she and Kumano imagined may be the necklace chain."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Tsuzaki",
+   "addressee": "Puu",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Said to the dog about Youko: 'you want to show her your treasure'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

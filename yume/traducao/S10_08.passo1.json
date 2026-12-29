@@ -1,0 +1,104 @@
+{
+ "summary": "Outside the door of Yuka and Miki's apartment, Youko watches Miki, who hesitates to open her own door and wants to leave quickly. Both hide the same hope that Yuka might be back. Youko resolves to restart the research on PCD.",
+ "tone_profile": "Youko: tender, wistful; Miki: brave, polite, cheerful on the surface.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "023",
+   "mood": "wistful",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "050",
+   "mood": "light",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "083",
+   "mood": "tender, resolved",
+   "pacing_hint": "short reflective"
+  },
+  {
+   "start_line_id": "084",
+   "end_line_id": "104",
+   "mood": "neutral menu",
+   "pacing_hint": "one line each"
+  }
+ ],
+ "invariants": [
+  "Youko narrates; Miki calls Youko 洋子さん (038).",
+  "The apartment door nameplate says only 'Nagata' (020).",
+  "Both hope Yuka came back while they were away (027, 052-057).",
+  "Miki said earlier she could not 'sit still' and asked to join the investigation (006); 'not a metaphor' = she literally can't stay put.",
+  "They have already visited Bun'ei University earlier today in some branches (080-083).",
+  "Miki offers her place as a rest stop; Youko decides if it's needed (035-039)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quote from Miki's earlier request; 'torture' is Youko's word for being alone in the empty rooms; keep that tone, not melodrama."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Dry note: a strong door only stops intruders, it did not help when Yuka vanished (implication, not an accusation).",
+   "subtext": null
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko guesses Miki is thinking the same thing: that Yuka might be back."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "polite, over-polite young",
+   "register_shift": null,
+   "idiom_or_pun": "そういうのには慣れてない = 'I'm not used to people being reserved with me'; light, not a complaint.",
+   "subtext": null
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Yuka (imagined)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imagined: Yuka cheerfully says 'welcome back' as if nothing happened; 057 she smiles unabashed at the entrance."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Investigating a close friend feels different from usual work."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Regret: she should have researched chemistry while she was at the university."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

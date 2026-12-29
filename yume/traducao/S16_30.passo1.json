@@ -1,0 +1,248 @@
+{
+ "summary": "In the back alley Jinguji faces Murooka, who takes him for a buyer and quotes 50,000 yen cash. Jinguji stalls or refuses, Murooka grows suspicious, then Jinguji attacks. Kumano and Youko are on the scene afterward; Murooka is beaten and on the ground, Jinguji wants him hauled in and thinks Yuka can now be saved. The fight menu (straights, body blows, hooks) has Murooka taunting.",
+ "tone_profile": "Murooka: insolent, drawling, street slang, jeering (てめえ, ぜぃ), nervous when he doubts the buyer. Jinguji: cold and curt, controlled anger. Kumano: scolding, then rattled. Youko: worried, gentle.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "053",
+   "mood": "tense bait-and-switch",
+   "pacing_hint": "short, with pauses and cut-off lines"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "116",
+   "mood": "aftermath, grim satisfaction",
+   "pacing_hint": "post-fight looks and talks"
+  },
+  {
+   "start_line_id": "117",
+   "end_line_id": "166",
+   "mood": "restless, controlled",
+   "pacing_hint": "items and cigarette boxes"
+  },
+  {
+   "start_line_id": "168",
+   "end_line_id": "229",
+   "mood": "violent, taunting",
+   "pacing_hint": "fast; Jinguji's narration short, Murooka mocks"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Murooka believes Jinguji is a customer; the price is 50,000 yen in cash; 'ブツ' = the goods (do not name PCD in his speech).",
+  "Jinguji deliberately lets Murooka take him for a buyer, then attacks without warning (168).",
+  "Kumano and Youko are present at the end; Youko may find him hurt (094-095).",
+  "His goal: make Murooka talk about PCD (111, 072); Yuka will be saved by this (091, 130).",
+  "The look and talk boxes (054-116) are after the fight; the fight boxes (168-229) are before/during it; keep past tense throughout."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eyes me suspiciously, then walks up with a thin smile."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "casual, insolent",
+   "register_shift": null,
+   "idiom_or_pun": "ブツ = the stuff (goods)",
+   "subtext": "He assumes a buyer; do not name the drug."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "シロウト = amateur",
+   "subtext": "'You're no rookie' = you look like someone who's bought before."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ムキになる = get worked up",
+   "subtext": "Placating."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "５万 = 50,000 yen",
+   "subtext": "Keep yen."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off mid-sentence: 'Then why didn't you hand it over right…' Murooka's doubt starts."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": "from sales patter to suspicion",
+   "idiom_or_pun": "何モンだ = what kind of guy are you",
+   "subtext": null
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "今更 = at this point",
+   "subtext": "Cut off after Jinguji says he does not want it: 'Now of all times, that's…'"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Murooka",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A denial of Murooka's assumption (that he is a buyer/no rookie); Murooka answers 'Is that so? Whatever.'"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Her' = Youko, whom he managed to reassure; her slight displeasure at his recklessness is in 056."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whatever Murooka's reasons, he put many lives at risk; no sympathy left."
+  },
+  {
+   "line_id": "074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": "Long friendship; he can read Kumano's face."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "scolding, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "なにが『よう』だ = 'Don't you hey me'",
+   "subtext": "Fatherly anger and worry."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Taken aback, hesitating."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "由香も = Yuka too",
+   "subtext": "'Now Yuka can be saved too.'"
+  },
+  {
+   "line_id": "109",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足にきてる = his legs are going",
+   "subtext": "This box is narration, not speech (tagged under Murooka in the file); no quotation marks."
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Jinguji",
+   "addressee": "Murooka",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "自業自得 = you reap what you sow",
+   "subtext": null
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Kumano and Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They shout his name; the cause is not stated. Keep it open."
+  },
+  {
+   "line_id": "168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "有無を言わさず = without giving him a chance to object",
+   "subtext": null
+  },
+  {
+   "line_id": "169",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "jeering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You want to take me on? Fun!'"
+  },
+  {
+   "line_id": "175",
+   "resolved_subject": "Murooka",
+   "addressee": null,
+   "register_level": "gasping, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "油断したぜぃ = I let my guard down",
+   "subtext": null
+  },
+  {
+   "line_id": "182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心無い行為 = heartless acts",
+   "subtext": "Murooka's dealing endangers lives."
+  },
+  {
+   "line_id": "228",
+   "resolved_subject": "Murooka",
+   "addressee": "Jinguji",
+   "register_level": "taunting",
+   "register_shift": null,
+   "idiom_or_pun": "怖じ気づく = lose your nerve; へなちょこ = weakling",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,109 @@
+{
+ "summary": "Miki is inside Oomori's cruiser. It is clean and bright, empty. On the table she finds a man's suit jacket and tie thrown down and eventually recognizes them as Noda's from yesterday, which makes no sense on the culprit's boat. A mini-quiz (cmd5) asks whose suit it is: Jinguji's, Kumano's, Noda's, Ishizuka's or someone else's; she checks each against what they wear. The right answer is Noda's.",
+ "tone_profile": "Miki: jumpy, observant, clothes-conscious; fear sharpens when she realizes whose suit it is. Understated: she does not state a conclusion beyond what the original says.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "tense, cautious",
+   "pacing_hint": "she looks around the empty cabin, jumpy"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "039",
+   "mood": "uneasy, then startled",
+   "pacing_hint": "she finds the suit and tie and tries to place them"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "063",
+   "mood": "alarmed, bewildered",
+   "pacing_hint": "thought boxes; ends with 'Noda, what on earth…?' and a save prompt"
+  },
+  {
+   "start_line_id": "064",
+   "end_line_id": "070",
+   "mood": "neutral menu",
+   "pacing_hint": "notebook"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "108",
+   "mood": "methodical",
+   "pacing_hint": "quiz: list each man's outfit, then test the choice"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. The cabin is empty; she checks for people (007-014). It is Oomori's boat; she calls Oomori the culprit's / criminal's (006, 011).",
+  "The jacket and tie are Noda's from yesterday (039). The text does not say why they are there; keep her reaction as in the original (accomplice of Oomori? the burglar?, 048-049, 051).",
+  "Outfits for the quiz (keep exactly): Jinguji = brown suit, greyish-green tie; Kumano = white suit, blue tie with white polka dots; Noda = light grey suit, green tie; Ishizuka = drab 'sewer-rat grey' suit, striped tie.",
+  "Wrong picks: Jinguji (tie similar, suit clearly different), Kumano (tie is blue with white dots), Ishizuka (his suit is drab grey, and he could have cleared it away earlier). Right pick: Noda's.",
+  "Quiz choices keep the fixed English: 'Jinguji's', 'Kumano's', 'Noda's', 'Ishizuka's', 'Someone Else's'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯罪者 = the criminal (Oomori); a lovely boat used for flight; gender not stated in the line."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 = the culprit; at this point Miki does know it is Oomori's boat."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "不謹慎 = 'inappropriate' to think of a pleasure cruise at a time like this."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Does Oomori have a male accomplice?' then 'the burglar who broke in at our place?': a guess, not a fact."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As if relaxing on his own boat, taking off jacket and tie.' Her bewilderment, not an accusation."
+  },
+  {
+   "line_id": "102",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ドブネズミ色",
+   "subtext": "'Sewer-rat grey': a dingy brownish grey."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If it were Ishizuka's he could have cleared it away when he went in earlier."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

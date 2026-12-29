@@ -1,0 +1,75 @@
+{
+ "summary": "Daytime street scene: car noise, crossing, Jinguji buys Marlboro for 280 yen. The road and shops are described; one car carries the red letters KAMA.",
+ "tone_profile": "Dry, city-weary narration; small ironies about traffic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0098",
+   "mood": "cynical, observant",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0100",
+   "mood": "curious, a hook",
+   "pacing_hint": "0100 lands as a clue"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0105",
+   "mood": "flat, familiar",
+   "pacing_hint": "low-key"
+  }
+ ],
+ "invariants": [
+  "Marlboro costs 280 yen at the vending machine.",
+  "0100: the letters KAMA (color 2) are copied exactly, once, and never explained; they are a bonus-menu password.",
+  "The street is noisy and crowded; the shops are close to the office and mostly eateries and coffee shops.",
+  "The car with the old-fashioned flashy lights is only seen for a moment."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Idle wonder whether this place is ever empty; 0005 shrugs it off."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Parked cars cause jams, and slowing cars may be a good thing: wry safety remark."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "十数年前に流行ったビカビカの電飾 = glittering lights that were in fashion over a decade ago",
+   "subtext": "The car looks dated; he wonders about the owner's taste."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The glowing letters stay in his mind afterward; mark of a clue."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

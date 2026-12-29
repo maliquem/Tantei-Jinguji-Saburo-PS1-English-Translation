@@ -1,0 +1,96 @@
+{
+ "summary": "Narrator Jinguji (ore). Kuma sees him to the reception desk and says he won't ask about the source. A policeman whispers something to Kuma, who shouts and rushes to Jinguji: Shouichirou Gotou has been murdered, and the suspect is Kyousuke Yono, held as a person of interest. They hurry to the holding cells, both certain Yono could not kill.",
+ "tone_profile": "Warm, then jolting; short, urgent.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "easy trust",
+   "pacing_hint": "relaxed"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "012",
+   "mood": "sudden alarm",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "021",
+   "mood": "shock, disbelief, resolve",
+   "pacing_hint": "short exchanges"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Kumano's rank: 警部 = Inspector; the cop addresses him 'Inspector Kumano'.",
+  "Gotou was killed; the suspect is Kyousuke Yono; he is being held (拘留中) as a person of interest.",
+  "Jinguji and Kuma both believe Yono cannot have killed anyone; Kuma voices 'revenge for wife and son' as the motive pointing at Yono.",
+  "Box 022 is filler '０１２３４': ignore."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I won't ask you to name your source, so don't worry.' A kindly wink."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the policeman",
+   "addressee": "Kumano",
+   "register_level": "deferential, hushed",
+   "register_shift": null,
+   "idiom_or_pun": "お耳に入れたい",
+   "subtext": "'Something I'd like to bring to your attention' (confidential); trails off."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "仲間割れ",
+   "subtext": "'A falling-out among them?' (the gang/partners turned on Gotou)."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "grave",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It doesn't seem so': a gang falling-out is ruled out; suspect is Yono."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "grave, trailing",
+   "register_shift": null,
+   "idiom_or_pun": "かたきを討つ",
+   "subtext": "'To avenge his wife and son' (hurt, not dead; the phrase is figurative revenge)."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "重要参考人",
+   "subtext": "'Person of interest' (not formally charged), held in custody."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji / Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma, too...' trailing: Kumano also believes in Yono's innocence."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

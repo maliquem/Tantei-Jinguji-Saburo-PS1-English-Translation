@@ -1,0 +1,94 @@
+{
+ "summary": "Kabukicho shop-lined street by day. Jinguji (narrator) muses on Shinjuku never sleeping, order (Metropolitan Government Building) versus chaos (here), the shops, and the sting job. Destination menus.",
+ "tone_profile": "Noir-ish, dry reflective narration about the city.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "noir, reflective",
+   "pacing_hint": "slow, two sentences"
+  },
+  {
+   "start_line_id": "002",
+   "end_line_id": "025",
+   "mood": "flat, menu/item",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "037",
+   "mood": "observational, weary",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "038",
+   "end_line_id": "046",
+   "mood": "business-minded, musing",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "Time of day is daytime; shops (including adult entertainment) are not yet open; the area wakes after sundown.",
+  "Metropolitan Government Building = symbol of order; this district = symbol of chaos (leitmotif).",
+  "1996: sting operations (オトリ捜査) are not yet legalized in Japan; he is to find the marijuana dealers and their hideout.",
+  "No cigarettes; vending machine is across the road, too much bother."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Shinjuku/this area",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'夜は存在しない' = night does not exist: it never goes dark/quiet."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "秩序の象徴 / 混沌の象徴",
+   "subtext": "Contrast: Tocho = order, here = chaos; 'さしずめ' = 'you could say'. Trails off with …"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "the shops",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "風俗関係の店 = adult entertainment shops",
+   "subtext": "Matter-of-fact, not leering."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "such shops",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "老舗 = long-established shop",
+   "subtext": "Dry joke: two years in business already counts as established."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'俺にはあまり関係のない店' = shops he does not frequent; self-mocking."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Japan",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "States that entrapment-style stings are not yet legal in Japan in 1996."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

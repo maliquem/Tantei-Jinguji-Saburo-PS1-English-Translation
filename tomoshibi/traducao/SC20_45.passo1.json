@@ -1,0 +1,87 @@
+{
+ "summary": "Austria travel guide, part 2: overview of Vienna divided by the Ring road (St. Stephen's Cathedral and the Old Town inside it), 'Wien ist anders', then the State Opera (1869, Don Giovanni, about 300 performances a year) and the City Hall at Christmas (1882, 98 m spire, Christmas market, hot punch).",
+ "tone_profile": "Friendly tourist-brochure voice (です/ます): polite, plain, welcoming, concrete facts; a short cheerful host, no irony.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "neutral, informative",
+   "pacing_hint": "title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0008",
+   "mood": "welcoming",
+   "pacing_hint": "welcome and the Ring layout"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0014",
+   "mood": "neutral, informative",
+   "pacing_hint": "State Opera"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0021",
+   "mood": "neutral, informative",
+   "pacing_hint": "City Hall at Christmas"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0022",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title (repeat of 0024 of SC20_44)"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0024",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "The Ring (リンク) splits the city; the Old Town and {c1}St. Stephen's Cathedral{c0} (シュテファン大寺院, in the game) are inside it; trams, subway and buses make moving easy.",
+  "'Wien ist anders!' (Vienna is special), spelled in katakana with the translation in parentheses.",
+  "State Opera: one of the three great opera houses of Europe with Milan and Paris; built along the Ring; completed 1869 and opened with Mozart's Don Giovanni; frescoes themed on The Magic Flute on the tour; nearly 300 performances a year of opera and ballet.",
+  "City Hall: finished 1882, neo-Gothic, a 98 m spire; Christmas market in the courtyard from November to December; people drink hot wine called Punsch in below-zero cold."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『ウィーン　イスト　アンデレス！』: the German phrase 'Wien ist anders!' written in katakana, with the gloss '(ウィーンは特別)'; keep the phrase and the gloss",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ヨーロッパ三大オペラ劇場: with Milan and Paris"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こけら落とし: the opening performance; 「ドン・ジョヴァンニ」 in quotes"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パンチ: hot spiced wine (Punsch), not 'punch' the fruit drink",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

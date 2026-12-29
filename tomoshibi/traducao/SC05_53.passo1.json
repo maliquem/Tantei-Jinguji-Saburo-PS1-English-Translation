@@ -1,0 +1,237 @@
+{
+ "summary": "Inside Yodobashi Police Station, reception: Jinguji has Kuma or Miyoshi paged (or Kobayashi, who is out), chats with Shirahato (jokes, flirting that fails) and looks at the police poster. Kuma wants to talk elsewhere; Miyoshi leads him to the reception room.",
+ "tone_profile": "Comic, light; Jinguji awkward in jokes, Shirahato teasing and unshakable. Official politeness at the desk.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "wry, idle",
+   "pacing_hint": "smoke lines: no smoking in the station"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0048",
+   "mood": "menu text",
+   "pacing_hint": "labels"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0061",
+   "mood": "observational, warm",
+   "pacing_hint": "the station, a greeting from Shirahato"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0106",
+   "mood": "businesslike",
+   "pacing_hint": "paging; Kumano's memo; Miyoshi's intro"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0126",
+   "mood": "brief",
+   "pacing_hint": "Kuma's cue; Miyoshi's lead; exit"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0179",
+   "mood": "comic, teasing",
+   "pacing_hint": "Shirahato banter: three joke answers"
+  },
+  {
+   "start_line_id": "0180",
+   "end_line_id": "0184",
+   "mood": "dry",
+   "pacing_hint": "poster"
+  }
+ ],
+ "invariants": [
+  "Kumano left a memo: the forensics is finished; ask Miyoshi directly (signed 熊野). The right-aligned signature is on its own line.",
+  "Miyoshi handled the forensics on the new gun; Jinguji has known her for years; she is a very good forensics officer and a quirky one whose hobby is forensics.",
+  "Jinguji asks for Kumano as 'Inspector Kumano' in front of the desk; it shifts from 'Kuma' elsewhere.",
+  "Shirahato's flirty banter is a joke on Jinguji; his claims ('turn myself in', 'came to see you') are jokes, not real."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Dry joke: the smoking ban has not been lifted",
+   "subtext": null
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma is not in the station; he needs to be paged."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The receptionist is a face he does not know; gender is not given."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He uses 警部 (Inspector Kumano) here, not 'Kuma'."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Receptionist (gender unknown)",
+   "addressee": "Jinguji",
+   "register_level": "Official courtesy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": "Official courtesy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano is out; the memo is a courtesy."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": "Slightly formal",
+   "register_shift": null,
+   "idiom_or_pun": "いかにも: 'indeed, I am'",
+   "subtext": null
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Kumano (memo)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Memo text; keep as a short note with the signature."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Receptionist",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "小林刑事 = Inspector Kobayashi (his official title here)."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "Familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants to talk in private."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "Polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Inspector Kumano' told her already."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ウマが合わない: don't hit it off",
+   "subtext": null
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kobayashi is the example of someone who clashes with her."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "Cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "ふふっ = 'Hee hee' (Shirahato)",
+   "subtext": null
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shirahato",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "環境破壊罪: a joke charge of 'environmental destruction' for smoking too much",
+   "subtext": "Deadpan joke."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "Teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He jokes with a straight face; she says he looks serious."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Narration (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thought he said it with a light smile."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Shirahato",
+   "addressee": "Jinguji",
+   "register_level": "Teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Your face says it is forced'."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Narration (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おべっかがむいていない: flattery does not suit me",
+   "subtext": "His charm fails."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shirahato",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was not hurt: 'not a scratch'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

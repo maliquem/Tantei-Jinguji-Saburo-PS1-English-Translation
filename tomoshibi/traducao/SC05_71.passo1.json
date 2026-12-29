@@ -1,0 +1,49 @@
+{
+ "summary": "Night version of the underpass scene (SC05_64): smoking asides, the notebook, key chain and Chou, thoughts about Maeda, looking around the underpass, the loud crowd, and the exit.",
+ "tone_profile": "Dry and quiet; warm with Chou.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "idle, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0049",
+   "mood": "gentle, warm",
+   "pacing_hint": "Chou scene"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0071",
+   "mood": "thoughtful",
+   "pacing_hint": "short lines"
+  }
+ ],
+ "invariants": [
+  "Same facts as SC05_64: Jinguji speaks politely to Chou; the key chain was found in the park; Maeda sleeps around the West Exit (no color mark in this version of the line, keep it as the original has none).",
+  "At night the underpass is full of loud young people in flashy clothes; time passes the same day or night."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoke drifting as if looking for the exit in a closed space."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he found the key chain in the park (公園), unlike SC05_64 where he only says 'found'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

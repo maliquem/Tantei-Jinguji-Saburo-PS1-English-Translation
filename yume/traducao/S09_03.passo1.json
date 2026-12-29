@@ -1,0 +1,322 @@
+{
+ "summary": "Jinguji, narrating, goes to the front of the chemistry lab (the qualitative chemistry lab) where Yuka worked. An unnamed woman asks if he is from the university; she turns out to be associate professor Oomori. She says Yuka has been absent two days and she is worried, asks whether he is police, and says she does not know where Yuka is or what PCD means. He thinks of her as a potential source on Yuka's university life. He cannot smoke in the corridor, the lab is locked, and he decides where to go next.",
+ "tone_profile": "Jinguji: dry, observant, self-mocking about cigarettes. Oomori: cool, polite, composed; her lines must read as plausible first-time and fully checkable later.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "setup, looking around",
+   "pacing_hint": "branch openings"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "045",
+   "mood": "observant",
+   "pacing_hint": "look-at boxes; first impression of Oomori; locked lab"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "077",
+   "mood": "polite, probing",
+   "pacing_hint": "conversation with Oomori"
+  },
+  {
+   "start_line_id": "078",
+   "end_line_id": "118",
+   "mood": "dry, routine",
+   "pacing_hint": "cigarette business and no-smoking rule"
+  },
+  {
+   "start_line_id": "119",
+   "end_line_id": "143",
+   "mood": "routine",
+   "pacing_hint": "inventory"
+  },
+  {
+   "start_line_id": "144",
+   "end_line_id": "150",
+   "mood": "probing",
+   "pacing_hint": "PCD question to Oomori"
+  },
+  {
+   "start_line_id": "151",
+   "end_line_id": "173",
+   "mood": "routine",
+   "pacing_hint": "menu: where to go next"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The woman in the white coat is first labelled 'woman'; she gives her name and rank as Oomori, associate professor of the lab, only in 053. Do not name her before that line.",
+  "Oomori says Yuka has been out 'two days' (today makes two) and does not know why; has no idea where she is; is worried Yuka may have been caught up in some incident; asks if he is police; he says he is a personal acquaintance.",
+  "Oomori says she has never heard of PCD, as far as she knows. Keep this plain, no extra hedging or emphasis, so it stays plausible and checkable later.",
+  "Oomori asks him to have Yuka contact her if he sees her.",
+  "Her no-smoking warning to Jinguji in the corridor.",
+  "The lab door is locked; nobody else is around.",
+  "Jinguji's pack is empty or he holds off; cigarette boxes are mood.",
+  "Cell phone: signal weak here; he decides it would be rude to call in public."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Passing note: she may know something about Yuka. Not suspicion."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chemistry people might know the word PCD; PCD stays bare."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If an associate professor does not know PCD, it may not be chemistry at all: a plain inference, no hint of suspicion."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt about whether PCD really connects to Yuka."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "…なんてことは、あるのだろうか",
+   "subtext": "A passing 'could Oomori be lying?' thought; ironic: keep it as a fleeting, unfounded question, nothing more."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "the woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "White coat suggests chemistry or medicine; she is not yet named."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Beakers and cylinders: things he remembers from childhood science."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Woman (Oomori)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're not from the university, are you?' polite check on a stranger."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Woman",
+   "register_level": "Polite (私)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he is an acquaintance of Yuka, introduces himself."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Woman (Oomori)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "Speaker label changes to 大森 at 054",
+   "idiom_or_pun": null,
+   "subtext": "Lines 053 to 055 are one speech: she gives her name and rank in 053, then the label becomes Oomori."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yuka is not here today.'"
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nagata-san' is the surname Nagata; she is polite and formal: Ms. Nagata."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She trails off: 'I'm not sure of the reason myself.' Stays vague."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Today makes two days.' Original contradictions on days are kept as written."
+  },
+  {
+   "line_id": "066",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if he is police: subtext only that she worried; don't add suspicion."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologises for the suspicion: she worries Yuka got caught up in an incident."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite request, asks him to tell Yuka to get in touch. 'If you should see her.'"
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His pack is empty; he decides to remember Oomori as someone who knows Yuka's life at the university."
+  },
+  {
+   "line_id": "100",
+   "resolved_subject": "Woman (labelled 女性)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No-smoking warning from Oomori, still labelled as the woman."
+  },
+  {
+   "line_id": "111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From Oomori's talk he judges that Yuka's disappearance is not yet public."
+  },
+  {
+   "line_id": "114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: 'No smoking here. Besides, I had none.'"
+  },
+  {
+   "line_id": "128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Signal is poor but just enough to call."
+  },
+  {
+   "line_id": "136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calling out of the blue in front of people would be rude."
+  },
+  {
+   "line_id": "146",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A chemical symbol?' she asks, not sure what PCD is."
+  },
+  {
+   "line_id": "148",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "私の知る範囲では",
+   "subtext": "Literal: 'Not a term I've heard, as far as I know.' Keep it as plain as the Japanese."
+  },
+  {
+   "line_id": "150",
+   "resolved_subject": "Oomori",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No, I really can't think of anything.'"
+  },
+  {
+   "line_id": "161",
+   "resolved_subject": "Woman (voice behind him)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The woman who spoke earlier (Oomori) asks if he's looking for something; she is still labelled woman here."
+  },
+  {
+   "line_id": "171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Better to talk to Oomori before leaving."
+  },
+  {
+   "line_id": "172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No need to hurry; a woman who might talk has just appeared."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

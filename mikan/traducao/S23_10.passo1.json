@@ -1,0 +1,29 @@
+{
+ "summary": "Narrator Yono. The fluorescent light comes on and shows what had snagged his foot: Gotou's wheelchair. Gotou himself lies face-down in its shadow, bleeding from the back of the head.",
+ "tone_profile": "Shock, stripped-down, factual.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "shock",
+   "pacing_hint": "slow reveal"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono. Boxes have 2-3 lines only.",
+  "Gotou is lying face down, bleeding from the back of his head; the source does not say he is dead here.",
+  "The wheelchair was empty and caught his foot (he tripped on it). Keep the wheelchair: S24_23 depends on it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "the wheelchair",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "足に引っぱった物",
+   "subtext": "Awkward original: 'the thing that had caught/pulled at my foot' = he had snagged his foot on something in the dark; it was the wheelchair."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,80 @@
+{
+ "summary": "Jinguji resumes the stakeout at Sunny Palace as night falls. Nirasaki may walk out toward the main street; Jinguji can follow or let him go. After losing him, he sees a chance to slip into the room, or to ask Kuma to trace the taxi number without naming Nirasaki.",
+ "tone_profile": "Dry noir; patient and tense; many short reflective lines that repeat earlier stakeout lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0079",
+   "mood": "dusk and night, waiting and cravings",
+   "pacing_hint": "short lines; each variant stands alone"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0133",
+   "mood": "neutral menus, then a decision to seize the chance",
+   "pacing_hint": "terse; a short reasoning run"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0193",
+   "mood": "tense, watchful, then hurried pursuit or hesitation",
+   "pacing_hint": "short, sensory"
+  }
+ ],
+ "invariants": [
+  "Same location as SC06_46, now evening and night: Sunny Palace, Nirasaki's concrete apartment building.",
+  "If Nirasaki appears, Jinguji hides; Nirasaki walks toward the main street; the player chooses to follow at a distance or not.",
+  "Jinguji has the taxi number noted earlier; he intends to ask Kuma to trace it, but not to name Nirasaki to Kuma yet (he is sorry about that).",
+  "Nirasaki is not out for a quick convenience-store errand, so Jinguji sees a chance to search his room.",
+  "Entering the apartment: only sensible if Nirasaki is out; if Nirasaki may still be in, entering could wreck everything.",
+  "A key variant says there is nothing more to find in the room if Jinguji has already searched it; he must not take that risk again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "迅速な行動力と的確な判断力、そして大胆な決断力 = a three-part list of qualities needed now",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "嵐の前の静けさ = the calm before the storm; 耳殻を振動させるもの = anything that vibrates my outer ear (stilted hardboiled phrasing, meaning only the wind)",
+   "subtext": null
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will ask Kuma to trace the taxi but still keeps Nirasaki's name from him; the apology is to Kuma."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コンビニへ = just popping to the convenience store",
+   "subtext": "Nirasaki did not look like he was off on a quick errand."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まだまだ序の口 = only the beginning; お話にならない = would be hopeless",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,76 @@
+{
+ "summary": "Narrator: Kumano. Back at Criminal Investigations, he lies to a colleague that he has things to check; the truth is he is stalling before the Doukokukai.",
+ "tone_profile": "Kumano (washi) narrates in first person; self-dramatizing, dry, jovial, pompous with sheepish drops.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "evasive",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "018",
+   "mood": "musing",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "031",
+   "mood": "item and desk",
+   "pacing_hint": "brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. His excuse to the colleague is a lie (007).",
+  "He must go to the Doukokukai and is stalling."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Colleague",
+   "addressee": "Kumano",
+   "register_level": "friendly, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊野さん = Inspector Kumano by staff; teasing that he's back again."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano",
+   "addressee": "Colleague",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Makes up an excuse."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits the excuse was a lie."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bitter joke about staff competence."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's testimony is more reliable than the files."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

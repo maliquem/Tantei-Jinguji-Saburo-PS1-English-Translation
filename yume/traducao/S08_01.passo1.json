@@ -1,0 +1,177 @@
+{
+ "summary": "Kumano narrates, reception area of Yodobashi Police Station. He finds Noda and invites him to eat. Noda says he dislikes people like Kumano and does not believe in trust; Kumano argues trusting is for the truster's own sake and says Noda reminds him of someone. Noda agrees to continue over a meal; Kumano goes to fetch his wallet. Filler: receptionist, meeting-room door, mustache, notebook, photo, destination menu.",
+ "tone_profile": "Kumano: fatherly, patient, a little pompous, then plain and sincere; Noda: stiff, clipped, defensive, formal. The trust talk is the emotional core; keep it simple and human, not philosophical.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "quiet, preoccupied",
+   "pacing_hint": "short look boxes"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "033",
+   "mood": "cold confrontation",
+   "pacing_hint": "Noda's lines clipped; Kumano mild"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "070",
+   "mood": "slow, probing, then warming",
+   "pacing_hint": "Kumano's longer speeches; Noda short replies and silences"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "134",
+   "mood": "idle, wry",
+   "pacing_hint": "single-thought boxes; 072-081 receptionist banter"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Noda is stiff and formal with Kumano (自分, アナタ) and does not hint at anything hidden.",
+  "Earlier (before this scene) Kumano told Noda he trusted him; Noda resents the word being used lightly.",
+  "Noda says he does not believe in trust between people at all, 'both' giving and receiving it; he thinks it cannot hold (成立しない).",
+  "Kumano's view: trusting is for himself, a support for him even for a moment; he does not trust blindly; he cannot say how he decides.",
+  "Kumano says Noda may remind him of someone, and the person is NOT named (061-062 silence). Same for 'that guy' in 101. Do not say who.",
+  "Meal invitation: a place opposite the station (cut off at 022). Kumano goes back to Criminal Investigations for his wallet.",
+  "Reception clerk is a man who calls Kumano 'Kuma'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "014",
+   "resolved_subject": "the meeting room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Grumble: even off duty, cops get dragged in; keep the dry complaint"
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "お前さん = 'my friend', fatherly; 'Noda' not 'kid'",
+   "subtext": null
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: Noda interrupts at 023"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "自分 = 'I' (stiff); アナタ = 'you' used coldly",
+   "subtext": "Personal rejection of Kumano's type of person, not of Kumano's rank"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "人間同士の信頼 = trust between people",
+   "subtext": "He does not want to believe in it (029)"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "gently teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two acts: being trusted by others vs trusting others. Keep both distinct"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "trust (そんなもの)",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "成立しない = 'doesn't hold / can't really exist'",
+   "subtext": null
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Noda (and people in general)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見返り = something in return",
+   "subtext": "Kumano says people expect repayment for trusting; he does not"
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": "sincere",
+   "register_shift": "from probing to personal",
+   "idiom_or_pun": null,
+   "subtext": "'for myself, not for anyone else'"
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What is your standard for deciding?'"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Noda (resembles a third person)",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed person; Kumano falls silent at 062. Keep unspecified (no 'my old partner')"
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "reception clerk",
+   "addressee": "Kumano",
+   "register_level": "friendly, rough",
+   "register_shift": null,
+   "idiom_or_pun": "油売ってていいのかい = 'are you allowed to goof off here?' (油を売る = to loaf)",
+   "subtext": null
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda appears behind Kumano; the box hangs as a cut-in"
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシヘ = typo for ワシへ",
+   "subtext": "Kumano guesses Noda is dissatisfied with him"
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He's just like that guy': unnamed person, same as 060"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

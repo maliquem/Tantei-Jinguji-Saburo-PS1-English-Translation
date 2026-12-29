@@ -1,0 +1,45 @@
+{
+ "summary": "Inside Shouka's apartment building: silent, empty, with no neighbor to question. Jinguji cannot enter her room (the key is with the landlady and Shouka is in hospital in Austria) and decides it would be rude anyway. He renews his resolve to find the truth and eventually leaves.",
+ "tone_profile": "Still, lonely, a little uneasy; an inward vow at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "hushed",
+   "pacing_hint": "short; smoke and sounds of trees"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0055",
+   "mood": "lonely, resolved",
+   "pacing_hint": "short descriptions, then a vow"
+  }
+ ],
+ "invariants": [
+  "The key to Shouka's room is with the landlady, and Shouka is hospitalized in Austria, so Jinguji cannot get in (0043-0044).",
+  "He would not enter a woman's room without reason, even as an acquaintance (0046-0047).",
+  "Ringing the intercom is pointless because nobody is inside (0049).",
+  "He vows to uncover the truth (0038) and to do his best so Shouka can walk through this door again healthy (0040)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "樹々のさざめき = soft rustling of trees",
+   "subtext": null
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unspoken unease, then self-reassurance in 0038 (a vow, not a doubt)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

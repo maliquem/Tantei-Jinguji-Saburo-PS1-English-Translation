@@ -1,0 +1,63 @@
+{
+ "summary": "In front of Yodobashi Police Station Jinguji thinks about the place and the people: Kuma and Kobayashi, with Miyoshi. A gag in the entrance: a suspicious-looking man glares at him from the glass, and it is himself.",
+ "tone_profile": "Dry, comic, affectionate toward the station staff.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "wry, patient",
+   "pacing_hint": "short; cigarette jokes and one-liners about Kobayashi"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0072",
+   "mood": "comic",
+   "pacing_hint": "the entrance gag builds over three boxes (0060-0067) with a pause box at 0065"
+  }
+ ],
+ "invariants": [
+  "Smoking is forbidden inside Yodobashi Police Station (0008).",
+  "Jinguji trusts the force because of Kuma and Kobayashi, while joking that Kobayashi may be scarier than a yakuza (0014-0015); without knowing Kuma and Miyoshi he would assume everyone inside is grim (0018-0019).",
+  "The 'suspicious man glaring' is Jinguji's own reflection (0060-0067). Do not reveal it until 0066.",
+  "0010: in one branch he walked in and came out again having done nothing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji; 熊さん = Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassured by the friends he has there; Kobayashi is the exception (0015, 0019)."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "黒に白 = black and white, the police colors",
+   "subtext": null
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The glaring man in the glass door is himself."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "端から見ると = from the outside / to a bystander",
+   "subtext": "A self-mocking admission: he looks like a criminal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,124 @@
+{
+ "summary": "Narrated by Jinguji (ore). At the landfill site the smell is worse and the soil is oddly discolored, buried with countless drums. Jinguji gets a soil sample secretly by tearing a notebook page while Yono and the guard talk. The guard admits that some workers fell ill, that the company denies any link, and that he himself is unsure; Jinguji realizes he may also be a victim. Jinguji asks to see more of the plant; the guard agrees but not inside the treatment site.",
+ "tone_profile": "Dry, uneasy, compassionate toward the guard; stealthy mini-heist at 044-048.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "oppressive, smoking scolded",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "026",
+   "mood": "suspicion about soil and the guard",
+   "pacing_hint": "independent boxes by branch"
+  },
+  {
+   "start_line_id": "027",
+   "end_line_id": "036",
+   "mood": "guard's doubt surfaces, trailing off",
+   "pacing_hint": "slow, hesitant; ellipses"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "057",
+   "mood": "covert action then relief",
+   "pacing_hint": "brisk, with a comic scolding at 047-048"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "The landfill has countless drums buried in shallow ground and the soil is abnormally discolored.",
+  "Jinguji takes a soil sample by tearing a page from his notebook while Yono and the guard talk, and wraps soil in it; the guard only warns him not to go there, and nothing indicates he realizes the sample was taken.",
+  "The sample might reveal why the plant needs foreigners, if it links the poor environment to sick workers.",
+  "The guard says some workers got ill, the company says it is unrelated, and he himself does not really understand; he has nowhere else to work.",
+  "The guard may himself be a victim if the company is deceiving him.",
+  "Jinguji asks to see the facility instead; it is Sunday so the guard cannot show the inside of the treatment site.",
+  "Yono says they only need to look."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cut off by the guard (unfinished 'cigarette...')"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お兄さん = young man/mister",
+   "subtext": "'you can't do that!'"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'no abnormality' is unlikely: understated sarcasm"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "rural, trailing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "hesitation: 'only...' he drops his reassurance"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "the company",
+   "addressee": null,
+   "register_level": "rural",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'but the company says it's unrelated...' sentence left open"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "rural, old, uses わし",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "honestly he does not understand either"
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "rural, scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "warns him off the discolored soil, not aware of the sample"
+  },
+  {
+   "line_id": "050",
+   "resolved_subject": "the guard",
+   "addressee": "Jinguji",
+   "register_level": "rural, polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the facility is closed on Sunday so he can't show the plant interior"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Yono",
+   "addressee": "the guard",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono, still in tourist role"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

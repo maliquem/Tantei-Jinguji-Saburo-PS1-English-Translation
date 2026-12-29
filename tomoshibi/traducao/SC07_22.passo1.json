@@ -1,0 +1,66 @@
+{
+ "summary": "Inside Iwatani's building on the way out, with the search done. Jinguji thinks about Iwatani's motives and Masataka; he must leave before the police squad arrives or Kumano will be in trouble.",
+ "tone_profile": "Heavy, wary.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "brooding",
+   "pacing_hint": "recap, smoking musings, urgency to leave"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0036",
+   "mood": "neutral",
+   "pacing_hint": "notebook, save"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0047",
+   "mood": "tense",
+   "pacing_hint": "look texts and the choice to leave"
+  }
+ ],
+ "invariants": [
+  "Iwatani links Shouka's case and the gun smuggling; his real motive is unknown; leave before the police squad arrives."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "what is Iwatani's true intention?"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "where did Iwatani get connected to Nirasaki?"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the worst result for Masataka"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if the police find Jinguji there, Kumano is in a worse position"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

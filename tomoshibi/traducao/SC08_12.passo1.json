@@ -1,0 +1,56 @@
+{
+ "summary": "Outside Bar Kasumi, Jinguji decides where to go next; he looks at the street, the bar, the office and the new coffee shop whose signature coffee Youko mentioned.",
+ "tone_profile": "Dry, restless, a little wistful; short narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0070",
+   "mood": "restless, wistful",
+   "pacing_hint": "short observations per target"
+  }
+ ],
+ "invariants": [
+  "It is late May, the wind is cold.",
+  "The coffee in the shop is named BERG (German for 'mountain'); keep the color marks.",
+  "He has already told Kasumi and Manami about Austria."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Implies Masataka knows Austria and could have said whether they sell Marlboro there; keep it light."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: the view is already burned into him, he could not forget it if he tried."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "the coffee shop",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "名物のコーヒーが出来た = the shop now has a signature coffee",
+   "subtext": "Told to him by Youko."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＢＥＲＧ",
+   "subtext": "He recalls the name and that it is German for mountain; keep the color mark around BERG."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,40 @@
+{
+ "summary": "Miki and Youko return to the agency's front door. Look texts on Youko, window, shops, surroundings; lines about waiting for Jinguji; ear-touch thoughts; menu Go Inside.",
+ "tone_profile": "Miki: quiet, grateful, looking at the street.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "025",
+   "mood": "quiet, observational",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "033",
+   "mood": "gentle",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "054",
+   "mood": "hopeful, tired",
+   "pacing_hint": "short thoughts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki. Jinguji is still out; Youko says so (027).",
+  "Today is day 4 (038)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "032",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "030-033 are Miki's own lines (spoken to Youko); 033 'Aren't we going back to the office yet?' is a nudge to go in, not a question about leaving."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

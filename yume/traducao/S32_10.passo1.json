@@ -1,0 +1,128 @@
+{
+ "summary": "Early morning, Jinguji drops into Bar Kasumi, empty but for Kasumi, who is there only because of a plumbing repair. She serves coffee, they talk quietly (he does not tell her what's happening), and she proposes rock-paper-scissors; when he beats her she gives him the four letters INTR as a tip she thinks might be useful. She reminds him Youko might be worried; he realizes he cannot stay long. He leaves with a heavy heart over Kumano's attack and the news he cannot bring.",
+ "tone_profile": "Warm, hushed, quietly funny, with fatigue and unease beneath. Kasumi is gentle, courteous, a little playful and childlike when she wins.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "surprise, a quiet bar",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "183",
+   "mood": "affectionate, calm; portrait of Kasumi and the bar",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "184",
+   "end_line_id": "409",
+   "mood": "gentle teasing, a small game",
+   "pacing_hint": "light, quick"
+  },
+  {
+   "start_line_id": "410",
+   "end_line_id": "447",
+   "mood": "worry about Youko and Miki, bitter morning smoke",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "448",
+   "end_line_id": "494",
+   "mood": "items, then leaving",
+   "pacing_hint": "normal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. It is morning; Kasumi is at the bar only because a plumber is due (177, 180). She is the owner in practice; her sister Manami is not there.",
+  "Jinguji has not yet told Youko that Kumano was attacked (436) and wishes he could report that Oomori had been caught (440). Youko and Miki may have stayed up waiting for news of the arrest (434). He dreads telling them who Oomori's accomplice is (443); do not name the person here.",
+  "Rock-paper-scissors: Kasumi's hand is described in each box and the outcome (tie, she lost, she won) must match: open hand = paper, closed fist = rock, two fingers = scissors. Rock beats scissors, scissors beat paper, paper beats rock.",
+  "When Jinguji wins, Kasumi gives 'INTR': four letters, and says it may not relate to the case. Copy the letters as they are; they mean nothing to the case.",
+  "She calls herself a strong player (197) and praises his luck (206).",
+  "The cell phone is not to be used inside (459): business calls wait until he is outside."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Kasumi, off-screen, not yet seen",
+   "addressee": "whoever came in",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "177",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Lucky' she was here: a plumber is coming, so she is in at an hour when the bar is normally empty."
+  },
+  {
+   "line_id": "187",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "お愛想 = polite flattery, courtesy talk",
+   "subtext": "He is glad even if it is only courtesy."
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "childlike",
+   "register_shift": "tone slips from her usual composure",
+   "idiom_or_pun": null,
+   "subtext": "Unusually childish: she is a little thrilled to lose or win."
+  },
+  {
+   "line_id": "208",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "この４文字 = these four letters",
+   "subtext": "A tip for him, not obviously about the case."
+  },
+  {
+   "line_id": "412",
+   "resolved_subject": "Kasumi; 洋子さん = Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She worries Youko will worry about him."
+  },
+  {
+   "line_id": "438",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "'happiness will run away' = a saying like 'a long face drives luck off'",
+   "subtext": "Light concern at his gloomy face."
+  },
+  {
+   "line_id": "440",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A wish contrary to fact: he would have liked to report Oomori's arrest. She is not caught."
+  },
+  {
+   "line_id": "443",
+   "resolved_subject": "Oomori's accomplice (Noda), left unnamed",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko and Miki know him; the shock is why Jinguji does not go straight to the office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

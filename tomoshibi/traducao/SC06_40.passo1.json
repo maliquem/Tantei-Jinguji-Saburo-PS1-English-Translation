@@ -1,0 +1,52 @@
+{
+ "summary": "Inside the Meiji-gumi office at night with various men present (Washizawa, Soejima, Ikeda, Shima). Jinguji asks about Masataka's attacker (a punk, Isozaki) and guns, or leaves when Imaizumi is out.",
+ "tone_profile": "Stiff manners; the men are curt and polite; Jinguji dry, with a joke about Ikeda's eyebrows.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0071",
+   "mood": "wary",
+   "pacing_hint": "stiff manners; short answers"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0141",
+   "mood": "calculating",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0279",
+   "mood": "routine",
+   "pacing_hint": "menu dialogue"
+  }
+ ],
+ "invariants": [
+  "Washizawa is one of the Three of the Meiji-gumi; he and Jinguji had friction earlier and Imaizumi told him to cooperate.",
+  "Soejima follows Mizuno and hates guns; Shima works under Mizuno.",
+  "Ikeda has half-eyebrows; Ikeda's lines use ～スっす endings and call him Mr. Jinguji.",
+  "The attacker's name Isozaki comes from here in some branches; his link to Nirasaki is the question.",
+  "Cigarette lines are small, wry and different from each other; the fixed lines (I lit a cigarette. / Out of cigarettes.) stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ikeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wanted to ask whether Ikeda grooms his eyebrows, but could not"
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke at Ikeda's expense"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

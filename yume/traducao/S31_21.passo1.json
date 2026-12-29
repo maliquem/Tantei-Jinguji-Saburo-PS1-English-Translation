@@ -1,0 +1,89 @@
+{
+ "summary": "Youko escapes the lodge by the back door and meets Kumano outside. He tells her Oomori's car rammed Jinguji's car, that Jinguji is unhurt and has gone after Oomori. Youko tells him two girls are still locked inside; Kumano goes in and tells her to wait, but she wants to follow.",
+ "tone_profile": "Relief and warmth, then renewed urgency. Kumano is jovial and fatherly with gruff concern; Youko is steady, formal, still shaken.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "039",
+   "mood": "relieved, wondering",
+   "pacing_hint": "observational, calm"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "062",
+   "mood": "reassured then urgent",
+   "pacing_hint": "short exchanges; Kumano's orders"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "102",
+   "mood": "resolved",
+   "pacing_hint": "thought variants; choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. It is the day after the marina; she was confined about one day (017, 036). She met Kumano 'the day before yesterday' (おととい, 007).",
+  "The loud crash was Oomori's car hitting Jinguji's car (045): Jinguji's car cannot be moved (049); Jinguji is unhurt and has just gone after Oomori (050).",
+  "Two girls are still locked inside with PCD addiction symptoms (054-055); there may be others (058).",
+  "Kumano says he'll look around inside and call backup; Youko is to wait somewhere safe and not move (061-062). She decides to follow him anyway (064-070) or wait (101-102) depending on the case.",
+  "Youko says 'Boss' for Jinguji; Kumano says 'Jinguji' (神宮寺君) and 'Youko' (洋子君).",
+  "'PCD' is three letters; 禁断症状 = withdrawal."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, relieved",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Table: 'Inspector Kumano'."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "おととい = the day before yesterday",
+   "subtext": "'We'd only met two days ago and yet it felt like a long time': keep two days."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Oomori's car",
+   "addressee": "Youko",
+   "register_level": "familiar, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "突っ込みおった = went and rammed into (disapproving)",
+   "subtext": "Oomori deliberately struck Jinguji's car; do not say 'accident'."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The car won't run, but Jinguji's fine; sorry to have startled you.'"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "gruff, fatherly",
+   "register_shift": "from reassuring to firm order",
+   "idiom_or_pun": null,
+   "subtext": "'Don't move!' is an order to stay put, said with worry."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The girls may go into PCD withdrawal at any time; no strength to escape on their own (083)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

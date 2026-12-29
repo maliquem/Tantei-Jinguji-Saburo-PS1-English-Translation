@@ -1,0 +1,113 @@
+{
+ "summary": "Youko narrates. Outside Bun'ei University, near Jinguji's parked Mini Cooper. Looks at Miki, sky, car, hedge and surroundings; Miki recalls getting lost at Yuka's school festival and Youko jokes Yuka may just be in the restroom. Late-day variants head back to the agency.",
+ "tone_profile": "Gentle, wistful. A slightly lighter anecdote in the middle; Youko hides her own fear from Miki.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "076",
+   "mood": "wistful, observant",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "077",
+   "end_line_id": "093",
+   "mood": "light, then quietly sad",
+   "pacing_hint": "anecdote, then a silence"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "139",
+   "mood": "tired, worried",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "140",
+   "end_line_id": "171",
+   "mood": "menu text",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Youko narrates. The Mini Cooper is Jinguji's beloved car; its presence means he is on campus (027-032). In the late variant they are leaving before him (044).",
+  "Youko met Yuka here recently (061, 112); Yuka has been missing about three days (120). Contradictions of days stay as written.",
+  "Youko had not seen Yuka for four years before that visit; Yuka had been working here the whole time (119). Keep that sense, do not change the number.",
+  "Miki's story: once at Yuka's school festival (as a middle-schooler, with a friend), Yuka disappeared and they got lost; Yuka had only gone to the restroom (080-088). Youko's remark that Yuka may just be in the restroom again (090) is a gentle joke; Miki answers with silence and a quiet 'yes'.",
+  "Police are probably already canvassing the area (073).",
+  "Youko hides her own fear from Miki (136)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "021",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irony: a bright clear sky makes her mood darker. No final period in the original."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Feels almost guilty for heading home ahead of the boss, who is still on campus."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General truth, so present tense: one person's crisis means nothing to others."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite-casual, chatty",
+   "register_shift": "drops to casual 'うん' and 'お姉ちゃん' as she remembers",
+   "idiom_or_pun": "学祭 = school festival",
+   "subtext": "Miki says 'Sis' here, not Yuka, when telling a childhood story."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "soft, casual",
+   "register_shift": "casual with Miki",
+   "idiom_or_pun": "トイレ行ってる = just gone to the toilet",
+   "subtext": "A deliberate attempt to lighten things; it does not land, which is the point of 092-093."
+  },
+  {
+   "line_id": "098",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "何も調べなかいうちに = typo for 調べないうちに",
+   "subtext": "Means: we left before looking into anything."
+  },
+  {
+   "line_id": "106",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether she should come back to the agency too (to report to the boss)."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Youko about Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even through four years of not meeting she was alive and working here; so three days missing feels unreal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

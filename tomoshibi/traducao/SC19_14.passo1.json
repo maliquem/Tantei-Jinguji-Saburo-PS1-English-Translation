@@ -1,0 +1,236 @@
+{
+ "summary": "Kumano's deduction quiz: which photo held the contact (Mail), what was suspicious (the postcard), the proof (its reflection in a puddle) and how the police found the hideout (the sender field). Every wrong answer gets a scolding that must match facts stated earlier.",
+ "tone_profile": "Kumano the quizmaster: indulgent, then increasingly exasperated, melodramatic ('I'm sad!'), gloating when the player is right. Many short reaction boxes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "tense, brisk",
+   "pacing_hint": "which photo"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0049",
+   "mood": "scolding, comic",
+   "pacing_hint": "trash photo: all dead ends"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0080",
+   "mood": "scolding, comic",
+   "pacing_hint": "pizza photo: all dead ends"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0128",
+   "mood": "probing, then pleased",
+   "pacing_hint": "mail photo: postcard path and evidence"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0160",
+   "mood": "triumphant, explanatory",
+   "pacing_hint": "the puddle and the sender-field trick"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0204",
+   "mood": "scolding, comic",
+   "pacing_hint": "stiff-envelope path: dead end"
+  },
+  {
+   "start_line_id": "0205",
+   "end_line_id": "0224",
+   "mood": "scolding, comic",
+   "pacing_hint": "vending machine photo: dead ends"
+  }
+ ],
+ "invariants": [
+  "SOLUTION PATH: Mail -> Postcard -> Yes (there is proof) -> Puddle -> From the Sender. Everything else is a designed dead end.",
+  "First question: all four photos get 'I see…'; Kumano never says which is right.",
+  "Trash photo dead ends: the notice is ordinary; PET bottles were only on the notice (he says they never came up as a topic, so do not say 'never mentioned'); neighbors' trash irrelevant; sanitation workers genuine. Beer bottle: he says 'Hm…', then asks how Sawada could have used it: Time Thrown Out (8:30; someone would have had to be watching, and nobody was), Transmitter (checked, nothing), Cipher (a cipher needs a receiver; none), Amount Inside (someone would have to see the bottle; none). All wrong.",
+  "Pizza photo dead ends: the delivery person is genuine and was the only one who could receive anything; the coins and going back inside lead nowhere; neighbors and the pizza itself are irrelevant.",
+  "Mail photo facts: postbox held 15 postcards and 7 envelopes. Sawada's name appeared ONLY on a sweepstakes envelope. One postcard had no address written for the addressee (only a made-up name, revealed at the end) and was typed on a word processor. One envelope had oddly angular contents. Postal worker genuine. Sawada posted at about 1 p.m.",
+  "Why not other proof: Time (postbox contents do not stack in order of posting); Handwriting (the postcard was typed); Fingerprints (Sawada wore gloves in the photo); Stamp (Kumano never mentioned a stamp; he says he never withholds a needed clue).",
+  "RIGHT proof: the photo shows the postcard reflected in a puddle (heavy rain the day before, SC19_17), so Sawada posted a postcard as well as the envelope. During the stakeout Kumano thought he had imagined it.",
+  "Method: Sawada wrote the hideout's address in the SENDER (return address) field and only a made-up name, no address, in the addressee field. Undeliverable mail goes back to the sender, so it reaches the hideout. The police located the hideout from the sender address. Besides, anyone checking the postbox would find nothing linking the postcard to Sawada, since only the sweepstakes envelope bore his name.",
+  "Keep 'address' (the addressee's address; the postcard had none) and 'sender' (return address) clearly distinct. The pre-filled choices are 'From the Address' and 'From the Sender'.",
+  "Why other 'how we found it' answers fail: Shape (never mentioned), Where Sent (a postbox near his home), Stamp (never mentioned), Postmark (contents were checked before reaching the post office, so no postmark yet).",
+  "Stiff-envelope path (0161-0204, 'this envelope'): its address was a real sweepstakes address; Sawada's name was NOT on it; no evidence he posted it, so 'Yes' is a lie Kumano catches ('don't lie'), and 'No' is accepted but still a dead end.",
+  "Vending machine: nothing suspicious in the machine, the coffee (Kumano put the can in the bin), the bin, the utility pole or the road."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ズバリ！！",
+   "subtext": "'Right on the mark!': a quizmaster's lead-in to a pointed question."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシは悲しいっ！！",
+   "subtext": "Melodramatic sulk. The next line says PET bottles 'never came up' as a topic; the notice did list them, so keep it to 'never came up'."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勘違いだったようだの",
+   "subtext": "Repeated for 'Choose Again': he graciously assumes the player slipped (a mis-pick), not that he erred."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'根本的に考え直した方がいいかもしれんぞ' = you may want to rethink from the ground up."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sad, wounded: he explained it so hard and was ignored."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシ、もう知らん！！",
+   "subtext": "Sulky 'I've had it with you', comic, not a threat."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tautology on purpose: a postal worker is a postal worker."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reminds the player of his own earlier statement (SC19_17/0009)."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Postbox contents are not neatly stacked in order of posting, so 1 p.m. proves nothing."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ワープロ打ち' = typed on a word processor (1990s)."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fair-play claim: every hint is inside what he told you; no clue is withheld."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うぉーい！！",
+   "subtext": "A shout of exasperation: repeating 'Nothing After All' will never solve it."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Photo-evidence reveal: the postcard is reflected in a puddle."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'最初に言ったではないか' = I told you at the very start (the postcard had no address)."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'適当な名前以外、何も書かなかった' = nothing but a made-up name."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Returned to the sender as 'addressee unknown'."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "差出人",
+   "subtext": "Mocking patience: of course you know what a sender is; Sawada, whose address we already had. '大丈夫か？' = you all right?"
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts to accept 'Yes' ('Oh, good…') then catches himself: no lying, there is no such proof."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puzzled and polite: where exactly is the road suspicious? Please tell me."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,52 @@
+{
+ "summary": "Bar Joker game: hostess explains and runs the three-card guessing game with double-up.",
+ "tone_profile": "Friendly hostess patter, polite and casual variants; short quips on win and loss. A hostess at a bar talking to Jinguji (called 神宮寺さん); polite version (です/ます, あら) or casual version (わね, ちゃう). Narration boxes (003, 007, 011 etc.) are Jinguji's short thought.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "019",
+   "mood": "cheerful banter",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "038",
+   "mood": "playful wins and losses",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "048",
+   "mood": "explanatory",
+   "pacing_hint": "even"
+  }
+ ],
+ "invariants": [
+  "Starting 10 coins; 1000 coins earns a bottle service. 'コイン' = coins, '{v}' is the number of coins kept.",
+  "Quote note: 000 and 001 end without a closing 」: the speech continues in the next box, so open quotes in each box and close only on the final box of a speech.",
+  "Choices: 聞く Listen / 聞かない Don't Listen; 続ける Continue / やめる Call It Off; やってみる Go for It / やめておく Not Now.",
+  "Three cards including one Joker, flipped and shuffled; pick the Joker. A correct pick pays double. Winnings can be bet again (double-up), still at x2; five correct double-ups in a row give a 100-coin bonus; a maximum of five double-up attempts, then start over.",
+  "026-027: five in a row, 100 coins awarded."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "024",
+   "resolved_subject": "the hostess",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He saw through it easily; she is impressed."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "the hostess",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers to bet all of the coins just won on the next round."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,137 @@
+{
+ "summary": "System messages for the PlayStation memory card: no card inserted, damaged or unformatted card, format prompt, not enough free blocks, save/load/move/delete prompts with confirmations and results.",
+ "tone_profile": "Neutral system text: polite 'desu/masu', no character voice, no narrator. Short, fixed wording.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "020",
+   "mood": "neutral, procedural",
+   "pacing_hint": "menu flow: save"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "028",
+   "mood": "neutral",
+   "pacing_hint": "menu flow: load"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "040",
+   "mood": "neutral",
+   "pacing_hint": "menu flow: move"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "050",
+   "mood": "neutral",
+   "pacing_hint": "menu flow: delete and return"
+  }
+ ],
+ "invariants": [
+  "No narrator and no character. Plain game-system wording, not an in-universe voice.",
+  "{num} is the number of a save slot (番) and must stay once in each box that has it.",
+  "Boxes with ⇒ already have English fixed; the unfixed boxes must stay consistent with them (e.g. 'Save to which slot?', 'Data {num} loaded.')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the console (no card present)",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": "メモリーカード = memory card",
+   "subtext": "cannot save because no memory card is inserted"
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "the console",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どちら = which of two (the 1 / 2 options): memory card slots, not save numbers; the fixed English says 'slot', so keep 'slot' consistent for this ambiguity"
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "the console",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": "壊れています = is damaged",
+   "subtext": null
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "the console",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": "初期化 = formatting",
+   "subtext": "leads to the 'Format it?' question at 006"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "the console",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": "空きブロック = free blocks (PS1 memory card unit)",
+   "subtext": "not enough space to save"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "the player",
+   "addressee": "the player",
+   "register_level": "polite request",
+   "register_shift": null,
+   "idiom_or_pun": "メモリーカード管理画面 = the PlayStation's memory card manager screen",
+   "subtext": "two options: insert another card, or delete data in the manager"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "the console",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": "{num}番にセーブします = I'll save to slot {num}",
+   "subtext": "番 is a slot number"
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "the console",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "which memory card (card 1 or 2); options at 019-020"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "the player",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": "移す = move (from one slot to another)",
+   "subtext": "parts 033-035 and 038-039 form one sentence in two boxes: 'Move data {num} to slot {num}'; keep the order the boxes are shown in"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the console",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": "消す = delete",
+   "subtext": "a confirmation question"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "the console",
+   "addressee": "the player",
+   "register_level": "polite system",
+   "register_shift": null,
+   "idiom_or_pun": "ゲーム画面に戻ります = returning to the game screen",
+   "subtext": "a confirmation question"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

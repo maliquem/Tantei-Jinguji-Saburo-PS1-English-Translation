@@ -1,0 +1,76 @@
+{
+ "summary": "Kumano narrates, at the entrance of Center Gai at night. Menu looks (the sign, crowd, shops: crepes, game centres), mustache lines, notebook, photo (same descriptions as S04_05, with a new line that the trail went cold), and a menu of destinations. Late lines say time is nearly up for the meet with Noda.",
+ "tone_profile": "Kumano: self-deprecating about being out of place, then resolute. Mostly short thought lines.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "021",
+   "mood": "wry, awkward",
+   "pacing_hint": "menu looks, each two or three short lines"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "042",
+   "mood": "determined",
+   "pacing_hint": "mustache then one thought; later ones say time is nearly up and thank the youths"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "062",
+   "mood": "worried",
+   "pacing_hint": "reuse of S04_05 photo lines"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "073",
+   "mood": "neutral",
+   "pacing_hint": "menu choices and travel narration"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano; Center Gai Entrance; night; crowded with young people.",
+  "Kumano last shopped here in his thirties; he is too embarrassed to queue at the crepe stand.",
+  "Time is nearly up: he should return to the meeting place with Noda; there was a small yield, thanks to the youths.",
+  "The missing girl's trail after her disappearance has gone cold.",
+  "Choice 072 returns him to Shibuya's station-front crossing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Center Gai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "巣くつ = den/nest (typo for 巣窟)",
+   "subtext": "Translate as 'den / haunt of the young'."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is it only us who live in Tokyo who think of Center Gai when we see this sign?': he is wondering if the sign is famous only for locals."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ゲンナリ = sick of the crowds."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Return to the place where I agreed to meet Noda': the same meeting point as in S04_05."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

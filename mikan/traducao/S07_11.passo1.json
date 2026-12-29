@@ -1,0 +1,177 @@
+{
+ "summary": "Narrator: Inspector Kumano (washi). Kumano and Jinguji stake out the Doukokukai and wait for Ueda to come out alone. Kumano bluffs that the necklace has Ueda's initials; Ueda denies it, which exposes that he owned a necklace, and he breaks. Kumano asks him to come in as a person of interest. Opening boxes summarize the aftermath (half a day of questioning, Jinguji visits the station next day).",
+ "tone_profile": "Kumano: confident, a little smug, sharp when the bluff lands; polite but pointed toward Ueda; Ueda snaps and deflects.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "tense, patient",
+   "pacing_hint": "summary narration"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "033",
+   "mood": "alert, expectant",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "034",
+   "end_line_id": "052",
+   "mood": "cat and mouse, then triumph",
+   "pacing_hint": "quick exchange, a hold before the bluff payoff"
+  },
+  {
+   "start_line_id": "053",
+   "end_line_id": "066",
+   "mood": "deflating, final",
+   "pacing_hint": "slow, short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ).",
+  "Kumano's bluff: he claims the necklace has Ueda's initials; it has none (initials were invented).",
+  "Ueda gives himself away by saying 'there's nothing like that on MY necklace' (so he admits he has/had one), then 'but there are initials, aren't there?' contradicting his claim of never wearing one. Keep the denial specific (initials), not generic.",
+  "Jinguji is the eyewitness who saw Ueda at the street speech wearing that necklace; he nods silently.",
+  "Kumano addresses Ueda politely (Mr. Ueda); Ueda is rude to Kumano.",
+  "The Kazumasa Ueda arrest request is 'accompany me' as a person of interest, not an arrest yet.",
+  "The scenes S07_11 branches (見る/話す/持ち物) are alternates, not a single sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "On the previous visit Kurata vouched for Ueda ('put in a word'), which kept Ueda from slipping; so this time they wait for Ueda alone."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Ueda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Summary box: Ueda was questioned by police for half a day after the confrontation."
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The next day Jinguji went to Yodobashi Police Station (Kumano narrates Jinguji's visit as hearsay/continuity)."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Ueda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ueda himself blurted out the necklace business; Kumano reads this as a clear sign of panic."
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Kumano",
+   "addressee": "Ueda",
+   "register_level": "formal police",
+   "register_shift": "polite to official",
+   "idiom_or_pun": "同行願おうか",
+   "subtext": "A request to come along, backed by the threat of arrest; 'person of interest' for 重要参考人."
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "Ueda",
+   "addressee": "Kumano",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You again' tone: しつこい = persistent, annoying."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Ueda",
+   "addressee": "Kumano",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Denies ever wearing a necklace and says Kumano has the wrong man."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Kumano",
+   "addressee": "Ueda",
+   "register_level": "polite but pointed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mentions a witness (Jinguji) who saw Ueda giving a street speech; 街頭演説 = street speech."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Kumano",
+   "addressee": "Ueda",
+   "register_level": "stern",
+   "register_shift": "shift from polite to stern",
+   "idiom_or_pun": null,
+   "subtext": "The bluff: invents engraved initials."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "賭け",
+   "subtext": "A gamble: the initials do not exist."
+  },
+  {
+   "line_id": "049",
+   "resolved_subject": "Ueda",
+   "addressee": "Kumano",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Initials? Mine ain't got nothing like that': this reveals he owns that necklace."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かかった",
+   "subtext": "Hooked him, a fishing metaphor."
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Kumano",
+   "addressee": "Ueda",
+   "register_level": "polite, mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "So you did wear a necklace after all."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Ueda",
+   "addressee": "Kumano",
+   "register_level": "rude, rattled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tries to recover; 'But it has initials, right? Either way...'. This is the second slip."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Kumano",
+   "addressee": "Ueda",
+   "register_level": "calm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "There were never any initials."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

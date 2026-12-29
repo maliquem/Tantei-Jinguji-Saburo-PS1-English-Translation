@@ -1,0 +1,69 @@
+{
+ "summary": "Kasumi runs the three-card Joker game at the bar: rules, betting, double-up, win and loss messages.",
+ "tone_profile": "Polite, graceful hostess; warm and unhurried.",
+ "beats": [
+  {
+   "start_line_id": "SC18_04_0000",
+   "end_line_id": "SC18_04_0001",
+   "mood": "cheerful welcome",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "SC18_04_0002",
+   "end_line_id": "SC18_04_0015",
+   "mood": "explaining",
+   "pacing_hint": "even, one rule per box"
+  },
+  {
+   "start_line_id": "SC18_04_0018",
+   "end_line_id": "SC18_04_0032",
+   "mood": "game flow",
+   "pacing_hint": "short result lines"
+  }
+ ],
+ "invariants": [
+  "Player starts with 10 coins; collecting 1000 coins earns a free bottle.",
+  "A correct pick pays double; a correct win can be bet again (double up), at most 5 times in a row, still 2x each time.",
+  "{v} is the number of coins held at the end; keep the mark.",
+  "Use one word for the card game throughout."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC18_04_0003",
+   "resolved_subject": "Jinguji, to himself",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent question: should I hear the rules?"
+  },
+  {
+   "line_id": "SC18_04_0021",
+   "resolved_subject": "Jinguji, to himself",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hesitating over whether to risk the winnings."
+  },
+  {
+   "line_id": "SC18_04_0019",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, admiring",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild tease: he saw through it easily."
+  },
+  {
+   "line_id": "SC18_04_0032",
+   "resolved_subject": "Jinguji, narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Out of coins, so he quits; plain narration, no quotes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

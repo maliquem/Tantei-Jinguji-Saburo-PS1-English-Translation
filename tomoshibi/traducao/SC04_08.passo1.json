@@ -1,0 +1,147 @@
+{
+ "summary": "Crossing at the start of Ome Kaido, where Jinguji meets Shiho Miyoshi of Yodobashi's forensics. Smoking branches (he is scolded about nicotine if he lights up), notebook and save, targets Surroundings, Footbridge and Miyoshi. Miyoshi keeps asking whether he has anything to analyze; she is heading to a murder scene at an apartment up the road.",
+ "tone_profile": "Comic: Miyoshi bright, sudden, clinical, using lab talk as small talk; Jinguji worn out but fond; dry past-tense narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "friendly",
+   "pacing_hint": "meeting Miyoshi"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0030",
+   "mood": "comic",
+   "pacing_hint": "smoking branches; the nicotine lecture"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0051",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes and descriptions"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0066",
+   "mood": "comic",
+   "pacing_hint": "Miyoshi: description and small talk"
+  }
+ ],
+ "invariants": [
+  "Miyoshi is Shiho Miyoshi, a forensics officer at Yodobashi; her hobby is forensics and she wants to analyze everything.",
+  "She is on her way to work, to a murder scene in an apartment nearby, planning to walk.",
+  "Jinguji calls her Miyoshi; she calls him Mr. Jinguji.",
+  "Rumor says she got married; her oddness is unchanged."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He greets her by surname alone."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鑑識官 = forensics officer; 鑑識課 = Forensics (the department).",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would be lectured again if she saw him buy cigarettes."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ライフワーク = life's work, ironic.",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks the question as if starting a lecture."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "発ガン要素 = carcinogenic factor; lab-speak.",
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She suspects he is carrying something to analyze because he seemed to hesitate."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Caught off guard; 'No, nothing' with a sheepish note."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Before she wore no makeup and had bed hair; now more feminine."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rumor says she married; unconfirmed."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "つつがなく = 'without incident', stiff formal phrase.",
+   "subtext": null
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The murder scene is an apartment nearby; she means to walk."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,137 @@
+{
+ "summary": "Case briefing: lodge murder of Akira Inoue, the scene, the four suspects, then interviews with each suspect on topics.",
+ "tone_profile": "Briefing host voice, then each suspect's own testimony.",
+ "beats": [
+  {
+   "start_line_id": "SC19_04_0000",
+   "end_line_id": "SC19_04_0032",
+   "mood": "briefing and scene",
+   "pacing_hint": "clear, one fact per box"
+  },
+  {
+   "start_line_id": "SC19_04_0033",
+   "end_line_id": "SC19_04_0042",
+   "mood": "menu",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "SC19_04_0043",
+   "end_line_id": "SC19_04_0143",
+   "mood": "interviews",
+   "pacing_hint": "varied by speaker"
+  }
+ ],
+ "invariants": [
+  "Victim: Akira Inoue, a well-known folklorist, severely diabetic, at the mountain lodge to recuperate; he took insulin by syringe.",
+  "Found by his wife Yukie; autopsy: poison injected by syringe needle while he slept; sleeping pills digested in the stomach.",
+  "At the scene: Inoue slumped across his desk, TD written in ink at his fingertips; coffee on the desk contained sleeping pills; the syringe was thrown on the floor.",
+  "Suspects: Yukie (wife), Tomoko Daiba (new maid, former nurse, his lover, brings coffee at 3 pm daily, gives insulin), Ikuo (younger brother, jobless, came to borrow money, first visit in about 3 years), Shinji Nakayama (old friend since college, visited before noon).",
+  "No outsider; single culprit.",
+  "Yukie found the body around 4 pm.",
+  "Shinji, Ikuo and Yukie were in the living room together; Yukie fetched drinks from the kitchen; Ikuo rummaged in the kitchen for food.",
+  "Ikuo does not know Tomoko's name.",
+  "Coffee and syringe were kept in the kitchen, so anyone could tamper with them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC19_04_0001",
+   "resolved_subject": "Jinguji, narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Honorific 氏 for the victim, a respectful news-report register."
+  },
+  {
+   "line_id": "SC19_04_0008",
+   "resolved_subject": "Inoue",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brought his insulin syringe, hence the syringe at the lodge."
+  },
+  {
+   "line_id": "SC19_04_0013",
+   "resolved_subject": "Jinguji, narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The coffee on the desk had sleeping pills in it."
+  },
+  {
+   "line_id": "SC19_04_0044",
+   "resolved_subject": "Yukie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "SC19_04_0045",
+   "resolved_subject": "Yukie",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off into the discovery."
+  },
+  {
+   "line_id": "SC19_04_0059",
+   "resolved_subject": "Yukie, speaking of Nakayama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate is blank but the speaker is Yukie."
+  },
+  {
+   "line_id": "SC19_04_0098",
+   "resolved_subject": "Ikuo",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "兄貴 = my brother; he calls Inoue his big brother, it is a family term, not yakuza."
+  },
+  {
+   "line_id": "SC19_04_0107",
+   "resolved_subject": "Yukie fetched the drinks (subject dropped)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ones fetching were Yukie, doing a favor for the guests."
+  },
+  {
+   "line_id": "SC19_04_0131",
+   "resolved_subject": "Yukie",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She sometimes fetched drinks from the kitchen out of courtesy."
+  },
+  {
+   "line_id": "SC19_04_0136",
+   "resolved_subject": "Tomoko, the one who gave the insulin",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nakayama points out that she is the most suspicious."
+  },
+  {
+   "line_id": "SC19_04_0142",
+   "resolved_subject": "Ikuo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He rummaged through the kitchen on his own, hungry."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,34 @@
+{
+ "summary": "Four desk drawers, under the desk and the chair are checked for the pink slip: nothing.",
+ "tone_profile": "Dry noir narration, short sentences, Jinguji's plain observation; mild self-mockery; searches take three ellipsis beats ('…', '……', '………') as a timed search animation.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "patient",
+   "pacing_hint": "search beats"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "024",
+   "mood": "patient, a hunch",
+   "pacing_hint": "search beats"
+  }
+ ],
+ "invariants": [
+  "The 'pink slip' (ピンク色の紙切れ) is the pink scrap of paper with three letters, PCD; Jinguji is searching Yuka's room for it. Never name PCD or its contents in these boxes.",
+  "The drawer targets are 1st to 4th (opened elsewhere). Nothing under the desk; nothing behind the chair."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'もしかしたら…' a hunch to check behind the chair."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

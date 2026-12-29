@@ -1,0 +1,165 @@
+{
+ "summary": "Jinguji (narrator) asks Gouzou Fuurin, boss of the Kanto Meiji-gumi, about the yakuza broker Maehara. Gouzou has Imaizumi fetch a notebook and identifies Maehara as lieutenant (shatei-gashira) of the Okayasu-gumi in Taito Ward, whose boss is Hitoshi Okayasu, 53. Gouzou warns that the gang is not for amateurs and tells him to protect his life; Jinguji says he now owes Gouzou a favour. Afterward Jinguji leaves for the Okayasu-gumi office. Many boxes are descriptions of Gouzou and the room, and cigarette branches.",
+ "tone_profile": "Dry noir; respectful but wary tone toward an old rival; Gouzou is rough, drawling, with proverbs, a cultured yakuza voice (オレ, ねェ); Jinguji is brisk and informal with him ('Dont preface, tell me everything').",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "wry, brisk",
+   "pacing_hint": "arrival; box 001 reads as the departure that ends the scene"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "030",
+   "mood": "watchful, wry",
+   "pacing_hint": "menus, inventory and descriptions of Gouzou and the room"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "051",
+   "mood": "tense, then complicit",
+   "pacing_hint": "short exchange with long beats of silence; Gouzou grudging but helpful"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "061",
+   "mood": "dry, sceptical",
+   "pacing_hint": "cigarette and inventory branches"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "079",
+   "mood": "analytical",
+   "pacing_hint": "Gouzou reads out the notebook; Jinguji absorbs"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Past tense in narration.",
+  "Gouzou Fuurin is boss (kumicho) of the Kanto Meiji-gumi; Jinguji and he have history, sometimes ally, sometimes enemy.",
+  "The target is Takashi Maehara, lieutenant (shatei-gashira) of the Okayasu-gumi in Taito Ward; boss Hitoshi Okayasu, 53, about 20 members, relatively new gang, no sake-cup bond with any big gang; front: OWI trading company.",
+  "Imaizumi is a mid-ranking member of the Kanto Meiji-gumi whom Gouzou sends to fetch the notebook.",
+  "Unspoken understanding: any information from Gouzou does not tie the Jinguji Detective Agency to the Kanto Meiji-gumi.",
+  "Jinguji owes Gouzou a favour and promises to repay it later.",
+  "Box 013 is a sign-off line; box 000 and 001 are scene-framing narration: 001 is the departure to Okayasu-gumi, shown first in the file but happening after the talk."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration says Gouzou 'came in'; the scene opens as he arrives. Scene-setting only."
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Transition: after answering Gouzou with a smile he leaves the Kanto Meiji-gumi office and heads for the Okayasu-gumi office in Taito Ward. It reads as the closing beat of this scene."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal thought",
+   "register_shift": null,
+   "idiom_or_pun": "お遊びのヒント = a hint for a game",
+   "subtext": "Self-aware joke: a pull tab might serve as a game hint, though not a real investigative one."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Gouzou (quoted)",
+   "addressee": null,
+   "register_level": "narration quoting past remark",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If they're not feared, they're not yakuza': an old saying of Gouzou, recalled."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": "blunt, informal, no preamble",
+   "register_shift": null,
+   "idiom_or_pun": "前置きはなしだ = no preamble",
+   "subtext": "Asks for everything Gouzou knows about Maehara, a smuggling broker; assumes he belongs to some gang."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough, drawling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Agrees after a silent look; will have the information fetched."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "人買 = human trafficking; ヤク = dope; チャカ = guns",
+   "subtext": "Lists the gang's lines of business; the police are watching them, so they have kept a low profile lately."
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "同業者のオレ = me, one of the trade",
+   "subtext": "Even he, a fellow yakuza, thinks this gang is not for amateurs."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "命だけは大切にするこったな = just make sure you hang on to your life",
+   "subtext": "'I know you're not someone I can talk out of it, so at least look after your life.'"
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Owes him a favour; will repay in one lump later."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "舎弟頭 = lieutenant (second-tier rank)",
+   "subtext": "Identifies Maehara."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "盃をもらう = to exchange sake cups, i.e. be sworn into a larger gang's family",
+   "subtext": "The Okayasu-gumi has no patron: it is unaffiliated."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "title card / narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bare name 'Gouzou Fuurin' then 079: a caption-style tribute to Gouzou as a reliable ally."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

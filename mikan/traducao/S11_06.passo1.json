@@ -1,0 +1,146 @@
+{
+ "summary": "Sakai feeds and houses them. She explains how she met Jinguji's office; Jinguji asks about local factories; she describes the waste plant, Gotou's role, mob harassment, and her late husband's remark about foreigners in the restricted area.",
+ "tone_profile": "Jinguji, first person (ore): grateful, alert. Sakai: kind, chatty, rural, complaining about the plant.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "003",
+   "mood": "hospitality",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "004",
+   "end_line_id": "011",
+   "mood": "backstory",
+   "pacing_hint": "narration"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "034",
+   "mood": "key leads",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "046",
+   "mood": "clue lands",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "078",
+   "mood": "fatigue, reflection",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Sakai sold her land because yakuza-like men harassed her.",
+  "Gotou lured the industrial waste plant; rumor ties him to yakuza.",
+  "Yono hides motive: says he is just interested as a magazine reporter.",
+  "Her husband (Papa) worked at the plant and questioned why so many foreigners were taken into the restricted area.",
+  "The bus likely went to the plant."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "004",
+   "resolved_subject": "Yono",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hasn't been told how the two know each other."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Sakai",
+   "addressee": "Yono",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nothing funny between them."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Sakai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: she answered before he could."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Sakai",
+   "addressee": "Yono",
+   "register_level": "country",
+   "register_shift": null,
+   "idiom_or_pun": "お兄さん = young man",
+   "subtext": "Refers to Jinguji; he helped her."
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "Sakai",
+   "addressee": "Jinguji",
+   "register_level": "country",
+   "register_shift": null,
+   "idiom_or_pun": "産廃 = industrial waste",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Sakai",
+   "addressee": null,
+   "register_level": "country",
+   "register_shift": null,
+   "idiom_or_pun": "五島先生 = Gotou as politician",
+   "subtext": "Rumour only."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Yono",
+   "addressee": "Sakai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deflection: cover, not the whole truth."
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Sakai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: she did not want to discuss it."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Sakai",
+   "addressee": null,
+   "register_level": "country",
+   "register_shift": null,
+   "idiom_or_pun": "お父ちゃん = her late husband",
+   "subtext": null
+  },
+  {
+   "line_id": "045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いやす",
+   "subtext": "Ironic: her words healed fatigue because it was a lead."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko took the case, not him; he feels unworthy of the hospitality."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,50 @@
+{
+ "summary": "Night under the Ichibangai arch in Kabukicho. Jinguji buys Marlboros from his usual vending machine (or lights up) and muses on the glow and noise of the district. Menu: listening (a man shouts the password RYKA from the crowd; otherwise only traffic and crowd noise), moving on, saving, Surroundings (crowds drawn by the night magic of Kabukicho), Arch (the symbol of Kabukicho, livelier at night).",
+ "tone_profile": "Dry noir city description, concrete and slightly wistful; one tiny joke on the shouting man.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "glittering, wry",
+   "pacing_hint": "neon and smoke"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0035",
+   "mood": "amused",
+   "pacing_hint": "short ear-test boxes"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0048",
+   "mood": "contemplative",
+   "pacing_hint": "descriptive, unhurried"
+  }
+ ],
+ "invariants": [
+  "0032: the man's shout is the password RYKA in {c2}...{c0}; copy letter by letter, never explain it (a bonus-menu password).",
+  "0030 etc.: the photo is of Nirasaki's former girlfriend Chinatsu Negishi (late); it was taken from Nirasaki's room (already translated).",
+  "Place: Ichibangai arch, Kabukicho, at night; the vending machine is the one Jinguji always uses."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Drily explains the odd shouting by the warmer weather: eccentrics come out in spring. Stays identical in SC07_37 0033."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noise bouncing around; the strange voice from before is gone (0035)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

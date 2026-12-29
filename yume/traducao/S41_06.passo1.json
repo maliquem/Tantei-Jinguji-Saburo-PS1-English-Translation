@@ -1,0 +1,205 @@
+{
+ "summary": "Youko leaves the lodge and finds Jinguji and Kumano. Kumano reports Noda's recorded message to Oomori (meet at 'the usual place'); Youko guesses Yumenoshima Marina. Jinguji learns Youko saw Oomori and Noda loading a cruiser; Miki's absence worries him; Miki phones him and is cut off. Youko asks to go with him and he agrees. Extra cases: Youko's relief on seeing Boss, the ringing phone, the shutters, door and veranda.",
+ "tone_profile": "Youko: relieved, shy, then urgent. Kumano: broken, no bluster. Jinguji: calm, clipped, then sharp on the phone. Emotional but restrained, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "013",
+   "mood": "grave, Kumano shaken",
+   "pacing_hint": "short lines, long pauses"
+  },
+  {
+   "start_line_id": "014",
+   "end_line_id": "075",
+   "mood": "restless; urgency, relief",
+   "pacing_hint": "inner thoughts, one per case"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "117",
+   "mood": "tense, alarmed",
+   "pacing_hint": "fast; dots mark Miki's unheard words"
+  },
+  {
+   "start_line_id": "118",
+   "end_line_id": "188",
+   "mood": "tender, determined",
+   "pacing_hint": "slow then brisk"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Noda is the corrupt policeman and Oomori's accomplice; Oomori has been arrested (020, 'caught without trouble').",
+  "Kumano says 'the usual place' is the meeting spot in Noda's recorded message; it is a quote inside a quote (single curly quotes inside the double ones). Youko works out it is Yumenoshima Marina.",
+  "Youko saw Oomori and Noda loading luggage onto a cruiser at the marina; that is why she was seized (080-086).",
+  "Miki was supposed to be minding the office; Jinguji went back several times and never saw her (088-090).",
+  "Jinguji's phone is ringing (the sound is from his cell, not the lodge); Youko's own phone was taken from her (146, 149).",
+  "The call (099-117) is Miki; 'him' = Noda (107). Dotted lines are Miki's words, not heard. Jinguji ends by saying he is going to the marina.",
+  "The room where the girls were held was reinforced (039); the lodge is not yet examined by forensics (041, 051).",
+  "Youko asks to come (119-121) and Jinguji agrees (125, 128): 'Will you come with me?' / 'Let's go, Youko!'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts with a name only; voice is already heavy."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "the answering machine at the lodge",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Message was recorded on the lodge's machine ('here')."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Noda (in the recording)",
+   "addressee": "Oomori (message)",
+   "register_level": "casual to an equal",
+   "register_shift": null,
+   "idiom_or_pun": "'the usual place' is a code phrase",
+   "subtext": "Shows Noda and Oomori have a pre-arranged spot."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": "bluster gone, stammering",
+   "idiom_or_pun": null,
+   "subtext": "He cannot finish: he fears losing Noda."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Noda ('him')",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji comforts Kumano: they can still stop Noda."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Youko (narration about Noda)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She still speaks of Noda with respect/concern (honorific in the original)."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko about Kumano",
+   "addressee": null,
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pity for Kumano, who goes on searching the lodge alone."
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Jinguji (arrested Oomori)",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She infers from his safe return that Oomori was arrested."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "soft thought",
+   "register_shift": null,
+   "idiom_or_pun": "'setting aside' her own fault",
+   "subtext": "She knows she caused trouble and says so, yet is simply happy; not 'ignoring' it callously."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Oomori",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "PCD is named plainly in thought; do not explain it."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He should have called her over sooner; she says it is fine. Keep it vague about why."
+  },
+  {
+   "line_id": "080",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Two people': Oomori and Noda."
+  },
+  {
+   "line_id": "099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko (excusing himself)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answers the phone."
+  },
+  {
+   "line_id": "107",
+   "resolved_subject": "Noda ('him')",
+   "addressee": "Miki (on the phone)",
+   "register_level": "urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already suspects Miki is with Noda."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apology for the worry she caused; he waves it off."
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "'step in the mud' = blunder; 'engrave on the liver' = take to heart",
+   "subtext": null
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko wonders why he does not answer the phone."
+  },
+  {
+   "line_id": "188",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She followed him on instinct, without thinking."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,59 @@
+{
+ "summary": "Youko, narrating, reaches the pier at dusk. Warehouses, sea, sky and crane screens are thoughts about the waiting and about trusting the boss; nobody is there.",
+ "tone_profile": "Youko: quiet, tense, lonely. Look screens (木陰, 茂み...) are Youko's direct thought while looking: present tense, trailing off; what she does or decides is past tense.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "028",
+   "mood": "tense, forlorn",
+   "pacing_hint": "slow; sea and wind carry the mood"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "035",
+   "mood": "resolve",
+   "pacing_hint": "hair-brushing gesture"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "046",
+   "mood": "neutral menu",
+   "pacing_hint": "system text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko; she is searching for Noda and Miki; the police have not found them. 野田さん = Noda (Youko says plain 'Noda').",
+  "005-006: she is sure Noda is near and chooses to trust the boss; do not say yet what Noda has done.",
+  "010-011: 時が止まっていない = time has not stopped; 'I wish it would just stop' (about time itself)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she believes Noda is close; trust in Jinguji"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": null,
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": "waves and wind prove time is still moving",
+   "subtext": "she wishes time would stop so nothing worse happens"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko, about the crane's silhouette",
+   "addressee": null,
+   "reg": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "fear projected on a thing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

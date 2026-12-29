@@ -1,0 +1,289 @@
+{
+ "summary": "Kumano narrates at the lodge (山荘) where Youko was held. Youko has been found alive; Oomori fled by car and Jinguji chased her on a motorcycle. Kumano waits outside, looks over the lodge, reunites Jinguji and Youko, and in the branch where Jinguji returns tells him about Noda's message on the answering machine (Noda is helping Oomori escape). Youko cuts Kumano off before he says the accomplice's name. Rest: looking-around lines, mustache-fiddling thoughts, inventory descriptions, save prompt.",
+ "tone_profile": "Kumano narrating (washi, -おる/-とる): fatherly, a little pompous, gentle musing; the mustache tic is his small comic beat. Humor stays light and turns to plain pain at every mention of Noda. Past tense in narration; present only for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "011",
+   "mood": "grim, then relieved",
+   "pacing_hint": "short recap lines"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "071",
+   "mood": "tired, tender, uneasy",
+   "pacing_hint": "slow, one thought per look"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "108",
+   "mood": "tense, pained",
+   "pacing_hint": "short stunned lines, real silences"
+  },
+  {
+   "start_line_id": "109",
+   "end_line_id": "129",
+   "mood": "gentle, strained",
+   "pacing_hint": "pauses; Youko steers him away"
+  },
+  {
+   "start_line_id": "130",
+   "end_line_id": "183",
+   "mood": "brooding, resigned; a warm beat at 173-183",
+   "pacing_hint": "slow, unfinished thoughts"
+  },
+  {
+   "start_line_id": "184",
+   "end_line_id": "221",
+   "mood": "sorrowful, paternal",
+   "pacing_hint": "inventory lines, plain"
+  },
+  {
+   "start_line_id": "222",
+   "end_line_id": "240",
+   "mood": "plain",
+   "pacing_hint": "functional prompts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (ワシ). He says Youko, Jinguji, Miki (美貴ちゃん, no 'Ms.'), Noda bare; Jinguji calls him Kuma. 石塚警視 = Superintendent Ishizuka.",
+  "Place: the lodge (山荘) in an off-season vacation-home area; storm shutters closed; the neighbors' front doors have shutters down, this one does not; front door is locked from inside; the way in is the back door Youko (and Oomori) came out of.",
+  "Oomori fled by car; Jinguji went after her on a motorcycle (バイク) and comes back by it. Ishizuka is not seen: Kumano only guesses Ishizuka has Oomori. Whether Oomori is caught depends on the branch (074 'Oomori's caught' vs Jinguji's serious face).",
+  "The report that Youko's body had been found was a false alarm. The body was the third missing girl (a young woman killed by PCD), the one Youko had trusted with a message and who left the lead on Oomori.",
+  "Two women alive in the isolation ward (S40_02) need PCD (the drug) to be saved; 078 数人 is Kumano speaking loosely, keep it vague ('a few'); S40_01/110 says two.",
+  "Noda's message on the answering machine: Noda is arranging Oomori's escape, 'Let's meet at the usual place' (101-102, same words as S40_01/056). Echo: 例の場所 = the usual place. Kumano's certainty about Noda varies by branch: unnamed doubt (138-139, 142, 166: あいつ, 共犯者) versus known (168-172, 099-105). Do not harmonize.",
+  "077-081: here Kumano does NOT know Miki is missing and is surprised; Jinguji does know. In other branches (026, 154-157) Kumano knows she is missing. Branches are alternatives.",
+  "Youko stops Kumano before he says who the accomplice is (121-124) and offers her maxim. Echo: 十の推測より一の真実 = One truth is worth ten guesses.",
+  "Youko herself names Yumenoshima Marina as the place (173). PCD stays three bare letters.",
+  "Murooka: Takeshi Murooka, 31, dealer, already under arrest thanks to Jinguji. Oomori: associate professor at Bun'ei University, gave Murooka his orders.",
+  "Item boxes (Police Notebook, Missing Person Photo, Polaroid) and their descriptions repeat in every block of this group (marked '=' or already translated): same English everywhere. 警察手帳 = Police Notebook (proof he is a cop, not the organizer or a plain notebook). The dead third girl is the one Youko trusted with a message; Kumano knows she is dead and hopes Youko never learns."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "the report/phone call that said Youko's body was found",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It was a false alarm; 003 explains whose body it was (the third girl)."
+  },
+  {
+   "line_id": "003",
+   "resolved_subject": "a young woman, the third missing person, found dead (PCD victim)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not Youko. 004 彼女 = that same girl, who left the lead on Oomori."
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Oomori fled by car; Jinguji chased on a motorcycle",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バイク = motorcycle, not bicycle",
+   "subtext": null
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano, reading Jinguji's face",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "本当らしい = 'this must be for real/serious'; object unstated, and it contradicts the happy guess of 016-017. Do not name an object."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なら = 'given that', not a hypothetical",
+   "subtext": "Miki is known to be missing in this branch (see 154): 'all the more so, with Miki taken too'."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "あいつ = Noda; ああ言う = Jinguji's 'we can still stop him' (105)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano doubts it can still be done."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Jinguji (his comfort was blunt, no kind word); 032 is Kumano's affectionate remark about him",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warm, not critical: 不器用 = awkward with feelings."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Kumano pulling at the door",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "んっ！/……おっ！ are effort grunts as he tugs the door, then 059 finds it locked from inside."
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano learns here that Miki was supposed to be at the lodge. 078 数人 loose, see invariants."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hedges: Miki may still be inside and they missed her."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reports the message; 099 'It was from Noda' lands hard; 100 手引き = arranging/guiding her escape."
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "Noda (quoted by Kumano)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Echo 例の場所 = the usual place",
+   "subtext": "Same words as S40_01/056."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "broken, pleading",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Voice cracks: 'I… I…', no sentence. Jinguji answers bluntly."
+  },
+  {
+   "line_id": "105",
+   "resolved_subject": "彼 = Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji refuses to give up on stopping Noda."
+  },
+  {
+   "line_id": "120",
+   "resolved_subject": "Kumano starting to name the accomplice",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says 気付いとるかもしれんが and trails off at 共犯者とは………; Youko cuts in at 122 (no closing 」 on 122, runs into 123-124) to spare him. She already knows (S40_01/015-019)."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "Her maxim; echo = 'One truth is worth ten guesses.'",
+   "subtext": "A kind way to stop the guessing about Noda."
+  },
+  {
+   "line_id": "127",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She notices he is distracted; his 128 'No, nothing… I'm coming' is a dodge."
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "あいつ = Noda (unnamed in this branch)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt, not certainty: 本当に……?"
+  },
+  {
+   "line_id": "160",
+   "resolved_subject": "ＰＣＤを飲まされ = made to swallow PCD",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Oral dosing here; S40_04/019 says 打たれ (injected). Both appear in the original; not an error."
+  },
+  {
+   "line_id": "162",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels he should have told Jinguji about Youko first, before the Noda business."
+  },
+  {
+   "line_id": "172",
+   "resolved_subject": "Kumano's thought; 173 is Youko speaking aloud",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Echo 例の場所 = the usual place",
+   "subtext": "Youko answers his unfinished thought; the place is the marina."
+  },
+  {
+   "line_id": "180",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お邪魔 = 'I'm in the way', gently teasing himself",
+   "subtext": null
+  },
+  {
+   "line_id": "185",
+   "resolved_subject": "Kumano's police notebook",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刑事 = cop/detective, loosely",
+   "subtext": "'Proof that I'm a cop.'"
+  },
+  {
+   "line_id": "191",
+   "resolved_subject": "the third missing girl",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Found dead; Kumano's grief is for her and her parents (196)."
+  },
+  {
+   "line_id": "211",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "残るはあと一人 = one still to catch, unnamed; 215 そして…… stays unfinished (Noda implied, not said). 217 names Noda."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

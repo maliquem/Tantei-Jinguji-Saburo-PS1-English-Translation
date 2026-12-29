@@ -1,0 +1,122 @@
+{
+ "summary": "Yono stands on the seaside in Murson under a punishing sun, looks at the factory across the bay, and thinks about the polluted sea and the village he is reporting on.",
+ "tone_profile": "Yono's earnest reporter narration: longer, reflective sentences; physical heat, then unease about the strange, empty seascape and the factory. First person 僕.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "sweltering, languid",
+   "pacing_hint": "longer descriptive sentences"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "014",
+   "mood": "alert, businesslike",
+   "pacing_hint": "menu, glasses, notebook"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "028",
+   "mood": "puzzled, uneasy",
+   "pacing_hint": "item boxes, then the empty seaside"
+  },
+  {
+   "start_line_id": "029",
+   "end_line_id": "040",
+   "mood": "reflective, uneasy, homesick",
+   "pacing_hint": "slow thoughts about the factory, the sea and home"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono (僕), a Japanese reporter in Murson; first person throughout.",
+  "He is covering the village's polluted sea; he wants to confirm whether the water-quality report was correct (009).",
+  "He has been in the village for two weeks (032, 'two weeks'); keep as written.",
+  "The sea is deep blue now but he fears it will turn into the murky green sea of Japan's coast (033); no beachgoers or fishing boats are visible.",
+  "He pushes his slipping glasses back up several times; he is about to go home (039) and wonders whether he accomplished anything (040).",
+  "Items: notebook (Reporting Notes), glass jar (for fish sauce etc.), rope, rusty bucket (may be useful for samples). Menu items fixed: Seaside, Factory."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "雑貨店 = general store; 麦わら帽子 = straw hat",
+   "subtext": "bought yesterday, wasted on the heat"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "水質検査の報告 = report on the water-quality testing",
+   "subtext": "he doubts the report is accurate; he means to verify it himself, not rely on it"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "Yono's notebook",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "取材メモ = reporting notes",
+   "subtext": "item name"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has grown used to life in Murson but not to this scene: sunny, yet no people or boats"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'this kind of scenery is common in Japan' is about dead, empty coasts and polluted seas; 027 says in a naturally rich country like this it feels wrong"
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ジャーナリストとして = as a journalist",
+   "subtext": "his interest in the country began because of this scenery (the factory against the idyllic village)"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "日本近海の緑色の濁った海",
+   "subtext": "he has seen Japan's polluted coast; fears Murson will go the same way"
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "in Murson he has found himself thinking for longer stretches; 037 not possible in Japan"
+  },
+  {
+   "line_id": "039",
+   "resolved_subject": "I (Yono)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "もうすぐ帰国 = soon returning to Japan",
+   "subtext": "followed by self-doubt about what he has achieved"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

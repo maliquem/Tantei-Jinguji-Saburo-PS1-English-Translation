@@ -1,0 +1,61 @@
+{
+ "summary": "Youko and Miki wander into the research building. The doors are shut and nobody is around; they cannot tell which lab is Yuka's. Miki is tired, curious and glad to be useful; Youko resolves to bring Yuka back so Miki can smile again. Little is found; they discuss heading back to the office to report to the boss.",
+ "tone_profile": "Youko narrating: gentle, observant, worried for Miki; wistful. Miki is tired, quick, direct.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "039",
+   "mood": "quiet, curious",
+   "pacing_hint": "empty corridor; small observations"
+  },
+  {
+   "start_line_id": "040",
+   "end_line_id": "077",
+   "mood": "tired, resigned",
+   "pacing_hint": "short exchanges; nothing to find"
+  },
+  {
+   "start_line_id": "078",
+   "end_line_id": "105",
+   "mood": "neutral",
+   "pacing_hint": "items and where-to-go choices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. 先生 here means Jinguji (Boss). The boss is not present.",
+  "Yuka's lab as Youko heard it: 205 Chemistry Lab (Building A, per her memo). They cannot tell whether this building or door is it. Miki remembers only that Yuka's field is chemistry.",
+  "Nobody is around to ask what PCD is.",
+  "Youko must report everything the girls found to the boss; they plan to return to the office.",
+  "103 is the reply if the player picks Library again: no point, since nothing new would turn up."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "010",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "顔に書いてある = 'it is written on her face'",
+   "subtext": "Miki shows every feeling openly."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "２０５化学研究室 = Chemistry Lab 205 (Building A); Youko only heard of it second-hand."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A refusal when the player picks Library: Youko to herself, 'no new information would come of it'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

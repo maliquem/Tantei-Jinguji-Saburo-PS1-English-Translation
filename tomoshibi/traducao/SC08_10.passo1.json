@@ -1,0 +1,27 @@
+{
+ "summary": "Kasumi sits down beside Jinguji and recalls the day he first came to her bar, six years ago; he is quietly moved.",
+ "tone_profile": "Soft, nostalgic, understated; Kasumi gentle, Jinguji self-mocking about getting sentimental.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "nostalgic, tender",
+   "pacing_hint": "slow, with pauses"
+  }
+ ],
+ "invariants": [
+  "Six years have passed since Jinguji first came to Bar Kasumi; Kasumi says they had a drink together that day too."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Time like this' = moments with him; a quiet worry that they will not last, especially with him about to leave for Austria."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

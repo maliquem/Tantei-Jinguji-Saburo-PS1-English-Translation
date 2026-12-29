@@ -1,0 +1,192 @@
+{
+ "summary": "Kumano narrates, night at Yodobashi Police Station. Optional recap of the Serial Disappearances case and the 'tall man' lead, then Kobayashi announces another disappearance: Yuka Nagata, 24, research student, reported by her family. Kumano must find Noda, eat, then go take statements. Lots of look/talk/menu filler (Kobayashi, window, desk, room, mustache, police notebook, photo of the third missing girl, destination menu).",
+ "tone_profile": "Kumano: jovial old cop, self-dramatizing, grumbling, comic timing (Kobayashi hears his mutter); under it, weariness and dread that the case is bigger than it looks.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "010",
+   "mood": "weary, determined",
+   "pacing_hint": "brisk recap"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "017",
+   "mood": "tense, abrupt",
+   "pacing_hint": "quick bark-and-reply exchange"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "047",
+   "mood": "wry, tired, comic",
+   "pacing_hint": "short idle musings; 022-024 is a joke with a cut-off line"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "069",
+   "mood": "gruff banter, then business",
+   "pacing_hint": "Kobayashi loud; 059-065 factual"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "115",
+   "mood": "idle, uneasy",
+   "pacing_hint": "single-thought boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano (washi). Noda is the young detective who first handled the case alone; Kumano joined later. Do not hint Noda is anything but a stubborn, proud young cop.",
+  "Missing persons so far: 3. Sole lead: the 'tall man' seen in Shibuya. The third missing girl is 20, last seen playing around Shibuya.",
+  "New report comes from the family: Yuka Nagata, 24, university research student, many friends, no problems, 'a different type' from the earlier victims.",
+  "Kobayashi calls Kumano 'Kuma'; Kumano calls him 'Kobayashi'. Kobayashi calls Noda only 'your surly subordinate'; Kumano must find Noda himself.",
+  "Kumano's wallet is missing/being looked for (012); he wants to eat with Noda; he feels like katsudon.",
+  "Kumano has a proud mustache he fiddles with when thinking (recurring line, shared with other scenes).",
+  "Interrogation room: no point going now. Before talking to Kobayashi he cannot leave (112)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Kumano (helps), Noda (handled it alone)",
+   "addressee": null,
+   "register_level": "plain narration, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "色々あって = 'one thing and another'; keep vague, no explanation",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda's pride keeps him from accepting Kumano's way of working (his methods, not his rank)"
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "loud, rough",
+   "register_shift": null,
+   "idiom_or_pun": "どうしたもこうしたも = 'What do you mean, what's up?'",
+   "subtext": "失踪騒ぎ = a fresh missing-person report/alarm, not yet confirmed as another victim"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "Kumano (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: if Kumano were the culprit, Kobayashi is the last cop he'd want questioning him"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano, muttering aloud about Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "よくわか…… cut off; most likely 'I can't quite figure him out' after 'looks sloppy but is quite meticulous'",
+   "subtext": "Kobayashi hears it (023); 024 is Kumano's startled 'Why?! (how did he hear that?)'. Keep the cut-off and the comic panic"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "口が裂けても言えん = 'wouldn't say it to his face if you paid me'",
+   "subtext": "Kobayashi is henpecked"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kobayashi (glaring)",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His look says: stop loafing and go take the statement"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "rough, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'surly subordinate' = Noda, not named by Kobayashi"
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Kobayashi (refuses to babysit Noda)",
+   "addressee": "Kumano",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "面倒見きれねえ = 'can't look after that too'; てめえで = 'yourself', rude-friendly",
+   "subtext": null
+  },
+  {
+   "line_id": "057",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Kumano",
+   "register_level": "boastful, rough",
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = swaggering 'me'",
+   "subtext": "Threat to go eat first if Kumano stays"
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Yuka Nagata",
+   "addressee": "Kumano",
+   "register_level": "report style",
+   "register_shift": null,
+   "idiom_or_pun": "研究員生 = research student",
+   "subtext": "Stresses she is a clean, well-liked person"
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Yuka vs earlier victims",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Different type': older and respectable; Kobayashi trails off uneasy"
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自慢のヒゲ = his pride-and-joy mustache; a thinking tic",
+   "subtext": null
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カツ丼 = pork cutlet rice bowl, the classic cop-show meal; keep katsudon",
+   "subtext": null
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察手帳 = the police ID booklet (badge) that also holds his notes",
+   "subtext": "Not Jinguji's 手帳 (Notebook); a different item"
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Blocks leaving: he has not yet got the details from Kobayashi"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

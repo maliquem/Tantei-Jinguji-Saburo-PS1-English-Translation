@@ -1,0 +1,28 @@
+{
+ "summary": "Narrator Yono. He hangs up and leaves Soubunsha at once, sure that the case will now move and even daring to hope it will be resolved.",
+ "tone_profile": "Hopeful, hurried, brief.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "hopeful urgency",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono. Box 003 is the filler '０１２３４' and is ignored.",
+  "The hope is explicitly 'convenient' (自分に都合のいい), i.e. Yono half knows it may be naive."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "002",
+   "resolved_subject": "Yono",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "都合のいい期待",
+   "subtext": "'Wishful hope': he knows it may be too convenient."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

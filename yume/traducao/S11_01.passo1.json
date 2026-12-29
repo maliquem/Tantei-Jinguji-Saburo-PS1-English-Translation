@@ -1,0 +1,114 @@
+{
+ "summary": "Miki, narrating, goes back to the agency and talks Youko into letting her join the search for Yuka. Youko agrees, will clear it with the boss later; the day's aim is to find out what PCD means. Then the menu loops: look at Youko, desk, shelf, items, choose where to go.",
+ "tone_profile": "Miki, first person, quick and funny, feelings spill out then embarrassment; underneath, worry for her missing sister. Short thought-lines, no quotes. Comic when she babbles to persuade (short sleeves anecdote), tender at the thank-you.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "anxious, determined",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "064",
+   "mood": "pleading, then relieved",
+   "pacing_hint": "fast, run-on, Youko answers calmly"
+  },
+  {
+   "start_line_id": "065",
+   "end_line_id": "083",
+   "mood": "warm, grateful",
+   "pacing_hint": "slow down at 081-083"
+  },
+  {
+   "start_line_id": "089",
+   "end_line_id": "144",
+   "mood": "restless thoughts, menu text",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki; Yuka is 'my sister' (お姉ちゃん) in narration, 'Yuka' when Youko speaks.",
+  "Youko agrees to take Miki along, but only Jinguji can officially allow it; he has already gone out on the case today.",
+  "Conditions Youko sets: no acting on her own, nothing dangerous.",
+  "Today's goal: find out what PCD means (guess it is chemistry); PCD stays three bare letters.",
+  "Youko was trying to write up paperwork but could not concentrate; she wanted to investigate on foot herself.",
+  "Menu item 手帳 is already fixed (Notebook; description says organizer): do not touch.",
+  "Tying line: the first touch of the ear before each thought is a fixed gesture, already translated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "054",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual-polite",
+   "register_shift": "jumps from desperate pleading to a silly boast",
+   "idiom_or_pun": null,
+   "subtext": "Boasting of grit by wearing short sleeves to school all year, winter included; a child's proof of stubbornness. 055 she catches herself: embarrassed at what she is saying."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = Jinguji: Youko says she will ask the boss (she calls him 先生, Miki says Jinguji-san).",
+   "subtext": null
+  },
+  {
+   "line_id": "067",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko means: my permission alone is not enough, it has to come from the boss."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "soft, sincere",
+   "register_shift": "drops the bounce for a quiet thank-you",
+   "idiom_or_pun": null,
+   "subtext": "Said low, after Youko's gentle 'Yes?'; not a shout."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "石にかじりついてでも = at all costs",
+   "subtext": null
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "てこでも動かない = won't budge for anything",
+   "subtext": null
+  },
+  {
+   "line_id": "112",
+   "resolved_subject": "Miki",
+   "addressee": "self",
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki is impatient to look up PCD; nobody explains the letters."
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both 143 and 144 are 'we left the office' (first time / again)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,316 @@
+{
+ "summary": "In the hospital lobby Kumano tells Miki what happened to Yuka: officially a murder-suicide with a man, an addiction to a new drug (PCD) that kills whether continued or dropped, with one week left unless the maker is found. Noda gives Miki his card and returns to the station. Youko hears the same, then Jinguji; Jinguji asks to see the scene. Ishizuka warns Jinguji off.",
+ "tone_profile": "Kumano's narration: heavy, humane, careful with a young girl; short grim lines. Dialogue is plain and clipped; Ishizuka is cold and contemptuous; Jinguji answers dryly.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "033",
+   "mood": "waiting, uneasy",
+   "pacing_hint": "short observation boxes in an empty lobby"
+  },
+  {
+   "start_line_id": "035",
+   "end_line_id": "093",
+   "mood": "painful, restrained",
+   "pacing_hint": "Kumano explains slowly to Miki; Miki breaks and then demands the maker be found"
+  },
+  {
+   "start_line_id": "094",
+   "end_line_id": "115",
+   "mood": "heavy",
+   "pacing_hint": "Youko is told the same; time passes"
+  },
+  {
+   "start_line_id": "116",
+   "end_line_id": "162",
+   "mood": "serious, tense",
+   "pacing_hint": "Jinguji gets the facts; he asks for the scene"
+  },
+  {
+   "start_line_id": "163",
+   "end_line_id": "190",
+   "mood": "reflective",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "224",
+   "end_line_id": "243",
+   "mood": "cold, then defiant",
+   "pacing_hint": "Ishizuka interrupts and is brushed off"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miki is the younger sister of Yuka; Youko is Yuka's friend; both learn the facts here.",
+  "Facts given to Miki: Yuka seems to have attempted a murder-suicide with a man; she is alive but suffering drug poisoning from PCD, a special drug newly in circulation. Stopping or continuing it means certain death; the only way is reducing the dose little by little. There is not enough PCD left to taper, no one can make more yet, Yuka cannot speak. The only way is to find whoever made it. Miki begs him to find the maker.",
+  "Time limit: about one week more (the PCD stock used by Kawashima and others lasts only that long).",
+  "Official version (not yet formal): Yuka and Kawashima, murder-suicide at Kawashima's home; found by the landlord; Kawashima dead from a knife in the abdomen; Yuka overdosed on PCD to die; a note by Yuka says she herself made PCD and Kawashima was blackmailing her. Kumano says 'reportedly'; he is only reporting. Do not hint that the note is false.",
+  "Jinguji had met Kawashima while searching for Yuka; Kawashima had feelings for her, which she found a nuisance.",
+  "Jinguji is not convinced the story is true; he asks to see the scene. Kumano agrees; his hunch is that nothing involving PCD is simple.",
+  "Ishizuka, a Superintendent from Headquarters, is in charge of the case; he calls Kumano 'Inspector' and brushes Jinguji off as a mere private detective. Jinguji brushes it off.",
+  "Noda gives Miki his card and goes back to the station so Kumano can stay with Miki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko's friend (Yuka)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The friend Youko had been worried about was found like this.'"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "石塚警視の言う通り",
+   "subtext": "Kumano refers to what Ishizuka said (heard later in 226-234 or off screen); Ishizuka thinks their methods are soft."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Yuka",
+   "addressee": "Miki",
+   "register_level": "gentle, careful",
+   "register_shift": null,
+   "idiom_or_pun": "ある男 = a certain man",
+   "subtext": "He does not name Kawashima to Miki."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": "young, shaken",
+   "register_shift": null,
+   "idiom_or_pun": "お姉ちゃん",
+   "subtext": "'Sis' (お姉ちゃん) to Kumano."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "犯されている = afflicted by",
+   "subtext": "'Is in the grip of' a drug; not a sexual sense."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dropping the dose or continuing at the same dose both end in death."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "頼みの綱 = lifeline",
+   "subtext": "Yuka would be the only source of information, but she cannot speak."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "この麻薬を作った人間",
+   "subtext": "Whoever made it; no gender, no name."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Noda",
+   "addressee": "Miki",
+   "register_level": "plain, kind",
+   "register_shift": null,
+   "idiom_or_pun": "名刺 = business card",
+   "subtext": "Short and unadorned; no honorific. He plays it straight."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He gives up his place so Kumano can stay with Miki."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He doubts how he told her."
+  },
+  {
+   "line_id": "091",
+   "resolved_subject": "Miki (quoted in thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Echo of 075-076; the same words, in quotes."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "事情聴取 = questioning",
+   "subtext": "She asks if he wants to question Yuka (or her); Kumano says he meant to question Yuka but cannot."
+  },
+  {
+   "line_id": "103",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar, consoling",
+   "register_shift": null,
+   "idiom_or_pun": "ブローカー",
+   "subtext": "The broker = Murooka, unnamed here."
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "妹さん = Yuka's younger sister, Miki",
+   "subtext": "Asks Youko to comfort Miki."
+  },
+  {
+   "line_id": "117",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tells Jinguji too, as if pressing the reality on himself."
+  },
+  {
+   "line_id": "130",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "遺書 = suicide note",
+   "subtext": "Kumano first takes the unrequited love as motive for a note; then Jinguji asks 'Kawashima's note?'"
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The note was left by Yuka, not Kawashima."
+  },
+  {
+   "line_id": "140",
+   "resolved_subject": "the note, as reported",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "記されていたそうだ = it is said to have said",
+   "subtext": "A second-hand report; keep the hearsay tone. The claim that Yuka made PCD and was blackmailed is what the note says, not a fact."
+  },
+  {
+   "line_id": "148",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Treatment is possible with PCD already in Kawashima's and others' hands, but for a week at most."
+  },
+  {
+   "line_id": "158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "誰か = someone",
+   "subtext": "'If someone arranged this': no gender, no name."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He dreads telling Miki, yet hiding the truth would be crueler."
+  },
+  {
+   "line_id": "178",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably Miki got in touch' (with Jinguji or Youko)."
+  },
+  {
+   "line_id": "226",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "rude, curt",
+   "register_shift": null,
+   "idiom_or_pun": "油を売る = to dawdle",
+   "subtext": "Calls Kumano by rank (Inspector); he says he doesn't like Kumano loitering."
+  },
+  {
+   "line_id": "229",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Kumano",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "こいつ",
+   "subtext": "He has heard Jinguji's name; the sneer is not respect."
+  },
+  {
+   "line_id": "231",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "風情 = a mere",
+   "subtext": "'A mere private eye.'"
+  },
+  {
+   "line_id": "233",
+   "resolved_subject": "Ishizuka",
+   "addressee": "Jinguji",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "貴様, 職業探偵",
+   "subtext": "'A professional detective like you gets in our way.'"
+  },
+  {
+   "line_id": "237",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "本庁 = Headquarters",
+   "subtext": "Ishizuka is the case lead sent from Headquarters."
+  },
+  {
+   "line_id": "240",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そうだろう？",
+   "subtext": "A tag asking agreement ('Right?'), answered by Kumano with 'Yes, that's right.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

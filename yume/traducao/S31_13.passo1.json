@@ -1,0 +1,77 @@
+{
+ "summary": "Youko, alone at Yumenoshima Marina at dead of night, hunts for Oomori's cruiser. The only clue is the odd mooring post in the photo found in Yuka's ransacked room. She spots a similar post, hedges, and decides to walk over.",
+ "tone_profile": "Quiet, tense, solitary. Youko's soft self-questions; short worried thoughts; dark water, no one around. No jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "009",
+   "mood": "eerie, hushed",
+   "pacing_hint": "slow, observational"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "031",
+   "mood": "hesitant hope, doubt",
+   "pacing_hint": "trailing pauses, then a small discovery"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "058",
+   "mood": "anxious urgency",
+   "pacing_hint": "short self-questions"
+  },
+  {
+   "start_line_id": "059",
+   "end_line_id": "089",
+   "mood": "searching, uncertain",
+   "pacing_hint": "menu text; plain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko, first person, alone; the time is deep night.",
+  "The clue is the unusual post (kui) at the berth where the cruiser in the photo is moored; the photo was found in Yuka's ransacked room and shows Associate Professor Oomori's cruiser.",
+  "Youko does not yet know which cruiser is Oomori's; she has not seen Oomori or the cruiser yet. Her matches are tentative ('seems', 'I think').",
+  "Nobody else knows she is here. Her phone is not used yet in this block.",
+  "088: the 'Go Outside' choice is refused (no point going back); she must search inside the marina.",
+  "Oomori is plain 'Oomori' in narration; '大森助教授' = Associate Professor Oomori."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hedged: the post's shape looks similar, 'I think'. Not a firm identification until she is close (026-031)."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "お話にならない = it's hopeless / nothing can start",
+   "subtext": "Without finding Oomori's cruiser among all these, the plan goes nowhere."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "悔やんでも悔やみきれない = regret that could never be made up",
+   "subtext": "If Oomori escapes while Youko wastes time."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refusal text of the 'Go Outside' choice: there is no use turning back, she has to search the marina."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

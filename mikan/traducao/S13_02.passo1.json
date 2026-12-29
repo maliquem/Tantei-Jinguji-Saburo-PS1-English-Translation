@@ -1,0 +1,99 @@
+{
+ "summary": "Kumano walks fast toward Yodobashi Police Station, silent, then tells Jinguji: a foreigner died of illness (lung cancer) in an Ueno apartment, roommates did nothing and left the body; one of them is Yan Rauglo, who had Jinguji's contact. Yan will probably be deported. Jinguji, shocked, urges Kumano on; they break into a run.",
+ "tone_profile": "Jinguji first person. Tense, restrained. Kumano grave, plain, not bluster.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "uneasy, silent walk",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "042",
+   "mood": "grave",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "043",
+   "end_line_id": "051",
+   "mood": "shock, urgency",
+   "pacing_hint": "faster"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Yan Rauglo is Mursonese and worked at Asahi Industries (025).",
+  "A foreigner died of lung cancer in an Ueno apartment; nothing unnatural (029-033).",
+  "Roommates had no insurance and as illegal entrants could not see a doctor (036-037).",
+  "Leaving a body unreported is a crime (038).",
+  "Yan lived there; Jinguji's contact was among his things (039-040); Jinguji met him during the foreign-worker murder case (041).",
+  "Yan will probably be deported (042)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They walk quickly in front of the Yodobashi station building; setting."
+  },
+  {
+   "line_id": "024",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether Jinguji knows any Mursonese."
+  },
+  {
+   "line_id": "031",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Neighbors noticed the smell and called police; speech continues 031-033."
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "police",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "変死扱い",
+   "subtext": "Handled as a suspicious death, sent for autopsy."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'They' = the housemates, who could do nothing for their sick friend; 035-039 is one speech."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abandoning a corpse is an offense."
+  },
+  {
+   "line_id": "042",
+   "resolved_subject": "Yan",
+   "addressee": null,
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "強制送還",
+   "subtext": "Deportation to Murson."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

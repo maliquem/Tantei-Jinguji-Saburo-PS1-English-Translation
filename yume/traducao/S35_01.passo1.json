@@ -1,0 +1,38 @@
+{
+ "summary": "Jinguji narrates a short numb interlude after hearing of Youko's death: he drifts aimlessly, thinks he had bet on Oomori's conscience, wonders if that was right, and sees Youko as the cost.",
+ "tone_profile": "Jinguji: hollow, fragmentary; ellipses are stunned gaps; no jokes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "numb, self-accusing",
+   "pacing_hint": "one thought per line, with long pauses"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, driving or wandering without remembering where.",
+  "He had bet on Oomori's conscience: hoped she would not harm the women; he wanted to bet on it even though he doubted it.",
+  "Youko is described as the sacrifice of that bet. Do not blame anyone else."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "賭けていた = staked his hope on",
+   "subtext": "Not gambling; he hoped she had a conscience. 004 corrects himself: 'I wanted to bet on it.'"
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犠牲 = sacrifice, victim",
+   "subtext": "The 'its' in 'its sacrifice' is the bet on Oomori's conscience."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

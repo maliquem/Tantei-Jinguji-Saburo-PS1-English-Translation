@@ -1,0 +1,56 @@
+{
+ "summary": "Bar slot machine: hostess greeting, rules prompt, quit prompts, coin storage, jackpot praise, then the slot rules.",
+ "tone_profile": "Bar-hostess patter, bright and friendly, cheerful; rules in plain explicit sentences. Two voices: polite and casual. A hostess at a bar talking to Jinguji (called 神宮寺さん); polite version (です/ます, あら) or casual version (わね, ちゃう). Narration boxes (003, 007, 011 etc.) are Jinguji's short thought.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "022",
+   "mood": "cheerful banter",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "023",
+   "end_line_id": "028",
+   "mood": "explanatory, then upbeat",
+   "pacing_hint": "even"
+  }
+ ],
+ "invariants": [
+  "Starting 10 coins; 1000 coins earns a bottle service. 'コイン' = coins, '{v}' is the number of coins kept.",
+  "Quote note: 000 and 001 end without a closing 」: the speech continues in the next box, so open quotes in each box and close only on the final box of a speech.",
+  "Choices: 聞く Listen / 聞かない Don't Listen; 続ける Continue / やめる Call It Off; やってみる Go for It / やめておく Not Now.",
+  "Slot: spin the drums and stop them to match pictures. Bet coins on lines; only betted lines count. 1 coin = middle line only; 2 = middle and top and bottom; 3 = top, bottom, middle and diagonals, i.e. all lines.",
+  "Buttons stop the drums one by one from the left. Three matching pictures on an active line pay out coins according to the picture.",
+  "020/021: 1000 coins are collected; 022: out of coins, Jinguji decides to stop."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the hostess",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She promises a bottle of liquor for collecting 1000 coins."
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "the hostess",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お預かりします: I'll hold on to these",
+   "subtext": "She keeps his remaining coins until his next visit."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "the hostess",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナナメ: diagonals",
+   "subtext": "Three coins activate all lines: top, bottom, middle, diagonals."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

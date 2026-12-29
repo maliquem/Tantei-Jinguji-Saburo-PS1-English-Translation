@@ -1,0 +1,113 @@
+{
+ "summary": "Jinguji narrates, back at the lodge. Jinguji tells Kumano Oomori is caught; he asks about Youko and Miki. Kumano says only Youko and some PCD addicts were found; Miki is not there. Kumano reports an answering-machine message from Noda about helping Oomori escape and meeting at 'the usual place'. Youko says she saw Oomori and Noda loading a cruiser at Yumenoshima Marina. Miki phones Jinguji from Noda's house and is cut off with a scream. Jinguji sets off for the marina; Youko begs to come.",
+ "tone_profile": "Jinguji narrating: tense, broken sentences, then rage. Kumano heartbroken over Noda.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "wary relief",
+   "pacing_hint": "meeting; thoughts about Kumano and Youko"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "070",
+   "mood": "anxious, then stricken",
+   "pacing_hint": "news about Miki and Noda; Youko's account"
+  },
+  {
+   "start_line_id": "071",
+   "end_line_id": "123",
+   "mood": "urgent",
+   "pacing_hint": "phone; cigarettes; decision to go"
+  },
+  {
+   "start_line_id": "124",
+   "end_line_id": "204",
+   "mood": "alarm",
+   "pacing_hint": "the call from Miki and her scream; the dash to the marina"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Jinguji believed Miki was held with Youko; she was not: she stayed at the office, then went to Noda's house (Youko 064; Miki 148-151).",
+  "Kumano found Youko and 'a few PCD addicts' but not Miki (023-026).",
+  "Noda's message on the lodge answering machine: 'Let's meet at the usual place'; it is about helping Oomori escape. Youko guesses Yumenoshima Marina (105).",
+  "Youko saw Oomori and Noda loading a cruiser at Yumenoshima Marina; that is why she was seized (055-061).",
+  "Miki got into Noda's house on her own by fooling the landlord; she says Noda is with 'that Oomori' before the scream (151-154). The call ends in a scream; no more.",
+  "Kumano is shattered over Noda (016-017, 046); Jinguji tells him it's not too late (047-048)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I should tell him Oomori is arrested to put his mind at ease'"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma searched the lodge and missed her?' = doubt about Miki"
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano did not know Miki was supposed to be among the captives"
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the message quote is Noda's words played back: 『例の場所で落ち合おう』, 'usual place' (echo)"
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he refers to a place Youko named just before"
+  },
+  {
+   "line_id": "139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "phone",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もしもし = 'Hello?'"
+  },
+  {
+   "line_id": "146",
+   "resolved_subject": "Miki",
+   "addressee": "Jinguji",
+   "register_level": "polite, child-like",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't be angry… just listen' = she knows she did something reckless"
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "勝手に上がり込んだ = 'I let myself in'; she fooled the landlord to get in"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,117 @@
+{
+ "summary": "Jinguji is shown into Gouzou's room (Gouzou, and Imaizumi in the corner). Gouzou thanks him for keeping the cops out so the gang could investigate on its own, reports that Nirasaki's men plan to storm somewhere with the guns, and declares Nirasaki cut loose: the police may have him. His condition: in return for the information the gang will have no connection with Nirasaki's lot from now on, even if they use the gang's name. Jinguji weighs Kuma's goal (smash the gun-smuggling route) against his own (Iwatani, Nirasaki's real motive, preventing crimes) and agrees. Gouzou will settle the matter on his turf and wants reports; Imaizumi says Mizuno found the hideout at the gang office.",
+ "tone_profile": "Gouzou: rough, expansive, proverb-flavored old-school yakuza, brusque but courteous to Jinguji. Jinguji: dry, guarded. Imaizumi: courteous, loose, restrained in the old man's presence.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "controlled, focused",
+   "pacing_hint": "short smoke musings in one of three states"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0072",
+   "mood": "tense negotiation",
+   "pacing_hint": "box by box; the deal at 0054-0066 slows down"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0086",
+   "mood": "formal, quiet",
+   "pacing_hint": "Imaizumi's brief lines, then the leave-taking"
+  }
+ ],
+ "invariants": [
+  "Jinguji did not tell the police about Nirasaki's gang in the first branch (0039-0042), so Gouzou could investigate freely; in the second (0043) he HAS told Kuma and decides not to say so. Do not mix the two.",
+  "Gouzou's intel: Nirasaki's men intend to raid somewhere using the guns (target not stated).",
+  "Gouzou: Nirasaki is regarded as having left the gang; the police may have him.",
+  "The deal (0054-0057): in exchange for the information, from now on no connection at all between the gang and Nirasaki's lot, even if they drop the gang's name.",
+  "Jinguji's reasoning: Nirasaki was a Meiji-gumi member and one of the Three, so the gang is not blameless; but refusing would only complicate things. Kuma's aim: destroy the smuggling route. His own: Iwatani, Nirasaki's real intent, and preventing crimes.",
+  "Gouzou will 'settle accounts' (落とし前) himself for trouble on his turf; he may use rough methods but never against civilians (堅気).",
+  "Imaizumi 0078: Mizuno has found the hideout and is at the gang office; {c1}gang office{c0} is a colored keyword."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "目をつぶる = look the other way",
+   "subtext": "He knows Kuma will get a murky result, because Jinguji took Gouzou's side of the deal."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff, magnanimous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Police gentlemen' (警察さん) is sarcastic-polite, not flattery."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "ハジキ = pieces/guns; 殴り込み = a raid or assault on a rival",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "見限り = writing someone off",
+   "subtext": "He had meant to catch him himself and hear his real reasons first; now he has given up on him."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You can leave it to the police' = the gang is cutting him off, no more protection."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the Three of the Meiji-gumi (first mention in this scene)",
+   "subtext": null
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "面子が丸つぶれ = lose face completely; 落とし前 = settle accounts",
+   "subtext": "Veiled threat toward Nirasaki's gang."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = the old man (Gouzou)",
+   "subtext": "He defers to Gouzou and leaves the details to him."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I put you to trouble' is a yakuza boss's thanks."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,211 @@
+{
+ "summary": "Evening at Shinjuku Station West Exit. Jinguji, narrating, hunts Murooka. A hostess told him an old man (Chou) who knows about Murooka hangs around here. He finds him; Chou says the man who beat his friend Toku turned up yesterday in front of Alta and IDs Murooka from the Polaroid. Rest is look/menu boxes, cigarette boxes and move-menu boxes.",
+ "tone_profile": "Jinguji: dry, tense, short sentences, impatient, self-aware. Chou: friendly, slangy, drawn-out endings, hurt on Toku's behalf. Polite stranger-talk from Jinguji to Chou.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "056",
+   "mood": "watchful, impatient",
+   "pacing_hint": "short idle observations while scanning the crowd"
+  },
+  {
+   "start_line_id": "057",
+   "end_line_id": "086",
+   "mood": "polite probing, then a jolt",
+   "pacing_hint": "Chou rambles; Jinguji clipped; 079 is a silent beat"
+  },
+  {
+   "start_line_id": "087",
+   "end_line_id": "123",
+   "mood": "waiting, calculating",
+   "pacing_hint": "cigarette ritual plus one thought each"
+  },
+  {
+   "start_line_id": "124",
+   "end_line_id": "177",
+   "mood": "grim resolve; Chou emotional",
+   "pacing_hint": "items, then Chou IDs the photo and asks for revenge"
+  },
+  {
+   "start_line_id": "178",
+   "end_line_id": "222",
+   "mood": "urgent",
+   "pacing_hint": "move menu, very short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (first person, past; present only for habit/general truth).",
+  "He learned of the old man from a hostess; Chou is 'Old Man' in menus until 059 confirms the name.",
+  "Chou's friend Toku was beaten badly yesterday and is in hospital; Chou did not say who the attacker is by name, he only saw him.",
+  "The man appeared yesterday evening in front of Alta (the big-TV building by the station); Chou had never seen him before. Chou does not know whether he was handing out or selling.",
+  "Chou says Alta, never the Koma Theater; 205/219 are Jinguji doubting after heading to Koma Theater anyway.",
+  "The photo man on the right is Murooka; Chou identifies him with certainty (167-168).",
+  "Phone is switched off while tracking Murooka (141-143).",
+  "Same box twice (= lines) must read identically."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda said Kabukicho; Jinguji searches here too 'just in case'. Noda is only the source of the tip."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "the hostess (source), Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The hostess said an old man who knows about Murooka should show up around here."
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "hat and pure-white chin beard",
+   "subtext": "Hat plus white beard is the description the hostess gave."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "stutter in original (what is he plotting, repeated word)",
+   "subtext": "Typo/stutter; read as 'What is he up to in this crowd?'"
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cynical: catching one drug dealer would change nothing. Keep as a general bleak thought."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Old Man",
+   "register_level": "polite to a stranger",
+   "register_shift": "Chou answers in casual slangy speech (059)",
+   "idiom_or_pun": null,
+   "subtext": "Chou's 'おめえさん' is friendly, not rude."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Your friend' = Toku. Jinguji heard of the beating (from the hostess)."
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "the man who beat Toku",
+   "addressee": "Chou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do you know the man involved?' = the attacker. Chou saw him. Do not name Murooka yet."
+  },
+  {
+   "line_id": "076",
+   "resolved_subject": "the attacker",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "配ってんだか売ってんだか: whether handing out or selling",
+   "subtext": "Chou does not know which; keep it open."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent reaction to 'appeared only yesterday'; no reason given. Do not explain it."
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His guess ('probably'): Murooka is raising escape money."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt about 'appeared since yesterday'; no stated reason. Keep as vague as the original."
+  },
+  {
+   "line_id": "138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is about to hear important things from Chou, so no phone call now."
+  },
+  {
+   "line_id": "165",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That man' is the attacker; he asks if it is the man on the right in the photo."
+  },
+  {
+   "line_id": "170",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual, pleading",
+   "register_shift": null,
+   "idiom_or_pun": "徳ちゃんの仇 = avenge Toku",
+   "subtext": "'お兄さん' is a friendly address to a younger man."
+  },
+  {
+   "line_id": "174",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "正義の味方 = champion of justice",
+   "subtext": "Warm and a little teasing."
+  },
+  {
+   "line_id": "177",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "bitter, folksy",
+   "register_shift": "drops the warmth",
+   "idiom_or_pun": null,
+   "subtext": "'People in Tokyo are like that.' Resigned bitterness; no regional dialect in English."
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-doubt: was the place Chou named the Koma Theater front? (It was Alta.)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

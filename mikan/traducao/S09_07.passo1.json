@@ -1,0 +1,60 @@
+{
+ "summary": "Narrator: Jinguji. He climbs to the run-down apartment, finds room 203, Yan opens the door after twenty seconds and lets him in. Menu/inventory boxes are fixed.",
+ "tone_profile": "Jinguji: dry, observant, pitying. Yan: polite, minimal, broken English-like register, dignified.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "001",
+   "mood": "damp, decrepit",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "010",
+   "mood": "guarded then accommodating",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "034",
+   "mood": "worried, sombre",
+   "pacing_hint": "slow observations"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "Yan lives in room 203 of the apartment; a friend is inside, so Yan offers to go outside, then agrees to let Jinguji in when Jinguji asks to talk to the friend too.",
+  "Yan does not trust at first: 20-second wait, only eyes visible through a 3 cm gap.",
+  "Yan shouts to the room in his own language, gets a reply, and then opens the door fully."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Yan",
+   "addressee": "Jinguji",
+   "register_level": "polite, broken",
+   "register_shift": null,
+   "idiom_or_pun": "デモ here is Yan's katakana 'but' (でも), NOT 'demonstration'.",
+   "subtext": "'OK. But a friend is inside. Go outside?'"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reflex gag: he reaches for a cigarette that is not there."
+  },
+  {
+   "line_id": "022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating: carrying pull tabs makes him feel shabby."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

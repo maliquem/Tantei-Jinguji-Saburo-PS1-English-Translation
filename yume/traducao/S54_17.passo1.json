@@ -1,0 +1,351 @@
+{
+ "summary": "The day Yuka is found. Youko, fretting, calls the Boss for news while he and Kumano look for Murooka around Kabukicho. A key call: Miki tells Youko that Yuka has been found at Nishiyama General Hospital, and Youko tells the Boss, who says he is coming. Before and after that: Youko scolds herself for pointless calls, tries Kumano's station, Yuka's and Miki's homes (busy), and address-book strangers (an adulterer, a hungry child, a sushi chef, a theater troupe).",
+ "tone_profile": "Youko, tense and gentle, scolding herself for nervous habit; Jinguji short, hard-edged, focused on Murooka; strangers are light comic relief.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "self-reproach",
+   "pacing_hint": "short, exclamatory in 014-016"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "131",
+   "mood": "anxious, focused",
+   "pacing_hint": "short phone turns; the Murooka warning sharp"
+  },
+  {
+   "start_line_id": "132",
+   "end_line_id": "158",
+   "mood": "hurried",
+   "pacing_hint": "short; station officer shouts"
+  },
+  {
+   "start_line_id": "159",
+   "end_line_id": "192",
+   "mood": "anxious tenderness",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "193",
+   "end_line_id": "480",
+   "mood": "wry",
+   "pacing_hint": "quick wrong-number scenes"
+  },
+  {
+   "start_line_id": "481",
+   "end_line_id": "491",
+   "mood": "flat",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi). 先生 in her narration and speech = Jinguji: 'the boss' in narration, 'Boss' addressing him.",
+  "Address-book strangers and recordings are irrelevant to the case; carrier announcements and the recorded office greeting keep the same words everywhere.",
+  "Jinguji and Kumano are out looking for Murooka (a man they want to find); Youko is told to phone Jinguji at once if she sees him (061). Do not call Murooka a dealer in these lines.",
+  "Jinguji's whereabouts: near the Koma Theater (079), Yasukuni Street (095), then 'in front of Alta' (112); he will turn off his cell so Murooka does not notice (113).",
+  "Yuka is found at Nishiyama General Hospital near her university (042-045); the news comes by Miki's call to Youko.",
+  "014-016, 049, 156-158, 190-192, 478-480 are Youko's own exclamations: she scolds herself because the call she needs is not this one, the Boss is already informed, and she is dialing the wrong person anyway.",
+  "S54_17/036-045 and the other 'ready' boxes are already translated; the English for 046-048 is fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "子供じみた = childish",
+   "subtext": null
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought, sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This is not the call that matters now."
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought, sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has already informed the Boss."
+  },
+  {
+   "line_id": "016",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought, sharp",
+   "register_shift": null,
+   "idiom_or_pun": "根本的にかける相手も違う = 'and I'm calling the wrong person anyway'",
+   "subtext": null
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, bashful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls only because she can't stand waiting."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No news."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "kind, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I know how you feel, but rushing won't help.'"
+  },
+  {
+   "line_id": "034",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Free thought; she resolves to call him first."
+  },
+  {
+   "line_id": "061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "室岡を発見したら = if you find Murooka",
+   "subtext": "He warns her to phone him, not to act."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "コマ劇場 = Koma Theater",
+   "subtext": null
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "靖国通り = Yasukuni Street",
+   "subtext": null
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "tense",
+   "register_shift": null,
+   "idiom_or_pun": "目撃者から証言を得られた = got a witness statement",
+   "subtext": null
+  },
+  {
+   "line_id": "113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "tense",
+   "register_shift": null,
+   "idiom_or_pun": "感づかれないよう = so he won't catch on",
+   "subtext": "He will switch off his phone to avoid tipping off Murooka."
+  },
+  {
+   "line_id": "119",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "尾行 = tailing",
+   "subtext": "Possibly he has found Murooka and is following him."
+  },
+  {
+   "line_id": "131",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "胸騒ぎ = a bad feeling",
+   "subtext": null
+  },
+  {
+   "line_id": "137",
+   "resolved_subject": "an officer",
+   "addressee": "Youko",
+   "register_level": "loud, formal",
+   "register_shift": null,
+   "idiom_or_pun": "淀橋警察署刑事課 = the station's full name",
+   "subtext": null
+  },
+  {
+   "line_id": "143",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "耳が痛い = 'ouch, my ears'",
+   "subtext": "Shouted politeness hurts her ears."
+  },
+  {
+   "line_id": "151",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She hung up by reflex."
+  },
+  {
+   "line_id": "155",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano is already heading for Kabukicho."
+  },
+  {
+   "line_id": "163",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "話し中 = busy signal",
+   "subtext": null
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki is surely on the line."
+  },
+  {
+   "line_id": "173",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ぬか喜び = false hope",
+   "subtext": "She does not want to raise Miki's hopes."
+  },
+  {
+   "line_id": "188",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki may be jumpy at any ring."
+  },
+  {
+   "line_id": "201",
+   "resolved_subject": "a man",
+   "addressee": "Youko",
+   "register_level": "curt, whispering",
+   "register_shift": null,
+   "idiom_or_pun": "お前か = 'It's you.'",
+   "subtext": "He thinks she is his lover."
+  },
+  {
+   "line_id": "202",
+   "resolved_subject": "the man",
+   "addressee": "Youko",
+   "register_level": "hurried",
+   "register_shift": null,
+   "idiom_or_pun": "妻がいる = his wife is right there; 携帯の方 = call his cell",
+   "subtext": null
+  },
+  {
+   "line_id": "205",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A call with a story behind it."
+  },
+  {
+   "line_id": "217",
+   "resolved_subject": "a small child",
+   "addressee": "Youko",
+   "register_level": "baby talk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Child's sex is not given."
+  },
+  {
+   "line_id": "218",
+   "resolved_subject": "Youko",
+   "addressee": "the child",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "221",
+   "resolved_subject": "the child",
+   "addressee": "Youko",
+   "register_level": "baby talk",
+   "register_shift": null,
+   "idiom_or_pun": "ままー、でん…… = 'Mama, phone…' (でんわ cut off)",
+   "subtext": "The call ends mid-word."
+  },
+  {
+   "line_id": "234",
+   "resolved_subject": "a man (Sushi Kame)",
+   "addressee": "Youko",
+   "register_level": "loud, bluff",
+   "register_shift": null,
+   "idiom_or_pun": "えい毎度っ！ ... ございあす = brash sushi-chef patois, 'Thanks for calling!'",
+   "subtext": "Keep it shouty."
+  },
+  {
+   "line_id": "237",
+   "resolved_subject": "Sushi Kame",
+   "addressee": "Youko",
+   "register_level": "loud, bluff",
+   "register_shift": null,
+   "idiom_or_pun": "築地魚河岸 = Tsukiji fish market",
+   "subtext": null
+  },
+  {
+   "line_id": "241",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "威勢のいい = spirited, lively",
+   "subtext": null
+  },
+  {
+   "line_id": "248",
+   "resolved_subject": "a woman (theater troupe)",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "劇団ガーコちゃん = 'Gah-ko-chan Theater Troupe'; the name sounds like a duck's quack",
+   "subtext": "Keep the silly sound in the name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

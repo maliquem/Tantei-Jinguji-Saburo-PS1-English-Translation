@@ -1,0 +1,24 @@
+{
+ "summary": "Narrator: Jinguji. At the busy reception of the Yodobashi Police Station. No smoking here; he is out of cigarettes anyway. A familiar policewoman greets him with a smile.",
+ "tone_profile": "Dry, brisk",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "017",
+   "mood": "hectic",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "018",
+   "end_line_id": "023",
+   "mood": "light",
+   "pacing_hint": "look-around"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; smoking is banned at the station and he keeps the rule.",
+  "Next stops: Criminal Investigations (Kuma) or Forensics."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

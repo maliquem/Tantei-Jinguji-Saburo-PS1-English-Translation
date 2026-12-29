@@ -1,0 +1,55 @@
+{
+ "summary": "Imaizumi tells how Chinatsu died, three years ago, in the middle of a gang war. He and Nirasaki were at another office, expecting an attack; the raid hit the office Chinatsu often visited. One stray bullet hit a vital spot and killed her instantly; everyone else was scratched or unhurt, and the attackers, perhaps only meaning to scare, fled. Nirasaki, running ahead of everyone, burst in as they left; when Imaizumi arrived Nirasaki was holding her, silent. In those days Nirasaki valued her above everything.",
+ "tone_profile": "Imaizumi, restrained and sorrowful, courteous, with long pauses; no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "somber, remembering",
+   "pacing_hint": "setting the scene, rising dread"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0014",
+   "mood": "stunned, quiet grief",
+   "pacing_hint": "short hard facts, last lines trail off"
+  }
+ ],
+ "invariants": [
+  "Three years ago (see SC07_41 0118); during a gang war, not today.",
+  "Imaizumi and Nirasaki were stationed at a DIFFERENT office on a rumor of attack; the attack hit the office Chinatsu often visited.",
+  "One bullet, stray (流れ弾), vital spot, instant death; everyone else scratched or unhurt.",
+  "Nirasaki ran to the office faster than anyone and was already there holding her when Imaizumi arrived; he said nothing.",
+  "The accounts of the scene (0009-0011) are what the people present told Imaizumi, not what he saw."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "虫の知らせ = a premonition",
+   "subtext": "Nirasaki seemed to sense it."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "the people who were there",
+   "addressee": null,
+   "register_level": "reported speech",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He said' marks hearsay through 0011; 0012 returns to Imaizumi's own arrival."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He couldn't say a thing', his silence is grief."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

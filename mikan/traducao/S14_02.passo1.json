@@ -1,0 +1,116 @@
+{
+ "summary": "Narrated by Jinguji (ore), alone in his room. He reviews the case: Ikegami's key, the Okayasu-gumi, the smuggling route, the waste plant. He fears that exposing it will produce more people like Yan. Two doubts nag him: why Ikegami hid the unfinished organ report so carefully, and why the Mitsubeni-backed plant uses illegal foreigners. The report's three facility names set his next move. Ends with a knock on the door.",
+ "tone_profile": "Inner monologue; dry, tired, uneasy; analytical lists, trailing doubts.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "calm, smoke-clear thinking",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "012",
+   "end_line_id": "040",
+   "mood": "methodical review turning to moral unease and two doubts",
+   "pacing_hint": "list-like; pauses at 024 and 027"
+  },
+  {
+   "start_line_id": "041",
+   "end_line_id": "046",
+   "mood": "resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "095",
+   "mood": "look-around and idle thoughts (desk, window, darts, cigarettes), autumn turning to winter",
+   "pacing_hint": "short independent boxes by branch"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji, alone in his room; first person, ore.",
+  "Chain of facts: Ikegami sent the locker key; Ikegami was killed in Murson while investigating smuggling; his last words were 'Okayasu-gumi'; Okayasu-gumi arranges smuggling and finds work for smugglees, charging foreigners large fees; one workplace is the industrial waste plant.",
+  "Evidence is not yet proven: Ikegami being killed by the Okayasu-gumi is only likely.",
+  "If the smuggling is made public, the illegal entrants will be deported: Jinguji would be creating more Yans.",
+  "Doubt 1: why Ikegami hid the organ report so tightly, since Yono said he concentrated on one report at a time.",
+  "Doubt 2: why the big firm Mitsubeni uses illegal foreigners at the plant, given corporate fear of scandal.",
+  "The soil sample taken at the plant is expected to answer the pollution question.",
+  "The report names three facilities (institute, university hospital, general hospital): Jinguji's next action is decided.",
+  "Season: autumn heading to winter."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'sono kotoba' = the words 'Okayasu-gumi'"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "the immigrants",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "slightly ironic: awful conditions yet a welcome job for them"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "self-reproach; exposing the gang means deportation for the victims"
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "silence/pause"
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Ikegami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rhetorical question: would a focused man really leave an unfinished report, hidden so tightly"
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "the soil sample from the plant",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrowed (euphemism for taking)",
+   "subtext": "he took the soil without permission"
+  },
+  {
+   "line_id": "069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "startled by the knock; 071 he goes back to the office (scene transition)"
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "カレンダーがわり",
+   "subtext": "the window works as his calendar because of his irregular life"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

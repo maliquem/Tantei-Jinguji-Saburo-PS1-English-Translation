@@ -1,0 +1,236 @@
+{
+ "summary": "Youko, alone, goes back to the apartment where Kawashima died (room 102). A middle-aged man turns out to be the landlord. She asks him about Kawashima's drugs, about Yuka, and about his job; he is polite, sad and a little guilty. He points her to the Paper Recycling Center. Most of the block is menu text and Youko's thoughts while she looks for someone to question.",
+ "tone_profile": "Youko's warm, observant first-person narration in plain words; quiet unease in an empty residential street. The landlord is polite, chatty and regretful, never rude; he talks about Kawashima like a worried guardian.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "053",
+   "mood": "uneasy, lonely",
+   "pacing_hint": "slow, observational; short thoughts"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "483",
+   "mood": "polite, sorrowful, probing",
+   "pacing_hint": "even dialogue; the landlord trails off with ellipses"
+  },
+  {
+   "start_line_id": "484",
+   "end_line_id": "572",
+   "mood": "determined, self-encouraging",
+   "pacing_hint": "brief inner remarks after each action"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko (watashi), past tense; 先生 = Jinguji ('the boss' in narration, 'Boss' in speech).",
+  "Kawashima = Gorou Kawashima, dead; his room was 102 in this 1K apartment house. Yuka was found alive beside him; the 'trick murder' (026) is the staged murder-suicide. No culprit is named.",
+  "The man is anonymous (Middle-Aged Man) until 066, when he says he is the landlord. After that the menu target is Landlord. He gives no name here.",
+  "Landlord: polite (ワタシ). He learned only from the police that Kawashima used drugs; Kawashima drifted away after leaving university; the landlord felt like his guardian; he knew nothing about Kawashima pestering Yuka, only that he heard it was bad.",
+  "Yuka is alive (the landlord says it is good she was saved); she is Youko's friend. Keep her state as vague as the original.",
+  "Kawashima worked at a paper recycling place near the apartment ('Paper Recycling Center'); he had drifted through part-time jobs after leaving university. The landlord gives directions.",
+  "手帳 in Youko's narration (519) = organizer (システム手帳).",
+  "Repeated boxes marked '=' must read identically; the same sentences recur in many menu branches.",
+  "The phrase 'the woman in a position to know about Kawashima and Yuka' (559) is a fixed label, reused in S23_09 and S23_10."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "トリック殺人 = the staged murder-suicide, which Jinguji exposed with a trick (air conditioner)",
+   "subtext": "She can hardly believe it happened in this ordinary street in daylight"
+  },
+  {
+   "line_id": "032",
+   "resolved_subject": "the middle-aged man (landlord, not yet named)",
+   "addressee": "Youko",
+   "register_level": "polite, wary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Suspicious of a stranger hanging around; not hostile"
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "the landlord",
+   "addressee": "Youko",
+   "register_level": "polite, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has noticed her wandering and offers help; gentle, not impatient"
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "the landlord",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": "calls the dead tenant 川島君 (familiar, paternal) while Youko says 川島さん",
+   "idiom_or_pun": null,
+   "subtext": "Shows he knew Kawashima personally"
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Youko",
+   "addressee": "the landlord",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the woman found together with him' = Yuka, not named yet"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Youko",
+   "addressee": "the landlord",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "おかげ様で = stock phrase of thanks for his concern about Yuka",
+   "subtext": null
+  },
+  {
+   "line_id": "077",
+   "resolved_subject": "the landlord",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off mid-sentence: he heard it only from the police the other day"
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Kawashima / the landlord",
+   "addressee": "Youko",
+   "register_level": "polite, regretful",
+   "register_shift": null,
+   "idiom_or_pun": "疎遠になる = grew distant",
+   "subtext": "He ties the distance to Kawashima quitting university"
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "the landlord",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "親代わり = acting as a parent",
+   "subtext": "Guilt: he thought of himself as a stand-in father"
+  },
+  {
+   "line_id": "086",
+   "resolved_subject": "Kawashima (pursued) / Yuka (pursued woman)",
+   "addressee": "the landlord",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "言い寄る = kept making advances / pestering her",
+   "subtext": "Hearsay; Youko wants to know if the landlord knew"
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Kawashima",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "たちが悪い = nasty / hard to deal with",
+   "subtext": "Only hearsay ('I heard')"
+  },
+  {
+   "line_id": "089",
+   "resolved_subject": "the landlord",
+   "addressee": "Youko (Yuka's friend)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apology as landlord and as the man who failed to watch over Kawashima"
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Kawashima",
+   "addressee": "Youko",
+   "register_level": "polite",
+   "register_shift": "ヤツ = affectionate, not insulting",
+   "idiom_or_pun": null,
+   "subtext": "Defends him: he was not really a bad kid, though no model citizen"
+  },
+  {
+   "line_id": "092",
+   "resolved_subject": "Kawashima",
+   "addressee": "himself / Youko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why did he end up like that' = drugs and death"
+  },
+  {
+   "line_id": "094",
+   "resolved_subject": "the landlord",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long silence; the only thing he cannot say"
+  },
+  {
+   "line_id": "101",
+   "resolved_subject": "the landlord",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: he gave kind directions to the recycling center (the 'ヘ' in the name is a typo for へ)"
+  },
+  {
+   "line_id": "279",
+   "resolved_subject": "the landlord",
+   "addressee": "Youko",
+   "register_level": "polite, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He expects her to have more questions and invites them"
+  },
+  {
+   "line_id": "485",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "聞き込み = canvassing neighbors"
+  },
+  {
+   "line_id": "491",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Here she has not yet learned the man is the landlord: keep him 'this person'"
+  },
+  {
+   "line_id": "509",
+   "resolved_subject": "the boss (Jinguji) met the landlord",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = Jinguji"
+  },
+  {
+   "line_id": "519",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手帳 = her organizer (システム手帳)",
+   "subtext": null
+  },
+  {
+   "line_id": "572",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "声をかけて下さった = the landlord who spoke to her; she should hear more from him first"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

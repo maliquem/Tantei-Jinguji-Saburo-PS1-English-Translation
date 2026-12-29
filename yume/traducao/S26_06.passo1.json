@@ -1,0 +1,290 @@
+{
+ "summary": "Miki narrates. Jinguji brings Miki, shaken by a break-in at her home, to the agency. Kumano and Noda arrive; Jinguji reports the photo linking Associate Professor Oomori to Kawashima, the ransacked room, and the MO disk hidden behind the lampshade. On the monitor the disk shows a PCD production procedure behind a password. Miki mentions she thought she saw Ishizuka running away; Jinguji passes it on cautiously. Kumano and Jinguji leave to take Oomori into custody; Miki, Youko stay behind, hopeful that Yuka can be saved.",
+ "tone_profile": "Miki narrating: young, quick, anxious, then relieved and hopeful; short thoughts that trail off. Kumano jovial and eager, Jinguji calm, Youko worried.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "relieved arrival",
+   "pacing_hint": "quick, light"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "110",
+   "mood": "tense, expectant",
+   "pacing_hint": "report scene; the MO reveal is a stunned silence"
+  },
+  {
+   "start_line_id": "111",
+   "end_line_id": "198",
+   "mood": "reflective, anxious",
+   "pacing_hint": "Miki's looking around and thinking"
+  },
+  {
+   "start_line_id": "199",
+   "end_line_id": "353",
+   "mood": "reassuring, hopeful",
+   "pacing_hint": "small talk per speaker; Kumano comforting"
+  },
+  {
+   "start_line_id": "354",
+   "end_line_id": "360",
+   "mood": "brief, careful",
+   "pacing_hint": "Noda asks about leads"
+  },
+  {
+   "start_line_id": "361",
+   "end_line_id": "458",
+   "mood": "dreamy, hopeful, still disbelieving",
+   "pacing_hint": "inner thoughts, each repeating the ear-touch gesture"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki (watashi, casual, 19). She calls her sister お姉ちゃん: 'my sister' in narration, 'Sis' only in thoughts addressed to her (416, 418, 426).",
+  "Time: only two days since the trouble began (363-364); Yuka is still missing, drugged and unwell; Miki's home was ransacked today by a burglar.",
+  "The break-in: only Yuka's room was torn up, no valuables touched (Jinguji 029); the burglar's aim was the MO disk, hidden behind the desk lamp shade. Miki chased the burglar outside and saw someone run off who looked like Ishizuka (058-060); she is unsure (071). Jinguji says it was seen in the dark and nothing is settled (068-069). Do not make Ishizuka guilty.",
+  "The disk has no label; Yuka always labels floppies and MOs (294-295). On the monitor they see a title about a PCD production procedure (193-194), but the contents are locked: the password has six places, letters or numbers, 36 symbols, billions of combinations (277-278, 344). Without the password the PCD recipe cannot be read or used (437).",
+  "Jinguji gives the master disk to Kumano (police keep it) and keeps a backup made by Youko (045-054). Miki agrees (052).",
+  "Oomori is only the suspect, not yet arrested: Kumano goes to her home, Noda to the university (148-150). 'Culprit/whoever' lines stay neutral; the associate professor is the suspect.",
+  "Everyone expects PCD to save Yuka once it can be had (351-353).",
+  "Noda's lines about Ishizuka (065-066) and his manner must be played straight, with no hint of anything more.",
+  "Youko's reaction to the monitor (222-226, 110, 384) shows real shock. At first Miki only sees Jinguji and Youko freeze, not the screen (038-039)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "warm, relieved",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls her 美貴ちゃん (affectionate)."
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "クサい = slang 'fishy, suspicious'.",
+   "subtext": "大森という助教授: he does not yet know her; 助教授 = associate professor."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "証拠となる写真 = a photo that serves as evidence of a link between Oomori and Kawashima."
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人 here = whoever broke into Miki's house; keep sex unstated."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji/Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "男 = 'the man who broke in': Youko's words, as in the original."
+  },
+  {
+   "line_id": "027",
+   "resolved_subject": "Noda",
+   "addressee": "Youko/Jinguji",
+   "register_level": "stiff, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether the thief already got what he came for."
+  },
+  {
+   "line_id": "058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki chased the fleeing burglar outside and saw a person running away; do not say it was the burglar."
+  },
+  {
+   "line_id": "060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どうも石塚のようだった = 'it looked like Ishizuka'; Jinguji drops any title for him."
+  },
+  {
+   "line_id": "063",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "shocked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "共犯者 = accomplice (of the culprit in the PCD case), said as a disbelieving question."
+  },
+  {
+   "line_id": "065",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "stiff, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの人 = Ishizuka; keep it a mild remark, no accusation."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "身柄確保 = take into custody.",
+   "subtext": null
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Relief and disbelief that this finally ends; お姉ちゃん is saved 'only' once PCD is obtained."
+  },
+  {
+   "line_id": "124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The decisive evidence is the MO disk's content, seen on screen."
+  },
+  {
+   "line_id": "193",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "精製手順 = refining / purification procedure (a screen label), not 'synthesis'.",
+   "subtext": "Miki then paraphrases it as ＰＣＤの作り方 (how to make PCD)."
+  },
+  {
+   "line_id": "277",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "36 kinds (26 letters + 10 digits) over 6 places.",
+   "subtext": "数十億通り = 'billions of combinations' (about 2.2 billion); keep the vague figure."
+  },
+  {
+   "line_id": "291",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "これは由香の物ではないの？ = 'Isn't this disk Yuka's?'"
+  },
+  {
+   "line_id": "294",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "インデックス = a label sticker on the disk.",
+   "subtext": "Absence of a label means it is not Yuka's or there is a special reason."
+  },
+  {
+   "line_id": "316",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大森助教授 = Miki uses the title; she has never met her, only heard of her from Yuka. Keep the title natural."
+  },
+  {
+   "line_id": "326",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "jovial, reassuring",
+   "register_shift": "fatherly",
+   "idiom_or_pun": null,
+   "subtext": "点と点を線にしてしまう = connects dots into a line; Kumano jokes that Jinguji is best left alone."
+  },
+  {
+   "line_id": "335",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ｍ０ is a typo for ＭＯ (MO disk)."
+  },
+  {
+   "line_id": "350",
+   "resolved_subject": "Kumano",
+   "addressee": "Miki",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "とるものもとりあえず = dropping everything, at once.",
+   "subtext": null
+  },
+  {
+   "line_id": "351",
+   "resolved_subject": "Miki",
+   "addressee": "Kumano",
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ＰＣＤを打ってあげる = give Yuka the PCD shot; 353 投与 = administer."
+  },
+  {
+   "line_id": "361",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ear-touch is Miki's habit while thinking; repeated line, same English each time."
+  },
+  {
+   "line_id": "411",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "このミキ = 'Miki here', she names herself, playful.",
+   "subtext": "Imagines Yuka's surprise that she nursed her."
+  },
+  {
+   "line_id": "428",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noda has already left (the earlier talk in this branch)."
+  },
+  {
+   "line_id": "457",
+   "resolved_subject": "Miki",
+   "addressee": "herself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refuses to go out: everyone gathered for her, and she does not want to be alone outside."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

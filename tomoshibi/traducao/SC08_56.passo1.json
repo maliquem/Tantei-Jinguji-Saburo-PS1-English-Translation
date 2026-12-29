@@ -1,0 +1,36 @@
+{
+ "summary": "The Great Guard at night: crowds, a crosswalk, footsteps falling into rhythm; people look tired.",
+ "tone_profile": "Short, observational, tired.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0041",
+   "mood": "weary",
+   "pacing_hint": "opening, smoking lines, menu boxes"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0045",
+   "mood": "tired",
+   "pacing_hint": "crowds"
+  }
+ ],
+ "invariants": [
+  "Smoking branches depend on cigarette count/state and on what the player has done; each variant stands alone, none may refer to another.",
+  "0000 daytime image; 0001 night, artificial lights (the Japanese has a typo, 人口 for 人工).",
+  "0007-0008: footsteps sometimes fall into a strangely even rhythm; no one notices.",
+  "0043: the sea of people blackens the striped crosswalk; 0045: faces show fatigue."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人口の灯り (typo for 人工の灯り) = artificial lights",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

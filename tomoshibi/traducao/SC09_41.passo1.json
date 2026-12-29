@@ -1,0 +1,88 @@
+{
+ "summary": "The group meets again at Michaelerplatz after three days of search; Fred arrives with a tip about a gun deal at a bar. Menu: surroundings, Fred, Charlotte, Youko, Masataka, sky. Variants cover who has arrived. Final variant ends with Jinguji running to the bar with Fred.",
+ "tone_profile": "Evening camaraderie, tired but warm; Masataka's comic dazedness; Fred's urgent drive.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "tired, ominous",
+   "pacing_hint": "opening variants, one hint of next day's worst"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0064",
+   "mood": "calm",
+   "pacing_hint": "smoking, night air, descriptions"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0120",
+   "mood": "warm",
+   "pacing_hint": "menu conversations; Fred's news"
+  }
+ ],
+ "invariants": [
+  "Three days of the Austrian search have passed.",
+  "Fred's tip: a gun deal took place at a bar nearby and a Japanese was involved; maybe Iwatani; he asks Jinguji to come and confirm.",
+  "0005 foreshadows that next day the worst arrives; keep it as vague as the original.",
+  "Youko's group and Charlotte wait at the square; Jinguji and Fred run to the bar.",
+  "Masataka is dazed thinking of Shouka and wonders aloud if Iwatani has been caught; he has mixed feelings."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Fred",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'お疲れさん' = 'Good work today.'"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her お疲れ様です is a 'good work today / long day' greeting; the ready 'Good luck out there.' does not fit: change in this block."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Charlotte",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Charlotte refers to Fred as Father."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "バウアーさん = Mr. Bauer (Alfred).",
+   "subtext": null
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Masataka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is half-hoping Iwatani was already caught, half-uneasy; Iwatani was his admired senior."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "漆黒の闇",
+   "subtext": "Dark night sky, darker than in Tokyo."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

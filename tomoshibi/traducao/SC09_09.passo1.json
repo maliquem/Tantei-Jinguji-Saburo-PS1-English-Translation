@@ -1,0 +1,45 @@
+{
+ "summary": "Outside the restaurant Griechenbeisl, which Iwatani's party reserved. Old stone Vienna, a faded graffiti password on the wall, and a choice to go in.",
+ "tone_profile": "Dry; hopeful about leads; light travelogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "hopeful, wry",
+   "pacing_hint": "smoking asides: this is the place Iwatani ate"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0055",
+   "mood": "observational",
+   "pacing_hint": "old city, sign, graffiti, go in or not"
+  }
+ ],
+ "invariants": [
+  "Place: outside Griechenbeisl in central Vienna, the restaurant Iwatani's party reserved and ate at.",
+  "He buys Marlboro at a small kiosk nearby.",
+  "0049: graffiti CBFB in {c2}..{c0}; he cannot make sense of it; copy exactly.",
+  "The sign over the door is the restaurant's name in German; he does not know what it means."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0049",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "CBFB is a bonus-menu password."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "岩谷達 = Iwatani and his party; do not specify who or how many."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

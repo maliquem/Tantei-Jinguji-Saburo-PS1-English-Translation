@@ -1,0 +1,178 @@
+{
+ "summary": "Casebook S19, Youko narrates. She recaps the phantom thieves' two earlier crimes (3/11 'Tiger Cliff', 5/3 'Dragon Spring'), announces the new cipher 'Monkey Forest', then offers the menu: look at the cipher, look at the calendar, or declare the puzzle solved (which leads to SC19_07).",
+ "tone_profile": "Puzzle-game host voice: polite, warm, encouraging, a little theatrical. Youko speaks to the player directly. Clear facts first; a touch of competitive spirit ('I believe in you') but no jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "businesslike, setting up",
+   "pacing_hint": "steady; 0000 trails off before the reveal"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0008",
+   "mood": "briefing; the three ciphers read out",
+   "pacing_hint": "clean, one fact per box; the three names must stand out"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0013",
+   "mood": "rueful then rallying",
+   "pacing_hint": "short admission, then pep talk with two exclamation boxes"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0017",
+   "mood": "open question and menu",
+   "pacing_hint": "menu; choices are short imperatives"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0018",
+   "mood": "delighted surprise",
+   "pacing_hint": "reaction to choosing 'I Solved It!'; leads on to SC19_07"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0022",
+   "mood": "patient coaching",
+   "pacing_hint": "first time the player looks at the cipher"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0027",
+   "mood": "gentle nudge",
+   "pacing_hint": "repeat visit: 'Keep Looking' / calendar / solved"
+  }
+ ],
+ "invariants": [
+  "THE PUZZLE (solved from SC19_07, same for both groups): each cipher is two kanji joined by の. The FIRST kanji is a zodiac animal (虎 Tiger = 3rd animal = March; 龍 Dragon = 5th = May; 猿 Monkey = 9th = September). The SECOND kanji hides repeated weekday kanji: 崖 holds 土 (earth/Saturday) twice, 泉 holds 水 (water/Wednesday) once, 森 holds 木 (tree/Thursday) three times. The count = which weekday of the month: twice Saturday = 2nd Saturday, once Wednesday = 1st Wednesday, three Thursdays = 3rd Thursday.",
+  "Check on the calendar: 3/11 is the 2nd Saturday (虎の崖); 5/3 is the 1st Wednesday (龍の泉); the answer for 猿の森 is September, 3rd Thursday = 9/21 (the 21st is a Thursday on the game's calendar; the year is one where 3/11 is a Saturday and 5/3 a Wednesday, e.g. 1995 or 2000).",
+  "So the player needs to see in the calendar: month pages for March, May and September with the weekday columns, and the cipher plates with the original kanji (虎の崖 / 龍の泉 / 猿の森) untouched. The English cannot rebuild the kanji logic: it must not state the solution here.",
+  "Facts to keep: first crime 3/11, cipher 'Tiger Cliff' (虎の崖); second crime 5/3, cipher 'Dragon Spring' (龍の泉); the new cipher just sent is 'Monkey Forest' (猿の森). Two crimes so far; three ciphers in hand (two earlier + the new one). Use exactly the names Tiger Cliff, Dragon Spring, Monkey Forest everywhere (biblia).",
+  "'They' (0001, 0002) are the phantom thieves (怪盗団, locked term 'phantom thieves'); they are not named in this block, so keep 'they' unless the sentence needs the term.",
+  "Menu: 'Look at the Cipher', 'Look at the Calendar', 'I Solved It!' (prefilled). Choosing 'I Solved It!' gets the delighted reply 0018 and goes to SC19_07. 0019-0022 and 0023/0025 are the two visits to the cipher (first visit; later visits).",
+  "0020-0021: the key to the cipher is finding the regularity (規則性) and then applying it. Keep this as a vague, true, non-spoiling hint: do NOT mention zodiac, kanji or weekdays here (Japanese gives no more).",
+  "Youko addresses the player ('you'), speaking in the narration lines (no plaque) as herself; nobody else is present."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko (host of the casebook)",
+   "addressee": "the player",
+   "register_level": "polite (desu/masu)",
+   "register_shift": null,
+   "idiom_or_pun": "さて = 'now then' / 'well'; 肝心の = the crucial part",
+   "subtext": "Sets up the briefing; the trailing …… is a beat before she reads the ciphers."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "the phantom thieves (彼ら)",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "犯行に及んだ = carried out a crime (formal phrase for 'committed')",
+   "subtext": "'Twice so far' - the count of crimes matters for 0002 (two earlier ciphers + the new one = three)."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko (narration, no plaque)",
+   "addressee": "the player",
+   "register_level": "polite narration voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dates are 3/11 and 5/3 (months before days); do not write 'March 11th, 2000' - the year is never stated."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "the cipher left at the first crime",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『虎の崖』 = Tiger Cliff: first kanji is the zodiac animal, second kanji hides the weekday part of the puzzle (see invariants).",
+   "subtext": "Keep the title in quotes of the same kind as the other two; 3 cipher names, same format."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, candid",
+   "register_shift": "from briefing to honest admission",
+   "idiom_or_pun": "悔しいですが = 'it galls me, but…'",
+   "subtext": "She admits the thieves have been clever; mild rivalry, not defeat."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "the player (皆さん = all of you reading/playing)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "皆さんの力 = the player's own abilities (or the player and her together); use 'you', not a group of people present."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, rallying",
+   "register_shift": "raised energy, exclamation marks",
+   "idiom_or_pun": "直感力 = intuition / gut instinct",
+   "subtext": "Encouragement; the puzzle is not solved by intuition but by finding the rule - slight irony, left in place."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite, enthusiastic",
+   "register_shift": "delight",
+   "idiom_or_pun": "さすがです = 'as expected of you' (praise)",
+   "subtext": "She reacts before checking the answer; real check comes in SC19_07."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No time limit: 'take all the time you need'."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "規則性 = regularity / pattern",
+   "subtext": "Hint only; the rule (zodiac + weekday kanji) is not named."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": "self-deprecating aside",
+   "idiom_or_pun": "……とはいっても = 'that said…' with a sigh",
+   "subtext": "The hard part is spotting the pattern."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "もういいですか = 'have you looked enough?' / 'are you done?'",
+   "subtext": "Gentle nudge on the second visit, not impatience. The reply menu 'Keep Looking' (0024) answers her."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "不意に閃く = an idea strikes suddenly",
+   "subtext": "Encouragement to keep staring at the cipher."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

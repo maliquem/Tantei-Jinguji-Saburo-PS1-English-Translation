@@ -1,0 +1,147 @@
+{
+ "summary": "Outside Sachiko's apartment (Corpo Midori). Jinguji, with landlady Yuzawa waiting or nearby, can look around, smoke or not, and ask Yuzawa to open the room. After he sees the room, Yuzawa remembers a belonging for Sachiko's mother and sends him to her house later.",
+ "tone_profile": "Dry, quiet daytime noir; small wry smoking asides; Yuzawa chatty and a little bossy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "quiet, empty",
+   "pacing_hint": "short, flat"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0060",
+   "mood": "restless, resigned",
+   "pacing_hint": "short wry asides, one per smoking state"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0102",
+   "mood": "idle",
+   "pacing_hint": "menu lines, 1-2 beats each"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0124",
+   "mood": "brisk, fussy",
+   "pacing_hint": "Yuzawa talks fast; her exit is abrupt, narrator sighs"
+  }
+ ],
+ "invariants": [
+  "Jinguji has not yet searched inside Sachiko's room; Yuzawa has the key and has unlocked it (0104) and waits outside.",
+  "Yuzawa will walk home ahead of him and look for a belonging to hand to Mrs. Suda; he is to stop by her house later (0117, 0120).",
+  "Carrozza (Italian restaurant) opens tonight and is his only other lead in the late smoking lines.",
+  "Smoking lines depend on the pack: lit, out, 'not now because Yuzawa is waiting'. Keep each state distinct."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No one around; the place feels abandoned."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Contrast with Kabukicho, where vending machines are everywhere: none here, so no cigarettes."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot leave Yuzawa standing there to buy cigarettes; the reason for going without is courtesy."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even as a nightlife worker she apparently did not earn much; the building is ordinary."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji (joke on himself)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Another self living inside me gives odd orders: he feels the urge to touch the power lines.",
+   "subtext": "Tired joke: the urge is irrational, he blames fatigue (0102)."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, brisk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The key is already open; she means the room is ready to see."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answering his remark that she cleared the room: she says people would naturally wonder about the belongings, so she dealt with them. Keep it vague and chatty; she breaks off with だからね."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Remembers something about Sachiko's things that 'bothers' her; not yet said what."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Yuzawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She knows (from before) he will meet Mrs. Suda today."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuzawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vague, caught off guard: he gives no proper answer (0119 confirms)."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Yuzawa (acts)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The landlady walked off before he answered; she took his non-answer as yes."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Resigned; he will visit her house later."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

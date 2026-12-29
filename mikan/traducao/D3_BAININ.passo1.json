@@ -1,0 +1,201 @@
+{
+ "summary": "Jinguji walks through a residential apartment neighborhood asking locals for the grass dealer—a man in round sunglasses wearing a black jacket and burgundy shirt—until a neighbor points him to the apartment building across the street, where he sets up a stakeout.",
+ "tone_profile": "Dry, streetwise Jinguji narration (first-person 'ore', polite 'watashi' when addressing strangers) mixed with varied neighborhood voices—blunt, chatty, nosy, hesitant, and a shy child. Exploration boxes from different NPCs are independent branches rather than one continuous dialogue.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "007",
+   "mood": "investigative, hit-or-miss questioning",
+   "pacing_hint": "short NPC encounters around the neighborhood"
+  },
+  {
+   "start_line_id": "008",
+   "end_line_id": "010",
+   "mood": "triumphant breakthrough",
+   "pacing_hint": "brisk; lead found and stakeout begins"
+  },
+  {
+   "start_line_id": "011",
+   "end_line_id": "020",
+   "mood": "wry frustration, then gentle patience",
+   "pacing_hint": "varied NPC interactions: nosy woman, unsure youth, shy child"
+  },
+  {
+   "start_line_id": "021",
+   "end_line_id": "024",
+   "mood": "focused, resolute",
+   "pacing_hint": "quiet wrap-up outside the target apartment"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺), first-person, past tense for narrative actions; present/direct thought for immediate internal reactions (009, 023).",
+  "Called from S04_16. The target is the grass (marijuana) dealer (売人 = 'dealer', glossary): a man in round sunglasses (丸いグラサン), black jacket (黒いジャケット), and reddish-purple shirt (赤紫のシャツ).",
+  "Boxes from different NPCs are independent 3D-exploration encounters, not read sequentially except within each mini-cluster (003-004, 005-006, 008-010, 011-013, 015-017, 018-020, 021-022, 023-024).",
+  "Jinguji speaks politely to adult strangers (012) and gently to the child (018)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "speaker: a neighborhood man; Jinguji had asked about the man in round sunglasses",
+   "addressee": "Jinguji",
+   "register_level": "casual masculine",
+   "register_shift": null,
+   "idiom_or_pun": "グラサン = slang for sunglasses",
+   "subtext": null
+  },
+  {
+   "line_id": "001",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ゆくえ = whereabouts",
+   "subtext": null
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "speaker: a chatty local; subject of walking past: the dealer",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "行ったょ (small ょ) = colloquial/light tone",
+   "subtext": null
+  },
+  {
+   "line_id": "004",
+   "resolved_subject": "I (Jinguji) was ignored",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "passive regret"
+  },
+  {
+   "line_id": "005",
+   "resolved_subject": "speaker: a local repeating Jinguji's description back",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ねぇ…… = mulling it over",
+   "subtext": null
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "I (the local) might have seen him or not",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "見たような見てないような = noncommittal, vague recall",
+   "subtext": null
+  },
+  {
+   "line_id": "008",
+   "resolved_subject": "speaker: a helpful neighborhood woman ('あら、あんた…わょ')",
+   "addressee": "Jinguji",
+   "register_level": "casual feminine",
+   "register_shift": null,
+   "idiom_or_pun": "目の前のアパート = the apartment building right across/in front of us",
+   "subtext": "the decisive lead"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself (direct thought)",
+   "register_level": "casual",
+   "register_shift": "elation",
+   "idiom_or_pun": "しめた！ = got him / jackpot",
+   "subtext": "unquoted inner reaction"
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "張り込む = stake out / keep watch",
+   "subtext": null
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "speaker: a nosy local woman",
+   "addressee": "Jinguji",
+   "register_level": "casual feminine, excited",
+   "register_shift": null,
+   "idiom_or_pun": "なになに、事件なの？ = nosy gossip",
+   "subtext": "mistakes the detective for a police officer"
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "the nosy woman",
+   "register_level": "polite",
+   "register_shift": "shifts to polite stranger register",
+   "idiom_or_pun": null,
+   "subtext": "brushing her off politely without confirming or revealing his job"
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "I (Jinguji); she made such a scene",
+   "addressee": "himself (thought/narration)",
+   "register_level": "casual, wry",
+   "register_shift": null,
+   "idiom_or_pun": "聞き込みにならない = impossible to canvass / question witnesses",
+   "subtext": "exasperated sigh (ふう) at attracting attention"
+  },
+  {
+   "line_id": "015",
+   "resolved_subject": "speaker: a young/hesitant local",
+   "addressee": "Jinguji",
+   "register_level": "casual, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "えーっ、んーとぉ = stalling/thinking aloud",
+   "subtext": null
+  },
+  {
+   "line_id": "017",
+   "resolved_subject": "I (the young local)",
+   "addressee": "Jinguji",
+   "register_level": "casual, uncertain",
+   "register_shift": null,
+   "idiom_or_pun": "ょく、わかんない = colloquial 'I really don't know'",
+   "subtext": null
+  },
+  {
+   "line_id": "018",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "a small boy (ぼうや)",
+   "register_level": "gentle adult-to-child",
+   "register_shift": null,
+   "idiom_or_pun": "ぼうや = sonny / kid / little boy",
+   "subtext": "drops 'round' and just asks about a man in sunglasses"
+  },
+  {
+   "line_id": "020",
+   "resolved_subject": "the boy",
+   "addressee": "himself (narration)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "人見知りをする = shy around strangers",
+   "subtext": null
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Jinguji deducing",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "アジト = hideout / base",
+   "subtext": null
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji looking at the building",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "internal thought, unquoted"
+  }
+ ],
+ "model_used": "gemini-helium-high"
+}

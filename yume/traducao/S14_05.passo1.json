@@ -1,0 +1,114 @@
+{
+ "summary": "Youko and Miki on Yasukuni Street. Look boxes on the traffic, shops and the hazy sky. Chat: Miki's college plans again, a driving tease (Miki says she likes being driven by her sister Yuka, Youko teases), confusion over the big roads, a white pigeon as a good omen. Youko's thoughts about whether the outing helps.",
+ "tone_profile": "Youko: gentle, slightly teasing. Miki: flustered, funny. Everyday city sounds and fumes.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "038",
+   "mood": "weary city observation",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "076",
+   "mood": "light teasing, small hope (pigeon)",
+   "pacing_hint": "relaxed dialogue"
+  },
+  {
+   "start_line_id": "077",
+   "end_line_id": "115",
+   "mood": "private thoughts, menus",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Youko. Miki has no driver's license; Yuka has a car (Miki likes riding in it); Youko also has a car.",
+  "Roads named: Yasukuni Street, Shinjuku-dori, Meiji-dori (keep real spellings: Shinjuku-dori, Meiji-dori).",
+  "A white pigeon across the road is read as a sign something good may happen (070).",
+  "Menu names fixed (Roadway, Shops, Sky, In Front of Alta, Koma Theater, Kabukicho)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "020",
+   "resolved_subject": "the drivers",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "時計の針が壊れてしまった = as if the clock hands were broken",
+   "subtext": "Everyone is rushing as if time ran fast."
+  },
+  {
+   "line_id": "038",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "この上は空気が悪い = the air above this city is bad (not 'up there')",
+   "subtext": "The white haze near the horizon shows polluted air over the city."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who gives you rides?': she is fishing for a boyfriend."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Miki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "な、な、なんですか = stammering",
+   "subtext": "Flustered. In 057-058 she insists it is her sister's car."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "あやしい = suspicious",
+   "subtext": "Playful: Miki's panic gives her away. Leave it open whether there is anyone."
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She claims she drives better than Yuka."
+  },
+  {
+   "line_id": "070",
+   "resolved_subject": "Youko",
+   "addressee": "Miki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A hope, spoken softly, about Yuka."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She fears Miki thinks it wrong to drag her around while Yuka is missing."
+  },
+  {
+   "line_id": "082",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miki and Youko both need the calm."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

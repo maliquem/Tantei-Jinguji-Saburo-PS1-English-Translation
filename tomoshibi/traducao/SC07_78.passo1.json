@@ -1,0 +1,944 @@
+{
+ "summary": "In the reception room of Yodobashi Police Station Jinguji briefs Kuma, in branches. With Gouzou's permission he can tell Kuma about Nirasaki: a new-model handgun ring running through Fulkia and Asami Wharf, with Nirasaki, now expelled from the Meiji-gumi, as ringleader, and the deal with the Meiji-gumi (info in exchange for police silence about their link). Without it he decides whether to mention Nirasaki at all. He tells Kuma that Shouka was pushed, that the culprit is Iwatani, and asks for a search warrant for Iwatani's home; once the Meiji-gumi find the gang's hideout (Sachisou) he wants to go first. Miyoshi, if present, gives the autopsy of Sachiko Suda: strangled about a year ago, roped and weighted in the sea. A running gag: Jinguji cannot stop staring at the police poster. Smoking lines vary with the progress of the talk.",
+ "tone_profile": "Dry first-person narration, serious on crime and guilt, wry on the poster gag. Kuma: fatherly, gruff, sharp when serious, snorts and chuckles. Miyoshi: bright, polite, odd (moon rock joke, dinner joke). Jinguji speaks casually to both, with guilt when he holds things back.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0059",
+   "mood": "expectant, guilty",
+   "pacing_hint": "Kuma or Miyoshi opens; smoking musings about what to tell Kuma"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0130",
+   "mood": "calm, wry",
+   "pacing_hint": "menu items, then the poster gag in several escalating stages"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0196",
+   "mood": "serious, tense",
+   "pacing_hint": "talk with Kuma about the gun route, then the choice to bring up Nirasaki"
+  },
+  {
+   "start_line_id": "0197",
+   "end_line_id": "0262",
+   "mood": "serious, urgent",
+   "pacing_hint": "Iwatani raised: Shouka was pushed, Kuma stunned; Nirasaki connection if allowed"
+  },
+  {
+   "start_line_id": "0263",
+   "end_line_id": "0336",
+   "mood": "grave, trusting",
+   "pacing_hint": "confession about the ringleader, the Meiji-gumi deal, the hideout"
+  },
+  {
+   "start_line_id": "0337",
+   "end_line_id": "0365",
+   "mood": "heavy, warm",
+   "pacing_hint": "the request for the house search; Kuma agrees on faith"
+  },
+  {
+   "start_line_id": "0366",
+   "end_line_id": "0412",
+   "mood": "clinical, then grim",
+   "pacing_hint": "Miyoshi: condition of the body, time and cause of death"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Branches are not read in sequence. Poster slogan is 『皆のために私はいる』 = “I Am Here for Everyone” (fixed in the terms), a sign: use “ ”.",
+  "Imaizumi asked Jinguji to keep Nirasaki from the police for now. In the branch with 豪造からの許可 (Gouzou's permission, 0140) he may speak freely. Boss Gouzou, not Fuurin, in any English.",
+  "Handgun route: new-model handguns come via Fulkia by ship (looser rules than aircraft); the carriers are Fulkian brokers; the cargo is probably unloaded at Asami Wharf. Kuma seized one in Ikebukuro; they reach yakuza groups. Kuma links the Asami Wharf news to 'the taxi incident the other day'.",
+  "The Meiji-gumi say Nirasaki acts on his own, not for the organization, and has been expelled (破門) because guns are forbidden in the Meiji-gumi. Jinguji calls him 'the ringleader' (主犯格) and says he knew it a long time ago. Nirasaki plans to use the guns for an armed attack somewhere (殴り込み).",
+  "Iwatani, of Yuuwa Trading at the West Exit, is Masataka's trusted boss and, Jinguji believes, the man who pushed Shouka. He used Nirasaki's name to approach Shouka. Jinguji's belief rests on circumstantial evidence and his hunch (状況証拠と俺の勘); he says he has a good idea of the culprit, not proof.",
+  "The Meiji-gumi's price for their help: Jinguji passes on info about Nirasaki's gang, and the police do not touch the gang's link with the Meiji-gumi. Kuma agrees at his own discretion.",
+  "Sachisou, a flat awaiting demolition near the East Exit, is the gang's hideout (the Meiji-gumi found it). Jinguji asks to go in first because of his promise to the Meiji-gumi; Kuma says 'we meet on site'.",
+  "Sachiko Suda: killed by strangulation, not drowning (it first looked like drowning), about a year ago, wrapped in rope and weighted with stones, sunk off Asami Wharf; identification was slow because of the damage. The date matches Jinguji's own estimate of when she vanished.",
+  "Kuma says he needs time to talk his superiors round for the house-search warrant; he promises an answer by tomorrow."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, businesslike",
+   "register_shift": null,
+   "idiom_or_pun": "さて = 'Well then'",
+   "subtext": "he sits up to listen"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "丸い体 = round body",
+   "subtext": "affectionate bear image"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma' is how she refers to Kumano here; she guesses Jinguji is behind it"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, knowing",
+   "register_shift": null,
+   "idiom_or_pun": "関係あるでしょ = a tag question: 'it has to do with you, right?'",
+   "subtext": "teasing"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma reads something big off his face"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'first of all' (not a stock 'for now')",
+   "subtext": "starting with the handgun status"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ふせておく = keep under wraps",
+   "subtext": "sorry to Kuma; some day he will have to say it"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一応 = 'at least'",
+   "subtext": "he has Kuma's word that police will not move yet, yet the promise to Imaizumi still stings"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心苦しい = uneasy conscience",
+   "subtext": "by telling Kuma he is stretching what Imaizumi asked"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無理を聞いてもらう = ask someone to bend for you",
+   "subtext": "gratitude toward Kuma"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "須田親子 = Mrs. Suda and Sachiko",
+   "subtext": "the mother and daughter he pictures were close; Sachiko is now dead"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sentence breaks off: by a year ago Sachiko was already dead"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "第二、第三の須田佐知子 = a second, a third Sachiko Suda",
+   "subtext": "preventing more victims"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "豪造 = Boss Gouzou: he must tell Kuma Gouzou is in the picture"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭の痛い = a headache",
+   "subtext": "a deal with the Meiji-gumi is hard for a policeman"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『 』 = the printed slogan",
+   "subtext": null
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "deadpan: who comes up with these slogans?"
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "意固地 = stubborn, dug in",
+   "subtext": "he knows the staring is silly"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has noticed Jinguji fixating on it each visit"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he lies lamely: 'I thought it was a nice poster'"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, pleased",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma sincerely likes the poster"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, light",
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり = 'I knew it'",
+   "subtext": "ironic coming from Miyoshi"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "being called odd by Miyoshi, of all people"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "豪造 = Boss Gouzou",
+   "subtext": "Gouzou has given his OK, so he can speak of Nirasaki"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'an attack with guns' makes him realize the seriousness at once"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'to begin with'; おぼろげながら = dimly",
+   "subtext": "he is reporting, not boasting"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "フルキア = fictional country neighboring Austria; らしい = 'it seems'",
+   "subtext": "route by ship via Fulkia, not an established fact"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "フルキア人 = Fulkian",
+   "subtext": null
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the taxi incident' = a case Kuma knows from before, now tied to Asami Wharf"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the handguns Kuma seized in Ikebukuro reached yakuza hands the same way"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he debates whether to bring up Nirasaki: Imaizumi asked him not to"
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "韮崎という組員 = a member named Nirasaki",
+   "subtext": "here still a Meiji-gumi member"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "独断 = acting on his own judgment",
+   "subtext": "the Meiji-gumi as an organization is not behind it"
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, asking a favor",
+   "register_shift": null,
+   "idiom_or_pun": "動かないでもらいたい = 'I'd like the police to hold off'",
+   "subtext": "the quote stays open until the sentence ends in the box"
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "派手な動き = a showy move, a big operation",
+   "subtext": "he accepts"
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一報入れる = give me a call",
+   "subtext": null
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お互い様 = 'we owe each other'",
+   "subtext": "an easy way to wave off Jinguji's apology"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he keeps his word to Imaizumi and says nothing of Nirasaki"
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'light on his feet for his build'"
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reports the gun case first, Iwatani second"
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "その代わりと言う訳じゃないんだが = 'not that it's a trade, but'",
+   "subtext": "he sets up a request"
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "水臭い = 'don't be so formal'",
+   "subtext": "Kuma invites the favor"
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "祥香の一件 = the case of Shouka's fall",
+   "subtext": "he now says it was not an accident"
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "大体の検討がついている = he has a good idea who",
+   "subtext": "not proof"
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, rueful",
+   "register_shift": null,
+   "idiom_or_pun": "何の因果か = 'by some twist of fate'",
+   "subtext": "Iwatani is the man Masataka trusts"
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "silent shock"
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "勘 = hunch",
+   "subtext": "he is guessing, and says so"
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks what ties Iwatani to the smuggling"
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he still cannot mention Nirasaki: the answer is evasive"
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, pleading",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asking Kuma to trust him without reasons"
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "答えは決まっとる = 'my answer's settled'",
+   "subtext": "he will trust Jinguji"
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'don't apologize, you've done nothing wrong'"
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "moved, quietly"
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nirasaki has been mentioned before; Kuma remembers him as a Meiji-gumi man"
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "名を語る = to pass oneself off under someone's name",
+   "subtext": "Iwatani approached Shouka calling himself Nirasaki; Jinguji does not know why"
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "根の深い = deep-rooted",
+   "subtext": null
+  },
+  {
+   "line_id": "0279",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he must apologize first: he has long suspected who the ringleader was"
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "主犯格 = the ringleader; 見当がついてた = had a good idea",
+   "subtext": null
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": "self-correction",
+   "idiom_or_pun": null,
+   "subtext": "'of the Kanto Meiji-gumi… no, formerly of the Kanto Meiji-gumi'"
+  },
+  {
+   "line_id": "0288",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "元 = former",
+   "subtext": null
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "破門 = formally expelled",
+   "subtext": null
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "御法度 = strictly forbidden; その韮崎って男は = a slightly contemptuous 'that Nirasaki'",
+   "subtext": "Nirasaki knew the rule and broke it"
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "見えない糸 = invisible thread",
+   "subtext": "he finds the missing link between Iwatani and the guns"
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "名を語って近づいた = approached her under Nirasaki's name",
+   "subtext": null
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he doubts it is only about money"
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "襲撃をかける = launch an attack",
+   "subtext": "'somewhere' = the target is unknown"
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, alarmed",
+   "register_shift": null,
+   "idiom_or_pun": "なぬっ = a startled 'What!?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "殴り込み = storming in with weapons",
+   "subtext": null
+  },
+  {
+   "line_id": "0308",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "薄々感づく = half suspect",
+   "subtext": "Kuma probably already guessed Jinguji had Meiji-gumi help"
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一切触れない = say nothing at all about",
+   "subtext": "the police must not touch the link between Nirasaki's gang and the Meiji-gumi"
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "まいった = 'this is a pickle'",
+   "subtext": "he accepts reluctantly for the greater good"
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一存で目をつぶる = look the other way on his own authority",
+   "subtext": null
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "幸荘 = Sachisou (reading to confirm); 取り壊し待ち = waiting to be torn down",
+   "subtext": "found by the Meiji-gumi"
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, asking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wants to enter before the police because of his promise to the Meiji-gumi"
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, brisk",
+   "register_shift": null,
+   "idiom_or_pun": "よしきた = 'You got it'",
+   "subtext": "they will meet on site"
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual, earnest",
+   "register_shift": null,
+   "idiom_or_pun": "家宅捜索 = house search (with a warrant)",
+   "subtext": "Iwatani's home"
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, curt",
+   "register_shift": null,
+   "idiom_or_pun": "確証 = hard proof",
+   "subtext": "'Evidence?'"
+  },
+  {
+   "line_id": "0342",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "状況証拠 = circumstantial evidence",
+   "subtext": "he admits it is thin"
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "上 = his superiors",
+   "subtext": null
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'if you believe it, so do I'"
+  },
+  {
+   "line_id": "0367",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鑑識官 = forensics officer",
+   "subtext": null
+  },
+  {
+   "line_id": "0368",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "変なものを要求される = she asks for weird things as payment",
+   "subtext": "sets up the moon rock joke"
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "数週間前 = several weeks ago",
+   "subtext": "the sentence is cut off by Miyoshi: the quote opens and does not close here"
+  },
+  {
+   "line_id": "0374",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": "お安いごよう = 'happy to'; ご用",
+   "subtext": null
+  },
+  {
+   "line_id": "0377",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0379",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "見えない糸 = invisible thread",
+   "subtext": "he does not have proof, just conviction"
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, deadpan joke",
+   "register_shift": null,
+   "idiom_or_pun": "月の石 = a moon rock",
+   "subtext": "her oddness; payment in moon rock"
+  },
+  {
+   "line_id": "0385",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry reply after a silence"
+  },
+  {
+   "line_id": "0386",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I was only saying it'"
+  },
+  {
+   "line_id": "0392",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, professional",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the body of Sachiko Suda, wrapped in rope and sunk with a stone weight"
+  },
+  {
+   "line_id": "0393",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, professional",
+   "register_shift": null,
+   "idiom_or_pun": "ガイシャ = the victim (police jargon)",
+   "subtext": "the damage was severe"
+  },
+  {
+   "line_id": "0395",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, light",
+   "register_shift": null,
+   "idiom_or_pun": "夕飯 = tonight's dinner",
+   "subtext": "grim humor: you'd lose your appetite"
+  },
+  {
+   "line_id": "0398",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the time of death is an estimate: about a year ago"
+  },
+  {
+   "line_id": "0400",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he had not known it was so long ago"
+  },
+  {
+   "line_id": "0402",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "it matches his own estimate of when she disappeared"
+  },
+  {
+   "line_id": "0406",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, professional",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "drowning at first sight; strangulation by autopsy"
+  },
+  {
+   "line_id": "0408",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "killed first, then thrown into the sea by Asami Wharf"
+  },
+  {
+   "line_id": "0412",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "聞き漏らす = to miss something one should have asked",
+   "subtext": "he asks himself whether he overlooked anything"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

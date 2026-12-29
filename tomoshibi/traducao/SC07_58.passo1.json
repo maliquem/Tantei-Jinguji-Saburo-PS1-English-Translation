@@ -1,0 +1,98 @@
+{
+ "summary": "Jinguji stops near Shouka's apartment and talks to a flower-shop owner who knows her by sight. The florist has seen the news about an accident in Austria and works out it was Shouka; Jinguji confirms she is conscious and recovering. The florist knows nothing of Nirasaki or her workplace.",
+ "tone_profile": "Quiet, overcast, a little sad; a friendly neighborhood shopkeeper and a dry detective who shares only the minimum.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "quiet, gloomy",
+   "pacing_hint": "slow narration; weather and smoke"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0052",
+   "mood": "gray, wistful",
+   "pacing_hint": "short descriptions"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0112",
+   "mood": "friendly, then concerned",
+   "pacing_hint": "short exchanges; the florist's speech runs in two or three boxes"
+  }
+ ],
+ "invariants": [
+  "The florist knows Shouka as a pleasant young woman who lives nearby; he has not seen her lately and guessed from the news that the Austria accident was hers (0072-0078).",
+  "Jinguji tells him only that she has regained consciousness and is recovering well (0079). Nothing about the cause, Masataka or the case.",
+  "The florist's belief about her job is hearsay: she works nights somewhere, he does not know where (0098-0099). Jinguji accepts it as matching what Masataka told him.",
+  "The man in the photo (韮崎, kanji, Meiji-gumi) has never been seen near Shouka by the florist; he has seen only a younger man with her, probably Masataka (0105-0107).",
+  "0108: Jinguji wonders whether the 'Nirasaki' in Austria (ニラサキ) is not this Nirasaki (韮崎). Keep the doubt as open as the original: a question, not a conclusion.",
+  "0053-0062 is the first visit; 0063-0069 is a return visit (the florist recognizes him, 0065)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji; 彼 = the florist",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "the florist",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His usual smile dims because he has thought of Shouka."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "the florist",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A pause while he tries to place her name."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "the florist",
+   "addressee": "Jinguji",
+   "register_level": "polite shopkeeper",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He half-asks whether the news item was about her, hesitating to say it."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "the florist",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "In this ask-branch the florist's answer (0088) is the same speech as 0075 ff.; it reads as if he is only now realizing."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Neighbors rarely know details; no reason to doubt Masataka's account, and the gap does not hurt the case."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji; 主人 = the shop owner (the florist)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

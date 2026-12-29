@@ -1,0 +1,176 @@
+{
+ "summary": "Jinguji meets client Yuka Nagata in the Chemistry Lab at Bun'ei University. She is being followed on her way home; he questions her, profiles the stalker, jokes about the fee, notices a flicker of unease in her, and plans to return at her going-home time. Menu boxes cover looking around, coffee, smoking (pack empty), inventory and a recap of the clues.",
+ "tone_profile": "Jinguji first-person past: dry, short, self-mocking about cigarettes; polite and courteous with the client, a little wry about Youko. Quiet concern for Yuka. Deduction speech is neat, structured, slightly pleased with itself.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "002",
+   "mood": "formal, neutral",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "003",
+   "end_line_id": "049",
+   "mood": "observant, calm; coffee offer is light comedy",
+   "pacing_hint": "short idle thoughts"
+  },
+  {
+   "start_line_id": "051",
+   "end_line_id": "069",
+   "mood": "professional questioning, careful",
+   "pacing_hint": "steady, one fact per box"
+  },
+  {
+   "start_line_id": "070",
+   "end_line_id": "088",
+   "mood": "analytic, then a small unsettling beat when Yuka hesitates",
+   "pacing_hint": "long deduction then abrupt pause"
+  },
+  {
+   "start_line_id": "089",
+   "end_line_id": "101",
+   "mood": "warm, teasing about Youko",
+   "pacing_hint": "quick exchange"
+  },
+  {
+   "start_line_id": "102",
+   "end_line_id": "161",
+   "mood": "thoughtful, uneasy about her expression",
+   "pacing_hint": "slow, trailing off"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Yuka calls him Mr. Jinguji (神宮寺さん); he calls her Ms. Nagata to her face; he says 洋子君 = Youko.",
+  "The case: someone follows Yuka home at night. It is a stalker job, nothing more yet. Do not hint at who or why.",
+  "Facts from Yuka: followed on some days, not others. Never on Monday or Thursday. Not followed on days she leaves earlier than usual; followed on late days, however late. It starts a while after leaving the university, around where the residential area begins, not at the gate. Only one person. She usually gets home around 8.",
+  "Jinguji's inference (hedged): culprit tied to certain weekdays/times; probably male (alone at night without fear: 'おそらく'); appears in the residential area, not at the university, so someone with business there or a neighbor; persistent; only follows, so introverted and bad with people. Boxes 142-147 recap the clues and must match what Yuka said.",
+  "When asked if she has any idea, Yuka says no, but her 'I see...' reaction and the 'Is something wrong?' / 'Oh, no, nothing' exchange show she hides something. Jinguji only registers a puzzled look (157-159). Stay exactly that vague; reveal nothing.",
+  "Fee: Jinguji will charge very little; he would get an earful from Youko if he padded the bill. Yuka teases that Youko is scary; he agrees.",
+  "Cigarettes: the pack may be empty (cases 102-104), or he asks permission and lights up (105-112). Both states exist; keep each box consistent with its own case.",
+  "The coffee choice: accept (with or without sugar and milk) or decline. Jinguji likes sweet coffee only; declining makes him wonder if he is unwell (046). Yuka's offers 029/033 are heard offstage (声).",
+  "The lab is Chemistry Lab, Building A, Room 205, Bun'ei University (the memo wording is quoted and must match S05_04 to S05_11 and S02_01).",
+  "Inventory: notebook, cell phone, memo (written by Youko). He will not use the phone while the client talks.",
+  "Ends with him leaving, planning to come back to the university at her going-home time.",
+  "Desk/table: a tidy client table; the research desk is behind a partition at the back left (not visible)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her trust is in Youko, not in him; the joke is on himself."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Jinguji, about Yuka",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "変な虫がつく = pests/unwanted admirers 'attach' to a desirable woman",
+   "subtext": "Dry gallantry; 008 is his disapproval of the stalker, not of her."
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Yuka (off-screen voice)",
+   "addressee": "Jinguji",
+   "register_level": "polite, hostess-like",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A negative-form invitation (お飲みになりません?) is a soft offer, not a question about whether he drinks coffee."
+  },
+  {
+   "line_id": "046",
+   "resolved_subject": "Jinguji, about himself",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders whether he is feeling ill because he does not want coffee."
+  },
+  {
+   "line_id": "073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuka",
+   "register_level": "professional",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First point: the culprit is bound by some schedule (work, school) on certain days and hours. 074 is a hedged guess (おそらく男)."
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "the culprit",
+   "addressee": "Yuka",
+   "register_level": "professional",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence is left hanging into 079: either someone who visits the residential area for a reason, or a local resident."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "Yuka",
+   "addressee": "Jinguji",
+   "register_level": "polite, faint",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her answer to 'any idea?' is no; the trailing 'I see...' in 085 reacts to his profile. She is holding something back. Keep it ambiguous."
+  },
+  {
+   "line_id": "093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuka",
+   "register_level": "warm, joking",
+   "register_shift": null,
+   "idiom_or_pun": "格安 = bargain rate",
+   "subtext": "He waves off money worries to put her at ease."
+  },
+  {
+   "line_id": "095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yuka",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "どやされる = get scolded loudly",
+   "subtext": "Youko runs the money side and would scold him."
+  },
+  {
+   "line_id": "096",
+   "resolved_subject": "Yuka",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing Youko is allowed to her friend; the polite verb stays."
+  },
+  {
+   "line_id": "110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Based on what Youko told him by phone/earlier; the job looks more troublesome than it first sounded."
+  },
+  {
+   "line_id": "134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He senses his reasoning is off, and is considering replaying the conversation. 136 repeats 'What now...' as in 030."
+  },
+  {
+   "line_id": "157",
+   "resolved_subject": "Yuka",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The puzzled look she showed him for a moment; 159 breaks off. Do not finish the thought."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

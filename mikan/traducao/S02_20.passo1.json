@@ -1,0 +1,41 @@
+{
+ "summary": "Back at Chaiwat's shop, Yono thinks about where to test the sample. Chaiwat asks how it is going and repeats his encouragement.",
+ "tone_profile": "yono: hopeful; Chaiwat: supportive.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "setting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "025",
+   "mood": "reflection",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "026",
+   "end_line_id": "027",
+   "mood": "friendly check-in",
+   "pacing_hint": "light"
+  }
+ ],
+ "invariants": [
+  "Narrator is Yono.",
+  "The chief mentioned a place where water can be tested; Yono has the sample.",
+  "Chaiwat's expression shows expectation; village unity is strong."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "026",
+   "resolved_subject": "Chaiwat",
+   "addressee": "Yono",
+   "register_level": "friendly casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asking how things are going, not about a specific result."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

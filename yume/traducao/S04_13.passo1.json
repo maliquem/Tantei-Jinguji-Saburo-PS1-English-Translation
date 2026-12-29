@@ -1,0 +1,79 @@
+{
+ "summary": "At the Koma Theater front, night crowds. Kumano notes Noda's glare, enjoys remarks about film signs and sword-fight movies, and keeps promising to go to Shibuya. Noda says by his own checking there are no leads here.",
+ "tone_profile": "Nostalgic, grumbling Kumano; Noda clipped; Kumano narrates (first person, old-fashioned 'washi'); Noda is the young sergeant with him.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "030",
+   "mood": "wistful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "031",
+   "end_line_id": "046",
+   "mood": "tense",
+   "pacing_hint": "dialogue"
+  },
+  {
+   "start_line_id": "047",
+   "end_line_id": "094",
+   "mood": "mundane",
+   "pacing_hint": "menu, repeats"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano.",
+  "It is night here (こんな夜中), unlike S04_12; keep as written.",
+  "Kumano loves チャンバラ (sword-fight) films; fewer made now.",
+  "Noda's own research says no leads in this area (自分が独自に調査).",
+  "Station is close; Shibuya is under 10 minutes by train from Shinjuku; road is crowded at this hour so they often take the train."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo ヘ for へ: 'anger at me'"
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Something on the sign seems to resemble Kumano; unspecified, keep vague"
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "チャンバラ = swordplay/samurai action films",
+   "subtext": "None of the posters is his kind of movie"
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal challenge",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Demands proof Kumano's method is right"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Addressing the crowd in thought: don't cause trouble"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,60 @@
+{
+ "summary": "Narrator: Jinguji. As he finishes crossing, a gust lifts the plank; he falls forward with only his upper body on the Okayasu roof edge, and the planks fall into the alley. Back on the roof he restrains himself from smoking, notes the way back is gone, picks the roof-door lock with the wire, and tries the second door, which is locked.",
+ "tone_profile": "Dry, quick, physical; self-mocking about wanting a cigarette; cool under pressure.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "near-fall, tense",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "031",
+   "mood": "calm, calculating",
+   "pacing_hint": "short observations"
+  },
+  {
+   "start_line_id": "032",
+   "end_line_id": "043",
+   "mood": "focused",
+   "pacing_hint": "lockpicking, slow detail"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; he is on the Okayasu-gumi rooftop; the plank bridge is gone (fell to the alley), so he cannot go back and a noise was made; he hopes nobody noticed.",
+  "The wire is used as a lockpick on the roof door; the door leads to the 5th floor; the other door leading downstairs is locked.",
+  "The roof of the multi-tenant building is not reachable again by jumping.",
+  "No smoking; items: notebook, pull tab, wire, magnetic key (found in the president's office, use not yet known)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "the gust",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "橋を渡り終えるか終えないかの所で = just as he was finishing the crossing",
+   "subtext": "He is almost across when the wind lifts the plank."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一労働終えた後の一服 = a smoke after a bout of work",
+   "subtext": "Dry humour: he craves a cigarette after crossing; he decides against it."
+  },
+  {
+   "line_id": "037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He can't go back to the tenant building' (bridge fell); this door goes down and is locked."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

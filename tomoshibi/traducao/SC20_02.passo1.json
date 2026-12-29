@@ -1,0 +1,50 @@
+{
+ "summary": "Character files for Masataka Yagi and Shouka Matsuzawa.",
+ "tone_profile": "Neutral, compact profile-card prose.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "informational",
+   "pacing_hint": "Masataka card"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0019",
+   "mood": "informational",
+   "pacing_hint": "Shouka card"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0021",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "'Character File' header lines are pre-filled (Character File). Labels (Name/Occupation/Age/Birthday/Blood Type) sit in {c2}…{c0}. The kana reading line under each name has no Japanese-script equivalent: drop it. '/' in the source marks a line break inside one box.",
+  "Masataka Yagi, International Planning, Yuuwa Trading; 23; birthday 6/30; blood type O. From Niigata; came to Tokyo for university; only child, somewhat spoiled. Learned the flute from childhood and studied in Austria, but has now hit a wall (挫折: given up / setback). Cheerful at heart, lifts others up; jokey, a show-off, scatterbrained. Says what he likes out loud: honest, straight. Has dreams and hopes but no concrete path, frustrated. Meeting Jinguji's people and Shouka has begun to change him.",
+  "Shouka Matsuzawa, hostess at Snack La Mer; 24; birthday 3/8; blood type A. In high school in Ibaraki, the family went sea fishing and suffered a water accident; only she survived (parents and younger sister died). No relatives, alone ever since. With natural cheer and persistence she finished high school, worked two years as an office clerk at a local construction company (well regarded), but could not give up her dream of university, quit and moved to Tokyo. Now a hostess saving for tuition. Gentle looking but caring and charming, bonds quickly with strangers; more active than she looks, always eager to try new things."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Masataka card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'挫折' = a setback/gave up (music); do not say he lost the flute itself."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Shouka card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'妹' = younger sister."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

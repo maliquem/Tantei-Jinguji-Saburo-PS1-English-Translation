@@ -1,0 +1,110 @@
+{
+ "summary": "In front of Jinguji's office building. Jinguji (narrator) comments on the building, window, street, and that taking time at Kasumi's bar delayed him; he's tempted to drop by Bar Kasumi again but decides against it if just visited. Mentions Youko is experienced enough to handle Mrs. Sakai's case.",
+ "tone_profile": "Dry, sentimental about the old building; wry about temptation.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "neutral, refocusing",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "027",
+   "mood": "flat, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "038",
+   "mood": "nostalgic, observational",
+   "pacing_hint": "medium"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "051",
+   "mood": "musing, workload",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "052",
+   "end_line_id": "063",
+   "mood": "tempted, then dutiful",
+   "pacing_hint": "medium"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore).",
+  "The building holds office + home on the 2nd floor; the street is lined with bars and cabarets.",
+  "Kasumi runs the bar nearby: 'Bar Kasumi' (「バーかすみ」), a pair of beautiful sisters (Kasumi and Manami) make him lose track of time.",
+  "Youko handles Mrs. Sakai's case (坂井婦人); Jinguji handles Kuma's marijuana job.",
+  "Youko cleaned the window last week; he hopes she is back to make him good coffee.",
+  "Branch caso 0/82 is the first visit; caso 1/82 is after visiting Kasumi's bar (time lost)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'かすみの店に行ったおかげで' is mildly ironic: thanks to going to Kasumi's, he wasted time."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He slips a pull tab on his little finger unconsciously, like a ring; a habit."
+  },
+  {
+   "line_id": "043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'こんな時に限って依頼が重なる' = of all times, requests pile up."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko with -kun (his employee)",
+   "subtext": "Trusts Youko with Mrs. Sakai's case; 'veteran' is slightly generous, affectionate."
+  },
+  {
+   "line_id": "053",
+   "resolved_subject": "the sisters",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'美人姉妹' = Kasumi and Manami."
+  },
+  {
+   "line_id": "059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-justification for not going back so soon."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "心残りだが",
+   "subtext": "Reluctant but dutiful."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

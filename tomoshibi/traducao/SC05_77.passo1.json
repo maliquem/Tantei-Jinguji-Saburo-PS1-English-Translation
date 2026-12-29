@@ -1,0 +1,29 @@
+{
+ "summary": "Masataka leaves the office relieved: Shouka returns tomorrow, he does not want to worry her, and he thanks Jinguji and asks for his help in future.",
+ "tone_profile": "Relieved, warm, a little formal.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "relieved",
+   "pacing_hint": "short, easing"
+  }
+ ],
+ "invariants": [
+  "Masataka does not want to give Shouka needless worry.",
+  "He ends with the set phrase asking for continued support (今後もよろしくお願いします).",
+  "The last box (0008) is an empty target."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Masataka",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "下手な心配 = a needless or awkward worry",
+   "subtext": "He wants to settle things before Shouka returns so she has nothing to worry about."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

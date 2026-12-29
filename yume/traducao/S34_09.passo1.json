@@ -1,0 +1,66 @@
+{
+ "summary": "Miki narrates inside Noda's bare apartment. She is relieved that nothing looks suspicious (blank walls, tidy room) and starts to leave; the final line has her turn around.",
+ "tone_profile": "Miki: guilty, relieved, deflating; comic notes about Noda's tidiness and lack of swimsuit posters; the last line is a quiet beat of foreboding.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "016",
+   "mood": "anticlimactic, rueful",
+   "pacing_hint": "looks at room and wall; dry observations"
+  },
+  {
+   "start_line_id": "017",
+   "end_line_id": "038",
+   "mood": "relieved, guilty",
+   "pacing_hint": "tension drains away"
+  },
+  {
+   "start_line_id": "039",
+   "end_line_id": "053",
+   "mood": "practical",
+   "pacing_hint": "notebook and card"
+  },
+  {
+   "start_line_id": "054",
+   "end_line_id": "055",
+   "mood": "foreboding",
+   "pacing_hint": "sets up the turn; keep it plain"
+  }
+ ],
+ "invariants": [
+  "Narrator is Miki, inside Noda's room after the landlord opened it.",
+  "The wall she faces holds nothing odd; the photos are on the wall behind her (revealed next block): do not mention photos here.",
+  "She is relieved Noda looks innocent; she plans to apologize to the landlord.",
+  "Her tension had stopped her from looking behind her: set up the turn without hinting at what is there."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "016",
+   "resolved_subject": "Noda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ａ型 = blood type A",
+   "subtext": "Japanese pop belief: type A means neat and tidy. A joke that works in English as 'He must be a Type A', matching the blood-type stereotype."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Miki",
+   "addressee": "landlord",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She plans to say she is Noda's former girlfriend to keep the landlord quiet about today."
+  },
+  {
+   "line_id": "055",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Turning round is what leads to the next scene; no explicit warning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "Kumano in the dark hospital corridor, torn between going to Ishizuka's room, his own room, or the lobby. He looks at nameplates, thinks about how calm Ishizuka is next to him, wonders why Ishizuka was at the factory, where Noda went, and dreads that it was a trap from the start. He can't decide what to do and is afraid of the truth.",
+ "tone_profile": "Kumano alone, quiet, anxious, halting thoughts; short broken boxes; self-doubt.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "018",
+   "mood": "dread, uncertainty",
+   "pacing_hint": "slow; echoing corridor"
+  },
+  {
+   "start_line_id": "019",
+   "end_line_id": "035",
+   "mood": "painful questions about Noda",
+   "pacing_hint": "broken sentences"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "071",
+   "mood": "plain; items repeated",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "072",
+   "end_line_id": "090",
+   "mood": "indecision then choice",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano, night, past lights-out, hospital corridor; the nameplate of Ishizuka's room is one choice, the other rooms are all single rooms.",
+  "He fears the truth (077) and cannot decide; the choices are his own room, Ishizuka's room or the lobby.",
+  "He suspects, without saying it, that Noda set this up from the beginning (028-029: 'I don't want to think it, but from the start…').",
+  "010: 'as Ishizuka says, I may be too soft'; the 'as he says' refers to what Ishizuka told him earlier, not to this scene.",
+  "The item and MO boxes are the same as in S29_05; repeated lines are filled automatically."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "比ベ = typo for 比べ",
+   "subtext": "In contrast to Ishizuka's cool analysis, Kumano feels lacking."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off: he suspects Noda was in this from the start, and refuses to finish the thought."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I've already spoken with him enough; no need to go again.' Choice shown after he already visited Ishizuka (S29_07)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

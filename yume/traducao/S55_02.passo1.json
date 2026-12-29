@@ -1,0 +1,148 @@
+{
+ "summary": "Deduction on the staged murder-suicide: the suspicious person was seen 6+ hours before the estimated time of death, so the culprit must have shifted the estimate. Jinguji works out: warm the body before rigor mortis, with the air conditioner on from the sighting; the old air conditioner has no timer, the heater has only an on-timer; set the heater's timer to come on hours later, which overloads the breaker and kills the power, shutting the air conditioner off with no one in the room. Wrong options get short 'something is off' / 'I'm losing it' boxes.",
+ "tone_profile": "Jinguji alone, reasoning aloud: dry, short sentences. Wrong-answer boxes are self-mocking one-liners ('Something's off', 'I'm losing it'); correct-answer boxes are the real argument, plain and exact.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "012",
+   "mood": "analytical",
+   "pacing_hint": "time-of-death problem and the culprit's likely plan"
+  },
+  {
+   "start_line_id": "013",
+   "end_line_id": "041",
+   "mood": "methodical",
+   "pacing_hint": "ruling out moving the body, positions, cooling; warming works"
+  },
+  {
+   "start_line_id": "042",
+   "end_line_id": "061",
+   "mood": "methodical",
+   "pacing_hint": "how the body was warmed, then how the air conditioner stopped"
+  },
+  {
+   "start_line_id": "062",
+   "end_line_id": "102",
+   "mood": "triumphant, careful",
+   "pacing_hint": "breaker, timer, heater; appliance options one by one"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The culprit is neutral (犯人, 不審者, 何者か): no he/she. The staged scene: Yuka, a missing PCD suspect, killed Kawashima and left a suicide note and attempted suicide (010): the 'murder-suicide' (無理心中) is a trick; never just 'suicide'.",
+  "Facts: the suspicious person was seen more than 6 hours before the estimated time of death (001, 036); the air conditioner began running when that person was seen (048) and was off when the body was found; the heater has an on-timer but no off-timer; the air conditioner has no timer; nobody could move in the room (053, 063); the landlord was in front of the apartment, so nobody came back (013, 055).",
+  "Reasoning: warming a body before rigor mortis slows the fall in body temperature and delays the estimate (040); cooling would only advance it (041). Trick: heater on-timer set hours ahead; when it starts, the draw trips the breaker, which shuts everything off (079, 093-096).",
+  "Vocabulary shared with the S16_24 and S55 explanations: 'air conditioner', 'heater', 'timer', 'the breaker', 'trip the breaker', 'time of death'. Numbers/words must match S16_24 (on from about 3 a.m., death between 7 and 10, breaker tripped after 10).",
+  "Question stems that end in '……' lead straight into the option text shown below them; the English stem must read naturally with every option."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "死亡推定時刻 = estimated time of death",
+   "subtext": "A normal estimate has a 3-4 hour margin; the sighting is 6+ hours before even that."
+  },
+  {
+   "line_id": "010",
+   "resolved_subject": "the culprit's scenario",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遺書を残し自殺未遂 = left a note and attempted suicide",
+   "subtext": "This is the staged story police are meant to believe: Yuka killed Kawashima, then tried to end her life. Not a fact."
+  },
+  {
+   "line_id": "011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ある方法 is left unspoken; 012 'before rigor mortis, doing one certain thing' stays unspecified."
+  },
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大家 = the landlord (Kubo); 'was in front of the apartment' means nobody entered."
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寝る時そうすれば疲れが取れる = folk remedy of raising the legs to relieve fatigue",
+   "subtext": "He mocks himself for the silly option (027)."
+  },
+  {
+   "line_id": "040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Warm the body before rigor mortis' = less fall in body temperature = the estimate comes out later."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The air conditioner started when the suspicious person was seen; it was off when the body was found; 'to erase the trace of warming'."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オンタイマー/オフタイマー = on-timer / off-timer",
+   "subtext": "The room's heater can start by timer but cannot stop by timer."
+  },
+  {
+   "line_id": "052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The trick works only by combining an air conditioner without a timer and a heater with just an on-timer.'"
+  },
+  {
+   "line_id": "064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cutting the breaker kills the air conditioner like any other appliance."
+  },
+  {
+   "line_id": "079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A high-draw appliance set to start hours later trips the breaker the moment it starts."
+  },
+  {
+   "line_id": "097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refrigerator with a timer?? Then three dots and 'is there one?': a comic doubt, not a fact."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

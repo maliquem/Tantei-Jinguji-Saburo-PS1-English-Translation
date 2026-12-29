@@ -1,0 +1,28 @@
+{
+ "summary": "Jinguji stops at Heaven's Door, where the man he questioned about Sachiko works; the man recognizes him.",
+ "tone_profile": "Casual, street-level; the man friendly and nosy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "casual, inquisitive",
+   "pacing_hint": "short, few boxes visible"
+  }
+ ],
+ "invariants": [
+  "This is the same man Jinguji spoke with about Sachiko earlier; the bar is Heaven's Door.",
+  "The choice 'About Lily' (リリー) refers to a closed bar named Lily."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "friendly, casual",
+   "register_shift": null,
+   "idiom_or_pun": "お兄さん = mister, young man",
+   "subtext": "Polite-casual 'sir'; he remembers him from last time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

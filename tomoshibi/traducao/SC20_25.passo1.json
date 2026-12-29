@@ -1,0 +1,68 @@
+{
+ "summary": "Character file of Ryou Kawaguchi, chief waiter of the Prince Hotel lounge.",
+ "tone_profile": "Neutral third-person character-file entry: plain, compact reference prose, one fact per box; no jokes, no flourish. Menu choices are bare system labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informative",
+   "pacing_hint": "one person: header, fields, one fact per box"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0011",
+   "mood": "neutral, informative",
+   "pacing_hint": "closing title box"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0013",
+   "mood": "neutral, informative",
+   "pacing_hint": "menu: Finish / Back to Start"
+  }
+ ],
+ "invariants": [
+  "Field boxes: {c2}label{c0} (氏名 Name / 職業 Occupation / 年齢 Age / 誕生日 Birthday / 血液型 Blood type); the name box has 3 rows: name, kana reading (pronunciation guide), occupation. Keep every mark once.",
+  "Ryou Kawaguchi: 31, Sep 7, type A, chief waiter of the lounge at the Nishi-Shinjuku Prince Hotel.",
+  "Formerly in the kitchen of a high-class Ginza bar, told he suited serving and became a waiter; moved to his present job on a customer's referral; diligent and polite, highly rated; a terrible drunk who once wrecked a bar and has not had a drop since; girlfriend works the hotel's front desk, four years younger; jinx: no girlfriend has lasted over six months; now at month five and thinks the crunch is coming."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kawaguchi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "チーフウェイター = chief waiter"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kawaguchi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "酒癖が異常に悪く: a very bad drunk; keep both the bar-wrecking and the total abstinence"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kawaguchi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ジンクス: a jinx; 誠実なつもり = he thinks he is sincere"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kawaguchi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "正念場: the make-or-break moment, in his own head"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

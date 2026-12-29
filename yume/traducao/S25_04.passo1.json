@@ -1,0 +1,125 @@
+{
+ "summary": "Outside Yodobashi Station. Kumano reflects on Noda (no longer prickly), on the street at night and on the station. Noda answers 'You'll find out when we get there' to Kumano's guessing about Youko's call; Kumano wonders if she has caught the culprit. Mustache musings: Youko calling him is rare; he should have phoned first; he expects something important.",
+ "tone_profile": "Kumano: wry, a little restless; Noda terse.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "warm, wry",
+   "pacing_hint": "short musings"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "023",
+   "mood": "restless, self-reproaching",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "024",
+   "end_line_id": "036",
+   "mood": "dry",
+   "pacing_hint": "Noda's clipped replies against Kumano's guessing"
+  },
+  {
+   "start_line_id": "037",
+   "end_line_id": "045",
+   "mood": "curious",
+   "pacing_hint": "thought after the mustache gesture"
+  },
+  {
+   "start_line_id": "046",
+   "end_line_id": "083",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Narrator Kumano, past tense.",
+  "Youko calling Kumano is rare (039); he does not know why.",
+  "Noda only says 'you'll find out when we go' (026, 031): no extra hint about him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "003",
+   "resolved_subject": "Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とげとげしい = prickly",
+   "subtext": "Play straight: Noda has lowered his guard, in Kumano's eyes"
+  },
+  {
+   "line_id": "006",
+   "resolved_subject": "Noda",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "張り合いがない = no spark; Kumano half misses the sparring",
+   "subtext": null
+  },
+  {
+   "line_id": "012",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano scolds himself for loafing"
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical; he is really asking Noda"
+  },
+  {
+   "line_id": "026",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": "formal, terse",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You'll find out when we get there.'"
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What's the matter?'; Kumano has stopped"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Noda",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "行くのやめます？ = 'Want to call it off?'",
+   "subtext": null
+  },
+  {
+   "line_id": "033",
+   "resolved_subject": "Kumano",
+   "addressee": "Noda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犯人 no pronoun",
+   "subtext": "Wishful guess: 'Maybe Youko has caught the culprit…'"
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Kumano",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "電話でもしてから = phoned first at least",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

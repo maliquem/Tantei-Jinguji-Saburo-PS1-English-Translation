@@ -1,0 +1,136 @@
+{
+ "summary": "Next morning in Jinguji's office, Kumano and Youko chat when Nakai arrives; Kumano hands over the attaché case, but it is not Nakai's. Kumano, stubborn, promises a free retry; Youko backs him.",
+ "tone_profile": "Kumano voice: starts proud, sinks into dismay; Youko gentle, Nakai frantic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "004",
+   "mood": "light, cheerful",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "005",
+   "end_line_id": "021",
+   "mood": "smug, then crushed",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "032",
+   "mood": "joy freezing into gloom",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "033",
+   "end_line_id": "047",
+   "mood": "awkward, anxious",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "048",
+   "end_line_id": "058",
+   "mood": "stubborn resolve",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Narrator is Inspector Kumano (first person, ワシ). Setting is Jinguji's office; Jinguji himself is absent.",
+  "Narration 'next day morning' follows the park find ('yesterday' in 026).",
+  "The case is NOT Nakai's: his is smaller.",
+  "Kumano gives Nakai one more day; no fee if not found. Youko vouches.",
+  "Youko is also working her own person-search request and looks tired."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "000",
+   "resolved_subject": "Kumano (narrator)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nakai arrives early, eager."
+  },
+  {
+   "line_id": "007",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Realises the mistake (the case is wrong)."
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一生の不覚 = a lifelong blunder",
+   "subtext": null
+  },
+  {
+   "line_id": "019",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano admires Youko's beauty."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, gently chiding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Urges him to hand the case over."
+  },
+  {
+   "line_id": "035",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her words to Nakai also consoled Kumano."
+  },
+  {
+   "line_id": "048",
+   "resolved_subject": "Kumano",
+   "addressee": "Nakai",
+   "register_level": "polite to client",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks, already sensing the answer."
+  },
+  {
+   "line_id": "051",
+   "resolved_subject": "Kumano",
+   "addressee": "Nakai",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こっちのミス = our fault, because they should be professionals at searching",
+   "subtext": null
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "意固地 = stubborn",
+   "subtext": null
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Youko",
+   "addressee": "Nakai",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Appeal to trust: gives Kumano another chance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,98 @@
+{
+ "summary": "Near the summit they hear a German-language argument. Iwatani protests that David is breaking the agreed timing; David says Iwatani was too late and all past agreements are void. The four reach Iwatani, Mutsumi and David. David sees Alfred and goes for his jacket; Alfred fires a shot in the air (blank) and David runs; Alfred chases him and leaves the rest to Jinguji. Five Japanese remain in silence and Jinguji walks toward Iwatani. The last box is an empty target label.",
+ "tone_profile": "Taut, fast, cinematic: shouted exchanges, sudden shot, then the silence. Short sentences in narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "urgent",
+   "pacing_hint": "voices, recognition, run"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0018",
+   "mood": "violent, quick",
+   "pacing_hint": "reveal; David reaches; the shot; Alfred runs"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0021",
+   "mood": "silent, heavy",
+   "pacing_hint": "five Japanese left; walking toward Iwatani"
+  }
+ ],
+ "invariants": [
+  "The argument is in German (rendered as Japanese): write normal English with no accent. The first voice is Iwatani's (Masataka recognizes it: 'Iwatani's voice').",
+  "Iwatani complains it is 'too early'; David answers 'it's you who are too late'; Iwatani says he kept the appointed time; David says all earlier agreements are void this time. Keep early/late as written: the contradiction is the quarrel.",
+  "Present: Iwatani, Mutsumi and David (the broker who worked behind the scenes). Youko fears for Mutsumi.",
+  "David reaches into his jacket; a shot rings out; Alfred fired a blank/warning shot, nobody was hit, David is unhurt and flees; Alfred chases him ('I'm counting on you, Saburo!').",
+  "Five Japanese remain at the scene (Jinguji, Youko, Masataka, Iwatani, Mutsumi): no one speaks.",
+  "Box 0021 is an empty target label: nothing to translate; leave it empty."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Iwatani (unnamed voice)",
+   "addressee": "David",
+   "register_level": "angry, formal, desperate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Voice is unnamed in the plaque; Masataka names him next"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "David (unnamed voice)",
+   "addressee": "Iwatani",
+   "register_level": "cold, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He turns the blame back on Iwatani"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "David",
+   "addressee": "Iwatani",
+   "register_level": "cold, mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He breaks the deal: all prior promises are void"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "暗躍 = operating secretly behind the scenes",
+   "subtext": "David is now identified by name for the first time in this scene"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "David",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reaches for his jacket as if for a weapon: build the threat, do not reveal the weapon"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Alfred",
+   "addressee": "Jinguji",
+   "register_level": "curt, urgent",
+   "register_shift": null,
+   "idiom_or_pun": "空砲 = blank round / warning shot",
+   "subtext": "He explains he did not shoot at David; he leaves Iwatani and Mutsumi to Jinguji"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "日本人五人 = five Japanese people",
+   "subtext": "Jinguji, Youko, Masataka, Iwatani and Mutsumi; the quiet after the shot"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

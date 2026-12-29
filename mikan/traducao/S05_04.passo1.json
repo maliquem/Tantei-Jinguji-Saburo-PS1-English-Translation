@@ -1,0 +1,56 @@
+{
+ "summary": "Narrated by Kumano. Having taken the case, he decides where to search for Nakai's attaché case: Central Park or Cabaret K. Mostly choice menus and idle look/mustache branches; comic running gag where he glances at the sex parlors and denies any interest.",
+ "tone_profile": "Gruff, comic, self-mocking elderly cop; short, plain thoughts; the denials in 022-030 build to a rueful punchline. Past-tense narration, present-tense asides.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "008",
+   "mood": "easygoing, decisive",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "009",
+   "end_line_id": "014",
+   "mood": "thoughtful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "021",
+   "mood": "neutral, sympathetic to Nakai",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "022",
+   "end_line_id": "031",
+   "mood": "comic denial, rueful",
+   "pacing_hint": "short boxes; 028-030 land the joke"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano.",
+  "The two candidate places are Central Park (park entrance) and Cabaret K; 013-014 only appear after he has checked Cabaret K and found nothing.",
+  "Kumano treats looking at sex parlors as a professional habit, not interest (026), then half-admits otherwise (028-030)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "023",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do I really want to go in? Me?' Self-ironic."
+  },
+  {
+   "line_id": "028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If I were 30 years younger...' then 029 'Ah!' as he catches himself and 030 asks whether he is just an old geezer: here オヤジ is the generic 'dirty old man/middle-aged guy', unlike S05_01."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

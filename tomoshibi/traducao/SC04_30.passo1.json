@@ -1,0 +1,149 @@
+{
+ "summary": "Daytime, Ichibangai in Kabukicho. Jinguji finds a thuggish man standing by (Ikeda, Washizawa's underling). Depending on what Jinguji has done, the man is first guessed to be a low-level Meiji-gumi member, then an underling of Washizawa; after Jinguji says Washizawa sent him, the man gives his name, Ikeda, and answers questions about the Meiji-gumi, Washizawa, the gun smuggling and the new-model piece.",
+ "tone_profile": "Dry noir; Ikeda lazy-drawl respectful yakuza slang, deadpan; Jinguji wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "observational",
+   "pacing_hint": "setting, then the man nearby"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0034",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking beats; 0010 contrast of day and night; later ones are deduction about the man"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0075",
+   "mood": "guarded then respectful",
+   "pacing_hint": "Jinguji gets past the man's hostility by naming Imaizumi and Washizawa"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0103",
+   "mood": "steady",
+   "pacing_hint": "Ikeda answers briefly: he treats the smuggling talk as an urban legend"
+  }
+ ],
+ "invariants": [
+  "The man is Ikeda, Washizawa's underling, but Jinguji is not sure at first (0003 'might be Ikeda'; 0004 knows).",
+  "Ikeda's looks: tight perm, mustache, half eyebrows, glares with an expressionless face (0056).",
+  "Ikeda tells Jinguji to go through Washizawa first, who is in the back alley of Kabukicho today (0063-0066).",
+  "Ikeda will talk only after Washizawa has cleared it (0074, 0079).",
+  "Ikeda has heard only the rumor of a new type of piece through a new route, better than the old ones; he called it an urban legend and did not worry (0081, 0093-0101).",
+  "The Meiji-gumi suits him: it is the kind of gokudou he was looking for (0085)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He judges by looks that the man is no civilian (堅気); also holds up: no mention yet that he is Meiji-gumi."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "縦社会 = vertical society, rigid yakuza hierarchy",
+   "subtext": null
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ガンを飛ばす = to glare, stare down (slang)",
+   "subtext": "Wary of an unknown man; Jinguji reads it as a yakuza habit."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "こらァ = aggressive grunt",
+   "subtext": null
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Softens when Imaizumi's name comes up."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "rough, polite ending",
+   "register_shift": null,
+   "idiom_or_pun": "舎弟 = younger brother in the yakuza sense, here an underling of Washizawa",
+   "subtext": "He insists Jinguji go through Washizawa."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "switches to polite",
+   "register_shift": "Rough to polite: when he learns Jinguji knows Washizawa",
+   "idiom_or_pun": null,
+   "subtext": "Realizes he is dealing with someone connected; now deferential."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "Rough to polite",
+   "idiom_or_pun": null,
+   "subtext": "Introduces himself by saying he is Ikeda, after learning Washizawa sent him."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ひょうひょうとしている = easygoing, unflappable",
+   "subtext": "Ikeda matches Washizawa's description (SC04_29/0086)."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "respectful, offhand",
+   "register_shift": null,
+   "idiom_or_pun": "都市伝説みたいなもん = like an urban legend",
+   "subtext": "He dismissed the gun talk as rumor."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "respectful",
+   "register_shift": null,
+   "idiom_or_pun": "っちゅう = regional-sounding casual 'they say'",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Ikeda",
+   "addressee": "Jinguji",
+   "register_level": "respectful, offhand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The new pieces are supposedly of better quality than the old ones; he does not know more."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,54 @@
+{
+ "summary": "Inside Shouka's room, Jinguji looks around: a girlish room full of stuffed animals. He may search the room, think over what he found, or leave. The stuffed animals seem to be waiting for their owner to come back.",
+ "tone_profile": "Gentle, sad, restrained; short sentences; no jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0041",
+   "mood": "uneasy, respectful intrusion; neutral menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0062",
+   "mood": "wistful observation, then deciding to keep looking",
+   "pacing_hint": "short, quiet"
+  }
+ ],
+ "invariants": [
+  "He enters Shouka's room with the landlady's permission; he does not smoke in it.",
+  "The room is a girl's room more than a woman's; there are cute stuffed animals everywhere.",
+  "The stuffed animals look as if they are waiting for an owner who vanished; the cuteness now looks sad.",
+  "He searches for clues; he may feel stuck and go outside for air, or keep looking even if he doubts there is more."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He did not expect to end up inside her room."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おなぐさみ = a small consolation / if we're lucky",
+   "subtext": "He expects little; any clue would be a bonus."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煮詰まってしまった = feel stuck / stale (not 'nearly done')",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,72 @@
+{
+ "summary": "Youko gushes over the player for solving the cipher case, gives the first password letter (Y) as a reward, and signs off like a TV host.",
+ "tone_profile": "Over-the-top cheerful host, fond and a little silly; ends with a sing-song sign-off.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "gushing, comic",
+   "pacing_hint": "three escalating praises, then the Boss line"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0010",
+   "mood": "warm, teasing",
+   "pacing_hint": "reward, riddle, sign-off"
+  }
+ ],
+ "invariants": [
+  "The player has just solved the cipher case. Youko praises them and says the Boss would praise them too.",
+  "Reward: the letter {c2}Y{c0}. She says it comes FIRST (最初にきます). Keep the letter as ASCII Y inside {c2}…{c0} and keep 'first'. It is a hint letter for the bonus-menu password (the text does not say so; add nothing).",
+  "0008-0009: a player who does not know what the letter is for should solve all the puzzles; Youko is sure they will work it out. Do not explain the password.",
+  "0010: she signs off by name, Youko Misono, as a host would."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ビューテフォー / ファンタステック / インテリジエーンス = katakana-mangled 'Beautiful / Fantastic / Intelligence'",
+   "subtext": "She is a polyglot and mispronounces on purpose, announcer-style, one step louder each time (！, ！！, ！！！！). In English use the plain words stretched and escalating, not misspelled gibberish."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Boss is Jinguji (先生 = Boss). He would surely praise you too."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'そんなあなたに' = to someone as clever as you; the reward follows."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あなた = the player (singular). The puzzle she means is the whole set of cases."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sign-off line; keep the name, not a title."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

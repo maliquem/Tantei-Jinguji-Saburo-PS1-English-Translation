@@ -1,0 +1,74 @@
+{
+ "summary": "Kumano narrates. Outside the entrance of Nishiyama General Hospital, steeling himself to report to Miki. Flavor text on window, bulletin board; reflection that if the police do not hold, Yuka will surely die. Menus: stay, go inside the hospital, Shinjuku West Exit.",
+ "tone_profile": "Heavy, tender, restrained Kumano.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "dread",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "014",
+   "mood": "distracted, uneasy",
+   "pacing_hint": "flavor lines"
+  },
+  {
+   "start_line_id": "015",
+   "end_line_id": "027",
+   "mood": "resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "028",
+   "end_line_id": "071",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano. Miki is nursing Yuka at this hospital.",
+  "Yuka will certainly die unless the police press on (she needs PCD in tapering doses).",
+  "Kumano vows not to let the sisters suffer more; calls Miki Miki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yuka's ward is not on this side of the building."
+  },
+  {
+   "line_id": "014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Am I just staring at the board to take my mind off things?'"
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Miki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "看病 = nursing; Miki is the one tending Yuka."
+  },
+  {
+   "line_id": "025",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの姉妹 = Yuka and Miki."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,162 @@
+{
+ "summary": "Morning at the office after a sleepless night. Jinguji tells Youko and Yono that Imakura is dead (traffic accident, maybe not an accident). Grief, guilt, and talk of next steps: Imakura's tape keywords ('patient offered surgery', 'Toua') point to Toua General Hospital. Yono wants to hit the Okayasu-gumi head on; Jinguji counsels patience. Optional looks/talks and smoking beats vary by branch.",
+ "tone_profile": "Narrator is Jinguji (ore), dry and weary, self-blaming; Youko quiet and shaken; Yono earnest, impatient, then apologetic.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "heavy, sleepless",
+   "pacing_hint": "slow, short narration"
+  },
+  {
+   "start_line_id": "010",
+   "end_line_id": "019",
+   "mood": "routine items (smoke, notebook, pull tab)",
+   "pacing_hint": "brief"
+  },
+  {
+   "start_line_id": "020",
+   "end_line_id": "035",
+   "mood": "grief and shared guilt, read from faces",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "036",
+   "end_line_id": "065",
+   "mood": "planning, Yono impatient, Jinguji steady",
+   "pacing_hint": "dialogue, medium"
+  },
+  {
+   "start_line_id": "066",
+   "end_line_id": "075",
+   "mood": "resolve after smoking",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "076",
+   "end_line_id": "094",
+   "mood": "worry as he leaves; Yono's questions about the family and who offered the surgery",
+   "pacing_hint": "dialogue, medium"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Youko is 洋子君 (the narration calls her Youko); he calls Yono 与野 / 与野さん in speech.",
+  "Imakura died in a traffic accident; Jinguji notes it may be coincidence, and fears the Okayasu-gumi killed him (Gouzou's warning that they are after us).",
+  "Youko and Yono never met Imakura in person; Imakura had helped on the case; Yono always got the reports and once said he wanted to meet him.",
+  "Tape keywords: 'a patient was offered surgery' and 'at Toua'. Toua = Toua General Hospital; Jinguji suspects illegal organ transplants.",
+  "Gami (Ikegami) visited Toua once, per Yono earlier; Gami's report on illegal entry and transplants names Toua.",
+  "The surgery was not offered by Toua itself: Jinguji thinks the Okayasu-gumi brought the offer.",
+  "Imakura's family is at Yodobashi Police Station right now (to identify him)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "005",
+   "resolved_subject": "everyone in the office",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imakura was only indirectly involved, so his death shocks them all."
+  },
+  {
+   "line_id": "023",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Previous client's missing person' = the person they were searching for in the last job, whose death made her cry; then Gami's death hit her."
+  },
+  {
+   "line_id": "036",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls him by Imakura-san, without having met him: pure sympathy."
+  },
+  {
+   "line_id": "041",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if Imakura was also targeted by the Okayasu-gumi; Jinguji cannot answer."
+  },
+  {
+   "line_id": "044",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite (honorific verb)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What will you do now' is her way of asking if he will go on despite the danger."
+  },
+  {
+   "line_id": "047",
+   "resolved_subject": "Imakura's tape",
+   "addressee": null,
+   "register_level": "neutral",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keywords are quoted fragments from the tape; second one is cut off ('Toua...')."
+  },
+  {
+   "line_id": "054",
+   "resolved_subject": "Yono",
+   "addressee": "nobody in particular",
+   "register_level": "blunt, angry",
+   "register_shift": "drops his usual politeness for a curse, then returns to desu/masu with Jinguji",
+   "idiom_or_pun": null,
+   "subtext": "Second line asks Jinguji to break into the Okayasu-gumi for evidence: reckless."
+  },
+  {
+   "line_id": "056",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "命は惜しい = I value my life",
+   "subtext": "Dry rebuke, not a joke."
+  },
+  {
+   "line_id": "062",
+   "resolved_subject": "Gami",
+   "addressee": "Yono",
+   "register_level": "casual, respectful 与野さん",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You told me before that Gami visited here once': Yono's earlier finding; Gami named Toua in his report on illegal entry and transplants."
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji and Yono",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unspoken 'please be careful'; trails off, she falls silent. He understands painfully."
+  },
+  {
+   "line_id": "087",
+   "resolved_subject": "Imakura's family",
+   "addressee": "Yono",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Meeting him at Yodobashi' = the family is there to see the body."
+  },
+  {
+   "line_id": "090",
+   "resolved_subject": "Toua",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yono asks who made the surgery offer; Jinguji: not the hospital, probably the Okayasu-gumi."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

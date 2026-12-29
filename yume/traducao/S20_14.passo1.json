@@ -1,0 +1,238 @@
+{
+ "summary": "Jinguji, narrating, is back at the Bun'ei University classroom corridor looking for Masuda. He can look around, question her about Yuka and Kawashima, her alibi for April 16, PCD, a 55-year-old man with a mole under the nose, and Professor Fujisawa, show her the Polaroid of Murooka, and choose where to go next (bulletin board, library, outside the lab, or classroom). Many boxes are variants for what he has already done.",
+ "tone_profile": "Jinguji: dry, observant, wary; polite but plain-spoken with Masuda; self-mocking about smoking. Masuda: polite, careful, hesitant, a little sad.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "006",
+   "mood": "aimless, restless",
+   "pacing_hint": "short arrival lines"
+  },
+  {
+   "start_line_id": "007",
+   "end_line_id": "066",
+   "mood": "observant, suspicious of Masuda",
+   "pacing_hint": "slow, descriptive"
+  },
+  {
+   "start_line_id": "067",
+   "end_line_id": "098",
+   "mood": "tense, then sad; he tells her about Yuka and Kawashima",
+   "pacing_hint": "measured dialogue"
+  },
+  {
+   "start_line_id": "099",
+   "end_line_id": "171",
+   "mood": "probing; Masuda anxious to be helpful",
+   "pacing_hint": "question and answer"
+  },
+  {
+   "start_line_id": "172",
+   "end_line_id": "244",
+   "mood": "wry (empty pack), then focused on the case",
+   "pacing_hint": "brief inventory remarks"
+  },
+  {
+   "start_line_id": "245",
+   "end_line_id": "313",
+   "mood": "indecisive, self-mocking",
+   "pacing_hint": "short; repeated variants"
+  }
+ ],
+ "invariants": [
+  "Jinguji narrates, past tense. Masuda is a research student in Fujisawa's Qualitative Chemistry Lab and a friend of Yuka.",
+  "Jinguji tells Masuda Yuka was found in a coma, is in hospital and is in the grip of the drug PCD; he gives the outline of the case (so she learns Kawashima is dead, 083). He deliberately keeps back the woman who gave Murooka orders and Yuka's time limit, because Masuda is not yet cleared (081-082).",
+  "Masuda says she first heard of PCD from the TV news (142-143). She thinks no PCD research is done at the university (147).",
+  "Alibi: night of April 16 she was at her professor's house working on a paper, from about 5 pm on the 16th until about noon the next day, and slept over (126-127, 167). The professor is named Fujisawa only at 129.",
+  "Fujisawa: Qualitative Chemistry professor, about 70, strict ('formidable'), white lab coat and a beard; Masuda says he is in the lab today.",
+  "Only Masuda and Oomori knew about Kawashima pestering Yuka; Yuka looked up to Oomori and said she would consult her (112-113, 117).",
+  "Man of about 55 with a mole under the nose: Masuda does not know him (her father is about 55 but lives in Fukushima, no mole). Keep him anonymous.",
+  "Masuda does not recognise the man in the Polaroid (Murooka).",
+  "The cigarette pack is empty and smoking is banned here.",
+  "Oomori's address (memo from Fujisawa) is the apartment building Royal Hills in Shibuya Ward, within walking distance of the university.",
+  "Jinguji cannot leave the campus yet while Masuda is there to question (289-290)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "013",
+   "resolved_subject": "Jinguji wondering about Masuda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'friend' = Yuka; he is weighing whether Masuda could have kidnapped and tried to kill her."
+  },
+  {
+   "line_id": "030",
+   "resolved_subject": "no one at all",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'old professor in a white coat' is Fujisawa as Masuda described him; keep him unnamed here."
+  },
+  {
+   "line_id": "071",
+   "resolved_subject": "Jinguji to Masuda",
+   "addressee": "Masuda",
+   "register_level": "polite, softening to plain",
+   "register_shift": "070 polite, 071 and 077 plain-form ('daijoubu?', '-nda'): courteous but not stiff",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "078",
+   "resolved_subject": "Yuka (犯されてしまっている)",
+   "addressee": "Masuda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犯す here = to be taken over by the drug, not a sexual meaning",
+   "subtext": null
+  },
+  {
+   "line_id": "081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "タイムリミット = Yuka's time limit (the countdown on her life under PCD). 指示を出していた女 = the woman who gave Murooka orders. He tells Masuda neither."
+  },
+  {
+   "line_id": "083",
+   "resolved_subject": "Masuda about Kawashima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Learns of Kawashima's death only now, after Jinguji's summary in 080; shocked, half a question."
+  },
+  {
+   "line_id": "084",
+   "resolved_subject": "彼女 = Yuka",
+   "addressee": "Masuda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why he is going around asking questions: Yuka cannot speak yet."
+  },
+  {
+   "line_id": "088",
+   "resolved_subject": "someone (unknown) did this to Yuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Verb dropped: 'Who on earth would do this to Yuka…'"
+  },
+  {
+   "line_id": "108",
+   "resolved_subject": "Oomori (Associate Professor)",
+   "addressee": "Jinguji",
+   "register_level": "Masuda calls her 'Oomori-san', not 'professor'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji asks in 110 whether 大森さん means the associate professor; keep that clarification working in English."
+  },
+  {
+   "line_id": "116",
+   "resolved_subject": "Kawashima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あんな状態 = the state he is in (dead / ruined by drugs)",
+   "subtext": "She thinks he cannot have told anyone."
+  },
+  {
+   "line_id": "125",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Realises he is asking for an alibi; quiet, not hostile."
+  },
+  {
+   "line_id": "126",
+   "resolved_subject": "Masuda",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'教授' is unnamed until 129: say 'my professor', not Fujisawa yet."
+  },
+  {
+   "line_id": "133",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: he says he does not suspect her, though he does. She forgives him in 134."
+  },
+  {
+   "line_id": "146",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing question: could this university be doing PCD research? Her 147 is an opinion ('I don't think so'), not a flat denial."
+  },
+  {
+   "line_id": "152",
+   "resolved_subject": "Jinguji",
+   "addressee": "Masuda",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fishing; 155 means 'it's fine if you don't know'. Do not hint who the man is."
+  },
+  {
+   "line_id": "164",
+   "resolved_subject": "Fujisawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しっかりされてて = still sharp and vigorous; 怖い方 = formidable, intimidating",
+   "subtext": null
+  },
+  {
+   "line_id": "249",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "250: the 'starting point' of the campus is the bulletin board; he suggests regrouping there first. Reads as a gentle question to himself."
+  },
+  {
+   "line_id": "255",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'見知った顔' is a familiar face in the crowd; the text does not say whose. Leave it unnamed."
+  },
+  {
+   "line_id": "259",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: he thinks Fujisawa isn't there, yet his feet are already carrying him. Same joke in 273, 275, 288, 298, 305, 307, 312-313. Where he thinks Fujisawa was said to be: 285 and 310 = 'outside the lab', per Masuda."
+  },
+  {
+   "line_id": "261",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bulletin board is also the way out of the campus."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

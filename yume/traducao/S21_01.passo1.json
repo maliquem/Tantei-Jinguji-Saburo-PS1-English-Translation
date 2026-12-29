@@ -1,0 +1,77 @@
+{
+ "summary": "Kumano narrates. Back at the Criminal Investigations room after the interrogation, he reflects that everyone hoped for a big clue and he only has a little, and he must report. Flavor text for window, desk, room, mustache, items; movement menu to Reception, Interrogation Room, Forensics.",
+ "tone_profile": "Kumano's tired, self-aware narration: dry, reluctant to deliver bad news, dislikes the smoky room.",
+ "beats": [
+  {
+   "start_line_id": "000",
+   "end_line_id": "005",
+   "mood": "let-down",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "006",
+   "end_line_id": "035",
+   "mood": "reflective, weary",
+   "pacing_hint": "short flavor lines"
+  },
+  {
+   "start_line_id": "063",
+   "end_line_id": "079",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Kumano.",
+  "The hope was: at best a big clue, at worst a way to save Yuka, who is bedridden (病床); in the end only a slight clue came out of the interrogation.",
+  "Kumano must report the results to everyone and finds it painful."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "001",
+   "resolved_subject": "the investigation team",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "病床の永田由香: Yuka lying ill in a sickbed; at least Yuka could be saved."
+  },
+  {
+   "line_id": "002",
+   "resolved_subject": "everyone",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Everyone must have thought so when we caught Murooka.'"
+  },
+  {
+   "line_id": "009",
+   "resolved_subject": "people in Shinjuku",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ready English uses 'his hands full' (general 'everyone'); the line is general truth, present tense in the original."
+  },
+  {
+   "line_id": "021",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I thought arresting Murooka would break the case wide open.'"
+  },
+  {
+   "line_id": "029",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologetic toward the others (神宮寺君達) he let down."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,36 @@
+{
+ "summary": "Jinguji checks the bedside table in Nirasaki's room: a glass, an ashtray with one long butt, a cell phone charger, and a drawer with books and cigarettes.",
+ "tone_profile": "Quiet, wry.",
+ "beats": [
+  {
+   "start_line_id": "SC17_15_0000",
+   "end_line_id": "SC17_15_0008",
+   "mood": "the small signs of life",
+   "pacing_hint": "quiet"
+  },
+  {
+   "start_line_id": "SC17_15_0009",
+   "end_line_id": "SC17_15_0098",
+   "mood": "the drawer, repeated looks",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji.",
+  "There is no ordinary phone in the room, only a cell phone charger.",
+  "The drawer holds paperbacks, pocket-size detective novels and cigarettes: nothing unusual.",
+  "The glass left on the table is the only lived-in touch in the room."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "SC17_15_0019",
+   "resolved_subject": "Jinguji, first-person narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ご同業",
+   "subtext": "Wry irony: meeting a fellow detective in a book while burgling."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}
