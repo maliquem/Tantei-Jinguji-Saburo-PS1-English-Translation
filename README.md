@@ -88,9 +88,9 @@ Binary `.xdelta` patches are attached exclusively to **[Releases](../../releases
 
 | Game | Original `.bin` SHA-1 | Patched `.bin` SHA-1 | Patch File |
 | :--- | :--- | :--- | :--- |
-| **The Unfinished Report** (`SLPS-00544`, Track 1) | `3ed1551dda17bf14f56c6ce23a3b69a7ef0bb70a` | `cb737672e85ce7cd0375b3791124d0f65110ce94` | `The Unfinished Report 0.3 [EN].xdelta` |
-| **At Dream's End** (`SLPS-01356`) | `e8348002518ff036aae503b15453f311f7a8908f` | `e04518baeab869116a88c484f3a3fcd9e3bd80cf` | `At Dream's End 0.2 [EN].xdelta` |
-| **While the Light Still Burns** (`SLPS-02427`) | `86e7e106f338a0907ab7434f7c2776424036bc57` | `b334bcded19b81dd4380acf2caf823492cc689fe` | `While the Light Still Burns 0.3 [EN].xdelta` |
+| **The Unfinished Report** (`SLPS-00544`, Track 1) | `3ed1551dda17bf14f56c6ce23a3b69a7ef0bb70a` | `cb737672e85ce7cd0375b3791124d0f65110ce94` | `The.Unfinished.Report.0.3.EN.xdelta` |
+| **At Dream's End** (`SLPS-01356`) | `e8348002518ff036aae503b15453f311f7a8908f` | `e04518baeab869116a88c484f3a3fcd9e3bd80cf` | `At.Dream.s.End.0.2.EN.xdelta` |
+| **While the Light Still Burns** (`SLPS-02427`) | `86e7e106f338a0907ab7434f7c2776424036bc57` | `b334bcded19b81dd4380acf2caf823492cc689fe` | `While.the.Light.Still.Burns.0.3.EN.xdelta` |
 
 ---
 
