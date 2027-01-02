@@ -12,9 +12,9 @@ English fan-translation scripts and **`.xdelta` patches** (distributed via [Rele
 
 | # | English Title | Japanese Title | Serial | Release | Patch Version |
 | :-: | :--- | :--- | :--- | :-: | :-: |
-| 1 | **The Unfinished Report** | 探偵 神宮寺三郎 未完のルポ (*Mikan no Rupo*) | `SLPS-00544` | 1996 | **0.3** |
-| 2 | **At Dream's End** | 探偵 神宮寺三郎 夢の終わりに (*Yume no Owari ni*) | `SLPS-01356` | 1998 | **0.2** |
-| 3 | **While the Light Still Burns** | 探偵 神宮寺三郎 灯火が消えぬ間に (*Tomoshibi ga Kienu Ma ni*) | `SLPS-02427` | 1999 | **0.3** |
+| 1 | **The Unfinished Report** | 探偵 神宮寺三郎 未完のルポ (*Mikan no Rupo*) | `SLPS-00544` | 1996 | **1.1.0** |
+| 2 | **At Dream's End** | 探偵 神宮寺三郎 夢の終わりに (*Yume no Owari ni*) | `SLPS-01356` | 1998 | **1.1.0** |
+| 3 | **While the Light Still Burns** | 探偵 神宮寺三郎 灯火が消えぬ間に (*Tomoshibi ga Kienu Ma ni*) | `SLPS-02427` | 1999 | **1.1.0** |
 
 Download the `.xdelta` patches from the **[Releases](../../releases)** page.
 
@@ -58,7 +58,7 @@ comum/
 mikan/traducao/           # The Unfinished Report (SLPS-00544) — scene passes, videos, voice fixes
 yume/traducao/            # At Dream's End (SLPS-01356) — scene passes, videos, voice fixes
 tomoshibi/traducao/       # While the Light Still Burns (SLPS-02427) — scene passes, videos, voice fixes
-CHANGELOG.md              # Version history (0.1 → 0.3)
+CHANGELOG.md              # Version history (0.1 → 1.1.0)
 ```
 
 Binary `.xdelta` patches are attached exclusively to **[Releases](../../releases)**.
@@ -88,9 +88,9 @@ Binary `.xdelta` patches are attached exclusively to **[Releases](../../releases
 
 | Game | Original `.bin` SHA-1 | Patched `.bin` SHA-1 | Patch File |
 | :--- | :--- | :--- | :--- |
-| **The Unfinished Report** (`SLPS-00544`, Track 1) | `3ed1551dda17bf14f56c6ce23a3b69a7ef0bb70a` | `cb737672e85ce7cd0375b3791124d0f65110ce94` | `The.Unfinished.Report.0.3.EN.xdelta` |
-| **At Dream's End** (`SLPS-01356`) | `e8348002518ff036aae503b15453f311f7a8908f` | `e04518baeab869116a88c484f3a3fcd9e3bd80cf` | `At.Dream.s.End.0.2.EN.xdelta` |
-| **While the Light Still Burns** (`SLPS-02427`) | `86e7e106f338a0907ab7434f7c2776424036bc57` | `b334bcded19b81dd4380acf2caf823492cc689fe` | `While.the.Light.Still.Burns.0.3.EN.xdelta` |
+| **The Unfinished Report** (`SLPS-00544`, Track 1) | `3ed1551dda17bf14f56c6ce23a3b69a7ef0bb70a` | `a9752e8b717607d3ba51d03403fc020095e65a0f` | `The.Unfinished.Report.1.1.0.EN.xdelta` |
+| **At Dream's End** (`SLPS-01356`) | `e8348002518ff036aae503b15453f311f7a8908f` | `de7faa83f8a36c20f8bc77cb6a4bb35f205dfbc5` | `At.Dream.s.End.1.1.0.EN.xdelta` |
+| **While the Light Still Burns** (`SLPS-02427`) | `86e7e106f338a0907ab7434f7c2776424036bc57` | `6cc16114f5635111f5660a00ad5a1a46071b06ad` | `While.the.Light.Still.Burns.1.1.0.EN.xdelta` |
 
 ---
 

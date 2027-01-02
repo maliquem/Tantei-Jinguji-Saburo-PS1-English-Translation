@@ -2,9 +2,9 @@
  "model_used": "claude-opus",
  "lines": {
   "000": "“Well, well… 300 points. I've still got it.”",
-  "001": "“Score: {num}… Well, that's about right…”",
-  "002": "“Score: {num}… Hmm…”",
-  "003": "“Score: {num}…\n{c1}I've lost my touch…”",
+  "001": "“{num} points… Well, that's about right…”",
+  "002": "“{num} points… Hmm…”",
+  "003": "“{num} points…\n{c1}I've lost my touch…”",
   "004": "“Damn, Youko will chew me out.”",
   "005": "“Well then…”",
   "006": "Continue",
@@ -12,5 +12,5 @@
   "008": "“No time for games.”"
  },
  "translator_notes": "001-003 have no closing quote in the original; kept open.",
- "attempt": 2
+ "attempt": 3
 }
